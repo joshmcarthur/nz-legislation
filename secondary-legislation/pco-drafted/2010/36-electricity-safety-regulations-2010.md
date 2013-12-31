@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 31 December 2013
 
 Anand Satyanand, Governor-General
 
@@ -57,13 +57,26 @@ These regulations come into force on 1 April 2010.
 Nothing in these regulations applies to any of the following, or to work done on any of the following:
 
 - (a) fittings and electrical appliances manufactured solely for export or imported solely for re-export:
-- (b) road vehicles and the fittings of road vehicles, other than fittings that operate at standard low voltage:
+- (b) road vehicles other than road vehicles used in a mining operation:
+- (ba) the fittings of such road vehicles other than fittings that operate at standard low voltage:
 - (c) trains, locomotives, trams, and trolley buses, and the fittings of trains, locomotives, trams, and trolley buses:
-- (d) ships (other than pleasure vessels containing connectable installations) and the fittings of such ships:
+- (d) ships other than—
+  - (i) pleasure vessels containing connectable installations; and
+  - (ii) barges and dredges used in connection with a mining operation:
+- (da) the fittings of such ships:
 - (e) aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990) and the fittings of aircraft:
 - (f) restricted weapons (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983).
 
 SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(b): replaced, on 31 December 2013, by [regulation 4(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806009) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 3(ba): inserted, on 31 December 2013, by [regulation 4(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806009) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 3(d): replaced, on 31 December 2013, by [regulation 4(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806009) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 3(da): inserted, on 31 December 2013, by [regulation 4(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806009) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
 
 ### Definitions
 
@@ -83,6 +96,10 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (b) a body approved, by or under an international agreement between New Zealand and another country that does not have a national accreditation body that is a signatory to the International Accreditation Forum multilateral recognition arrangement for management systems, to assess an organisation's compliance with these regulations and safety management systems generally
 
 **Act** means the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857)
+
+**alluvial mine operator** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+
+**alluvial mining operation** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
 
 **appliance** means an electrical appliance as defined in [section 2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act
 
@@ -112,6 +129,14 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **earthed** means effectively connected to the general mass of earth
 
+**EESS** means the harmonised Australian/New Zealand Electrical Equipment Safety System
+
+**EESS law** means,—
+
+- (a) in relation to Queensland, Part 2A of the Electrical Safety Act 2002 (Qld):
+- (b) in relation to Tasmania, the Electricity Industry Safety and Administration Act 1997 (Tas):
+- (c) in relation to any other Australian state, any legislation that gives effect to the EESS
+
 **electric line** means all conductors (including fittings supporting, or connected to, those conductors), whether above or below ground, that are used or intended to be used in, or in connection with, the supply of electricity from the outgoing terminals of a generating station, a building, enclosure, or other structure to—
 
 - (a) the incoming terminals of another building, enclosure, or other structure; or
@@ -123,7 +148,13 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **electrically safe** and **electrically unsafe** have the meanings set out in [regulation 5](#DLM2763615)
 
+**ERZ0** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+
+**ERZ1** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+
 **extra-low voltage** means any voltage normally not exceeding 50 volts AC or 120 volts ripple-free DC
+
+**general body concentration**, in relation to methane, means the concentration of methane in the relevant area expressed as a percentage of volume
 
 **general prescribed electrical work** has the meaning set out in [regulation 6A(3)](#DLM5343674)
 
@@ -143,6 +174,11 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **insulated**, in relation to conductors and other fittings, means that the conductors or fittings are covered with insulation in such a manner that a person may safely handle them when they are live
 
+**integral plug device** means—
+
+- (a) an appliance that incorporates pins that can be inserted into a socket-outlet for the purpose of connecting that appliance to a supply of electricity; and
+- (b) includes a power pack
+
 **level 1 penalty** has the meaning set out in [regulation 10(1)](#DLM2763628)
 
 **level 2 penalty** has the meaning set out in [regulation 10(2)](#DLM2763628)
@@ -158,7 +194,12 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **low-risk prescribed electrical work** has the meaning set out in [regulation 6A(1)](#DLM5343674)
 
-**low voltage** means any voltage exceeding 50 volts AC or 120 volts ripple-free DC but not exceeding 1 000 volts AC or 1 500 volts ripple-free DC
+**low voltage**,—
+
+- (a) in relation to mining electrical equipment, means any voltage exceeding 50 volts AC or 120 volts ripple-free DC but not exceeding 1 200 volts AC or 1 500 volts ripple-free DC; and
+- (b) in all other cases, means any voltage exceeding 50 volts AC or 120 volts ripple-free DC but not exceeding 1 000 volts AC or 1 500 volts ripple-free DC
+
+**low voltage works** means works that are supplied or operate, or are intended to operate, at low voltage
 
 **main earthing system** means an earthing system of an installation that—
 
@@ -197,17 +238,66 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (b) at points on the supply system; and
 - (c) at every installation connected to that system
 
+**mine operator** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+
+**mining electrical equipment** means fittings and appliances (including cables) used or installed at an alluvial mining operation, a mining operation, or a quarrying operation in connection with—
+
+- (a) any activity described in [section 19M(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), [19N(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), or [19O(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
+- (b) the extraction of gold or ironsand
+
+**mining operation** has the meaning given to it in [section 19M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+
 **mobile medical facility** means a vehicle or relocatable building containing 1 or more connectable installations that are used for patient treatment
+
+**mobile mining electrical equipment**—
+
+- (a) means mining electrical equipment that is designed to be moved while it is connected to or powered by an electricity supply (whether or not the equipment needs or uses electricity in order to move); and
+- (b) may include hand-held equipment
+
+**opencast mining operation** means an opencast coal mining operation or an opencast metalliferous mining operation as those terms are defined in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
 
 **patient treatment** means the diagnosis, treatment, prevention, monitoring, or alleviation of a medical or dental condition, or of a disability, in humans
 
 **personal protective equipment** means items of apparel and equipment worn by a person that are intended either to prevent the occurrence of harm to the person or to minimise any dangers that may occur from hazards that are present in the workplace or hazards that may arise in the course of work
 
+**plug** means any device, other than a bolted coupler or a restrained coupler, that is or can be plugged directly into a socket-outlet for the purpose of connecting an appliance or a fitting to a supply of electricity
+
 **prescribed electrical work** has the meaning given in [regulation 6](#DLM2763620) (which refers to the detailed description in [Schedule 1](#DLM2763779))
+
+**quarry operator** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+
+**quarrying operation** has the meaning given to it in [section 19N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
 
 **RCD**, or **residual current device**, means a device for isolating supply to protected circuits, socket-outlets, or appliances in the event of a current flow to earth that exceeds a predetermined level
 
+**reduced low-voltage system** means—
+
+- (a) a single-phase system in which—
+  - (i) the nominal line-to-line voltage does not exceed 110 volts AC; and
+  - (ii) the nominal line-to-earth voltage does not exceed 55 volts AC; and
+  - (iii) all exposed conductive parts are connected to the protective conductor; or
+- (b) a three-phase system in which—
+  - (i) the nominal line-to-line voltage does not exceed 110 volts AC; and
+  - (ii) the nominal line-to-earth voltage does not exceed 63.5 volts AC; and
+  - (iii) all exposed conductive parts are connected to the protective conductor
+
+**registered EESS product** means a fitting or an appliance that is—
+
+- (a) classified as level 2 or 3 equipment under any EESS law; and
+- (b) registered in respect of the relevant registered EESS supplier on a database established under any EESS law
+
+**registered EESS supplier** means a person registered under any EESS law as a responsible supplier
+
+**relocatable mining electrical equipment** means mining electrical equipment that is capable of being moved, but not while it is connected to an electricity supply
+
 **revenue meter** includes all associated fittings, such as load control fittings
+
+**safety-critical equipment**, in relation to mining electrical equipment, means any or all of the following:
+
+- (a) signalling and communication systems:
+- (b) environmental monitoring systems:
+- (c) gas monitors:
+- (d) equipment designed or used for rescue and emergency purposes
 
 **safety management system** means a system that is implemented by a safety management system operator for the purpose of ensuring that all practicable steps are taken to prevent an electricity supply system (as defined in [section 61A(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act) or other works from presenting a significant risk of—
 
@@ -235,7 +325,13 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **SWER system** means a single wire earth return system
 
-**telecommunications network voltage**, in relation to telecommunications lines or equipment, means a voltage that is not greater than the limits specified in AS/NZS 60950.
+**telecommunications network voltage**, in relation to telecommunications lines or equipment, means a voltage that is not greater than the limits specified in AS/NZS 60950
+
+**tourist mining operation** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+
+**tunnelling operation** has the meaning given to it in [section 19O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+
+**underground mining operation** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013.
 
 (2) A term used in connection with a particular standard has the meaning used in that standard, unless the term is defined in the Act or these regulations, in which case it has that meaning.
 
@@ -251,27 +347,53 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1) **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **alluvial mine operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **alluvial mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **certificate of compliance**: replaced, on 1 July 2013, by [regulation 4(3)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **certified design**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **declaration of conformity**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **EESS**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **EESS law**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **electrical safety certificate**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **ERZ0**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **ERZ1**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **general body concentration**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **general prescribed electrical work**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **grade A offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **grade B offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **high-risk prescribed electrical work**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **install**: amended, on 1 July 2013, by [regulation 4(4)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **installation**: amended, on 1 July 2013, by [regulation 4(5)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **integral plug device**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **level 1 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **level 2 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **location**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **low-risk prescribed electrical work**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **low voltage**: replaced, on 31 December 2013, by [regulation 5(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **low voltage works**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **main earthing system** paragraph (b): replaced, on 1 July 2013, by [regulation 4(6)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **mains work**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 4(1) **mains work** paragraph (b)(ii): amended, on 1 July 2013, by [regulation 4(7)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **mains work** paragraph (b)(iii): inserted, on 1 July 2013, by [regulation 4(8)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **maintenance**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **mine operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **mobile mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **opencast mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **plug**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **quarry operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **quarrying operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **reduced low-voltage system**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **registered EESS product**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **registered EESS supplier**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **relocatable mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **safety-critical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **supplier declaration of conformity**: amended, on 10 November 2011, by [regulation 4(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 4(1) **SWER system**: inserted, on 10 November 2011, by [regulation 4(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **tourist mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **tunnelling operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **underground mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -304,29 +426,41 @@ For the purpose of the definition of prescribed electrical work in [section 2(1)
 
 #### 6A Meaning of low-risk, high-risk, and general prescribed electrical work
 
-(1) In these regulations, **low-risk prescribed electrical work** means prescribed electrical work that comprises the maintenance or replacement of a fitting in an existing installation.
+(1) In these regulations, **low-risk prescribed electrical work**—
 
-(2) In these regulations, **high-risk prescribed electrical work** means prescribed electrical work (not being low-risk prescribed electrical work) on an installation that—
+- (a) means prescribed electrical work that comprises the maintenance or replacement of a fitting in an existing installation; and
+- (b) includes relocation or extension of a conductor to facilitate replacement of a fitting; but
+- (c) excludes maintenance that involves the adjustment of protection or gas monitor settings of mining electrical equipment.
 
-- (a) comprises or includes the installation of any of the following:
+(2) In these regulations, **high-risk prescribed electrical work** means the prescribed electrical work (not being low-risk prescribed electrical work) that—
+
+- (a) comprises or includes the installation, or adjustment of the settings, of any of the following:
   - (i) an extra-low or low voltage installation that does not, or will not, comply with Part 2 of AS/NZS 3000:
-  - (ii) an installation that operates, or will operate, at high voltage (other than high voltage discharge lighting):
-  - (iii) a mains parallel generation system:
-  - (iv) a photovoltaic system:
-  - (v) an installation that is, or will be, located in a hazardous area:
-  - (vi) an installation located in an alluvial mining operation (as defined in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992) or metalliferous mining operation (as defined in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013:
-  - (vii) an installation that is, or is intended, for use with electrical medical devices; or
-- (b) is mains work; or
-- (c) is work on animal stunning appliances or meat conditioning appliances.
+  - (ii) an installation that operates, or will operate, at high voltage (other than high voltage discharge lighting, high voltage mobile mining electrical equipment, and high voltage relocatable mining electrical equipment):
+  - (iii) a mains parallel generation system in an installation:
+  - (iv) a photovoltaic system in an installation:
+  - (v) an installation that is, or will be, located in a hazardous area other than an ERZ0 or ERZ1:
+  - (vi) an installation that is, or is intended, for use with electrical medical devices:
+  - (vii) any fittings (including any neutral earth resistors and earth leakage circuit breakers) that—
+    - (A) control earth potential rise; and
+    - (B) are not part of any relocatable mining electrical equipment:
+  - (viii) any fittings or appliances that are not part of any relocatable mining electrical equipment and are used or installed, or to be used or installed, in an ERZ0 or ERZ1:
+- (b) is mains work on an installation:
+- (c) is work on an installation's animal stunning appliances or meat conditioning appliances:
+- (d) is work on low voltage AC railway signalling equipment except where the equipment has been tested in accordance with ECP 60 and the work has been carried out in accordance with AS/NZS 3000:
+- (e) comprises or includes the construction of any relocatable mining electrical equipment, including fittings that control earth potential rise (such as neutral earth resistors, neutral earth reactors, and earth leakage circuit breakers):
+- (f) comprises the connection of a supply of electricity from an above-ground supply to mining electrical equipment, or conductors supplying mining electrical equipment, that are located in the underground parts of an underground mining operation:
+- (g) includes the adjustment of the settings of—
+  - (i) any isolation fittings of mining electrical equipment:
+  - (ii) gas monitors used in a mining operation.
 
-(3) In these regulations, **general prescribed electrical work** means any prescribed electrical work on an installation that is neither low-risk prescribed electrical work nor high-risk prescribed electrical work.
+(3) In these regulations, **general prescribed electrical work** means any prescribed electrical work on an installation, or on mining electrical equipment, that is not low-risk prescribed electrical work or high-risk prescribed electrical work.
 
-(4) To avoid doubt, work done on an installation by a person acting under the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring work) is not categorised as low-risk, high-risk, or general prescribed electrical work, unless, in order to comply with [regulation 57](#DLM2763688), the work is required to be certified, in which case the work is categorised in accordance with subclauses (1) to (3).
+(4) To avoid doubt, work done on an installation by a person acting under the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (an exemption for domestic electrical wiring work) is not categorised as low-risk, high-risk, or general prescribed electrical work, unless, in order to comply with [regulation 57](#DLM2763688), the work is required to be certified, in which case the work is to be categorised in accordance with subclauses (1) to (3) of this regulation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6A: inserted, on 1 July 2013, by [regulation 5](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747040) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
-- Regulation 6A(2)(a)(vi): replaced, on 16 December 2013, by [regulation 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
+- Regulation 6A: replaced, on 31 December 2013, by [regulation 6](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806064) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -342,18 +476,22 @@ For the purpose of the definition of connectable installation in [section 2(1)](
 
 (1) Works not covered by audited safety management systems are deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from the step, touch, and transferred voltages created by an earth fault exceed curve c2 of Fig 20 of IEC/TS 60479-1.
 
-(2) A low voltage installation is deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from direct or indirect contact with the live parts of the installation exceed—
+(2) A low voltage installation and any fittings and appliances supplied at low voltage are deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from direct or indirect contact with the live parts of the installation, fitting, or appliance exceed—
 
 - (a) curve b of Fig 20 of IEC/TS 60479-1; or
 - (b) curve b of Fig 22 of IEC/TS 60479-1.
 
-(3) A high voltage installation that is not provided with protection from supplying works is deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from step, touch, and transferred voltages created by an earth fault exceed curve c1 of Fig 20 of IEC/TS 60479-1.
+(3) A high voltage installation, and any fittings and appliances supplied at high voltage, that are not provided with protection from supplying works are deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from step, touch, and transferred voltages created by an earth fault exceed curve c1 of Fig 20 of IEC/TS 60479-1.
 
-(4) A high voltage installation that is provided with protection from supplying works is deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from step, touch, and transferred voltages created by an earth fault exceed curve c2 of Fig 20 of IEC/TS 60479-1.
+(4) A high voltage installation and any fittings and appliances supplied by that installation that are provided with protection from supplying works are deemed to be electrically unsafe if the magnitude and duration of electric shock currents resulting from step, touch, and transferred voltages created by an earth fault exceed curve c2 of Fig 20 of IEC/TS 60479-1.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8: substituted, on 10 November 2011, by [regulation 6](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070422) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 8(2): amended, on 31 December 2013, by [regulation 7(1)(a)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806068) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 8(2): amended, on 31 December 2013, by [regulation 7(1)(b)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806068) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 8(3): amended, on 31 December 2013, by [regulation 7(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806068) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 8(4): amended, on 31 December 2013, by [regulation 7(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806068) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -466,7 +604,10 @@ In New Zealand, the ambient temperature is deemed to be—
 - (a) that the resulting works or installation, or part of the works or installation, is electrically safe; and
 - (b) if the work is on only part of any works or installation, that the work has not adversely affected the electrical safety of the rest of the works or installation.
 
-(2) A person who does work on any fittings or appliances must ensure that the resulting fittings or appliances are electrically safe.
+(2) A person who does work on any fittings or appliances must ensure that—
+
+- (a) the resulting fittings or appliances are electrically safe; and
+- (b) in the case of mining electrical equipment or conductors supplying that equipment, the resulting equipment and conductors comply with the applicable requirements of [Part 5A](#DLM5877044) and [Schedule 8](#DLM5879507).
 
 (3) A person who does work on any works, installations, fittings, or appliances must, while doing the work, take all practicable steps to ensure that people and property are protected from dangers arising from the work.
 
@@ -487,6 +628,7 @@ SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(2): replaced, on 31 December 2013, by [regulation 8](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806070) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 13(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 13(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -584,9 +726,11 @@ SR 1997/60 [r 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (1) A person who carries out any construction, building, excavation, or other work on or near an electric line must maintain safe distances—
 
 - (a) in accordance with ECP 34; or
-- (b) in relation to work on or near overhead rail electrification lines, in accordance with either—
+- (b) in relation to work on or near overhead rail, trolley bus, tramway, or road vehicle electrification systems (including the use of machinery, equipment, or plant), in accordance with—
   - (i) ECP 34; or
-  - (ii) IEC 62128-1 and sections 5 and 9 of ECP 34.
+  - (ii) for railway electrification systems, IEC 62128-1, BS EN 50122-1, BS EN 50119, and sections 5 and 9 of ECP 34; or
+  - (iii) for tramway and trolley bus systems, IEC 60913; or
+- (c) in relation to work done at alluvial mining operations, opencast mining operations, and quarrying operations, in accordance with AS/NZS 3007.
 
 (2) However,—
 
@@ -610,6 +754,8 @@ SR 1997/60 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 17: substituted, on 10 November 2011, by [regulation 7](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070424) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 17(1)(b): replaced, on 31 December 2013, by [regulation 9](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806071) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 17(1)(c): inserted, on 31 December 2013, by [regulation 9](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806071) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 17(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 17(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 17(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -662,7 +808,7 @@ SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (1) This regulation applies to a person while engaged in any of the following:
 
 - (a) carrying out prescribed electrical work, including while acting under an exemption:
-- (b) carrying out a periodic assessment under [regulation 75](#DLM2763710):
+- (b) carrying out a periodic assessment under [regulations 75](#DLM2763710), [78D](#DLM5877051), [78G](#DLM5877055), and [78K](#DLM5877061):
 - (c) examining a connectable installation with a view to issuing a warrant of electrical fitness under [regulation 78](#DLM2763714).
 
 (2) If a person to whom this regulation applies has reasonable grounds to believe that the works, installation, fitting, or appliance presents an immediate danger to life or property, the person must, as soon as practicable, advise both of the following people of the danger:
@@ -677,6 +823,7 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 19 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 19(1)(b): amended, on 31 December 2013, by [regulation 10](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806072) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 19(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 19(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 19(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
@@ -819,6 +966,35 @@ SR 1997/60 [r 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 24(6): amended, on 10 November 2011, by [regulation 11(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 24(6)(b)(i): amended, on 10 November 2011, by [regulation 11(7)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 24(6)(b)(ii): amended, on 10 November 2011, by [regulation 11(8)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070430) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+
+</details>
+
+<a id="DLM5880716"></a>
+
+#### 24A Electrically unsafe safety-critical equipment
+
+Safety-critical equipment used or installed in an ERZ0 or ERZ1 is deemed to be electrically unsafe if the equipment has not been certified in accordance with [clause 34](#DLM5879567) of Schedule 8 as being suitable to remain powered at all times.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24A: inserted, on 31 December 2013, by [regulation 11](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806073) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5878629"></a>
+
+#### 24B Electrically unsafe electrical work in relation to certain mining electrical equipment
+
+(1) This regulation applies to electrical work—
+
+- (a) that is performed on mining electrical equipment in an ERZ0 or ERZ1 in a way that compromises the explosion protection properties of that mining electrical equipment:
+- (b) that involves the use of testing equipment that is not certified, in accordance with [clause 37](#DLM5879575) of Schedule 8, for use in the ERZ0 or ERZ1 where the equipment is used or is intended to be used.
+
+(2) Electrical work to which this regulation applies is deemed to be electrically unsafe unless it is carried out under an approval system for live electrical work established as part of the electrical engineering control plan for the mining operation required by the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24B: inserted, on 31 December 2013, by [regulation 11](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806073) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -1652,16 +1828,14 @@ An accredited auditor commits an offence and is liable on conviction to a level 
 - (b) in such a way that the installation or part installation is restored to, or maintained in, its original condition:
 - (c) by complying with all manufacturer's instructions relating to the fittings used in, or affected by, the maintenance or replacement.
 
-(4) Despite this regulation, low voltage AC railway signalling equipment—
-
-- (a) must be tested in accordance with ECP 60, and not in accordance with AS/NZS 3000; and
-- (b) if high-risk prescribed electrical work has been done on it, need not be inspected if the installation has been tested in accordance with ECP 60 and the work has been carried out in accordance with AS/NZS 3000.
+(4) Despite subclause (2), low voltage AC railway signalling equipment must be tested in accordance with ECP 60, and not in accordance with AS/NZS 3000.
 
 (5) This regulation is subject to [regulations 60 to 61A](#DLM2763691).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 59: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 59(4): replaced, on 31 December 2013, by [regulation 12](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806077) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -1718,6 +1892,22 @@ An accredited auditor commits an offence and is liable on conviction to a level 
 <details><summary>Amendment history</summary>
 
 - Regulation 61: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5877001"></a>
+
+#### 61AA Installations in excavated areas must comply with AS/NZS 3007
+
+(1) An installation that is or will be located in an excavated area above ground (including an installation at an alluvial mining operation, opencast mining operation, or quarrying operation) must be installed, tested, inspected, and connected in accordance with AS/NZS 3007.
+
+(2) This regulation applies despite anything in Part 1 or Part 2 of AS/NZS 3000.
+
+(3) [Regulation 59](#DLM2763690) is subject to this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61AA: inserted, on 31 December 2013, by [regulation 13](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806078) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -1838,7 +2028,7 @@ An accredited auditor commits an offence and is liable on conviction to a level 
 
 (4) No high-risk prescribed electrical work may be treated as complete until a certificate of compliance, along with any record of inspection required for the prescribed electrical work, is issued for it.
 
-(5) For the purposes of issuing a certificate of compliance for prescribed electrical work done on an installation or part installation, or for issuing an electrical safety certificate for an installation or part installation, the person issuing the certificate is entitled (if acting in good faith) to rely on the veracity of any certificates of compliance issued in respect of prescribed electrical work done on the installation or any part of the installation, and on the veracity of any equivalent certificate issued under these regulations before 1 July 2013.
+(5) A person issuing a certificate of compliance for prescribed electrical work done on an installation or part installation, or an electrical safety certificate for an installation or part installation, is, if he or she is acting in good faith, entitled to rely on the veracity of any certificates of compliance issued within the previous 6 months in respect of prescribed electrical work done on the installation or any part of the installation.
 
 (6) Despite anything in this regulation, and although the certification, inspection, and supervision of prescribed electrical work is itself prescribed electrical work (by virtue of clause (1)(f) to (h) of [Schedule 1](#DLM2763779)), nothing in this clause requires a certificate of compliance to be issued for those kinds of prescribed electrical work.
 
@@ -1850,6 +2040,7 @@ An accredited auditor commits an offence and is liable on conviction to a level 
 <details><summary>Amendment history</summary>
 
 - Regulation 65: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 65(5): replaced, on 31 December 2013, by [regulation 14](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806080) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -1900,7 +2091,8 @@ An accredited auditor commits an offence and is liable on conviction to a level 
 
 - (a) identify the location of the installation or part installation on which prescribed electrical work was done; and
 - (b) describe the work done; and
-- (c) give the name of the person issuing the certificate, along with the name of any person who, acting under the supervision of that person, performed any of the prescribed electrical work referred to in the certificate; and
+- (c) give the name of the person issuing the certificate; and
+- (ca) give the name of any person who, acting under the supervision of the person in paragraph (c), performed any of the prescribed electrical work referred to in the certificate; and
 - (d) give the registration number (if any) of every person referred to in paragraph (c) or, if the person issuing the certificate is acting under an employer licence, the employer's licence number; and
 - (e) give the date or dates on which the work was done, or the period within which it was done; and
 - (f) be signed and dated by the person issuing the certificate.
@@ -1910,6 +2102,8 @@ An accredited auditor commits an offence and is liable on conviction to a level 
 <details><summary>Amendment history</summary>
 
 - Regulation 67: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 67(2)(c): replaced, on 31 December 2013, by [regulation 15](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806081) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 67(2)(ca): inserted, on 31 December 2013, by [regulation 15](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806081) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -1965,14 +2159,17 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 - (a) ECP 34; and
 - (b) [regulations 34](#DLM2763662), [41(1)](#DLM2763670), [42(1)](#DLM2763671), [43(1)](#DLM2763672), and [44(1)](#DLM2763673), as if references in those regulations to works were references to high voltage installations.
 
-(3) A person inspecting high-risk prescribed electrical work must undertake whatever tests, visual inspection, or other actions are necessary to satisfy the person that—
+(3) A person who inspects high-risk prescribed electrical work must undertake whatever tests, visual inspection, or other actions are necessary to satisfy the person that—
 
-- (a) the work has been done in accordance with these regulations; and
-- (b) the installation or part installation on which the work has been done is, and will be when enlivened, electrically safe.
+- (a) that work has been done in accordance with these regulations; and
+- (b) the installation or part installation on which that work has been done is, and will be when enlivened, electrically safe.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 70: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 70(3): amended, on 31 December 2013, by [regulation 16(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806082) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 70(3)(a): amended, on 31 December 2013, by [regulation 16(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806082) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 70(3)(b): amended, on 31 December 2013, by [regulation 16(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806082) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2003,18 +2200,50 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (1) A person who carries out an inspection of high-risk prescribed electrical work must prepare a written record of the inspection.
 
-(2) The record of inspection must identify what was inspected and be signed and dated by the person carrying out the inspection.
+(2) The record of inspection must—
 
-(3) The record of inspection must be included in, or attached to, the certificate of compliance for the work.
+- (a) identify the work that was inspected; and
+- (b) be signed and dated by the person carrying out the inspection; and
+- (c) include or have on it the authentication mark, as specified in [regulation 111B](#DLM5343644); and
+- (d) if the inspection was carried out in accordance with a standard, identify the standard and state that the inspection was carried out in accordance with that standard; and
+- (e) if the inspection was carried out in accordance with a certified design, identify the certified design and state that the inspection was carried out in accordance with that certified design; and
+- (f) state whether the work that has been inspected has been done in accordance with these regulations; and
+- (g) state whether the installation or part installation on which the work has been done is, and will be (when powered), electrically safe.
 
-(4) If the inspection relates to work covered by more than 1 certificate of compliance, the record of inspection must—
+(3) The person who carries out the inspection must attach the certificate of compliance, or a copy of the certificate of compliance, to the record of inspection.
 
-- (a) identify the certificates of compliance to which it relates; and
-- (b) be included in, or attached to, each or all of those certificates.
+(4) If the inspection relates to work covered by more than 1 certificate of compliance, the record of inspection must identify the certificates of compliance to which it relates.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 72: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 72(2): replaced, on 31 December 2013, by [regulation 17](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806083) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 72(3): replaced, on 31 December 2013, by [regulation 17](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806083) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 72(4): replaced, on 31 December 2013, by [regulation 17](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806083) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877014"></a>
+
+#### 72A What happens to records of inspection
+
+(1) A person who issues a record of inspection must—
+
+- (a) provide a copy of it, within 20 working days after it is issued, to the person who contracted for the prescribed electrical work or, if that person is not readily available, to the owner or occupier of the place on or thing in which the installation or part installation is located; and
+- (b) retain a copy, whether in hard copy or electronically, for at least 7 years.
+
+(2) A person who issues a record of inspection must, on request by any of the following, provide a copy of the record within 10 working days after the request:
+
+- (a) WorkSafe:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the installation is located:
+- (e) the person who contracted for the work to which it relates:
+- (f) the owner or occupier of the place on or thing in which the installation or part installation is located.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72A: inserted, on 31 December 2013, by [regulation 18](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806084) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2025,12 +2254,15 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 A person who inspects prescribed electrical work commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) fails to inspect the work sufficiently to be satisfied of the matters in [regulation 70(3)](#DLM2763703); or
-- (b) gives a written record of inspection that is false in a material respect.
+- (b) gives a written record of inspection that is false in a material respect; or
+- (c) carries out an inspection and fails to prepare a written record of inspection in accordance with [regulation 72](#DLM2763705).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 73: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 73: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Regulation 73(b): amended, on 31 December 2013, by [regulation 19(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806086) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 73(c): inserted, on 31 December 2013, by [regulation 19(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806086) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2052,6 +2284,7 @@ A person who inspects prescribed electrical work commits an offence and is liabl
 - (b) be satisfied that the testing required by these regulations has been done; and
 - (c) if a certificate of compliance is required for the work, either issue or sight a certificate of compliance issued no earlier than 6 months before the installation or part installation is connected; and
 - (d) if the work is required to be inspected, either inspect the work and complete a record of inspection or sight a record of inspection given by another person no earlier than 6 months before the installation or part installation is connected; and
+- (da) if the work is required to be inspected and a certificate of compliance is required for the work, attach the certificate of compliance or a copy of the certificate of compliance to the record of inspection; and
 - (e) in the case of a low voltage installation or part installation, do all of the following:
   - (i) ensure that the polarity and phase rotation of the supply are correct:
   - (ii) ensure that the protection of the supply is correctly rated:
@@ -2069,6 +2302,7 @@ A person who inspects prescribed electrical work commits an offence and is liabl
 <details><summary>Amendment history</summary>
 
 - Regulation 73A: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 73A(1)(da): inserted, on 31 December 2013, by [regulation 20](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806087) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2131,7 +2365,13 @@ A person who connects an installation or part installation to a power supply in 
 
 #### 74A Electrical safety certification
 
-(1) After prescribed electrical work on an installation or part installation is complete, the person who completed the work must issue an electrical safety certificate for the installation or part installation if the person is satisfied that—
+(1AA) This regulation applies to prescribed electrical work on—
+
+- (a) an installation; or
+- (b) a part installation; or
+- (c) any fitting that supplies an installation or a part installation with electricity.
+
+(1) After the work referred to in subclause (1AA) is complete, the person who completed the work must issue an electrical safety certificate for the installation or part installation if the person is satisfied that—
 
 - (a) the installation or part installation is safe to use, on the grounds that it is electrically safe and complies with these regulations; and
 - (b) where the prescribed electrical work comprised the maintenance or alteration of, or the addition to, the installation or part installation, the work has not adversely affected any other part of the installation.
@@ -2145,8 +2385,13 @@ A person who connects an installation or part installation to a power supply in 
 - (c) identify the location of the installation or part installation to which it relates; and
 - (d) include or have on it the authentication mark, as specified in [regulation 111B](#DLM5343644); and
 - (e) give the date on which the connection was done; and
-- (f) be signed and dated by the person who did the connection; and
-- (g) give the name and registration number of the person who did the connection or, if that person was acting under an employer licence, the employer's licence number.
+- (f) be signed and dated by—
+  - (i) the person who did the connection; and
+  - (ii) if the person who did the connection was acting under supervision, the supervisor; and
+- (g) give the name and registration number of—
+  - (i) the person who did the connection; or
+  - (ii) if that person was acting under an employer licence, the employer's licence number; or
+  - (iii) if the person in subparagraph (i) was acting under supervision, the registration number of the supervisor.
 
 (4) If prescribed electrical work is done without disconnecting the power supply, references in subclause (3)(e) to (g) to connection must be taken to be references to the completion of the work.
 
@@ -2155,6 +2400,10 @@ A person who connects an installation or part installation to a power supply in 
 <details><summary>Amendment history</summary>
 
 - Regulation 74A: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74A(1AA): inserted, on 31 December 2013, by [regulation 21(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806088) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 74A(1): amended, on 31 December 2013, by [regulation 21(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806088) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 74A(3)(f): replaced, on 31 December 2013, by [regulation 21(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806088) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 74A(3)(g): replaced, on 31 December 2013, by [regulation 21(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806088) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2162,14 +2411,16 @@ A person who connects an installation or part installation to a power supply in 
 
 #### 74B Exception for operators with maintenance management systems
 
-If low-risk prescribed electrical work is done on an installation, then despite [regulation 74A](#DLM5341136), an electrical safety certificate does not need to be issued for the installation if—
+If prescribed electrical work is done on an installation, then despite [regulation 74A](#DLM5341136), an electrical safety certificate does not need to be issued for the installation if—
 
 - (a) the owner or operator of the installation has a maintenance management system in place for the installation; and
-- (b) the maintenance management system ensures that information equivalent to the information required by [regulation 74A(3)](#DLM5341136) is recorded and kept.
+- (b) the maintenance management system ensures that information equivalent to the information required by [regulation 74A(3)](#DLM5341136) is recorded and kept (except that the authentication mark required by [regulation 74A(3)(d)](#DLM5341136) need not be recorded and kept).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74B: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74B: amended, on 31 December 2013, by [regulation 22(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806089) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 74B(b): amended, on 31 December 2013, by [regulation 22(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806089) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2221,10 +2472,10 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 **responsible person**, in relation to a certificate of compliance, means—
 
 - (a) the person who issued it; or
-- (b) if the person who issued the certificate of compliance was acting under an employer licence, the holder of the employer licence; or
-- (c) if a record of inspection is included in, or attached to, the certificate of compliance, the person who inspected the work and provided the record of inspection.
+- (b) if the person who issued the certificate of compliance was acting under an employer licence, the holder of the employer licence.
+- (c) *\[Revoked\]*
 
-(2) The responsible person must provide a copy of the certificate of compliance for prescribed electrical work to the person who contracted for the work or, if that person is not readily available, to the occupier or owner of the place or thing in which the installation or part installation is located.
+(2) The responsible person must, within 20 days after completing the work, provide a copy of the certificate of compliance for prescribed electrical work to the person who contracted for the work or, if that person is not readily available, to the occupier or owner of the place or thing in which the installation or part installation is located.
 
 (3) The responsible person must retain a copy, whether in hard copy or electronically, of every certificate of compliance for at least 7 years.
 
@@ -2237,7 +2488,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 - (e) the person who contracted for the work:
 - (f) the owner or occupier of the place or thing in which the installation or part installation is located.
 
-(5) The owner or occupier of an installation to which [regulation 65(7)](#DLM2763697) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 10 working days after the request:
+(5) The owner or occupier of an installation to which [regulation 65(7)](#DLM2763697) applies must, on request by any of the following, provide a copy of the information referred to in [regulation 65(7)(b)](#DLM2763697), or specified parts of that information, to the requester within 10 working days after the request:
 
 - (a) WorkSafe:
 - (b) the Board:
@@ -2249,16 +2500,19 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 <details><summary>Amendment history</summary>
 
 - Regulation 74E: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74E(1) **responsible person** paragraph (c): revoked, on 31 December 2013, by [regulation 23(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806090) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 74E(2): amended, on 31 December 2013, by [regulation 23(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806090) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 74E(4)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 74E(5): amended, on 31 December 2013, by [regulation 23(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806090) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 74E(5)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
 <a id="DLM5341146"></a>
 
-#### 74F Details of certificates of compliance for high-risk work to be lodged on database
+#### 74F Details of high-risk work to be lodged on database
 
-(1) The details of a certificate of compliance provided in respect of high-risk prescribed electrical work must be lodged on the database referred to in [regulation 112A](#DLM5343650)—
+(1) Details of high-risk prescribed electrical work (including details of the certificate of compliance provided in respect of that work) must be lodged on the database referred to in [regulation 112A](#DLM5343650)—
 
 - (a) by the person who inspected the work; and
 - (b) within 20 working days after the date of the record of inspection.
@@ -2268,6 +2522,8 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 <details><summary>Amendment history</summary>
 
 - Regulation 74F: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74F heading: amended, on 31 December 2013, by [regulation 24(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806092) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 74F(1): amended, on 31 December 2013, by [regulation 24(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806092) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 74F(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -2281,7 +2537,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 - (a) provide a copy of it, within 20 working days after it is issued, to the person who contracted for the prescribed electrical work or, if that person is not readily available, to the owner or occupier of the place or thing in which the installation or part installation is located; and
 - (b) retain a copy, whether in hard copy or electronically, for at least 7 years.
 
-(2) A person who issues an electrical safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 7 working days after the request:
+(2) A person who issues an electrical safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
 
 - (a) WorkSafe:
 - (b) the Board:
@@ -2290,7 +2546,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 - (e) the person who contracted for the work:
 - (f) the owner or occupier of the place or thing in which the installation or part installation is located.
 
-(3) The owner or occupier of an installation to which [regulation 74B](#DLM5341137) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 7 working days after the request:
+(3) The owner or occupier of an installation to which [regulation 74B](#DLM5341137) applies must, on request by any of the following, provide a copy of the information referred to in regulation 74B(b), or specified parts of that information, to the requester within 10 working days after the request:
 
 - (a) WorkSafe:
 - (b) the Board:
@@ -2300,8 +2556,9 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 <details><summary>Amendment history</summary>
 
 - Regulation 74G: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74G(2): amended, on 31 December 2013, by [regulation 25(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806093) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 74G(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 74G(3)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 74G(3): replaced, on 31 December 2013, by [regulation 25(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806093) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2361,25 +2618,32 @@ For the purpose of identifying on a certified design, certificate of compliance,
   - (i) in mobile medical facilities: in accordance with NZS 6115:
   - (ii) in any other medical location: AS/NZS 3003.
 
-(2) Inspections referred to in subclause (1)(a) to (c) may be undertaken only by a person who is authorised to inspect prescribed electrical work on the relevant kind of installation in the relevant location.
+(2) The assessments referred to in subclause (1)(a) to (c) may be undertaken only by a person who is authorised to assess prescribed electrical work on the relevant kind of installation in the relevant location.
 
-(3) Inspections referred to in subclause (1)(d) to (f) may be undertaken only by any person with the competencies referred to in the relevant standard specified.
+(3) The assessments referred to in subclause (1)(d) to (f) may be undertaken only by any person with the competencies referred to in the relevant standard specified.
 
-(4) A person who completes a periodic inspection must—
+(4) A person who completes a periodic assessment must—
 
-- (a) ensure that the results of the inspection are recorded on the form prescribed in the relevant standard; and
-- (b) give the record of the inspection to the person requesting the inspection; and
-- (c) keep a copy of that record for at least 3 years, or send a copy to WorkSafe.
+- (a) complete a record of assessment; and
+- (b) in the record of assessment,—
+  - (i) state whether the assessment was carried out in accordance with a standard (and identify that standard); and
+  - (ii) state whether the assessment was carried out in accordance with a certified design (and identify that certified design); and
+- (c) give the record of assessment to the person requesting the assessment; and
+- (d) keep a copy of that record of assessment for at least 3 years, or send a copy to WorkSafe.
 
-(5) A person who owns and retains in service an installation that is required by this regulation to be periodically inspected commits an offence and is liable on conviction to a level 1 penalty if the installation is not inspected in accordance with subclause (1).
+(4A) If the relevant standard prescribes a form for a record of assessment, the record of assessment referred to in subclause (4) must be in that form.
 
-(6) A person who does an inspection under this regulation commits an offence and is liable on conviction to a level 2 penalty if he or she,—
+(5) A person who owns and retains in service an installation that is required by this regulation to be periodically assessed commits an offence and is liable on conviction to a level 1 penalty if the installation is not assessed in accordance with subclause (1).
 
-- (a) in the case of an inspection referred to in subclause (1)(a) to (c), is not authorised to inspect that kind of installation in that location; or
-- (b) in the case of an inspection referred to in subclause (1)(d) to (f), does not have the appropriate competencies; or
+(6) A person who does an assessment under this regulation commits an offence and is liable on conviction to a level 2 penalty if he or she,—
+
+- (a) in the case of an assessment referred to in subclause (1)(a) to (c), is not authorised to assess that kind of installation in that location; or
+- (b) in the case of an assessment referred to in subclause (1)(d) to (f), does not have the appropriate competencies; or
 - (c) fails to comply with subclause (4).
 
-(7) A person commits an offence and is liable on conviction to a level 2 penalty if he or she uses an installation that is required by this regulation to be periodically inspected knowing that subclause (6) applies to the person who did the inspection.
+(7) A person commits an offence and is liable on conviction to a level 2 penalty if he or she uses an installation that is required by this regulation to be periodically assessed knowing that subclause (6) applies to the person who did the inspection.
+
+(8) To avoid doubt, subclause (1) and the intervals referred to in that subclause apply despite anything to the contrary in any of the standards referred to in that subclause.
 
 SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
@@ -2387,13 +2651,24 @@ SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 75(1)(e): amended, on 10 November 2011, by [regulation 31(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 75(1)(f)(ii): amended, on 10 November 2011, by [regulation 31(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 75(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 75(2): amended, on 31 December 2013, by [regulation 26(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(2): amended, on 31 December 2013, by [regulation 26(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(3): amended, on 31 December 2013, by [regulation 26(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(4): replaced, on 31 December 2013, by [regulation 26(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(4A): inserted, on 31 December 2013, by [regulation 26(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(5): amended, on 31 December 2013, by [regulation 26(4)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 75(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(5): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 75(6): amended, on 31 December 2013, by [regulation 26(5)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 75(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(6): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 75(6)(a): amended, on 31 December 2013, by [regulation 26(5)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(6)(a): amended, on 31 December 2013, by [regulation 26(6)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(6)(b): amended, on 31 December 2013, by [regulation 26(5)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 75(7): amended, on 31 December 2013, by [regulation 26(7)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 75(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(7): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 75(8): inserted, on 31 December 2013, by [regulation 26(8)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806094) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -2486,6 +2761,452 @@ SR 1997/60 [r 97(3), (5)–(7)](https://github.com/joshmcarthur/nz-legislation/b
 - Regulation 78(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 78(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 78(7): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5877044"></a>
+
+## Part 5A Mining electrical equipment and conductors
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877045"></a>
+
+#### 78A Interpretation
+
+(1) In this Part and [Schedule 8](#DLM5879507), **operator**,—
+
+- (a) in relation to an alluvial mining operation, means the alluvial mine operator:
+- (b) in relation to a mining operation, means the mine operator:
+- (c) in relation to a quarrying operation, means the quarry operator.
+
+(2) For the purpose of identifying on a certified design or electrical safety certificate the location of an alluvial mining operation, a mining operation, or a quarrying operation under this Part or [Schedule 8](#DLM5879507), **location** has the meaning given to it in [regulation 74I](#DLM5341150).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78A: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+### Alluvial mining operations and quarrying operations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877049"></a>
+
+#### 78B Obligations in relation to alluvial mining operations and quarrying operations
+
+(1) [Regulations 78C](#DLM5877050) and [78D](#DLM5877051) and [Parts 1](#DLM5879527) and [2](#DLM5879532) of Schedule 8 apply to—
+
+- (a) all mobile and relocatable mining electrical equipment that is used, installed, or intended to be used at—
+  - (i) any alluvial mining operation:
+  - (ii) any quarrying operation; and
+- (b) all conductors that are used or intended to be used to supply that equipment with electricity.
+
+(2) An alluvial mine operator must ensure compliance with the requirements of [Parts 1](#DLM5879527) and [2](#DLM5879532) of Schedule 8 in relation to all mobile and relocatable mining electrical equipment and conductors supplying that equipment that are used, installed, or intended to be used at an alluvial mining operation.
+
+(3) An alluvial mine operator who fails to comply or ensure compliance with any requirement in [Part 1](#DLM5879527) or [2](#DLM5879532) of Schedule 8 in relation to any mobile and relocatable mining electrical equipment or conductor supplying that equipment that is used, installed, or intended to be used at an alluvial mining operation commits an offence and is liable on conviction to a level 2 penalty.
+
+(4) A quarry operator must ensure compliance with the requirement of [Parts 1](#DLM5879527) and [2](#DLM5879532) of Schedule 8 in relation to all mobile and relocatable mining electrical equipment and conductors supplying that equipment that are used, installed, or intended to be used at a quarrying operation.
+
+(5) A quarry operator who fails to comply or ensure compliance with any requirement in [Part 1](#DLM5879527) or [2](#DLM5879532) of Schedule 8 in relation to any mobile and relocatable mining electrical equipment or conductor supplying that equipment that is used, installed, or intended to be used at a quarrying operation commits an offence and is liable on conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78B: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877050"></a>
+
+#### 78C Standards for equipment at alluvial mining operations and quarrying operations
+
+(1) All mobile and relocatable mining electrical equipment and conductors supplying that equipment at an alluvial mining operation or quarrying operation must be—
+
+- (a) designed and constructed so as to comply with whichever official standard listed in [Schedule 4](#DLM2763790) applies to the equipment or conductor; and
+- (b) tested, inspected, and connected so as to comply with AS/NZS 3007; and
+- (c) installed or relocated in accordance with AS/NZS 3007.
+
+(2) Mobile and relocatable mining electrical equipment and conductors supplying that equipment at an alluvial mining operation or a quarrying operation may only be maintained or replaced in 1 or more of the following ways:
+
+- (a) such that the equipment and conductors comply with AS/NZS 3007:
+- (b) such that the equipment and conductors are restored to, or maintained in, their original condition:
+- (c) by complying with all manufacturer's instructions relating to the equipment and conductors, and other fittings used in, or affected by, the maintenance or replacement.
+
+(3) An operator commits an offence and is liable on conviction to a level 2 penalty if any mobile and relocatable mining electrical equipment or conductor supplying that equipment that is used at an alluvial mining operation or a quarrying operation—
+
+- (a) has not been designed or constructed in accordance with subclause (1)(a); or
+- (b) has not been tested, inspected, or connected in accordance with subclause (1)(b); or
+- (c) has not been installed or relocated in accordance with subclause (1)(c); or
+- (d) has not been maintained or replaced in accordance with subclause (2).
+
+SR 2010/36 [r 59](#DLM2763690)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78C: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877051"></a>
+
+#### 78D Periodic assessment of equipment and conductors at alluvial mining operations and quarrying operations
+
+(1) All mobile and relocatable mining electrical equipment and conductors supplying that equipment at an alluvial mining operation or a quarrying operation must be periodically assessed to determine whether they are electrically safe and otherwise comply with [regulation 17(1)(c)](#DLM2763640) and all of the requirements of [Part 1](#DLM5879527) of Schedule 8.
+
+(2) The assessments referred to in subclause (1) must be carried out—
+
+- (a) at least once annually; and
+- (b) in accordance with AS/NZS 3007; and
+- (c) by a person who is authorised to inspect mining electrical equipment in the relevant location.
+
+(3) A person who does a periodic assessment must—
+
+- (a) ensure that the results of the assessment are recorded on the form (if any) approved by WorkSafe; and
+- (b) give the record of the assessment to the person requesting the assessment; and
+- (c) keep a copy of that record for at least 3 years, or send a copy to WorkSafe.
+
+(4) An operator commits an offence and is liable on conviction to a level 1 penalty if any mobile or relocatable mining electrical equipment or conductor supplying that equipment is not assessed in accordance with subclause (1).
+
+(5) A person who does an assessment for the purposes of this regulation commits an offence and is liable on conviction to a level 2 penalty if he or she—
+
+- (a) is not authorised to inspect mining electrical equipment in the relevant location; or
+- (b) fails to comply with subclause (3).
+
+(6) An operator who uses, or allows any other person to use, any equipment or conductor to which this regulation applies commits an offence and is liable on conviction to a level 2 penalty if—
+
+- (a) the equipment or conductor has not been assessed in accordance with this regulation; and
+- (b) the person knows that the equipment or conductor has not been assessed, or is reckless as to whether it has been assessed.
+
+(7) An operator commits an offence and is liable on conviction to a level 2 penalty if he or she uses, or allows any other person to use, any equipment or conductor that is required by this regulation to be periodically assessed and the operator knows that any person who assessed the equipment or conductor was not authorised to inspect mining electrical equipment in the relevant location.
+
+SR 2010/36 [r 75](#DLM2763710)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78D: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+### Opencast mining operations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877053"></a>
+
+#### 78E Obligations in relation to opencast mining operations
+
+(1) [Regulations 78F](#DLM5877054) and [78G](#DLM5877055) and [Parts 1](#DLM5879527) and [2](#DLM5879532) of Schedule 8 apply to—
+
+- (a) all mobile and relocatable mining electrical equipment that is used, installed, or intended to be used at an opencast mining operation; and
+- (b) all conductors that are used or intended to be used to supply that equipment with electricity.
+
+(2) A mine operator must ensure compliance with the requirements of [Parts 1](#DLM5879527) and [2](#DLM5879532) of Schedule 8 in relation to all mobile and relocatable mining electrical equipment and conductors supplying that equipment that are used, installed, or intended to be used at an opencast mining operation.
+
+(3) Any mine operator who fails to comply or ensure compliance with any requirement in [Part 1](#DLM5879527) or [2](#DLM5879532) of Schedule 8 in relation to any mobile and relocatable mining electrical equipment or conductor supplying that equipment that is used, installed, or intended to be used at an opencast mining operation commits an offence and is liable on conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78E: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877054"></a>
+
+#### 78F Standards for equipment at opencast mining operations
+
+(1) All mobile and relocatable mining electrical equipment and conductors supplying that equipment at an opencast mining operation must be—
+
+- (a) designed and constructed so as to comply with whichever official standard listed in [Schedule 4](#DLM2763790) applies to the equipment or conductor; and
+- (b) tested, inspected, and connected so as to comply with AS/NZS 3007; and
+- (c) installed or relocated in accordance with AS/NZS 3007.
+
+(2) Mobile and relocatable mining electrical equipment and conductors supplying that equipment at an opencast mining operation may only be maintained or replaced in 1 or more of the following ways:
+
+- (a) such that the equipment and conductors comply with AS/NZS 3007:
+- (b) such that the equipment and conductors are restored to, or maintained in, their original condition:
+- (c) by complying with all manufacturer's instructions relating to the equipment and conductors, and other fittings used in, or affected by, the maintenance or replacement.
+
+(3) An operator commits an offence and is liable on conviction to a level 2 penalty if any equipment or conductor that is used at an opencast mining operation—
+
+- (a) has not been designed or constructed in accordance with subclause (1)(a); or
+- (b) has not been tested, inspected, or connected in accordance with subclause (1)(b); or
+- (c) has not been installed or relocated in accordance with subclause (1)(c); or
+- (d) has not been maintained or replaced in accordance with subclause (2).
+
+SR 2010/36 [r 59](#DLM2763690)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78F: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877055"></a>
+
+#### 78G Safety assessment programmes at opencast mining operations
+
+(1) A mine operator must establish and implement a safety assessment programme that complies with subclause (2) for regularly assessing the electrical safety of mobile and relocatable mining electrical equipment and conductors supplying that equipment that are used or installed at an opencast mining operation.
+
+(2) The safety assessment programme must—
+
+- (a) require that all electrical work carried out on mobile and relocatable mining electrical equipment and conductors supplying that equipment is assessed and verified for compliance with [regulation 17(1)(c)](#DLM2763640); and
+- (b) provide for the periodic assessment of mobile and relocatable mining electrical equipment and conductors supplying that equipment to determine whether they are electrically safe and otherwise comply with all of the requirements of [Part 1](#DLM5879527) of Schedule 8; and
+- (c) require records to be kept of—
+  - (i) the results of every periodic assessment; and
+  - (ii) details of any issues found during the assessment; and
+  - (iii) any actions required to be taken in relation to those issues; and
+  - (iv) any actions that were taken immediately in relation to the issues.
+
+(3) The assessments referred to in subclause (2)(b) must be carried out—
+
+- (a) at least once annually; and
+- (b) in accordance with AS/NZS 3007; and
+- (c) by a person who is authorised to inspect mining electrical equipment in the relevant location.
+
+(4) An operator commits an offence and is liable on conviction to a level 1 penalty if—
+
+- (a) he or she fails to comply with subclause (1):
+- (b) any electrical work carried out at the mining operation is not assessed in accordance with subclause (2)(a):
+- (c) any mining electrical equipment or conductor is not assessed in accordance with subclause (2)(b):
+- (d) he or she fails to keep the records required under subclause (2)(c).
+
+(5) An operator who uses, or allows any other person to use, any mining electrical equipment or conductor supplying that equipment commits an offence and is liable on conviction to a level 2 penalty if—
+
+- (a) the equipment or conductor has not been assessed in accordance with subclause (3); and
+- (b) the operator knows that the equipment has not been assessed, or is reckless as to whether the equipment has been assessed.
+
+(6) An operator commits an offence and is liable on conviction to a level 2 penalty if he or she uses, or allows any other person to use, any equipment or conductor that is required by this regulation to be periodically assessed and the operator knows that any person who assessed the equipment was not authorised to inspect mining electrical equipment in the relevant location.
+
+SR 2010/36 [r 40](#DLM2763669)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78G: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+### Tunnelling operations and underground mining operations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877057"></a>
+
+#### 78H Obligations in relation to tunnelling operations
+
+(1) [Regulations 78J](#DLM5877059) and [78K](#DLM5877061) and [Parts 1 to 3](#DLM5879527) of Schedule 8 apply to—
+
+- (a) all mining electrical equipment that is used, installed, or intended to be used at a tunnelling operation; and
+- (b) all conductors that are used or intended to be used to supply that equipment with electricity.
+
+(2) A mine operator must ensure compliance with the requirements of [Parts 1 to 3](#DLM5879527) of Schedule 8 in relation to all mining electrical equipment and conductors supplying that equipment that are used, installed, or intended to be used at a tunnelling operation.
+
+(3) A mine operator who fails to comply or ensure compliance with any requirement in [Parts 1 to 3](#DLM5879527) of Schedule 8 in relation to any mining electrical equipment or conductor supplying that equipment that is used, installed, or intended to be used at a tunnelling operation commits an offence and is liable on conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78H: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877058"></a>
+
+#### 78I Obligations in relation to underground mining operations
+
+(1) [Regulations 78J](#DLM5877059) and [78K](#DLM5877061) and [Schedule 8](#DLM5879507) apply to—
+
+- (a) all mining electrical equipment that is used, installed, or intended to be used at an underground mining operation; and
+- (b) all conductors that are used or intended to be used to supply that equipment with electricity.
+
+(2) A mine operator must ensure compliance with the requirements of [Schedule 8](#DLM5879507) in relation to all mining electrical equipment and conductors supplying that equipment that are used, installed, or intended to be used at an underground mining operation.
+
+(3) A mine operator who fails to comply or ensure compliance with any requirement in [Schedule 8](#DLM5879507) in relation to any mining electrical equipment or conductor supplying that equipment that is used, installed, or intended to be used at an underground mining operation commits an offence and is liable on conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78I: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877059"></a>
+
+#### 78J Certified designs for mining electrical equipment and conductors at tunnelling operations and underground mining operations
+
+(1) A mine operator must ensure that there is a certified design for mining electrical equipment and conductors supplying that equipment at—
+
+- (a) every underground mining operation:
+- (b) every tunnelling operation.
+
+(2) A design for mining electrical equipment and conductors is a **certified design** if—
+
+- (a) it identifies the location or proposed location of—
+  - (i) all mining electrical equipment installed and used at the tunnelling operation or underground mining operation; and
+  - (ii) all conductors supplying that equipment; and
+- (b) it identifies the standards (if any) with which the following comply or are intended to comply:
+  - (i) all mining electrical equipment installed and used at the tunnelling operation or underground mining operation; and
+  - (ii) all conductors supplying that equipment; and
+- (c) it is signed and dated by the person or persons who prepared it.
+
+(3) A certified design for mining electrical equipment and conductors must—
+
+- (a) specify—
+  - (i) how mining electrical equipment (including cables and other fittings) will be installed; and
+  - (ii) how conductors will be installed; and
+  - (iii) how mobile and relocatable mining electrical equipment will be safely used, or is intended to be safely used, at the mining operation; and
+  - (iv) how the conductors that will supply mobile and relocatable mining electrical equipment will be safely used, or are intended to be safely used, at the tunnelling operation or underground mining operation; and
+  - (v) requirements for the testing, commissioning, and periodic assessment of the mining electrical equipment and conductors that is required; and
+  - (vi) in the case of an underground coal mining operation, the controls required to prevent the mining electrical equipment and conductors igniting any flammable gas; and
+  - (vii) requirements for the maintenance (including repairs and overhauls) of the mining electrical equipment, including safety-critical equipment; and
+  - (viii) requirements for the calibration and testing of safety-critical equipment; and
+  - (ix) periodic assessment of safety-critical equipment, including the frequency of verification; and
+- (b) be such that, if the mining electrical equipment and conductors supplying that equipment are installed, tested, inspected, and connected in accordance with the design, they will—
+  - (i) comply with these regulations; and
+  - (ii) be electrically safe, as required by [regulation 14](#DLM2763637).
+
+(4) A certified design must be prepared by a competent person or competent persons who—
+
+- (a) are suitably qualified to design a certified design for mining electrical equipment and conductors that are to be installed or used in a tunnelling operation or an underground mining operation (as the case may be); and
+- (b) collectively have adequate knowledge, training, skills, and experience of—
+  - (i) the control of earth potential rise; and
+  - (ii) the use of relocatable mining electrical equipment; and
+  - (iii) the performance of safety functions required for mining activities and mining electrical equipment; and
+  - (iv) risk management; and
+  - (v) if the certified design is for equipment in an underground coal mining operation, the control of the ignition of methane.
+
+(5) A person who installs, tests, inspects, or connects mining electrical equipment or conductors to which a certified design under this regulation relates is (if acting in good faith) entitled to rely on the design as ensuring that, if the mining electrical equipment and conductors are installed, tested, inspected, and connected in accordance with the design, they will comply with these regulations.
+
+(6) For the purpose of subclause (3)(b)(ii), mining electrical equipment and conductors at a tunnelling operation are deemed to be electrically safe if they are installed, tested, inspected, and connected in accordance with a certified design that complies with BS 6164.
+
+(7) A person commits an offence and is liable on conviction to a level 2 penalty if the person—
+
+- (a) falsely certifies a design for mining electrical equipment and conductors; or
+- (b) certifies a design that does not comply with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78J: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877061"></a>
+
+#### 78K Safety assessment programmes at tunnelling operations and underground mining operations
+
+(1) A mine operator must establish and implement a safety assessment programme that complies with subclause (2) for regularly assessing and verifying the electrical safety of all mining electrical equipment and conductors supplying that equipment that are installed or used at a tunnelling or an underground mining operation.
+
+(2) The safety assessment programme must—
+
+- (a) provide for the periodic assessment of the mining electrical equipment and conductors supplying that equipment that are installed or used at the mining operation—
+  - (i) at least once annually; and
+  - (ii) by a person who is authorised to inspect electrical work on mining electrical equipment in the relevant location; and
+- (b) require daily assessments of all reeling and trailing cables to ensure that they are not damaged; and
+- (c) require daily assessments of the following to ensure that they are operating effectively:
+  - (i) all safety-critical equipment; and
+  - (ii) all isolation fittings associated with reeling and trailing cables; and
+- (d) require records to be kept of—
+  - (i) the results of every daily and periodic assessment; and
+  - (ii) details of any issues found during the assessment; and
+  - (iii) the actions required to be taken in relation to those issues; and
+  - (iv) any actions that were taken immediately in relation to those issues.
+
+(3) Assessments of mining electrical equipment and conductors under subclause (2) must be carried out—
+
+- (a) to determine—
+  - (i) if the equipment and conductors are electrically safe; and
+  - (ii) compliance with [Part 1](#DLM5879527)of Schedule 8; and
+  - (iii) in the case of an underground coal mining operation, whether suitable controls are in place to prevent the equipment and conductors igniting any flammable gas; and
+- (b) in accordance with the following:
+  - (i) in the case of tunnelling operations, BS 6164:
+  - (ii) in the case of underground mining operations, the equipment's certified design.
+
+(4) An operator commits an offence and is liable on conviction to a level 1 penalty if—
+
+- (a) he or she fails to comply with subclause (1):
+- (b) any assessment is not carried out in accordance with subclause (2)(a), (b), or (c):
+- (c) he or she fails to keep the records required under subclause (2)(d).
+
+(5) An operator who uses, or allows any other person to use, any mining electrical equipment or conductor supplying that equipment commits an offence and is liable on conviction to a level 2 penalty if—
+
+- (a) the equipment or conductor has not been assessed in accordance with subclause (3); and
+- (b) the operator knows that the equipment or conductor has not been assessed, or is reckless as to whether the equipment has been assessed.
+
+(6) An operator commits an offence and is liable on conviction to a level 2 penalty if he or she uses, or allows any other person to use, any equipment or conductor that is required by this regulation to be periodically assessed and the operator knows that any person who assessed the equipment was not authorised to inspect mining electrical equipment in the relevant location.
+
+SR 2010/36 [r 40](#DLM2763669)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78K: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877062"></a>
+
+#### 78L General offences
+
+(1) Any person who installs a socket-outlet referred to in [clause 6(1)](#DLM5879533) of Schedule 8 otherwise than in accordance with that subclause commits an offence and is liable on conviction to a level 2 penalty.
+
+(2) A person who fails to test prescribed electrical work as required by [clause 7](#DLM5879534) or [8](#DLM5879535) of Schedule 8 commits an offence and is liable on conviction to a level 2 penalty.
+
+(3) A person who inspects prescribed electrical work commits an offence and is liable on conviction to a level 2 penalty if he or she—
+
+- (a) fails to inspect the work sufficiently to be satisfied of the matters in [clause 9(3)](#DLM5879536) of Schedule 8; or
+- (b) gives a written record of inspection that is false in a material respect.
+
+(4) A person who connects any mining electrical equipment or conductors supplying that equipment in breach of any requirement of [clause 12](#DLM5879539) of Schedule 8 commits an offence and is liable on conviction to a level 2 penalty.
+
+(5) A person commits an offence and is liable on conviction to a level 2 penalty if he or she—
+
+- (a) issues an electrical safety certificate when he or she is not satisfied as required by [clause 13(1)](#DLM5879541) of Schedule 8; or
+- (b) issues an electrical safety certificate that does not comply with [clause 13(3)](#DLM5879541) of Schedule 8; or
+- (c) fails to issue an electrical safety certificate, if required to, within the time required by [clause 15](#DLM5879543) of Schedule 8.
+
+(6) A person commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with any of the requirements of [clause 16](#DLM5879544) of Schedule 8.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78L: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+### Tourist mining operations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5877064"></a>
+
+#### 78M Obligations in relation to tourist mining operations
+
+(1) A mine operator of a tourist mining operation must ensure that—
+
+- (a) mining electrical equipment and conductors supplying that equipment are installed, tested, and inspected so as to comply with AS/NZS 3012:
+- (b) the supply of electricity to the equipment and conductors does not exceed that of a reduced low voltage system.
+
+(2) [Regulations 78B](#DLM5877049), [78E](#DLM5877053), and [78H](#DLM5877057), and [Schedule 8](#DLM5879507) do not apply to tourist mining operations that comply with subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78M: inserted, on 31 December 2013, by [regulation 27](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806096) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -3013,11 +3734,19 @@ SR 1997/60 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) before beginning the work, to check that any associated equipment and personal protective equipment to be used by that person is in good order and condition, and is safe for its intended use; and
 - (b) to follow the procedures approved by the employer (if any) for the work to be carried out; and
-- (c) to use the associated equipment and the personal protective equipment provided in a competent manner.
+- (c) to use the associated equipment and the personal protective equipment provided in a competent manner; and
+- (d) to comply with AS/NZS 4836 or the certified design for all electrical work carried out on electrical equipment operating at low or extra-low voltage.
 
 (2) The responsibilities set out in this regulation of a person carrying out work are in addition to, and do not limit, the responsibilities of that person under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
 
 SR 1997/60 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100(1)(c): amended, on 31 December 2013, by [regulation 28(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806119) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 100(1)(d): inserted, on 31 December 2013, by [regulation 28(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806119) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
 
 <a id="DLM2763750"></a>
 
@@ -3063,6 +3792,22 @@ Work on live high voltage overhead electric lines must be carried out in accorda
 (2) The person may carry out the work only if he or she uses the associated equipment and personal protective equipment that is necesssary to ensure his or her safety and the safety of other persons in the vicinity of the work.
 
 SR 1997/60 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<a id="DLM5878602"></a>
+
+#### 103A Work on or near bare live conductors in alluvial mining operations, mining operations, and quarrying operations
+
+Every alluvial mine operator, mine operator, and quarry operator must ensure that no mine worker carries out work on a bare live conductor, or so near a bare live conductor as to make it likely that the conductor will be a cause or source of harm to any person, unless—
+
+- (a) it is not reasonable in any circumstances for the conductor to be isolated and earthed; and
+- (b) it is reasonable in all the circumstances for the mine worker to work on or near the conductor while it is live; and
+- (c) all suitable precautions (including the use of suitable protective equipment) are taken to prevent harm or injury to any person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103A: inserted, on 31 December 2013, by [regulation 29](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806120) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
 
 <a id="DLM2763753"></a>
 
@@ -3180,13 +3925,14 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 109 WorkSafe's power to exempt from requirements
 
-(1) WorkSafe may exempt specific works, installations, fittings, appliances, associated equipment, persons, or things from any requirement imposed by or under all or any of the following:
+(1) Worksafe may, if it is satisfied that safety will be ensured despite the exemption and that the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption, exempt specific works, installations, fittings, appliances, associated equipment, persons, or things from any requirement imposed by or under all or any of the following:
 
-- (a) in [Part 2](#DLM2763633), [regulation 21](#DLM2763645):
-- (b) in [Part 3](#DLM2763651), [regulations 27(2)](#DLM2763652), [28](#DLM2763653), [29](#DLM2763654), [31](#DLM2763656), and [33](#DLM2763658):
-- (c) in [Part 4](#DLM2763660), [regulation 44](#DLM2763673):
-- (d) in [Part 5](#DLM2763687), [regulations 57](#DLM2763688), [59](#DLM2763690), [60](#DLM2763691), [74](#DLM2763708), [74E](#DLM5341141), and [74G](#DLM5341147):
-- (e) in [Part 6](#DLM2763715), [regulations 88](#DLM2763729), [89](#DLM2763730), and [91](#DLM2763734).
+- (a) in Part 3, [regulations 27(2)](#DLM2763652), [28](#DLM2763653), [29](#DLM2763654), [31](#DLM2763656), and [33](#DLM2763658):
+- (b) in Part 4, [regulations 38](#DLM2763666) and [44](#DLM2763673):
+- (c) in Part 5, [regulations 57](#DLM2763688), [59](#DLM2763690), [60](#DLM2763691), [61AA](#DLM5877001), [74](#DLM2763708), [74E](#DLM5341141), and [74G](#DLM5341147):
+- (d) any provision in [Part 5A](#DLM5877044):
+- (e) in Part 6, [regulations 88](#DLM2763729), [89](#DLM2763730), and [91](#DLM2763734):
+- (f) any provision in [Schedule 8](#DLM5879507).
 
 (2) An application for exemption must—
 
@@ -3205,7 +3951,7 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - (a) if the holder of the exemption asks; or
 - (b) in order to prevent potential serious harm to any person or significant damage to property, but only after giving the holder at least 20 working days' notice of the proposed amendment or revocation; or
-- (c) if WorkSafe is satisfied that the holder is not complying, or has not complied, with any conditions on the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, the Secretary's notice.
+- (c) if WorkSafe is satisfied that the holder is not complying, or has not complied, with any conditions on the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, WorkSafe's notice.
 
 (5) WorkSafe must give notice of an exemption, and any amendment or revocation of an exemption,—
 
@@ -3217,11 +3963,11 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 109 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 109(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 109(1)(d): replaced, on 1 July 2013, by [regulation 14](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747114) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 109(1): replaced, on 31 December 2013, by [regulation 30(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806123) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 109(2)(b): amended, on 10 November 2011, by [regulation 42](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070479) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 109(2)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 109(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 109(4)(c): amended, on 31 December 2013, by [regulation 30(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806123) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 109(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 109(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -3515,6 +4261,87 @@ The revocation of the [Electricity Regulations 1997](https://github.com/joshmcar
 
 </details>
 
+### Transitional provision relating to 2012 amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 December 2013, by [regulation 31](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806124) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5878625"></a>
+
+#### 118B Transitional provision relating to Electricity (Safety) Amendment Regulations 2012
+
+(1) This regulation applies to works, installations, fittings, and appliances that, immediately before 1 July 2013,—
+
+- (a) were installed, for sale, or in use in New Zealand; or
+- (b) were under construction or being installed in New Zealand; or
+- (c) were in transit to New Zealand; or
+- (d) were the subject of an irrevocable purchasing order by a person in New Zealand.
+
+(2) Despite anything to the contrary in these regulations, the works, installations, fittings, and appliances may continue to be constructed, installed, sold, or used provided that—
+
+- (a) they are not electrically unsafe; and
+- (b) they complied immediately before 1 July 2013 with the requirements of these regulations as in force immediately before 1 July 2013; and
+- (c) they continue to comply with the requirements of these regulations as in force immediately before 1 July 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118B: inserted, on 31 December 2013, by [regulation 31](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806124) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+### Transitional and savings provisions relating to 2013 amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 December 2013, by [regulation 31](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806124) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5878627"></a>
+
+#### 118C Savings provision for existing mining electrical equipment in relation to Electricity (Safety) Amendment Regulations 2013
+
+(1) This regulation applies to mining electrical equipment and conductors supplying that equipment that, immediately before 31 December 2013,—
+
+- (a) were installed or in use in New Zealand; or
+- (b) were under construction or being installed in New Zealand; or
+- (c) were in transit to New Zealand; or
+- (d) were the subject of an irrevocable purchasing order by a person in New Zealand.
+
+(2) Despite anything to the contrary in these regulations, that mining electrical equipment and those conductors may continue to be constructed, installed, or used provided that—
+
+- (a) they are not electrically unsafe; and
+- (b) they complied immediately before 31 December 2013 with the requirements of these regulations as in force immediately before 31 December 2013; and
+- (c) they continue to comply with the requirements of these regulations as in force immediately before 31 December 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118C: inserted, on 31 December 2013, by [regulation 31](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806124) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5878628"></a>
+
+#### 118D Transitional provision relating to Electricity (Safety) Amendment Regulations 2013
+
+(1) This regulation applies to alluvial mining operations, mining operations, and quarrying operations in New Zealand that were in operation or suspended immediately before 31 December 2013 (**existing operations**).
+
+(2) The following provisions do not apply to existing operations until 1 January 2015, unless that operation is abandonned,:
+
+- (a) [regulation 24B](#DLM5878629):
+- (b) [regulation 78G](#DLM5877055):
+- (c) [regulation 78K](#DLM5877061):
+- (d) [clause 4](#DLM5879530) of Schedule 8.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118D: inserted, on 31 December 2013, by [regulation 31](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806124) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
 ### Arbitrators
 
 <a id="DLM2763774"></a>
@@ -3593,7 +4420,7 @@ The [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM2763780"></a>
 
-#### 1
+#### 1(1)
 
 The following electrical work is prescribed electrical work, unless it is work described in [clause 2](#DLM2763781):
 
@@ -3612,12 +4439,19 @@ The following electrical work is prescribed electrical work, unless it is work d
   - (iii) is carried out for the purpose of compliance with these regulations:
 - (h) the supervision of any work described in paragraphs (a) to (d) that is not work described in [clause 2](#DLM2763781).
 
+(2) The following electrical work is prescribed electrical work (regardless of whether it is work described in [clause 2](#DLM2763781)):
+
+- (a) work done on bolted couplers and restrained couplers used or installed in a mining operation:
+- (b) work done on installations, fittings, or appliances in an ERZ0 or ERZ1:
+- (c) the connection, reconnection, or disconnection of bolted couplers and restrained couplers used or installed in a mining operation.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(a): amended, on 10 November 2011, by [regulation 45(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Schedule 1 clause 1(b): substituted, on 10 November 2011, by [regulation 45(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Schedule 1 clause 1(e): substituted, on 10 November 2011, by [regulation 45(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Schedule 1 clause 1(g): substituted, on 10 November 2011, by [regulation 45(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(1)(a): amended, on 10 November 2011, by [regulation 45(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(1)(b): substituted, on 10 November 2011, by [regulation 45(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(1)(e): substituted, on 10 November 2011, by [regulation 45(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(1)(g): substituted, on 10 November 2011, by [regulation 45(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070486) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 1 clause 1(2): inserted, on 31 December 2013, by [regulation 32](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806131) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
@@ -3717,11 +4551,11 @@ The following work is not prescribed electrical work:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 10 November 2011, by [regulation 46](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070487) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 2: replaced, on 31 December 2013, by [regulation 33](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806132) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
-<a id="DLM4162022"></a>
+<a id="DLM5878639"></a>
 
 ### Electrical codes of practice referred to in regulations
 
@@ -3735,55 +4569,83 @@ The following work is not prescribed electrical work:
 | ECP 51 | New Zealand Electrical Code of Practice for Homeowner/Occupier's Electrical Wiring Work in Domestic Installations (NZECP 51:2004) approved on 27 July 2004 |
 | ECP 60 | New Zealand Electrical Code of Practice for Inspection, Testing and Certification of Low Voltage A.C. Railway Signalling Control Circuits (NZECP 60:1997) approved on 11 March 1998 |
 
-<a id="DLM4162024"></a>
+<a id="DLM5878641"></a>
 
 ### Official standards referred to in regulations
 
 | **Abbreviation used in regulations** | **Full title** |
 | --- | --- |
+| AS 2290.1 | AS 2290.1:1990: Electrical equipment for coal mines—Maintenance of electrical equipment for hazardous areas |
+| AS 2290.3 | AS 2290.3:1990: Electrical equipment for coal mines—Maintenance and overhaul—Maintenance of gas detecting and monitoring equipment |
 | AS 4777.1 | AS 4777.1:2005: Grid connection of energy systems via inverters—Part 1: Installation requirements |
+| AS/NZS 1299 | AS/NZS 1299:2009: Electrical equipment for mines and quarries—Explosion-protected three-phase restrained plugs and receptacles for working voltages up to and including 3.3 kV |
 | AS/NZS 1677.2 | AS/NZS 1677.2:1998: Refrigerating systems—Part 2: Safety requirements for fixed applications: including Amendments 1 and 2 |
+| AS/NZS 1747 | AS/NZS 1747:2003: Reeling, trailing and feeder cables used for mining—Repair, testing and fitting of accessories |
+| AS/NZS 1802 | AS/NZS 1802:2003: Electric cables—Reeling and trailing—For underground coal mining purposes |
+| AS/NZS 1826 | AS/NZS 1826:2008: Electrical equipment for explosive gas atmospheres—Special protection—Type of protection ‘s’ |
+| AS/NZS 1972 | AS/NZS 1972:2006: Electric cables—Underground coal mining purposes—Other than reeling and trailing |
 | AS/NZS 2500 | AS/NZS 2500:2004: Guide to the safe use of electricity in patient care |
-| AS/NZS 3000 | AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendment 1 and Amendment A |
-| AS/NZS 3001 | AS/NZS 3001:2008: Electrical installations—Transportable structures and vehicles including their site supplies: including Amendment A |
+| AS/NZS 3000 | AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendments 1 and 2, subject to the following modifications: |
+|  | 1. In 4.5.2.3.2, change “warning sign shall be installed” to “warning sign shall be installed or fitted in domestic installations but may be omitted from all other installations”. |
+|  | 2. In 4.18.1(b) and (c), change “all live (active and neutral) conductors” to “all active conductors”. |
+|  | 3. Add a new paragraph to 4.18.2: “In New Zealand, only electrical equipment that is directly associated with the gas supply may be installed in the hazardous areas of a domestic installation, shown in figure 4.10.” |
+|  | 4. Replace 4.18.3 with “In New Zealand, only electrical equipment (including metering equipment) that is directly associated with the gas supply may be installed in the exclusion zones of a domestic installation in figure 4.11.” |
+| AS/NZS 3001 | AS/NZS 3001:2008: Electrical installations—Transportable structures and vehicles including their site supplies: including Amendment 1 |
 | AS/NZS 3002 | AS/NZS 3002:2008: Electrical installations—Shows and carnivals, subject to the variation that references to AS/NZS 3439.4 must be read as references to AS/NZS 3439.4:2009 |
 | AS/NZS 3003 | AS/NZS 3003:2011: Electrical installations—Patient areas |
 | AS/NZS 3004.1 | AS/NZS 3004.1:2008: Electrical installations—Marinas and recreational boats—Part 1: Marinas |
 | AS/NZS 3004.2 | AS/NZS 3004.2:2008: Electrical installations—Marinas and recreational boats—Part 2: Recreational boats installations |
+| AS/NZS 3007 | AS/NZS 3007:2013: Electrical equipment in mines and quarries—Surface installations and associated processing plant |
 | AS/NZS 3009 | AS/NZS 3009:1998: Electric installations—Emergency power supplies in hospitals |
 | AS/NZS 3010 | AS/NZS 3010:2005: Electrical installations—Generating sets |
 | AS/NZS 3012 | AS/NZS 3012:2010: Electrical installations—Construction and demolition sites |
 | AS/NZS 3014 | AS/NZS 3014:2003: Electrical installations—Electric fences: including Amendment 1 |
 | AS/NZS 3016 | AS/NZS 3016:2002: Electrical installations—Electric security fences: including Amendment 1 |
 | AS/NZS 3019 | AS/NZS 3019:2007: Electrical installations—Periodic verification |
-| AS/NZS 3112 | AS/NZS 3112:2011: Approval and test specification—Plugs and socket-outlets |
+| AS/NZS 3112 | AS/NZS 3112:2011: Approval and test specification—Plugs and socket-outlets: including Amendment 1 |
 | AS/NZS 3190 | AS/NZS 3190:2011: Approval and test specification—Residual current devices (current-operated earth-leakage devices) |
 | AS/NZS 3439 | AS/NZS 3439.4.2009: Low-voltage switchgear and controlgear assemblies—Part 4: Particular requirements for assemblies for construction sites (ACS) |
-| AS/NZS 3551 | AS/NZS 3551:2004: Technical management programs for medical devices: including Amendment 1 |
-| AS/NZS 3760 | AS/NZS 3760:2010: In-service safety inspection and testing of electrical equipment: including Amendment 1 |
-| AS/NZS 3820 | AS/NZS 3820:2009: Essential safety requirements for electrical equipment |
+| AS/NZS 3551 | AS/NZS 3551:2012: Management programs for medical devices |
+| AS/NZS 3760 | AS/NZS 3760:2010: In-service safety inspection and testing of electrical equipment: including Amendments 1 and 2 |
+| AS/NZS 3800 | AS/NZS 3800:2005: Electrical equipment for explosive atmospheres—Repair and overhaul |
+| AS/NZS 3820 | AS/NZS 3820:2009: Essential safety requirements for electrical equipment: including Amendment 1 |
 | AS/NZS 3832 | AS/NZS 3832:1998: Electrical installations—Cold-cathode illumination systems |
 | AS/NZS 4249 | AS/NZS 4249:1994: Electrical safety practices—Film, video and television sites |
 | AS/NZS 4509.1 | AS/NZS 4509.1:2009: Stand-alone power systems—Part 1: Safety and installation |
 | AS/NZS 4701 | AS/NZS 4701:2000: Requirements for domestic electrical appliances and equipment for reconditioning or parts recycling |
-| AS/NZS 5033 | AS/NZS 5033:2005: Installation of photovoltaic (PV) arrays: including Amendment 1 |
+| AS/NZS 4761.1 | AS/NZS 4761.1:2008: Competencies for working with electrical equipment for hazardous areas (EEHA)—Competency Standards |
+| AS/NZS 4836 | AS/NZS 4836:2011: Safe working on or near low-voltage electrical installations and equipment |
+| AS/NZS 5033 | AS/NZS 5033:2012: Installation and safety requirements for photovoltaic (PV) arrays: including Amendments 1 and 2, subject to the following modification: |
+|  | In clause 4.4.1.5(c), after “metallic”, insert “high density PVC”. |
 | AS/NZS 5761 | AS/NZS 5761:2011: In-service safety inspection and testing—Second-hand electrical equipment prior to sale |
 | AS/NZS 5762 | AS/NZS 5762:2011: In-service safety inspection and testing—Repaired electrical equipment |
-| AS/NZ 7000 | AS/NZS 7000:2010 Overhead line design—Detailed procedures |
+| AS/NZS 7000 | AS/NZS 7000:2010: Overhead line design—Detailed procedures |
+| AS/NZS 60079.0 | AS/NZS 60079.0:2012: Explosive atmospheres—Part 0: Equipment—General requirements |
+| AS/NZS 60079.11 | AS/NZS 60079.11:2011: Explosive atmospheres—Part 11: Equipment protection by intrinsic safety ‘i’ |
 | AS/NZS 60079.14 | AS/NZS 60079.14:2009: Explosive atmospheres—Part 14: Electrical installations design, selection and erection: including Amendment 1 |
 | AS/NZS 60079.17 | AS/NZS 60079.17:2009: Explosive atmospheres—Part 17: Electrical installations inspection and maintenance: including Amendment 1 |
-| AS/NZS 60950.1 | AS/NZS 60950.1:2011: Information technology equipment—Safety—Part 1: General requirements |
-| AS/NZS 61000.3.2 | AS/NZS 61000.3.2:2007: Electromagnetic compatibility (EMC)—Part 3.2: Limits—Limits for harmonic current emissions (equipment input current ≤16 A per phase): including Amendment 1 |
+| AS/NZS 60079.18 | AS/NZS 60079.18:2011: Explosive atmospheres—Part 18: Equipment protection by encapsulation ‘m’ |
+| AS/NZS 60079.29.2 | AS/NZS 60079.29.2:2008: Explosive atmospheres—Gas detectors—Selection, installation, use, and maintenance of detectors for flammable gases and oxygen |
+| AS/NZS 60079.35.1 | AS/NZS 60079.35.1:2011: Explosive atmospheres—Caplights for use in mines susceptible to firedamp—General requirements—Construction and testing in relation to the risk of explosion |
+| AS/NZS 60950.1 | AS/NZS 60950.1:2011: Information technology equipment—Safety—General requirements: including Amendment 1 |
+| AS/NZS 61000.3.2 | AS/NZS 61000.3.2:2007: Electromagnetic compatibility (EMC)—Limits—Limits for harmonic current emissions (equipment input current less than or equal to 16 A per phase): including Amendments 1 and 2 |
+| AS/NZS 62013.1 | AS/NZS 62013.1:2001: Caplights for use in mines susceptible to firedamp—General requirements—Construction and testing in relation to the risk of explosion |
 | BS EN 50119 | BS EN 50119:2009: Railway applications—Fixed installations—Electric traction overhead contact lines |
+| BS EN 50122-1 | BS EN 50122-1:2011: Railway applications—Fixed installations—Electrical safety, earthing and the return circuit. Part 1: Protective provisions against electric shock: including Amendment 1 |
+| BS 6164 | BS 6164:2011: Code of practice for health and safety in tunnelling in the construction industry |
 | IEC 60050 | IEC 60050-826 Ed 2: International electrotechnical vocabulary—Part 826: Electrical installations |
-| IEC/TS 60479-1 | IEC/TS 60479-1 Ed 4.0:2005: Effects of current on human beings and livestock—Part 1: General aspects |
-| IEC 61000-3-2 | IEC 61000-3-2 Ed 3.2:2009: Electromagnetic compatibility (EMC)—Part 3-2: Limits—Limits for harmonic current emissions (equipment input current ≤16 A per phase): as amended by the deviation in AS/NZS 61000.3.2:2007: including Amendment 1 |
+| IEC 60079-0 | IEC 60079-0 Ed 6.0 Explosive atmospheres—Equipment—General requirements |
+| IEC 60079-33 | IEC 60079-33 Ed 1.0 Explosive atmospheres—Equipment protection by special protection ‘s’ |
+| IEC 60079-35-1 | IEC 60079-35-1 Ed 1.0 Explosive atmospheres—Caplights for use in mines susceptible to firedamp—General requirements—Construction and testing in relation to the risk of explosion |
+| IEC 60913 | IEC 60913 Ed 2.0 Railway applications—Fixed installations—Electric traction overhead contact lines |
+| IEC 61000-3-2 | IEC 61000-3-2 Ed 3.2 b:2009: Electromagnetic compatibility (EMC)—Part 3-2: Limits—Limits for harmonic current emissions (equipment input current &amp;1e; A per phase): as amended by the deviation in AS/NZS 61000.3.2:2007: including Amendments 1 and 2 |
 | IEC 61000-3-3 | IEC 61000-3-3 Ed 2.0:2008: Electromagnetic compatibility (EMC)—Part 3-3: Limits—Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current ≤16 A per phase and not subject to conditional connection |
 | IEC 61000-3-4 | IEC 61000-3-4 Ed 1.0:1998: Electromagnetic compatibility (EMC)—Part 3-4: Limits—Limitation of emission of harmonic currents in low-voltage power supply systems for equipment with rated current greater than 16 A |
-| IEC/TS 61000-3-5 | IEC/TS 61000-3-5 Ed 2.0:2009: Electromagnetic compatibility (EMC)—Part 3-5: Limits—Limitation of voltage fluctuations and flicker in low-voltage power supply systems for equipment with rated current greater than 75 A |
 | IEC 61000-3-11 | IEC 61000-3-11 Ed 1.0:2000: Electromagnetic compatibility (EMC)—Part 3-11: Limits—Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems—Equipment with rated current ≤75 A and subject to conditional connection |
 | IEC 61000-3-12 | IEC 61000-3-12 Ed 2.0:2011: Electromagnetic compatibility (EMC)—Part 3-12: Limits—Limits for harmonic currents produced by equipment connected to public low-voltage systems with input current \>16 A and ≤75 A per phase |
-| IEC 62128-1 | IEC 62128-1 Ed 1.0:2003: Railway applications—Fixed installations—Part 1: Protective provisions relating to electrical safety and earthing |
+| IEC 62128-1 | IEC 62128-1 Ed 2.0 Railway applications—Fixed installations—Electrical safety, earthing and the return circuit—Part 1: Protective provisions against electric shock |
+| IEC/TS 61000-3-5 | IEC/TS 61000-3-5 Ed 2.0:2009: Electromagnetic compatibility (EMC)—Part 3-5: Limits—Limitation of voltage fluctuations and flicker in low-voltage power supply systems for equipment with rated current greater than 75 A |
+| IEC/TS 60479-1 | IEC/TS 60479-1 Ed 4.0:2005: Effects of current on human beings and livestock—Part 1: General aspects |
 | IEEE 1222 | IEEE 1222-2011: IEEE standard for testing and performance for all-dielectric self-supporting (ADSS) fiber optic cable for use on electric utility power lines |
 | ISO/IEC 17050-1 | ISO/IEC 17050-1 Ed 1.0:2004: Conformity assessment—Supplier's declaration of conformity—Part 1: General requirements |
 | NZS 6115 | NZS 6115:2006: Electrical installations—Mobile medical facilities: including Amendment 1 |
@@ -4050,15 +4912,15 @@ Further information about infringement offences and fees is contained in [sectio
 
 ## Schedule 4 Standards applicable to fittings and appliances
 
-[rr 23(1)](#DLM2763647), [80](#DLM2763717), [81](#DLM2763718), [83](#DLM2763722)
+[r 23(1)](#DLM2763647)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: substituted, on 10 November 2011, by [regulation 47](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070488) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Schedule 4: replaced, on 31 December 2013, by [regulation 34](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806133) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 
 </details>
 
-<a id="DLM4162026"></a>
+<a id="DLM5878644"></a>
 
 #### 1 Household and similar electrical appliances
 
@@ -4076,106 +4938,173 @@ Further information about infringement offences and fees is contained in [sectio
 
 | **Household and similar electrical appliances** | **Applicable standard** |
 | --- | --- |
-| Air-cleaning appliances | Standard A, or standard B, in conjunction with IEC 60335-2-65 Ed 2.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.65:1997, including Amendments 1 to 3 |
-| Amusement machines and personal service machines | Standard A, or standard B, in conjunction with IEC 60335-2-82 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.82:2006, including Amendment 1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.82:2000, including Amendments 1 and 2 |
+| Air-cleaning appliances | Standard A, or standard B, in conjunction with IEC 60335-2-65 Ed 2.1 |
+| Amusement machines and personal service machines | Standard A, or standard B, in conjunction with IEC 60335-2-82 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.82:2006, including Amendment 1 |
+|  |  |
+|  |  |
 | Appliances for heating liquids | Standard A, or standard B, in conjunction with IEC 60335-2-15 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.15:2002, including Amendments 1 to 4 |
-| Appliances for skin exposure to ultraviolet and infrared radiation | Standard A, or standard B, in conjunction with IEC 60335-2-27 Ed 5.0 as modified by AS/NZS 60335.2.27:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-27 Ed 4.2 |
-| Appliances for skin or hair care | Standard A, or standard B, in conjunction with IEC 60335-2-23 Ed 5.1 as modified by Annex ZZ of AS/NZS 60335.2.23:2004, including Amendment 1 |
+| Appliances for skin exposure to ultraviolet and infrared radiation | Standard A, or standard B, in conjunction with IEC 60335-2-27 Ed 5.0 as modified by AS/NZS 60335.2.27:2010 |
+|  |  |
+|  |  |
+| Appliances for skin or hair care | Standard A, or standard B, in conjunction with IEC 60335-2-23 Ed 5.2<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-23 Ed 5.1 as modified by Annex ZZ of AS/NZS 60335.2.23:2004, including Amendment 1 |
+|  |  |
+|  |  |
 | Appliances to recover and/or recycle refrigerant from air conditioning and refrigeration equipment | Standard A, or standard B, in conjunction with IEC 60335-2-104 Ed 1.0 |
-| Automatic machines for floor treatment for commercial and industrial use | Standard A, or standard B, in conjunction with IEC 60335-2-72 Ed 2.0 |
+| Automatic machines for floor treatment for commercial use | Standard B, in conjunction with IEC 60335-2-72 Ed 3.0<br>***or***<br>Until 31/05/2016, standard A, or standard B, in conjunction with IEC 60335-2-72 Ed 2.1 |
+|  |  |
+|  |  |
 | Battery chargers | Standard A, or standard B, in conjunction with IEC 60335-2-29 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.29:2004, including Amendments 1 and 2 |
-| Blankets, pads, clothing, and similar flexible heating appliances | Standard A, or standard B, in conjunction with IEC 60335-2-17 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.17:2004, including Amendments 1 and 2 |
-| Clocks | Standard A, or standard B, in conjunction with IEC 60335-2-26 Ed 4.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.26:1996, including Amendments 1 to 3 |
-| Clothes dryers and towel rails | Standard A, or standard B, in conjunction with IEC 60335-2-43 Ed 3.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.43:2001, including Amendments 1 and 2 |
-| Commercial dispensing appliances and vending machines | Standard A, or standard B, in conjunction with IEC 60335-2-75 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.75:2005, including Amendment 1<br>**or**<br>Until 22/11/2012, standard D in conjunction with AS/NZS 3350.2.75:2001, including Amendment 1 |
+| Blankets, pads, clothing, and similar flexible heating appliances | Standard B, in conjunction with IEC 60335-2-17 Ed 3.0 as modified by AS/NZS 60335.2.17:2012<br>***or***<br>Until 26/10/2015, standard A, or standard B, in conjunction with IEC 60335-2-17 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.17:2004, including Amendments 1 and 2 |
+|  |  |
+|  |  |
+| Clocks | Standard A, or standard B, in conjunction with IEC 60335-2-26 Ed 4.1 |
+| Clothes dryers and towel rails | Standard A, or standard B, in conjunction with IEC 60335-2-43 Ed 3.2 |
+| Commercial dispensing appliances and vending machines | Standard A, or standard B, in conjunction with IEC 60335-2-75 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.75:2005, including Amendment 1 |
 | Commercial electric appliances for keeping food and crockery warm | Standard A, or standard B, in conjunction with IEC 60335-2-49 Ed 4.1 |
 | Commercial electric bains-marie | Standard A, or standard B, in conjunction with IEC 60335-2-50 Ed 4.1 |
 | Commercial electric boiling pans | Standard A, or standard B, in conjunction with IEC 60335-2-47 Ed 4.1 |
 | Commercial electric cooking ranges, ovens, hobs, and hob elements | Standard A, or standard B, in conjunction with IEC 60335-2-36 Ed 5.2 |
-| Commercial electric deep fat fryers | Standard A, or standard B, in conjunction with IEC 60335-2-37 Ed 5.1, including Amendment 2 |
+| Commercial electric deep fat fryers | Standard A, or standard B, in conjunction with IEC 60335-2-37 Ed 5.2 |
 | Commercial electric dishwashing machines | Standard A, or standard B, in conjunction with IEC 60335-2-58 Ed 3.1 |
 | Commercial electric forced convection ovens, steam cookers, and steam-convection ovens | Standard A, or standard B, in conjunction with IEC 60335-2-42 Ed 5.1 |
 | Commercial electric griddles and griddle grills | Standard A, or standard B, in conjunction with IEC 60335-2-38 Ed 5.1 |
 | Commercial electric grillers and toasters | Standard A, or standard B, in conjunction with IEC 60335-2-48 Ed 4.1 |
 | Commercial electric hoods | Standard A, or standard B, in conjunction with IEC 60335-2-99 Ed 1.0 |
 | Commercial electric kitchen machines | Standard A, or standard B, in conjunction with IEC 60335-2-64 Ed 3.1 |
-| Commercial electric multi-purpose cooking pans | Standard A, or standard B, in conjunction with IEC 60335-2-39 Ed 5.2 |
+| Commercial electric multi-purpose cooking pans | Standard B in conjunction with IEC 60335-2-39 Ed 6.0<br>***or***<br>Standard A, or standard B, in conjunction with IEC 60335-2-39 Ed 5.2 |
+|  |  |
+|  |  |
 | Commercial electric rinsing sinks | Standard A, or standard B, in conjunction with IEC 60335-2-62 Ed 3.1 |
-| Commercial microwave ovens | Standard A, or standard B, in conjunction with IEC 60335-2-90 Ed 3.1<br>**or**<br>Until 29/04/2013, standard C in conjunction with IEC 60335-2-90 Ed 3.0 |
-| Commercial refrigerating appliances with an incorporated or remote refrigerant condensing unit or compressor | Standard A, or standard B, in conjunction with IEC 60335-2-89 Ed 2.0 as modified by AS/NZS 60335.2.89:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-89 Ed 1.2 |
-| Deep fat fryers, frying pans, and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-13 Ed 6.0<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-13 Ed 5.2 |
+| Commercial microwave ovens | Standard A, or standard B, in conjunction with IEC 60335-2-90 Ed 3.1 |
+| Commercial refrigerating appliances with an incorporated or remote refrigerant condensing unit or compressor | Standard B in conjunction with IEC 60335-2-89 Ed 2.1<br>***or***<br>Until 31/05/2015, standard A, or standard B, in conjunction with IEC 60335-2-89 Ed 2.0 as modified by AS/NZS 60335.2.89:2010, including Amendment 1 |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| Deep fat fryers, frying pans, and similar appliances | Standard B, in conjunction with IEC 60335-2-13 Ed 6.0 |
 | Dishwashers | Standard A, or standard B, in conjunction with IEC 60335-2-5 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.5:2002, including Amendments 1 to 3 |
 | Drives for gates, doors, and windows | Standard A, or standard B, in conjunction with IEC 60335-2-103 Ed 2.1 |
-| Drives for rolling shutters, awnings, blinds, and similar equipment | Standard A, or standard B, in conjunction with IEC 60335-2-97 Ed 2.2<br>**or**<br>Until 20/05/2014, standard D in conjunction with AS/NZS 3350.2.97:2000, including Amendments 1 and 2 |
-| Drives for vertically moving garage doors for residential use | Standard A, or standard B, in conjunction with IEC 60335-2-95 Ed 2.2<br>**or**<br>Until 25/11/2012, standard D in conjunction with AS/NZS 3350.2.95:2000, including Amendments 1 and 2 |
-| Electric fence energisers | Standard A, or standard B, in conjunction with IEC 60335-2-76 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.76:2003, including Amendments 1 and 2 |
-| Electric fishing machines | Standard A, or standard B, in conjunction with IEC 60335-2-86 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.86:2002, including Amendments 1 to 3 |
-| Electric irons | Standard A, or standard B, in conjunction with IEC 60335-2-3 Ed 5.2 |
-| Electrical animal-stunning equipment | Standard A, or standard B, in conjunction with IEC 60335-2-87 Ed 2.1 |
-| Electrical appliances for use with aquariums and garden ponds | Standard A, or standard B, in conjunction with IEC 60335-2-55 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.55:2011<br>**or**<br>Until 06/07/2013, standard C in conjunction with IEC 60335-2-55 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.55:2004, including Amendments 1 to 3 |
-| Electrical heat pumps, air conditioners, and dehumidifiers | Standard A, or standard B, in conjunction with IEC 60335-2-40 Ed 4.2<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.40:2001, including Amendment 1 |
+| Drives for rolling shutters, awnings, blinds, and similar equipment | Standard A, or standard B, in conjunction with IEC 60335-2-97 Ed 2.2 |
+| Drives for vertically moving garage doors for residential use | Standard B, in conjunction with IEC 60335-2-95 Ed 3.0 |
+| Electric fence energisers | Standard A, or standard B, in conjunction with IEC 60335-2-76 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.76:2003, including Amendments 1 to 3<br>***or***<br>Until 31/05/2015, standard A, or standard B, in conjunction with IEC 60335-2-76 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.76:2003, including Amendments 1 to 3 |
+|  |  |
+|  |  |
+| Electric fishing machines | Standard A, or standard B, in conjunction with IEC 60335-2-86 Ed 2.2<br>***or***<br>Until 31/05/2015, standard A, or standard B, in conjunction with IEC 60335-2-86 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.86:2002, including Amendments 1 to 4 |
+|  |  |
+|  |  |
+| Electric irons | Standard B, in conjunction with IEC 60335-2-3 Ed 6.0<br>***or***<br>Until 26/10/2015, standard A, or standard B, in conjunction with IEC 60335-2-3 Ed 5.2 |
+|  |  |
+|  |  |
+| Electrical animal-stunning equipment | Standard A, or standard B, in conjunction with IEC 60335-2-87 Ed 2.2<br>***or***<br>Until 31/05/2015, standard A, or standard B, in conjunction with IEC 60335-2-87 Ed 2.1 |
+|  |  |
+|  |  |
+| Electrical appliances for use with aquariums and garden ponds | Standard A, or standard B, in conjunction with IEC 60335-2-55 Ed 3.1 as modified by Annex ZZ of AS/NZS 60335.2.55:2011 |
+|  |  |
+| Electrical heat pumps, air conditioners, and dehumidifiers | Standard A, or standard B, in conjunction with IEC 60335-2-40 Ed 4.2 |
 | Electrolysers | Standard A, or standard B, in conjunction with IEC 60335-2-108 Ed 1.0 as modified by Annex ZZ of AS/NZS 60335.2.108:2008 |
-| Fabric steamers | Standard A, or standard B, in conjunction with IEC 60335-2-85 Ed 2.1<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.85:1998, including Amendments 1 and 2 |
+| Fabric steamers | Standard A, or standard B, in conjunction with IEC 60335-2-85 Ed 2.1 |
 | Fans | Standard A, or standard B, in conjunction with IEC 60335-2-80 Ed 2.2 as modified by Annex ZZ of AS/NZS 60335.2.80:2004, including Amendment 1 |
-| Fixed immersion heaters | Standard A, or standard B, in conjunction with IEC 60335-2-73 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.73:1996, including Amendments 1 to 3 |
+| Fixed immersion heaters | Standard A, or standard B, in conjunction with IEC 60335-2-73 Ed 2.2 |
 | Flexible sheet heating elements for room heating | Standard A, or standard B, in conjunction with IEC 60335-2-96 Ed 1.2 |
-| Floor treatment and floor cleaning machines, for industrial and commercial use | Standard A, or standard B, in conjunction with IEC 60335-2-67 Ed 3.1 |
-| Floor treatment machines and wet scrubbing machines | Standard A, or standard B, in conjunction with IEC 60335-2-10 Ed 5.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.10:1996, including Amendments 1 to 3 |
-| Food waste disposers | Standard A, or standard B, in conjunction with IEC 60335-2-16 Ed 5.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.16:1996, including Amendments 1 to 3 |
-| Foot warmers and heating mats | Standard A, or standard B, in conjunction with IEC 60335-2-81 Ed 2.1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.81:1998, including Amendments 1 and 2 |
-| Gas, oil, and solid-fuel burning appliances with electrical connections | Standard A, or standard B, in conjunction with IEC 60335-2-102 Ed 1.1 as modified by Annex ZZ of AS/NZS 60335.2.102:2004, including Amendments 1 and 2 |
-| Grills, toasters, and similar portable cooking appliances | Standard A, or standard B, in conjunction with IEC 60335-2-9 Ed 6.0 as modified by Annex ZZ of AS/NZS 60335.2.9:2009 |
+| Floor treatment and floor cleaning machines, for commercial use | Standard B in conjunction with IEC 60335-2-67 Ed 4.0<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-67 Ed 3.1 |
+|  |  |
+|  |  |
+| Floor treatment machines and wet scrubbing machines | Standard A, or standard B, in conjunction with IEC 60335-2-10 Ed 5.2<br>***or***<br>Until 31/05/2014, standard A, or standard B, in conjunction with IEC 60335-2-16 Ed 5.1 |
+|  |  |
+|  |  |
+| Food waste disposers | Standard A, or standard B, in conjunction with IEC 60335-2-16 Ed 5.1 |
+| Foot warmers and heating mats | Standard B in conjunction with IEC 60335-2-81 Ed 2.2<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-81 Ed 2.1 |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| Gas, oil, and solid-fuel burning appliances with electrical connections | Standard B, in conjunction with IEC 60335-2-102 Ed 1.1 as modified by Annex ZZ of AS/NZS 60335.2.102:2004, including Amendments 1 and 2 |
+| Grills, toasters, and similar portable cooking appliances | Standard A, or standard B, in conjunction with IEC 60335-2-9 Ed 6.0 as modified by Annex ZZ of AS/NZS 60335.2.9:2009, including Amendment 1 |
 | Hand-held mains-operated garden blowers, vacuums, and blower vacuums | Standard A, or standard B, in conjunction with IEC 60335-2-100 Ed 1.0 as modified by Annex ZZ of AS/NZS 60335.2.100:2003 |
 | Heated carpets and underfloor heating appliances | Standard A, or standard B, in conjunction with IEC 60335-2-106 Ed 1.0 |
 | Heated gullies for roof drainage | Standard A, or standard B, in conjunction with IEC 60335-2-83 Ed 1.1 |
-| Heating appliances for breeding and rearing animals | Standard A, or standard B, in conjunction with IEC 60335-2-71 Ed 2.1 |
-| High pressure cleaners and steam cleaners | Standard A, or standard B, in conjunction with IEC 60335-2-79 Ed 2.2 |
-| Humidifiers | Standard A, or standard B, in conjunction with IEC 60335-2-98 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.98:1998, including Amendments 1 and 2 |
+| Heating appliances for breeding and rearing animals | Standard A, or standard B, in conjunction with IEC 60335-2-71 Ed 2.2<br>***or***<br>Until 31/05/2015, standard A, or standard B, in conjunction with IEC 60335-2-71 Ed 2.1 |
+|  |  |
+|  |  |
+| High pressure cleaners and steam cleaners | Standard B, in conjunction with IEC 60335-2-79 Ed 3.0<br>***or***<br>Until 26/10/2015, standard A, or standard B, in conjunction with IEC 60335-2-79 Ed 2.2 |
+|  |  |
+|  |  |
+| Humidifiers | Standard A, or standard B, in conjunction with IEC 60335-2-98 Ed 2.2 |
 | Humidifiers intended for use with heating, ventilation, or air-conditioning systems | Standard A, or standard B, in conjunction with IEC 60335-2-88 Ed 2.0 |
-| Insect killers | Standard A, or standard B, in conjunction with IEC 60335-2-59 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.59:2005, including Amendments 1 to 3<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.59:1999, including Amendments 1 to 3 |
+| Insect killers | Standard A, or standard B, in conjunction with IEC 60335-2-59 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.59:2005, including Amendments 1 to 3 |
 | Instantaneous water heaters | Standard A, or standard B, in conjunction with IEC 60335-2-35 Ed 4.2 |
-| Ironers | Standard A, or standard B, in conjunction with IEC 60335-2-44 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.44:1999, including Amendment 1 |
+| Ironers | Standard B, in conjunction with IEC 60335-2-44 Ed 3.2<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-44 Ed 3.1 |
+|  |  |
+|  |  |
 | Kitchen machines | Standard A, or standard B, in conjunction with IEC 60335-2-14 Ed 5.1 as modified by Annex ZZ of AS/NZS 60335.2.14:2007, including Amendment 1 |
 | Massage appliances | Standard A, or standard B, in conjunction with IEC 60335-2-32 Ed 4.1 |
-| Microwave ovens, including combination microwave ovens | Standard A, or standard B, in conjunction with IEC 60335-2-25 Ed 6.0<br>**or**<br>Until 29/04/2014, standard C in conjunction with IEC 60335-2-25 Ed 5.2 |
-| Milking machines | Standard A, or standard B, in conjunction with IEC 60335-2-70 Ed 2.1 |
-| Motor-compressors | Standard A, or standard B, in conjunction with IEC 60335-2-34 Ed 4.2 |
+| Microwave ovens, including combination microwave ovens | Standard A, or standard B, in conjunction with IEC 60335-2-25 Ed 6.0<br>***or***<br>Until 29/04/2014, standard C in conjunction with IEC 60335-2-25 Ed 5.2 |
+|  |  |
+|  |  |
+| Milking machines | Standard A or standard B, in conjunction with IEC 60335-2-70 Ed 2.2<br>***or***<br>Until 06/03/2015, standard A, or standard B, in conjunction with IEC 60335-2-70 Ed 2.1 |
+|  |  |
+|  |  |
+| Motor-compressors | Standard B, in conjunction with IEC 60335-2-34 Ed 5.0<br>***or***<br>Until 31/05/2016, standard A, or standard B, in conjunction with IEC 60335-2-34 Ed 4.2 |
+|  |  |
+|  |  |
 | Multifunctional shower cabinets | Standard A, or standard B, in conjunction with IEC 60335-2-105 Ed 1.1 |
-| Oral hygiene appliances | Standard A, or standard B, in conjunction with IEC 60335-2-52 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.52:1996, including Amendments 1 to 3 |
-| Outdoor barbecues | Standard A, or standard B, in conjunction with IEC 60335-2-78 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.78:2005, including Amendments 1 and 2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.78:1996, including Amendments 1 to 3 |
+| Oral hygiene appliances | Standard A, or standard B, in conjunction with IEC 60335-2-52 Ed 3.1 |
+| Outdoor barbecues | Standard A, or standard B, in conjunction with IEC 60335-2-78 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.78:2005, including Amendments 1 and 2 |
 | Pedestrian-controlled mains-operated lawn scarifiers and aerators | Standard A, or standard B, in conjunction with IEC 60335-2-92 Ed 2.0 |
 | Pedestrian-controlled mains-operated lawnmowers | Standard A, or standard B, in conjunction with IEC 60335-2-77 Ed 2.0 |
-| Portable heating tools and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-45 Ed 3.1 |
-| Portable immersion heaters | Standard A, or standard B, in conjunction with IEC 60335-2-74 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.74:2001, including Amendment 1 |
-| Projectors and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-56 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.56:1998, including Amendments 1 to 3 |
+| Portable heating tools and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-45 Ed 3.1<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-45 Ed 3.1 |
+|  |  |
+|  |  |
+| Portable immersion heaters | Standard A, or standard B, in conjunction with IEC 60335-2-74 Ed 2.2 |
+| Projectors and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-56 Ed 3.1 |
 | Pumps | Standard A, or standard B, in conjunction with IEC 60335-2-41 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.41:2004, including Amendment 1 |
 | Range hoods and other cooking fume extractors | Standard A, or standard B, in conjunction with IEC 60335-2-31 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.31:2004, including Amendments 1 to 4 |
-| Refrigerating appliances, ice-cream appliances, and ice-makers | Standard A, or standard B, in conjunction with IEC 60335-2-24 Ed 7.0 as modified by AS/NZS 60335.2.24:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-24 Ed 6.2 as modified by Annex ZZ of AS/NZS 60335.2.24:2003, including Amendments 1 to 3 |
+| Refrigerating appliances, ice-cream appliances, and ice-makers | Standard B, in conjunction with IEC 60335-2-24 Ed 7.1 as modified by AS/NZS 60335.2.24:2010 including Amendment 1<br>***or***<br>Until 31/05/2015, standard A, or standard B, in conjunction with IEC 60335-2-24 Ed 7.0 as modified by AS/NZS 60335.2.24:2010 |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 | Room heaters | Standard A, or standard B, in conjunction with IEC 60335-2-30 Ed 4.2 as modified by Annex ZZ of AS/NZS 60335.2.30:2009, including Amendment 1 |
-| Sauna heating appliances and infrared cabins | Standard A, or standard B, in conjunction with IEC 60335-2-53 Ed 4.0<br>**or**<br>Until 28/10/2013, standard C in conjunction with IEC 60335-2-53 Ed 3.1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.53:1998, including Amendments 1 and 2 |
+| Sauna heating appliances and infrared cabins | Standard B, in conjunction with IEC 60335-2-53 Ed 4.0<br>***or***<br>Until 28/10/2014, standard C in conjunction with IEC 60335-2-53 Ed 3.1 |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 | Scissors type grass shears | Standard A, or standard B, in conjunction with IEC 60335-2-94 Ed 3.0 |
-| Sewing machines | Standard A, or standard B, in conjunction with IEC 60335-2-28 Ed 4.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.28:1996, including Amendments 1 to 3 |
+| Sewing machines | Standard A, or standard B, in conjunction with IEC 60335-2-28 Ed 4.1 |
 | Shavers, hair clippers, and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-8 Ed 5.2 |
-| Spin extractors | Standard A, or standard B, in conjunction with IEC 60335-2-4 Ed 6.0<br>**or**<br>Until 28/05/2013, standard C in conjunction with IEC 60335-2-4 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.4:2002, including Amendments 1 and 2 |
-| Spray extraction appliances, for industrial and commercial use | Standard A, or standard B, in conjunction with IEC 60335-2-68 Ed 3.2 |
-| Stationary circulation pumps for heating and service water installations | Standard A, or standard B, in conjunction with IEC 60335-2-51 Ed 3.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.51:1998, including Amendments 1 to 3 |
-| Stationary cooking ranges, hobs, ovens, and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-6 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.6:2008, including Amendments 1 and 3 |
+| Spin extractors | Standard A, or standard B, in conjunction with IEC 60335-2-4 Ed 6.0 |
+| Spray extraction appliances, for commercial use | Standard B in conjunction with IEC 60335-2-68 Ed 4.0<br>***or***<br>Until 31/05/2016, standard A, or standard B, in conjunction with IEC 60335-2-68 Ed 3.2 |
+|  |  |
+|  |  |
+| Stationary circulation pumps for heating and service water installations | Standard B, in conjunction with IEC 60335-2-51 Ed 3.2<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-51 Ed 3.1 |
+|  |  |
+|  |  |
+| Stationary cooking ranges, hobs, ovens, and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-6 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.6:2008, including Amendments 1 and 4 |
 | Storage water heaters | Standard A, or standard B, in conjunction with IEC 60335-2-21 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.21:2002, including Amendments 1 to 3 |
-| Surface-cleaning appliances for household use employing liquids or steam | Standard A, or standard B, in conjunction with IEC 60335-2-54 Ed 4.0<br>**or**<br>Until 28/05/2013, standard C in conjunction with IEC 60335-2-54 Ed 3.2 |
-| Thermal storage room heaters | Standard A, or standard B, in conjunction with IEC 60335-2-61 Ed 2.2<br>**or**<br>Until 17/06/2012, standard D in conjunction with AS/NZS 3350.2.61:2001, including Amendment 1 |
-| Toilets | Standard A, or standard B, in conjunction with IEC 60335-2-84 Ed 2.1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.84:2000, including Amendments 1 and 2 |
+| Surface-cleaning appliances for household use employing liquids or steam | Standard A, or standard B, in conjunction with IEC 60335-2-54 Ed 4.0 |
+| Thermal storage room heaters | Standard A, or standard B, in conjunction with IEC 60335-2-61 Ed 2.2 |
+| Toilets | Standard A, or standard B, in conjunction with IEC 60335-2-84 Ed 2.1 |
 | Tumble dryers | Standard A, or standard B, in conjunction with IEC 60335-2-11 Ed 7.0 as modified by Annex ZZ of AS/NZS 60335.2.11:2009, including Amendment 1 |
-| UV radiation water treatment appliances | Standard A, or standard B, in conjunction with IEC 60335-2-109 Ed 1.0 |
-| Vacuum cleaners and water-suction cleaning devices | Standard A, or standard B, in conjunction with IEC 60335-2-2 Ed 6.0 as modified by AS/NZS 60335.2.2:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-2 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.2:2002, including Amendments 1 and 2 |
+| UV radiation water treatment appliances | Standard B, in conjunction with IEC 60335-2-109 Ed 1.0 |
+| Vacuum cleaners and water-suction cleaning devices | Standard A, or standard B, in conjunction with IEC 60335-2-2 Ed 6.0 as modified by AS/NZS 60335.2.2:2010, including Amendment 1 |
+|  |  |
+|  |  |
 | Vaporisers | Standard A, or standard B, in conjunction with IEC 60335-2-101 Ed 1.1 |
 | Walk-behind and hand-held lawn trimmers and lawn edge trimmers | Standard A, or standard B, in conjunction with IEC 60335-2-91 Ed 3.0 as modified by Annex ZZ of AS/NZS 60335.2.91:2008, including Amendment 1 |
 | Warming plates and similar appliances | Standard A, or standard B, in conjunction with IEC 60335-2-12 Ed 5.1 |
-| Washing machines | Standard A, or standard B, in conjunction with IEC 60335-2-7 Ed 7.0 |
-| Water-bed heaters | Standard A, or standard B, in conjunction with IEC 60335-2-66 Ed 2.1 |
-| Wet and dry vacuum cleaners, including power brush, for industrial and commercial use | Standard A, or standard B, in conjunction with IEC 60335-2-69 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.69:2003, including Amendments 1 to 3 |
-| Whirlpool baths and whirlpool spas | Standard A, or standard B, in conjunction with IEC 60335-2-60 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.60:2006, including Amendment 1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.60:2000, including Amendments 1 to 4 |
+| Washing machines | Standard B, in conjunction with IEC 60335-2-7 Ed 7.1<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-7 Ed 7.0 |
+|  |  |
+|  |  |
+| Water-bed heaters | Standard B, in conjunction with IEC 60335-2-66 Ed 2.2<br>***or***<br>Until 26/10/2014, standard A, or standard B, in conjunction with IEC 60335-2-66 Ed 2.1 |
+|  |  |
+|  |  |
+| Wet and dry vacuum cleaners, including power brush, for commercial use | Standard B, in conjunction with IEC 60335-2-69 Ed 4.0 as modified by Annex ZZ of AS/NZS 60335.2.69:2012<br>***or***<br>Until 26/10/2015, standard A, or standard B, in conjunction with IEC 60335-2-69 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.69:2003, including Amendments 1 to 3 |
+|  |  |
+|  |  |
+| Whirlpool baths and whirlpool spas | Standard A, or standard B, in conjunction with IEC 60335-2-60 Ed 3.2 as modified by Annex ZZ of AS/NZS 60335.2.60:2006, including Amendment 1 |
 
-<a id="DLM4162036"></a>
+<a id="DLM5878654"></a>
 
 #### 2 Other electrical appliances
 
@@ -4183,12 +5112,12 @@ Standards apply to other electrical appliances as set out in the following table
 
 | **Other electrical appliances** | **Applicable standard** |
 | --- | --- |
-| Electric duct heaters | AS/NZS 3102:2002, including Amendments 1 and 2 |
+| Electric duct heaters | AS/NZS 3102:2002, including Amendments 1 to 3 |
 | Electric toys | IEC 62115 Ed 1.2 |
 | Portable inverters | AS/NZS 4763:2011 |
-| Smoke detectors | AS/NZS 3100:2009, including Amendment 1 |
+| Smoke detectors | AS/NZS 3100:2009, including Amendments 1 and 2 |
 
-<a id="DLM4162038"></a>
+<a id="DLM5878656"></a>
 
 #### 3 Low voltage electrical apparatus
 
@@ -4196,33 +5125,33 @@ Standards apply to low voltage electrical apparatus as set out in the following 
 
 | **Low voltage electrical apparatus** | **Applicable standard** |
 | --- | --- |
-| Air-break switches | AS/NZS 3133:2008, including Amendment 1 |
-| Appliance couplers for household and similar general purposes | AS/NZS 60320.1:2004<br>**or**<br>IEC 60320-1 Ed 2.1 |
+| Air-break switches | AS/NZS 3133:2008, including Amendments 1 and 2 |
+| Appliance couplers for household and similar general purposes | AS/NZS 60320.1:2012<br>***or***<br>IEC 60320-1 Ed 2.1 |
 | Bayonet lampholder adaptors | AS 3119:1994 |
-| Bayonet lampholders | AS/NZS 61184:2007<br>**or**<br>IEC 61184 Ed 3.0, including Amendment 1, as modified by AS/NZS 61184:2007<br>**or**<br>Until 30/12/2016, AS/NZS 3117:2007 |
+| Bayonet lampholders | AS/NZS 61184:2007<br>***or***<br>IEC 61184 Ed 3.1, including Amendment 2, as modified by AS/NZS 61184:2007<br>***or***<br>Until 30/12/2016, AS/NZS 3117:2007 |
 | Ceiling roses | AS/NZS 3113:2005 |
 | Cord extension sets | AS/NZS 3199:2007 |
-| Cord extension sockets | AS/NZS 3120:1999 |
-| Cord-line switches | AS/NZS 3127:2005<br>**or**<br>IEC 61058-2-1 Ed 2.0 |
-| Edison screw lampholders | AS/NZS 60238:2007<br>**or**<br>IEC 60238 Ed 8.2 as modified by AS/NZS 60238:2007<br>**or**<br>Until 30/12/2016, AS/NZS 3140:2007 |
+| Cord extension sockets | AS/NZS 3120:2011 |
+| Cord-line switches | AS/NZS 3127:2005<br>***or***<br>IEC 61058-2-1 Ed 2.0 |
+| Edison screw lampholders | AS/NZS 60238:2007<br>***or***<br>IEC 60238 Ed 8.2 as modified by AS/NZS 60238:2007<br>***or***<br>Until 30/12/2016, AS/NZS 3140:2007 |
 | Electric shaver supply units | AS/NZS 3194:1993, including Amendment 1 |
 | Electrical equipment for spa and swimming pools | AS/NZS 3136:2001, including Amendments 1 and 2 |
 | Electrical equipment of machines | IEC 60204-1 Ed 5.1 |
-| Electrical portable outlet devices | AS/NZS 3105:2007, including Amendment 1 |
-| Interconnection couplers for household and similar equipment | AS/NZS 60320.2.2:2004<br>**or**<br>IEC 60320-2-2 Ed 2.0 |
-| Plugs and socket-outlets | AS/NZS 3112:2011 |
+| Electrical portable outlet devices | AS/NZS 3105:2012 |
+| Interconnection couplers for household and similar equipment | AS/NZS 60320.2.2:2004<br>***or***<br>IEC 60320-2-2 Ed 2.0 |
+| Plugs and socket-outlets | AS/NZS 3112:2011, including Amendment 1 |
 | Plugs and socket-outlets for stationary appliances | AS/NZS 3131:2001 |
 | Plugs, socket-outlets, and couplers for general industrial application | AS/NZS 3123:2005 |
-| Plugs, socket-outlets, and couplers for industrial purposes—general requirements | IEC 60309-1 Ed 4.1 |
-| Plugs, socket-outlets, and couplers for industrial purposes—dimensional interchangeability requirements for pin and contact-tube accessories | IEC 60309-2 Ed 4.1 |
-| Plugs, socket-outlets, and couplers for industrial purposes—switched socket-outlets and connectors with or without interlock | IEC 60309-4 Ed 1.0 |
-| Plugs, socket-outlets, vehicle couplers, and vehicle inlets—conductive charging of electric vehicles | IEC 62196-1 Ed 1.0 |
-| Portable electrical control or conditioning devices | AS/NZS 3197:2005, including Amendment 1 |
-| Sewing machine couplers | AS/NZS 60320.2.1:2004<br>**or**<br>IEC 60320-2-1 Ed 2.0 |
+| Plugs, socket-outlets, and couplers for industrial purposes—dimensional interchangeability requirements for pin and contact-tube accessories | IEC 60309-2 Ed 4.2 |
+| Plugs, socket-outlets, and couplers for industrial purposes—general requirements | IEC 60309-1 Ed 4.2 |
+| Plugs, socket-outlets, and couplers for industrial purposes—switched socket-outlets and connectors with or without interlock | IEC 60309-4 Ed 1.1 |
+| Plugs, socket-outlets, vehicle couplers, and vehicle inlets—conductive charging of electric vehicles | IEC 62196-1 Ed 2.0 |
+| Portable electrical control or conditioning devices | AS/NZS 3197:2005, including Amendments 1 and 2 |
+| Sewing machine couplers | AS/NZS 60320.2.1:2004<br>***or***<br>IEC 60320-2-1 Ed 2.0 |
 | Socket-outlet adaptors | AS/NZS 3122:2005 |
 | Temperature sensing controls | IEC 60730-2-9 Ed 3.1 |
 
-<a id="DLM4162040"></a>
+<a id="DLM5878658"></a>
 
 #### 4 Electric wires and cables
 
@@ -4231,18 +5160,18 @@ Standards apply to electric wires and cables as set out in the following table:
 | **Electric wires and cables** | **Applicable standard** |
 | --- | --- |
 | Cables for high voltage luminous discharge tube installations | AS/NZS 3166:1993 |
-| Electric cables—polymeric insulated—for distribution and service applications | AS/NZS 4961:2003 |
+| Electric cables—polymeric insulated—for distribution and service applications<br>Electric cables—polymeric insulated—for working voltages up to and including 0.6/1 (1.2) kV | AS/NZS 4961:2003 |
 | Electric cables—polymeric insulated—for working voltages up to and including 0.6/1 (1.2) kV | AS/NZS 5000.1:2005, including Amendment 1 |
 | Electric cables—polymeric insulated—for working voltages up to and including 450/750 V | AS/NZS 5000.2:2006 |
 | Electric cables—polymeric insulated—multicore control cables | AS/NZS 5000.3:2003 |
-| Electric flexible cords | AS/NZS 3191:2008<br>**or**<br>IEC 60227 and IEC 60245 series |
-| Heating cables with a rated voltage of 300/500 V for comfort heating and prevention of ice formation | IEC 60800 Ed 3.0<br>**or**<br>Until 29/10/2013, IEC 60800 Ed 2.0 |
-| Polyvinyl chloride insulated cables of rated voltages up to and including 450/750 V—flexible cables (cords) | AS/NZS 60227.5:2003, including Amendment 1<br>**or**<br>IEC 60227-5 Ed 2.2 |
-| Rubber insulated cables—rated voltage up to and including 450/750 V—cords and flexible cables | AS/NZS 60245.4:2003, including Amendment 1<br>**or**<br>IEC 60245-4 Ed 2.2 |
-| Rubber insulated cables—rated voltages up to and including 450/750 V—cords for applications requiring high flexibility | IEC 60245-8 Ed 1.1 |
-| Rubber insulated cables—rated voltages up to and including 450/750 V—heat resistant silicone insulated cables | IEC 60245-3 Ed 2.0, including Amendment 1 |
+| Electric flexible cords | AS/NZS 3191:2008<br>***or***<br>IEC 60227 and IEC 60245 series |
+| Heating cables with a rated voltage of 300/500 V for comfort heating and prevention of ice formation | IEC 60800 Ed 3.0 |
+| Polyvinyl chloride insulated cables of rated voltages up to and including 450/750 V—flexible cables (cords) | AS/NZS 60227.5:2003, including Amendment 1<br>***or***<br>IEC 60227-5 Ed 3.0 |
+| Rubber insulated cables—rated voltages up to and including 450/750 V—cords and flexible cables | AS/NZS 60245.4:2003, including Amendment 1<br>***or***<br>IEC 60245-4 Ed 3.0 |
+| Rubber insulated cables—rated voltages up to and including 450/750 V—cords for applications requiring high flexibility | IEC 60245-8 Ed 1.2 |
+| Rubber insulated cables—rated voltages up to and including 450/750 V—heat-resistant silicone insulated cables | IEC 60245-3 Ed 2.0, including Amendments 1 and 2 |
 
-<a id="DLM4162042"></a>
+<a id="DLM5878660"></a>
 
 #### 5 Switches for circuits, installation protective devices, and connection devices
 
@@ -4250,30 +5179,30 @@ Standards apply to switches for circuits, installation protective devices, and c
 
 | **Switches for circuits, installation protective devices, and connection devices** | **Applicable standard** |
 | --- | --- |
-| Assemblies for power distribution in public networks | AS/NZS 3439.5:2001<br>**or**<br>IEC 61439-5 Ed 1.0 |
-| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC operation | AS/NZS 60898.1:2004<br>**or**<br>IEC 60898-1 Ed 1.2 as modified by AS/NZS 60898.1:2004<br>**or**<br>AS/NZS 3111:2009 |
-| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC and DC operation | AS/NZS 60898.2:2004<br>**or**<br>IEC 60898-2 Ed 1.1 as modified by AS/NZS 60898.2:2004 |
-| Contactors and motor-starters—AC semiconductor controllers and contactors for non-motor loads | AS/NZS 3947.4.3:2000<br>**or**<br>IEC 60947-4-3 Ed 1.2 |
-| Control circuit devices and switching elements—DC interface for proximity sensors and switching amplifiers (NAMUR) | AS/NZS 3947.5.6:2000<br>**or**<br>IEC 60947-5-6 Ed 1.0 |
-| Control circuit devices and switching elements—electrical emergency stop device with mechanical latching function | AS/NZS 3947.5.5:2000<br>**or**<br>IEC 60947-5-5 Ed 1.1 |
-| Control circuit devices and switching elements—proximity devices with defined behaviour under fault conditions | AS/NZS 3947.5.3:2000<br>**or**<br>IEC 60947-5-3 Ed 1.1 |
-| Electromagnetic remote-control switches (RCS) | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-2 Ed 3.0 |
-| Electronic switches | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-1 Ed 4.1 |
-| Installation couplers intended for permanent connection in fixed installations | IEC 61535 Ed 1.0 |
-| Isolating switches | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-4, Ed 1.0 |
-| Low-voltage assemblies intended to be installed in places where unskilled persons have access for their use | AS/NZS 3439.3:2002<br>**or**<br>IEC 60439-3 Ed 1.2 as modified by AS/NZS 3439.3:2002 |
+| Assemblies for power distribution in public networks | AS/NZS 3439.5:2001<br>***or***<br>IEC 61439-5 Ed 1.0 |
+| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC operation | AS/NZS 60898.1:2004<br>***or***<br>IEC 60898-1 Ed 1.2 as modified by AS/NZS 60898.1:2004<br>***or***<br>AS/NZS 3111:2009, including Amendment 1 |
+| Circuit-breakers for overcurrent protection for household and similar installations—circuit-breakers for AC and DC operation | AS/NZS 60898.2:2004<br>***or***<br>IEC 60898-2 Ed 1.1 as modified by AS/NZS 60898.2:2004 |
+| Contactors and motor-starters—AC semiconductor controllers and contactors for non-motor loads | AS/NZS 3947.4.3:2000<br>***or***<br>IEC 60947-4-3 Ed 1.2 |
+| Control circuit devices and switching elements—DC interface for proximity sensors and switching amplifiers (NAMUR) | AS/NZS 3947.5.6:2000<br>***or***<br>IEC 60947-5-6 Ed 1.0 |
+| Control circuit devices and switching elements—electrical emergency stop device with mechanical latching function | AS/NZS 3947.5.5:2000<br>***or***<br>IEC 60947-5-5 Ed 1.1 |
+| Control circuit devices and switching elements—proximity devices with defined behaviour under fault conditions | AS/NZS 3947.5.3:2000<br>***or***<br>IEC 60947-5-3 Ed 1.1 |
+| Electromagnetic remote-control switches (RCS) | IEC 60669-1 Ed 3.2 as modified by AS/NZS 60669.1:2013 in conjunction with IEC 60669-2-2 Ed 3.0 |
+| Electronic switches | IEC 60669-1 Ed 3.2 as modified by AS/NZS 60669.1:2013 in conjunction with IEC 60669-2-1 Ed 4.1 as modified by AS/NZS 60669.2.1:2013 |
+| Installation couplers intended for permanent connection in fixed installations | IEC 61535 Ed 1.1 |
+| Isolating switches | IEC 60669-1 Ed 3.2 as modified by AS/NZS 60669.1:2013 in conjunction with IEC 60669-2-4, Ed 1.0 |
+| Low-voltage assemblies intended to be installed in places where unskilled persons have access for their use | AS/NZS 3439.3:2002<br>***or***<br>IEC 60439-3 Ed 1.2 as modified by AS/NZS 3439.3:2002 |
 | Low-voltage fuses for use by authorised persons | IEC 60269-1 Ed 4.1 in conjunction with IEC 60269-2 Ed 4.0 |
 | Low-voltage fuses for use by unskilled persons | IEC 60269-1 Ed 4.1 in conjunction with IEC 60269-3 Ed 4.0 |
-| Low-voltage switchgear and controlgears assemblies for construction sites (ACS) | AS/NZS 3439.4:2009<br>**or**<br>IEC 60439-4 Ed 2.0 |
-| Multiple function equipment—automatic transfer switching equipment | AS/NZS 3947.6.1:2001<br>**or**<br>IEC 60947-6-1 Ed 2.0 |
-| Residual current operated circuit-breakers with integral overcurrent protection for household and similar uses (RCBOs) | AS/NZS 61009.1:2004, including Amendment 1<br>**or**<br>IEC 61009-1 Ed 3.0 as modified by AS/NZS 61009.1:2004, including Amendment 1<br>**or**<br>AS/NZS 3190:2011 |
-| Residual current operated circuit-breakers without integral overcurrent protection for household and similar uses (RCCBs) | AS/NZS 61008.1:2004<br>**or**<br>IEC 61008-1 Ed 3.0 as modified by AS/NZS 61008.1:2004<br>**or**<br>AS/NZS 3190:2011 |
-| Switches, disconnectors, switch-disconnectors, and fuse-combination units | AS/NZS 3947.3:2001<br>**or**<br>IEC 60947-3 Ed 3.0 |
-| Time-delay switches (TDS) | IEC 60669-1 Ed 3.2 in conjunction with IEC 60669-2-3 Ed 3.0 |
+| Low-voltage switchgear and controlgears assemblies for construction sites (ACS) | AS/NZS 3439.4:2009<br>***or***<br>IEC 60439-4 Ed 2.0 |
+| Multiple-function equipment—automatic transfer switching equipment | AS/NZS 3947.6.1:2001<br>***or***<br>IEC 60947-6-1 Ed 2.0 |
+| Residual current operated circuit-breakers with integral overcurrent protection for household and similar uses (RCBOs) | AS/NZS 61009.1:2011<br>***or***<br>IEC 61009-1 Ed 3.0 as modified by AS/NZS 61009.1:2011<br>***or***<br>AS/NZS 3190:2011 |
+| Residual current operated circuit-breakers without integral overcurrent protection for household and similar uses (RCCBs) | AS/NZS 61008.1:2011<br>***or***<br>IEC 61008-1 Ed 3.0 as modified by AS/NZS 61008.1:2011<br>***or***<br>AS/NZS 3190:2011 |
+| Switches, disconnectors, switch-disconnectors, and fuse-combination units | AS/NZS 3947.3:2001<br>***or***<br>IEC 60947-3 Ed 3.1 |
+| Time-delay switches (TDS) | IEC 60669-1 Ed 3.2 as modified by AS/NZS 60669.1:2013 in conjunction with IEC 60669-2-3 Ed 3.0 |
 | Type F and type B residual current operated circuit-breakers with and without integral overcurrent protection for household and similar uses | IEC 62423 Ed 2.0 |
-| Type-tested and partially type-tested assemblies | AS/NZS 3439.1:2002<br>**or**<br>IEC 61439-1 Ed 2.0 |
+| Type-tested and partially type-tested assemblies | AS/NZS 3439.1:2002<br>***or***<br>IEC 61439-1 Ed 2.0 |
 
-<a id="DLM4162044"></a>
+<a id="DLM5878662"></a>
 
 #### 6 Hand-held motor-operated electric tools
 
@@ -4288,29 +5217,29 @@ Standards apply to switches for circuits, installation protective devices, and c
 | **Hand-held motor-operated electric tools** | **Applicable standard** |
 | --- | --- |
 | Band saws | Standard E in conjunction with IEC 60745-2-20 Ed 1.1 |
-| Chain saws | Standard E in conjunction with IEC 60745-2-13 Ed 2.1<br>**or**<br>Until 28/05/2012, standard F in conjunction with AS/NZS 60745.2.13:2006 |
-| Circular saws | Standard E in conjunction with IEC 60745-2-5 Ed 5.0<br>**or**<br>Until 29/04/2013, standard F in conjunction with AS/NZS 60745.2.5:2007, including Amendment 1 |
+| Chain saws | Standard E in conjunction with IEC 60745-2-13 Ed 2.1 |
+| Circular saws | Standard E in conjunction with IEC 60745-2-5 Ed 5.0<br>***or***<br>Until 29/04/2014, standard E in conjunction with IEC 60745-2-5 Ed 4.0 |
 | Concrete vibrators | Standard E in conjunction with IEC 60745-2-12 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.12:2009 |
 | Cut-off machines | Standard E in conjunction with IEC 60745-2-22 Ed 1.0 as modified by AS/NZS 60745.2.22:2011 |
 | Drain cleaners | Standard E in conjunction with IEC 60745-2-21 Ed 1.1 |
 | Drills and impact drills | Standard E in conjunction with IEC 60745-2-1 Ed 2.1 |
-| Grinders, polishers, and disc-type sanders | Standard E in conjunction with IEC 60745-2-3 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.3:2011<br>**or**<br>Until 20/04/2012, standard F in conjunction with AS/NZS 60745.2.3:2006 |
+| Grinders, polishers, and disc-type sanders | Standard E in conjunction with IEC 60745-2-3 Ed 2.2 as modified by AS/NZS 60745.2.3:2013<br>***or***<br>Until 31/05/2015, standard E in conjunction with IEC 60745-2-3 Ed 2.1 as modified by AS/NZS 60745:2011 |
 | Hammers | Standard E in conjunction with IEC 60745-2-6 Ed 2.2 as modified by Annex ZZ of AS/NZS 60745.2.6:2009 |
-| Hedge trimmers | Standard E in conjunction with IEC 60745-2-15 Ed 2.1<br>**or**<br>Until 28/05/2012, standard F in conjunction with AS/NZS 60745.2.15:2006 |
-| Jointers | Standard E in conjunction with IEC 60745-2-19 Ed 1.1<br>**or**<br>Until 29/04/2014, standard F in conjunction with AS/NZS 60745.2.19:2005 |
-| Other hand-held motor-operated electric tools | AS/NZS 3160:2009 |
-| Planers | Standard E in conjunction with IEC 60745-2-14 Ed 2.2<br>**or**<br>Until 29/04/2013, standard F in conjunction with AS/NZS 60745.2.14:2003, including Amendment 1 |
+| Hedge trimmers | Standard E in conjunction with IEC 60745-2-15 Ed 2.1 |
+| Jointers | Standard E in conjunction with IEC 60745-2-19 Ed 1.1 |
+| Other hand-held motor-operated electric tools | AS/NZS 3160:2009 including Amendments 1 and 2 |
+| Planers | Standard E in conjunction with IEC 60745-2-14 Ed 2.2 |
 | Reciprocating saws (jig and sabre saws) | Standard E in conjunction with IEC 60745-2-11 Ed 2.1 |
-| Routers and trimmers | Standard E in conjunction with IEC 60745-2-17 Ed 3.0<br>**or**<br>Until 29/04/2014, standard F in conjunction with AS/NZS 60745.2.17:2003 |
+| Routers and trimmers | Standard E in conjunction with IEC 60745-2-17 Ed 3.0<br>***or***<br>Until 29/04/2014, standard F in conjunction with AS/NZS 60745.2.17:2003 |
 | Sanders and polishers other than disc type | Standard E in conjunction with IEC 60745-2-4 Ed 2.1 |
-| Screwdrivers and impact wrenches | Standard E in conjunction with IEC 60745-2-2 Ed 2.1 |
+| Screwdrivers and impact wrenches | Standard E in conjunction with IEC 60745-2-2 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.2:2009 |
 | Shears and nibblers | Standard E in conjunction with IEC 60745-2-8 Ed 2.1 as modified by Annex ZZ of AS/NZS 60745.2.8:2009 |
-| Spray guns for non-flammable liquids | AS/NZS 3160:2009 |
+| Spray guns for non-flammable liquids | AS/NZS 3160:2009 including Amendments 1 and 2 |
 | Strapping tools | Standard E in conjunction with IEC 60745-2-18 Ed 1.1 |
-| Tackers | Standard E in conjunction with IEC 60745-2-16 Ed 2.0<br>**or**<br>Until 29/05/2012, AS/NZS 3160:2009 |
+| Tackers | Standard E in conjunction with IEC 60745-2-16 Ed 2.0 |
 | Tappers | Standard E in conjunction with IEC 60745-2-9 Ed 2.1 |
 
-<a id="DLM4162050"></a>
+<a id="DLM5878668"></a>
 
 #### 7 Electric welding machines
 
@@ -4318,9 +5247,9 @@ Standards apply to electric welding machines as set out in the following table:
 
 | **Electric welding machines** | **Applicable standard** |
 | --- | --- |
-| Limited duty, portable AC arc welding machines | IEC 60974-6 Ed 2.0<br>**or**<br>IEC 60974-6 Ed 1.0 as modified by AS 60974.6:2006 |
+| Limited-duty, portable AC arc welding machines | IEC 60974-6 Ed 2.0<br>***or***<br>IEC 60974-6 Ed 1.0 as modified by AS 60974.6:2006 |
 
-<a id="DLM4162052"></a>
+<a id="DLM5878670"></a>
 
 #### 8 Audio and video products
 
@@ -4328,10 +5257,10 @@ Standards apply to audio and video products as set out in the following table:
 
 | **Audio and video products** | **Applicable standard** |
 | --- | --- |
-| Audio, video, and similar electronic apparatus | AS/NZS 60065:2003, including Amendment 1<br>**or**<br>IEC 60065 Ed 7.2 as modified by Annex ZZ of AS/NZS 60065:2003, including Amendment 1 |
-| Power supplies for AV equipment | AS/NZS 60065:2003, including Amendment 1<br>**or**<br>IEC 60065 Ed 7.2 as modified by Annex ZZ of AS/NZS 60065:2003, including Amendment 1 |
+| Audio, video, and similar electronic apparatus | AS/NZS 60065:2012<br>***or***<br>IEC 60065 Ed 7.2 as modified by Annex ZZ of AS/NZS 60065:2012 |
+| Power supplies for IT equipment | AS/NZS 60065:2012<br>***or***<br>IEC 60065 Ed 7.2 as modified by Annex ZZ of AS/NZS 60065:2012 |
 
-<a id="DLM4162054"></a>
+<a id="DLM5878672"></a>
 
 #### 9 Information technology equipment
 
@@ -4339,91 +5268,90 @@ Standards apply to information technology equipment as set out in the following 
 
 | **Information technology equipment** | **Applicable standard** |
 | --- | --- |
-| Information technology equipment | AS/NZS 60950.1:2011<br>**or**<br>IEC 60950-1 Ed 2.0, including Amendment 1, as modified by Annex ZZ of AS/NZS 60950.1:2003, including Amendments 1 to 3<br>**or**<br>Until 08/02/2013, AS/NZS 60950.1:2003, including Amendments 1 to 3 |
-| Power supplies for IT equipment | AS/NZS 60950.1:2011<br>**or**<br>IEC 60950-1 Ed 2.0, including Amendment 1, as modified by Annex ZZ of AS/NZS 60950.1:2003, including Amendments 1 to 3<br>**or**<br>Until 08/02/2013, AS/NZS 60950.1:2003, including Amendments 1 to 3 |
+| Information technology equipment | AS/NZS 60950.1:2011<br>***or***<br>IEC 60950-1 Ed 2.1, as modified by Annex ZZ of AS/NZS 60950.1:2011 |
+| Power supplies for IT equipment | AS/NZS 60950.1:2011<br>***or***<br>IEC 60950-1 Ed 2.1, as modified by Annex ZZ of AS/NZS 60950.1:2011 |
 
-<a id="DLM4162056"></a>
+<a id="DLM5878674"></a>
 
 #### 10 Electrical medical devices
 
 (1) In subclause (2),—
 
-**standard G** means IEC 60601-1 Ed 2.0, including Amendments 1 and 2, as modified by AS/NZS 3200.1.0:1998
+**standard G** means IEC 60601-1 Ed 3.0, including Amendment 1
 
-**standard H** means AS/NZS 3200.1.0:1998 and AS/NZS 3200.1.1:1995, including Amendment 1.
+**standard H** means IEC 60601-1 Ed 2.0, including Amendments 1 and 2.
 
 (2) Standards apply to electrical medical devices as set out in the following table:
 
 | **Electrical medical devices** | **Applicable standard** |
 | --- | --- |
-| Alarm systems in medical electrical equipment and medical electrical systems | Standard G in conjunction with IEC 60601-1-8 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.8:2005 |
-| Ambulatory electrocardiographic systems | Standard G in conjunction with IEC 60601-2-47 Ed 1.0 |
-| Anaesthetic systems | Standard G in conjunction with IEC 60601-2-13 Ed 3.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.13:2005 |
-| Associated equipment of X-ray equipment | Standard G in conjunction with IEC 60601-2-32 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.32:1994 |
-| Automatic cycling non-invasive blood pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-30 Ed 2.0 as modified by AS/NZS 3200.2.30:2001<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.30:2001 |
-| Blankets, pads, and mattresses intended for heating in medical use | Standard G in conjunction with IEC 60601-2-35 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.35:1999 |
-| Capacitor discharge X-ray generators | Standard H in conjunction with AS/NZS 3200.2.15:1994 |
-| Cardiac defibrillators | Standard G in conjunction with IEC 60601-2-4 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.4:2006 |
-| Clinical thermometers for body temperature measurement | ISO 80601-2-56 |
+| Ambulatory electrocardiographic systems | Standard G in conjunction with IEC 60601-2-47 Ed 2.0 |
+| Anaesthetic systems | Standard G in conjunction with IEC 80601-2-13 Ed 1.0 |
+| Automatic cycling non-invasive blood pressure monitoring equipment | Standard G in conjunction with IEC 80601-2-30 Ed 1.0 |
+| Blankets, pads, and mattresses intended for heating in medical use | Standard G in conjunction with IEC 80601-2-35 Ed 2.0 |
+| Cardiac defibrillators | Standard G in conjunction with IEC 60601-2-4 Ed 3.0 |
+| Clinical thermometers for body temperature measurement | Standard G in conjunction with IEC 80601-2-56 Ed 1.0 |
+| Collateral standard—Alarm systems in medical electrical equipment and medical electrical systems | Standard G in conjunction with IEC 60601-1-8 Ed 2.1 |
+| Collateral standard—Medical electrical equipment and medical electrical systems used in the home healthcare environment | Standard G in conjunction with IEC 60601-1-11 Ed 1.0 |
+| Collateral standard—Medical electrical systems | Standard H in conjunction with IEC 60601-1-1 Ed 2.0 |
+| Collateral standard—Physiologic closed-loop controllers | Standard G in conjunction with IEC 60601-1-10 Ed 1.0 |
+| Collateral standard—Programmable electrical medical systems | Standard H in conjunction with IEC 60601-1-4 Ed 1.1 |
+| Collateral standard—Radiation protection in diagnostic X-ray equipment | Standard G in conjunction with IEC 60601-1-3 Ed 2.1 |
 | Collateral standard—usability | Standard G in conjunction with IEC 60601-1-6 Ed 3.0 |
-| Critical care ventilators | Standard G in conjunction with IEC 60601-2-12 Ed 2.0 |
-| Dento-maxillofacial X-ray equipment | Standard H in conjunction with AS/NZS 3200.2.201:2000, including Amendment 1 |
-| Diagnostic and therapeutic laser equipment | Standard G in conjunction with IEC 60601-2-22 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.22:1997 |
-| Direct blood-pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-34 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.34:1996 |
-| Electrically operated hospital beds | Standard H in conjunction with AS/NZS 3200.2.38:2007 |
-| Electrocardiographic monitoring equipment | Standard G in conjunction with IEC 60601-2-27 Ed 1.0 as modified by AS/NZS 3200.2.27:1996<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.27:1996 |
-| Electrocardiographs | IEC 60601-2-25 Ed 1.0, including Amendment 1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.25:1993 |
-| Electroencephalographs | Standard G in conjunction with IEC 60601-2-26 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.26:2005 |
-| Electromyographs and evoked response equipment | Standard G in conjunction with IEC 60601-2-40 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.40:1999 |
-| Electron accelerators in the range of 1 MeV to 50 MeV | Standard G in conjunction with IEC 60601-2-1 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.1:1999 |
-| Endoscopic equipment | Standard G in conjunction with IEC 60601-2-18 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.18:1997 |
-| External cardiac pacemakers with internal power source | Standard G in conjunction with IEC 60601-2-31 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.31:1996, including Amendment 1 |
-| Extracorporeally induced lithotripsy | Standard G in conjunction with IEC 60601-2-36 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.36:1998 |
-| Gamma beam therapy equipment | Standard G in conjunction with IEC 60601-2-11 Ed 2.0, including Amendment 1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.11:1999 |
-| Haemodialysis, haemodiafiltration, and haemofiltration equipment | Standard G in conjunction with IEC 60601-2-16 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.16:1999 |
-| High frequency surgical equipment | Standard G in conjunction with IEC 60601-2-2 Ed 3.0 as modified by AS/NZS 3200.2.2:1999<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.2:1999 |
-| High voltage generators of diagnostic X-ray generators | Standard G in conjunction with IEC 60601-2-7 Ed 2.0 as modified by AS/NZS 3200.2.7:1999<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.7:1999 |
-| Infant apnoea monitors for domestic use | Standard G in conjunction with AS/NZS 3200.2.202:1996 |
+| Critical care ventilators | Standard G in conjunction with IEC 80601-2-12 Ed 1.0 |
+| Dental extra-oral X-ray equipment | Standard G in conjunction with IEC 60601-2-63 Ed 1.0 |
+| Dental intra-oral X-ray equipment | Standard G in conjunction with IEC 60601-2-65 Ed 1.0 |
+| Diagnostic and therapeutic laser equipment | Standard G in conjunction with IEC 60601-2-22 Ed 3.1 |
+| Direct blood-pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-34 Ed 3.0 |
+| Electrocardiographic monitoring equipment | IEC 60601-2-25 Ed 2.0, including Amendment 1<br>***and***<br>IEC 60601-2-27 Ed 3.0 |
+|  |  |
+|  |  |
+| Electroencephalographs | Standard G in conjunction with IEC 60601-2-26 Ed 2.0 |
+|  |  |
+| Electromyographs and evoked response equipment | Standard G in conjunction with IEC 60601-2-40 Ed 1.0 |
+| Electron accelerators in the range of 1 MeV to 50 MeV | Standard G in conjunction with IEC 60601-2-1 Ed 3.0 |
+| Endoscopic equipment | Standard G in conjunction with IEC 60601-2-18 Ed 3.0 |
+| External cardiac pacemakers with internal power source | Standard G in conjunction with IEC 60601-2-31 Ed 2.1 |
+| Extracorporeally induced lithotripsy | Standard G in conjunction with IEC 60601-2-36 Ed 1.0 |
+| Gamma beam therapy equipment | Standard G in conjunction with IEC 60601-2-11 Ed 3.0 |
+| Haemodialysis, haemodiafiltration, and haemofiltration equipment | Standard G in conjunction with IEC 60601-2-16 Ed 4.0 |
+| High-frequency surgical equipment | Standard G in conjunction with IEC 60601-2-2 Ed 5.0 |
 | Infant incubators | Standard G in conjunction with IEC 60601-2-19 Ed 2.0 |
 | Infant phototherapy equipment | Standard G in conjunction with IEC 60601-2-50 Ed 2.0 |
-| Infant radiant warmers | Standard G in conjunction with IEC 60601-2-21 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.21:1994, including Amendment 1 |
+| Infant radiant warmers | Standard G in conjunction with IEC 60601-2-21 Ed 2.0 |
 | Infant transport incubators | Standard G in conjunction with IEC 60601-2-20 Ed 2.0 |
-| Infusion pumps and controllers | Standard G in conjunction with IEC 60601-2-24 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.24:1999 |
+| Infusion pumps and controllers | Standard G in conjunction with IEC 60601-2-24 Ed 2.0 |
 | Lens removal devices and vitrectomy devices for ophthalmic surgery | Standard G in conjunction with IEC 80601-2-58 Ed 1.0 |
-| Magnetic resonance equipment for medical diagnosis | Standard G in conjunction with IEC 60601-2-33 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.33:2005 |
-| Mammographic X-ray equipment and mammographic stereotactic devices | Standard G in conjunction with IEC 60601-2-45 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.45:1999 |
+| Magnetic resonance equipment for medical diagnosis | Standard G in conjunction with IEC 60601-2-33 Ed 3.1 |
+| Mammographic X-ray equipment and mammographic stereotactic devices | Standard G in conjunction with IEC 60601-2-45 Ed 3.0 |
 | Medical beds | Standard G in conjunction with IEC 60601-2-52 Ed 1.0 |
-| Medical electrical equipment and medical electrical systems used in the home healthcare environment | Standard G in conjunction with IEC 60601-1-11 Ed 1.0 |
-| Medical electrical systems | Standard G in conjunction with IEC 60601-1-1 Ed 1.0, including Amendment 1, as modified by AS/NZS 3200.1.1:1995<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.1:1995 |
-| Microwave therapy equipment | Standard G in conjunction with IEC 60601-2-6 Ed 1.0 as modified by AS/NZS 3200.2.6:2005<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.6:2005 |
+| Microwave therapy equipment | Standard G in conjunction with IEC 60601-2-6 Ed 2.0 |
+|  |  |
 | Multifunction patient monitoring equipment | Standard G in conjunction with IEC 60601-2-49 Ed 2.0 |
-| Nerve and muscle stimulators | Standard G in conjunction with IEC 60601-2-10 Ed 1.0, including Amendment 1 |
+| Nerve and muscle stimulators | Standard G in conjunction with IEC 60601-2-10 Ed 2.0 |
 | Non-laser light source equipment intended for therapeutic, diagnostic, monitoring and cosmetic/aesthetic use | Standard G in conjunction with IEC 60601-2-57 Ed 1.0 |
-| Operating tables | Standard G in conjunction with IEC 60601-2-46 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.46:2003 |
-| Oxygen concentrators for individual patient use | Standard H in conjunction with AS/NZS 3200.2.200:2005<br>**or**<br>ISO 8359:1996 |
-| Patient contact dosemeters used in radiotherapy with electrically connected detectors | Standard H in conjunction with AS/NZS 3200.2.9:1997 |
-| Peritoneal dialysis equipment | Standard G in conjunction with IEC 60601-2-39 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.39:2001 |
-| Physiologic closed-loop controllers | Standard G in conjunction with IEC 60601-1-10 Ed 1.0 |
-| Programmable electrical medical systems | Standard G in conjunction with IEC 60601-1-4 Ed 1.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.4:1997 |
-| Radiotherapy simulators | Standard G in conjunction with IEC 60601-2-29 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.29:2000 |
-| Radiation protection in diagnostic X-ray equipment | Standard G in conjunction with IEC 60601-1-3 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.3:1996 |
-| Recording and analysing single channel and multichannel electrocardiographs | Standard G in conjunction with IEC 60601-2-51 Ed 1.0 |
-| Remote-controlled automatically driven gamma-ray afterloading equipment | Standard G in conjunction with IEC 60601-2-17 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.17:1994, including Amendment 1 |
-| Requirements and tests for electromagnetic compatibility | Standard G in conjunction with IEC 60601-1-2 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.2:2005 |
+| Operating tables | Standard G in conjunction with IEC 60601-2-46 Ed 2.0 |
+| Oxygen concentrators for individual patient use | Standard H in conjunction with ISO 8359:1996 including Amendment 1 |
+| Peritoneal dialysis equipment | Standard G in conjunction with IEC 60601-2-39 Ed 2.0 |
+| Pulse oximeter equipment | Standard G in conjunction with IEC 80601-2-61 Ed 1.0 |
+| Radiotherapy simulators | Standard G in conjunction with IEC 60601-2-29 Ed 3.0 |
+| Remote-controlled automatically driven gamma-ray afterloading equipment | Standard H in conjunction with IEC 60601-2-17 Ed 2.0 |
+| Requirements and tests for electromagnetic compatibility | Standard G in conjunction with IEC 60601-1-2 Ed 3.0 |
+| Respiratory gas monitors | Standard G in conjunction with IEC 80601-2-55 Ed 1.0 |
 | Screening thermographs for human febrile temperature screening | Standard G in conjunction with IEC 80601-2-59 Ed 1.0 |
-| Short-wave therapy equipment | Standard G in conjunction with IEC 60601-2-3 Ed 2.0, including Amendment 1 |
-| Surgical luminaires and luminaires for diagnosis | Standard G in conjunction with IEC 60601-2-41 Ed 1.0 as modified by AS/NZS 3200.2.41:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.41:2002 |
-| Therapeutic X-ray generators | Standard G in conjunction with IEC 60601-2-8 Ed 1.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.8:1994, including Amendment 1 |
-| Transcutaneous oxygen and carbon dioxide partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-3-1 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.3.1:1998 |
-| Transcutaneous partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-23 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.23:2001 |
+| Short-wave therapy equipment | Standard G in conjunction with IEC 60601-2-3 Ed 3.0 |
+| Sleep apnoea breathing therapy equipment | Standard H in conjunction with ISO 17510-1:2007 |
+| Surgical luminaires and luminaires for diagnosis | Standard G in conjunction with IEC 60601-2-41 Ed 2.0 |
+|  |  |
+| Therapeutic X-ray generators | Standard G in conjunction with IEC 60601-2-8 Ed 2.0 |
+| Transcutaneous partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-23 Ed 3.0 |
 | Ultrasonic medical diagnostic and monitoring equipment | Standard G in conjunction with IEC 60601-2-37 Ed 2.0 |
-| Ultrasonic physiotherapy equipment | Standard G in conjunction with IEC 60601-2-5 Ed 2.0 as modified by AS/NZS 3200.2.5:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.5:2002 |
-| X-ray equipment for interventional procedures | Standard G in conjunction with IEC 60601-2-43 Ed 1.0 as modified by 3200.2.43:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.43:2002 |
-| X-ray equipment for computed tomography | Standard G in conjunction with IEC 60601-2-44 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.44:2005 |
+| Ultrasonic physiotherapy equipment | Standard G in conjunction with IEC 60601-2-5 Ed 3.0 |
+| X-ray equipment for interventional procedures | Standard G in conjunction with IEC 60601-2-43 Ed 2.0 |
 | X-ray equipment for radiography and radioscopy | Standard G in conjunction with IEC 60601-2-54 Ed 1.0 |
-| X-ray source assemblies and X-ray tube assemblies for medical diagnosis generators | Standard G in conjunction with IEC 60601-2-28 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.28:1994 |
+| X-ray source assemblies and X-ray tube assemblies for medical diagnosis generators | Standard G in conjunction with IEC 60601-2-28 Ed 2.0 |
 
-<a id="DLM4162062"></a>
+<a id="DLM5878680"></a>
 
 #### 11 Lighting fittings
 
@@ -4437,30 +5365,30 @@ Standards apply to information technology equipment as set out in the following 
 
 | **Lighting fittings** | **Applicable standard** |
 | --- | --- |
-| Air handling luminaires | Standard J in conjunction with IEC 60598-2-19 Ed 1.0, including Amendments 1 and 2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.19:2001 |
+| Air handling luminaires | Standard J in conjunction with IEC 60598-2-19 Ed 1.0, including Amendments 1 and 2<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.19:2001 |
 | Aquarium luminaires | Standard J in conjunction with IEC 60598-2-11 Ed 1.0 |
-| Extra low voltage lighting systems for filament lamps | Standard J in conjunction with IEC 60598-2-23 Ed 1.1 as modified by AS/NZS 60598.2.23:2002<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.23:2002 |
-| Fixed general purpose luminaires | Standard J in conjunction with IEC 60598-2-1 Ed 1.0, including Amendment 1 (Annex ZZ of AS/NZS 60598.1:2003 is not applicable)<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.1:1998 |
-| Floodlights | Standard J in conjunction with IEC 60598-2-5 Ed 2.0 as modified by AS/NZS 60598.2.5:2002<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.5:2002 |
-| Ground recessed luminaires | Standard J in conjunction with IEC 60598-2-13 Ed 1.0 |
-| Handlamps | Standard J in conjunction with IEC 60598-2-8 Ed 2.2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.8:2002 |
-| Lighting chains | Standard J in conjunction with IEC 60598-2-20 Ed 3.0 as modified by AS/NZS 60598.2.20:2002<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.20:2002 |
+| Extra low voltage lighting systems for filament lamps | Standard J in conjunction with IEC 60598-2-23 Ed 1.1 as modified by AS/NZS 60598.2.23:2002<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.23:2002 |
+| Fixed general-purpose luminaires | Standard J in conjunction with IEC 60598-2-1 Ed 1.0, including Amendment 1 (Annex ZZ of AS/NZS 60598.1:2003 is not applicable)<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.1:1998 |
+| Floodlights | Standard J in conjunction with IEC 60598-2-5 Ed 2.0 as modified by AS/NZS 60598.2.5:2002<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.5:2002 |
+| Ground-recessed luminaires | Standard J in conjunction with IEC 60598-2-13 Ed 1.0 |
+| Handlamps | Standard J in conjunction with IEC 60598-2-8 Ed 3.0<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.8:2002 |
+| Lighting chains | Standard J in conjunction with IEC 60598-2-20 Ed 3.0 as modified by AS/NZS 60598.2.20:2002<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.20:2002 |
 | Luminaires for cold cathode tubular discharge lamps (neon tubes) and similar equipment | Standard J in conjunction with IEC 60598-2-14 Ed 1.0 |
-| Luminaires for emergency lighting | Standard J in conjunction with IEC 60598-2-22 Ed 3.2 as modified by Compliance Document for New Zealand Building Code Clause F6<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.22:2005 as modified by Compliance Document for New Zealand Building Code Clause F6 |
-| Luminaires for stage lighting, television, film, and photographic studios (outdoor and indoor) | Standard J in conjunction with IEC 60598-2-17 Ed 1.2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.17:2006 |
-| Luminaires for swimming pools and similar applications | Standard J in conjunction with IEC 60598-2-18 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.18:1998<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.18:1998 |
+| Luminaires for emergency lighting | Standard J in conjunction with IEC 60598-2-22 Ed 3.2 as modified by Compliance Document for New Zealand Building Code Clause F6<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.22:2005 as modified by Compliance Document for New Zealand Building Code Clause F6 |
 | Luminaires for road and street lighting | Standard J in conjunction with IEC 60598-2-3 Ed 3.0 |
-| Luminaires for use in clinical areas of hospitals and health care buildings | Standard J in conjunction with IEC 60598-2-25 Ed 1.0, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.25:2001 |
-| Luminaires with built-in transformers or convertors for filament lamps | Standard J in conjunction with IEC 60598-2-6 Ed 2.0, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.6:1998 |
+| Luminaires for stage lighting, television, film, and photographic studios (outdoor and indoor) | Standard J in conjunction with IEC 60598-2-17 Ed 1.2<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.17:2006 |
+| Luminaires for swimming pools and similar applications | Standard J in conjunction with IEC 60598-2-18 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.18:1998<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.18:1998 |
+| Luminaires for use in clinical areas of hospitals and health care buildings | Standard J in conjunction with IEC 60598-2-25 Ed 1.0, including Amendment 1<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.25:2001 |
+| Luminaires with built-in transformers or convertors for filament lamps | Standard J in conjunction with IEC 60598-2-6 Ed 2.0, including Amendment 1<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.6:1998 |
 | Luminaires with limited surface temperatures | Standard J in conjunction with IEC 60598-2-24 Ed 1.0 |
-| Mains socket-outlet mounted nightlights | Standard J in conjunction with IEC 60598-2-12 Ed 1.0 in conjunction with Annex J of AS/NZS 3112:2011 |
-| Photo and film luminaires (non-professional) | Standard J in conjunction with IEC 60598-2-9 Ed 2.0, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.9:2006 |
-| Portable general purpose luminaires | Standard J in conjunction with IEC 60598-2-4 Ed 2.0 as modified by AS/NZS 60598.2.4:2005, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.4:2005, including Amendment 1 |
+| Mains socket-outlet mounted nightlights | Standard J in conjunction with IEC 60598-2-12 Ed 2.0 in conjunction with Annex J of AS/NZS 3112:2011 |
+| Photo and film luminaires (non-professional) | Standard J in conjunction with IEC 60598-2-9 Ed 2.0, including Amendment 1<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.9:2006 |
+| Portable general-purpose luminaires | Standard J in conjunction with IEC 60598-2-4 Ed 2.0 as modified by AS/NZS 60598.2.4:2005, including Amendment 1<br>***or***<br>Standard K in conjunction with AS/NZS 60598.2.4:2005, including Amendment 1 |
 | Portable luminaires for children | Standard J in conjunction with IEC 60598-2-10 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.10:1998 |
-| Portable luminaires for garden use | Standard J in conjunction with IEC 60598-2-7 Ed 1.0, including Amendments 1 and 2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.7:2005 |
-| Recessed luminaires | Standard J in conjunction with IEC 60598-2-2 Ed 2.1 as modified by AS/NZS 60598.2.2:2001, including Amendment A<br>**or**<br>Until 28/07/2012, standard K in conjunction with AS/NZS 60598.2.2:2001 |
+| Portable luminaires for garden use | Standard J in conjunction with IEC 60598-2-10 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.10:1998 |
+| Recessed luminaires | Standard J in conjunction with IEC 60598-2-2 Ed 2.1 as modified by AS/NZS 60598.2.2:2001, including Amendment A |
 
-<a id="DLM4162068"></a>
+<a id="DLM5878686"></a>
 
 #### 12 Lamp control gear
 
@@ -4474,22 +5402,22 @@ Standards apply to information technology equipment as set out in the following 
 
 | **Lamp control gear** | **Applicable standard** |
 | --- | --- |
-| AC supplied electronic ballasts for fluorescent lamps | Standard L in conjunction with AS/NZS 61347.2.3:2004<br>**or**<br>Standard M in conjunction with IEC 61347-2-3 Ed 1.1, including Amendment 2<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
-| Ballasts for discharge lamps (excluding fluorescent lamps) | Standard L in conjunction with AS/NZS 61347.2.9:2004<br>**or**<br>Standard M in conjunction with IEC 61347-2-9 Ed 1.2 |
-| Ballasts for fluorescent lamps | Standard L in conjunction with AS/NZS 61347.2.8:2003<br>**or**<br>Standard M in conjunction with IEC 61347-2-8 Ed 1.1 |
+| AC supplied electronic ballasts for fluorescent lamps | Standard L in conjunction with AS/NZS 61347.2.3:2004<br>***or***<br>Standard M in conjunction with IEC 61347-2-3 Ed 1.1, including Amendment 2<br>***or***<br>IEC 61347-2-3 Ed 2.0 |
+| Ballasts for discharge lamps (excluding fluorescent lamps) | Standard L in conjunction with AS/NZS 61347.2.9:2004<br>***or***<br>Standard M in conjunction with IEC 61347-2-9 Ed 1.2 |
+| Ballasts for fluorescent lamps | Standard L in conjunction with AS/NZS 61347.2.8:2003<br>***or***<br>Standard M in conjunction with IEC 61347-2-8 Ed 1.1 |
 | DC or AC supplied electronic ballasts for discharge lamps (excluding fluorescent lamps) | Standard M in conjunction with IEC 61347-2-12 Ed 1.1 |
 | DC or AC supplied electronic controlgear for LED modules | Standard L in conjunction with IEC 61347-2-13 Ed 1.0 |
-| DC or AC supplied electronic step-down convertors for filament lamps | Standard L in conjunction with AS/NZS 61347.2.2:2007<br>**or**<br>Standard M in conjunction with IEC 61347-2-2 Ed 1.2 as modified by AS/NZS 61347.2.2:2007 |
-| DC supplied electronic ballasts for aircraft lighting | Standard L in conjunction with AS/NZS 61347.2.6:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-6 Ed 1.0<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
+| DC or AC supplied electronic step-down convertors for filament lamps | Standard L in conjunction with AS/NZS 61347.2.2:2007 |
+| DC supplied electronic ballasts for aircraft lighting | Standard L in conjunction with AS/NZS 61347.2.6:2002<br>***or***<br>Standard M in conjunction with IEC 61347-2-6 Ed 1.0<br>***or***<br>IEC 61347-2-3 Ed 2.0 |
 | DC supplied electronic ballasts for emergency lighting | Standard M in conjunction with IEC 61347-2-7 Ed 2.0 |
-| DC supplied electronic ballasts for general lighting | Standard L in conjunction with AS/NZS 61347.2.4:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-4 Ed 1.0<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
-| DC supplied electronic ballasts for public transport | Standard L in conjunction with AS/NZS 61347.2.5:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-5 Ed 1.0<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
-| Electronic inverters and convertors for high-frequency operation of cold start tubular discharge lamps (neon tubes) | Standard L in conjunction with AS/NZS 61347.2.10:2004<br>**or**<br>Standard M in conjunction with IEC 61347-2-10 Ed 1.1 |
-| Glow-starters for fluorescent lamps | AS/NZS 60155:2000, including Amendments 1 and 2<br>**or**<br>IEC 60155 Ed 4.0, including Amendments 1 and 2, as modified by AS/NZS 60155:2000, including Amendments 1 and 2 |
-| Miscellaneous electronic circuits used with luminaires | Standard L in conjunction with AS/NZS 61347.2.11:2003<br>**or**<br>Standard M in conjunction with IEC 61347-2-11 Ed 1.0 |
-| Starting devices (other than glow starters) | Standard L in conjunction with AS/NZS 61347.2.1:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-1 Ed 1.1 |
+| DC supplied electronic ballasts for general lighting | Standard L in conjunction with AS/NZS 61347.2.4:2002<br>***or***<br>Standard M in conjunction with IEC 61347-2-4 Ed 1.0<br>***or***<br>IEC 61347-2-3 Ed 2.0 |
+| DC supplied electronic ballasts for public transport | Standard L in conjunction with AS/NZS 61347.2.5:2002<br>***or***<br>Standard M in conjunction with IEC 61347-2-5 Ed 1.0<br>***or***<br>IEC 61347-2-3 Ed 2.0 |
+| Electronic inverters and convertors for high-frequency operation of cold start tubular discharge lamps (neon tubes) | Standard L in conjunction with AS/NZS 61347.2.10:2004<br>***or***<br>Standard M in conjunction with IEC 61347-2-10 Ed 1.1 |
+| Glow-starters for fluorescent lamps | AS/NZS 60155:2000, including Amendments 1 and 2<br>***or***<br>IEC 60155 Ed 4.0, including Amendments 1 and 2, as modified by AS/NZS 60155:2000, including Amendments 1 and 2 |
+| Miscellaneous electronic circuits used with luminaires | Standard L in conjunction with AS/NZS 61347.2.11:2003<br>***or***<br>Standard M in conjunction with IEC 61347-2-11 Ed 1.0 |
+| Starting devices (other than glow starters) | Standard L in conjunction with AS/NZS 61347.2.1:2002<br>***or***<br>Standard M in conjunction with IEC 61347-2-1 Ed 1.1 |
 
-<a id="DLM4162074"></a>
+<a id="DLM5878692"></a>
 
 #### 13 Lamps
 
@@ -4497,12 +5425,12 @@ Standards apply to lamps as set out in the following table:
 
 | **Lamps** | **Applicable standard** |
 | --- | --- |
-| Tungsten filament lamps for domestic and similar general lighting purposes | AS/NZS 60432.1:2007<br>**or**<br>IEC 60432-1 Ed 2.1 |
-| Tungsten-halogen lamps for domestic and similar general lighting purposes | AS/NZS 60432.2:2007<br>**or**<br>IEC 60432-2 Ed 2.1 |
-| Tungsten-halogen lamps (non-vehicle) | AS/NZS 60432.3:2007<br>**or**<br>IEC 60432-3 Ed 1.2 |
-| Self-ballasted lamps for general lighting services | AS/NZS 60968:2001<br>**or**<br>IEC 60968 Ed 1.2 |
+| Tungsten filament lamps for domestic and similar general lighting purposes | AS/NZS 60432.1:2007<br>***or***<br>IEC 60432-1 Ed 2.2 |
+| Tungsten-halogen lamps for domestic and similar general lighting purposes | AS/NZS 60432.2:2007<br>***or***<br>IEC 60432-2 Ed 2.2 |
+| Tungsten-halogen lamps (non-vehicle) | AS/NZS 60432.3:2007<br>***or***<br>IEC 60432-3 Ed 2.0 |
+| Self-ballasted lamps for general lighting services | AS/NZS 60968:2001<br>***or***<br>IEC 60968 Ed 2.0 |
 
-<a id="DLM4162076"></a>
+<a id="DLM5878694"></a>
 
 #### 14 Power transformers, power supplies, reactors, and similar products
 
@@ -4510,30 +5438,51 @@ Standards apply to lamps as set out in the following table:
 
 **standard N** means IEC 61558-1 Ed 2.1 as modified by Annex ZZ of AS/NZS 61558.1:2008, including Amendment 1
 
-**standard O** means AS/NZS 61558.1:2000, including Amendments 1 to 8
+**standard O** means AS/NZS 61558.1:2000, including Amendments 1 to 7
 
-**standard P** means IEC 61558-1 Ed 1.1 as modified by Annex ZZ of AS/NZS 61558.1:2000, including Amendments 1 to 8.
+**standard P** means IEC 61558-1 Ed 1.1 as modified by Annex ZZ of AS/NZS 61558.1:2000, including Amendments 1 to 7.
 
 (2) Standards apply to power transformers, power supplies, reactors, and similar products as set out in the following table:
 
 | **Power transformers, power supplies, reactors, and similar products** | **Applicable standard** |
 | --- | --- |
 | Auto transformers and power supply units incorporating auto transformers | Standard N in conjunction with IEC 61558-2-13 Ed 2.0 |
-| Bell and chime transformers and power supply units | Standard N in conjunction with IEC 61558-2-8 Ed 2.0<br>**or**<br>Until 29/04/2013, standard O in conjunction with AS/NZS 61558.2.8:2001 |
+| Bell and chime transformers and power supply units | Standard N in conjunction with IEC 61558-2-8 Ed 2.0<br>***or***<br>Until 29/04/2014, standard O in conjunction with AS/NZS 61558.2.8:2001 |
 | Constant voltage transformers and power supply units | Standard P in conjunction with IEC 61558-2-12 Ed 2.0 |
 | Control transformers and power supplies incorporating control transformers | Standard N in conjunction with IEC 61558-2-2 Ed 2.0 |
-| Ignition transformers for gas and oil burners | Standard N in conjunction with IEC 61558-2-3 Ed 2.0<br>**or**<br>Until 29/05/2014, standard O in conjunction with AS/NZS 61558.2.3:2001 |
+| Ignition transformers for gas and oil burners | Standard N in conjunction with IEC 61558-2-3 Ed 2.0<br>***or***<br>Until 29/05/2014, standard O in conjunction with AS/NZS 61558.2.3:2001 |
 | Isolating transformers and power supply units for isolating transformers for general use | Standard N in conjunction with IEC 61558-2-4 Ed 2.0 |
-| Isolating transformers for the supply of medical locations | Standard O in conjunction with AS/NZS 61558.2.15:2001 |
-| Safety isolating transformers and power supply units for isolating transformers for general use | Standard N in conjunction with IEC 61558-2-6 Ed 2.0 as modified by AS/NZS 61558.2.6:2009<br>**or**<br>Until 30/10/2012, standard O in conjunction with AS/NZS 61558.2.6:2001, including Amendment 1 |
+| Isolating transformers for the supply of medical locations | Standard N in conjunction with IEC 61558-2-15 Ed 2.0 as modified by AS/NZS 61558.2.15:2012<br>***or***<br>Until 26/10/2015, standard O in conjunction with AS/NZS 61558.2.15:2001 |
+| Safety isolating transformers and power supply units for isolating transformers for general use | Standard N in conjunction with IEC 61558-2-6 Ed 2.0 as modified by AS/NZS 61558.2.6:2009 |
 | Separating transformers and power supplies incorporating separating transformers for general applications | Standard N in conjunction with IEC 61558-2-1 Ed 2.0 |
-| Shaver transformers | Standard N in conjunction with IEC 61558-2-5 Ed 2.0 as modified by AS/NZS 61558.2.5:2011<br>**or**<br>Until 28/10/2014, standard O in conjunction with AS/NZS 61558.2.5:2003 |
-| Small reactors | Standard N in conjunction with IEC 61558-2-20 Ed 2.0<br>**or**<br>Until 29/04/2014, standard P in conjunction with IEC 61558-2-20 Ed 1.0 |
+| Small reactors | Standard N in conjunction with IEC 61558-2-20 Ed 2.0<br>***or***<br>Until 29/04/2014, standard P in conjunction with IEC 61558-2-20 Ed 1.0 |
 | Switch mode power supply units and transformers for switch mode power supply units | Standard N in conjunction with IEC 61558-2-16 Ed 1.0 |
 | Transformers and power supplies for toys | Standard N in conjunction with IEC 61558-2-7 Ed 2.0 |
-| Transformers and power supply units for construction sites | Standard N in conjunction with IEC 61558-2-23 Ed 2.0<br>**or**<br>Until 29/04/2013, standard O in conjunction with AS/NZS 61558.2.23:2001 |
-| Transformers for class III handlamps for tungsten filament lamps | Standard N in conjunction with IEC 61558-2-9 Ed 2.0<br>**or**<br>Until 29/04/2013, standard O in conjunction with AS/NZS 61558.2.9:2003 |
-| Transformers for switch mode power supplies | Until 28/05/2012, standard O in conjunction with AS/NZS 61558.2.17:2001 |
+| Transformers and power supply units for construction sites | Standard N in conjunction with IEC 61558-2-23 Ed 2.0<br>***or***<br>Until 29/04/2014, standard O in conjunction with AS/NZS 61558.2.23:2001 |
+| Transformers for class III handlamps for tungsten filament lamps | Standard N in conjunction with IEC 61558-2-9 Ed 2.0<br>***or***<br>Until 29/04/2014, standard O in conjunction with AS/NZS 61558.2.9:2003 |
+| Transformers for shavers, power supply units for shavers, and shaver supply units | Standard N in conjunction with IEC 61558-2-5 Ed 2.0 as modified by AS/NZS 61558.2.5:2011, including Amendment 1<br>***or***<br>Until 28/10/2014, standard O in conjunction with AS/NZS 61558.2.5:2003 |
+
+<a id="DLM5879502"></a>
+
+#### 15 Mining electrical equipment
+
+(1) In subclause (2), **standard Q** means AS/NZS 4871.1:2012.
+
+(2) Standards apply to mining electrical equipment as set out in the following table:
+
+| **Mining electrical equipment** | **Applicable standard** |
+| --- | --- |
+| Distribution, control and auxiliary equipment | Standard Q in conjunction with AS/NZS 4871.2:2010 |
+| Substations | Standard Q in conjunction with AS/NZS 4871.3:2010 |
+| Mains powered electrical mobile machines | Standard Q in conjunction with AS/NZS 4871.4:2010 |
+| Battery powered electrical mobile machines | Standard Q in conjunction with AS/NZS 4871.5:2010 |
+| Diesel powered machinery and ancillary equipment | Standard Q in conjunction with AS/NZS 4871.6:2013 |
+| Electrical wiring systems at extra-low voltage of earth-moving machinery and ancillary equipment for use in mines | AS 4242:1994 |
+| Conveyors | AS 1755:2000 |
+| Reeling and trailing cables (other than underground coal mining) | AS/NZS 2802:2000, including Amendment 1 |
+| Electrical protection devices for mines and quarries | AS/NZS 2081:2011 |
+| Remote controls for mining equipment | AS/NZS 4240.1:2009 Remote control systems for mining equipment—Design, construction, testing, installation and commissioning <br>AS/NZS 4240.2:2009 Remote control systems for mining equipment—Operation and maintenance for underground metalliferous mining <br>AS/NZS 4240.3:2013 Remote control systems for mining equipment— Operation and maintenance for underground coal mining |
+| Materials for insulating power conducting components | AS 1147.1-1989 |
 
 <a id="DLM2763792"></a>
 
@@ -4600,6 +5549,729 @@ The fee for arbitration (as referred to in [regulation 119](#DLM2763774)) is $80
 </details>
 
 ![Image](36-electricity-safety-regulations-2010/esarsch7.jpg)
+
+<a id="DLM5879507"></a>
+
+## Schedule 8 Rules for mining electrical equipment and conductors
+
+[r 13(2)(b)](#DLM2763635)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: inserted, on 31 December 2013, by [regulation 35](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806134) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+
+</details>
+
+<a id="DLM5879508"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**cable** means—
+
+- (a) a conductor that is insulated and has a covering to prevent mechanical damage; and
+- (b) includes 2 or more such conductors laid up together, whether or not they are provided with an overall protective covering
+
+**explosion risk zone** means—
+
+- (a) an ERZ0; or
+- (b) an ERZ1; or
+- (c) a NERZ
+
+**intrinsically safe**, in relation to equipment, means designed and built in such a manner that is not capable of creating a charge sufficient to ignite flammable gas
+
+**NERZ** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+
+**operator,**—
+
+- (a) in relation to an alluvial mining operation, means the alluvial mine operator:
+- (b) in relation to a mining operation, means the mine operator:
+- (c) in relation to a quarrying operation, means the quarry operator
+
+**reeling cable** means any cable that is—
+
+- (a) used or placed in position for conveying electricity to mobile mining electrical equipment; and
+- (b) designed to be frequently wound on or off a reeling drum
+
+**trailing cable** means any cable that is—
+
+- (a) used or placed in position for conveying electricity to mobile mining electrical equipment; and
+- (b) designed to be moved with the mobile mining electrical equipment
+
+**underground coal mining operation** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+
+**underground metalliferous mining operation** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013.
+
+<a id="DLM5879527"></a>
+
+## Part 1 Safety fundamentals
+
+<a id="DLM5879528"></a>
+
+#### 2 Requirements for earthing systems
+
+(1) Mining electrical equipment and conductors supplying that equipment must be protected by an earthing system that is designed, installed, operated, and maintained so as to ensure, as far as practicable,—
+
+- (a) the effective operation of isolation fittings in the event of earth fault currents; and
+- (b) that the voltage of each conductor is restricted to a value consistent with the level of insulation applied; and
+- (c) that step voltages, touch voltages, and transferred voltages are controlled to prevent danger to any person.
+
+(2) In the event of an earth fault on a reeling or trailing cable used in a tunnelling operation or underground mining operation, the cable and the mining electrical equipment being supplied by those cables must be capable of being isolated from the supply of electricity.
+
+SR 2010/36 [r 42](#DLM2763671)
+
+<a id="DLM5879529"></a>
+
+#### 3 Isolation of equipment from electricity supply
+
+Mining electrical equipment and conductors supplying that equipment must be capable of being isolated (whether that capability is provided from within the equipment or conductor or by an isolation fitting) from the supply of electricity.
+
+SR 2010/36 [r 43](#DLM2763672)
+
+<a id="DLM5879530"></a>
+
+#### 4 Permanent notices
+
+(1) Durable notices must be conspicuously affixed near every place in an alluvial mining operation, mining operation, or quarrying operation where mining electrical equipment is installed that—
+
+- (a) prohibit unauthorised people from operating or interfering with any mining electrical equipment except for the purpose of isolating the supply of electricity in an emergency; and
+- (b) provide advice about what to do in the event of—
+  - (i) a fire caused by or involving the mining electrical equipment:
+  - (ii) electric shock to any person (including advice regarding treatment of that person).
+
+(2) In every underground mining operation, durable notices providing advice about how to isolate the supply of electricity at the surface to the underground parts of the mining operation must be conspicuously affixed—
+
+- (a) at the entrance to the underground parts of the mining operation; and
+- (b) near every device that is provided for communication between the underground parts of the mining operation and the surface.
+
+(3) The notices prescribed in this clause must be maintained in a legible condition.
+
+SR 1980/51 r 7
+
+<a id="DLM5879531"></a>
+
+#### 5 Keeping records and plans
+
+(1) An operator of every alluvial mining operation, mining operation, or quarrying operation must keep such records and plans of mining electrical equipment and conductors at the alluvial mining operation, mining operation, or quarrying operation (as the case may be) as will enable the operator to readily locate all mining electrical equipment at the operation.
+
+(2) An operator must, for at least 7 years, retain—
+
+- (a) every copy of a record of inspection that is provided under [regulation 72A(1)(a)](#DLM5877014); and
+- (b) every electricity safety certificate that is issued under [regulation 74A](#DLM5341136) or [clause 13](#DLM5879541); and
+- (c) every record of a safety assessment that is provided under [regulation 78D](#DLM5877051), [78G](#DLM5877055), or [78K](#DLM5877061).
+
+SR 1997/60 [r 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<a id="DLM5879532"></a>
+
+## Part 2 Electrical work on mining electrical equipment and conductors
+
+<a id="DLM5879533"></a>
+
+#### 6 Rule about 3-pin flat-pin socket-outlets in low voltage installations
+
+(1) If a 3-pin flat-pin socket-outlet that has the dimensions specified in AS/NZS 3112 is, or is to be, fitted in low voltage mining electrical equipment, it must be fitted in such a way that—
+
+- (a) the socket-outlet may be supplied with electricity only at standard low voltage; and
+- (b) the earth-continuity conductor is connected to the slot on the radial line; and
+- (c) the order of connection, in a clockwise direction when the socket-outlet is viewed from the front, is—
+  - (i) earth-continuity conductor:
+  - (ii) active conductor:
+  - (iii) neutral (or other) conductor.
+
+(2) This clause applies despite anything in Part 1 or 2 of AS/NZS 3000 or in these regulations.
+
+SR 2010/36 [r 61A](#DLM5345484)
+
+<a id="DLM5879534"></a>
+
+#### 7 Testing prescribed electrical work on low and extra-low voltage equipment and conductors
+
+All prescribed electrical work done on low and extra-low voltage mining electrical equipment and conductors supplying that equipment must be tested—
+
+- (a) for operational safety; and
+- (b) to ensure that the equipment and conductors are not electrically unsafe; and
+- (c) in the case of equipment and conductors used or installed in an alluvial mining operation, an opencast mining operation, or a quarrying operation, in accordance with AS/NZS 3007; and
+- (d) in the case of equipment and conductors used or installed in a tunnelling operation or an underground mining operation, in accordance with the verification or testing process set out in the certified design.
+
+SR 2010/36 [r 63](#DLM2763694)
+
+<a id="DLM5879535"></a>
+
+#### 8 Testing prescribed electrical work on high voltage equipment and conductors
+
+Prescribed electrical work done on high voltage mining electrical equipment and conductors supplying that equipment must be tested in accordance with regulation 38 as if—
+
+- (a) references in that regulation to works were references to the equipment and conductors; and
+- (b) the reference to documentation were a reference to a record of inspection and any other documentation recording tests and test results.
+
+SR 2010/36 [r 64](#DLM2763695)
+
+<a id="DLM5879536"></a>
+
+#### 9 High-risk prescribed electrical work to be inspected
+
+(1) All high-risk prescribed electrical work done on mining electrical equipment and conductors supplying that equipment that are used or installed in an alluvial mining operation, an opencast mining operation, or a quarrying operation must be inspected in accordance with AS/NZS 3007.
+
+(2) All high-risk prescribed electrical work done on high voltage mining electrical equipment and conductors supplying that equipment that are used or installed in a tunnelling operation or an underground mining operation must be inspected so as to verify that the equipment and conductors comply with—
+
+- (a) [regulation 17(1)(c)](#DLM2763640); and
+- (b) [regulations 34](#DLM2763662), [41(1)](#DLM2763670), [42(1)](#DLM2763671), [43(1)](#DLM2763672), and [44(1)](#DLM2763673), as if references in those regulations to works were references to the equipment and conductors.
+
+(3) A person who inspects high-risk prescribed electrical work must undertake whatever tests, visual inspections, or other actions are necessary to satisfy the person that—
+
+- (a) that work has been done in accordance with these regulations; and
+- (b) the mining electrical equipment and conductors on which that work has been done is, and will be when powered, electrically safe.
+
+SR 2010/36 [r 70](#DLM2763703)
+
+<a id="DLM5879537"></a>
+
+#### 10 Who may carry out inspection
+
+(1) A person may inspect high-risk prescribed electrical work on mining electrical equipment or conductors only if—
+
+- (a) the person is authorised to inspect high-risk prescribed electrical work; or
+- (b) in the case of high-risk prescribed electrical work carried out under an employer licence, the person is authorised to inspect the work under the system of operation used by the employer.
+
+(2) However, a person may not inspect prescribed electrical work if the person has—
+
+- (a) personally carried out the work; or
+- (b) supervised someone else carrying out the work.
+
+SR 2010/36 [r 71](#DLM2763704)
+
+<a id="DLM5879538"></a>
+
+#### 11 Record of inspection
+
+(1) A person who carries out an inspection of high-risk prescribed electrical work on mining electrical equipment or conductors supplying that equipment must prepare a written record of the inspection.
+
+(2) The record of inspection must—
+
+- (a) identify the work that was inspected; and
+- (b) be signed and dated by the person carrying out the inspection; and
+- (c) include or have on it the authentication mark, as specified in [regulation 111B](#DLM5343644); and
+- (d) if the inspection was carried out in accordance with a standard, identify the standard and state that the inspection was carried out in accordance with that standard; and
+- (e) if the inspection was carried out in accordance with a certified design, identify the certified design and state that the inspection was carried out in accordance with that certified design; and
+- (f) state whether the work that has been inspected has been done in accordance with these regulations; and
+- (g) state whether the mining electrical equipment and conductors on which the work has been done is, and will be (when powered), electrically safe.
+
+SR 2010/36 [r 72](#DLM2763705)
+
+<a id="DLM5879539"></a>
+
+#### 12 Before connecting mining electrical equipment and conductors to power supply
+
+(1) This provision applies where prescribed electrical work has been done on mining electrical equipment or conductors supplying that equipment.
+
+(2) Before connecting low voltage or extra-low voltage mining electrical equipment or conductors to a power supply, the person doing the connection must—
+
+- (a) be satisfied that—
+  - (i) the mining electrical equipment and conductors are safe to connect; and
+  - (ii) the testing required by these regulations has been done; and
+  - (iii) in the case of mining electrical equipment and conductors installed in an ERZ0 or ERZ1, the equipment and conductors meet the explosion protection level required by [clause 37](#DLM5879575); and
+  - (iv) all conductors have been installed in accordance with these regulations; and
+  - (v) all safety-critical equipment has been tested and is operational; and
+- (b) if the work is required to be inspected, either inspect the work and complete a record of inspection or sight a record of inspection given by another person no earlier than 6 months before the equipment or conductor is connected; and
+- (c) do all of the following:
+  - (i) ensure that the polarity and phase rotation of the supply are correct:
+  - (ii) ensure that the protection of the supply is correctly rated:
+  - (iii) ensure that the equipment and conductors are compatible with the supply system.
+
+(3) Before connecting high voltage mining electrical equipment or conductors to a power supply, the person doing the connection must comply with the requirements of regulation 38 as if references in that regulation to works were references to the mining electrical equipment and conductors.
+
+(4) If the person who connects mining electrical equipment and conductors has not personally done the testing required by these regulations, the person must sight documentation—
+
+- (a) that is signed by the person who did the tests; and
+- (b) that sets out what tests were carried out and what the results were.
+
+(5) To avoid doubt, in this regulation, **connection** refers to the prescribed electrical work that is the final step that will allow electricity to flow to the mining electrical equipment or conductors on which other prescribed electrical work has been done.
+
+SR 2010/36 [r 73A](#DLM5344613)
+
+<a id="DLM5879541"></a>
+
+#### 13 Electrical safety certification
+
+(1) After prescribed electrical work on mining electrical equipment or conductors supplying that equipment is complete, the person who completed the work must issue an electrical safety certificate for the mining electrical equipment and conductors if the person is satisfied that—
+
+- (a) the equipment and conductors are safe to use, on the grounds that they are electrically safe and comply with these regulations; and
+- (b) where the prescribed electrical work comprised the maintenance or alteration of, or addition to, the mining electrical equipment or conductors, the work has not adversely affected any other part of the installation.
+
+(2) For the purposes of subclause (1), if mining electrical equipment and conductors are disconnected from a power supply while the prescribed electrical work was done, the work is complete only once the mining electrical equipment and conductors are connected or reconnected to a power supply.
+
+(3) An electrical safety certificate must—
+
+- (a) include a statement that the person issuing it is satisfied that the mining electrical equipment and any conductors supplying that equipment are safe to use; and
+- (b) clearly identify the equipment and conductors to which it relates; and
+- (c) clearly identify the location of the equipment and conductors to which it relates; and
+- (d) include or have on it the authentication mark, as specified in [regulation 111B](#DLM5343644); and
+- (e) give the date on which the connection was done; and
+- (f) be signed and dated by—
+  - (i) the person who did the connection; and
+  - (ii) if the person who did the connection was acting under supervision, the supervisor; and
+- (g) give the name and registration number of—
+  - (i) the person who did the connection; or
+  - (ii) if that person was acting under an employer licence, the employer's licence number; or
+  - (iii) if the person in subparagraph (i) was acting under supervision, the registration number of the supervisor.
+
+(4) If prescribed electrical work is done without disconnecting the power supply, references in subclause (3)(e) to (g) to connection must be taken to be references to the completion of the work.
+
+SR 2010/36 [r 74A](#DLM5341136)
+
+<a id="DLM5879542"></a>
+
+#### 14 Exception for operators with maintenance management systems
+
+If prescribed electrical work is done on any mining electrical equipment or conductor supplying that equipment, then, despite [clause 13](#DLM5879541), an electrical safety certificate does not need to be issued for the equipment or conductor if—
+
+- (a) the operator has a maintenance management system in place for the mining electrical equipment and conductors:
+- (b) the maintenance management system ensures that information equivalent to the information required by [clause 13(3)](#DLM5879541) is recorded and kept (except that the authentication mark required by clause 13(3)(d) need not be recorded and kept).
+
+SR 2010/36 [r 74B](#DLM5341137)
+
+<a id="DLM5879543"></a>
+
+#### 15 Time when electrical safety certificate to be issued
+
+A person who issues an electrical safety certificate for mining electrical equipment or conductors on which prescribed electrical work has been done must do so as soon as practicable after the mining electrical equipment and conductors are connected or reconnected to a power supply, but in any case no later than 20 working days after connection or reconnection.
+
+SR 2010/36 [r 74C](#DLM5341138)
+
+<a id="DLM5879544"></a>
+
+#### 16 What happens to electrical safety certificates
+
+(1) A person who issues an electrical safety certificate must—
+
+- (a) provide a copy of it, within 20 working days after it is issued, to the person who contracted for the prescribed electrical work or, if that person is not readily available, to the operator; and
+- (b) retain a copy, whether in hard copy or electronically, for at least 7 years.
+
+(2) A person who issues an electrical safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
+
+- (a) WorkSafe:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the mining electrical equipment is located:
+- (e) the person who contracted for the work:
+- (f) the operator.
+
+(3) The operator must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 10 working days after the request:
+
+- (a) WorkSafe:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the mining electrical equipment is located.
+
+SR 2010/36 [r 74G](#DLM5341147)
+
+<a id="DLM5879545"></a>
+
+## Part 3 Requirements for tunnelling operations and underground mining operations
+
+<a id="DLM5879546"></a>
+
+#### 17 Mining electrical equipment must be consistent with certified design
+
+All mining electrical equipment and conductors supplying that equipment at an underground mining operation or tunnelling operation must be installed, tested, inspected, and connected in accordance with the certified design for the mining operation.
+
+<a id="DLM5879547"></a>
+
+#### 18 Installation of fixed equipment so as to ensure safety
+
+All mining electrical equipment and conductors supplying that equipment, other than mobile or relocatable mining electrical equipment and conductors, must be installed in such a place that—
+
+- (a) the equipment is protected—
+  - (i) against potential damage from other equipment in use at the mining operation; and
+  - (ii) from rock or coal that may come loose; and
+- (b) the equipment does not become dangerous as a result of interactions with other equipment in use at the mining operation.
+
+<a id="DLM5879548"></a>
+
+#### 19 Isolating electricity supply to underground parts of mining operation
+
+At the entrance to the underground parts of the mining operation there must be a readily accessible means of isolating the supply of electricity to the underground parts of the mining operation.
+
+<a id="DLM5879549"></a>
+
+#### 20 Requirements for earthing equipment
+
+A mine operator must ensure that—
+
+- (a) all mining electrical equipment that is installed or used at the mining operation is protected (whether the capability is provided from within the equipment or by some other means) by an earthing system:
+- (b) all metallic parts of mining electrical equipment (including sheaths, coverings, and cable screens) are earthed by connection to an earthing system:
+- (c) the neutral point of any high or medium voltage transformer is earthed through a device that limits any earth fault current to not more than 5 amperes:
+- (d) all earthing conductors in cables are earthed by connection to an earthing system.
+
+SR 2010/36 [r 42](#DLM2763671)
+
+<a id="DLM5879550"></a>
+
+#### 21 Requirements for earthing systems
+
+(1) Every earthing system at an underground mining operation or tunnelling operation must comply with the requirements of this clause.
+
+(2) The earthing system must be designed, installed, operated, and maintained so as to ensure, as far as practicable,—
+
+- (a) the effective operation of isolation fittings in the event of earth fault currents; and
+- (b) that the voltage of each conductor is restricted to a value that is consistent with the level of insulation applied; and
+- (c) that step voltages, touch voltages, and transferred voltages are controlled to prevent danger to any person.
+
+(3) The connection of the earthing system to the general mass of the earth must be made at the surface of the mining operation by 1 or more earthing electrodes.
+
+(4) An earthing system conductor must not have a conductance that is less than that of a copper conductor with a cross-sectional area of 16 mm².
+
+(5) All joints in and connections to an earthing system must be mechanically secure and electrically effective.
+
+(6) An earthing system may not contain any automatic circuit-opening devices.
+
+(7) To avoid doubt, metallic covering of cables may be used as part of an earthing system.
+
+(8) Subclause (4) does not apply to the metallic covering of cables or to the flexible metallic covering and earthing conductors forming part of flexible cables.
+
+<a id="DLM5879551"></a>
+
+#### 22 Nominal voltages must be identified on equipment
+
+The nominal voltage of all mining electrical equipment must be clearly and visibly marked on the equipment and, if a colour is used to identify the voltage, the following colours must (and may only) be used for the following voltages:
+
+- (a) if the nominal voltage is 125, pink:
+- (b) if the nominal voltage is 240, cyan:
+- (c) if the nominal voltage is 1 000, blue:
+- (d) if the nominal voltage is 6 600, white:
+- (e) if the nominal voltage is 11 000, red:
+- (f) if the nominal voltage is 66 000, magenta.
+
+<a id="DLM5879552"></a>
+
+#### 23 Voltage supply
+
+**Voltage supply to underground parts of underground mining operation**
+
+(1) The supply of electricity to the underground parts of an underground mining operation must not exceed 11 000 volts.
+
+**Voltage supply to stationary mining electrical equipment**
+
+(2) The supply of electricity to stationary mining electrical equipment that is used in the underground parts of an underground mining operation must not exceed 6 600 volts.
+
+**Voltage supply to relocatable mining electrical equipment**
+
+(3) The supply of electricity to relocatable mining electrical equipment that is used in the underground parts of an underground mining operation must not exceed 11 000 volts.
+
+**Voltage supply to mobile mining electrical equipment supplied by trailing or reeling cables**
+
+(4) The supply of electricity to mobile mining electrical equipment supplied by a trailing or reeling cable used in a NERZ of an underground coal mining operation must not exceed 3 300 volts.
+
+(5) The supply of electricity to mobile mining electrical equipment supplied by a trailing or reeling cable used in an ERZ0 or ERZ1 and fitted with a flammable gas monitor must not exceed 3 300 volts.
+
+(6) The supply of electricity to mobile mining electrical equipment supplied by a trailing or reeling cable used in an ERZ0 or ERZ1 but not fitted with a flammable gas monitor must not exceed 1 200 volts.
+
+**Voltage supply to hand-held equipment**
+
+(7) The supply of electricity to hand-held equipment, including hand-held lighting appliances, used in clean and dry locations in the underground parts of an underground mining operation must not exceed 250 volts.
+
+(8) The supply of electricity to hand-held equipment, including hand-held lighting appliances, used in any other location in the underground parts of an underground mining operation must not exceed that of a reduced low voltage system.
+
+**Voltage supply to lighting**
+
+(9) The supply of electricity to lighting in an ERZ0 or ERZ1 must not exceed 125 volts.
+
+(10) The supply of electricity to lighting in an NERZ of an underground coal mining operation and in any underground part of an underground metalliferous mining operation must not exceed 250 volts.
+
+<a id="DLM5879553"></a>
+
+#### 24 Standards for gas monitors
+
+(1) Where a gas monitoring system is used or installed at an underground metalliferous mining operation—
+
+- (a) the flammable gas monitors must be selected, installed, used, and maintained so as to comply with AS/NZS 60079.29.2:
+- (b) the levels at which flammable gas monitors will provide warning alerts must be set in accordance with BS 6164:
+- (c) any actions taken in response to a flammable gas monitor warning must comply with BS 6164.
+
+(2) Where a gas monitoring system is used or installed at an underground coal mining operation, the flammable gas monitors at the mining operation must be selected, installed, used, and maintained so as to comply with AS 2290.1.
+
+<a id="DLM5879554"></a>
+
+#### 25 Testing of hand-held equipment and associated cables
+
+All hand-held mining electrical equipment used at an underground mining operation, and all flexible cables associated with that hand-held equipment, must be—
+
+- (a) brought to the surface at least once every 3 months; and
+- (b) tested, in accordance with the verification or testing process set out in the certified design,—
+  - (i) for operational safety; and
+  - (ii) to ensure that the hand-held equipment and cables are not electrically unsafe.
+
+SR 1980/51 r 11(3)
+
+<a id="DLM5879555"></a>
+
+## Part 4 Additional requirements for underground mining operations
+
+<a id="DLM5879556"></a>
+
+### Subpart 1 Additional requirements for all underground mining operations
+
+<a id="DLM5879557"></a>
+
+#### 26 Standards for cables
+
+(1) All cables installed or used at an underground mining operation must comply with the following standards:
+
+- (a) in the case of reeling or trailing cables, AS/NZS 1802; and
+- (b) for all other cables, AS/NZS 1972:
+
+(2) When cables that are installed or used at an underground mining operation are—
+
+- (a) repaired, they must be repaired and tested in accordance with AS/NZS 1747:
+- (b) fitted with accessories, those accessories must be fitted in accordance with AS/NZS 1747.
+
+<a id="DLM5879558"></a>
+
+#### 27 Requirements for reeling or trailing cables
+
+(1) This clause applies to all reeling cables and trailing cables that are installed or used at an underground mining operation.
+
+(2) If a reeling or trailing cable is covered with a protective screen, the screen must be securely attached to the metallic structure of the equipment supplied by that cable so as to effectively enclose electrical contact between the equipment and the cable.
+
+(3) If a reeling or trailing cable is connected to mining electrical equipment, the outer sheath of the cable must be gripped in a manner that will relieve any undue stress on the cable and prevent sharp bends in the cable.
+
+(4) Cables must be protected from damage.
+
+(5) Any surplus cable kept at the underground mining operation must be stowed in a figure-of-eight.
+
+(6) Cables must be removed from the face when they are not immediately required.
+
+(7) A cable must not be used if it is defective or damaged.
+
+(8) A damaged or defective cable must immediately be removed from the underground parts of the mining operation to the surface (for repair or removal).
+
+(9) There must be a switch to isolate the supply of electricity to a cable at the point where a cable is connected to the parent circuit.
+
+(10) Sections of cable may only be joined by—
+
+- (a) a bolted plug and socket coupling; or
+- (b) a restrained plug and socket coupling.
+
+(11) A cable may only be connected to the mining electrical equipment that it supplies by one of the following means:
+
+- (a) directly:
+- (b) by a bolted plug and socket coupling:
+- (c) by a restrained plug and socket coupling.
+
+<a id="DLM5879559"></a>
+
+#### 28 Requirements for other cables
+
+(1) This clause applies to all cables, other than reeling or trailing cables, that are installed or used at an underground mining operation.
+
+(2) Cables suspended in shafts and in boreholes must—
+
+- (a) either—
+  - (i) be protected against damage from falling material and from normal winding operations in the shaft; or
+  - (ii) be placed where they will not be damaged by falling material or by normal winding operations in the shaft; and
+- (b) unless they are designed and are able to sustain their own weight, be secured at such intervals and in such a manner as is necessary to relieve them from undue stress.
+
+(3) Cables suspended in haulage roadways must be—
+
+- (a) kept clear of vehicles and other mobile mining electrical equipment; or
+- (b) if it is not possible to comply with paragraph (a), protected from damage that may be caused by passing vehicles and other mobile mining electrical equipment.
+
+(4) Cables must be suspended at sufficiently frequent intervals, and in such a manner, as to avoid unnecessary sagging of, and undue damage to, the cables.
+
+(5) Any devices used or installed at an underground mining operation to support cables must be designed to release the cable when the cable is subject to greater stress than it is designed to withstand.
+
+(6) Cables must not be buried in a roadway, except where it is necessary to—
+
+- (a) take the cable from one side of the roadway to another; or
+- (b) avoid an obstruction; or
+- (c) protect the cable.
+
+(7) If a cable is buried, it must be contained inside an enclosure that provides mechanical protection for the cable.
+
+(8) Coverings on cables must be protected against chemical corrosion in the manner provided for in AS/NZS 3000.
+
+(9) The material providing insulation for a cable at the end of the cable and at the joins between cables must be effectively sealed in a cable sealing or dividing box to prevent the entry of moisture into the cable.
+
+(10) The metallic covering of a cable must be securely attached to the metallic structure of the equipment supplied by that cable at the point where the metallic covering of a cable ends so as to effectively enclose electrical contact between the equipment and the cable.
+
+(11) Where a cable is connected to mining electrical equipment, the outer sheath of the cable must be gripped in order to—
+
+- (a) relieve any undue stress on conductors in the cable; and
+- (b) prevent any sharp bends in the conductors.
+
+(12) Any surplus cable kept at the underground mining operation must be stowed in a figure-of-eight.
+
+(13) Sections of cable may be joined only by—
+
+- (a) a joint box that is constructed for the purpose; or
+- (b) a bolted plug and socket coupling.
+
+(14) A cable may only be connected to the mining electrical equipment that it supplies either—
+
+- (a) directly; or
+- (b) by means of bolted couplers.
+
+<a id="DLM5879560"></a>
+
+### Subpart 2 Additional requirements for underground coal mining operations
+
+<a id="DLM5879561"></a>
+
+#### 29 Application of this subpart
+
+[Clauses 30 to 35](#DLM5879562) apply to underground coal mining operations.
+
+<a id="DLM5879562"></a>
+
+#### 30 Equipment to monitor earthing connection must be intrinsically safe
+
+Mining electrical equipment that monitors the continuity of the earthing connection of other mining electrical equipment must be intrinsically safe.
+
+<a id="DLM5879563"></a>
+
+#### 30 Preventing ignition of flammable gas
+
+All mining electrical equipment installed or used in the underground parts of the mining operation must comply with the requirements in the certified design for the equipment and conductors supplying that equipment for preventing the ignition of flammable gas by an electrical source.
+
+<a id="DLM5879564"></a>
+
+#### 31 Use of oil-filled and oil-cooled mining electrical equipment prohibited in underground coal mining operation
+
+No oil-filled or oil-cooled mining electrical equipment may be installed or used in the underground parts of an underground coal mining operation.
+
+<a id="DLM5879565"></a>
+
+#### 32 Earth fault current at underground coal mining operations
+
+The earth fault current at an underground coal mining operation must not exceed,—
+
+- (a) for mains lighting located in an ERZ0 or ERZ1, 1 ampere:
+- (b) if 2 or more neutral points are connected together, 2 amperes:
+- (c) for every system operating at less than or equal to 1 200 volts, 2 amperes:
+- (d) for every system that supplies electricity to mobile electrical equipment in the underground parts of the mining operation and operates at less than 3 300 volts, 2 amperes:
+- (e) for every other system, 16 amperes.
+
+<a id="DLM5879566"></a>
+
+#### 33 Settings of leakage fault protective devices
+
+The settings of leakage fault protective devices at an underground coal mining operation must not exceed one-fifth of the earth fault current limit prescribed in [clause 32](#DLM5879565) for the kind of circuit that is being protected.
+
+<a id="DLM5879567"></a>
+
+#### 34 Use of equipment when safe levels of methane have been exceeded
+
+(1) Mining electrical equipment used or installed in the underground parts of an underground coal mining operation may remain powered when safe levels of methane have been exceeded only if—
+
+- (a) the equipment has been certified EPL Ma; or
+- (b) in the case of gas monitors, the monitor has been certified as special protection “s” for Group I.
+
+(2) In this clause,—
+
+**certified** means certified as complying with the relevant standard as evidenced by a certificate of conformity issued under one of following:
+
+- (a) the Australian/New Zealand Certification Scheme for explosion-protected electrical equipment:
+- (b) the Australian Certification Scheme for explosion-protected electrical equipment:
+- (c) the International Electrotechnical Commission Certification Scheme for explosion-protected electrical equipment
+
+**certified EPL Ma**, in relation to mining electrical equipment, means certified to the relevant standard for EPL Ma that is prescribed in AS/NZS 60079.0 or IEC 60079-0 for that fitting or appliance.
+
+<a id="DLM5879572"></a>
+
+#### 35 Use of variable-speed drives at underground coal mining operations
+
+If a variable-speed drive is used in the underground parts of an underground coal mining operation,—
+
+- (a) the variable-speed drive must be designed (and manufactured) for use in the underground parts of an underground coal mining operation; and
+- (b) the manufacturer’s instructions for the variable-speed drive must be kept and made readily available at the mining operation; and
+- (c) those instructions must describe how the variable-speed drive is to be installed in the underground parts of an underground coal mining operation in New Zealand; and
+- (d) the variable-speed drive must be installed in accordance with the manufacturer’s instructions.
+
+<a id="DLM5879573"></a>
+
+### Subpart 3 Additional requirements for ERZ0s and ERZ1s
+
+<a id="DLM5879574"></a>
+
+#### 36 Application of this subpart
+
+[Clauses 37 to 42](#DLM5879575) apply to ERZ0s and ERZ1s.
+
+<a id="DLM5879575"></a>
+
+#### 37 Requirements for mining electrical equipment used or installed in ERZ0 or ERZ1
+
+(1) All mining electrical equipment used or installed in an ERZ0 must be—
+
+- (a) certified EPL Ma; or
+- (b) in the case of gas monitors, certified as special protection “s” for Group I.
+
+(2) All mining electrical equipment used or installed in an ERZ1 must be,—
+
+- (a) in the case of caplights, certified EPL Ma:
+- (b) in the case of portable gas monitors (including portable flammable gas monitors), certified EPL Ma:
+- (c) in the case of gas monitors other than portable gas monitors, certified as special protection “s” for Group I:
+- (d) in the case of restrained plugs and sockets for working voltages of 3 300 or less,—
+  - (i) certified EPL Ma or Mb; and
+  - (ii) certified as complying with AS/NZS 1299:
+- (e) in the case of all other mining electrical equipment, certified EPL Ma or Mb.
+
+(3) Despite subclauses (1) and (2), testing equipment that is not certified (in accordance with those subclauses) may be used in an ERZ0 or ERZ1 if it is used in accordance with an approval system for live electrical work established as part of the electrical engineering control plan required for the mining operation by the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md).
+
+(4) In this clause,—
+
+**certified** means certified as complying with the relevant standard as evidenced by a certificate of conformity issued under one of following:
+
+- (a) the Australian/New Zealand Certification Scheme for explosion-protected electrical equipment:
+- (b) the Australian Certification Scheme for explosion-protected electrical equipment:
+- (c) the International Electrotechnical Commission Certification Scheme for explosion-protected electrical equipment
+
+**certified EPL Ma**, in relation to mining electrical equipment, means certified to the relevant standard for EPL Ma that is prescribed in AS/NZS 60079.0 or IEC 60079-0 for that fitting or appliance
+
+**certified EPL Mb**, in relation to mining electrical equipment, means certified to the relevant standard for EPL Mb for that fitting or appliance as prescribed in AS/NZS 60079.0 or IEC 60079-0
+
+**special protection “s”** means special protection “s” for Group I as defined in AS/NZS 1826 or IEC 60079-33.
+
+<a id="DLM5879584"></a>
+
+#### 38 Prescribed electrical work in relation to ERZ0 or ERZ1
+
+(1) This clause applies from 1 January 2016.
+
+(2) A mine operator must ensure that no person does, or assists in doing, any prescribed electrical work in relation to mining electrical equipment used or installed in an ERZ0 or ERZ1 unless that person has, or is supervised by a person who has, the competencies for carrying out electrical work that are prescribed in AS/NZS 4761.1.
+
+(3) For the purpose of subclause (2), WorkSafe may, by notice in the *Gazette*, recognise any New Zealand Qualifications Authority unit standard, or any other national or international qualification, as demonstrating the minimum competencies prescribed in AS/NZS 4761.1.
+
+<a id="DLM5879585"></a>
+
+#### 39 Maintenance of mining electrical equipment in ERZ0 or ERZ1
+
+(1) All mobile and relocatable mining electrical equipment installed or used in an ERZ0 or ERZ1 must be maintained so as to comply with AS 2290.1.
+
+(2) All other mining electrical equipment installed in an ERZ0 or ERZ1 must be maintained so as to comply with AS/NZS 60079.17.
+
+<a id="DLM5879586"></a>
+
+#### 40 Overhaul of mining electrical equipment in ERZ0 or ERZ1
+
+Any overhaul of mining electrical equipment installed or used, or to be installed or used, in an ERZ0 or ERZ1 must be done in accordance with AS/NZS 3800.
+
+<a id="DLM5879587"></a>
+
+#### 41 Replacement of mining electrical equipment components in ERZ0 or ERZ1
+
+The replacement of any component of mining electrical equipment installed or used in an ERZ0 or ERZ1 must be done in accordance with the manufacturer’s instructions for the component or for the equipment.
+
+<a id="DLM5879588"></a>
+
+#### 42 Testing of mining electrical equipment in ERZ0 or ERZ1
+
+A mine operator must ensure that whenever mining electrical equipment installed or used in an ERZ0 or ERZ1 is tested,—
+
+- (a) the equipment is isolated from its supply of electricity; and
+- (b) the testing is carried out using equipment that is designed and certified for use as testing equipment for mining electrical equipment installed or used in an ERZ0 or ERZ1 (as applicable).
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -4672,7 +6344,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+[Electricity (Safety) Amendment Regulations 2013](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806000) (SR 2013/494)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
