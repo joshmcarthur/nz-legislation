@@ -10,7 +10,9 @@ gazetted: "2013-12-12"
 
 # Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/483/en/2013-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/483/en/2013-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 December 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 9th day of December 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and in accordance with a recommendation of the Minister of Labour, makes the following regulations.
 
@@ -50,7 +58,7 @@ These regulations come into force on 16 December 2013.
 
 **alluvial mine worker** means a person who works in an alluvial mining operation, either as an employee or as a self-employed person
 
-**alluvial mining operation** has the meaning given to it in section 19L of the Act
+**alluvial mining operation** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **Board** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
@@ -68,7 +76,7 @@ These regulations come into force on 16 December 2013.
 - (a) change or recharge his or her breathing apparatus; or
 - (b) replace a self-contained self-rescuer
 
-**coal** has the meaning given to it in section 19L of the Act
+**coal** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **coal mining operation** means any mining operation associated with the exploration or extraction of coal
 
@@ -135,7 +143,7 @@ and **explosion** has a corresponding meaning
 
 **hot work** means welding, soldering, heating, cutting, grinding, or vulcanising in which the surface temperature of the work or a tool for the work is likely to exceed 150°C
 
-**industry health and safety representative** has the meaning given to it in section 19L of the Act
+**industry health and safety representative** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **industry training organisation** means a body corporate for the time being recognised under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) or [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training Act 1992 in respect of the extractives industry
 
@@ -159,16 +167,16 @@ and **explosion** has a corresponding meaning
 
 **mine operator**—
 
-- (a) has the meaning given to it in section 19L of the Act; and
+- (a) has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act; and
 - (b) in relation to a particular mining operation, means the mine operator for that mining operation
 
-**mine worker** has the meaning given to it in section 19L of the Act
+**mine worker** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
-**mineral** has the meaning given to it in section 19L of the Act
+**mineral** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **Mines Rescue Trust** means the board recognised under [section 7](../../../act/public/2013/96-mines-rescue-act-2013.md#DLM5709369) of the Mines Rescue Act 2013
 
-**mining operation** has the meaning given to it in section 19L of the Act
+**mining operation** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **mobile plant** means plant that is capable of moving—
 
@@ -205,7 +213,7 @@ and **explosion** has a corresponding meaning
 
 **quarry worker** means a person who works in a quarrying operation, either as an employee or as a self-employed person
 
-**quarrying operation** has the meaning given to it in section 19N of the Act
+**quarrying operation** has the meaning given to it in [section 19N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **reeling cable** means a cable that is used or placed in position for the conveyance of electricity from an electrical system to mobile plant and capable of being wound onto a reeling drum
 
@@ -226,23 +234,23 @@ and **explosion** has a corresponding meaning
 - (a) through which the mine workers or materials are transported; or
 - (b) that is used as a main intake or outlet for ventilation
 
-**site health and safety representative** has the meaning given to it in section 19L of the Act
+**site health and safety representative** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **site office** means a place at an operation for the time being designated by the site senior executive as the site office for that operation
 
 **site senior executive**—
 
-- (a) has the meaning given to it in section 19L of the Act; and
+- (a) has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act; and
 - (b) in relation to a particular mining operation, means the site senior executive for that mining operation
 
 **suspended** means,—
 
-- (a) in relation to a mining operation other than a tunnelling operation, that the activities listed in 19M(a) and (b) of the Act are for the time being not being carried out, but the mining operation has not been abandoned; and
+- (a) in relation to a mining operation other than a tunnelling operation, that the activities listed in [19M(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act are for the time being not being carried out, but the mining operation has not been abandoned; and
 - (b) in relation to a tunnelling operation, that tunnelling activities are for the time being not being carried out, but the tunnelling operation has not been abandoned
 
 **trailing cable** means a cable, other than a reeling cable, that is used or placed in position for the conveyance of electricity from an electrical system to mobile plant
 
-**tunnelling operation** has the meaning given to it in section 19O of the Act
+**tunnelling operation** has the meaning given to it in [section 19O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
 **underground coal mining operation** means any underground mining operation associated with the exploration or extraction of coal
 
@@ -260,7 +268,7 @@ and **explosion** has a corresponding meaning
 
 - (a) in relation to a mining operation other than a tunnelling operation,—
   - (i) that the whole or, as the case may be, the part of the mining operation has been closed or sealed; and
-  - (ii) that the activities described in section 19M(a) to (c) of the Act are no longer being carried out in the whole or, as the case may be, the part of the mining operation and any hazards associated with the carrying out of those activities in that place have been eliminated or isolated; and
+  - (ii) that the activities described in [section 19M(a) to (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act are no longer being carried out in the whole or, as the case may be, the part of the mining operation and any hazards associated with the carrying out of those activities in that place have been eliminated or isolated; and
 - (b) in relation to a tunnelling operation,—
   - (i) that the tunnel or shaft has been completed or that the whole or, as the case may be, the part of the tunnelling operation has been closed or sealed; and
   - (ii) that tunnelling activities are no longer being carried out in the whole or, as the case may be, the part of the tunnelling operation and any hazards associated with the carrying out of those activities in that place have been eliminated or isolated.
@@ -1928,13 +1936,13 @@ This subpart applies to any mining operation where 1 or more principal hazards h
 
 #### 109 Default worker participation system
 
-The provisions in [Schedule 3](#DLM5796995) are the prescribed provisions for the purposes of section 19U of the Act.
+The provisions in [Schedule 3](#DLM5796995) are the prescribed provisions for the purposes of [section 19U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act.
 
 <a id="DLM5796798"></a>
 
 #### 110 Process for election of site health and safety representatives
 
-(1) The provisions in subclauses (2) and (3) are the prescribed provisions for the purposes of section 19V(1) of the Act.
+(1) The provisions in subclauses (2) and (3) are the prescribed provisions for the purposes of [section 19V(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act.
 
 (2) An election for a site health and safety representative must—
 
@@ -1943,7 +1951,7 @@ The provisions in [Schedule 3](#DLM5796995) are the prescribed provisions for th
   - (ii) have worked for a minimum of 2 years in a mining operation of the kind at which the person will be a site health and safety representative; and
   - (iii) are willing to take on the position; and
 - (b) be conducted through a secret ballot; and
-- (c) give all mine workers, or all mine workers in a relevant grouping for the purposes of section 19R(5) of the Act, a reasonable opportunity to vote; and
+- (c) give all mine workers, or all mine workers in a relevant grouping for the purposes of [section 19R(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act, a reasonable opportunity to vote; and
 - (d) be determined by the wishes of the majority of those who vote.
 
 (3) An election is not required if—
@@ -1967,7 +1975,7 @@ The provisions in [Schedule 3](#DLM5796995) are the prescribed provisions for th
 
 #### 112 Form of identity cards
 
-(1) This regulation applies to an identity card that WorkSafe is required to give to an industry health and safety representative under section 19ZY of the Act.
+(1) This regulation applies to an identity card that WorkSafe is required to give to an industry health and safety representative under [section 19ZY](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act.
 
 (2) The front of the identity card must—
 
@@ -1983,7 +1991,7 @@ The provisions in [Schedule 3](#DLM5796995) are the prescribed provisions for th
 
 #### 113 Notice to WorkSafe in relation to appointment of industry health and safety representative
 
-The information required to be given for the purpose of section 19ZV(b) of the Act is—
+The information required to be given for the purpose of [section 19ZV(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act is—
 
 - (a) the name of the industry health and safety representative; and
 - (b) the contact details of the representative, including telephone numbers, a physical address (which need not be the person's residential address), and email addresses (if any); and
@@ -1998,7 +2006,7 @@ The information required to be given for the purpose of section 19ZV(b) of the A
 
 #### 114 Register of industry health and safety representatives
 
-The information required to be contained in the register required under section 19ZZB of the Act is as follows:
+The information required to be contained in the register required under [section 19ZZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act is as follows:
 
 - (a) the name of the industry health and safety representative; and
 - (b) the contact details of the representative, including telephone numbers, a physical address (which need not be the person's residential address) and email addresses (if any); and
@@ -3312,7 +3320,7 @@ The mine operator must ensure that—
 - (h) the register of accidents and incidents required under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act and the records kept under [regulation 226](#DLM5796944):
 - (i) the results of examinations performed under [regulation 222](#DLM5796940):
 - (j) statutory notices received from WorkSafe and the responses to those notices, including any remedial action taken as a result of those notices:
-- (k) the details of any inspections completed by a site health and safety representative or industry health and safety representative and any actions taken by a site health and safety representative or industry health and safety representative, including any notices issued under sections 19ZF to 19ZH of the Act.
+- (k) the details of any inspections completed by a site health and safety representative or industry health and safety representative and any actions taken by a site health and safety representative or industry health and safety representative, including any notices issued under [sections 19ZF to 19ZH](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act.
 
 (3) A matter must be kept in the mining operation record for 7 years after the matter is included in the record.
 
@@ -3399,7 +3407,7 @@ The mine operator of an underground mining operation or tunnelling operation mus
 
 #### 225 Hazard notices
 
-The prescribed form for the purposes of section 19ZF of the Act (which relates to the issuing of hazard notices by trained site health and safety representatives) is the form set out in Schedule 6 of these regulations.
+The prescribed form for the purposes of [section 19ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act (which relates to the issuing of hazard notices by trained site health and safety representatives) is the form set out in [Schedule 6](#DLM5797056) of these regulations.
 
 <a id="DLM5796944"></a>
 
@@ -3584,16 +3592,6 @@ The following regulations are revoked:
 
 #### 237 Consequential amendment to Electricity (Safety) Regulations 2010
 
-(1) This regulation amends the [Electricity (Safety) Regulations 2010](../2010/36-electricity-safety-regulations-2010.md#DLM2763500) (the **principal regulations**).
-
-(2) Replace [regulation 6A(2)(a)(vi)](../2010/36-electricity-safety-regulations-2010.md#DLM5343674) with:
-
-> - (vi) an installation located in an alluvial mining operation (as defined in section 19L of the Health and Safety in Employment Act 1992) or metalliferous mining operation (as defined in regulation 3 of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013:
-
-.
-
-(3) This regulation is revoked on 31 December 2013.
-
 2013-12-16
 
 [Electricity (Safety) Regulations 2010](../2010/36-electricity-safety-regulations-2010.md#DLM2763500)
@@ -3603,6 +3601,14 @@ The following regulations are revoked:
 [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](#DLM5796500)
 
 refer (3) —This regulation 237 is revoked on 31 December 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 237: revoked, on 31 December 2013, by [regulation 237](#DLM5796968).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5796970"></a>
 
@@ -3828,7 +3834,7 @@ If the Act or these regulations require the mine operator or site senior executi
 
 #### 2 Mine workers and union may elect site health and safety representatives
 
-The mine workers, together with any union representing them, may hold an election for at least 1 site health and safety representative (which may include 1 or more site health and safety representatives elected for each particular type of work of the mine operator, or another grouping) to carry out the functions in section 19W of the Act.
+The mine workers, together with any union representing them, may hold an election for at least 1 site health and safety representative (which may include 1 or more site health and safety representatives elected for each particular type of work of the mine operator, or another grouping) to carry out the functions in [section 19W](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act.
 
 <a id="DLM5796999"></a>
 
@@ -3849,7 +3855,7 @@ The mine workers, together with any union representing them, may hold an electio
   - (ii) have worked for a minimum of 2 years in a mining operation of the kind at which the person will be a site health and safety representative; and
   - (iii) are willing to take on the position; and
 - (b) be conducted through a secret ballot; and
-- (c) give all mine workers, or all mine workers in a relevant grouping for the purposes of section 19R(5) of the Act, a reasonable opportunity to vote; and
+- (c) give all mine workers, or all mine workers in a relevant grouping for the purposes of [section 19R(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act, a reasonable opportunity to vote; and
 - (d) be determined by the wishes of the majority of those who vote.
 
 (2) An election is not required if—
@@ -4246,7 +4252,7 @@ Unsuitable rope must be discarded.
 
 ### Form Hazard notice
 
-Section 19ZF, Health and Safety in Employment Act 1992
+[Section 19ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), Health and Safety in Employment Act 1992
 
 **To**: \[*name of site senior executive*\]
 
@@ -4290,7 +4296,7 @@ Date:
 
 ###### Notes for site health and safety representative
 
-- (1) You may issue a hazard notice only if you are a trained site health and safety representative within the meaning of section 19ZF of the Health and Safety in Employment Act 1992. To be a trained site health and safety representative, you must have—
+- (1) You may issue a hazard notice only if you are a trained site health and safety representative within the meaning of [section 19ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992. To be a trained site health and safety representative, you must have—
   - achieved a level of competence in health and safety practice specified by the Minister by notice in the *Gazette*; or
   - completed an appropriate course of training that has been approved under [section 19G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992.
 - (2) You may (but do not have to) notify a health and safety inspector that you have issued this notice. If you do, you should ensure you provide your name and contact details to the inspector.
@@ -4650,38 +4656,24 @@ Each amount required by [clauses 3 to 11](#DLM5797077) to be reported must be su
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5797089"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 16 December 2013, prescribe matters concerning health and safety in mining operations. They also prescribe requirements concerning competency in relation to safety-critical roles in mining operations, quarrying operations, and alluvial mining operations.
-
-*[Part 1](#DLM5796657)* sets out the safety-critical roles required to be filled in mining operations, quarrying operations, and alluvial mining operations.
-
-*[Part 2](#DLM5796712)* requires written health and safety management systems for mining operations and sets out requirements relating to their content and maintenance.
-
-*[Part 3](#DLM5796731)* requires mining operations to have principal hazard management plans to identify and manage hazards that could create a risk of multiple fatalities.
-
-*[Part 4](#DLM5796772)* sets out the requirements for mining operations to have principal control plans, the purpose of which is to document systems and processes in place at the mining operation to manage principal hazards.
-
-*[Part 5](#DLM5796796)* prescribes matters concerning worker participation systems required under Part 2B of the Health and Safety in Employment Act 1992.
-
-*[Part 6](#DLM5796808)* prescribes specific duties applicable to all mining operations.
-
-*[Part 7](#DLM5796830)* prescribes specific duties applicable in underground mining operations and tunnelling operations.
-
-*[Part 8](#DLM5796886)* prescribes specific duties applicable in underground coal mining operations.
-
-*[Part 9](#DLM5796928)* prescribes requirements relating to notification and reporting
-
-*[Part 10](#DLM5796949)* specifies offences.
-
-*[Part 11](#DLM5796951)* deals with transitional provisions and revocations.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 December 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 237](#DLM5796968)
