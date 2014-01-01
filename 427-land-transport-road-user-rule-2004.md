@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 1 January 2014
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
@@ -443,7 +443,8 @@ In this rule, unless the context otherwise requires,—
   - (ii) principally for transporting school children to or from a school function; but
 - (b) does not include a bus that—
   - (i) is being used principally for transporting school children to or from a school function; and
-  - (ii) is carrying no more passengers than the seated capacity specified in the bus's certificate of loading
+  - (ii) is carrying no more passengers than the seated capacity specified in the bus's certificate of loading; and
+  - (iii) is not displaying a school bus sign
 
 **school bus sign** means a sign required by clause 4.4(14) of Land Transport Rule: Traffic Control Devices 2004
 
@@ -577,6 +578,8 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **safety chain**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **safety chain** paragraph (b): amended, on 1 November 2012, by [clause 6(4)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 1.6 **school bus**: substituted, on 1 October 2011, by [clause 6(2)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 1.6 **school bus** paragraph (b)(ii): amended, on 1 January 2014, by [rule 6(1)](../2013/460-land-transport-road-user-amendment-rule-no-3-2013.md#DLM5667109) of the Land Transport (Road User) Amendment Rule (No 3) 2013 (SR 2013/460).
+- Clause 1.6 **school bus** paragraph (b)(iii): inserted, on 1 January 2014, by [rule 6(2)](../2013/460-land-transport-road-user-amendment-rule-no-3-2013.md#DLM5667109) of the Land Transport (Road User) Amendment Rule (No 3) 2013 (SR 2013/460).
 - Clause 1.6 **school bus sign**: inserted, on 1 October 2011, by [clause 6(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **small passenger service vehicle**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -3026,7 +3029,7 @@ Dated at Wellington this 6th day of December 2004.
 
 Harry Duynhoven,<br>Minister for Transport Safety.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 December 2004.
 
@@ -3045,6 +3048,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Road User) Amendment Rule (No 3) 2013](../2013/460-land-transport-road-user-amendment-rule-no-3-2013.md#DLM5667100) (SR 2013/460)
 
 [Land Transport (Road User) Amendment Rule (No 2) 2013](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272430) (SR 2013/278)
 
