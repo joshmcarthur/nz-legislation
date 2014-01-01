@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngāti Manawa Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 5 April 2012
 
@@ -525,10 +525,10 @@ In this Act, unless the context requires otherwise,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday and Sunday; and
-- (b) the days observed as the anniversaries of the provinces of Auckland and Wellington; and
-- (c) Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
-- (d) a day in the period starting on 25 December and ending with the close of 15 January in the following year
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period starting on 25 December in any year and ending with 15 January in the following year; and
+- (d) the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **CNI forests sites** means the following sites:
 
@@ -738,6 +738,12 @@ In this Act, unless the context requires otherwise,—
 **Trustees of Te Rūnanga o Ngāti Manawa** and **trustees** means the trustees from time to time of Te Rūnanga o Ngāti Manawa
 
 **Trustees of Te Rūnanga o Ngāti Whare** means the trustees from time to time of Te Rūnanga o Ngāti Whare.
+
+<details><summary>Amendment history</summary>
+
+- Section 10 **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM3276955"></a>
 
@@ -2661,5 +2667,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
