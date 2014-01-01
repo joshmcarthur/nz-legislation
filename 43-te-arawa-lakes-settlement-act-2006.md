@@ -9,9 +9,9 @@ assent: "2006-09-25"
 
 # Te Arawa Lakes Settlement Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 25 September 2006
 
@@ -270,6 +270,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 - (b) a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year; and
+- (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Auckland
 
 **cadastral survey dataset** has the same meaning as in [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002
@@ -467,6 +468,12 @@ In this Act, unless the context otherwise requires,—
 **Trustees of the Te Arawa Lakes Trust** and **Trustees** mean the trustees appointed or replaced from time to time in accordance with the Second Schedule of the trust deed, and, until the appointment or replacement of trustees in accordance with the trust deed, include the initial trustees
 
 **water** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 11 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM381852"></a>
 
@@ -2088,6 +2095,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
+
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): [section 7](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297534)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
