@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 4 May 2007
 
@@ -126,6 +126,7 @@ In this Act, unless the context otherwise requires,—
 **working day** means any day other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
@@ -136,6 +137,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **permit**: repealed, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 5 **settlement services**: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 5 **visa**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 5 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -185,7 +187,7 @@ No person may provide immigration advice unless that person—
 - (a) [section 9](#DLM407310) does not require the Department to refuse to accept an immigration application or request from such a person before that date; and
 - (b) such a person will not be treated as committing an offence under this Act by reason only of providing immigration advice outside New Zealand before that date without being licensed.
 
-(3) A person to whom subsection (2) applies may however apply for and be granted a licence at any time after the date that is 1 year after the day on which this Act receives the Royal assent, if the person chooses to apply.
+(3) A person to whom subsection (2) applies may however apply for, and be granted, a licence at any time after the date that is 1 year after the day on which this Act receives the Royal assent, if the person chooses to apply.
 
 <a id="DLM407310"></a>
 
@@ -193,7 +195,7 @@ No person may provide immigration advice unless that person—
 
 (1) No immigration application or request put forward on behalf of another person by an unlicensed immigration adviser may be accepted, unless the adviser is exempt from the requirement to be licensed under [section 11](#DLM407312).
 
-(2) The chief executive of the department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must so far as practicable ensure that immigration forms and information brochures prepared or provided by that department advise that, in accordance with subsection (1), immigration applications or requests provided or prepared on behalf of another person by persons who are neither licensed immigration advisers nor exempt from the requirement to be licensed will not be accepted.
+(2) The chief executive of the department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must, so far as practicable, ensure that immigration forms and information brochures prepared or provided by that department advise that, in accordance with subsection (1), immigration applications or requests provided or prepared on behalf of another person by persons who are neither licensed immigration advisers nor exempt from the requirement to be licensed will not be accepted.
 
 (3) Where an immigration application or request on behalf of another person is not accepted by reason of contravening subsection (1), the relevant person or body must notify that person in writing of that fact, and advise the person as to how the application or request may be relodged or advanced in an acceptable manner.
 
@@ -211,7 +213,7 @@ A person may be licensed as an immigration adviser only if—
 
 - (a) the person is a natural person who applies for a licence under [section 18](#DLM407320); and
 - (b) the Registrar is satisfied that the person meets the competency standards set under [section 36](#DLM407341); and
-- (c) the person is not prohibited from holding a licence under [section 15](#DLM407316), and, in the case of a person to whom [section 16](#DLM407317) or [17](#DLM407318) applies, is determined by the Registrar to be a fit and appropriate person to hold a licence; and
+- (c) the person is not prohibited from holding a licence under [section 15](#DLM407316) and, in the case of a person to whom [section 16](#DLM407317) or [17](#DLM407318) applies, is determined by the Registrar to be a fit and appropriate person to hold a licence; and
 - (d) the person is not a category 2 exemptee or a lawyer.
 
 <a id="DLM407312"></a>
@@ -263,7 +265,7 @@ The following persons are exempt from the requirement to be licensed:
 
 (5) Subject to subsection (6), a person exempt under any of paragraphs (a), (b), (c), (d), (f), (g), (h), and (i) of [section 11](#DLM407312) or a category 1 exemptee may, despite being exempt, apply for a licence and, if the licence is granted, operate as a licensed immigration adviser.
 
-(6) A lawyer or a category 2 exemptee may neither apply for nor hold a licence.
+(6) A lawyer or a category 2 exemptee may neither apply for, nor hold, a licence.
 
 (7) A removal of the exemption provided for in [section 11(h)](#DLM407312) by regulations made under subsection (1) may be in respect of all or any 1 or more classes of person to whom the exemption relates, and the removal or retention of the exemption may be subject to any terms and conditions specified in the regulations.
 
@@ -335,7 +337,7 @@ The following persons are exempt from the requirement to be licensed:
 
 The following persons must not be licensed unless the Registrar is satisfied that the nature of the relevant offence or matter is unlikely to adversely affect the person's fitness to provide immigration advice:
 
-- (a) a person who has been convicted, whether in New Zealand or in another country, of a crime involving dishonesty, an offence resulting in a term of imprisonment, or an offence against the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (or any equivalent law of another country):
+- (a) a person who has been convicted, whether in New Zealand or in another country, of a crime involving dishonesty, an offence resulting in a term of imprisonment, or an offence against the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (or any equivalent law of another country); or
 - (b) a person who, under the law of another country,—
   - (i) is an undischarged bankrupt; or
   - (ii) has been prohibited or disqualified from managing a company; or
@@ -788,7 +790,7 @@ The provisions of the [Schedule](#DLM407619) have effect in relation to the Trib
 
 (2) Before referring a complaint to the Tribunal, the Registrar must—
 
-- (a) notify the person complained of in writing of the complaint; and
+- (a) notify the person complained of, in writing, of the complaint; and
 - (b) give both the complainant (if any) and the person complained about a reasonable opportunity to make a written statement or explanation in relation to the complaint.
 
 (3) The notice required by subsection (2)(a) must identify the complainant (if any), unless the Registrar considers that exceptional circumstances justify the withholding of the complainant's identity.
@@ -1154,7 +1156,7 @@ may issue a warrant authorising the person named in it to enter that dwellinghou
 - (a) did not know that immigration advice was being provided and had exercised all reasonable care and due diligence to ensure that such advice was not provided; or
 - (b) did not know that the person concerned was not licensed to provide immigration advice and had exercised all reasonable care and due diligence to ensure that the person did have a licence.
 
-(4) A person convicted of an offence under section (1)(a) is liable to—
+(4) A person convicted of an offence under subsection (1)(a) is liable to—
 
 - (a) imprisonment for a term not exceeding 7 years or a fine not exceeding $100,000, or both; and
 - (b) any additional amount imposed by the court under [section 71](#DLM407380) or [72](#DLM407381).
@@ -1332,7 +1334,7 @@ The Registrar may at any time make any amendments to the register that are neces
 
 - (a) reflect any changes in the information referred to in [section 18](#DLM407320); or
 - (b) correct a mistake caused by any error or omission on the part of the Registrar or any person to whom the Registrar has delegated his or her functions, duties, or powers; or
-- (c) accurately reflect the status of immigration advisers as licensed or not, and, if licensed, the type of licence held.
+- (c) accurately reflect the status of immigration advisers as licensed or not and, if licensed, the type of licence held.
 
 <a id="DLM407392"></a>
 
@@ -1457,7 +1459,7 @@ The Registrar may, under [section 41](https://github.com/joshmcarthur/nz-legisla
 
 (2) Fees, or the method for determining fees, may differ for different classes of applicant or licensee, and may take account of whether or not the person concerned charges or proposes to charge for the provision of immigration advice.
 
-(3) The regulations may provide for the waiver of or exemption from fees, in whole or in part.
+(3) The regulations may provide for the waiver of, or exemption from, fees, in whole or in part.
 
 <a id="DLM407604"></a>
 
@@ -1470,7 +1472,7 @@ The Registrar may, under [section 41](https://github.com/joshmcarthur/nz-legisla
 (3) Regulations imposing levies may—
 
 - (a) specify when and how any levy is to be paid:
-- (b) provide for the waiver of or exemption from levies, in whole or in part.
+- (b) provide for the waiver of, or exemption from, levies, in whole or in part.
 
 <a id="DLM407605"></a>
 
@@ -1528,7 +1530,7 @@ The chief executive of the department of State that has, with the authority of t
 
 - (a) the functions of the agency, body, or person include the regulation of immigration advisers; and
 - (b) the personal information is disclosed subject to conditions stating the use the agency, body, or person may make of it and either—
-  - (i) that the agency, body, or person must not disclose it to any other agency, body or person; or
+  - (i) that the agency, body, or person must not disclose it to any other agency, body, or person; or
   - (ii) the other agencies, bodies, or persons to which the agency, body, or person may disclose any of it, and the extent to which and conditions subject to which the agency, body, or person may do so; and
 - (c) the Registrar makes and keeps record of—
   - (i) the personal information that was disclosed; and
@@ -1544,7 +1546,7 @@ The chief executive of the department of State that has, with the authority of t
 
 - (a) whether a person is licensed, or has applied to be licensed, as an immigration adviser:
 - (b) if a person is licensed, whether the person has been granted a full licence, a limited licence, or a provisional licence, and the details of the licence:
-- (c) if a person is not licensed—
+- (c) if a person is not licensed,—
   - (i) whether the person is prohibited from being licensed and the reason for any such prohibition:
   - (ii) whether the person is restricted from being licensed and the reasons for such restriction:
   - (iii) information about matters otherwise relevant to the person's fitness for licensing in New Zealand:
@@ -1769,6 +1771,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
