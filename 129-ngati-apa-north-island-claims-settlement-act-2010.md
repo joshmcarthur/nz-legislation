@@ -9,11 +9,19 @@ assent: "2010-12-15"
 
 # Ngāti Apa (North Island) Claims Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/129/en/2010-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/129-ngati-apa-north-island-claims-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/129/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
 
 **Assent:** 15 December 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM2274717"></a>
 
@@ -262,6 +270,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; or
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
+- (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; or
 - (c) the day observed as the anniversary of the province of Wellington
 
 **commercial redress property** means—
@@ -313,7 +322,7 @@ In this Act, unless the context otherwise requires,—
 **deferred selection property**—
 
 - (a) means a property described in Part 18 of the Schedule of the deed of settlement; and
-- (b) includes, for the purposes of subpart 1 of Part 3, any undivided half share in the fee simple estate in the Whanganui (Kaitoke) Prison to be transferred to the trustees under the deed of settlement
+- (b) includes, for the purposes of [subpart 1](#DLM2274975) of Part 3, any undivided half share in the fee simple estate in the Whanganui (Kaitoke) Prison to be transferred to the trustees under the deed of settlement
 
 **Director-General** means the Director-General of Conservation
 
@@ -329,9 +338,9 @@ In this Act, unless the context otherwise requires,—
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued under section 38 of the Historic Places Act 1993
+**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued under [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
 
-**historical claims** has the meaning given to it in section 12
+**historical claims** has the meaning given to it in [section 12](#DLM2274868)
 
 **land holding agency**, in relation to—
 
@@ -416,7 +425,7 @@ In this Act, unless the context otherwise requires,—
 **statutory plan**—
 
 - (a) means a district plan, proposed plan, regional coastal plan, regional plan, or regional policy statement as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
-- (b) includes a proposed policy statement provided for in Schedule 1 of the Resource Management Act 1991
+- (b) includes a proposed policy statement provided for in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991
 
 **taonga tūturu**—
 
@@ -448,6 +457,12 @@ In this Act, unless the context otherwise requires,—
 - (b) includes, for the purposes of [section 73](#DLM2274979), an undivided half share in the fee simple estate in the Whanganui (Kaitoke) Prison to be transferred to the trustees
 
 **Whitiau Scientific Reserve** means the land as shown on SO 402248 for which a deed of recognition applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 10 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM2274863"></a>
 
@@ -1735,20 +1750,20 @@ All cultural redress properties are in the Wellington Land District.
 | Pakapakatea | 14.9526 hectares, more or less, being Section 1 SO 420870. Part *Gazette* 1879 p 469 and all GN 335904.1. | Subject to section 23 of the Reserves Act 1977 for the purposes of a local purpose reserve (soil conservation and river control), being controlled and managed by Manawatu-Wanganui Regional Council. |
 | Waitapu | 11.0474 hectares, more or less, being Section 1 SO 420489. All *Gazette* 1974 p 754. | Subject to section 23 of the Reserves Act 1977 for the purposes of a local purpose reserve (soil conservation and river control), being controlled and managed by Manawatu-Wanganui Regional Council. |
 
-**Legislative history**
+**Reprints notes**
 
-2009-08-25 Introduction (Bill 68–1)
+### 1 General
 
-2009-11-17 First reading and referral to Māori Affairs Committee
+This is a reprint of the Ngāti Apa (North Island) Claims Settlement Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-03-17 Reported from Māori Affairs Committee (Bill 68–2)
+### 2 Legal status
 
-2010-06-17 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2010-12-07 Committee of the whole House (Bill 68–3)
+### 3 Editorial and format changes
 
-2010-12-09 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2010-12-15 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
