@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 22 July 1991
 
@@ -620,10 +620,11 @@ and **production** has a corresponding meaning
 
 **wetland** includes permanently or intermittently wet areas, shallow water, and land water margins that support a natural ecosystem of plants and animals that are adapted to wet conditions
 
-**working day** means any day except—
+**working day** means a day of the week other than—
 
-- (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) a day in the period beginning on 20 December in any year and ending with 10 January in the following year.
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
 (2) In this Act, unless the context otherwise requires,—
 
@@ -795,7 +796,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **use**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **variation**: replaced, on 1 October 2009, by [section 4(25)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **waste or other matter**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 2(1) **working day**: replaced, on 1 August 2003, by [section 3(15)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 2(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -24466,6 +24467,8 @@ Resource Management Amendment Act 2013 (2013 No 63): [Parts 1](../2013/63-resour
 Waitaha Claims Settlement Act 2013 (2013 No 38): [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523)
 
 Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37): [section 71](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653276)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
