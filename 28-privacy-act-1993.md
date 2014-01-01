@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 17 May 1993
 
@@ -192,6 +192,7 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 (2) For the avoidance of doubt, it is hereby declared that the fact that any body (being a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, by any provision of an Act, to inquire into a specified matter) is not excluded from the definition of the term agency in subsection (1) by virtue of subparagraph (xii) of paragraph (b) of that definition does not mean that such a body is not excluded from that definition by virtue of subparagraph (vii) or subparagraph (viii) of that paragraph.
@@ -214,6 +215,7 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 - Section 2(1) **personal information**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) **Proceedings Commissioner**: repealed, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **serious threat**: inserted, on 27 February 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -4092,7 +4094,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Fisheries Act 1996 | [Sections 98](../1996/88-fisheries-act-1996.md#DLM396955) and [124](../1996/88-fisheries-act-1996.md#DLM397621) |
 | Friendly Societies and Credit Unions Act 1982 | [Sections 5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
 | Gambling Act 2003 | [Section 204](../2003/51-gambling-act-2003.md#DLM209389) |
-| Health and Safety in Employment Act 1992 | section 19ZZB |
+| Health and Safety in Employment Act 1992 | [section 19ZZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) |
 | Health Practitioners Competence Assurance Act 2003 | [Section 137](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204364) |
 | Immigration Advisers Licensing Act 2007 | [Section 77](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407389) |
 | Incorporated Societies Act 1908 | [Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
@@ -4117,7 +4119,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Registered Architects Act 2005 | [Sections 18 to 23](../2005/38-registered-architects-act-2005.md#DLM344014) |
 | Sale of Liquor Act 1989 | [Sections 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [221](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) |
 | Secondhand Dealers and Pawnbrokers Act 2004 | [Section 78](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305662) |
-| Securities Act 1978 | Section 43N |
+| Securities Act 1978 | [Section 43N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) |
 | Securities Act 1978 | [Section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) |
 | Social Workers Registration Act 2003 | [Part 7](../2003/17-social-workers-registration-act-2003.md#DLM190616) |
 | Te Ture Whenua Maori Act 1993 | [Section 263](4-te-ture-whenua-maori-act-1993.md#DLM292186) |
@@ -4229,7 +4231,7 @@ Documents held by local authorities and containing authorities for the carrying 
 | Housing Restructuring and Tenancy Matters Act 1992 | [Section 68](../1992/76-housing-restructuring-act-1992.md#DLM269892) |
 | Immigration Act 2009 | [Sections 294](../2009/51-immigration-act-2009.md#DLM1441042), [295](../2009/51-immigration-act-2009.md#DLM1441050), [298](../2009/51-immigration-act-2009.md#DLM1441073), [299](../2009/51-immigration-act-2009.md#DLM1441080), and [300](../2009/51-immigration-act-2009.md#DLM2391009) |
 | Motor Vehicle Sales Act 2003 | [Sections 120](../2003/12-motor-vehicle-sales-act-2003.md#DLM188912) to [123](../2003/12-motor-vehicle-sales-act-2003.md#DLM188915) |
-| Social Security Act 1964 | [Sections 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and 126AC |
+| Social Security Act 1964 | [Sections 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [126AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | Social Welfare (Transitional Provisions) Act 1990 | [Section 19D(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) |
 | Student Loan Scheme Act 2011 | [Section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) |
 | Tax Administration Act 1994 | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [83](../1994/166-tax-administration-act-1994.md#DLM352608), [84](../1994/166-tax-administration-act-1994.md#DLM352639), [85](../1994/166-tax-administration-act-1994.md#DLM352681), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830), [85G](../1994/166-tax-administration-act-1994.md#DLM352853), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
@@ -4424,10 +4426,8 @@ that information shall be destroyed by that agency as soon as practicable after 
 | --- | --- | --- |
 | Motor vehicles register | A national register of all motor vehicles | Ministry of Justice (including for the purpose of enforcing civil debts)<br>Ministry of Transport<br>Police<br>Local authorities authorised under [section 112](#DLM298401)<br>Serious Fraud Office<br>WorkSafe New Zealand (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing the health and safety in employment legislation)<br>Ministry of Business, Innovation, and Employment (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing immigration legislation)<br>Ministry of Fisheries (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing fisheries legislation and any other enactment that confers enforcement powers on fisheries officers)<br>New Zealand Customs Service (access is limited to obtaining information for the purposes of enforcing legislation for which the Service has enforcement powers)<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Agency by—<br>- (a) [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (b) the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter)<br>An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |
 
-|  |  |  |
+| *Ministry of Transport records*<br>**Subject** | **Description** | **Access available to** |
 | --- | --- | --- |
-| *Ministry of Transport records* |  |  |
-| **Subject** | **Description** | **Access available to** |
 | Road user charges | Details of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md))<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Agency by—<br>- (a) [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (b) the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
 
 | *Department of Corrections records*<br>**Subject** | **Description** | **Access available to** |
@@ -4758,6 +4758,8 @@ Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affai
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
