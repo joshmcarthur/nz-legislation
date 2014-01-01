@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 31 March 1987
 
@@ -327,7 +327,11 @@ but does not include any person who has seized or taken custody of the dog under
 
 **wildlife** has the same meaning as it has in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
-**working day** means a day that is not a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, or a day during a period commencing on any Christmas Day and ending with the 15th day of the following January.
+**working day** means a day of the week other than—
+
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
 
 (2) In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under [section 18AA(1)](#DLM5223604) or [18(1)](#DLM104682).
 
@@ -410,6 +414,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **walkway**: repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) **warranted officer**: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **wildlife**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): amended, on 24 May 2013, by [section 4(2)](../2013/15-conservation-amendment-act-2013.md#DLM5137311) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by [section 3(2)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -7140,6 +7145,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 1](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425513)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Conservation Amendment Act 2013](../2013/15-conservation-amendment-act-2013.md#DLM5137305) (2013 No 15)
 
