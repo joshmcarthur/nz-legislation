@@ -9,11 +9,19 @@ assent: "2012-04-05"
 
 # Ngāti Whare Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/28/en/2012-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/28/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Office of Treaty Settlements.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -401,10 +409,10 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday and Sunday; and
-- (b) the days observed as the anniversaries of the provinces of Auckland and Wellington; and
-- (c) Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
-- (d) a day in the period starting on 25 December and ending with the close of 15 January in the following year
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 25 December in any year and ending with 15 January in the following year; and
+- (d) the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **CNI forests sites** means the following sites:
 
@@ -636,6 +644,12 @@ In this Act, unless the context otherwise requires,—
 **Whirinaki Te Pua-a-Tāne Conservation Park** means the land held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and known before 22 May 2009 as the Whirinaki Forest Park
 
 **Whirinaki Plan** means a conservation management plan to which [sections 21 to 34](#DLM4340076) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 10 **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM4340057"></a>
 
@@ -2474,12 +2488,20 @@ The joint management agreement with the Bay of Plenty Regional Council must incl
 | Te Pukemohoao Kāinga | *South Auckland Land District - Whakatane District*<br>1.1751 hectares, more or less, being Section 1 SO 428390. Part GN S372705. |  |
 | Matuatahi Pā | *South Auckland Land District - Whakatane District*<br>0.8778 hectares, more or less, being Section 1 SO 428389. Part GN S372705. |  |
 
-**Legislative history**
+**Reprints notes**
 
-2012-03-08 Divided from Ngāti Manawa and Ngāti Whare Claims Settlement Bill (Bill 225–2) by committee of the whole House as Bill 225–3B
+### 1 General
 
-2012-03-28 Third reading
+This is a reprint of the Ngāti Whare Claims Settlement Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-04-05 Royal assent
+### 2 Legal status
 
-This Act is administered by the Office of Treaty Settlements.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
