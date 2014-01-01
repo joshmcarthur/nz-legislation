@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 16 November 2009
 
@@ -472,12 +472,20 @@ In this Act, unless the context otherwise requires,—
 - (a) any day that is—
   - (i) a public holiday or a Department holiday determined by the chief executive; and
   - (ii) not a Saturday or Sunday; or
-- (b) if the Department is not the department referred to in [clause 5 of Schedule 2](#DLM1441518), any day that is a public holiday and not a Saturday or Sunday, and—
+- (b) if the Department is not the department referred to in [clause 5](#DLM1441518) of Schedule 2, any day that is a public holiday and not a Saturday or Sunday, and—
   - (i) any day in the period beginning on 25 December in a year and ending on 2 January in the following year; and
   - (ii) if 1 January falls on a Friday, the following Monday; and
-  - (iii) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday.
+  - (iii) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday; and
+  - (iv) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
 
 (3) Subsections (1) and (2) do not apply for the purposes of calculating working days under [section 194(2)](#DLM1440904) or [195(3)](#DLM1440906).
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(b)(iii): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 6(2)(b)(iv): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM1440582"></a>
 
@@ -4234,11 +4242,18 @@ The purpose of this Part is—
 (9) In subsection (2), **working day** means a day of the week other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
 - (c) if 1 January falls on a Friday, the following Monday; and
 - (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday.
 
 1987 No 74 [s 129O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 194(9)(ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM1440906"></a>
 
@@ -4514,7 +4529,7 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 (2) No person may appeal to the Tribunal on humanitarian grounds—
 
 - (a) against any liability for deportation arising from the expiry or cancellation of a limited visa; or
-- (b) if he or she is a person to whom [section 210(2)](#DLM1440914) or [216(2)](#DLM1440932) applies; or
+- (b) if he or she is a person to whom [section 210(2)](#DLM1440926) or [216(2)](#DLM1440932) applies; or
 - (c) whose liability for deportation arises by way of a deportation order under [section 163](#DLM1440851).
 
 (3) No person may appeal to the Tribunal on humanitarian grounds against his or her liability for deportation if the person has—
@@ -9715,9 +9730,8 @@ Nothing in this Act authorises the deportation of a person if the deportation of
 
 (7) If, on completion of the appeal, the person concerned is entitled, under the former Act, to be issued with a visa or granted a permit of a type described in the first column of the following table, the person must be granted a visa under this Act of the corresponding type described in the second column of the following table:
 
-|  |  |
-| --- | --- |
 | **Visa to be issued or permit to be granted under former Act** | **Visa to be granted under this Act** |
+| --- | --- |
 | Residence visa | Resident visa allowing travel to New Zealand |
 | Residence permit | Resident visa allowing stay in New Zealand |
 | Temporary permit | Temporary visa |
@@ -9739,9 +9753,8 @@ Nothing in this Act authorises the deportation of a person if the deportation of
 
 (3) If, on completion of the appeal, the person concerned is entitled, under the former Act, to be issued with a visa or granted a permit of a type described in the first column of the following table, the person must be granted a visa under this Act of the corresponding type described in the second column of the following table:
 
-|  |  |
-| --- | --- |
 | **Visa to be issued or permit to be granted under former Act** | **Visa to be granted under this Act** |
+| --- | --- |
 | Residence visa | Resident visa allowing travel to New Zealand |
 | Residence permit | Resident visa allowing stay in New Zealand |
 | Temporary permit | Temporary visa |
@@ -12237,6 +12250,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Immigration Amendment Act 2013](../2013/39-immigration-amendment-act-2013.md#DLM4439205) (2013 No 39)
 
 Education Amendment Act 2013 (2013 No 34): [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
