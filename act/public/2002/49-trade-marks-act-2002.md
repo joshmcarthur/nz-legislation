@@ -9,15 +9,15 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 4 December 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -43,7 +43,7 @@ This Act is the Trade Marks Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Trade Marks Act 2002 (except sections 177–180, 199, and 200) brought into force, on 20 August 2003, by the [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+- Section 2(1): this Act (except sections 177–180, 199, and 200) brought into force, on 20 August 2003, by the [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
 
 </details>
 
@@ -268,7 +268,8 @@ In this Act,—
   - (i) except in [section 171](#DLM165206), ends with 2 January in the following year; or
   - (ii) in [section 171](#DLM165206), ends with 15 January in the following year; and
 - (d) if 1 January in any year falls on a Friday, the following Monday; and
-- (e) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
+- (e) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday; and
+- (f) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday
 
 **writing** includes the—
 
@@ -285,13 +286,13 @@ In this Act,—
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **applicant** paragraph (b): amended, on 16 September 2011, by [section 4(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 5(1) **applicant** paragraph (c): added, on 16 September 2011, by [section 4(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 5(1) **applicant** paragraph (d): added, on 16 September 2011, by [section 4(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 5(1) **chief executive**: substituted, on 16 September 2011, by [section 4(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 5(1) **court**: substituted, on 16 September 2011, by [section 4(5)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **applicant** paragraph (c): inserted, on 16 September 2011, by [section 4(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **applicant** paragraph (d): inserted, on 16 September 2011, by [section 4(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **chief executive**: replaced, on 16 September 2011, by [section 4(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **court**: replaced, on 16 September 2011, by [section 4(5)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **document**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **International Bureau**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 5(1) **licensee**: substituted, on 16 September 2011, by [section 4(6)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **licensee**: replaced, on 16 September 2011, by [section 4(6)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **Madrid Protocol**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **Ministry**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **Nice Agreement**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -299,8 +300,10 @@ In this Act,—
 - Section 5(1) **owner** paragraph (d): amended, on 16 September 2011, by [section 4(7)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **permitted use**: repealed, on 16 September 2011, by [section 4(8)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **protected international trade mark (New Zealand)**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 5(1) **series of trade marks**: substituted, on 16 September 2011, by [section 4(9)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 5(1) **trade mark** paragraph (b): substituted, on 16 September 2011, by [section 4(10)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **series of trade marks**: replaced, on 16 September 2011, by [section 4(9)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **trade mark** paragraph (b): replaced, on 16 September 2011, by [section 4(10)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **working day** paragraph (e): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5(1) **working day** paragraph (f): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -406,7 +409,7 @@ Subject to [section 100](#DLM164697), the rights referred to in [section 10](#DL
 
 (3) Equities in respect of an application for registration of a trade mark may be enforced in the same way as equities in respect of any other personal property.
 
-### Registrability of trade marks: General
+### Registrability of trade marks: general
 
 <a id="DLM164454"></a>
 
@@ -477,7 +480,7 @@ A collective trade mark may be registered in the name of a collective associatio
 
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 15 December 2005, by [section 3](../2005/116-trade-marks-amendment-act-2005.md#DLM362636) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 17: replaced, on 15 December 2005, by [section 3](../2005/116-trade-marks-amendment-act-2005.md#DLM362636) of the Trade Marks Amendment Act 2005 (2005 No 116).
 
 </details>
 
@@ -592,7 +595,7 @@ The Commissioner must not register a trade mark that contains a representation o
 
 <details><summary>Amendment history</summary>
 
-- Section 25(1)(a): substituted, on 15 December 2005, by [section 5(1)](../2005/116-trade-marks-amendment-act-2005.md#DLM362639) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 25(1)(a): replaced, on 15 December 2005, by [section 5(1)](../2005/116-trade-marks-amendment-act-2005.md#DLM362639) of the Trade Marks Amendment Act 2005 (2005 No 116).
 - Section 25(1)(b): amended, on 15 December 2005, by [section 5(2)](../2005/116-trade-marks-amendment-act-2005.md#DLM362639) of the Trade Marks Amendment Act 2005 (2005 No 116).
 
 </details>
@@ -682,7 +685,7 @@ Trade Marks Act 1998 s 6 (Singapore)
 
 <details><summary>Amendment history</summary>
 
-- Section 31(1): substituted, on 16 September 2011, by [section 5](../2011/71-trade-marks-amendment-act-2011.md#DLM2290037) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 31(1): replaced, on 16 September 2011, by [section 5](../2011/71-trade-marks-amendment-act-2011.md#DLM2290037) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -707,7 +710,7 @@ Trade Marks Act 1998 s 6 (Singapore)
 
 <details><summary>Amendment history</summary>
 
-- Section 32(1): substituted, on 15 December 2005, by [section 6](../2005/116-trade-marks-amendment-act-2005.md#DLM362640) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 32(1): replaced, on 15 December 2005, by [section 6](../2005/116-trade-marks-amendment-act-2005.md#DLM362640) of the Trade Marks Amendment Act 2005 (2005 No 116).
 
 </details>
 
@@ -778,7 +781,7 @@ The Commissioner must—
 
 <details><summary>Amendment history</summary>
 
-- Section 37(2)(b): substituted, on 15 December 2005, by [section 8](../2005/116-trade-marks-amendment-act-2005.md#DLM362642) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 37(2)(b): replaced, on 15 December 2005, by [section 8](../2005/116-trade-marks-amendment-act-2005.md#DLM362642) of the Trade Marks Amendment Act 2005 (2005 No 116).
 
 </details>
 
@@ -971,7 +974,7 @@ The Commissioner may issue a further certificate of registration if—
 
 <details><summary>Amendment history</summary>
 
-- Section 53: substituted, on 16 September 2011, by [section 6](../2011/71-trade-marks-amendment-act-2011.md#DLM2290038) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 53: replaced, on 16 September 2011, by [section 6](../2011/71-trade-marks-amendment-act-2011.md#DLM2290038) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1156,7 +1159,7 @@ Trade Marks Act 1998 s 22(6) (Singapore)
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1)(a): substituted, on 16 September 2011, by [section 7(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 66(1)(a): replaced, on 16 September 2011, by [section 7(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 66(1)(b): repealed, on 16 September 2011, by [section 7(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 66(1A): inserted, on 16 September 2011, by [section 7(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 66(3): amended, on 16 September 2011, by [section 7(3)(a)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290040) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -1176,7 +1179,7 @@ If an owner or a licensee intends to oppose an application for the revocation of
 <details><summary>Amendment history</summary>
 
 - Section 67: amended, on 16 September 2011, by [section 8(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290042) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 67(a): substituted, on 16 September 2011, by [section 8(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290042) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 67(a): replaced, on 16 September 2011, by [section 8(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290042) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1304,8 +1307,8 @@ After the actual date of registration of a trade mark, the Commissioner may,—
 
 <details><summary>Amendment history</summary>
 
-- Section 78(a): substituted, on 16 September 2011, by [section 9(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 78(c): substituted, on 16 September 2011, by [section 9(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 78(a): replaced, on 16 September 2011, by [section 9(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 78(c): replaced, on 16 September 2011, by [section 9(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1568,7 +1571,7 @@ A person does not infringe a registered trade mark if, in accordance with honest
 <details><summary>Amendment history</summary>
 
 - Section 95(c)(ii): amended, on 16 September 2011, by [section 13(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290047) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 95(d): added, on 16 September 2011, by [section 13(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290047) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 95(d): inserted, on 16 September 2011, by [section 13(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290047) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1593,8 +1596,8 @@ A person does not infringe a registered trade mark if, in accordance with honest
 
 <details><summary>Amendment history</summary>
 
-- Section 96(1)(b): substituted, on 16 September 2011, by [section 14](../2011/71-trade-marks-amendment-act-2011.md#DLM2353604) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 96(1)(c): added, on 16 September 2011, by [section 14](../2011/71-trade-marks-amendment-act-2011.md#DLM2353604) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 96(1)(b): replaced, on 16 September 2011, by [section 14](../2011/71-trade-marks-amendment-act-2011.md#DLM2353604) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 96(1)(c): inserted, on 16 September 2011, by [section 14](../2011/71-trade-marks-amendment-act-2011.md#DLM2353604) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1609,7 +1612,7 @@ A trade mark registered in respect of goods is not infringed by its use in relat
 
 <details><summary>Amendment history</summary>
 
-- Section 97: substituted, on 16 September 2011, by [section 15](../2011/71-trade-marks-amendment-act-2011.md#DLM2290048) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 97: replaced, on 16 September 2011, by [section 15](../2011/71-trade-marks-amendment-act-2011.md#DLM2290048) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -1637,7 +1640,7 @@ A trade mark registered in respect of goods is not infringed by its use in relat
 
 <details><summary>Amendment history</summary>
 
-- Section 97A: substituted, on 16 September 2011, by [section 16](../2011/71-trade-marks-amendment-act-2011.md#DLM2290050) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 97A: replaced, on 16 September 2011, by [section 16](../2011/71-trade-marks-amendment-act-2011.md#DLM2290050) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -2216,7 +2219,7 @@ An enforcement officer must, to the extent that is reasonably practicable, promo
 
 (5) The enforcement officer may, before leaving the place, seize any thing already identified by him or her before the revocation of consent as a thing that he or she has reasonable grounds to believe is evidence of, or of significant relevance to the investigation of, an offence under this Act.
 
-(6) If a member of the Police assists an enforcement officer, nothing in this section prevents that member of the Police from exercising any power ordinarily exercisable by him or her.
+(6) If a constable assists an enforcement officer, nothing in this section prevents that constable from exercising any power ordinarily exercisable by him or her.
 
 (7) [Sections 134P to 134S](#DLM4124325) contain further provisions that apply to an enforcement officer's power of entry and examination.
 
@@ -2236,11 +2239,11 @@ An enforcement officer must, to the extent that is reasonably practicable, promo
 
 <a id="DLM4124386"></a>
 
-#### 134F Enforcement officer or member of Police may apply for search warrant
+#### 134F Enforcement officer or constable may apply for search warrant
 
-(1) An enforcement officer or a member of the Police may apply for a search warrant to search a place or thing.
+(1) An enforcement officer or a constable may apply for a search warrant to search a place or thing.
 
-(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or any Registrar of a District Court (not being a member of the Police) (the **issuing officer**) may, on an application by an enforcement officer or a member of the Police, issue a search warrant to search a place or thing if the issuing officer is satisfied that there are reasonable grounds for believing that—
+(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or any Registrar of a District Court (not being a constable) (the **issuing officer**) may, on an application by an enforcement officer or a constable, issue a search warrant to search a place or thing if the issuing officer is satisfied that there are reasonable grounds for believing that—
 
 - (a) an offence under this Act has been, or is being, committed at the place or involving the thing; or
 - (b) there is at, in, on, over, or under the place or thing, any thing that is—
@@ -2318,7 +2321,7 @@ An enforcement officer must, to the extent that is reasonably practicable, promo
 
 (1) Every search warrant issued must be in the prescribed form.
 
-(2) Every search warrant issued must be directed generally to every enforcement officer and every member of the Police.
+(2) Every search warrant issued must be directed generally to every enforcement officer and every constable.
 
 (3) A search warrant—
 
@@ -2441,7 +2444,7 @@ A search warrant is executed when the person executing the warrant—
 - (f) bring in or on to the place or thing and use any equipment, make use of any equipment found on the place or thing, or extract electricity from the place or thing for the purposes of operating the equipment that the person executing the warrant determines may lawfully be used:
 - (g) copy any document, or part of a document, that the person executing the warrant determines may lawfully be copied.
 
-(3) If a member of the Police is assisting another person executing the warrant, that member of the Police may exercise any power ordinarily exercisable by him or her.
+(3) If a constable is assisting another person executing the warrant, that constable may exercise any power ordinarily exercisable by him or her.
 
 (4) The person executing the warrant must—
 
@@ -2794,7 +2797,7 @@ An enforcement officer to whom any document is produced for inspection under an 
 
 #### 134ZB Powers of Police
 
-Every member of the Police has all, and may exercise any, of the powers of an enforcement officer under this subpart.
+Every constable has all, and may exercise any, of the powers of an enforcement officer under this subpart.
 
 <details><summary>Amendment history</summary>
 
@@ -2818,7 +2821,7 @@ Every member of the Police has all, and may exercise any, of the powers of an en
 
 (2) Any assertion of a privilege against self-incrimination must be based on [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006.
 
-(3) If any individual refuses to produce a document on the ground that it is a privileged communication under [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006, an enforcement officer or a member of the Police may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, in respect of any such application, the individual must offer sufficient evidence to enable the District Court Judge to assess whether self-incrimination would be reasonably likely if the individual produced the document.
+(3) If any individual refuses to produce a document on the ground that it is a privileged communication under [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006, an enforcement officer or a constable may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, in respect of any such application, the individual must offer sufficient evidence to enable the District Court Judge to assess whether self-incrimination would be reasonably likely if the individual produced the document.
 
 (4) To avoid doubt, nothing in this section affects the application of [section 65](../2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 (which relates to waiver of privilege) in respect of the privilege against self-incrimination that a person may have under [section 60](../2006/69-evidence-act-2006.md#DLM393672) of that Act.
 
@@ -2849,9 +2852,9 @@ Every member of the Police has all, and may exercise any, of the powers of an en
 - (a) to prevent the examination under [section 134D](#DLM4124321), or the search under a warrant issued under [section 134F](#DLM4124386), or to refuse production under an order made under [section 134Y](#DLM4124372), of any communication or information to which the privilege would apply if it were sought to be disclosed in a criminal proceeding; and
 - (b) to require the return of any such communication or information if it is seized by a person exercising the power of examination under [section 134D](#DLM4124321) or search under a warrant issued under [section 134F](#DLM4124386) pending determination of the claim to privilege.
 
-(5) If a person asserts a claim to privilege under this section in respect of any communication or information, an enforcement officer or a member of the Police may apply to a District Court Judge for an order determining whether or not the claim to privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
+(5) If a person asserts a claim to privilege under this section in respect of any communication or information, an enforcement officer or a constable may apply to a District Court Judge for an order determining whether or not the claim to privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
 
-(6) A District Court Judge may, on the application of an enforcement officer or a member of the Police, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under [section 67(1)](../2006/69-evidence-act-2006.md#DLM393679) of the Evidence Act 2006, be disallowed in a proceeding.
+(6) A District Court Judge may, on the application of an enforcement officer or a constable, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under [section 67(1)](../2006/69-evidence-act-2006.md#DLM393679) of the Evidence Act 2006, be disallowed in a proceeding.
 
 (7) [Section 65](../2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 (which relates to waiver of privilege) applies in respect of any privilege under this section.
 
@@ -2865,7 +2868,7 @@ Every member of the Police has all, and may exercise any, of the powers of an en
 
 #### 134ZE Disclosure of information
 
-(1) The chief executive (or any employee of the Ministry authorised in that behalf), the chief executive of the New Zealand Customs Service (or any employee of the New Zealand Customs Service authorised in that behalf), and the Commissioner of Police (or any member of the Police authorised in that behalf) may disclose information to each other, on request, for the purpose of investigating and prosecuting offences under this Act.
+(1) The chief executive (or any employee of the Ministry authorised in that behalf), the chief executive of the New Zealand Customs Service (or any employee of the New Zealand Customs Service authorised in that behalf), and the Commissioner of Police (or any constable authorised in that behalf) may disclose information to each other, on request, for the purpose of investigating and prosecuting offences under this Act.
 
 (2) Information obtained under subsection (1) must not be disclosed except—
 
@@ -2887,8 +2890,8 @@ Every member of the Police has all, and may exercise any, of the powers of an en
 (1) This section applies to—
 
 - (a) an enforcement officer:
-- (b) a person who assists an enforcement officer or a member of the Police under this subpart:
-- (c) a member of the Police who exercises any power of an enforcement officer under this subpart.
+- (b) a person who assists an enforcement officer or a constable under this subpart:
+- (c) a constable who exercises any power of an enforcement officer under this subpart.
 
 (2) No person to whom this section applies is liable for any act done or omitted to be done by the person in the performance or intended performance of his or her functions or the exercise or intended exercise of his or her powers under this Act if the person acted—
 
@@ -2949,7 +2952,7 @@ Nothing in [sections 137 to 141](#DLM165059) applies in relation to any infringi
 
 <details><summary>Amendment history</summary>
 
-- Section 136: substituted, on 16 September 2011, by [section 20](../2011/71-trade-marks-amendment-act-2011.md#DLM2353611) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 136: replaced, on 16 September 2011, by [section 20](../2011/71-trade-marks-amendment-act-2011.md#DLM2353611) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -3066,7 +3069,7 @@ The chief executive may reinstate an accepted notice suspended under [section 13
 
 <details><summary>Amendment history</summary>
 
-- Section 140: substituted, on 16 September 2011, by [section 22](../2011/71-trade-marks-amendment-act-2011.md#DLM2290108) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 140: replaced, on 16 September 2011, by [section 22](../2011/71-trade-marks-amendment-act-2011.md#DLM2290108) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -3429,7 +3432,7 @@ A Customs officer to whom any document is produced for inspection under an order
 
 (2) Any assertion of a privilege against self-incrimination must be based on [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006.
 
-(3) If any individual refuses to produce any information or document or to answer any question on the ground that it is a privileged communication under [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006, a Customs officer or a member of the Police may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, in respect of any such application, the individual must offer sufficient evidence to enable the District Court Judge to assess whether self-incrimination would be reasonably likely if the individual produced the information or the document or answered the question.
+(3) If any individual refuses to produce any information or document or to answer any question on the ground that it is a privileged communication under [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006, a Customs officer or a constable may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, in respect of any such application, the individual must offer sufficient evidence to enable the District Court Judge to assess whether self-incrimination would be reasonably likely if the individual produced the information or the document or answered the question.
 
 (4) To avoid doubt, nothing in this section affects the application of [section 65](../2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 (which relates to waiver of privilege) in respect of the privilege against self-incrimination that a person may have under [section 60](../2006/69-evidence-act-2006.md#DLM393672) of that Act.
 
@@ -3462,9 +3465,9 @@ A Customs officer to whom any document is produced for inspection under an order
 - (b) to prevent the search of any such communication or information; and
 - (c) to require the return of any such communication or information if it is seized by a person exercising a power of search pending determination of the claim to privilege.
 
-(5) If a person asserts a claim to privilege under this section in respect of any communication or information, a Customs officer or a member of the Police may apply to a District Court Judge for an order determining whether the claim to privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
+(5) If a person asserts a claim to privilege under this section in respect of any communication or information, a Customs officer or a constable may apply to a District Court Judge for an order determining whether the claim to privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
 
-(6) A District Court Judge may, on the application of a Customs officer or a member of the Police, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under [section 67(1)](../2006/69-evidence-act-2006.md#DLM393679) of the Evidence Act 2006, be disallowed in a proceeding.
+(6) A District Court Judge may, on the application of a Customs officer or a constable, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under [section 67(1)](../2006/69-evidence-act-2006.md#DLM393679) of the Evidence Act 2006, be disallowed in a proceeding.
 
 (7) [Section 65](../2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 (which relates to waiver of privilege) applies in respect of any privilege under this section.
 
@@ -3799,7 +3802,7 @@ The decision to which an appeal under this Act relates remains in full force pen
 
 <details><summary>Amendment history</summary>
 
-- Section 175: substituted, on 16 September 2011, by [section 24](../2011/71-trade-marks-amendment-act-2011.md#DLM2353613) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 175: replaced, on 16 September 2011, by [section 24](../2011/71-trade-marks-amendment-act-2011.md#DLM2353613) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -3942,8 +3945,8 @@ The register must contain the following:
 
 <details><summary>Amendment history</summary>
 
-- Section 182(b): substituted, on 15 December 2005, by [section 15](../2005/116-trade-marks-amendment-act-2005.md#DLM362649) of the Trade Marks Amendment Act 2005 (2005 No 116).
-- Section 182(d): substituted, on 16 September 2011, by [section 25](../2011/71-trade-marks-amendment-act-2011.md#DLM2290126) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 182(b): replaced, on 15 December 2005, by [section 15](../2005/116-trade-marks-amendment-act-2005.md#DLM362649) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 182(d): replaced, on 16 September 2011, by [section 25](../2011/71-trade-marks-amendment-act-2011.md#DLM2290126) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -4255,8 +4258,8 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - Section 199(b)(ia): inserted, on 16 September 2011, by [section 26(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(c) heading: repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(c): repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 199(e)(i): substituted, on 16 September 2011, by [section 26(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 199(j): substituted, on 16 September 2011, by [section 26(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(e)(i): replaced, on 16 September 2011, by [section 26(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(j): replaced, on 16 September 2011, by [section 26(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -4389,7 +4392,7 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 <details><summary>Amendment history</summary>
 
 - Section 208(2): amended, on 22 October 2003, by [section 3](../2003/100-trade-marks-amendment-act-2003.md#DLM218849) of the Trade Marks Amendment Act 2003 (2003 No 100).
-- Section 208(5): substituted, on 15 December 2005, by [section 18](../2005/116-trade-marks-amendment-act-2005.md#DLM362652) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 208(5): replaced, on 15 December 2005, by [section 18](../2005/116-trade-marks-amendment-act-2005.md#DLM362652) of the Trade Marks Amendment Act 2005 (2005 No 116).
 
 </details>
 
@@ -4507,7 +4510,7 @@ This is a reprint of the Trade Marks Act 2002 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -4517,6 +4520,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
+
 [Trade Marks Amendment Act 2012](../2012/20-trade-marks-amendment-act-2012.md#DLM4015202) (2012 No 20)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -4524,8 +4529,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 [Trade Marks Amendment Act 2011](../2011/71-trade-marks-amendment-act-2011.md#DLM2290000) (2011 No 71)
 
 [Trade Marks Amendment Act 2005](../2005/116-trade-marks-amendment-act-2005.md#DLM362630) (2005 No 116)
-
-Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111): [section 5](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220360)
 
 [Trade Marks Amendment Act 2003](../2003/100-trade-marks-amendment-act-2003.md#DLM218843)(2003 No 100)
 
