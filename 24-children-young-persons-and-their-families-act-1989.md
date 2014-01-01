@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 27 May 1989
 
@@ -164,6 +164,7 @@ An Act to reform the law relating to children and young persons who are in need 
 **working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in a year and ending with 15 January in the following year; and
 - (c) in relation to a requirement to file a document with any court or to supply a document before a sitting of any court,—
   - (i) the day observed as the anniversary of the province in which the court is situated; and
@@ -235,6 +236,7 @@ but nothing in this subsection shall—
 - Section 2(1) **traffic offence**: substituted, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 2(1) **traffic offence** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) **working day**: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(2): substituted, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -3691,7 +3693,7 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 - (a) a registered medical practitioner holding a psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry; or
 - (b) a registered psychologist; or
 - (c) a person appointed by the court for the purpose, being a person whom the court is satisfied—
-  - (i) is entitled to practice as a psychologist, or in the speciality of psychological medicine or psychiatry, in that person's country of permanent residence; and
+  - (i) is entitled to practise as a psychologist, or in the speciality of psychological medicine or psychiatry, in that person's country of permanent residence; and
   - (ii) has qualifications that, in the view of the appropriate registering body in New Zealand, are at least equivalent to those required of a person referred to in paragraph (a) or paragraph (b).
 
 (4) Every child or young person who is examined under [section 178(1)](#DLM151614) is, where practicable, entitled to have present during that examination 1 adult—
@@ -5665,7 +5667,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 - (a) the child or young person is likely to abscond; or
 - (b) the child or young person may commit further offences; or
-- (c) it is necessary to prevent the loss or destruction of evidence relating to the offence with which the child or young person is charged or prevent interference with any witness in respect of any such offence; or
+- (c) it is necessary to prevent the loss or destruction of evidence relating to the offence with which the child or young person is charged or prevent interference with any witness in respect of any such offence.
 
 (2) The court shall not make an order under [section 238(1)(e)](#DLM152948) for the detention of a young person in Police custody unless the court is satisfied—
 
@@ -5681,7 +5683,6 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - Section 239(1): amended, on 1 October 2010, by [section 8](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581868) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 239(1): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 239(1)(c): amended, on 4 September 2013, by [section 41(5)](../2013/66-bail-amendment-act-2013.md#DLM4454301) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 239(2): amended, on 1 October 2010, by [section 7(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(2)(a): amended, on 1 October 2010, by [section 7(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(2)(b): amended, on 1 October 2010, by [section 7(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -8503,7 +8504,7 @@ So far as practicable the sittings of a Youth Court shall be so arranged that—
 
 (1) Where the court makes a finding that a charge against a young person is proved, the court may, before making any order under [section 283](#DLM153436), obtain a report from a social worker.
 
-(2) The court shall not make an order under paragraph (ja) or paragraph (jb) or paragraph (jc) paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (o) of [section 283](#DLM153436), or under [section 296G](#DLM3275488), unless a report from a social worker is first obtained by the court.
+(2) The court shall not make an order under paragraph (ja) or paragraph (jb) or paragraph (jc) or paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (o) of [section 283](#DLM153436), or under [section 296G](#DLM3275488), unless a report from a social worker is first obtained by the court.
 
 (3) The court shall consider every report furnished to it pursuant to this section.
 
@@ -8527,7 +8528,7 @@ So far as practicable the sittings of a Youth Court shall be so arranged that—
 
 #### 335 Report to be accompanied by plan
 
-(1) Every report required under [section 334](#DLM154055) in relation to any order proposed to be made under paragraph (ja) or paragraph (jb) or paragraph (jc) paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436), or under [section 296G](#DLM3275488), shall be accompanied by a plan containing details of how that order is to be implemented, including details of—
+(1) Every report required under [section 334](#DLM154055) in relation to any order proposed to be made under paragraph (ja) or paragraph (jb) or paragraph (jc) or paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436), or under [section 296G](#DLM3275488), shall be accompanied by a plan containing details of how that order is to be implemented, including details of—
 
 - (a) the arrangements that would be made for the care and control of the young person during the period in which the young person would be in the custody, or under the supervision, of the chief executive or any other person or organisation; and
 - (b) the nature of any programme that would be provided to the young person during that period.
@@ -9262,12 +9263,14 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 (3) In calculating, for the purposes of subsection (2), the period for which a child or young person has been kept in secure care, any period spent in secure care on any of the following days shall not be included:
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, Waitangi Day, Christmas Day, Boxing Day, New Year's Day, or the second day of January:
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 - (b) the day observed as the anniversary of the province in which the residence in which the child or young person is detained is situated:
 - (c) any day that is a public holiday in the place in which that residence is situated.
 
 <details><summary>Amendment history</summary>
 
 - Section 370(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 370(3)(ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -11797,6 +11800,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Bail Amendment Act 2013 (2013 No 66): [section 41](../2013/66-bail-amendment-act-2013.md#DLM4454301)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 109](../2013/53-psychoactive-substances-act-2013.md#DLM5043147)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 416](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982)
 
