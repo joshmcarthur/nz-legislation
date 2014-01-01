@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 19 December 2001
 
@@ -315,7 +315,8 @@ In this Act, unless the context otherwise requires,—
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 - (c) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (d) if 1 January in any year falls on a Friday, the following Monday; and
-- (e) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
+- (e) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday; and
+- (f) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday
 
 **works** includes—
 
@@ -362,6 +363,8 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **TSO provider's TSO-qualified revenue**: repealed, on 1 July 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/27-canterbury-earthquake-tax-administration-act-order-2011.md) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **TSP** or **telecommunications service provider**: repealed, on 22 December 2006, by [section 5(11)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401952) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 **wireless works**: inserted, on 1 July 2011, by [section 26(3)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 **working day** paragraph (e): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5 **working day** paragraph (f): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -9463,6 +9466,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Telecommunications Amendment Act 2013](../2013/136-telecommunications-amendment-act-2013.md#DLM5628000) (2013 No 136)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
