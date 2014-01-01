@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 4 June 1996
 
@@ -3477,7 +3477,7 @@ Section 79AC is repealed on 1 July 2015 (but without affecting any amendments it
 
 - (a) an Order in Council made under [section 77(1)](#DLM378628); and
 - (b) an Order in Council made under [section 79(1)](#DLM378630); and
-- (ba) an Order in Council made under [section 79AA(2)](#DLM2939401); and
+- (ba) *\[Repealed\]*
 - (c) an Order in Council made under [section 79A(1)](#DLM378643) that has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)).
 
 (1A) An Order in Council to which this section applies must,—
@@ -3494,7 +3494,7 @@ Section 79AC is repealed on 1 July 2015 (but without affecting any amendments it
 <details><summary>Amendment history</summary>
 
 - Section 80(1): substituted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 80(1)(ba): inserted, on 29 April 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
+- Section 80(1)(ba): repealed, on 1 January 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 - Section 80(1A): inserted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(2): amended, on 1 August 2008, by [section 49(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(3): amended, on 1 August 2008, by [section 49(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -11833,7 +11833,7 @@ Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 13(2)](../2011/
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md), [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md)
+Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
