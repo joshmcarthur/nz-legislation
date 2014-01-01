@@ -10,9 +10,9 @@ gazetted: "2011-04-05"
 
 # Securities Act (Genesis Energy Limited) Exemption Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/87/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/87/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2013
+**Version as at:** 1 January 2014
 
 **Former title:** Securities Act (Genesis Power Limited) Exemption Notice 2011
 
@@ -24,6 +24,7 @@ This notice is administered by the Financial Markets Authority.
 
 <details><summary>Amendment history</summary>
 
+- Securities Act (Genesis Energy Limited) Exemption Notice 2011: expired, on 1 January 2014, by [clause 3](#DLM3632137).
 - Notice name: amended, on 21 November 2013, by [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 
 </details>
@@ -223,7 +224,7 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - the pro-forma statement provides prospective investors with information comparing the financial position of the Genesis Energy Group in the interim statement of financial position as at 31 December 2010 with the financial position of the Genesis Energy Group as if the acquisition of the Tekapo stations had been completed as at 31 December 2010. This will provide investors with more accurate information about the financial position of the Genesis Energy Group:
 - the conditions of the exemptions from [regulation 26(1)(a) and (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) require a clear explanation about the nature of the pro-forma statement, the basis on which the value of the Tekapo stations recognised in the pro forma statement was determined, and whether or not the pro-forma statement is prepared on a basis consistent with the requirements of GAAP as it would apply to financial statements.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 April 2011.
 
@@ -244,3 +245,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
+
+Securities Act (Genesis Energy Limited) Exemption Notice 2011 (SR 2011/87): [clause 3](#DLM3632137)
