@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 17 October 2011
 
@@ -269,16 +269,18 @@ and **private prosecutor** has a corresponding meaning
 
 **victim** has the meaning given to it in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims' Rights Act 2002
 
-**working day** means a day that is not—
+**working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
-- (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
 
 1957 No 87 [s 2](../1957/87-summary-proceedings-act-1957.md#DLM310749)
 
 <details><summary>Amendment history</summary>
 
 - Section 5 **imprisonable offence**: inserted, on 1 July 2013, by [section 4](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785517) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 5 **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -2464,7 +2466,7 @@ If a retrial or rehearing is ordered under [section 125](#DLM3865749) or [126](#
 
 #### 136 Procedure if charge amended during trial
 
-(1) Despite [sections 21](#DLM3360063) and [133](#DLM3360218), during the trial a charge may be amended to substitute one offence for another offence only if—
+(1) Despite [sections 21](#DLM3360063) and [133](#DLM3360222), during the trial a charge may be amended to substitute one offence for another offence only if—
 
 - (a) there appears to be a variance between the proof and the charge; and
 - (b) the amendment will make the charge fit with the proof.
@@ -6042,8 +6044,8 @@ A District Court presided over by 1 or more Community Magistrates has, in exerci
 
 (1) A District Court presided over by 1 or more Justices or 1 or more Community Magistrates may—
 
-- (a) receive a plea under [section 37](#DLM3360583) from a defendant charged with an offence that is not a category 4 offence:
-- (b) require a plea under [section 39](#DLM3360585) from a defendant charged with an offence that is not a category 4 offence.
+- (a) receive a plea under [section 37](#DLM3865718) from a defendant charged with an offence that is not a category 4 offence:
+- (b) require a plea under [section 39](#DLM3865720) from a defendant charged with an offence that is not a category 4 offence.
 
 (2) If the defendant indicates to the court exercising the power under subsection (1) that he or she wishes to plead guilty to an offence, the defendant must be brought before a Judge to enter a plea.
 
@@ -16451,6 +16453,8 @@ Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/
 [Criminal Procedure Amendment Act 2013](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785500) (2013 No 25)
 
 Criminal Procedure Act Commencement Order 2013 (SR 2013/162)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Electronic Identity Verification Act 2012 (2012 No 123): [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925)
 
