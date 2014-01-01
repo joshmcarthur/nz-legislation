@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 17 December 1992
 
@@ -262,6 +262,7 @@ The purposes of this Act are—
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year
 
 **works**—
@@ -391,6 +392,7 @@ and, in this definition,—
 - Section 2(1) **trainee**: repealed, on 1 April 2010, by [section 6(4)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **Transpower**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **works** paragraph (b): substituted, on 1 November 2010, by [section 162(2)](../2010/116-electricity-industry-act-2010.md#DLM2634602) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(2): repealed, on 1 April 2010, by [section 6(9)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -1090,7 +1092,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 - (b) the local authority or other body with jurisdiction over the road to which the works relate; and
 - (c) any owner referred to in [section 25(1)(b)](#DLM282475).
 
-(5) Subsection (1) does not apply to the construction of works that are intended to convey, or are associated with, electricity at a voltage of more than 110 KV and a capacity of more than 100 MVA.
+(5) Subsection (1) does not apply to the construction of works that are intended to convey, or are associated with, electricity at a voltage of more than 110 kV and a capacity of more than 100 MVA.
 
 (6) In subsection (5), **works** means works located at or above ground level in, on, along, over, or across a road, but does not include works suspended above a road.
 
@@ -5601,7 +5603,7 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 - (b) provide that proof of compliance with—
   - (i) any electrical code of practice, or any part of such a code; or
   - (ia) any official standard, or any part of an official standard; or
-  - (ii) any approved code of practice for the time being in force pursuant to section 20A of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
+  - (ii) any approved code of practice for the time being in force pursuant to [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
 
   shall be proof of compliance with such provisions of the regulations as are specified in the regulations.
 
@@ -7977,13 +7979,9 @@ This Act amends the Electricity Act 1992.
 
 see section 2
 
-<a id="DLM3164409"></a>
-
 #### 1 Title
 
 This Act is the [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924904).
-
-<a id="DLM3164410"></a>
 
 #### 2 Commencement
 
@@ -8018,6 +8016,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
