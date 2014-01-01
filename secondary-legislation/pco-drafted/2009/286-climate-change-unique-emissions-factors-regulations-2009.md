@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2013-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2013
+**Version as at:** 1 January 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,7 +22,7 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -377,10 +377,10 @@ A coal participant using the standard testing option to calculate a unique emiss
   - (iv) ISO 1928:1995 (gross calorific value); and
 - (c) calculate the emissions factor for carbon dioxide for the class of coal in accordance with the following formula:
 
-  |  |  |  |  |
-  | --- | --- | --- | --- |
-  | EF<sub>CO2</sub> | = | m<sub>C</sub> × | EF<sub>C</sub> |
-  |  | CV |  |  |
+  |  |  |  |
+  | --- | --- | --- |
+  | EF<sub>CO2</sub> = m<sub>C</sub> × |  | EF<sub>C</sub> |
+  |  | CV |  |
 
   where—
 
@@ -482,7 +482,7 @@ where—
 
   |  |  |  |
   | --- | --- | --- |
-  | mr<sub>CH4</sub> | = | 0.016 × P × F × C |
+  | mr<sub>CH4</sub> = |  | 0.016 × P × F × C |
   |  | R × T |  |
 
   where—
@@ -503,16 +503,16 @@ where—
 
 - (f) calculate the unique emissions factor for the category of coal in accordance with the following formula:
 
-  |  |  |  |  |  |
-  | --- | --- | --- | --- | --- |
-  | UEF | = |  | EF<sub>P</sub> + | (21× mr<sub>CH4</sub> × t) |
-  |  |  | A |  |  |
+  |  |  |  |
+  | --- | --- | --- |
+  | UEF = EF<sub>P</sub> + |  | (25× mr<sub>CH4</sub> × t) |
+  |  | A |  |
 
   where—
 
   *A* is the total tonnes of coal mined from the relevant coal mine, as recorded under paragraph (a)
 
-  *EF<sub>P</sub>* is 0.0336, the emissions factor for post-mining in tonnes of carbon dioxide equivalent gases per tonne of coal mined (tCO<sub>2</sub>e/t)
+  *EF<sub>P</sub>* is 0.0400, the emissions factor for post-mining in tonnes of carbon dioxide equivalent gases per tonne of coal mined (tCO<sub>2</sub>e/t)
 
   *mr<sub>CH4</sub>* is the rate of CH<sub>4</sub> emitted in tonnes released per hour as calculated under paragraph (e)
 
@@ -526,6 +526,13 @@ where—
   - (iii) any other information required by the recognised verifier as necessary to provide verification of the unique emissions factor for the purposes of [regulation 24](#DLM2378508).
 
 (2) For the purposes of subclause (1), sampling and measuring must be undertaken using devices that are regularly maintained and calibrated.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(f) formula: amended, on 1 January 2014, by [regulation 5(a)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575310) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 12(1)(f) formula item EF<sub>P</sub>: amended, on 1 January 2014, by [regulation 5(b)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575310) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+
+</details>
 
 ### Purchasing natural gas
 
@@ -611,7 +618,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 - (c) measure the tonnes of steam produced per hour at, or downstream of, each separation point, or if the system has multiple steam transmission lines, then at each mix point; and
 - (d) calculate the emissions factor for each steam separation point or mix point in accordance with the following formula:
 
-  EF<sub>S</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 21)
+  EF<sub>S</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
 
   where—
 
@@ -623,10 +630,10 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 - (e) calculate the unique emissions factor for the class of geothermal fluid in accordance with the following formula:
 
-  |  |  |  |  |  |
-  | --- | --- | --- | --- | --- |
-  | UEF | = | ∑(EF<sub>S</sub> × A) | − | EF<sub>R</sub> |
-  | ∑(A) |  |  |  |  |
+  |  |  |  |  |
+  | --- | --- | --- | --- |
+  | UEF = |  | ∑(EF<sub>S</sub> × A) | − EF<sub>R</sub> |
+  |  | ∑(A) |  |  |
 
   where—
 
@@ -652,7 +659,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 - (b) have the tests referred to in subclause (1)(b) carried out on each of the samples of the steam condensate by a person or laboratory that is accredited as complying with that subclause; and
 - (c) calculate an emissions factor for the reinjected condensate in accordance with the following formula:
 
-  EF<sub>R</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 21)
+  EF<sub>R</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
 
   where—
 
@@ -670,6 +677,13 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
   - (ii) if the system has multiple steam transmission lines, at a point where a good mixed sample of the steam can be obtained:
 - (c) the calculation of steam quantities must be conducted on a continuous basis and in accordance with ISO 5167–1:2003.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1)(d) formula: amended, on 1 January 2014, by [regulation 6(1)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575311) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 16(2)(c) formula: amended, on 1 January 2014, by [regulation 6(2)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575311) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+
+</details>
+
 <a id="DLM2378487"></a>
 
 #### 17 Requirements for applications for unique emissions factor approval for geothermal fluid use calculated by reference to non-condensable gas concentrations
@@ -684,7 +698,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
   - (ii) standard chemistry titration analysis methods (to determine CO<sub>2</sub> content); and
 - (c) calculate the emissions factor for the 2-phase fluid in accordance with the following formula:
 
-  EF<sub>fluid</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 21)
+  EF<sub>fluid</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
 
   where—
 
@@ -720,7 +734,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 - (b) have the tests referred to in subclause (1)(b) carried out on each of the samples of the single-phase geothermal fluid by a person or laboratory that is accredited as complying with that subclause; and
 - (c) calculate an emissions factor for the reinjected single-phase geothermal fluid in accordance with the following formula:
 
-  EF<sub>T</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 21)
+  EF<sub>T</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
 
   where—
 
@@ -729,6 +743,13 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
   *m<sub>CH4</sub>* is the mean mass fraction of CH<sub>4</sub> in the samples of the single-phase geothermal fluid as determined by reference to the results of the tests referred to in paragraph (b) and expressed in tCH<sub>4</sub>/t fluid
 
   *m<sub>CO2</sub>* is the mean mass fraction of CO<sub>2</sub> in the samples of the single-phase geothermal fluid as determined by reference to the results of the tests referred to in paragraph (b) and expressed in tCO<sub>2</sub>/t fluid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1)(c) formula: amended, on 1 January 2014, by [regulation 7(1)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575312) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 17(2)(c) formula: amended, on 1 January 2014, by [regulation 7(2)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575312) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+
+</details>
 
 ### Combusting used oil, waste oil, used tyres, or waste
 
@@ -776,7 +797,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
   |  |  |  |
   | --- | --- | --- |
-  | EF<sub>CO2</sub> | = | m<sub>C</sub> × EF<sub>C</sub> × m<sub>NB</sub> |
+  | EF<sub>CO2</sub> = |  | m<sub>C</sub> × EF<sub>C</sub> × m<sub>NB</sub> |
   |  | CV |  |
 
   where—
@@ -889,7 +910,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
   |  |  |  |
   | --- | --- | --- |
-  | mr<sub>gas type</sub> | = | mw<sub>gas type</sub> × P × F × C |
+  | mr<sub>gas type</sub> = |  | mw<sub>gas type</sub> × P × F × C |
   |  | R × T |  |
 
   where—
@@ -913,7 +934,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
   |  |  |  |
   | --- | --- | --- |
-  | UEF | = | (mr<sub>CO2</sub> × m<sub>NB</sub> × t) + (mr<sub>CH4</sub> × 21 × t) + (mr<sub>N2O</sub> × 310 × t) |
+  | UEF = |  | (mr<sub>CO2</sub> × m<sub>NB</sub> × t) + (mr<sub>CH4</sub> × 25 × t) + (mr<sub>N2O</sub> × 298 × t) |
   |  | H |  |
 
   where—
@@ -934,16 +955,20 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
 (2) For the purposes of subclause (1)(c), H must be calculated in accordance with either of the following formulae, as relevant:
 
-|  |  |
-| --- | --- |
-| (a) | H = A × CV |
-|  | where—<br>- (A) is the total tonnes of the class of fuel combusted by the particular equipment during the measurement period as recorded under [regulation 22(1)(a)](#DLM2378500) or 22(2)(a)(i)<br>- (CV) is the mean gross calorific value of the fuel samples as recorded under regulation 22(1)(b) or as determined by reference to the results of the tests referred to in regulation 22(2)(a)(iii)(A) or (B); or |
-
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| (b) | H | = | D | − | B × CV |
-|  | U |  |  |  |  |
-| - where—<br>- (B) is,—<br>- (a) if the class relates to used or waste oil, the total number of tonnes of obligation fuel component of the used or waste oil combusted in the particular equipment during the measurement period, as recorded under regulation 22(2)(b)(iii)(A); and<br>- (b) in any other case, zero<br>- (CV) is,—<br>- (a) if the class relates to used or waste oil, the weighted average calorific value of the used or waste oil as calculated by reference to the information recorded under regulation 22(2)(b)(iii)(B); and<br>- (b) in any other case, zero<br>- (D) is the energy output in terajoules produced by the particular equipment through its combustion of the class of fuel during the measurement period as recorded in regulation 22(2)(b)(i)<br>- (U) is the gross efficiency of the particular equipment during the measurement period as estimated under regulation 22(2)(b)(ii). |  |  |  |  |  |
+| (a) | H = A × CV |  |  |  |  |
+|  | where—<br>- (A) is the total tonnes of the class of fuel combusted by the particular equipment during the measurement period as recorded under [regulation 22(1)(a)](#DLM2378500) or 22(2)(a)(i)<br>- (CV) is the mean gross calorific value of the fuel samples as recorded under regulation 22(1)(b) or as determined by reference to the results of the tests referred to in regulation 22(2)(a)(iii)(A) or (B); or |  |  |  |  |
+| (b) |  | H = |  | D | − B × CV |
+|  |  |  | U |  |  |
+|  | where—<br>- (B) is,—<br>- (a) if the class relates to used or waste oil, the total number of tonnes of obligation fuel component of the used or waste oil combusted in the particular equipment during the measurement period, as recorded under [regulation 22(2)(b)(iii)(A)](#DLM2378500); and<br>- (b) in any other case, zero<br>- (CV) is,—<br>- (a) if the class relates to used or waste oil, the weighted average calorific value of the used or waste oil as calculated by reference to the information recorded under regulation 22(2)(b)(iii)(B); and<br>- (b) in any other case, zero<br>- (D) is the energy output in terajoules produced by the particular equipment through its combustion of the class of fuel during the measurement period as recorded in regulation 22(2)(b)(i)<br>- (U) is the gross efficiency of the particular equipment during the measurement period as estimated under regulation 22(2)(b)(ii). |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1)(c) formula: amended, on 1 January 2014, by [regulation 8(a)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575313) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 23(1)(c) formula: amended, on 1 January 2014, by [regulation 8(b)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575313) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+
+</details>
 
 ### Operating disposal facility
 
@@ -1005,7 +1030,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
   - (viii) other waste (including plastics, ferrous metals, non-ferrous metals, glass, rubber, rubble, concrete, and potentially hazardous waste); and
 - (c) calculate a unique emissions factor for the class of waste in accordance with the following formula:
 
-  UEF = (1.26 × GW) + (1.512 × NSW) + (0.945 × OPW) + (2.52 × PW) + (0.315 × SSW) + (2.709 × TMW) + (1.512 × TXW)
+  UEF = (1.50 × GW) + (1.80 × NSW) + (1.125 × OPW) + (3.00 × PW) + (0.375 × SSW) + (3.225 × TMW) + (1.80 × TXW)
 
   where—
 
@@ -1034,6 +1059,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 <details><summary>Amendment history</summary>
 
 - Regulation 23B: inserted, on 1 January 2011, by [regulation 8](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252822) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Regulation 23B(c) formula: replaced, on 1 January 2014, by [regulation 9](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575314) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
 
 </details>
 
@@ -1067,7 +1093,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 
 - (g) calculate a unique emissions factor for the facility in accordance with the following formula:
 
-  UEF = 1.10 × (1 − C)
+  UEF = 1.31 × (1 − C)
 
   where—
 
@@ -1110,6 +1136,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 <details><summary>Amendment history</summary>
 
 - Regulation 23C: inserted, on 1 January 2011, by [regulation 8](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252822) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Regulation 23C(1)(g) formula: amended, on 1 January 2014, by [regulation 10](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575316) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
 
 </details>
 
@@ -1436,13 +1463,13 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 | **Types of obligation fuel** | **Emissions factor for CH<sub>4</sub> in tCO<sub>2</sub>e/kl** | **Emissions factor for N<sub>2</sub>O in tCO<sub>2</sub>e/kl** |
 | --- | --- | --- |
-| Regular petrol, as defined in [regulation 4(1)(a)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632)of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.014 | 0.015 |
-| Premium petrol, as defined in [regulation 4(1)(b)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.014 | 0.016 |
-| Automotive diesel and marine diesel, as defined in [regulation 4(1)(c) and (d)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.003 | 0.044 |
-| Aviation spirit, as defined in [regulation 4(1)(e)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.001 | 0.020 |
-| Jet fuel, as defined in [regulation 4(1)(f)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.001 | 0.022 |
-| Light fuel oil, as defined in [regulation 4(1)(g)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.006 | 0.024 |
-| Heavy fuel oil, as defined in [regulation 4(1)(h)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.006 | 0.024 |
+| Regular petrol, as defined in [regulation 4(1)(a)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.017 | 0.014 |
+| Premium petrol, as defined in [regulation 4(1)(b)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632)of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.017 | 0.015 |
+| Automotive diesel and marine diesel, as defined in [regulation 4(1)(c) and (d)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.004 | 0.042 |
+| Aviation spirit, as defined in [regulation 4(1)(e)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.001 | 0.019 |
+| Jet fuel, as defined in [regulation 4(1)(f)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.001 | 0.021 |
+| Light fuel oil, as defined in [regulation 4(1)(g)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.006 | 0.023 |
+| Heavy fuel oil, as defined in [regulation 4(1)(h)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.007 | 0.023 |
 
 <a id="DLM2378523"></a>
 
@@ -1451,10 +1478,10 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 |  |  |
 | --- | --- |
 | **Class** | **Emissions factor tCO<sub>2</sub>e/TJ** |
-| Lignite—all other coalfields, or peat | 93.85 |
-| Lignite—Waimumu or Roxburgh coalfields | 91.04 |
-| Sub-bituminous | 90.26 |
-| Bituminous, including anthracite | 87.01 |
+| Lignite—all other coalfields, or peat | 93.83 |
+| Lignite—Waimumu or Roxburgh coalfields | 91.02 |
+| Sub-bituminous | 90.25 |
+| Bituminous, including anthracite | 86.99 |
 
 <a id="DLM2378525"></a>
 
@@ -1471,9 +1498,17 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 | **Fuel type** | **Methane** <br>**(CO<sub>2</sub>e)** | **Nitrous oxide**<br>**(CO<sub>2</sub>e)** | **Aggregate**<br>**(M+N)** | **Unit** |
 | --- | --- | --- | --- | --- |
-| Coal | 0.01397 | 0.4172 | 0.485 | tCO<sub>2</sub>e/TJ |
-| Natural gas | 0.0265 | 0.0279 | 0.054 | tCO<sub>2</sub>e/TJ |
-| Waste | 0.663 | 1.305 | 1.969 | tCO<sub>2</sub>e/TJ |
+| Coal | 0.01663 | 0.4011 | 0.4177 | tCO<sub>2</sub>e/TJ |
+| Natural gas | 0.0316 | 0.0268 | 0.0584 | tCO<sub>2</sub>e/TJ |
+| Waste | 0.789 | 1.255 | 2.044 | tCO<sub>2</sub>e/TJ |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table 1: replaced, on 1 January 2014, by [regulation 12(1)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575318) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Schedule 1 table 2: replaced, on 1 January 2014, by [regulation 12(2)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575318) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Schedule 1 table 4: replaced, on 1 January 2014, by [regulation 12(3)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575318) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+
+</details>
 
 <a id="DLM3515159"></a>
 
@@ -1520,7 +1555,7 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
@@ -1532,7 +1567,7 @@ This is a reprint of the Climate Change (Unique Emissions Factors) Regulations 2
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
