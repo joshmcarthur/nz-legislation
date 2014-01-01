@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 24 December 2002
 
@@ -240,6 +240,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 **working day** means a day of the week other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
 - (c) if 1 January falls on a Friday, the following Monday; and
 - (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday.
@@ -286,6 +287,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **reserve fund**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **significance** paragraph (a): replaced, on 5 December 2012, by [section 5(8)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **waterworks**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -16704,6 +16706,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Local Government Act 2002 Amendment Act 2013](../2013/124-local-government-act-2002-amendment-act-2013.md#DLM5623500) (2013 No 124)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Local Government (Alcohol Reform) Amendment Act 2012](../2012/121-local-government-alcohol-reform-amendment-act-2012.md#DLM4925704) (2012 No 121)
 
