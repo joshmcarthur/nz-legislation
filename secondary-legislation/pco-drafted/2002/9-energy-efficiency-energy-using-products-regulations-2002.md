@@ -10,9 +10,9 @@ gazetted: "2002-02-07"
 
 # Energy Efficiency (Energy Using Products) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2013
+**Version as at:** 1 January 2014
 
 Silvia Cartwright, Governor-General
 
@@ -91,6 +91,7 @@ In these regulations, unless the context otherwise requires,—
 **working day** means any day of the week other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 20 December in a year and ending with 15 January in the following year.
 
 <details><summary>Amendment history</summary>
@@ -98,6 +99,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **AS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **AS/NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
+- Regulation 3 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -506,6 +508,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Energy Efficiency (Energy Using Products) Amendment Regulations 2013](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029156) (SR 2013/28)
 
