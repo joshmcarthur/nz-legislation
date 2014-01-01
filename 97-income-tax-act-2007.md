@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 1 November 2007
 
@@ -95034,6 +95034,7 @@ In this Act, unless the context requires otherwise,—
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period starting on 25 December in a year and ending on 15 January (both dates inclusive) in the following year
 
 **working owner** means a person who, in relation to a look-through company that is not wholly or mainly engaged in investing money or in holding, or dealing in, shares, securities, investments, or estates or interests in land, ignoring [section HB 1](#DLM3676672) (Look-through companies are transparent),—
@@ -95790,6 +95791,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **widely-held superannuation fund**: substituted, on 1 April 2010, by [section 557(221)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **withdrawal**: repealed, on 1 April 2011, by [section 117(32)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section YA 1 **working owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(47)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **work-related relocation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(222)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **workplace group policy**: inserted, on 1 July 2010, by [section 118(34)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -119459,6 +119461,8 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363)
 
 Education Amendment Act 2013 (2013 No 34): [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
