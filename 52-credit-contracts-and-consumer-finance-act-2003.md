@@ -9,17 +9,17 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 13 October 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -233,6 +233,7 @@ In this Act, unless the context otherwise requires,—
 **working day** means a day of the week other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
 - (c) if 1 January falls on a Friday, the following Monday; and
 - (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday.
@@ -241,6 +242,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 **associated person**: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 5 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -2651,186 +2653,159 @@ The following is information concerning a buy-back transaction as is applicable:
 
 <a id="DLM213549"></a>
 
-###### Administration Act 1969 (1969 No 52)
+#### Administration Act 1969 (1969 No 52)
 
 *Amendment(s) incorporated in the [Act(s)](../1969/52-administration-act-1969.md#DLM392629)*.
 
 <a id="DLM213555"></a>
 
-###### Bills of Exchange Act 1908 (1908 No 15)
+#### Bills of Exchange Act 1908 (1908 No 15)
 
 *Amendment(s) incorporated in the [Act(s)](../1908/15-bills-of-exchange-act-1908.md#DLM137885)*.
 
 <a id="DLM213556"></a>
 
-###### Consumer Guarantees Act 1993 (1993 No 91)
+#### Consumer Guarantees Act 1993 (1993 No 91)
 
 *Amendment(s) incorporated in the [Act(s)](../1993/91-consumer-guarantees-act-1993.md#DLM311052)*.
 
 <a id="DLM213558"></a>
 
-###### Contractual Remedies Act 1979 (1979 No 11)
+#### Contractual Remedies Act 1979 (1979 No 11)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)*.
 
 <a id="DLM213559"></a>
 
-###### Credit (Repossession) Act 1997 (1997 No 85)
+#### Credit (Repossession) Act 1997 (1997 No 85)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)*.
 
 <a id="DLM213573"></a>
 
-###### Department of Justice (Restructuring) Act 1995 (1995 No 39)
+#### Department of Justice (Restructuring) Act 1995 (1995 No 39)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)*.
 
 <a id="DLM213574"></a>
 
-###### Disputes Tribunals Act 1988 (1988 No 110)
+#### Disputes Tribunals Act 1988 (1988 No 110)
 
 *Amendment(s) incorporated in the [Act(s)](../1988/110-disputes-tribunals-act-1988.md#DLM133281)*.
 
 <a id="DLM213575"></a>
 
-###### Disputes Tribunals Amendment Act 1998 (1998 No 84)
+#### Disputes Tribunals Amendment Act 1998 (1998 No 84)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md)*.
 
 <a id="DLM213576"></a>
 
-###### District Courts Amendment Act 1979 (1979 No 125)
+#### District Courts Amendment Act 1979 (1979 No 125)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)*.
 
 <a id="DLM213577"></a>
 
-###### District Courts Amendment Act 1991 (1991 No 61)
+#### District Courts Amendment Act 1991 (1991 No 61)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md)*.
 
 <a id="DLM213578"></a>
 
-###### Door to Door Sales Act 1967 (1967 No 126)
+#### Door to Door Sales Act 1967 (1967 No 126)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md)*.
 
 <a id="DLM213579"></a>
 
-###### Fencing of Swimming Pools Act 1987 (1987 No 178)
+#### Fencing of Swimming Pools Act 1987 (1987 No 178)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md)*.
 
 <a id="DLM213581"></a>
 
-###### Finance Act 1941 (1941 No 4)
+#### Finance Act 1941 (1941 No 4)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/4-finance-act-1941.md)*.
 
 <a id="DLM213582"></a>
 
-###### Finance Act 1986 (1986 No 134)
+#### Finance Act 1986 (1986 No 134)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md)*.
 
 <a id="DLM213583"></a>
 
-###### Goods and Services Tax Act 1985 (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
 *Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045)*.
 
 <a id="DLM213592"></a>
 
-###### Income Tax Act 1994 (1994 No 164)
+#### Income Tax Act 1994 (1994 No 164)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)*.
 
 <a id="DLM214007"></a>
 
-###### Insolvency Act 1967 (1967 No 54)
+#### Insolvency Act 1967 (1967 No 54)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)*.
 
 <a id="DLM214014"></a>
 
-###### Layby Sales Act 1971 (1971 No 80)
+#### Layby Sales Act 1971 (1971 No 80)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md)*.
 
 <a id="DLM214015"></a>
 
-###### Motor Vehicle Dealers Act 1975 (1975 No 127)
+#### Motor Vehicle Dealers Act 1975 (1975 No 127)
 
 *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM214017"></a>
 
-###### Motor Vehicle Sales Act 2003 (2003 No 12)
+#### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 *Amendment(s) incorporated in the [Act(s)](12-motor-vehicle-sales-act-2003.md#DLM188116)*.
 
 <a id="DLM214019"></a>
 
-###### Sentencing Act 2002 (2002 No 9)
+#### Sentencing Act 2002 (2002 No 9)
 
 *Amendment(s) incorporated in the [Act(s)](../2002/9-sentencing-act-2002.md#DLM135341)*.
 
 <a id="DLM214021"></a>
 
-###### Social Security Act 1964 (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)*.
 
 <a id="DLM214024"></a>
 
-###### Superannuation Schemes Act 1989 (1989 No 10)
+#### Superannuation Schemes Act 1989 (1989 No 10)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Credit Contracts and Consumer Finance Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Credit Contracts and Consumer Finance Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Credit Contracts and Consumer Finance (International Co-operation) Amendment Act 2012](../2012/85-credit-contracts-and-consumer-finance-international-co-operation-amendment-act.md#DLM4484200) (2012 No 85)
 
