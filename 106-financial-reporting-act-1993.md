@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Financial Reporting Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2013-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 28 September 1993
 
@@ -181,6 +181,7 @@ and includes a preference share, company stock, and any renewal or variation of 
 **working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (c) if 1 January in any year falls on a Friday, the following Monday; and
 - (d) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday.
@@ -217,6 +218,7 @@ the financial statements or group financial statements may be delivered on the n
 - Section 2(1) **reporting entity**: substituted, on 7 August 1996, by section 2 of the Financial Reporting Amendment Act 1996 (1996 No 86).
 - Section 2(1) **specified standard**: inserted, on 1 July 2011, by [section 5(2)](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701708) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) **turnover**: substituted, on 21 January 2007, by [section 4(3)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -2079,6 +2081,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
