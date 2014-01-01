@@ -9,11 +9,19 @@ assent: "2009-08-04"
 
 # Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/26/en/2009-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/26/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
 
 **Assent:** 4 August 2009
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Office of Treaty Settlements.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -117,6 +125,7 @@ In this Act, unless the context requires another meaning,—
 
 - (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the day observed as the anniversary of the province of Wellington
 
 **Commissioner of Crown Lands** has the same meaning as Commissioner in [section 2](../1948/64-land-act-1948.md#DLM250592) of the Land Act 1948
@@ -281,6 +290,12 @@ In this Act, unless the context requires another meaning,—
 **Taranaki area** means the area within the claimants' boundaries shown in figure 4 of the Taranaki Report—Kaupapa Tuatahi of the Waitangi Tribunal (submitted to the Minister in Charge of Treaty of Waitangi Negotiations and the Minister of Māori Affairs on 14 June 1996)
 
 **trustees of the Port Nicholson Block Settlement Trust** and **trustees** mean the trustees from time to time of the Port Nicholson Block Settlement Trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 7 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM1525843"></a>
 
@@ -2093,9 +2108,8 @@ All cultural redress properties are in the Wellington Land District.
 
 ## Part 2 Sites vest in fee simple to be administered as Maori reservations
 
-|  |  |  |
-| --- | --- | --- |
 | **Name of site** | **Description** | **Encumbrances** |
+| --- | --- | --- |
 | Dendroglyph site | 0.0507 hectares, more or less, being Sections 1 and 2 SO 406982. Part computer freehold register WN41A/384. | Together with the right of way easement referred to in [section 47(6)](#DLM1525949). |
 | Urupā site | 3.9377 hectares, more or less, being Section 1 SO 407043. Part computer freehold register WN37A/957. | Subject to the right of way easement referred to in [section 48(4)](#DLM1525950) and to the fencing covenant included with that easement.<br>Subject to the memorandum of encumbrance referred to in [section 48(4)](#DLM1525950).<br>Subject to [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991. |
 
@@ -2115,9 +2129,6 @@ All cultural redress properties are in the Wellington Land District.
 | **Name of site** | **Description** | **Encumbrances** |
 | --- | --- | --- |
 | Wi Tako Scenic Reserve | 59.2230 hectares, more or less, being Section 1 SO 34638. All GN B152032.2. | Subject to an easement in gross, in favour of (now) UnitedNetworks Limited, for a right to lay and maintain an electric power supply cable, created by transfer B300767.1. |
-
-|  |  |  |
-| --- | --- | --- |
 | Point Dorset Recreation Reserve | 8.4490 hectares, more or less, being Sections 1, 2, 3, and 4 SO 38155. All GN B801376.1. |  |
 | Korokoro Gateway site | 5.1300 hectares, more or less, being Section 1 SO 407772. | Subject to an unregistered licence to occupy dated 9 October 1959 in favour of the Wellington Water Ski Club Incorporated.<br>Subject to an informal right to convey water in favour of Wellington Regional Council. |
 
@@ -2253,20 +2264,20 @@ A notice by or to an RFR landowner, or the trustees, under [subpart 2](#DLM15258
 - (a) after 5 pm on a business day; or
 - (b) on a day that is not a business day.
 
-**Legislative history**
+**Reprints notes**
 
-2008-09-09 Introduction (Bill 274–1)
+### 1 General
 
-2008-09-23 First reading and referral to Māori Affairs Committee
+This is a reprint of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2009-06-10 Reported from Māori Affairs Committee (Bill 274–2)
+### 2 Legal status
 
-2009-07-21 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2009-07-22 Reported from committee of the whole House
+### 3 Editorial and format changes
 
-2009-07-30 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2009-08-04 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
