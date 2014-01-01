@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2013-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2013
+**Version as at:** 1 January 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -1202,6 +1202,69 @@ where—
 
 (2) If a person required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
 
+<a id="DLM5881600"></a>
+
+#### 29A Application of regulations 29B and 29C
+
+(1) A person must comply with [regulations 29B](#DLM5881602) and [29C](#DLM5881603) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974285) of Part 3 of Schedule 3 of the Act of using specified liquid hydrocarbons.
+
+(2) [Regulations 29B](#DLM5881602) and [29C](#DLM5881603) apply in relation to specified liquid hydrocarbons only if they are used on or after 1 January 2014.
+
+(3) In this regulation and [regulations 29B](#DLM5881602) and [29C](#DLM5881603), **specified liquid hydrocarbons** means the liquid hydrocarbons described in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974285) of Part 3 of Schedule 3 of the Act, being crude oil or other liquid hydrocarbons (other than obligation fuel or any used as specified in the rest of that Part 3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29A: inserted, on 1 January 2014, by [regulation 9](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578712) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
+
+</details>
+
+<a id="DLM5881602"></a>
+
+#### 29B Collection and recording of information for purpose of calculating emissions from using specified liquid hydrocarbons
+
+The following information must be collected and recorded in relation to each type of specified liquid hydrocarbon used in the year:
+
+- (a) the total quantity, in tonnes:
+- (b) the mass fraction of carbon.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29B: inserted, on 1 January 2014, by [regulation 9](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578712) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
+
+</details>
+
+<a id="DLM5881603"></a>
+
+#### 29C Method of calculating emissions from using specified liquid hydrocarbons
+
+(1) Emissions in relation to each type of specified liquid hydrocarbon used in the year must be calculated in accordance with the following formula:
+
+E = \[(OF<sub>SLH</sub> × m<sub>C</sub> × EF<sub>C</sub>) + EF<sub>M+N</sub>\] × C
+
+where—
+
+*C* is the total number of tonnes of the specified liquid hydrocarbon, as recorded under [regulation 29B(a)](#DLM5881602)
+
+*E* is the emissions from the specified liquid hydrocarbon in tonnes
+
+*EF<sub>C</sub>* is the emissions factor for carbon content listed in [table 9](#DLM2391664) of Schedule 2
+
+*EF<sub>M+N</sub>* is the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for specified liquid hydrocarbons listed in [table 8A](#DLM5831547) of Schedule 2
+
+*m<sub>C</sub>* is the mass fraction of carbon in the specified liquid hydrocarbon, as recorded under [regulation 29B(b)](#DLM5881602)
+
+*OF<sub>SLH</sub>* is the oxidation factor for specified liquid hydrocarbons listed in [table 8A](#DLM5831547) of Schedule 2.
+
+(2) An emissions return submitted by a person required to comply with this regulation must record the person’s total emissions from the activity of using specified liquid hydrocarbons in the relevant year, calculated by adding together the emissions for each type of specified liquid hydrocarbon calculated under subclause (1).
+
+(3) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29C: inserted, on 1 January 2014, by [regulation 9](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578712) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
+
+</details>
+
 <a id="DLM2394411"></a>
 
 ## Part 3 Industrial processes participants
@@ -2006,7 +2069,7 @@ In this schedule,—
 **base date** means the later of the following dates:
 
 - (a) 1 July 2010:
-- (b) the date from which a participants' current registration takes effect under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act
+- (b) the date from which a participant's current registration takes effect under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act
 
 **base stockpile** means a stockpile owned by the person at the base date
 
