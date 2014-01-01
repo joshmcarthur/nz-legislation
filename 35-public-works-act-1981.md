@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 3 October 1981
 
@@ -108,6 +108,7 @@ In this Act, unless the context otherwise requires,—
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 1928 No 21 s 2
@@ -142,6 +143,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 **urban area**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -6103,6 +6105,8 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
