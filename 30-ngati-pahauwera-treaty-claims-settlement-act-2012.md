@@ -9,11 +9,19 @@ assent: "2012-04-05"
 
 # Ngāti Pāhauwera Treaty Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/30/en/2012-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/30/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM3562518"></a>
 
@@ -279,6 +287,7 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 - (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 - (b) a day in the period starting on 25 December in a year and ending with the close of 15 January in the following year; and
+- (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the day observed as the anniversary of the province of Wellington or Hawke's Bay
 
 **commercial redress property** means—
@@ -425,6 +434,12 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 - (a) in relation to a company, control of the composition of its board of directors; and
 - (b) in relation to another body, control of the composition of the group that would be its board of directors if the body were a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1) **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM3562637"></a>
 
@@ -2384,20 +2399,20 @@ A notice by or to an RFR landowner or RFR holder, under [subpart 4](#DLM3562817)
 - (a) after 5 pm on a business day; or
 - (b) on a day that is not a business day.
 
-**Legislative history**
+**Reprints notes**
 
-2011-03-01 Introduction (Bill 273–1)
+### 1 General
 
-2011-05-17 First reading and referral to Māori Affairs Committee
+This is a reprint of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-08-29 Reported from Māori Affairs Committee (Bill 273–2)
+### 2 Legal status
 
-2012-02-16 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2012-03-08 Committee of the whole House (Bill 273–3)
+### 3 Editorial and format changes
 
-2012-03-29 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2012-04-05 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
