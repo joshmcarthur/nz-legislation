@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2013-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2013
+**Version as at:** 1 January 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 5th day of July 2010
 
 Present:<br>The Hon Bill English presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -345,32 +345,60 @@ The allocation factor for electricity used to determine—
 
 (2) The products produced by the manufacture of carbon steel from cold ferrous feed that must be used as the basis of allocation are—
 
-- (a) Product A, which consists of the total tonnes of cast carbon steel products, whether or not subsequently hot-rolled, that is—
-  - (i) produced by carrying out the eligible industrial activity; and
-  - (ii) of saleable quality:
-- (b) Product B, which consists of the total tonnes of long products of hot-rolled carbon steel that is—
-  - (i) produced by carrying out the eligible industrial activity; and
-  - (ii) of saleable quality.
+- (a) product A, which consists of the total tonnes of continuously cast carbon steel products and ingots of carbon steel, whether or not subsequently hot-rolled, that—
+  - (i) are produced by carrying out the eligible industrial activity of manufacture of carbon steel from cold ferrous feed; and
+  - (ii) are not a relevant product; and
+  - (iii) are of saleable quality; and
+- (b) product B, which consists of the total tonnes of long products of hot-rolled carbon steel that—
+  - (i) are produced by carrying out the eligible industrial activity of manufacture of carbon steel from cold ferrous feed; and
+  - (ii) are not a relevant product; and
+  - (iii) are of saleable quality; and
+- (c) product C, which consists of the total tonnes of flat products of hot-rolled carbon steel that—
+  - (i) are produced by carrying out the eligible industrial activity of manufacture of carbon steel from cold ferrous feed; and
+  - (ii) are not a relevant product; and
+  - (iii) are of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143),—
+(3) Long products of hot-rolled carbon steel and flat products of hot-rolled carbon steel may each be counted as a product only once in relation to the carrying on of the eligible industrial activity of manufacture of carbon steel from cold ferrous feed.
+
+(4) For the purposes of this regulation and the [Schedule](#DLM3075143),—
 
 **carbon steel** means a material that contains by mass more iron (Fe) than any other single element and has a carbon (C) content of less than 2%
 
-**long products of hot-rolled carbon steel** means hot-rolled steel products in coils or straight lengths—
+**flat products of hot-rolled carbon steel** means hot-rolled carbon steel products that—
 
-- (a) that are—
-  - (i) produced in rod, bar, and structural or section mills; and
-  - (ii) characterised by having one of a variety of cross-sectional shapes (for example, I, T, Y, U, V, H, C, L, square, rectangular, round, flat, hexagonal, angle, channel, structural beam profile, or rail profile); and
-- (b) whose surface finish may be smooth or may contain ribs, grooves, indentations, or other deformations produced by the hot-rolling process
+- (a) are flat in profile, such as plate and hot-rolled coil; and
+- (b) are generally produced in hot strip and plate mills; and
+- (c) are generally at least 600 mm wide; and
+- (d) are generally no thicker than 150 mm; and
+- (e) are produced from continuously cast carbon steel products that are produced as part of carrying on the eligible industrial activity of either the manufacture of carbon steel from cold ferrous feed or the manufacture of iron and steel from iron sand
 
-**manufacture of carbon steel from cold ferrous feed** means the physical and chemical transformation of cold ferrous feed (for example, ferrous scrap and pig iron) by heating and melting (for example, where electric power is used as the predominant energy source) into liquid steel, cast carbon steel products, and hot-rolled carbon steel products that commence hot-rolling at over 800°C, where the outputs include—
+**long products of hot-rolled carbon steel** means hot-rolled carbon steel products that—
 
-- (a) cast carbon steel products that are not hot-rolled:
-- (b) long products of hot-rolled carbon steel.
+- (a) are in coils or straight lengths; and
+- (b) are generally produced in rod, bar, and structural (section) mills; and
+- (c) are generally of a cross-sectional shape such as I, T, Y, U, V, H, C, L, square, rectangular, round, flat, hexagonal, angle, channel, structural beam profile, or rail profile; and
+- (d) are produced from continuously cast carbon steel products that are produced as part of carrying on the eligible industrial activity of either the manufacture of carbon steel from cold ferrous feed or the manufacture of iron and steel from iron sand
+
+**manufacture of carbon steel from cold ferrous feed**—
+
+- (a) means the physical and chemical transformation of cold ferrous feed (for example, ferrous scrap, pig iron, and flat iron) by heating it and melting it into liquid steel and the subsequent casting of the liquid steel to produce 1 or more of the following:
+  - (i) continuously cast carbon steel products:
+  - (ii) ingots of carbon steel:
+  - (iii) hot-rolled carbon steel products that commence hot-rolling at a temperature higher than 800°C; and
+- (b) includes the physical transformation of continuously cast carbon steel products into hot-rolled carbon steel products that commence hot-rolling at a temperature higher than 800°C where the continuously cast carbon steel products are produced at any other facility that conducts—
+  - (i) the eligible industrial activity of manufacture of carbon steel from cold ferrous feed; or
+  - (ii) the eligible industrial activity of manufacture of iron and steel from iron sand
+
+**manufacture of iron and steel from iron sand** has the meaning given to it in [regulation 23(3)](#DLM3258736)
+
+**relevant product** means a product that is used as a basis of allocation for the eligible industrial activity of manufacture of iron and steel from iron sand.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 19: added, on 12 August 2010, by [regulation 4](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
+- Regulation 19(2): replaced, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
+- Regulation 19(3): replaced, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
+- Regulation 19(4): inserted, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
 
 </details>
 
@@ -678,54 +706,55 @@ The allocation factor for electricity used to determine—
 
 ## Schedule Prescribed emissions intensity and allocative baselines
 
-r 4
+[r 4](#DLM3075114)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 1 January 2013, by [regulation 5](../2012/320-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2012.md#DLM4808309) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2012 (SR 2012/320).
+- Schedule: replaced, on 1 January 2014, by [regulation 5](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736610) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
 
 </details>
 
 | **Eligible industrial activity** | **Emissions intensity** | **Column A** | **Allocative baseline** | **Column B** |
 | --- | --- | --- | --- | --- |
-| Aluminium smelting |  | High |  | 9.9450 |
-| Manufacture of carbon steel from cold ferrous feed |  | Moderate |  | Product A: 0.3994 |
-|  |  |  | Product B: 0.1463 |  |
-| Manufacture of iron and steel from iron sand |  | High |  | Product A: 3.0893 |
+| Aluminium smelting |  | High |  | 10.1304 |
+| Manufacture of carbon steel from cold ferrous feed |  | High |  | Product A: 0.3693 |
+|  |  |  | Product B: 0.1470 |  |
+|  |  |  |  | Product C: 0.0940 |
+| Manufacture of iron and steel from iron sand |  | High |  | Product A: 3.2613 |
 |  |  |  | Product B: 0.1190 |  |
 |  |  |  |  | Product C: 0.2800 |
 |  |  |  |  | Product D: 0.1630 |
-| Production of burnt lime |  | High |  | 1.4288 |
+| Production of burnt lime |  | High |  | 1.4674 |
 | Production of carbamide (urea) |  | High |  | 1.6245 |
-| Production of cartonboard |  | High |  | Product A: 1.1283 |
+| Production of cartonboard |  | High |  | Product A: 1.1783 |
 |  |  |  |  | Product B: 0.4784 |
-|  |  |  |  | Product C: 0.3210 |
+|  |  |  |  | Product C: 0.3377 |
 | Production of caustic soda |  | High |  | 1.6585 |
-| Production of cementitious products |  | High |  | Product A: 0.9403 |
+| Production of cementitious products |  | High |  | Product A: 0.9615 |
 |  |  |  | Product B: 0.0234 |  |
 | Production of clay bricks and field tiles |  | Moderate |  | Product A: 0.2264 |
 |  |  |  | Product B: 0.8813 |  |
 |  |  |  |  | Product C: 0.2227 |
-| Production of cut roses |  | High |  | 0.000937 |
+| Production of cut roses |  | High |  | 0.000991 |
 | Production of ethanol |  | Moderate |  | 1.5076 |
-| Production of fresh capsicums |  | Moderate |  | 3.5305 |
-| Production of fresh cucumbers |  | Moderate |  | 3.2926 |
-| Production of fresh tomatoes |  | Moderate |  | 2.4304 |
+| Production of fresh capsicums |  | Moderate |  | 3.6064 |
+| Production of fresh cucumbers |  | Moderate |  | 3.4461 |
+| Production of fresh tomatoes |  | Moderate |  | 2.6006 |
 | Production of gelatine |  | Moderate |  | 6.4607 |
 | Production of glass containers |  | Moderate |  | 0.5946 |
 | Production of hydrogen peroxide |  | High |  | 1.3950 |
 | Production of lactose |  | Moderate |  | 1.4323 |
-| Production of market pulp |  | High |  | Product A: 0.5983 |
+| Production of market pulp |  | High |  | Product A: 0.6215 |
 |  |  |  |  | Product B: 1.3812 |
 |  |  |  |  | Product C: 1.0463 |
 | Production of methanol |  | High |  | 0.7854 |
 | Production of newsprint |  | High |  | Product A: 0.5035 |
 |  |  |  |  | Product B: 1.3662 |
-| Production of packaging and industrial paper |  | High |  | Product A: 0.4655 |
+| Production of packaging and industrial paper |  | High |  | Product A: 0.4657 |
 |  |  |  | Product B: 0.5171 |  |
 |  |  |  |  | Product C: 0.0961 |
-| Production of protein meal |  | Moderate |  | 0.9240 |
-| Production of reconstituted wood panels |  | Moderate |  | 0.2131 |
+| Production of protein meal |  | Moderate |  | 0.9360 |
+| Production of reconstituted wood panels |  | Moderate |  | 0.2134 |
 | Production of tissue paper |  | Moderate |  | Product A: 1.2176 |
 |  |  |  |  | Product B: 0.7896 |
 | Production of whey powder |  | Moderate |  | 0.8526 |
@@ -776,50 +805,23 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 25 October 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 29 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736616) (SR 2013/466)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations 2013](../2013/45-climate-change-eligible-industrial-activities-amendment-regulations-2013.md#DLM5080205) (SR 2013/45)
 
