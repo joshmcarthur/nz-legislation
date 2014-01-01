@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 15 December 1994
 
@@ -340,6 +340,7 @@ regardless of the medium on which the recording is made or the method by which t
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year
 
 **writing** includes any form of notation or code, whether by hand or otherwise and regardless of the method by which, or medium in or on which, it is recorded; and **written** has a corresponding meaning.
@@ -381,6 +382,7 @@ regardless of the medium on which the recording is made or the method by which t
 - Section 2(1) **TPM** or **technological protection measure**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **TPM circumvention device**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **TPM work**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -9254,6 +9256,8 @@ Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [r
 [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) (SR 2013/336)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
