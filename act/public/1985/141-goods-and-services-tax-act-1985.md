@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 3 December 1985
 
@@ -254,9 +254,9 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
-**Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
+**Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in [section EZ 68](../2007/97-income-tax-act-2007.md#DLM5505269) of the Income Tax Act 2007
 
-**Railways vesting** has the same meaning as in section EZ 68 of the Income Tax Act 2007
+**Railways vesting** has the same meaning as in [section EZ 68](../2007/97-income-tax-act-2007.md#DLM5505269) of the Income Tax Act 2007
 
 **recipient**, in relation to any supply of goods and services, means the person receiving the supply
 
@@ -341,6 +341,7 @@ where—
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year
 
 **zero-rating of land rules** means [sections 5(24)](#DLM81877), [11(1)(mb)](#DLM82734), [60B(6)](#DLM3645112), [75(3B)](#DLM85281), and [78F](#DLM3645186).
@@ -452,6 +453,7 @@ where—
 - Section 2(1) **unconditional gift**: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 2(1) **unincorporated body**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **warranty**: inserted, on 17 October 2002 (applying on and after 1 August 2002), by [section 96(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149764) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **zero-rating of land rules**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 207(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -2573,9 +2575,7 @@ provided that a registered person who is entitled to deduct an amount from the o
 
 (3H) The extent to which a deduction for input tax is allowed is calculated using the formula—
 
-|  |
-| --- |
-| full input tax deduction × percentage intended use |
+full input tax deduction × percentage intended use
 
 (3I) In the formula in subsection (3H),—
 
@@ -2867,7 +2867,7 @@ If a person makes a return that includes a figure for the value of supplies char
 
 #### 20G Treatment of supplies of certain assets
 
-(1) A registered person who uses an asset described in section DG 3 of the Income Tax Act 2007 for making taxable supplies has a deduction under [section 20(3)(hb)](#DLM83479) of an amount calculated using the formula—
+(1) A registered person who uses an asset described in [section DG 3](../2007/97-income-tax-act-2007.md#DLM5494506) of the Income Tax Act 2007 for making taxable supplies has a deduction under [section 20(3)(hb)](#DLM83479) of an amount calculated using the formula—
 
 |  |  |  |
 | --- | --- | --- |
@@ -2877,13 +2877,13 @@ If a person makes a return that includes a figure for the value of supplies char
 (2) In the formula,—
 
 - (a) **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is––
-  - (i) related solely to the income-earning use of the asset as described in section DG 7 of that Act; or
-  - (ii) related solely to the private use of the asset, as that term is defined in section DG 4 of that Act:
-- (b) **total income-earning days** is the total number of days in the period on which the person supplies the asset for use and derives consideration for the supply, whether at, above, or below market value as that term is defined in section DG 3(5) of that Act, including any days on which—
-  - (i) the use made of the asset is described in section DG 4(3) to (5) of that Act:
+  - (i) related solely to the income-earning use of the asset as described in[section DG 7](../2007/97-income-tax-act-2007.md#DLM5494520) of that Act; or
+  - (ii) related solely to the private use of the asset, as that term is defined in [section DG 4](../2007/97-income-tax-act-2007.md#DLM5494511) of that Act:
+- (b) **total income-earning days** is the total number of days in the period on which the person supplies the asset for use and derives consideration for the supply, whether at, above, or below market value as that term is defined in [section DG 3(5)](../2007/97-income-tax-act-2007.md#DLM5494506) of that Act, including any days on which—
+  - (i) the use made of the asset is described in [section DG 4(3) to (5)](../2007/97-income-tax-act-2007.md#DLM5494511) of that Act:
   - (ii) the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
   - (iii) a fringe benefit tax liability arises:
-- (c) **total private days** is the total number of days in the period on which the asset is in active use as described in section DG 3(7) of that Act and the day is not an income-earning day as described in paragraph (b).
+- (c) **total private days** is the total number of days in the period on which the asset is in active use as described in [section DG 3(7)](../2007/97-income-tax-act-2007.md#DLM5494506) of that Act and the day is not an income-earning day as described in paragraph (b).
 
 (3) A unit of measurement of time other than days, whether relating to hours, or nights, or anything else is to be used in the formula and in subsection (2)(b) and (c), if the use of the unit provides a fair and reasonable result. For this purpose, the same unit must be used in relation to both total income-earning days and total private days.
 
@@ -3035,9 +3035,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 (1) If a percentage difference arises for an adjustment period, a registered person must make a positive or negative adjustment for the period of an amount calculated using the formula—
 
-|  |
-| --- |
-| full input tax deduction × percentage difference |
+full input tax deduction × percentage difference
 
 (2) In the formula,—
 
@@ -3117,7 +3115,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| tax fraction × consideration × | \[ | 1− | actual deduction | \] |
+| tax fraction × consideration × | \[ | 1 − | actual deduction | \] |
 | full input tax deduction |  |  |  |  |
 
 (3) For the purposes of the formula in subsection (2),—
@@ -3129,7 +3127,7 @@ For the purposes of [section 21A(b)](#DLM83924),—
 
 (4) Despite subsection (2), if the acquisition referred to in subsection (1)(a) relates to a supply that is charged at the rate of 0% under [section 11(1)(mb)](#DLM82734), on a disposal referred to in subsection (1)(b), the person must make a final adjustment of an amount calculated using the formula—
 
-tax fraction × consideration × (1 – previous use)
+tax fraction × consideration × (1 − previous use)
 
 (5) For the purposes of the formula in subsection (4),—
 
@@ -6504,13 +6502,9 @@ This Act is the [Taxation (Savings Investment and Miscellaneous Provisions) Act 
 
 see section 2
 
-<a id="DLM4008907"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802).
-
-<a id="DLM4008908"></a>
 
 #### 2 Commencement
 
@@ -6589,13 +6583,9 @@ Sections 235 to 244 amend the Goods and Services Tax Act 1985.
 
 see section 2
 
-<a id="DLM4870102"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802).
-
-<a id="DLM4870427"></a>
 
 #### 2 Commencement
 
@@ -6677,25 +6667,17 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 (39) Section 168(2) and (4) come into force on 1 April 2014.
 
-<a id="DLM4870428"></a>
-
 ## Part 4 Amendments to Goods and Services Tax Act 1985
-
-<a id="DLM4870493"></a>
 
 #### 206 Goods and Services Tax Act 1985
 
 This Part amends the Goods and Services Tax Act 1985.
-
-<a id="DLM4870436"></a>
 
 #### 209 Meaning of term supply
 
 (1), (2) *Amendments incorporated in the Act(s)*
 
 (3) Subsection (2) applies for taxable periods ending on or after 1 April 2003. However, subsection (2) does not apply for a person and an amount charged by them on or before 31 December 2012 if the person has, before the date of introduction of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill, adopted a regular practice of not charging GST on an amount charged for the late payment of an account, relying on the provisions of the Goods and Services Tax Act 1985 as they were before the amendment made by subsection (2).
-
-<a id="DLM4870448"></a>
 
 #### 221 Transitional accounting rules
 
@@ -6706,8 +6688,6 @@ This Part amends the Goods and Services Tax Act 1985.
 - (a) in the period between 1 April 2011 and the date of introduction of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill; and
 - (b) relating to an adjustment made under either the old apportionment rules or the new apportionment rules; and
 - (c) relying on the provisions of the Goods and Services Tax Act 1985 as they were before the amendment made by subsection (2).
-
-<a id="DLM4870451"></a>
 
 #### 224 Nominated recipients of supplies
 
@@ -6738,6 +6718,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 120](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115), [121(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166118), [123](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166120), [127(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166126), [128](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166127), [129](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166128), [130(1), (3), (4), (7)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129), [131–135](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166130), [139](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256427), [143–146](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166144)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
