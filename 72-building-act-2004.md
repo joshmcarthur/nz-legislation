@@ -9,15 +9,15 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 24 August 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -150,7 +150,7 @@ This Act has the following purposes:
   - (i) the purpose of this Act:
   - (ii) interpretation:
   - (iii) the application of this Act to the Crown:
-- (b) [Part 2](#DLM306332) and [Schedules 1](#DLM309339) and [2](#DLM309341) deal with matters relating to the building code and building control, including—
+- (b) [Part 2](#DLM306332) and [Schedules 1](#DLM5770963) and [2](#DLM309341) deal with matters relating to the building code and building control, including—
   - (i) the requirements relating to building work (for example, the requirement for a building consent):
   - (ii) the requirements relating to the use of buildings (for example, the requirement for a compliance schedule or the provisions relating to access to buildings by persons with disabilities):
   - (iii) provisions for certain categories of buildings (including dangerous, earthquake-prone, or insanitary buildings):
@@ -267,7 +267,7 @@ In this Act, unless the context otherwise requires,—
 
 **compliance schedule** means a compliance schedule required under [section 100](#DLM306860)
 
-**consideration**, in relation to estimated value, has the meaning given to it in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Service Tax Act 1985
+**consideration**, in relation to estimated value, has the meaning given to it in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
 **construct**, in relation to a building, includes to design, build, erect, prefabricate, and relocate the building
 
@@ -529,6 +529,7 @@ In this Act, unless the context otherwise requires,—
 **working day** means any day except—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period beginning on 20 December in any year and ending with the close of 10 January in the following year.
 
@@ -538,9 +539,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 7 **acceptable solution**: replaced, on 28 November 2013, by [section 4(1)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **appurtenant structure**: amended, on 28 November 2013, by [section 4(2)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
-- Section 7 **building work** paragraph (b): substituted, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
-- Section 7 **building work** paragraph (c): added, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
-- Section 7 **building work** paragraph (d): added, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 7 **building work** paragraph (b): replaced, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 7 **building work** paragraph (c): inserted, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 7 **building work** paragraph (d): inserted, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 - Section 7 **classifiable dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **compliance document**: repealed, on 28 November 2013 (but any compliance document so defined and in force immediately before this date continues in force according to its terms as an acceptable solution or a verification method or both, as the case may be), by [section 4(3)(a)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **consideration**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
@@ -560,7 +561,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **national multiple-use approval**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7 **outbuilding**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
-- Section 7 **owner** paragraph (b)(ii): substituted, on 15 March 2008, by [section 6(3)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **owner** paragraph (b)(ii): replaced, on 15 March 2008, by [section 6(3)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **owner** paragraph (b)(ii): amended, on 13 March 2012, by [section 6(9)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **owner-builder**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **owner-builder exemption**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
@@ -573,6 +574,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **verification method**: replaced, on 28 November 2013, by [section 4(5)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -614,9 +616,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1)(c): substituted, on 14 April 2005, by [section 4](../2005/31-building-amendment-act-2005.md#DLM340849) of the Building Amendment Act 2005 (2005 No 31).
-- Section 8(1)(d): added, on 14 April 2005, by [section 4](../2005/31-building-amendment-act-2005.md#DLM340849) of the Building Amendment Act 2005 (2005 No 31).
-- Section 8(1)(e): added, on 14 April 2005, by [section 4](../2005/31-building-amendment-act-2005.md#DLM340849) of the Building Amendment Act 2005 (2005 No 31).
+- Section 8(1)(c): replaced, on 14 April 2005, by [section 4](../2005/31-building-amendment-act-2005.md#DLM340849) of the Building Amendment Act 2005 (2005 No 31).
+- Section 8(1)(d): inserted, on 14 April 2005, by [section 4](../2005/31-building-amendment-act-2005.md#DLM340849) of the Building Amendment Act 2005 (2005 No 31).
+- Section 8(1)(e): inserted, on 14 April 2005, by [section 4](../2005/31-building-amendment-act-2005.md#DLM340849) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -746,7 +748,7 @@ Under this Act, the chief executive—
   - (i) the territorial authority is also a building consent authority; and
   - (ii) an owner applies to the territorial authority for a building consent; and
 - (b) issues project information memoranda; and
-- (c) grants exemptions under [Schedule 1](#DLM309339); and
+- (c) grants exemptions under [Schedule 1](#DLM5770963); and
 - (d) grants waivers and modifications of the building code; and
 - (e) issues certificates of acceptance; and
 - (f) issues and amends compliance schedules; and
@@ -792,7 +794,7 @@ Under this Act, a regional authority—
 (3) For the purposes of subsection (1),—
 
 - (a) [sections 31 to 39](#DLM306362) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority; and
-- (b) [sections 40 to 116](#DLM306376) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 228](#DLM307864), [232](#DLM307883), [276 to 281](#DLM308261), [363A](#DLM309001), [371A to 371D](#DLM5770902), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority were a reference to a regional authority.
+- (b) [sections 40 to 116](#DLM306376) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 228](#DLM307864), [232](#DLM307883), [276 to 281](#DLM308261), [363A](#DLM309001), [371A to 371C](#DLM5770902), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority were a reference to a regional authority.
 
 (4) For the purposes of subsection (2), [sections 31 to 116](#DLM306362) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 232](#DLM307864), [276 to 281](#DLM308261), [363A](#DLM309001), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority.
 
@@ -800,8 +802,7 @@ Under this Act, a regional authority—
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 14 April 2005, by [section 5](../2005/31-building-amendment-act-2005.md#DLM340850) of the Building Amendment Act 2005 (2005 No 31).
-- Section 14(3)(b): amended, on 28 November 2013, pursuant to the [Building Amendment Act 2013](../2013/100-building-amendment-act-2013.md#DLM3957232) (2013 No 100).
+- Section 14: replaced, on 14 April 2005, by [section 5](../2005/31-building-amendment-act-2005.md#DLM340850) of the Building Amendment Act 2005 (2005 No 31).
 - Section 14(3)(b): amended, on 15 March 2008, by [section 8(1)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
 - Section 14(4): amended, on 15 March 2008, by [section 8(2)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
 
@@ -966,7 +967,7 @@ A building consent authority is responsible for—
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(ba): inserted, on 1 February 2010, by [section 7(1)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
-- Section 15(1)(c): substituted, on 1 February 2010, by [section 7(2)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
+- Section 15(1)(c): replaced, on 1 February 2010, by [section 7(2)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1628,7 +1629,7 @@ An owner may apply to a territorial authority for a project information memorand
 
 - Section 35(1AA): inserted, on 1 February 2010, by [section 11](../2009/25-building-amendment-act-2009.md#DLM1524738) of the Building Amendment Act 2009 (2009 No 25).
 - Section 35(1)(h): amended, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
-- Section 35(1)(i): added, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
+- Section 35(1)(i): inserted, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -1647,7 +1648,7 @@ An owner may apply to a territorial authority for a project information memorand
 
 <details><summary>Amendment history</summary>
 
-- Section 36: substituted, on 1 February 2010, by [section 12](../2009/25-building-amendment-act-2009.md#DLM1524739) of the Building Amendment Act 2009 (2009 No 25).
+- Section 36: replaced, on 1 February 2010, by [section 12](../2009/25-building-amendment-act-2009.md#DLM1524739) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1674,10 +1675,10 @@ An owner may apply to a territorial authority for a project information memorand
 
 <details><summary>Amendment history</summary>
 
-- Section 37 heading: substituted, on 1 February 2010, by [section 13(1)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
+- Section 37 heading: replaced, on 1 February 2010, by [section 13(1)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
 - Section 37(1)(b): amended, on 1 February 2010, by [section 13(2)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
 - Section 37(2): amended, on 1 February 2010, by [section 13(3)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
-- Section 37(3): added, on 1 February 2010, by [section 13(4)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
+- Section 37(3): inserted, on 1 February 2010, by [section 13(4)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1704,7 +1705,7 @@ If a project information memorandum contains information previously supplied to 
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 1 February 2010, by [section 14](../2009/25-building-amendment-act-2009.md#DLM1524743) of the Building Amendment Act 2009 (2009 No 25).
+- Section 39: replaced, on 1 February 2010, by [section 14](../2009/25-building-amendment-act-2009.md#DLM1524743) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1736,18 +1737,18 @@ If a project information memorandum contains information previously supplied to 
 (1) Despite [section 40](#DLM306376), a building consent is not required in relation to—
 
 - (a) a Crown building or Crown building work to which, under [section 6](#DLM306051), this Act does not apply; or
-- (b) any building work described in [Schedule 1](#DLM309339) for which a building consent is not required (*see* [section 42A](#DLM5767750)); or
+- (b) any building work described in [Schedule 1](#DLM5770963) for which a building consent is not required (*see* [section 42A](#DLM5767750)); or
 - (c) any building work in respect of which a building consent cannot practicably be obtained in advance because the building work has to be carried out urgently—
   - (i) for the purpose of saving or protecting life or health or preventing serious damage to property; or
   - (ii) in order to ensure that a specified system in a building that is covered by a compliance schedule, or would be covered if a compliance schedule were issued in respect of the building, is maintained in a safe condition or is made safe; or
 - (d) any energy work that, under [section 43](#DLM306379), does not require a building consent; or
 - (e) any building work that a territorial authority is authorised to carry out under this Act.
 
-(2) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM309339) by—
+(2) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM5770963) by—
 
-- (a) adding any building work or class of building work to [Schedule 1](#DLM309339) as being building work for which a building consent is not required:
-- (b) extending or clarifying the scope of any building work or class of building work listed in [Schedule 1](#DLM309339) as building work for which a building consent is not required:
-- (c) restating, for the purpose of clarity, any building work or class of building work listed in [Schedule 1](#DLM309339).
+- (a) adding any building work or class of building work to [Schedule 1](#DLM5770963) as being building work for which a building consent is not required:
+- (b) extending or clarifying the scope of any building work or class of building work listed in [Schedule 1](#DLM5770963) as building work for which a building consent is not required:
+- (c) restating, for the purpose of clarity, any building work or class of building work listed in [Schedule 1](#DLM5770963).
 
 1991 No 150 s 32(2), (3)
 
@@ -1886,12 +1887,12 @@ If a project information memorandum contains information previously supplied to 
 
 - Section 45(1)(ba): inserted, on 1 February 2010, by [section 15(1)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(1)(d): replaced, on 13 March 2012, by [section 18(2)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
-- Section 45(2): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(2): replaced, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(2): amended, on 28 November 2013, by [section 19(1)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
-- Section 45(3): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(3): replaced, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(3): amended, on 28 November 2013, by [section 19(2)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
 - Section 45(3A): inserted, on 28 November 2013, by [section 19(3)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
-- Section 45(4): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(4): replaced, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(5): replaced, on 13 March 2012, by [section 18(1)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
@@ -1985,7 +1986,7 @@ If a project information memorandum contains information previously supplied to 
 
 <details><summary>Amendment history</summary>
 
-- Section 48(1): substituted, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
+- Section 48(1): replaced, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
 - Section 48(1A): inserted, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
 - Section 48(2): amended, on 1 February 2010, by [section 17(2)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
 
@@ -2058,8 +2059,8 @@ If a building consent authority refuses to grant an application for a building c
 
 - Section 51(1)(b)(i): amended, on 1 February 2010, by [section 18(1)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
 - Section 51(1)(ba): inserted, on 1 February 2010, by [section 18(2)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
-- Section 51(3): substituted, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
-- Section 51(4): substituted, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
+- Section 51(3): replaced, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
+- Section 51(4): replaced, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -2099,7 +2100,7 @@ A building consent lapses and is of no effect if the building work to which it r
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1): substituted, on 14 April 2005, by [section 7(1)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31).
+- Section 53(1): replaced, on 14 April 2005, by [section 7(1)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31).
 - Section 53(2)(b)(ii): amended, on 14 April 2005, by [section 7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
 - Section 53(4): inserted, on 13 March 2012, by [section 20](../2012/23-building-amendment-act-2012.md#DLM3387823) of the Building Amendment Act 2012 (2012 No 23).
 
@@ -2316,7 +2317,7 @@ As soon as practicable after the expiry of 3 years beginning on the commencement
 
 <details><summary>Amendment history</summary>
 
-- Section 67(3): substituted, on 14 April 2005, by [section 8](../2005/31-building-amendment-act-2005.md#DLM340855) of the Building Amendment Act 2005 (2005 No 31).
+- Section 67(3): replaced, on 14 April 2005, by [section 8](../2005/31-building-amendment-act-2005.md#DLM340855) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -2489,7 +2490,7 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 <details><summary>Amendment history</summary>
 
 - Section 75(1)(a): amended, on 1 February 2010, by [section 22(1)](../2009/25-building-amendment-act-2009.md#DLM1524753) of the Building Amendment Act 2009 (2009 No 25).
-- Section 75(2): substituted, on 1 February 2010, by [section 22(2)](../2009/25-building-amendment-act-2009.md#DLM1524753) of the Building Amendment Act 2009 (2009 No 25).
+- Section 75(2): replaced, on 1 February 2010, by [section 22(2)](../2009/25-building-amendment-act-2009.md#DLM1524753) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -2526,7 +2527,7 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 <details><summary>Amendment history</summary>
 
 - Section 77(1): amended, on 1 February 2010, by [section 23(1)](../2009/25-building-amendment-act-2009.md#DLM1524755) of the Building Amendment Act 2009 (2009 No 25).
-- Section 77(5): added, on 1 February 2010, by [section 23(2)](../2009/25-building-amendment-act-2009.md#DLM1524755) of the Building Amendment Act 2009 (2009 No 25).
+- Section 77(5): inserted, on 1 February 2010, by [section 23(2)](../2009/25-building-amendment-act-2009.md#DLM1524755) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -3062,7 +3063,7 @@ If a building consent authority refuses to issue a code compliance certificate, 
 
 <details><summary>Amendment history</summary>
 
-- Section 96(1): substituted, on 14 April 2005, by [section 10](../2005/31-building-amendment-act-2005.md#DLM340857) of the Building Amendment Act 2005 (2005 No 31).
+- Section 96(1): replaced, on 14 April 2005, by [section 10](../2005/31-building-amendment-act-2005.md#DLM340857) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -3164,7 +3165,7 @@ If a territorial authority refuses to grant an application for a certificate of 
 
 <details><summary>Amendment history</summary>
 
-- Section 100: substituted, on 14 April 2005, by [section 11](../2005/31-building-amendment-act-2005.md#DLM340858) of the Building Amendment Act 2005 (2005 No 31).
+- Section 100: replaced, on 14 April 2005, by [section 11](../2005/31-building-amendment-act-2005.md#DLM340858) of the Building Amendment Act 2005 (2005 No 31).
 - Section 100(4): inserted, on 13 March 2012, by [section 40](../2012/23-building-amendment-act-2012.md#DLM3387870) of the Building Amendment Act 2012 (2012 No 23).
 - Section 100(5): inserted, on 13 March 2012, by [section 40](../2012/23-building-amendment-act-2012.md#DLM3387870) of the Building Amendment Act 2012 (2012 No 23).
 
@@ -3588,7 +3589,7 @@ An owner of a building must not change the use of the building,—
 
 <details><summary>Amendment history</summary>
 
-- Section 116: substituted, on 14 April 2005, by [section 14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) of the Building Amendment Act 2005 (2005 No 31).
+- Section 116: replaced, on 14 April 2005, by [section 14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -4434,7 +4435,7 @@ Despite [sections 140 to 143](#DLM307321),—
 <details><summary>Amendment history</summary>
 
 - Section 146(1)(b)(ii): amended, on 28 November 2013, by [section 43](../2013/100-building-amendment-act-2013.md#DLM3957609) of the Building Amendment Act 2013 (2013 No 100).
-- Section 146(2): substituted, on 15 March 2008, by [section 29](../2008/4-building-amendment-act-2008.md#DLM1149794) of the Building Amendment Act 2008 (2008 No 4).
+- Section 146(2): replaced, on 15 March 2008, by [section 29](../2008/4-building-amendment-act-2008.md#DLM1149794) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -4606,7 +4607,7 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 
 <details><summary>Amendment history</summary>
 
-- Section 153(b): substituted, on 15 March 2008, by [section 31(1)](../2008/4-building-amendment-act-2008.md#DLM1149797) of the Building Amendment Act 2008 (2008 No 4).
+- Section 153(b): replaced, on 15 March 2008, by [section 31(1)](../2008/4-building-amendment-act-2008.md#DLM1149797) of the Building Amendment Act 2008 (2008 No 4).
 - Section 153(c): repealed, on 15 March 2008, by [section 31(2)](../2008/4-building-amendment-act-2008.md#DLM1149797) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
@@ -4853,8 +4854,8 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 165: substituted, on 14 April 2005, by [section 15(1)](../2005/31-building-amendment-act-2005.md#DLM340866) of the Building Amendment Act 2005 (2005 No 31).
-- Section 165(1)(f): substituted, on 15 March 2008, by [section 34](../2008/4-building-amendment-act-2008.md#DLM1149801) of the Building Amendment Act 2008 (2008 No 4).
+- Section 165: replaced, on 14 April 2005, by [section 15(1)](../2005/31-building-amendment-act-2005.md#DLM340866) of the Building Amendment Act 2005 (2005 No 31).
+- Section 165(1)(f): replaced, on 15 March 2008, by [section 34](../2008/4-building-amendment-act-2008.md#DLM1149801) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -5124,7 +5125,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - (a) any waiver or modification of the building code under [section 67](#DLM306812):
 - (b) a certificate of acceptance under [section 96](#DLM306854):
-- (c) an exemption from building consent requirements under paragraph (k) of [Schedule 1](#DLM309339):
+- (c) an exemption from building consent requirements under paragraph (k) of [Schedule 1](#DLM5770963):
 - (d) an amendment to a compliance schedule under [section 106](#DLM306867), [107](#DLM306868), or [109](#DLM306871):
 - (e) a notice to fix:
 - (f) [sections 112](#DLM306875), [113](#DLM306877), [115](#DLM306880), and [116](#DLM306882) (which relate to alterations to, or changes in the use of, a building) and [124](#DLM307300) and [129](#DLM307305) (which relate to dangerous, earthquake-prone, and insanitary buildings):
@@ -5137,7 +5138,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 <details><summary>Amendment history</summary>
 
-- Section 177: substituted, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
+- Section 177: replaced, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
 
 </details>
 
@@ -5363,7 +5364,7 @@ The chief executive may, on the application of a person made in accordance with 
 
 <details><summary>Amendment history</summary>
 
-- Section 191: substituted, on 14 April 2005, by [section 16(1)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 191: replaced, on 14 April 2005, by [section 16(1)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -5812,11 +5813,11 @@ A person who fails to comply with a notice served on that person under [section 
 - Section 208(1)(aa): replaced, on 13 March 2012, by [section 56](../2012/23-building-amendment-act-2012.md#DLM3387887) of the Building Amendment Act 2012 (2012 No 23).
 - Section 208(1)(b)(i): amended, on 15 March 2008, by [section 39(1)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
 - Section 208(1)(b)(ii): amended, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
-- Section 208(1)(b)(iii): added, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
+- Section 208(1)(b)(iii): inserted, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 - Section 208(2)(a): amended, on 7 July 2010, by [section 5(2)](../2010/50-building-amendment-act-2010.md#DLM3040007) of the Building Amendment Act 2010 (2010 No 50).
 - Section 208(2)(c): amended, on 1 February 2010, by [section 25(2)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 - Section 208(2)(c): amended, on 15 March 2008, by [section 39(2)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
-- Section 208(2)(d): added, on 1 February 2010, by [section 25(2)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
+- Section 208(2)(d): inserted, on 1 February 2010, by [section 25(2)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -5916,7 +5917,7 @@ A person who fails to comply with a notice served on that person under [section 
 
 - Section 212 heading: amended, on 14 April 2005, by [section 17(1)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
 - Section 212(1): amended, on 14 April 2005, by [section 17(2)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
-- Section 212(3): substituted, on 1 February 2010, by [section 26](../2009/25-building-amendment-act-2009.md#DLM1524758) of the Building Amendment Act 2009 (2009 No 25).
+- Section 212(3): replaced, on 1 February 2010, by [section 26](../2009/25-building-amendment-act-2009.md#DLM1524758) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -6366,7 +6367,7 @@ This subpart applies to a building consent authority that—
 
 <details><summary>Amendment history</summary>
 
-- Section 237(c): substituted, on 14 April 2005, by [section 3(7)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 237(c): replaced, on 14 April 2005, by [section 3(7)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -6467,7 +6468,7 @@ A building consent authority must provide information to the chief executive in 
 
 <details><summary>Amendment history</summary>
 
-- Section 241(2): added, on 14 April 2005, by [section 18](../2005/31-building-amendment-act-2005.md#DLM340871) of the Building Amendment Act 2005 (2005 No 31).
+- Section 241(2): inserted, on 14 April 2005, by [section 18](../2005/31-building-amendment-act-2005.md#DLM340871) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -6494,7 +6495,7 @@ A regional authority must provide information to the chief executive in accordan
 <details><summary>Amendment history</summary>
 
 - Section 243 heading: amended, on 14 April 2005, by [section 19(1)](../2005/31-building-amendment-act-2005.md#DLM340872) of the Building Amendment Act 2005 (2005 No 31).
-- Section 243(1): substituted, on 14 April 2005, by [section 19(2)](../2005/31-building-amendment-act-2005.md#DLM340872) of the Building Amendment Act 2005 (2005 No 31).
+- Section 243(1): replaced, on 14 April 2005, by [section 19(2)](../2005/31-building-amendment-act-2005.md#DLM340872) of the Building Amendment Act 2005 (2005 No 31).
 - Section 243(1)(a): amended, on 13 March 2012, by [section 64](../2012/23-building-amendment-act-2012.md#DLM4330811) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
@@ -6939,7 +6940,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 
 <details><summary>Amendment history</summary>
 
-- Section 266: substituted, on 15 March 2008, by [section 50](../2008/4-building-amendment-act-2008.md#DLM1149823) of the Building Amendment Act 2008 (2008 No 4).
+- Section 266: replaced, on 15 March 2008, by [section 50](../2008/4-building-amendment-act-2008.md#DLM1149823) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -7029,7 +7030,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 
 <details><summary>Amendment history</summary>
 
-- Section 271: substituted, on 15 March 2008, by [section 52](../2008/4-building-amendment-act-2008.md#DLM1149826) of the Building Amendment Act 2008 (2008 No 4).
+- Section 271: replaced, on 15 March 2008, by [section 52](../2008/4-building-amendment-act-2008.md#DLM1149826) of the Building Amendment Act 2008 (2008 No 4).
 - Section 271(2)(b): amended, on 7 July 2010, by [section 9](../2010/50-building-amendment-act-2010.md#DLM3040011) of the Building Amendment Act 2010 (2010 No 50).
 
 </details>
@@ -7359,7 +7360,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 282 **applicable minimum standards for licensing** paragraph (a): amended, on 15 March 2008, by [section 54(1)](../2008/4-building-amendment-act-2008.md#DLM1149829) of the Building Amendment Act 2008 (2008 No 4).
-- Section 282 **building inspection work** paragraph (e): substituted, on 15 March 2008, by [section 54(2)](../2008/4-building-amendment-act-2008.md#DLM1149829) of the Building Amendment Act 2008 (2008 No 4).
+- Section 282 **building inspection work** paragraph (e): replaced, on 15 March 2008, by [section 54(2)](../2008/4-building-amendment-act-2008.md#DLM1149829) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -7417,7 +7418,7 @@ Except as otherwise provided in this Act, the Board and the Registrar may regula
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 15 March 2008, by [section 56](../2008/4-building-amendment-act-2008.md#DLM1149835) of the Building Amendment Act 2008 (2008 No 4).
+- Heading: replaced, on 15 March 2008, by [section 56](../2008/4-building-amendment-act-2008.md#DLM1149835) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -7434,7 +7435,7 @@ Except as otherwise provided in this Act, the Board and the Registrar may regula
 
 <details><summary>Amendment history</summary>
 
-- Section 285: substituted, on 15 March 2008, by [section 56](../2008/4-building-amendment-act-2008.md#DLM1149835) of the Building Amendment Act 2008 (2008 No 4).
+- Section 285: replaced, on 15 March 2008, by [section 56](../2008/4-building-amendment-act-2008.md#DLM1149835) of the Building Amendment Act 2008 (2008 No 4).
 - Section 285(2): inserted, on 13 March 2012, by [section 67](../2012/23-building-amendment-act-2012.md#DLM3387894) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
@@ -7492,7 +7493,7 @@ An application to become licensed under this subpart must be made to the Registr
 
 <details><summary>Amendment history</summary>
 
-- Section 288(1)(a): substituted, on 15 March 2008, by [section 59(1)](../2008/4-building-amendment-act-2008.md#DLM1149840) of the Building Amendment Act 2008 (2008 No 4).
+- Section 288(1)(a): replaced, on 15 March 2008, by [section 59(1)](../2008/4-building-amendment-act-2008.md#DLM1149840) of the Building Amendment Act 2008 (2008 No 4).
 - Section 288(1)(b): amended, on 15 March 2008, by [section 59(2)](../2008/4-building-amendment-act-2008.md#DLM1149840) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
@@ -7523,7 +7524,7 @@ Licensing continues in force until it is cancelled or suspended under this subpa
 
 <details><summary>Amendment history</summary>
 
-- Section 290: substituted, on 15 March 2008, by [section 61](../2008/4-building-amendment-act-2008.md#DLM1149842) of the Building Amendment Act 2008 (2008 No 4).
+- Section 290: replaced, on 15 March 2008, by [section 61](../2008/4-building-amendment-act-2008.md#DLM1149842) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -7544,8 +7545,8 @@ Licensing continues in force until it is cancelled or suspended under this subpa
 <details><summary>Amendment history</summary>
 
 - Section 291(2): amended, on 15 March 2008, by [section 62(1)](../2008/4-building-amendment-act-2008.md#DLM1149844) of the Building Amendment Act 2008 (2008 No 4).
-- Section 291(3): substituted, on 15 March 2008, by [section 62(2)](../2008/4-building-amendment-act-2008.md#DLM1149844) of the Building Amendment Act 2008 (2008 No 4).
-- Section 291(4): substituted, on 15 March 2008, by [section 62(2)](../2008/4-building-amendment-act-2008.md#DLM1149844) of the Building Amendment Act 2008 (2008 No 4).
+- Section 291(3): replaced, on 15 March 2008, by [section 62(2)](../2008/4-building-amendment-act-2008.md#DLM1149844) of the Building Amendment Act 2008 (2008 No 4).
+- Section 291(4): replaced, on 15 March 2008, by [section 62(2)](../2008/4-building-amendment-act-2008.md#DLM1149844) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -7593,7 +7594,7 @@ Licensing continues in force until it is cancelled or suspended under this subpa
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 15 March 2008, by [section 65](../2008/4-building-amendment-act-2008.md#DLM1149847) of the Building Amendment Act 2008 (2008 No 4).
+- Heading: replaced, on 15 March 2008, by [section 65](../2008/4-building-amendment-act-2008.md#DLM1149847) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -7634,7 +7635,7 @@ The Registrar must cancel a person's licensing and remove the person's name from
 
 <details><summary>Amendment history</summary>
 
-- Section 295 heading: substituted, on 15 March 2008, by [section 67(1)](../2008/4-building-amendment-act-2008.md#DLM1149849) of the Building Amendment Act 2008 (2008 No 4).
+- Section 295 heading: replaced, on 15 March 2008, by [section 67(1)](../2008/4-building-amendment-act-2008.md#DLM1149849) of the Building Amendment Act 2008 (2008 No 4).
 - Section 295(1): amended, on 15 March 2008, by [section 67(2)](../2008/4-building-amendment-act-2008.md#DLM1149849) of the Building Amendment Act 2008 (2008 No 4).
 - Section 295(2)(a): amended, on 15 March 2008, by [section 67(2)](../2008/4-building-amendment-act-2008.md#DLM1149849) of the Building Amendment Act 2008 (2008 No 4).
 - Section 295(3): amended, on 15 March 2008, by [section 67(2)](../2008/4-building-amendment-act-2008.md#DLM1149849) of the Building Amendment Act 2008 (2008 No 4).
@@ -7655,7 +7656,7 @@ The Registrar must cancel a person's licensing and remove the person's name from
 
 <details><summary>Amendment history</summary>
 
-- Section 296 heading: substituted, on 15 March 2008, by [section 68(1)](../2008/4-building-amendment-act-2008.md#DLM1149850) of the Building Amendment Act 2008 (2008 No 4).
+- Section 296 heading: replaced, on 15 March 2008, by [section 68(1)](../2008/4-building-amendment-act-2008.md#DLM1149850) of the Building Amendment Act 2008 (2008 No 4).
 - Section 296(1): amended, on 15 March 2008, by [section 68(2)](../2008/4-building-amendment-act-2008.md#DLM1149850) of the Building Amendment Act 2008 (2008 No 4).
 - Section 296(2): amended, on 15 March 2008, by [section 68(2)](../2008/4-building-amendment-act-2008.md#DLM1149850) of the Building Amendment Act 2008 (2008 No 4).
 - Section 296(3): amended, on 15 March 2008, by [section 68(2)](../2008/4-building-amendment-act-2008.md#DLM1149850) of the Building Amendment Act 2008 (2008 No 4).
@@ -7673,7 +7674,7 @@ The Registrar must cancel a person's licensing and remove the person's name from
 
 <details><summary>Amendment history</summary>
 
-- Section 297 heading: substituted, on 15 March 2008, by [section 69(1)](../2008/4-building-amendment-act-2008.md#DLM1149851) of the Building Amendment Act 2008 (2008 No 4).
+- Section 297 heading: replaced, on 15 March 2008, by [section 69(1)](../2008/4-building-amendment-act-2008.md#DLM1149851) of the Building Amendment Act 2008 (2008 No 4).
 - Section 297(1): amended, on 15 March 2008, by [section 69(2)](../2008/4-building-amendment-act-2008.md#DLM1149851) of the Building Amendment Act 2008 (2008 No 4).
 - Section 297(2): amended, on 15 March 2008, by [section 69(2)](../2008/4-building-amendment-act-2008.md#DLM1149851) of the Building Amendment Act 2008 (2008 No 4).
 
@@ -7903,9 +7904,9 @@ The functions of the Registrar are—
 <details><summary>Amendment history</summary>
 
 - Section 311(b): amended, on 15 March 2008, by [section 76](../2008/4-building-amendment-act-2008.md#DLM1149858) of the Building Amendment Act 2008 (2008 No 4).
-- Section 311(c): substituted, on 14 April 2005, by [section 21](../2005/31-building-amendment-act-2005.md#DLM340874) of the Building Amendment Act 2005 (2005 No 31).
-- Section 311(d): substituted, on 14 April 2005, by [section 21](../2005/31-building-amendment-act-2005.md#DLM340874) of the Building Amendment Act 2005 (2005 No 31).
-- Section 311(e): added, on 14 April 2005, by [section 21](../2005/31-building-amendment-act-2005.md#DLM340874) of the Building Amendment Act 2005 (2005 No 31).
+- Section 311(c): replaced, on 14 April 2005, by [section 21](../2005/31-building-amendment-act-2005.md#DLM340874) of the Building Amendment Act 2005 (2005 No 31).
+- Section 311(d): replaced, on 14 April 2005, by [section 21](../2005/31-building-amendment-act-2005.md#DLM340874) of the Building Amendment Act 2005 (2005 No 31).
+- Section 311(e): inserted, on 14 April 2005, by [section 21](../2005/31-building-amendment-act-2005.md#DLM340874) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -8068,7 +8069,7 @@ A licensed building practitioner must—
 
 <details><summary>Amendment history</summary>
 
-- Section 317(1)(c): substituted, on 15 March 2008, by [section 80(1)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
+- Section 317(1)(c): replaced, on 15 March 2008, by [section 80(1)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
 - Section 317(1)(c): amended, on 13 March 2012, by [section 70(1)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
 - Section 317(1)(da): inserted, on 15 March 2008, by [section 80(2)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
 - Section 317(1)(da): amended, on 13 March 2012, by [section 70(2)(a)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
@@ -8295,7 +8296,7 @@ A written certificate signed by any person authorised by the Board is for all pu
 <details><summary>Amendment history</summary>
 
 - Section 330(1)(b): amended, on 15 March 2008, by [section 83(1)](../2008/4-building-amendment-act-2008.md#DLM1149865) of the Building Amendment Act 2008 (2008 No 4).
-- Section 330(2): substituted, on 15 March 2008, by [section 83(2)](../2008/4-building-amendment-act-2008.md#DLM1149865) of the Building Amendment Act 2008 (2008 No 4).
+- Section 330(2): replaced, on 15 March 2008, by [section 83(2)](../2008/4-building-amendment-act-2008.md#DLM1149865) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
 
@@ -8718,7 +8719,7 @@ The rules are a disallowable instrument, but not a legislative instrument, for t
 
 <details><summary>Amendment history</summary>
 
-- Section 363: substituted, on 14 April 2005, by [section 22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) of the Building Amendment Act 2005 (2005 No 31).
+- Section 363: replaced, on 14 April 2005, by [section 22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) of the Building Amendment Act 2005 (2005 No 31).
 - Section 363(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8798,7 +8799,7 @@ The rules are a disallowable instrument, but not a legislative instrument, for t
 <details><summary>Amendment history</summary>
 
 - Section 364(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 364(4): added, on 14 April 2005, by [section 23](../2005/31-building-amendment-act-2005.md#DLM340881) of the Building Amendment Act 2005 (2005 No 31).
+- Section 364(4): inserted, on 14 April 2005, by [section 23](../2005/31-building-amendment-act-2005.md#DLM340881) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -9698,7 +9699,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 402(1)(qb): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(t)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
 - Section 402(1)(ta): inserted, on 15 March 2008, by [section 87(4)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
-- Section 402(1)(w): substituted, on 15 March 2008, by [section 87(5)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
+- Section 402(1)(w): replaced, on 15 March 2008, by [section 87(5)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(wa): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(wb): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 - Section 402(1)(wc): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
@@ -9790,7 +9791,7 @@ Any regulations made under [section 402(1)(n)](#DLM309069) must not come into fo
 - Section 405 heading: amended, on 28 November 2013, by [section 68(1)](../2013/100-building-amendment-act-2013.md#DLM3957678) of the Building Amendment Act 2013 (2013 No 100).
 - Section 405 heading: amended, on 15 March 2008, by [section 88(1)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(1): amended, on 15 March 2008, by [section 88(2)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
-- Section 405(4): added, on 15 March 2008, by [section 88(3)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
+- Section 405(4): inserted, on 15 March 2008, by [section 88(3)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(4)(b): replaced, on 28 November 2013, by [section 68(2)](../2013/100-building-amendment-act-2013.md#DLM3957678) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
@@ -9909,7 +9910,7 @@ Material incorporated by reference in an instrument that expires or that is revo
 
 <details><summary>Amendment history</summary>
 
-- Section 410(1): substituted, on 14 April 2005, by [section 25](../2005/31-building-amendment-act-2005.md#DLM340883) of the Building Amendment Act 2005 (2005 No 31).
+- Section 410(1): replaced, on 14 April 2005, by [section 25](../2005/31-building-amendment-act-2005.md#DLM340883) of the Building Amendment Act 2005 (2005 No 31).
 - Section 410(1A): inserted, on 14 April 2005, by [section 25](../2005/31-building-amendment-act-2005.md#DLM340883) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
@@ -10278,7 +10279,7 @@ If, before the commencement of this section, a person is liable to pay a levy un
 <details><summary>Amendment history</summary>
 
 - Section 438(2): repealed, on 13 March 2012, by [section 87](../2012/23-building-amendment-act-2012.md#DLM3387918) of the Building Amendment Act 2012 (2012 No 23).
-- Section 438(3): substituted, on 14 April 2005, by [section 26](../2005/31-building-amendment-act-2005.md#DLM340884) of the Building Amendment Act 2005 (2005 No 31).
+- Section 438(3): replaced, on 14 April 2005, by [section 26](../2005/31-building-amendment-act-2005.md#DLM340884) of the Building Amendment Act 2005 (2005 No 31).
 - Section 438(4): repealed, on 13 March 2012, by [section 87](../2012/23-building-amendment-act-2012.md#DLM3387918) of the Building Amendment Act 2012 (2012 No 23).
 - Section 438(5): repealed, on 13 March 2012, by [section 87](../2012/23-building-amendment-act-2012.md#DLM3387918) of the Building Amendment Act 2012 (2012 No 23).
 
@@ -10974,7 +10975,7 @@ The buildings in respect of which the requirement for the provision of access an
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 2(2)(b): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Schedule 3 clause 2(2)(b): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -11585,7 +11586,7 @@ A meeting of the Board may be held—
 
 #### Domestic Violence Act Commencement Order 1998 (SR 1998/343)
 
-*Amendment(s) incorporated in the [order](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md).*
+*Amendment(s) incorporated in the [order(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md).*
 
 <a id="DLM1854160"></a>
 
@@ -11635,87 +11636,6 @@ A meeting of the Board may be held—
 
 *Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1999/146-rating-valuations-local-authority-charges-regulations-1999.md#DLM285632).*
 
-**Building Amendment Act 2008**
-
-2008-03-14
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Building Amendment Act 2008](../2008/4-building-amendment-act-2008.md#DLM1149738).
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-## Part 2 Validation and transitional provisions
-
-#### 92 Validation in respect of levies on estimated value of building work
-
-(1) For the purpose of determining the calculation of any relevant levy on building work, the principal Act must be read as if at all material times it contained the definition of **estimated value** in section 7 of the Act, as amended by section 6 of this Act.
-
-(2) In this section, **relevant levy** means a levy—
-
-- (a) imposed under section 53 of the principal Act; and
-- (b) calculated in accordance with section 53(2)(a) of the principal Act; and
-- (c) prescribed in the Building Levy Order 2005; and
-- (d) paid to the chief executive by the applicant for a building consent.
-
-#### 93 Transitional provision for content of project information memorandum
-
-A territorial authority that issues a project information memorandum need not comply with section 35(1)(i) of the principal Act in respect of that project information memorandum, as inserted by this Act, unless 6 months have elapsed since the commencement of this Act.
-
-#### 94 Transitional provision for refusal of application for code compliance certificate
-
-(1) This section applies to a code compliance certificate application—
-
-- (a) made under section 92 of the principal Act or to which section 436 of the principal Act applies; and
-- (b) in respect of which a building consent authority has not made a decision under section 93 of the principal Act before the commencement of this Act.
-
-(2) A building consent authority that refuses to issue a code compliance certificate in respect of an application to which this section applies need not comply with section 95A of the principal Act, as inserted by this Act, in respect of that refusal unless 3 months have elapsed since the commencement of this Act.
-
-#### 95 Transitional provision for refusal of application for certificate of acceptance
-
-(1) This section applies to an application for a certificate of acceptance—
-
-- (a) made under section 97 of the principal Act or to which section 437 of the principal Act applies; and
-- (b) in respect of which a territorial authority has not granted or refused a certificate of acceptance before the commencement of this Act.
-
-(2) A territorial authority that refuses to issue a certificate of acceptance in respect of an application to which this section applies need not comply with section 99A of the principal Act, as inserted by this Act, in respect of that refusal unless 3 months have elapsed since the commencement of this Act.
-
-**Building (National Multiple-use Approval) Regulations 2011**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 16th day of May 2011
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 402(1)(ka), (kb), and (w) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister (as defined in section 7 of that Act), makes the following regulations.
-
-**Regulations**
-
-#### 1 Title
-
-These regulations are the [Building (National Multiple-use Approval) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/139-building-national-multiple-use-approval-regulations-2011.md#DLM3685930).
-
-#### 2 Commencement
-
-These regulations come into force on 19 May 2011.
-
-#### 6 Revocation and transitional provision
-
-(1) The Building (National Multiple-use Approval) Regulations 2009 (SR 2009/409) are revoked.
-
-(2) Any application under section 30B of the Building Act 2004 received by the chief executive before the commencement of these regulations must be considered and determined as if these regulations (other than this regulation) had not been made.
-
-Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 19 May 2011.
-
 **Reprints notes**
 
 ### 1 General
@@ -11724,7 +11644,7 @@ This is a reprint of the Building Act 2004 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -11733,6 +11653,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Building Amendment Act 2013](../2013/100-building-amendment-act-2013.md#DLM3957232) (2013 No 100)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
