@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 January 2014
 
 C W M Norrie, Governor-General
 
@@ -1308,7 +1308,13 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 |  |  | Additional fee for the use of such special methods or tests as the Secretary considers would justify payment of an additional fee | no specified fee |
 |  |  | (In the event of a disagreement between any medical practitioner and the Secretary as to whether any method or test justifies the payment of the additional fee, the Secretary shall refer the matter to the appropriate Divisional Medical Practitioners Disciplinary Committee for its opinion.) |  |
 
-In this schedule the term **public holiday** means Christmas Day, Boxing Day, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Sovereign's birthday, Labour Day, and the holiday observed in the locality concerned as Anniversary Day; and includes, when any of the above-named public holidays (other than Waitangi Day and Anzac Day) that can fall on a Saturday or Sunday so falls, the day that is observed in the locality concerned as a substituted public holiday; and also includes, when Boxing Day falls on a Monday, the day following Boxing Day.
+In this schedule the term **public holiday** means Christmas Day, Boxing Day, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Sovereign's birthday, Labour Day, and the holiday observed in the locality concerned as Anniversary Day; and includes, when any of the above-named public holidays that can fall on a Saturday or Sunday so falls, the day that is observed in the locality concerned as a substituted public holiday; and also includes, when Boxing Day falls on a Monday, the day following Boxing Day.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM60762"></a>
 
@@ -1528,6 +1534,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../../../act/public/2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [War Pensions Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) (SR 2013/31)
 
