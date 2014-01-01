@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 4 December 1964
 
@@ -192,7 +192,7 @@ Every person exercising or performing a function, duty or power under this Act m
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
   - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person:
-- (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM5494605), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM361203), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
+- (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM5494605), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM367410), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
 - (e) does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
 
 **disability services** has the same meaning as disability support services in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
@@ -540,11 +540,12 @@ and used for paying or reimbursing those costs
     - (B) aged under 60 years; and
     - (C) in receipt of a supported living payment under [section 40I(5)](#DLM5469797) or an emergency benefit under regulations under [section 155](#DLM366354)
 
-**working day** means any day of the week other than—
+**working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (aa) the day observed as the anniversary of the appropriate province; and
-- (b) a day in the period commencing on 25 December in any year and ending with 15 January in the following year
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 25 December in any year and ending with 15 January in the following year; and
+- (d) the day observed as the anniversary day of the appropriate province
 
 **young parent payment** means a young parent payment payable under [Part 5](#DLM4686044)
 
@@ -839,8 +840,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **work-tested spouse or partner** paragraph (b)(iii)(C): amended, on 15 July 2013, by [section 87(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work-tested spouse or partner** paragraph (b)(iii)(C): amended, on 15 July 2013, by [section 96(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work-tested widow's beneficiary**: repealed, on 15 July 2013, by [section 70(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 3(1) **working day**: inserted, on 30 June 1993, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 3(1) **working day** paragraph (aa): inserted, on 1 October 1998, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 3(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 3(1) **young parent payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **youth payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **youth support payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -2303,7 +2303,7 @@ The chief executive may, in his or her discretion, regard a dependent child as b
 
 A person who has been granted and receives sole parent support under [section 20D](#DLM5468358) must—
 
-- (a) comply with any obligation arising under [section 60Q](#DLM362504); and
+- (a) comply with any obligation arising under [section 60Q](#DLM362513); and
 - (b) if he or she is a person to whom [section 60RA](#DLM5470842) applies, comply with the person's social obligations under section 60RA(3); and
 - (c) if he or she is a work-tested sole parent support beneficiary, comply with the work test.
 
@@ -5499,6 +5499,12 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 (6) The validity of any Order in Council made under this section shall not be affected by reason only of the repeal of an Act of Parliament validating and confirming it.
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
+
+2015-03-05
+
+[War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md)
+
+This order deemed expired on 5March 2015 (on the close of 12 months after it was presented to the House) unless expressly validated and confirmed by an Act passed before that date.
 
 <details><summary>Amendment history</summary>
 
@@ -11781,7 +11787,7 @@ In this Part, unless the context otherwise requires,—
 - (a) is either—
   - (i) aged 65 or over; or
   - (ii) aged between 50 and 64, and is single and has no dependent children; and
-- (b) is eligible for publicly funded health and disability services under an Eligibility Direction issued under [section 32](#DLM361628), or continued under [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), of the New Zealand Public Health and Disability Act 2000
+- (b) is eligible for publicly funded health and disability services under an Eligibility Direction issued under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), or continued under [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), of the New Zealand Public Health and Disability Act 2000
 
 **exempt person** means a resident assessed as requiring care who belongs to a class of exempt persons, as those classes are defined in regulations made under [section 155](#DLM366354)
 
@@ -16182,6 +16188,8 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) (SR 2013/189)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) (2013 No 13)
 
