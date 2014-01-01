@@ -9,9 +9,9 @@ assent: "1966-10-14"
 
 # Anzac Day Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/44-anzac-day-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/44-anzac-day-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/44-anzac-day-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/44/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/44-anzac-day-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/44-anzac-day-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/44-anzac-day-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/44/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 14 October 1966
 
@@ -98,6 +98,18 @@ and in memory of those who at any time have given their lives for New Zealand an
 
 (5) All money and property held by any trustees who are appointed as aforesaid shall be applied at the discretion of the trustees for the specified charitable purposes for which they were received as aforesaid by the trustees.
 
+<a id="DLM5865107"></a>
+
+#### 5A Relationship with Holidays Act 2003
+
+This Act is subject to [section 45A](../2003/129-holidays-act-2003.md#DLM5865000) of the Holidays Act 2003 (which concerns the transfer of the public holiday for the purposes of Part 2, [subpart 3](../2003/129-holidays-act-2003.md#DLM237118) of that Act when Anzac Day falls on a Saturday or a Sunday).
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 January 2014, by [section 6](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929203) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
+
 <a id="DLM379822"></a>
 
 #### 6 Repeal
@@ -119,6 +131,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 6](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929203)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
