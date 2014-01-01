@@ -10,9 +10,9 @@ gazetted: "2009-12-03"
 
 # Climate Change (General Exemptions) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2013-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2013
+**Version as at:** 1 January 2014
 
 Anand Satyanand, Governor-General
 
@@ -141,6 +141,20 @@ A person who carries out the activity of combusting used oil or waste oil for th
 <details><summary>Amendment history</summary>
 
 - Clause 6: amended, on 1 January 2013, by [clause 10](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810137) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+
+</details>
+
+<a id="DLM5882100"></a>
+
+#### 6A Exemption for activity of using specified liquid hydrocarbons
+
+(1) A person who carries out the activity (listed in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974285) of Part 3 of Schedule 3 of the Act) of using specified liquid hydrocarbons is exempt as a participant in respect of the activity if the person uses specified liquid hydrocarbons at a level that does not exceed the threshold for the activity set out in [Schedule 1](#DLM2534749).
+
+(2) In subclause (1), **specified liquid hydrocarbons** means the liquid hydrocarbons described in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974285) of Part 3 of Schedule 3 of the Act, being crude oil or other liquid hydrocarbons (other than obligation fuel or any used as specified in the rest of that Part 3).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6A: inserted, on 1 January 2014, by [clause 4](../2013/379-climate-change-general-exemptions-amendment-order-no-2-2013.md#DLM5574907) of the Climate Change (General Exemptions) Amendment Order (No 2) 2013 (SR 2013/379).
 
 </details>
 
@@ -383,6 +397,7 @@ A person who carries out the activity (listed in [subpart 2](../../../act/public
 | [cl 4](#DLM2534755) | Importing coal | 2 000 tonnes of coal per annum |
 | [cl 5](#DLM2534758) | Using geothermal fluid for the purpose of generating electricity or industrial heat | 4 000 tonnes of emissions per annum, as calculated in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206) |
 | [cl 6](#DLM2534760) | Combusting used oil or waste oil for the purpose of generating electricity or industrial heat | 1 500 tonnes of used or waste oil per annum |
+| [cl 6A](#DLM5882100) | Using specified liquid hydrocarbons | 1 500 tonnes of specified liquid hydrocarbons per annum |
 | [cl 6B](#DLM5672814) | Producing iron or steel | 100 tonnes of carbon per annum |
 | [cl 7](#DLM2534762) | Producing gold | 5 000 tonnes of emissions per annum, as calculated in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206) |
 | [cl 8](#DLM2534764) | Importing or manufacturing synthetic fertilisers containing nitrogen | 1 tonne of synthetic fertilisers per annum |
@@ -395,6 +410,7 @@ A person who carries out the activity (listed in [subpart 2](../../../act/public
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 January 2014, by [clause 6(2)](../2013/379-climate-change-general-exemptions-amendment-order-no-2-2013.md#DLM5574912) of the Climate Change (General Exemptions) Amendment Order (No 2) 2013 (SR 2013/379).
 - Schedule 1: amended, on 10 October 2013, by [clause 6(3)](../2013/379-climate-change-general-exemptions-amendment-order-no-2-2013.md#DLM5574912) of the Climate Change (General Exemptions) Amendment Order (No 2) 2013 (SR 2013/379).
 - Schedule 1: amended, on 1 January 2013, by [clause 6(1)](../2012/399-climate-change-general-exemptions-amendment-order-no-2-2012.md#DLM4918610) of the Climate Change (General Exemptions) Amendment Order (No 2) 2012 (SR 2012/399).
 - Schedule 1: amended, on 1 January 2013, by [clause 6(2)](../2012/399-climate-change-general-exemptions-amendment-order-no-2-2012.md#DLM4918610) of the Climate Change (General Exemptions) Amendment Order (No 2) 2012 (SR 2012/399).
