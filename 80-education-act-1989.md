@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 29 September 1989
 
@@ -3495,7 +3495,13 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 
 #### 65C Holidays
 
-(1) Subject to subsection (2), every board shall ensure that all schools it administers are closed on Saturdays, Sundays, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Easter Tuesday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, and the day observed in the locality in which the school is situated as anniversary day.
+(1) Subject to subsection (2), every board must ensure that every school it administers is closed on—
+
+- (a) Saturdays, Sundays, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Easter Tuesday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day; and
+- (b) the day observed as anniversary day in the locality in which the school is situated; and
+- (c) if 1 January falls on a Friday, the following Monday; and
+- (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday; and
+- (e) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
 
 (2) The Minister may at any time prescribe the circumstances in which boards may open the schools they administer or any of them on Saturdays or Sundays; and schools may be open accordingly.
 
@@ -3508,6 +3514,7 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 <details><summary>Amendment history</summary>
 
 - Section 65C: inserted, on 23 July 1990, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 65C(1): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -8431,6 +8438,237 @@ shall use force, by way of correction or punishment, towards the student or chil
 
 </details>
 
+<a id="DLM5879803"></a>
+
+#### 139AAA Surrender and retention of property
+
+(1) This section applies if a teacher or an authorised staff member has reasonable grounds to believe that a student has hidden or in clear view on or about the student's person, or in any bag or other container under the student's control, an item that is likely to—
+
+- (a) endanger the safety of any person; or
+- (b) detrimentally affect the learning environment.
+
+(2) If this section applies, the teacher or authorised staff member may require the student to produce and surrender the item.
+
+(3) If the item is stored on a computer or other electronic device, the teacher or authorised staff member may require the student—
+
+- (a) to reveal the item:
+- (b) to surrender the computer or other electronic device on which the item is stored.
+
+(4) A teacher or an authorised staff member may do either or both of the following to an item surrendered under this section:
+
+- (a) retain the item for a reasonable period:
+- (b) dispose of the item (if appropriate).
+
+(5) A teacher or an authorised staff member may retain a computer or other electronic device surrendered under subsection (3)(b) for a reasonable period.
+
+(6) If an item or a computer or other electronic device is retained under this section, it must be stored in an appropriate manner.
+
+(7) At the end of any period of retention, any computer or other electronic device, or any item that is not disposed of under subsection (4)(b), must be—
+
+- (a) returned to the student; or
+- (b) passed to another person or agency, as appropriate.
+
+(8) A teacher or an authorised staff member who exercises a power under this section must comply with any rules made under [section 139AAH](#DLM5879831).
+
+(9) In this section and [sections 139AAB to 139AAI](#DLM5879812), unless the context otherwise requires,—
+
+**authorised staff member** means an employee of a board who is authorised by that board,—
+
+- (a) when used in this section, to exercise powers under this section; and
+- (b) when used in [section 139AAB](#DLM5879812), to exercise powers under that section
+
+**item** includes information stored in electronic form
+
+**student** includes a person under the supervision of a teacher, whether or not the person is enrolled at the school at which the teacher is employed
+
+**teacher** means a person employed at a State school in a teaching position (within the meaning of [section 120](#DLM180872)).
+
+(10) An authorisation referred to in the definition of authorised staff member in subsection (9) must be in writing and may be subject to conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAA: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879812"></a>
+
+#### 139AAB Searches of clothing and bags or other containers
+
+(1) This section applies if—
+
+- (a) a teacher or an authorised staff member has reasonable grounds to believe that a student has on or about the student's person, or in any bag or other container under the student's control, a harmful item; and
+- (b) the teacher or authorised staff member has required the student to produce and surrender the harmful item under [section 139AAA](#DLM5879803) and the student has refused to produce and surrender it.
+
+(2) If this section applies, the teacher or authorised staff member may do any of the following:
+
+- (a) require the student to remove any outer clothing, except where the student has no other clothing, or only underclothing, under that outer clothing:
+- (b) require the student to remove any head covering, gloves, footwear, or socks:
+- (c) require the student to surrender the bag or other container.
+
+(3) The teacher or authorised staff member may search any clothing or footwear removed, and any bag or other container surrendered, under subsection (2).
+
+(4) If, during a search under this section, the teacher or authorised staff member finds a harmful item or an item that is likely to detrimentally affect the learning environment, the item may be seized by the teacher or authorised staff member and [section 139AAA(4) to (7)](#DLM5879803) apply with any necessary modifications.
+
+(5) A teacher or an authorised staff member who exercises a power under this section must comply with any rules made under [section 139AAH](#DLM5879831).
+
+(6) In this section, [section 139AAD](#DLM5879820), and [section 139AAF](#DLM5879829),—
+
+**harmful item** means an item that a teacher or an authorised staff member has reasonable grounds to believe poses an immediate threat to the physical or emotional safety of any person
+
+**outer clothing** includes, without limitation, any coat, jacket, jumper, or cardigan
+
+**socks** does not include tights or stockings.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAB: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879819"></a>
+
+#### 139AAC Restrictions on searches under section 139AAB
+
+(1) A teacher or an authorised staff member who carries out a search under [section 139AAB](#DLM5879812) must carry out the search with decency and sensitivity and in a manner that affords the student the greatest degree of privacy and dignity consistent with the purpose of the search.
+
+(2) Unless impracticable, a search under [section 139AAB](#DLM5879812) must be carried out—
+
+- (a) by a teacher or an authorised staff member who is of the same sex as the student; and
+- (b) in the presence of the student and another teacher or authorised staff member who is of the same sex as the student.
+
+(3) Unless impracticable, a search under [section 139AAB](#DLM5879812) must not be carried out in the view of any person other than the person carrying out the search, the student, and another teacher or authorised staff member.
+
+(4) A teacher or an authorised staff member who carries out a search under [section 139AAB](#DLM5879812) must—
+
+- (a) return any clothing or footwear removed and any bag or other container surrendered as soon as the search is completed; and
+- (b) keep a written record of any items seized under [section 139AAB(4)](#DLM5879812).
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAC: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879820"></a>
+
+#### 139AAD Limitations on sections 139AAA and 139AAB
+
+(1) Nothing in [section 139AAA](#DLM5879803) or [139AAB](#DLM5879812) permits a teacher or staff member—
+
+- (a) to search any student; or
+- (b) to use physical force against a student; or
+- (c) to require a student to provide a bodily sample (but a teacher or staff member may encourage a student to participate in a voluntary drug treatment programme that involves testing of bodily samples).
+
+(2) Nothing in [section 139AAA](#DLM5879803) or [139AAB](#DLM5879812) permits a teacher or an authorised staff member to have a dog with him or her for the purpose of exercising a power under that section.
+
+(3) The powers set out in [sections 139AAA](#DLM5879803) and [139AAB](#DLM5879812) may not be exercised in relation to 2 or more students together unless the teacher or authorised staff member has reasonable grounds to believe that each student has an item specified in section 139AAA(1) or a harmful item on or about his or her person, or in any bag or other container under his or her control.
+
+(4) Nothing in subsection (1) limits or affects [sections 15](#DLM177888) and [17](#DLM177895) of this Act or [sections 41](../1961/43-crimes-act-1961.md#DLM328259), [48](../1961/43-crimes-act-1961.md#DLM328268), and [59](../1961/43-crimes-act-1961.md#DLM328291) of the Crimes Act 1961.
+
+(5) In this section,—
+
+**rub-down search** means a search in which the person conducting the search—
+
+- (a) runs or pats his or her hand over the body of the person being searched, whether outside or inside the clothing of the person being searched:
+- (b) inserts his or her hand inside any pocket or pouch in the clothing of the person being searched
+
+**search**, in relation to a student, includes—
+
+- (a) a strip search; and
+- (b) a rub-down search
+
+**strip search** means a search where the person conducting the search requires the person being searched to—
+
+- (a) remove any of the latter person's clothing other than outer clothing, head covering, gloves, footwear, or socks; or
+- (b) raise, lower, or open all or any part of the latter person's clothing.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAD: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879827"></a>
+
+#### 139AAE Prohibitions on searches by contractors
+
+(1) A contractor may not—
+
+- (a) exercise any power in [section 139AAA](#DLM5879803) or [139AAB](#DLM5879812); or
+- (b) search a student.
+
+(2) However, a contractor may bring a dog that is trained for the purpose of searching to a school and use the dog for the purpose of searching school property (including lockers, desks, or other receptacles provided to students for storage purposes).
+
+(3) In this section, **contractor** has the meaning given by [section 78CA(2)](#DLM179580).
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAE: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879829"></a>
+
+#### 139AAF Refusal to reveal, produce, or surrender item
+
+(1) If a student refuses to reveal, produce, or surrender an item or computer or other electronic device under [section 139AAA(2) or (3)](#DLM5879803), a teacher or an authorised staff member may take any disciplinary steps, or steps to manage the student's behaviour, that the teacher or authorised staff member considers reasonable.
+
+(2) If a student refuses to remove any outer clothing, head covering, gloves, footwear, or socks or to surrender a bag or other container under [section 139AAB(2)](#DLM5879812), a teacher or an authorised staff member may take any disciplinary steps, or steps to manage the student's behaviour, that the teacher or authorised staff member considers reasonable.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAF: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879830"></a>
+
+#### 139AAG Power to search storage containers not affected
+
+Nothing in [section 139AAA](#DLM5879803) or [139AAB](#DLM5879812) limits or affects any power to search any locker, desk, or other receptacle provided to students for storage purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAG: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879831"></a>
+
+#### 139AAH Rules about surrender and retention of property and searches
+
+(1) The Secretary must make rules (which must be consistent with this Act) regulating the practice and procedure to be followed by boards, principals, teachers, and authorised staff members under [sections 139AAA to 139AAF](#DLM5879803), including, without limitation, rules—
+
+- (a) providing for the keeping of written records relating to the use of the powers under [section 139AAA](#DLM5879803); and
+- (b) prescribing requirements relating to the keeping of written records under [section 139AAB](#DLM5879812); and
+- (c) prescribing the procedure for authorising staff members to exercise powers or carry out functions under [sections 139AAA to 139AAI](#DLM5879803); and
+- (d) specifying the circumstances in which items may be disposed of under [section 139AAA(4)(b)](#DLM5879803); and
+- (e) setting out requirements for the storage of items and computers and other electronic devices under [section 139AAA(6)](#DLM5879803); and
+- (f) making provision for the return of items and computers and other electronic devices under [section 139AAA(7)(a)](#DLM5879803).
+
+(2) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAH: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5879832"></a>
+
+#### 139AAI Guidelines about surrender and retention of property and searches
+
+(1) The Secretary must issue guidelines for the exercise of powers and carrying out of functions under [sections 139AAA to 139AAH](#DLM5879803).
+
+(2) Boards, principals, teachers, and authorised staff members must have regard to guidelines issued under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAI: inserted, on 1 January 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
 <a id="DLM182024"></a>
 
 #### 139B Building Act 2004
@@ -10047,9 +10285,9 @@ A sponsor of a partnership school kura hourua may authorise any students to do a
 
 #### 158U Application of this Act to partnership schools kura hourua
 
-(1) [Sections 4 to 6](#DLM177444), [13 to 15](#DLM177883), [17 to 17C](#DLM177895), [18 to 19](#DLM178206), [25A](#DLM178242) (except subsection (1B)), [25AA](#DLM178247), [25B](#DLM178249), [27](#DLM178252), [33](#DLM178262), [78C to 78CD](#DLM179580), and 139AAA to 139AAI (except section 139AAE(1)(a)) apply to partnership schools kura hourua with any necessary modifications.
+(1) [Sections 4 to 6](#DLM177444), [13 to 15](#DLM177883), [17 to 17C](#DLM177895), [18 to 19](#DLM178206), [25A](#DLM178242) (except subsection (1B)), [25AA](#DLM178247), [25B](#DLM178249), [27](#DLM178252), [33](#DLM178262), [78C to 78CD](#DLM179580), and [139AAA to 139AAI](#DLM5879803) (except [section 139AAE(1)(a)](#DLM5879827)) apply to partnership schools kura hourua with any necessary modifications.
 
-(2) In their application to partnership schools kura hourua under subsection (1), [sections 4 to 6](#DLM177444), [13 to 15](#DLM177883), [17 to 17C](#DLM177895), [18 to 19](#DLM178206), [25A](#DLM178242) (except subsection (1B)), [25AA](#DLM178247), [25B](#DLM178249), [27](#DLM178252), [33](#DLM178262), [78C to 78CD](#DLM179580), and 139AAA to 139AAI (except section 139AAE(1)(a)) must be read as if—
+(2) In their application to partnership schools kura hourua under subsection (1), [sections 4 to 6](#DLM177444), [13 to 15](#DLM177883), [17 to 17C](#DLM177895), [18 to 19](#DLM178206), [25A](#DLM178242) (except subsection (1B)), [25AA](#DLM178247), [25B](#DLM178249), [27](#DLM178252), [33](#DLM178262), [78C to 78CD](#DLM179580), and [139AAA to 139AAI](#DLM5879803) (except [section 139AAE(1)(a)](#DLM5879827)) must be read as if—
 
 - (a) any references to a State school were references to a partnership school kura hourua; and
 - (b) any references to a board or a board of a State school were references to a sponsor; and
@@ -10062,7 +10300,7 @@ A sponsor of a partnership school kura hourua may authorise any students to do a
 
 (4) In its application to partnership schools kura hourua under subsection (1), [section 25AA](#DLM178247) must also be read as if references to the health curriculum were references to the health curriculum delivered by a partnership school kura hourua.
 
-(5) In their application to partnership schools kura hourua under subsection (1), sections 139AAA to 139AAI must also be read as if the definition of **teacher** in section 139AAA(9) were replaced with the following definition:
+(5) In their application to partnership schools kura hourua under subsection (1), [sections 139AAA to 139AAI](#DLM5879803) must also be read as if the definition of **teacher** in section 139AAA(9) were replaced with the following definition:
 
 **teacher** means—
 
@@ -23481,6 +23719,8 @@ Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [r
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 [Education Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) (2013 No 34)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
