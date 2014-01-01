@@ -9,11 +9,19 @@ assent: "2011-07-22"
 
 # Whanganui Iwi (Whanganui (Kaitoke) Prison and Northern Part of Whanganui Forest) On-account Settlement Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/51/en/2011-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/51/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
 
 **Assent:** 22 July 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM2273506"></a>
 
@@ -61,6 +69,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the day observed as the anniversary of the province of Wellington
 
 **Crown** has the meaning given to it in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
@@ -101,6 +110,12 @@ In this Act, unless the context otherwise requires,—
 - (b) includes all descendants of the Tupuna Rohe o Whanganui
 
 **working party** means the working party of representatives of the Southern Whanganui Cluster and Te Runanga o Tupoho formed to engage with Ngāti Apa (North Island) on the redress set out in the Ngāti Apa (North Island) agreement in principle.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM2273544"></a>
 
@@ -174,22 +189,20 @@ The chief executive of the Ministry of Justice must make copies of the deed of o
 - (a) for inspection free of charge, and for purchase at a reasonable price, at the head office of the Ministry of Justice in Wellington on any business day; and
 - (b) free of charge on an Internet site maintained by, or on behalf of, the Ministry of Justice.
 
-**Legislative history**
+**Reprints notes**
 
-2009-08-25 Introduction (Bill 67–1)
+### 1 General
 
-2009-11-19 First reading and referral to Māori Affairs Committee
+This is a reprint of the Whanganui Iwi (Whanganui (Kaitoke) Prison and Northern Part of Whanganui Forest) On-account Settlement Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-03-18 Reported from Māori Affairs Committee (Bill 67–2)
+### 2 Legal status
 
-2010-09-07 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2011-02-17 17 February, 6 April 2011 Committee of the whole House
+### 3 Editorial and format changes
 
-2011-05-03 Reported from committee of the whole House
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2011-07-12 Third reading
+### 4 Amendments incorporated in this reprint
 
-2011-07-22 Royal assent
-
-This Act is administered by the Ministry of Justice.
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
