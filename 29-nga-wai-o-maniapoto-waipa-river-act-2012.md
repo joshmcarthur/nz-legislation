@@ -9,11 +9,19 @@ assent: "2012-04-05"
 
 # Nga Wai o Maniapoto (Waipa River) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2012-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Office of Treaty Settlements.
 
 <a id="DLM3335206"></a>
 
@@ -213,14 +221,14 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) In this Act, unless the context requires another meaning,—
 
-**appointer** means a person who appoints a member under clause 2 of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2 of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
+**appointer** means a person who appoints a member under [clause 2](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833969) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 2](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833127) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday and Sunday; and
-- (b) the days observed as the anniversaries of the provinces of Auckland and Wellington; and
-- (c) Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
-- (d) a day in the period starting on 20 December and ending with the close of 10 January in the following year
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period starting on 20 December in any year and ending with 10 January in the following year; and
+- (d) the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **catchment** means the area marked “C” on SO plan 409144
 
@@ -300,6 +308,12 @@ This Act comes into force on the day after the date on which it receives the Roy
 **Waipa River** means the body of water known as the Waipa River flowing continuously or intermittently from its source at Pekepeke to its confluence with the Waikato River to the extent to which it is within the areas marked “A” and “C” on SO plan 409144
 
 **Waiwaia Accord** means the deed entitled the Waiwaia Accord between the Crown and Maniapoto and the Maniapoto Maori Trust Board dated 27 September 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2) **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
 
 <a id="DLM3335238"></a>
 
@@ -437,37 +451,37 @@ This Act binds the Crown.
 
 **Recommendations for appointments by Council and territorial authorities**
 
-(7) The following provisions apply when the Council and the territorial authorities are recommending a person for appointment to the co-governance entity (under subsection (1)'s application of clause 2(1)(f) or (g) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(1)(f) or (g) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
+(7) The following provisions apply when the Council and the territorial authorities are recommending a person for appointment to the co-governance entity (under subsection (1)'s application of [clause 2(1)(f) or (g)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833969) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 2(1)(f) or (g)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833127) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
 
-- (a) the Council and the territorial authorities must apply clause 2(3) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(3) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
+- (a) the Council and the territorial authorities must apply [clause 2(3)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833969) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 2(3)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833127) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
 - (b) the Council and the territorial authorities whose boundaries fall within, or partly within, the area marked “C” on SO plan 409144 must also be satisfied that the person has the skills, knowledge, and experience to contribute to achieving the overarching purpose of this Act.
 
 **Appointments by Minister**
 
-(8) The following provisions apply when the Minister is considering whom to appoint to the co-governance entity (under subsection (1)'s application of clause 2(1)(h) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(1)(h) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
+(8) The following provisions apply when the Minister is considering whom to appoint to the co-governance entity (under subsection (1)'s application of [clause 2(1)(h)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833969) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 2(1)(h)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833127) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
 
-- (a) the Minister must apply clause 2(2) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(2) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
+- (a) the Minister must apply [clause 2(2)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833969) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 2(2)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833127) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
 - (b) the Minister must have regard to the persons recommended by the Council and territorial authorities as well as the members already appointed to the co-governance entity:
 - (c) the Minister must ensure that the membership of the co-governance entity reflects a balanced mix of knowledge and experience in relation to—
   - (i) both the Waikato River and the Waipa River, including the Upper Waipa River; and
   - (ii) the purpose of the co-governance entity.
 
-(9) The following provisions apply when the Minister must appoint a person to the co-governance entity (under subsection (1)'s application of clause 2(5) or (6) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(5) or (6) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
+(9) The following provisions apply when the Minister must appoint a person to the co-governance entity (under subsection (1)'s application of [clause 2(5) or (6)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833969) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 2(5) or (6)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833127) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
 
-- (a) the Minister must apply clause 2(5) or (6) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(5) or (6) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
+- (a) the Minister must apply [clause 2(5) or (6)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833969) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 2(5) or (6)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833127) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
 - (b) the Minister must appoint a person who has the skills, knowledge, and experience to contribute to achieving the overarching purpose of this Act.
 
 **Maniapoto vacancy in membership**
 
-(10) Clause 5(2) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (as applied by subsection (1)) does not apply to a vacancy caused because the appointer named in clause 2(1)(e) of Schedule 6 has not appointed a member or has not appointed a successor to a member. Instead, if such a vacancy arises and lasts at least 3 weeks, the chairperson of the Trust is the member or the successor to the member.
+(10) [Clause 5(2)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833971) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (as applied by subsection (1)) does not apply to a vacancy caused because the appointer named in clause 2(1)(e) of Schedule 6 has not appointed a member or has not appointed a successor to a member. Instead, if such a vacancy arises and lasts at least 3 weeks, the chairperson of the Trust is the member or the successor to the member.
 
 **Publication of notices in Waikato region**
 
-(11) Clause 7(5)(a) and (b) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 7(5)(a) and (b) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (as applied by subsection (1)) are expanded for the purposes of this Act by the addition of “and in the area marked “C” on SO plan 409144”.
+(11) [Clause 7(5)(a) and (b)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833973) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 7(5)(a) and (b)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833131) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (as applied by subsection (1)) are expanded for the purposes of this Act by the addition of “and in the area marked “C” on SO plan 409144”.
 
 **Quorum**
 
-(12) Clause 8(6) of [Schedule 6](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833967) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 8(6) of [Schedule 4](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2923011) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (as applied by subsection (1)) are expanded for the purposes of this Act by the addition of the following sentence:
+(12) [Clause 8(6)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833974) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [clause 8(6)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2833132) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (as applied by subsection (1)) are expanded for the purposes of this Act by the addition of the following sentence:
 
 > If the meeting is considering matters affecting the Upper Waipa River, the quorum must include the member appointed under clause 2(1)(e).
 
@@ -653,12 +667,12 @@ In working together to develop the joint management agreement, and in working to
 
 - (a) that, before the preparation, review, change, or variation commences, the local authority and the Trust must convene a joint working party to discuss and recommend to the local authority—
   - (i) the process to be adopted for the preparation, review, change, or variation; and
-  - (ii) the general form and content of any document to be drafted for the purposes of consultation or notification under [clause 5 of Schedule 1](../1991/69-resource-management-act-1991.md#DLM241213) of the Resource Management Act 1991:
+  - (ii) the general form and content of any document to be drafted for the purposes of consultation or notification under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991:
 - (b) that the local authority and the Trust must decide jointly on the final recommendation to the local authority on whether to commence a review of, and whether to make an amendment to, a Resource Management Act 1991 planning document:
-- (c) that the local authority and the Trust must decide jointly on the final recommendation to a local authority on the content of a Resource Management Act 1991 planning document to be notified under [clause 5 of Schedule 1](../1991/69-resource-management-act-1991.md#DLM241213) of the Resource Management Act 1991:
+- (c) that the local authority and the Trust must decide jointly on the final recommendation to a local authority on the content of a Resource Management Act 1991 planning document to be notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991:
 - (d) that the local authority and the Trust must discuss the potential for the Trust to participate in making decisions on a Resource Management Act 1991 planning document under [clause 10](../1991/69-resource-management-act-1991.md#DLM241242) of Schedule 1 of the Resource Management Act 1991.
 
-(3) The part of the joint management agreement on preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document must also provide a mechanism for the Trust to participate in processes under [Part 2 of Schedule 1](../1991/69-resource-management-act-1991.md#DLM241513) of the Resource Management Act 1991.
+(3) The part of the joint management agreement on preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document must also provide a mechanism for the Trust to participate in processes under [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of Schedule 1 of the Resource Management Act 1991.
 
 (4) The local authority and the Trust each bears its own costs of complying with this section.
 
@@ -920,7 +934,7 @@ The provisions of this Act relating to joint management agreements do not preclu
 
 #### 35 Trust: public body and public authority
 
-(1) The Trust is a public body for the purposes of [clause 30 of Schedule 7](../2002/84-local-government-act-2002.md#DLM175699) of the Local Government Act 2002.
+(1) The Trust is a public body for the purposes of [clause 30](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002.
 
 (2) The Trust—
 
@@ -1075,20 +1089,20 @@ The following process applies to the preparation of a draft of the integrated ma
 
 (6) If the Trust and the relevant departments, relevant local authorities, and appropriate agencies agree that the plan should be amended in a way that is not material, they must apply [clause 3(3) to (5)](#DLM3269603), modified as necessary, to the proposed amendment and the amendment need not be approved under [section 12(3)](#DLM3264735).
 
-**Legislative history**
+**Reprints notes**
 
-2010-11-16 Introduction (Bill 231–1)
+### 1 General
 
-2011-05-17 First reading and referral to Māori Affairs Committee
+This is a reprint of the Nga Wai o Maniapoto (Waipa River) Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-06-28 Reported from Māori Affairs Committee (Bill 231–2)
+### 2 Legal status
 
-2012-02-16 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2012-03-08 Committee of the whole House (Bill 231–3)
+### 3 Editorial and format changes
 
-2012-03-28 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2012-04-05 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Office of Treaty Settlements.
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
