@@ -10,7 +10,9 @@ gazetted: "2012-08-09"
 
 # Student Allowances Amendment Regulations (No 2) 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/212/en/2012-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/212-student-allowances-amendment-regulations-no-2-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/212/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 6th day of August 2012
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development.
 
 Pursuant to [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -173,21 +181,17 @@ Revoke [regulations 21](../1998/277-student-allowances-regulations-1998.md#DLM26
 
 #### 11 Transitional arrangement for certain postgraduate students
 
-(1) This regulation applies to a student—
-
-- (a) who, during the year ending 31 December 2012, was enrolled in a course of study leading to the completion of a programme (as that term was defined in the principal regulations before it was amended by [regulations 5](#DLM4633909) and [6](#DLM4633918) of these regulations), and who was granted an allowance in respect of that course of study, and who intends to re-enrol in that course of study for study commencing on or after 1 January 2013; and
-- (b) who, but for this regulation, would cease to be eligible for an allowance by reason only of the amendments made by [regulations 5](#DLM4633909) and [6](#DLM4633918) of these regulations; and
-- (c) who, in the year ending 31 December 2012,—
-  - (i) had a supported child or supported children and continues to have the same supported child or supported children; or
-  - (ii) was married to, or partnered with, a person and continues to be married to, or partnered with, the same person, whether with or without supported children.
-
-(2) If this regulation applies to a student at any time before the close of 31 December 2013, the eligibility of the student for an allowance must be assessed as if the term programme in the principal regulations had not been amended by [regulations 5](#DLM4633909) and [6](#DLM4633918) of these regulations.
-
-(3) This regulation is revoked on 1 January 2014.
-
 2014-01-01
 
 [Student Allowances Amendment Regulations (No 2) 2012](#DLM4633900)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: revoked, on 1 January 2014, by [regulation 11(3)](#DLM4633929) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4633930"></a>
 
@@ -220,25 +224,24 @@ Revoke [regulations 21](../1998/277-student-allowances-regulations-1998.md#DLM26
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4633933"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations amend the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350) (the **principal regulations**). Most of the regulations come into force on 6 September 2012. [Regulations 8](#DLM4633926), [10](#DLM4633928), and [13](#DLM4633931) come into force on 1 January 2013. The regulations apply to allowances for courses of study that commence on and after 1 January 2013. The regulations—
-
-- limit allowances to undergraduate courses, namely courses classified on the Qualifications Framework as being below level 8. However, the Bachelor Honours degree will continue to qualify for allowances:
-- remove the reference to guardians from the definition of parent:
-- define a person as a “step-parent” solely in terms of the person’s relationship with the student’s parent, to clarify that the person need not have a relationship of a particular kind with the student to be his or her step-parent:
-- clarify that students are disqualified from receiving an accommodation benefit if they live with a parent and also if they live in a home provided or maintained by a parent unless they pay the market rent or are responsible for the outgoings of the area of the home that they occupy:
-- reformulate certain of the grounds on which allowances for part-time courses may be approved. Currently, the chief executive may approve an allowance on the ground that it would be in the student's best interests. The regulations narrow that ground by requiring part-time study to be in the student's academic best interests, a phrase which is defined as meaning that the student is likely to pass more than half of the part-time course but likely to fail if he or she undertakes a full-time course. Students who, before 31 December 2012, have had allowances approved for part-time study on the basis of the “best interests” ground are not affected, during the years 2013 and 2014, by the narrowing of the ground:
-- clarify that an amendment to the principal regulations does not constitute a change in circumstances for the purpose of granting allowances in excess of the maximum periods specified in the [principal regulations](../1998/277-student-allowances-regulations-1998.md#DLM259350):
-- revoke regulations of the principal regulations under which the Minister of Education may approve the payment of allowances for longer courses that exceed the general limit of 200 weeks and under which the chief executive of the Ministry of Education may approve such payments for additional courses that would take students above that limit. The regulations preserve existing approvals:
-- continue payments of allowances during 2013 to certain postgraduate students who continue to have 1 or more supported children or continue to have a spouse or a partner.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 August 2012.
 
-These regulations are administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Student Allowances Amendment Regulations (No 2) 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212): [regulation 11(3)](#DLM4633929)
