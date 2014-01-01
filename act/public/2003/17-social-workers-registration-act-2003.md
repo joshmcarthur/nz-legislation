@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 9 April 2003
 
@@ -117,14 +117,16 @@ In this Act, unless the context otherwise requires,—
 
 **Tribunal** means the Social Workers Complaints and Disciplinary Tribunal established by [section 114](#DLM190609)
 
-**working day** means a day that—
+**working day** means a day of the week other than—
 
-- (a) is not Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Labour Day, or the Sovereign's birthday; and
-- (b) does not fall in a period commencing on 20 December in one year and ending with 15 January in the next year.
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 <details><summary>Amendment history</summary>
 
 - Section 4 **medical practitioner**: substituted, on 18 September 2004, by [section 175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 4 **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -925,7 +927,7 @@ When the Registrar receives a notice under [section 51](#DLM190228),—
 
 (4) The Registrar must take all reasonably practicable steps to ensure that a copy of the direction is given to the social worker as soon as is possible after it is given.
 
-(5) The suspension does not take effect until the social worker is given a copy the direction.
+(5) The suspension does not take effect until the social worker is given a copy of the direction.
 
 (6) The deputy or other acting chairperson may act under this section, [section 53](#DLM190230), or [section 57](#DLM190234) if there is no chairperson of the Board or the chairperson is unavailable.
 
@@ -1537,7 +1539,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 - (c) a condition that the person attend any specified course of treatment or therapy for alcohol or drug abuse:
 - (d) any other condition designed to address the matter that gave rise to the cancellation of the person's registration.
 
-(3) The Tribunal must not impose a condition under paragraph (b) or paragraph of (c) subsection (2) unless the person consents to the examination, treatment, counselling, or therapy concerned.
+(3) The Tribunal must not impose a condition under paragraph (b) or paragraph (c) of subsection (2) unless the person consents to the examination, treatment, counselling, or therapy concerned.
 
 (4) If the Tribunal fixes a date before which the person may not apply for registration again, no application for registration from him or her may be received or considered before that date.
 
@@ -3672,6 +3674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
