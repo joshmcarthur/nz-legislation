@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 9 April 2003
 
@@ -285,6 +285,7 @@ This Act binds the Crown.
 **working day** means any day other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
@@ -321,6 +322,7 @@ This Act binds the Crown.
 - Section 6(1) **used motor vehicle** paragraph (a)(i)(B): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) **used motor vehicle** paragraph (b): amended, on 17 May 2005, by [section 3(2)(a)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) **used motor vehicle** paragraph (b): amended, on 17 May 2005, by [section 3(2)(b)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
 
@@ -3084,6 +3086,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 284](../2012/24-search-and-surveillance-act-2012.md#DLM2137041)
 
