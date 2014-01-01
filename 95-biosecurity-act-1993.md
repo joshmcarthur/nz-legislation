@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 January 2014
 
 **Assent:** 26 August 1993
 
@@ -374,6 +374,7 @@ and includes an acting chief executive
 
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (ab) the day observed in the region of a regional council as the anniversary day of the province of which the region forms part; and
+- (ac) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing on 20 December in any year and ending with 15 January in the following year
 
 **written** or **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax, email, or other electronic means.
@@ -463,6 +464,7 @@ and includes an acting chief executive
 - Section 2(1) **unitary authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **unwanted organism**: substituted, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **working day** paragraph (ab): inserted, on 26 November 1997, by [section 2(6)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **working day** paragraph (ac): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **written** or **in writing**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(2): repealed, on 18 September 2012, by [section 4(17)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(3): repealed, on 18 September 2012, by [section 4(17)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -11428,6 +11430,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
+
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [Part 1](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388109)
 
