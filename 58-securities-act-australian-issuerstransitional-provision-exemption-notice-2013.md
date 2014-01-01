@@ -10,7 +10,21 @@ gazetted: "2013-03-28"
 
 # Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/58/en/2013-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/58/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013: revoked, on 1 January 2014, by [clause 3](#DLM5093020).
+
+</details>
 
 Pursuant to [sections 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
 
@@ -90,8 +104,26 @@ The Financial Markets Authority, after satisfying itself as to the matters set o
 - additional compliance costs would be incurred by requiring compliance with the Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008 for those offers where offer documents have already been prepared in reliance on the notice:
 - given that the transitional provision is of limited scope, the Financial Markets Authority does not consider that it will cause significant detriment to subscribers. Nor does it consider that the transitional provision is broader than is reasonably necessary to provide a reasonable transition for market participants who are currently relying on the notice.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 March 2013.
 
 This notice is administered by the Financial Markets Authority.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013 (SR 2013/58): [clause 3](#DLM5093020)
