@@ -9,11 +9,19 @@ assent: "2013-09-13"
 
 # Housing Accords and Special Housing Areas Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2013-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2014-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 January 2014
 
 **Assent:** 13 September 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -69,7 +77,7 @@ The purpose of this Act is to enhance housing affordability by facilitating an i
 
 (1) The general scheme and effect of this Act are set out in the following subsections.
 
-(2) [Subpart 1](#DLM5204727) of this Part deals with preliminary matters, including specifying the purpose of this Act, repealing certain of its provisions after 3 years, interpretation, and providing for the power to amend [Schedule 1](#DLM5204880).
+(2) Subpart 1 of this Part deals with preliminary matters, including specifying the purpose of this Act, repealing certain of its provisions after 3 years, interpretation, and providing for the power to amend [Schedule 1](#DLM5204880).
 
 (3) [Subpart 2](#DLM5204769) of this Part deals with—
 
@@ -415,7 +423,7 @@ Refer to 18(1): Every Order in Council made under section 16 is revoked on the c
 
 (1) This Part provides for applications for resource consents that relate to qualifying developments in special housing areas. It also provides for requests for certain plan changes and variations to proposed plans associated with resource consent applications to be made where a special housing area is within the district of an accord territorial authority. This Part has 6 subparts, which are outlined in the following subsections.
 
-(2) [Subpart 1](#DLM5204787) deals with preliminary matters, including—
+(2) Subpart 1 deals with preliminary matters, including—
 
 - (a) the relationship between the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and this Part; and
 - (b) who may perform the functions and exercise the powers under this Part.
@@ -508,9 +516,8 @@ The table in [Schedule 2](#DLM5563401) provides for time periods that are to be 
 
 (4) The authorised agency, when determining an application for a resource consent referred to in the first column of the following table, must treat the activity in the manner set out against that reference in the second column of the table:
 
-|  |  |
-| --- | --- |
 | **Application for a resource consent for an activity referred to in—** | **Authorised agency must treat the activity—** |
+| --- | --- |
 | subsection (2)(a)(i) | as if the proposed plan described the activity as a controlled activity |
 | subsection (2)(a)(ii) to (v) | as if the description in the proposed plan applied |
 | subsection (2)(b) to (f) | as if the activity were a discretionary activity |
@@ -1536,6 +1543,23 @@ The transitional provisions in [Schedule 3](#DLM5573600) have effect for the pur
 
 Auckland
 
+The district of each of the following territorial authorities:
+
+- Christchurch City Council
+- Hutt City Council
+- Kapiti Coast District Council
+- Porirua City Council
+- Tauranga City Council
+- Upper Hutt City Council
+- Wellington City Council
+- Western Bay of Plenty District Council
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 9 January 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) of the Housing Accords and Special Housing Areas (Schedule 1) Order 2013 (SR 2013/493).
+
+</details>
+
 <a id="DLM5563401"></a>
 
 ## Schedule 2 Periods excluded from time limits specified in Part 2
@@ -1647,18 +1671,20 @@ In the following table,—
 - (a) are reasonably necessary for the purpose of facilitating or ensuring an orderly transition; and
 - (b) are consistent with the purposes of this Act.
 
-**Legislative history**
+**Reprints notes**
 
-2013-05-16 Introduction (Bill 117–1), first reading and referral to Social Services Committee
+### 1 General
 
-2013-07-31 Reported from Social Services Committee (Bill 117–2)
+This is a reprint of the Housing Accords and Special Housing Areas Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-08-22 Second reading
+### 2 Legal status
 
-2013-09-03 Committee of the whole House (Bill 117–3)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-09-05 Third reading
+### 3 Editorial and format changes
 
-2013-09-13 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this reprint
+
+[Housing Accords and Special Housing Areas (Schedule 1) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) (SR 2013/493)
