@@ -10,9 +10,9 @@ gazetted: "2013-08-15"
 
 # Education (2014 School Staffing) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/2013-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/2014-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2013
+**Version as at:** 21 January 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,7 +22,7 @@ At Wellington this 12th day of August 2013
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -92,6 +92,12 @@ This order applies only to State schools, and only to the 2014 school year.
 
 **Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+**adjusted entitlement** means the entitlement staffing that would be calculated under [clause 29](#DLM5472034) if, for the purposes of [clause 51(2)(b)](#DLM5472077), no student who is enrolled in a secondary-tertiary programme is counted on a school’s Māori-medium or non-Māori-medium roll
+
+**adjusted formula-generated allowance** means the formula-generated staffing allowance that would be calculated under [clause 50](#DLM5472018) if, for the purposes of [clause 51(2)(b)](#DLM5472077), no student who is enrolled in a secondary-tertiary programme is counted on a school’s Māori-medium or non-Māori-medium roll
+
+**adjusted total regular allowance** means the total regular staffing allowance that would be calculated under [clause 28](#DLM5472040) if, for the purposes of [clause 51(2)(b)](#DLM5472077), no student who is enrolled in a secondary-tertiary programme is counted on a school’s Māori-medium or non-Māori-medium roll
+
 **area school** means a composite school that offers education at a level below Form 1
 
 **beginning teacher**, at any time, means a provisionally registered teacher who,—
@@ -155,6 +161,14 @@ This order applies only to State schools, and only to the 2014 school year.
 **teacher** includes a principal or deputy or assistant principal (however described).
 
 (2) In this order, unless the context otherwise requires, any term or expression that is defined in [section 91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and used, but not defined, in this order has the same meaning as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **adjusted entitlement**: inserted, on 21 January 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+- Clause 6(1) **adjusted formula-generated allowance**: inserted, on 21 January 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+- Clause 6(1) **adjusted total regular allowance**: inserted, on 21 January 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
 
 <a id="DLM5472855"></a>
 
@@ -284,20 +298,28 @@ For the purposes of this order, the employment of a teacher for—
 
 (1) The board of a school must not employ a permanently appointed regular teacher whose employment generates a number of FTTEs greater than the sum of any of the following that apply to the school:
 
-- (a) its entitlement staffing, calculated in accordance with [clause 29](#DLM5472034):
+- (a) its adjusted entitlement:
 - (b) any activity centre allowance under [clause 42](#DLM5472036):
 - (c) any attached teen parent unit allowance under [clause 43](#DLM5472038).
 
-(2) A board must not employ other regular teachers if the total of the FTTEs generated by their employment would exceed the number of FTTEs by which the school’s total regular staffing allowance under [clause 28](#DLM5472040) at that time exceeds the number of FTTEs generated by the employment of the permanently appointed regular teachers already then employed at the school.
+(2) A board must not employ other regular teachers if the total of the FTTEs generated by their employment would exceed the number of FTTEs by which the school’s adjusted total regular allowance under [clause 28](#DLM5472040) at that time exceeds the number of FTTEs generated by the employment of the permanently appointed regular teachers already then employed at the school.
 
 (3) The board of a primary school or an intermediate school must not employ a permanently appointed regular teacher without the consent of the Secretary if the school’s formula-generated staffing allowance, calculated in accordance with [clause 50](#DLM5472018) as based on its provisional rolls, exceeds, by 1.0 or more FTTEs, its formula-generated staffing allowance based on, as the case may be,—
 
 - (a) the primary school’s October rolls; or
 - (b) the intermediate school’s March rolls.
 
-(4) The board of a secondary school or an area school must not employ a permanently appointed regular teacher without the consent of the Secretary if the school’s guaranteed minimum formula staffing exceeds, by 1.0 or more FTTEs, its formula-generated staffing allowance as generated by its March rolls.
+(4) The board of a secondary school or an area school must not employ a permanently appointed regular teacher without the consent of the Secretary if the school’s guaranteed minimum formula staffing exceeds, by 1.0 or more FTTEs, its adjusted formula-generated allowance as generated by its March rolls.
 
 (5) Subclauses (1) and (2) are subject to [clauses 69](#DLM5472045) and [70](#DLM5472043).
+
+<details><summary>Amendment history</summary>
+
+- Clause 14(1)(a): replaced, on 21 January 2014, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+- Clause 14(2): amended, on 21 January 2014, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+- Clause 14(4): amended, on 21 January 2014, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
 
 <a id="DLM5472053"></a>
 
@@ -311,7 +333,7 @@ A board must not employ regular teachers to whom salary units have been allocate
 
 (1) The number of salary units referred to in [clause 15](#DLM5472053) is calculated for a primary school, a special school, or an intermediate school that is not a restricted composite school, by—
 
-- (a) subtracting 1 from the school’s formula-generated staffing allowance; and
+- (a) subtracting 1 from the school’s adjusted formula-generated allowance; and
 - (b) multiplying the resulting difference by 1.28; and
 - (c) subtracting 1.70 from the resulting product; and
 - (d) if the resulting difference is not a whole number,—
@@ -326,11 +348,19 @@ A board must not employ regular teachers to whom salary units have been allocate
   - (i) decrease it to the nearest lower whole number, if it ends in less than 0.5; or
   - (ii) increase it to the nearest higher whole number, if it ends in 0.5 or greater.
 
-(3) For Kelston Deaf Education Centre and van Asch Deaf Education Centre, the calculation in subclause (1)(a) must be modified by adding the number of resource teachers: hearing determined by the Secretary under [clause 82(2)](#DLM5472059) to the school's formula-generated staffing allowance before subtracting 1.
+(3) For Kelston Deaf Education Centre and van Asch Deaf Education Centre, the calculation in subclause (1)(a) must be modified by adding the number of resource teachers: hearing determined by the Secretary under [clause 82(2)](#DLM5472059) to the school’s adjusted formula-generated allowance before subtracting 1.
 
-(4) For BLENNZ, the calculation in subclause (1)(a) must be modified by adding the number of resource teachers: vision identified in [clause 83](#DLM5472061) to the school's formula-generated staffing allowance before subtracting 1.
+(4) For BLENNZ, the calculation in subclause (1)(a) must be modified by adding the number of resource teachers: vision identified in [clause 83](#DLM5472061) to the school’s adjusted formula-generated allowance before subtracting 1.
 
 (5) For a school to which 2 or more of subclauses (2) to (4) apply, the modifications provided for in those subclauses are cumulative.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(1)(a): amended, on 21 January 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+- Clause 16(3): amended, on 21 January 2014, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+- Clause 16(4): amended, on 21 January 2014, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
 
 <a id="DLM5472049"></a>
 
@@ -338,7 +368,7 @@ A board must not employ regular teachers to whom salary units have been allocate
 
 (1) The number of salary units referred to in [clause 15](#DLM5472053) is calculated for a high school by—
 
-- (a) subtracting 1 from the school’s formula-generated staffing allowance; and
+- (a) subtracting 1 from the school’s adjusted formula-generated allowance; and
 - (b) multiplying the resulting difference by 1.2; and
 - (c) adding 8 to the resulting product; and
 - (d) if the resulting sum is not a whole number,—
@@ -364,13 +394,19 @@ A board must not employ regular teachers to whom salary units have been allocate
 
 (6) For a school to which 2 or more of subclauses (2) to (5) apply, the modifications provided for in those subclauses are cumulative.
 
+<details><summary>Amendment history</summary>
+
+- Clause 17(1)(a): amended, on 21 January 2014, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
+
 <a id="DLM5472047"></a>
 
 #### 18 Number of salary units calculated for area schools or restricted composite schools
 
 (1) For an area school, the number of salary units referred to in [clause 15](#DLM5472053) is calculated by—
 
-- (a) subtracting 1 from the school’s formula-generated staffing allowance; and
+- (a) subtracting 1 from the school’s adjusted formula-generated allowance; and
 - (b) multiplying the resulting difference by 1.33; and
 - (c) adding 2.6 to the resulting product; and
 - (d) if the resulting sum is not a whole number,—
@@ -379,7 +415,7 @@ A board must not employ regular teachers to whom salary units have been allocate
 
 (2) For a restricted composite school, the number of salary units referred to in [clause 15](#DLM5472053) is calculated by—
 
-- (a) adding the school’s formula-generated staffing allowance for its secondary roll to the school’s formula-generated staffing allowance for its primary roll; and
+- (a) adding the school’s adjusted formula-generated allowance for its secondary roll to the school’s formula-generated staffing allowance for its primary roll; and
 - (b) subtracting 1 from the resulting sum; and
 - (c) multiplying the resulting difference by 1.33; and
 - (d) adding 2.6 to the resulting product; and
@@ -401,6 +437,13 @@ A board must not employ regular teachers to whom salary units have been allocate
 - (b) 12 salary units, if the principal grading roll is greater than 1 600.
 
 (5) For a school to which both subclauses (3) and (4) apply, the modifications provided for in those subclauses are cumulative.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18(1)(a): amended, on 21 January 2014, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+- Clause 18(2)(a): amended, on 21 January 2014, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
 
 <a id="DLM5472896"></a>
 
@@ -457,13 +500,19 @@ The board of a high school or an area school must not employ a part-time teacher
 
 (2) The number referred to in subclause (1) is calculated by—
 
-- (a) subtracting 1 from the school's formula-generated staffing allowance; and
+- (a) subtracting 1 from the school's adjusted formula-generated allowance; and
 - (b) multiplying the resulting difference by 0.6945; and
 - (c) adding 5 to the resulting product; and
 - (d) if the resulting sum is not a whole number,—
   - (i) decreasing it to the nearest lower whole number, if it ends in less than 0.5; or
   - (ii) increasing it to the nearest higher whole number, if it ends in 0.5 or greater; and
 - (e) adding the integer part of the quotient obtained by dividing the number of special education students on the school's special education list by 5 to the number obtained under paragraph (d).
+
+<details><summary>Amendment history</summary>
+
+- Clause 22(2)(a): amended, on 21 January 2014, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
 
 <a id="DLM5472904"></a>
 
@@ -474,7 +523,7 @@ The board of a high school or an area school must not employ a part-time teacher
 (2) The number referred to in subclause (1) is calculated by—
 
 - (a) adding in FTTEs—
-  - (i) the sum that is the item in [clause 51(2)(b)](#DLM5472077) (relating to the calculation of the curriculum delivery allowance); and
+  - (i) the sum that would be the item in [clause 51(2)(b)](#DLM5472077) (relating to the calculation of the curriculum delivery allowance) if, for the purpose of that clause, no student who is enrolled in a secondary-tertiary programme is counted on a school’s Māori-medium or non-Māori-medium roll; and
   - (ii) the number that is the item obtained by the calculation in whichever of [clause 51(2)(c) or (d)](#DLM5472077) applies to the school; and
   - (iii) the additional guidance allowance calculated in accordance with [clause 54](#DLM5472080); and
 - (b) multiplying the resulting sum by 0.6; and
@@ -489,6 +538,12 @@ The board of a high school or an area school must not employ a part-time teacher
 - (c) if the resulting sum is not a whole number,—
   - (i) decreasing it to the nearest lower whole number, if it ends in less than 0.5; or
   - (ii) increasing it to the nearest higher whole number, if it ends in 0.5 or greater.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(2)(a)(i): replaced, on 21 January 2014, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
 
 ### Principals
 
@@ -901,9 +956,15 @@ A school’s formula-generated staffing allowance (in FTTEs) is the sum of—
 
 (3) In this clause and [clause 54](#DLM5472080), **number of levels of full-time secondary students** means the number of years from years 9 to 13 at which the number of students enrolled in that year is greater than 0, where the roll for year 13 is taken as the sum of the rolls for years 13 to 15.
 
-(4) For the purposes of subclause (2)(b)(i) to (viii), a student who is enrolled in a secondary-tertiary programme must not be counted as being on a school's Māori-medium or non-Māori-medium roll.
+(4) *\[Revoked\]*
 
 (5) This clause is subject to [clause 52](#DLM5472091).
+
+<details><summary>Amendment history</summary>
+
+- Clause 51(4): revoked, on 21 January 2014, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) of the Education (2014 School Staffing) Amendment Order (No 2) 2013 (SR 2013/488).
+
+</details>
 
 <a id="DLM5472091"></a>
 
@@ -1446,12 +1507,14 @@ This is a reprint of the Education (2014 School Staffing) Order 2013 that incorp
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (2014 School Staffing) Amendment Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) (SR 2013/488)
 
 [Education (2014 School Staffing) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/378-education-2014-school-staffing-amendment-order-2013.md) (SR 2013/378)
