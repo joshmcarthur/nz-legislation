@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 22 January 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 13th day of June 2002
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice and the Department of Corrections.
 
@@ -164,9 +164,15 @@ Case No:
 
 At a sitting of the \[*court and place*\] this \[*date*\] you were sentenced to supervision for a period of \[*specify period*\] for \[*offence*\].
 
-The start date of the sentence is the date of this order.
+\*The start date of the sentence is the date of this order.
 
-You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after your sentence of supervision was imposed.
+\*The start date of the sentence is the date you finish serving your current sentence of \[*sentence type*\] (including any post-detention conditions), because your sentence of supervision has been deferred under [section 20A(2)(b)](../../../act/public/2002/9-sentencing-act-2002.md#DLM5886800) of the Sentencing Act 2002.
+
+|  |
+| --- |
+| \*Delete whichever is inapplicable. |
+
+You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after the start date of your sentence of supervision.
 
 The standard conditions for supervision are set out in [section 49](../../../act/public/2002/9-sentencing-act-2002.md#DLM136022) of the Sentencing Act 2002 (a list of which is attached to this form).
 
@@ -192,7 +198,7 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 
 [Section 49](../../../act/public/2002/9-sentencing-act-2002.md#DLM136022) of the Sentencing Act 2002 provides that the following conditions apply to every sentence of supervision:
 
-- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the sentence is imposed:
+- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the start date of the sentence:
 - (b) the offender must report to the probation officer as and when required to do so by the probation officer, and must notify the officer of his or her residential address and the nature and place of his or her employment when requested to do so:
 - (c) the offender must not move to a new residential address in another probation area without the prior written consent of a probation officer:
 - (d) if consent is given under paragraph (c), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender’s arrival in the new area:
@@ -210,6 +216,7 @@ The conditions in paragraphs (c) to (f) do not apply to the extent that they are
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 1: amended, on 22 January 2014, by [regulation 4](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776134) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 
 </details>
 
@@ -225,9 +232,15 @@ Case No:
 
 At a sitting of the \[*court and place*\] this \[*date*\] you were sentenced to intensive supervision for a period of \[*specify period*\] for \[*offence*\].
 
-The start date of the sentence is the date of this order.
+\*The start date of the sentence is the date of this order.
 
-You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after your sentence of intensive supervision was imposed.
+\*The start date of the sentence is the date you finish serving your current sentence of \[*sentence type*\] (including any post-detention conditions), because your sentence of intensive supervision has been deferred under [section 20A(2)(b)](../../../act/public/2002/9-sentencing-act-2002.md#DLM5886800) of the Sentencing Act 2002.
+
+|  |
+| --- |
+| \*Delete whichever is inapplicable. |
+
+You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after the start date of your sentence of intensive supervision.
 
 The standard conditions for intensive supervision are set out under [section 54F](../../../act/public/2002/9-sentencing-act-2002.md#DLM136036) of the Sentencing Act 2002 (a list of which is attached to this form).
 
@@ -253,7 +266,7 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 
 [Section 54F](../../../act/public/2002/9-sentencing-act-2002.md#DLM136036) of the Sentencing Act 2002 provides that the following conditions apply to every sentence of intensive supervision:
 
-- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the sentence is imposed:
+- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the start date of the sentence:
 - (b) the offender must report to a probation officer at least once in each week during the first 3 months of the sentence, at least once in each month during the remainder of the sentence, and otherwise as and when required to do so by a probation officer:
 - (c) the offender must notify a probation officer of his or her residential address and the nature and place of his or her employment when asked to do so:
 - (d) the offender must not move to a new residential address in another probation area without the prior written consent of a probation officer:
@@ -272,6 +285,7 @@ The conditions in paragraphs (d) to (g) do not apply if, and to the extent that,
 <details><summary>Amendment history</summary>
 
 - Schedule form 2: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 2: amended, on 22 January 2014, by [regulation 5](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776136) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 
 </details>
 
@@ -295,25 +309,13 @@ At a sitting of the \[*court and place*\] this \[*date*\] you were sentenced to 
 
 \*The start date of the sentence is the date of this order or the expiry of any sentence this order is cumulative upon (if applicable).
 
-\*The start date of your sentence was deferred under [section 57A](../../../act/public/2002/9-sentencing-act-2002.md#DLM136047) of the Sentencing Act 2002. The start date of your sentence is \[*deferred start date*\].
+\*The start date of your sentence was deferred under [section 20A(2)(b)](../../../act/public/2002/9-sentencing-act-2002.md#DLM5886800) or [57A](../../../act/public/2002/9-sentencing-act-2002.md#DLM136047) of the Sentencing Act 2002. The start date of your sentence is \[*deferred start date*\].
 
 |  |
 | --- |
 | \*Delete whichever is inapplicable. |
 
-\*The Court has authorised that the probation officer may direct that some of the hours of work ordered to be undertaken be instead spent in training in basic work and living skills.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\*You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after your sentence of community work was imposed.
-
-\*You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after \[*deferred start date*\].
-
-|  |
-| --- |
-| \*Delete whichever is inapplicable. |
+You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after the start date of your sentence of community work.
 
 During the course of your sentence, you must comply with the terms of the sentence, including that you must report to a probation officer at any time you are directed to do so.
 
@@ -338,13 +340,14 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
   - if your sentence requires you to perform community work of more than 100 hours you must serve at least 100 hours in every 6-month period until the number of hours imposed under the sentence has been served:
 - in accordance with [section 60](../../../act/public/2002/9-sentencing-act-2002.md#DLM136050) of the Sentencing Act 2002, if you move to a new residential address, you must, within 72 hours, notify a probation officer of your new residential address:
 - in accordance with [section 64(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136054) of the Sentencing Act 2002, you are not required to work for more than 10 hours in succession, nor more than 40 hours in a week:
-- in accordance with [section 66A](../../../act/public/2002/9-sentencing-act-2002.md#DLM136057) of the Sentencing Act 2002, a Judge may permit a probation officer to direct that up to 20% of your community work hours be converted to basic work and living skills training. If you fail, without reasonable excuse, to complete the number of hours training in basic work and living skills directed, no hours spent in training are to be treated as hours of community work, and you will have to complete all of the hours of community work ordered:
+- in accordance with [section 66A](../../../act/public/2002/9-sentencing-act-2002.md#DLM136057) of the Sentencing Act 2002, a probation officer may direct that up to 20% of your community work hours be converted to basic work and living skills training. If you fail, without reasonable excuse, to complete the number of hours training in basic work and living skills directed, no hours spent in training are to be treated as hours of community work, and you will have to complete all of the hours of community work ordered:
 - in accordance with [section 66D](../../../act/public/2002/9-sentencing-act-2002.md#DLM136060) of the Sentencing Act 2002, if you do not carry out your work to the satisfaction of a probation officer, the probation officer may refuse to count those hours of work as work undertaken under the sentence, up to a maximum of 10% of the total number of hours of community work ordered by the court:
 - in accordance with [section 67](../../../act/public/2002/9-sentencing-act-2002.md#DLM136061) of the Sentencing Act 2002, if a probation officer is satisfied that you have a good record of compliance with your sentence, the probation officer may remit up to 10% of the number of hours of community work imposed by the court.
 
 <details><summary>Amendment history</summary>
 
 - Schedule form 3: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 3: amended, on 22 January 2014, by [regulation 6](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776138) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 
 </details>
 
@@ -366,21 +369,19 @@ At a sitting of the \[*court and place*\] this \[*date*\] you were sentenced to 
 | --- |
 | \*Delete if inapplicable. |
 
-The start date of the sentence is the date of this order or the expiry of any sentence this order is cumulative upon (if applicable).
+\*The start date of the sentence is the date of this order.
 
-\*You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 24 hours, after your sentence of community detention was imposed.
+\*The start date of the sentence is the date of the expiry of the sentence on which this order is cumulative.
 
-|  |
-| --- |
-| \*If 24 hours would elapse on a weekend or public holiday. |
-
-\*You must report to a probation officer in the probation area in which you reside on the next working day.
+\*The start date of the sentence is the date you finish serving your current sentence of \[*sentence type*\] (including any post-detention conditions), because your sentence of community detention has been deferred under [section 20A(2)(b)](../../../act/public/2002/9-sentencing-act-2002.md#DLM5886800) of the Sentencing Act 2002.
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Delete whichever are inapplicable. |
 
-The sentence includes a curfew period or periods starting from \[*curfew start date*\], to be spent at the curfew address, as specified below: \[*specify curfew details*\].
+You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 24 hours, after the start date of your sentence of community detention. If the 24-hour period ends on a weekend or public holiday, you must report to a probation officer in the probation area in which you reside on the next working day.
+
+The sentence includes a curfew period or periods starting from \[*curfew start date*\], to be spent at the curfew address, as specified: \[*specify curfew details*\].
 
 The standard conditions of community detention are set out in [section 69E](../../../act/public/2002/9-sentencing-act-2002.md#DLM136072) of the Sentencing Act 2002 (a list of which is attached to this form).
 
@@ -395,6 +396,8 @@ Any person who refuses or fails, without reasonable excuse, to allow an authoris
 ###### Variation or cancellation of sentence
 
 You, or your probation officer, may apply under [section 69I](../../../act/public/2002/9-sentencing-act-2002.md#DLM136076) of the Sentencing Act 2002 for variation or cancellation of this sentence if you are unable to comply with its terms, or if one of the other grounds for variation or cancellation in that section applies.
+
+If the curfew address becomes unsuitable, the Chief Executive of the Department of Corrections may approve an alternative curfew address under [section 69JA](../../../act/public/2002/9-sentencing-act-2002.md#DLM5887619) of the Sentencing Act 2002.
 
 Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 
@@ -414,14 +417,16 @@ Under [section 69E](../../../act/public/2002/9-sentencing-act-2002.md#DLM136072)
     - to carry out any undertaking arising from any restorative justice process; or
     - with the approval of a probation officer and subject to any conditions imposed by the probation officer, on humanitarian grounds:
 - (b) during the curfew period the offender is under the supervision of a probation officer and must co-operate with the probation officer and comply with any lawful direction given by that probation officer:
-- (c) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 24 hours, after the sentence is imposed, unless the 24 hours elapses on a weekend or public holiday, in which case the offender must report on the next working day:
+- (c) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 24 hours, after the start date of the sentence, unless the 24 hours elapses on a weekend or public holiday, in which case the offender must report on the next working day:
 - (d) the offender must report to a probation officer as and when required to do so by the probation officer, and must notify the probation officer of his or her residential address, any change to that address, and the nature and place of his or her employment when asked to do so:
 - (e) the offender must keep in his or her possession this curfew order and, if requested to do so by a constable or a probation officer, must produce the order for inspection:
+- (ea) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain during the curfew period within the area defined by the probation officer:
 - (f) the offender must, when required to do so by a probation officer, submit to the electronic monitoring of compliance with the conditions of his or her sentence, which may require the offender to be connected to electronic monitoring equipment throughout the sentence term and not just throughout the curfew period.
 
 <details><summary>Amendment history</summary>
 
 - Schedule form 4: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 4: amended, on 22 January 2014, by [regulation 7](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776139) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 - Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -475,6 +480,8 @@ At a sitting of the \[*court and place*\] this \[*date*\] you were sentenced to 
 
 \*The start date of your sentence was deferred under [section 80W](../../../act/public/2002/9-sentencing-act-2002.md#DLM136423) of the Sentencing Act 2002. The start date of your sentence is \[*deferred start date*\].
 
+\*The start date of your sentence is the date you finish serving your current sentence of \[*sentence type*\], because your sentence of home detention has been deferred under [section 20A(2)(b)](../../../act/public/2002/9-sentencing-act-2002.md#DLM5886800) of the Sentencing Act 2002.
+
 |  |
 | --- |
 | \*Delete if inapplicable. |
@@ -515,6 +522,8 @@ Failure to comply with the post-detention conditions, without reasonable excuse,
 
 You, or your probation officer, may apply under [section 80F](../../../act/public/2002/9-sentencing-act-2002.md#DLM136406) of the Sentencing Act 2002 for variation or cancellation of this sentence if you are unable to comply with its terms, or if one of the other grounds for variation or cancellation in that section applies.
 
+If the home detention residence becomes unsuitable, the Chief Executive of the Department of Corrections may approve an alternative home detention residence under [section 80FA](../../../act/public/2002/9-sentencing-act-2002.md#DLM5887642) of the Sentencing Act 2002.
+
 ###### Variation or discharge of post-detention conditions
 
 You, or your probation officer, may apply under [section 80Q](../../../act/public/2002/9-sentencing-act-2002.md#DLM136417) of the Sentencing Act 2002 for variation or discharge of your post-detention conditions.
@@ -531,6 +540,7 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 - (b) the offender must not leave the home detention residence at any time except in the circumstances set out in [section 80C(3), (4), and (5)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403) of the Sentencing Act 2002 (see below):
 - (c) the offender must keep in his or her possession this order and, if requested to do so by a constable or a probation officer, must produce the order for inspection:
 - (d) the offender must, when required by a probation officer, submit to the electronic monitoring of compliance with his or her detention conditions:
+- (da) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain within the area defined by the probation officer:
 - (e) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage:
 - (f) the offender must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed the offender not to associate:
 - (g) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -567,6 +577,7 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 <details><summary>Amendment history</summary>
 
 - Schedule form 6: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 6: amended, on 22 January 2014, by [regulation 8](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776141) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 - Schedule form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2330,54 +2341,27 @@ Address for service: \[*address*\].
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 June 2002.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Sentencing Amendment Regulations 2013](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776126) (SR 2013/491)
 
 Summary Proceedings Amendment Regulations 2013 (SR 2013/183): [regulation 15](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185637)
 
