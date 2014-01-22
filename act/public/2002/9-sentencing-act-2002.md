@@ -9,15 +9,15 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 22 January 2014
 
 **Assent:** 5 May 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -37,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Sentencing Act 2002 brought into force, on 30 June 2002, by the [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 2: this Act brought into force, on 30 June 2002, by the [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
 
@@ -205,22 +205,22 @@ The purposes of this Act are—
 - Section 4(1) **detention end date**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/89-sentencing-amendment-act-no-2-2006.md#DLM404710) of the Sentencing Amendment Act (No 2) 2006 (2006 No 89).
 - Section 4(1) **forfeiture order**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
-- Section 4(1) **health assessor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 4(1) **health assessor**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 4(1) **home detention**: repealed, on 1 October 2007, by [section 4(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **home detention residence**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 4(1) **immediate family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4(1) **immediate family** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4(1) **incapable** paragraph (b): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 4(1) **instrument forfeiture order**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **instrument of crime**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **instrument of crime** paragraph (b): amended, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
-- Section 4(1) **instrument of crime** paragraph (c): added, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
+- Section 4(1) **instrument of crime** paragraph (c): inserted, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
 - Section 4(1) **minimum period of imprisonment**: amended, on 1 June 2010, by [section 5](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836303) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 4(1) **non-release day**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **post-detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison officer**: inserted, on 18 September 2012, by [section 4](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251040) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
-- Section 4(1) **probation area**: substituted, on 1 October 2007, by [section 4(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(1) **probation area**: replaced, on 1 October 2007, by [section 4(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **probation officer**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **qualifying instrument forfeiture offence**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **sentence term**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -230,11 +230,11 @@ The purposes of this Act are—
 - Section 4(1) **staff member of a prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **tainted property**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **trial Judge**: replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
-- Section 4(1) **victim** paragraph (a): substituted, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 4(1) **victim** paragraph (a): replaced, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 4(2)(ab): inserted, on 1 October 2007, by [section 4(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(b): amended, on 1 October 2007, by [section 4(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(ba): inserted, on 1 October 2007, by [section 4(6)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 4(4): added, on 18 October 2002, by [section 28(2)](37-crown-organisations-criminal-liability-act-2002.md#DLM157104) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 4(4): inserted, on 18 October 2002, by [section 28(2)](37-crown-organisations-criminal-liability-act-2002.md#DLM157104) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 4(4): amended, on 1 October 2009, by [section 166](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218819) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(4): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
@@ -714,7 +714,7 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 <details><summary>Amendment history</summary>
 
-- Section 19: substituted, on 1 October 2007, by [section 11](../2007/27-sentencing-amendment-act-2007.md#DLM410270) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 19: replaced, on 1 October 2007, by [section 11](../2007/27-sentencing-amendment-act-2007.md#DLM410270) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -734,7 +734,45 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 <details><summary>Amendment history</summary>
 
-- Section 20: substituted, on 1 October 2007, by [section 11](../2007/27-sentencing-amendment-act-2007.md#DLM410270) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 20: replaced, on 1 October 2007, by [section 11](../2007/27-sentencing-amendment-act-2007.md#DLM410270) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
+
+<a id="DLM5886800"></a>
+
+#### 20A Subsequent community-based sentence or sentence of home detention
+
+(1) This section applies to an offender who, while serving a community-based sentence or sentence of home detention (the **first sentence**), is sentenced to another community-based sentence or sentence of home detention (the **second sentence**) in respect of another offence.
+
+(2) The court must, when imposing the second sentence,—
+
+- (a) impose a sentence that would be permitted in combination with the first sentence under [section 19](#DLM135564); or
+- (b) defer the commencement of the second sentence until the first sentence has been served; or
+- (c) cancel the first sentence; or
+- (d) cancel the first sentence and substitute any other sentence that could have been imposed on the offender at the time when the offender was convicted of the offence for which the sentence was imposed so that the sentences are a permitted combination of sentences under section 19.
+
+(3) When cancelling the first sentence under subsection (2)(c) or (d), the court must, when imposing the second sentence or substituting the first sentence with another sentence, as the case may be, take into account the portion of the first sentence that remains unserved.
+
+(4) A court—
+
+- (a) must not cancel a first sentence under subsection (2)(c) or (d) if that sentence has been imposed by a higher court; and
+- (b) if it considers the first sentence should be cancelled, must refer the matter to the court that imposed the first sentence.
+
+(5) For the purposes of this section, an offender is to be treated as serving a sentence of home detention until the offender is no longer subject to any post-detention conditions imposed under [section 80N](#DLM136414) (if any).
+
+(6) [Sections 54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), [69I](#DLM136076), and [80F](#DLM136406) (which relate to the variation or cancellation of community-based sentences and a sentence of home detention) do not apply to a cancellation under this section.
+
+(7) If the second sentence is a sentence of home detention or community detention and the court defers, under subsection (2)(b), the commencement of that sentence for more than 2 months, a probation officer must—
+
+- (a) review the suitability of the home detention residence or curfew address; and
+- (b) ensure every relevant occupant consents, in accordance with [section 26A(3)](#DLM135582), to the offender resuming the sentence at the home detention residence or curfew address; and
+- (c) if necessary, apply to the court for a variation or cancellation of the sentence under [section 69I](#DLM136076) or [80F](#DLM136406) or obtain from the chief executive of the Department of Corrections a variation of the curfew address or home detention residence under [section 69JA](#DLM5887619) or [80FA](#DLM5887642).
+
+(8) In this section, **relevant occupant** has the meaning given to it by [section 26A(4)(a)](#DLM135582).
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 22 January 2014, by [section 13](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088226) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -742,12 +780,18 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 #### 21 Effect of provisions concerning multiple sentences on powers of court
 
-Nothing in [sections 19](#DLM135564) and [20](#DLM135565)—
+Nothing in [sections 19](#DLM135564), [20](#DLM135565), and [20A](#DLM5886800)—
 
 - (a) empowers a court to impose any sentence that it would not otherwise be empowered to impose; or
 - (b) limits the power of a court to make any order that it is empowered to make on the conviction of any person, whether under this or any other enactment.
 
 1985 No 120 [s 13(8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 21: amended, on 22 January 2014, by [section 14](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088228) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
 
 ### Provisions of general application restricting cumulative sentences
 
@@ -833,7 +877,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 #### 26 Pre-sentence reports
 
-(1) If an offender who is charged with an offence punishable by imprisonment is found guilty or pleads guilty, the court may direct a probation officer to provide a report to the court under subsection (2).
+(1) Except as provided in [section 26A](#DLM135582), if an offender who is charged with an offence punishable by imprisonment is found guilty or pleads guilty, the court may direct a probation officer to prepare a report for the court in accordance with subsection (2).
 
 (2) A pre-sentence report may include—
 
@@ -865,23 +909,23 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 <details><summary>Amendment history</summary>
 
-- Section 26(2)(e): substituted, on 1 October 2007, by [section 13(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 26(1): replaced, on 22 January 2014, by [section 15](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088229) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 26(2)(e): replaced, on 1 October 2007, by [section 13(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 26(2)(f): amended, on 1 October 2007, by [section 13(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 26(2)(g): amended, on 1 October 2007, by [section 13(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 26(2)(h): substituted, on 1 October 2007, by [section 13(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 26(2)(h): replaced, on 1 October 2007, by [section 13(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
 <a id="DLM135582"></a>
 
-#### 26A Additional requirements when considering sentence of community detention or home detention
+#### 26A Pre-sentence reports when considering sentence of community detention or home detention
 
-(1) If the court has directed a probation officer to provide a pre-sentence report under [section 26](#DLM135581), the probation officer must prepare the pre-sentence report in accordance with subsection (2) if—
+(1) If the court is considering a sentence of community detention or home detention, the court must direct a probation officer to prepare a pre-sentence report for the court in accordance with subsection (2).
 
-- (a) the court has indicated that it is considering a sentence of community detention or home detention; or
-- (b) the probation officer intends to recommend a sentence of community detention or home detention.
+(1A) If a probation officer intends to recommend to the court a sentence of community detention or home detention, the probation officer must prepare a pre-sentence report in accordance with subsection (2) and provide it to the court.
 
-(2) A pre-sentence report to which subsection (1) applies may include any of the matters outlined in [section 26(2)](#DLM135581), and must include—
+(2) A pre-sentence report to which subsection (1) or (1A) applies may include any of the matters outlined in [section 26(2)](#DLM135581), and must include—
 
 - (a) information regarding the suitability of the proposed curfew address or home detention residence, including the safety and welfare of the occupants of the proposed curfew address or home detention residence; and
 - (b) in the case of a sentence of community detention, confirmation that the offender consents to the conditions of the sentence and the proposed curfew period; and
@@ -904,9 +948,16 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
   - (i) if the address is a residence, every person referred to in paragraph (a)(i) and (ii); and
   - (ii) in the case of any other place, the person or persons whom the probation officer identifies as being authorised to give consent for the purposes of subsection (3).
 
+(5) [Section 26(3), (4), and (5)](#DLM135581) apply, with any necessary modifications, to a report prepared under this section.
+
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 1 October 2007, by [section 14](../2007/27-sentencing-amendment-act-2007.md#DLM410277) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 26A heading: amended, on 22 January 2014, by [section 16(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088230) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 26A(1): replaced, on 22 January 2014, by [section 16(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088230) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 26A(1A): inserted, on 22 January 2014, by [section 16(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088230) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 26A(2): amended, on 22 January 2014, by [section 16(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088230) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 26A(5): inserted, on 22 January 2014, by [section 16(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088230) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -970,7 +1021,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 - Section 29(1): amended, on 1 December 2009, by [section 9](../2009/10-sentencing-amendment-act-2009.md#DLM1936324) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 29(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 29(1)(b): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 29(1)(b): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 29(1)(ba): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 29(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 29(1)(c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -1049,15 +1100,22 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (4) Subsection (3) applies whether or not the right to bring proceedings or make the application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired.
 
-(5) Despite subsections (1) and (3), the court must not order the making of reparation in respect of any consequential loss or damage described in subsection (1)(c) for which the court believes that a person has entitlements under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(5) Despite subsections (1) and (3), the court must not order the making of reparation in respect of any consequential loss or damage described in subsection (1)(c) for which the court believes that a person has entitlements under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (6) When determining the amount of reparation to be made, the court must take into account any offer, agreement, response, measure, or action as described in [section 10](#DLM135548).
 
 (7) The court must not impose as part of a sentence of reparation an obligation on the offender to perform any form of work or service for the person who suffered the harm, loss, or damage.
 
-(8) Nothing in [section 320](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103478) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies to sentencing proceedings.
+(8) Nothing in [section 320](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103478) of the Accident Compensation Act 2001 applies to sentencing proceedings.
 
 1985 No 120 [s 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(5): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 32(8): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM135597"></a>
 
@@ -1069,7 +1127,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - (b) in the case of emotional harm, the nature of that harm and the value of any consequential loss or damage:
 - (c) in the case of any loss or damage consequential on physical harm,—
   - (i) the nature and value of the loss or damage; and
-  - (ii) the extent to which the person who suffered the loss or damage is likely to be covered by entitlements under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+  - (ii) the extent to which the person who suffered the loss or damage is likely to be covered by entitlements under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (d) the financial capacity of the offender:
 - (e) the maximum amount that the offender is likely to be able to pay under a sentence of reparation:
 - (f) the frequency and magnitude of any payments that should be required under a sentence of reparation, if provision for payment by instalments is thought desirable.
@@ -1089,6 +1147,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - Section 33(1): amended, on 7 July 2004, by [section 4(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304580) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 33(1)(b): amended, on 7 July 2004, by [section 4(2)(a)](../2004/68-sentencing-amendment-act-2004.md#DLM304580) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 33(1)(c)(i): amended, on 7 July 2004, by [section 4(2)(b)](../2004/68-sentencing-amendment-act-2004.md#DLM304580) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 33(1)(c)(ii): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -1364,7 +1423,7 @@ Criminal Justice Act 1991 s 20(3) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 44: substituted, on 1 October 2007, by [section 17](../2007/27-sentencing-amendment-act-2007.md#DLM410282) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 44: replaced, on 1 October 2007, by [section 17](../2007/27-sentencing-amendment-act-2007.md#DLM410282) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1418,7 +1477,7 @@ An offender who is sentenced to supervision is subject to—
 
 (1) If an offender is sentenced to supervision, the following standard conditions apply:
 
-- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the sentence is imposed:
+- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable and not later than 72 hours after the sentence is imposed unless the start date of the sentence has been deferred under [section 20A(2)(b)](#DLM5886800), in which case the offender must report not later than 72 hours after that date:
 - (b) the offender must report to a probation officer as and when required to do so by a probation officer, and must notify the officer of his or her residential address and the nature and place of his or her employment when asked to do so:
 - (c) the offender must not move to a new residential address in another probation area without the prior written consent of a probation officer:
 - (d) if consent is given under paragraph (c), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender's arrival in the new area:
@@ -1437,7 +1496,8 @@ An offender who is sentenced to supervision is subject to—
 
 <details><summary>Amendment history</summary>
 
-- Section 49(2): substituted, on 1 October 2007, by [section 19](../2007/27-sentencing-amendment-act-2007.md#DLM410286) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 49(1)(a): replaced, on 22 January 2014, by [section 17](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088231) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 49(2): replaced, on 1 October 2007, by [section 19](../2007/27-sentencing-amendment-act-2007.md#DLM410286) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1546,8 +1606,25 @@ An offender who is subject to a sentence of supervision must be under the superv
 
 <details><summary>Amendment history</summary>
 
-- Section 54(1)(c)(i): substituted, on 1 October 2007, by [section 22(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410289) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 54(3)(a): substituted, on 1 October 2007, by [section 22(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410289) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 54(1)(c)(i): replaced, on 1 October 2007, by [section 22(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410289) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 54(3)(a): replaced, on 1 October 2007, by [section 22(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410289) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
+
+<a id="DLM5886827"></a>
+
+#### 54AA When time ceases to run on sentence of supervision
+
+For the purpose of calculating how much time an offender has served on a sentence of supervision,—
+
+- (a) time ceases to run on the sentence during any period between the date on which an application under [section 54(1)(a)](#DLM136028) is lodged and the date on which the application is determined by the court; but
+- (b) some or all of the period between those dates may be regarded by the court as time served, as the court thinks appropriate in the circumstances, after taking into account—
+  - (i) the extent (if any) to which the offender has complied with any conditions of the sentence; and
+  - (ii) the amount of time (if any) that the offender has spent in custody.
+
+<details><summary>Amendment history</summary>
+
+- Section 54AA: inserted, on 22 January 2014, by [section 18](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088232) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -1574,9 +1651,9 @@ An offender who is subject to a sentence of supervision must be under the superv
 - Section 54A(1)(a): amended, on 1 October 2007, by [section 23(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 54A(1)(b): amended, on 1 October 2007, by [section 23(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 54A(1)(b): amended, on 1 October 2007, by [section 23(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 54A(1)(c): added, on 1 October 2007, by [section 23(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 54A(1)(c): inserted, on 1 October 2007, by [section 23(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 54A(2): amended, on 1 October 2007, by [section 23(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 54A(3): added, on 1 October 2007, by [section 23(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 54A(3): inserted, on 1 October 2007, by [section 23(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410290) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1656,7 +1733,7 @@ An offender who is sentenced to intensive supervision is subject to—
 
 (1) If an offender is sentenced to intensive supervision, the following standard conditions apply:
 
-- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the sentence is imposed:
+- (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable and not later than 72 hours after the sentence is imposed unless the start date of the sentence has been deferred under [section 20A(2)(b)](#DLM5886800), in which case the offender must report not later than 72 hours after that date:
 - (b) the offender must report to a probation officer—
   - (i) at least once in each week during the first 3 months of the sentence and at least once in each month during the remainder of the sentence; and
   - (ii) as and when required to do so by a probation officer:
@@ -1677,6 +1754,7 @@ An offender who is sentenced to intensive supervision is subject to—
 <details><summary>Amendment history</summary>
 
 - Section 54F: inserted, on 1 October 2007, by [section 24](../2007/27-sentencing-amendment-act-2007.md#DLM410291) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 54F(1)(a): replaced, on 22 January 2014, by [section 19](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088234) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -1802,6 +1880,23 @@ An offender who is subject to a sentence of intensive supervision is under the s
 
 </details>
 
+<a id="DLM5886832"></a>
+
+#### 54KA When time ceases to run on sentence of intensive supervision
+
+For the purpose of calculating how much time the offender has served on a sentence of intensive supervision,—
+
+- (a) time ceases to run on the sentence during any period between the date on which an application under [section 54K(1)(a)](#DLM136041) is lodged and the date on which the application is determined by the court; but
+- (b) some or all of the period between those dates may be regarded by the court as time served, as the court thinks appropriate in the circumstances, after taking into account—
+  - (i) the extent (if any) to which the offender has complied with any conditions of the sentence; and
+  - (ii) the amount of time (if any) that the offender has spent in custody.
+
+<details><summary>Amendment history</summary>
+
+- Section 54KA: inserted, on 22 January 2014, by [section 20](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088235) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
 <a id="DLM136042"></a>
 
 #### 54L Application of section 54K during epidemic
@@ -1877,14 +1972,15 @@ An offender who is subject to a sentence of intensive supervision is under the s
 
 (2) If a court imposes a sentence of community work in respect of each of 2 or more offences, the sentences must be served concurrently unless the court directs that they are to be served cumulatively.
 
-(2A) If a court directs that sentences of community work be served cumulatively (whether or not the sentences are imposed at the same time), the total term of the sentences must not be more than 400 hours.
+(2A) If a court directs that sentences of community work be served cumulatively or concurrently (whether or not the sentences are imposed at the same time), the total term of the sentences must not be more than 400 hours.
 
 (3) A sentence of community work must be served concurrently with any sentence of supervision, intensive supervision, community detention, or home detention, whether or not the sentences are imposed at the same time.
 
 <details><summary>Amendment history</summary>
 
 - Section 57(2A): inserted, on 1 October 2007, by [section 27(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410606) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 57(3): substituted, on 1 October 2007, by [section 27(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410606) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 57(2A): amended, on 22 January 2014, by [section 21](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088237) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 57(3): replaced, on 1 October 2007, by [section 27(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410606) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1915,7 +2011,7 @@ If a court imposes both a sentence of community work and a sentence of either in
 
 <details><summary>Amendment history</summary>
 
-- Section 58: substituted, on 1 October 2007, by [section 29](../2007/27-sentencing-amendment-act-2007.md#DLM410609) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 58: replaced, on 1 October 2007, by [section 29](../2007/27-sentencing-amendment-act-2007.md#DLM410609) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1925,8 +2021,14 @@ If a court imposes both a sentence of community work and a sentence of either in
 
 An offender who is subject to a sentence of community work must report in person to a probation officer in the probation area in which the offender resides—
 
-- (a) as soon as practicable, and not later than 72 hours, after the sentence is imposed; and
+- (a) as soon as practicable, and not later than 72 hours, after the sentence is imposed or, if the start date of the sentence has been deferred under [section 20A(2)(b)](#DLM5886800) or [57A](#DLM136047), within 72 hours of the specified start date; and
 - (b) as directed at any other time during the sentence for the purpose of monitoring the sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(a): amended, on 22 January 2014, by [section 22](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088238) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
 
 <a id="DLM136050"></a>
 
@@ -1977,7 +2079,7 @@ For the purposes of [section 61](#DLM136051), the probation officer must take in
 <details><summary>Amendment history</summary>
 
 - Section 63(1)(c): amended, on 1 October 2007, by [section 30](../2007/27-sentencing-amendment-act-2007.md#DLM410611) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 63(1)(d): added, on 1 October 2007, by [section 30](../2007/27-sentencing-amendment-act-2007.md#DLM410611) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 63(1)(d): inserted, on 1 October 2007, by [section 30](../2007/27-sentencing-amendment-act-2007.md#DLM410611) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -2025,20 +2127,29 @@ For the purposes of [section 61](#DLM136051), the probation officer must take in
 
 <a id="DLM136057"></a>
 
-#### 66A Court may authorise hours of work to be converted into training
+#### 66A Probation officer may direct hours of work to be converted to training
 
 (1) This section applies to sentences of community work of at least 80 hours.
 
-(2) A court may, when imposing a sentence of community work, or at any time on application by a probation officer, authorise a probation officer to direct that some of the hours of work ordered to be undertaken be instead spent in training in basic work and living skills.
+(2) A probation officer may direct that a specified number of hours of work, not exceeding 20% of the total number of hours of work ordered by the court to be undertaken, be spent in training in basic work and living skills.
 
-(3) In determining whether to give an authorisation under this section, the court must take account of both—
+(3) In determining whether to give a direction under this section, the probation officer must take account of—
 
-- (a) the benefits of skill development to the offender for reducing the likelihood of his or her reoffending; and
+- (a) the benefits of skill development to the offender for reducing the likelihood of reoffending; and
 - (b) the need to hold the offender accountable to the community by making compensation to it.
+
+(4) A probation officer must not give a direction under this section unless—
+
+- (a) it is reasonably practicable for the offender to undertake training in basic work and living skills (having regard to the availability of that training in the place where the offender lives); and
+- (b) the offender consents to undertake that training.
+
+(5) Any hours spent by the offender training in basic work and living skills under a direction given under this section must, for all legal purposes, be treated as hours of authorised community work undertaken by the offender under his or her sentence.
+
+(6) Subsection (5) is subject to [section 66C](#DLM136059).
 
 <details><summary>Amendment history</summary>
 
-- Section 66A: inserted, on 1 October 2007, by [section 31](../2007/27-sentencing-amendment-act-2007.md#DLM410612) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 66A: replaced, on 22 January 2014, by [section 23](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825713) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2046,28 +2157,19 @@ For the purposes of [section 61](#DLM136051), the probation officer must take in
 
 #### 66B Some hours of work may be converted to training
 
-(1) If authorised by the court under [section 66A](#DLM136057), a probation officer may, but is not obliged to, direct that a specified number of hours of work, not exceeding 20% of the total number of hours under the sentence, be instead spent in training in basic work and living skills.
-
-(2) A probation officer may not give a direction under subsection (1) unless—
-
-- (a) it is reasonably practicable for the offender to undertake training in basic work and living skills (having regard to the availability of that training in the place where the offender lives); and
-- (b) the offender consents to undertake that training.
-
-(3) Any hours spent by the offender training in basic work and living skills under a direction given under subsection (1) must, for all legal purposes, be treated as hours of authorised community work undertaken by the offender under his or her sentence.
-
-(4) Subsection (3) is subject to [section 66C](#DLM136059).
-
 <details><summary>Amendment history</summary>
 
-- Section 66B: inserted, on 1 October 2007, by [section 31](../2007/27-sentencing-amendment-act-2007.md#DLM410612) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 66B: repealed, on 22 January 2014, by [section 23](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825713) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM136059"></a>
 
 #### 66C Consequences of failing without excuse to complete training
 
-If an offender fails, without reasonable excuse, to complete the number of hours training in basic work and living skills directed under [section 66B](#DLM136058),—
+If an offender fails, without reasonable excuse, to complete the number of hours training in basic work and living skills directed under [section 66A](#DLM136057),—
 
 - (a) any hours spent by the offender undertaking that training are not to be treated as hours of authorised community work undertaken by the offender under his or her sentence:
 - (b) the offender must, in addition to the period spent in training, but subject to [section 67](#DLM136061), undertake community work for the total number of hours ordered under the sentence.
@@ -2075,6 +2177,7 @@ If an offender fails, without reasonable excuse, to complete the number of hours
 <details><summary>Amendment history</summary>
 
 - Section 66C: inserted, on 1 October 2007, by [section 31](../2007/27-sentencing-amendment-act-2007.md#DLM410612) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 66C: amended, on 22 January 2014, by [section 24](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825715) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2219,9 +2322,12 @@ If a probation officer is satisfied that the offender has a good record of compl
   - (iii) the offender has been made aware of and understands all the conditions that will apply during the sentence and he or she agrees to comply with them; and
 - (b) the proposed curfew address is in an area in which a community detention scheme is operated by the chief executive of the Department of Corrections.
 
+(3) Before imposing a sentence of community detention on an offender, a court must consider the pre-sentence report prepared by a probation officer in accordance with [section 26A](#DLM135582).
+
 <details><summary>Amendment history</summary>
 
 - Section 69C: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 69C(3): inserted, on 22 January 2014, by [section 25](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088239) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2250,10 +2356,13 @@ If a probation officer is satisfied that the offender has a good record of compl
 - (a) during the curfew period—
   - (i) the offender must not, at any time, leave the curfew address except in the circumstances set out in subsection (2):
   - (ii) the offender is under the supervision of a probation officer and must co-operate with the probation officer and comply with any lawful direction given by that probation officer:
-- (b) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 24 hours, after the sentence is imposed, unless the 24 hours elapses on a weekend or a public holiday, in which case the offender must report on the next working day:
+- (b) the offender must report in person to a probation officer in the probation area in which the offender resides—
+  - (i) as soon as practicable and not later than 24 hours after the sentence is imposed unless the 24 hours elapses on a weekend or a public holiday, in which case the offender must report on the next working day; or
+  - (ii) not later than 24 hours after the start date of the sentence if the sentence has been deferred under [section 20A(2)(b)](#DLM5886800) unless the 24 hours elapses on a weekend or a public holiday, in which case the offender must report on the next working day:
 - (c) the offender must report to a probation officer as and when required to do so by the probation officer, and must notify the probation officer of his or her residential address, any change to that address, and the nature and place of his or her employment when asked to do so:
 - (d) the offender must keep in his or her possession the curfew order drawn up under [section 74](#DLM136090) and, if requested to do so by a constable or a probation officer, must produce the order for inspection:
-- (e) the offender must, when required to do so by a probation officer, submit to the electronic monitoring of compliance with the conditions of his or her sentence, which may require the offender to be connected to electronic monitoring equipment throughout the sentence term and not just throughout the curfew period.
+- (e) the offender must, when required to do so by a probation officer, submit to the electronic monitoring of compliance with the conditions of his or her sentence, which may require the offender to be connected to electronic monitoring equipment throughout the sentence term and not just throughout the curfew period:
+- (f) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain during the curfew period within the area defined by the probation officer.
 
 (2) An offender may leave the curfew address during the curfew period only—
 
@@ -2268,12 +2377,17 @@ If a probation officer is satisfied that the offender has a good record of compl
 
 (3) A probation officer may only give an approval under subsection (2)(c) if the offender is serving a sentence of supervision or intensive supervision together with the sentence of community detention.
 
+(3A) A probation officer must define the area within which an offender subject to electronic monitoring is required to remain at the curfew address during the curfew period and show that area to the offender and advise the relevant occupants (as defined in [section 26A(4)(b)](#DLM135582)) of that area.
+
 (4) A probation officer may approve an alternative curfew address under [section 69K](#DLM136078), pending determination of an application to vary the curfew address under [section 69I](#DLM136076).
 
 <details><summary>Amendment history</summary>
 
 - Section 69E: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 69E(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72)
+- Section 69E(1)(b): replaced, on 22 January 2014, by [section 26(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088240) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 69E(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 69E(1)(f): inserted, on 22 January 2014, by [section 26(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088240) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 69E(3A): inserted, on 22 January 2014, by [section 26(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088240) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2359,6 +2473,11 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 - (c) cancel the sentence; or
 - (d) cancel the sentence and substitute any other sentence (including another sentence of community detention) that could have been imposed on the offender at the time that the offender was convicted of the offence for which the sentence was imposed.
 
+(3A) When an application is made under this section for variation of conditions on the ground specified in subsection (1)(b) and there is no suitable alternative curfew address available, the court may do either or both of the following things:
+
+- (a) issue to a constable a warrant for the offender's arrest:
+- (b) bail the offender or remand the offender in custody if the application cannot be determined immediately.
+
 (4) When determining a substitute sentence to be imposed under subsection (3)(d), the court must take into account the portion of the original sentence that remains unserved at the time of the order.
 
 (5) If the court cancels the sentence, the sentence expires on the date that the order is made or on any other date that the court may specify.
@@ -2368,6 +2487,24 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 <details><summary>Amendment history</summary>
 
 - Section 69I: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 69I(3A): inserted, on 22 January 2014, by [section 27](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088241) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
+<a id="DLM5887616"></a>
+
+#### 69IA When time ceases to run on sentence of community detention
+
+For the purpose of calculating how much time an offender has served on a sentence of community detention,—
+
+- (a) time ceases to run on the sentence during any period between the date on which an application under [section 69I(1)(a)](#DLM136076) is lodged and the date on which the application is determined by the court; but
+- (b) some or all of the period between those dates may be regarded by the court as time served, as the court thinks appropriate in the circumstances, after taking into account—
+  - (i) the extent (if any) to which the offender has complied with any conditions of the sentence; and
+  - (ii) the amount of time (if any) that the offender has spent in custody.
+
+<details><summary>Amendment history</summary>
+
+- Section 69IA: inserted, on 22 January 2014, by [section 28](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088242) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2394,25 +2531,47 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 
 </details>
 
+<a id="DLM5887619"></a>
+
+#### 69JA Chief executive of Department of Corrections may vary offender's curfew address
+
+(1) The chief executive of the Department of Corrections may vary an offender's curfew address if—
+
+- (a) the curfew address is no longer available or suitable because of a change in circumstances; and
+- (b) an alternative address is suitable; and
+- (c) every relevant occupant (as defined in [section 26A(4)(b)](#DLM135582)) at the alternative address has given their informed consent to the offender remaining at that address during the curfew period; and
+- (d) the alternative address is in an area in which a community detention scheme is administered by the Department of Corrections; and
+- (e) the offender has given written consent to the change in address.
+
+(2) A probation officer may, subject to subsection (3), approve a provisional curfew address at which the offender must remain during the curfew period pending a decision by the chief executive under subsection (1).
+
+(3) If the chief executive does not vary a curfew address within 10 days after a provisional curfew address is approved under subsection (2),—
+
+- (a) a probation officer must approve another provisional curfew address at which the offender must remain during the curfew period pending a decision by the chief executive under subsection (1); or
+- (b) a probation officer must apply to the court for an order under [section 69I(3)](#DLM136076) at the earliest opportunity and the offender must, unless the probation officer directs otherwise, remain at the provisional curfew address approved under subsection (2) during the curfew period pending the decision of the court.
+
+(4) If the chief executive does not vary a curfew address within 10 days after the probation officer has approved a provisional curfew address under subsection (3)(a),—
+
+- (a) the probation officer must apply to the court for an order under [section 69I(3)](#DLM136076) at the earliest opportunity; and
+- (b) the offender must, unless the probation officer directs otherwise, remain at the provisional curfew address approved under subsection (3)(a) during the curfew period pending the decision of the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 69JA: inserted, on 22 January 2014, by [section 29](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825716) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
 <a id="DLM136078"></a>
 
 #### 69K Alternative curfew address pending determination of application under section 69I
 
-(1) This section applies if a probation officer or an offender who is subject to a sentence of community detention intends to apply, or has applied, for a variation of conditions under [section 69I](#DLM136076) on the ground specified in section 69I(1)(b) (which relates to the offender's curfew address).
-
-(2) A probation officer may approve an alternative curfew address at which the offender must remain during the curfew period pending the determination of an application.
-
-(3) If a probation officer approves an alternative curfew address before an application under [section 69I](#DLM136076) has been made, the probation officer must make an application to the court under that section within 5 working days.
-
-(4) Subsection (3) does not apply if an offender makes an application under [section 69I](#DLM136076) within the 5-day period specified in subsection (3).
-
-(5) If, in the opinion of the probation officer, there is no suitable alternative curfew address available and the probation officer has not made an application under [section 69I](#DLM136076), the probation officer must make an application to the court under that section at the earliest opportunity.
-
 <details><summary>Amendment history</summary>
 
-- Section 69K: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 69K: repealed, on 22 January 2014, by [section 30](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825718) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM136079"></a>
 
@@ -2527,7 +2686,8 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
   - (ia) by the Supreme Court on appeal against a sentence imposed by a District Court presided over by a trial Judge, or imposed by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
   - (i) by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
   - (ii) by a District Court Judge on conviction following a jury trial; or
-- (c) to a District Court presided over by any Judge, in any other case.
+- (c) to a District Court presided over by a Judge or Community Magistrate if the sentence was imposed by a Community Magistrate; or
+- (d) to a District Court presided over by any Judge, in any other case.
 
 (2) A copy of the application must, either before or as soon as practicable after the application is lodged in the office of the court, be served—
 
@@ -2543,7 +2703,7 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 
 (2D) For the purposes of [sections 280C to 280F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and [sections 295 to 297](../2009/51-immigration-act-2009.md#DLM1441050) of the Immigration Act 2009, a warrant for the arrest of the offender issued under subsection (2B) is to be treated as a warrant for arrest that has been issued in respect of the non-payment of the whole, or of any part, of a fine.
 
-(3) If an application under [section 54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), or [69I](#DLM136076) has been lodged in a court by a probation officer, a probation officer or a constable may, for the purpose of having the offender brought before the court dealing with the application, apply to a court for the issue of a warrant to arrest the offender.
+(3) If an application under [section 54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), or [69I](#DLM136076) has been lodged in a court by a probation officer, a probation officer or a constable may, for the purpose of having the offender brought before the court dealing with the application, apply to a court or a Registrar for the issue of a warrant to arrest the offender and the court or Registrar may issue a warrant for arrest.
 
 (4) No warrant issued under subsection (3) may be executed otherwise than by a constable.
 
@@ -2558,14 +2718,15 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 - Section 72(1)(a)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 72(1)(b)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 72(1)(b)(ii): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 72(1)(c): replaced, on 22 January 2014, by [section 31(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088244) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 72(1)(d): inserted, on 22 January 2014, by [section 31(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088244) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 72(2)(b): replaced, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2)(c): inserted, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2A): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2B): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2C): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2D): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 72(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 72(3): amended, on 1 October 2007, by [section 36(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410636) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 72(3): replaced, on 22 January 2014, by [section 31(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088244) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 72(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 72(5): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
@@ -2630,12 +2791,15 @@ For the purposes of any appeal or application for leave to appeal, a sentence su
 
 (2) Subsection (1) applies—
 
-- (a) subject to [sections 75A](#DLM136093) and [75B](#DLM136094) and to [sections 345](../2011/81-criminal-procedure-act-2011.md#DLM3360550) and[346](../2011/81-criminal-procedure-act-2011.md#DLM3360551) of the Criminal Procedure Act 2011; and
+- (a) subject to this section and [sections 75A](#DLM136093) and [75B](#DLM136094) and to [sections 345](../2011/81-criminal-procedure-act-2011.md#DLM3360550) and[346](../2011/81-criminal-procedure-act-2011.md#DLM3360551) of the Criminal Procedure Act 2011; and
 - (b) regardless of whether or not the sentence is imposed in substitution for another sentence.
 
 (2A) If the commencement date of a sentence of community work is deferred under [section 57A](#DLM136047), the sentence commences on the date specified in the order of the court.
 
-(3) *\[Repealed\]*
+(3) If a community-based sentence is imposed as a second sentence and deferred under [section 20A(2)(b)](#DLM5886800),—
+
+- (a) the community-based sentence commences on the date that the first sentence is completed; or
+- (b) if the offender is subject to post-detention conditions imposed in respect of the first sentence, the community-based sentence commences on the date that the offender is no longer subject to those conditions.
 
 (4) *\[Repealed\]*
 
@@ -2649,10 +2813,11 @@ For the purposes of any appeal or application for leave to appeal, a sentence su
 
 <details><summary>Amendment history</summary>
 
+- Section 75(2)(a): amended, on 22 January 2014, by [section 32(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088245) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 75(2)(a): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 75(2)(a): amended, on 1 October 2007, by [section 38(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 75(2A): inserted, on 1 October 2007, by [section 38(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 75(3): repealed, on 1 October 2007, by [section 38(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 75(3): replaced, on 22 January 2014, by [section 32(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088245) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 75(4): repealed, on 1 October 2007, by [section 38(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 75(5): repealed, on 1 October 2007, by [section 38(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 75(6): repealed, on 1 October 2007, by [section 38(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -2742,23 +2907,30 @@ For the purposes of any appeal or application for leave to appeal, a sentence su
 
 <details><summary>Amendment history</summary>
 
-- Section 76(3): substituted, on 1 October 2007, by [section 40](../2007/27-sentencing-amendment-act-2007.md#DLM410642) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 76(3): replaced, on 1 October 2007, by [section 40](../2007/27-sentencing-amendment-act-2007.md#DLM410642) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 76(3A): inserted, on 1 October 2007, by [section 40](../2007/27-sentencing-amendment-act-2007.md#DLM410642) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
 <a id="DLM136096"></a>
 
-#### 77 Application of Injury Prevention, Rehabilitation, and Compensation Act 2001 to persons serving community-based sentence
+#### 77 Application of Accident Compensation Act 2001 to persons serving community-based sentence
 
 When an offender performs any service or does any work or attends any course or programme for the purposes of a community-based sentence, the following provisions apply:
 
-- (a) if the offender suffers any personal injury for which he or she has cover under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) arising out of and in the course of performing the activities described above,—
+- (a) if the offender suffers any personal injury for which he or she has cover under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) arising out of and in the course of performing the activities described above,—
   - (i) the personal injury is deemed, for the purposes of [section 97](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101448) of that Act only, to be a work-related personal injury; and
   - (ii) the Crown is liable to pay compensation to which the offender is entitled under that section:
 - (b) the cost of all other entitlements of the offender under that Act must be met from the Earners' Account in the case of an offender who is an earner and from the Non-Earners' Account in all other cases.
 
 1985 No 120 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 77 heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 77(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM136097"></a>
 
@@ -2799,9 +2971,9 @@ When an offender performs any service or does any work or attends any course or 
 <details><summary>Amendment history</summary>
 
 - Section 78(4): amended, on 1 October 2007, by [section 41(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410643) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 78(5)(a): substituted, on 1 October 2007, by [section 41(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410643) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 78(5)(b): substituted, on 1 October 2007, by [section 41(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410643) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 78(5)(c): added, on 1 October 2007, by [section 41(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410643) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 78(5)(a): replaced, on 1 October 2007, by [section 41(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410643) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 78(5)(b): replaced, on 1 October 2007, by [section 41(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410643) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 78(5)(c): inserted, on 1 October 2007, by [section 41(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410643) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -2819,8 +2991,8 @@ When an offender performs any service or does any work or attends any course or 
 
 <details><summary>Amendment history</summary>
 
-- Section 79(3): added, on 1 October 2007, by [section 42](../2007/27-sentencing-amendment-act-2007.md#DLM410644) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 79(4): added, on 1 October 2007, by [section 42](../2007/27-sentencing-amendment-act-2007.md#DLM410644) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 79(3): inserted, on 1 October 2007, by [section 42](../2007/27-sentencing-amendment-act-2007.md#DLM410644) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 79(4): inserted, on 1 October 2007, by [section 42](../2007/27-sentencing-amendment-act-2007.md#DLM410644) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -2847,9 +3019,9 @@ When an offender performs any service or does any work or attends any course or 
 
 <details><summary>Amendment history</summary>
 
-- Section 80(3)(a): substituted, on 1 October 2007, by [section 43](../2007/27-sentencing-amendment-act-2007.md#DLM410645) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 80(3)(b): substituted, on 1 October 2007, by [section 43](../2007/27-sentencing-amendment-act-2007.md#DLM410645) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 80(3)(c): added, on 1 October 2007, by [section 43](../2007/27-sentencing-amendment-act-2007.md#DLM410645) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80(3)(a): replaced, on 1 October 2007, by [section 43](../2007/27-sentencing-amendment-act-2007.md#DLM410645) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80(3)(b): replaced, on 1 October 2007, by [section 43](../2007/27-sentencing-amendment-act-2007.md#DLM410645) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80(3)(c): inserted, on 1 October 2007, by [section 43](../2007/27-sentencing-amendment-act-2007.md#DLM410645) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -2883,6 +3055,8 @@ When an offender performs any service or does any work or attends any course or 
   - (iii) the offender has been made aware of and understands the conditions that will apply during home detention, and he or she agrees to comply with them; and
 - (b) the proposed home detention residence is in an area in which a home detention scheme is operated by the chief executive of the Department of Corrections.
 
+(2A) Before imposing a sentence of home detention on an offender, a court must consider the pre-sentence report prepared by a probation officer in accordance with [section 26A](#DLM135582).
+
 (3) A sentence of home detention may be for such period as the court thinks fit, but must not be for less than 14 days or more than 12 months.
 
 (4) The court must specify the home detention residence when sentencing the offender to a sentence of home detention.
@@ -2894,6 +3068,7 @@ When an offender performs any service or does any work or attends any course or 
 <details><summary>Amendment history</summary>
 
 - Section 80A: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80A(2A): inserted, on 22 January 2014, by [section 33](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088246) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2930,6 +3105,7 @@ When an offender performs any service or does any work or attends any course or 
 - (b) the offender must not leave the home detention residence at any time except in the circumstances set out in subsections (3), (4), and (5); and
 - (c) the offender must keep in his or her possession the order drawn up under [section 80ZC](#DLM136429) and, if requested to do so by a constable or a probation officer, must produce the order for inspection; and
 - (d) the offender must, when required by a probation officer, submit to the electronic monitoring of compliance with his or her detention conditions; and
+- (da) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain within the area defined by the probation officer; and
 - (e) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage; and
 - (f) the offender must not associate with any specified person, or with persons of any specified class, with whom a probation officer has, in writing, directed the offender not to associate; and
 - (g) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -2950,6 +3126,8 @@ When an offender performs any service or does any work or attends any course or 
 
 (5) In addition to absences authorised under subsection (3), a probation officer may authorise an offender, who has served at least three quarters of a sentence of home detention of 6 months or more, to be absent from the home detention residence for up to 4 hours a day without a specified purpose for any or all days remaining to be served under the sentence.
 
+(5A) A probation officer must define the area within which an offender subject to electronic monitoring is required to remain at the home detention residence and show that area to the offender and advise the relevant occupants (as defined in [section 26A(4)(a)](#DLM135582)) of that area.
+
 (6) For the purposes of subsection (5), an offender who is subject to 2 or more sentences of home detention is eligible when he or she has served the longer of—
 
 - (a) three quarters of the longest of any concurrent sentences of home detention imposed on the offender; or
@@ -2959,6 +3137,8 @@ When an offender performs any service or does any work or attends any course or 
 
 - Section 80C: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 80C(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 80C(2)(da): inserted, on 22 January 2014, by [section 34(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088247) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80C(5A): inserted, on 22 January 2014, by [section 34(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088247) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -3050,6 +3230,11 @@ When an offender performs any service or does any work or attends any course or 
 - (c) cancel the sentence; or
 - (d) cancel the sentence and substitute any other sentence (including another sentence of home detention) that could have been imposed on the offender at the time that the offender was convicted of the offence for which the sentence was imposed.
 
+(4A) When an application is made under this section for variation of conditions on the ground specified in subsection (1)(c) and there is no suitable alternative residence available, the court may do either or both of the following things:
+
+- (a) issue to a constable a warrant for the offender's arrest:
+- (b) bail the offender or remand the offender in custody if the application cannot be determined immediately.
+
 (5) An application under subsection (1), (2), or (3) may be made at any time before or after the sentence commences.
 
 (6) [Section 72](#DLM136086) applies, with any necessary modifications, to an application under this section.
@@ -3057,6 +3242,37 @@ When an offender performs any service or does any work or attends any course or 
 <details><summary>Amendment history</summary>
 
 - Section 80F: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80F(4A): inserted, on 22 January 2014, by [section 35](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088248) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
+<a id="DLM5887642"></a>
+
+#### 80FA Chief executive of Department of Corrections may vary offender's home detention address
+
+(1) The chief executive of the Department of Corrections may vary an offender's home detention address if—
+
+- (a) the home detention address is no longer available or suitable because of a change in circumstances; and
+- (b) an alternative address is suitable; and
+- (c) every relevant occupant (as defined in [section 26A(4)(a)](#DLM135582)) at the alternative address has given their informed consent to the offender remaining at that address while serving his or her home detention sentence; and
+- (d) the alternative address is in an area in which a home detention scheme is administered by the Department of Corrections; and
+- (e) the offender has given written consent to the change in address.
+
+(2) A probation officer may, subject to subsection (3), approve a provisional home detention address at which the offender must remain pending a decision by the chief executive under subsection (1).
+
+(3) If the chief executive does not vary a home detention address within 10 working days after a provisional home detention address is approved under subsection (2),—
+
+- (a) the probation officer must approve another provisional home detention address at which the offender must remain pending a decision by the chief executive under subsection (1); or
+- (b) the probation officer must apply to the court for an order under [section 80F(4)](#DLM136406) at the earliest opportunity and the offender must, unless the probation officer directs otherwise, remain at the provisional home detention address approved under subsection (2) pending the decision of the court.
+
+(4) If the chief executive does not vary a home detention address within 10 days after the probation officer has approved a provisional home detention address under subsection (3)(a),—
+
+- (a) the probation officer must apply to the court for an order under [section 80F(4)](#DLM136406) at the earliest opportunity; and
+- (b) the offender must, unless the probation officer directs otherwise, remain at the provisional home detention address approved under subsection (3)(a) pending the decision of the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 80FA: inserted, on 22 January 2014, by [section 36](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825719) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -3084,21 +3300,13 @@ When an offender performs any service or does any work or attends any course or 
 
 #### 80H Alternative residence pending determination of application under section 80F
 
-(1) This section applies if a probation officer or an offender who is subject to a sentence of home detention intends to apply, or has applied, for a variation of conditions under [section 80F](#DLM136406) on the ground in section 80F(1)(c) (which relates to the offender's home detention residence).
-
-(2) A probation officer may approve an alternative residence in which the sentence of home detention must be served pending the determination of an application.
-
-(3) If a probation officer approves an alternative residence before an application under [section 80F](#DLM136406) has been made, the probation officer must make an application to the court under that section within 5 working days.
-
-(4) Subsection (3) does not apply if an offender makes an application under [section 80F](#DLM136406) within the 5-day period specified in subsection (3).
-
-(5) If, in the opinion of the probation officer, there is no suitable alternative residence available and the probation officer has not made an application under [section 80F](#DLM136406), the probation officer must make an application to the court under that section at the earliest opportunity.
-
 <details><summary>Amendment history</summary>
 
-- Section 80H: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80H: repealed, on 22 January 2014, by [section 37](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825721) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM136409"></a>
 
@@ -3216,7 +3424,7 @@ If the outcome of an offender's appeal against a sentence of home detention is u
 
 (2) If a court sentences an offender to a term of home detention of more than 6 months,—
 
-- (a) the standard post-detention conditions apply to the offender for a period of 12 months from the detention end date, unless the court specifies otherwise; and [sections 80Q](#DLM136417), [80R](#DLM136418), and [80U](#DLM136421) apply as if the standard conditions had been imposed by order of the court; and
+- (a) the standard post-detention conditions apply to the offender for a period of 12 months from the detention end date, unless the court specifies otherwise; and [sections 80Q](#DLM136417), [80R](#DLM136418), [80U](#DLM136421), and [80ZG](#DLM136433) apply as if the standard conditions had been imposed by order of the court; and
 - (b) the court may, at the same time, impose any special post-detention conditions on the offender and, if it does so, must specify when the conditions expire.
 
 (3) The court may specify that post-detention conditions imposed under this section expire on a date that is a specified period of at least 6 months, but no more than 12 months, from the detention end date.
@@ -3228,9 +3436,13 @@ If the outcome of an offender's appeal against a sentence of home detention is u
 - (a) only 1 order under this section may be made; and
 - (b) that order applies in respect of all the sentences of home detention imposed on that occasion.
 
+(6) If the court imposes a home detention sentence cumulatively on an existing sentence, or imposes a concurrent sentence of home detention, any post-detention conditions imposed with the first home detention sentence commence only after both sentences have been completed.
+
 <details><summary>Amendment history</summary>
 
 - Section 80N: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80N(2)(a): amended, on 22 January 2014, by [section 39(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088249) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80N(6): inserted, on 22 January 2014, by [section 39(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088249) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -3338,12 +3550,15 @@ The standard post-detention conditions of a sentence of home detention are the f
 An offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, who—
 
 - (a) breaches, without reasonable excuse, any detention conditions of a sentence of home detention; or
-- (b) fails to report when required to do so under [section 80ZG](#DLM136433).
+- (b) fails to return to a home detention residence when required to do so under [section 80ZG(6)(b)](#DLM136433); or
+- (c) fails to report when required to do so under [section 80ZGC(3)(a)](#DLM5887668) or [80ZGD(2)](#DLM5693606).
 
 <details><summary>Amendment history</summary>
 
 - Section 80S: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 80S: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 80S(b): replaced, on 22 January 2014, by [section 40](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088250) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80S(c): inserted, on 22 January 2014, by [section 40](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088250) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -3425,7 +3640,7 @@ Any constable or any probation officer may arrest, without warrant, an offender 
 
 #### 80X Commencement of sentence of home detention
 
-(1) A sentence of home detention commences on the day it is imposed unless the start date of the sentence is deferred under [section 80W](#DLM136423).
+(1) A sentence of home detention commences on the day it is imposed unless the start date of the sentence is deferred under [section 20A(2)(b)](#DLM5886800) or [80W](#DLM136423).
 
 (2) Subsection (1) applies—
 
@@ -3434,7 +3649,7 @@ Any constable or any probation officer may arrest, without warrant, an offender 
 
 (3) If a sentence of home detention is imposed cumulatively on another sentence of home detention imposed at the same time,—
 
-- (a) at least 1 of the sentences must commence on the day that the sentence is imposed or to which the start date has been deferred under [section 80W](#DLM136423); and
+- (a) at least 1 of the sentences must commence on the day that the sentence is imposed or to which the start date has been deferred under [section 20A(2)(b)](#DLM5886800) or [80W](#DLM136423); and
 - (b) the commencement date for the subsequent sentence is the detention end date of the first sentence.
 
 (4) If a sentence of home detention is imposed cumulatively on another sentence of home detention (the **first sentence**) to which the offender is already subject, the commencement date of the subsequent sentence is the detention end date of the first sentence.
@@ -3452,6 +3667,8 @@ Any constable or any probation officer may arrest, without warrant, an offender 
 <details><summary>Amendment history</summary>
 
 - Section 80X: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80X(1): amended, on 22 January 2014, by [section 41(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088251) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80X(3)(a): amended, on 22 January 2014, by [section 41(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088251) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -3512,16 +3729,16 @@ The detention conditions of an offender serving a sentence of home detention are
 
 #### 80ZB Time ceases to run in certain circumstances
 
-For the purpose of calculating how much time an offender who is subject to a sentence of home detention has served, time ceases to run on the sentence during any period—
+For the purpose of calculating how much time an offender who is subject to a sentence of home detention has served,—
 
-- (a) between the date on which an application for a variation or cancellation of the sentence under [section 80F](#DLM136406) is lodged and the earlier of—
-  - (i) the date on which the offender is next taken into custody; and
-  - (ii) the date on which the offender resumes serving his or her sentence in accordance with his or her detention conditions; or
-- (b) in which an offender is released on bail pending an appeal.
+- (a) time ceases to run on the sentence during any period between the date on which an application under [section 80F(1)(a)](#DLM136406) is lodged and the date on which the application is determined by the court; but
+- (b) some or all of the period between those dates may be regarded by the court as time served, as the court thinks appropriate in the circumstances, after taking into account—
+  - (i) the extent (if any) to which the offender has complied with any detention conditions; and
+  - (ii) the amount of time (if any) that the offender has spent in custody.
 
 <details><summary>Amendment history</summary>
 
-- Section 80ZB: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80ZB: replaced, on 22 January 2014, by [section 42](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088252) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -3581,11 +3798,11 @@ The fact that a person is serving a sentence of home detention does not, of itse
 
 <a id="DLM136432"></a>
 
-#### 80ZF Application of Injury Prevention, Rehabilitation, and Compensation Act 2001 to persons serving home detention sentence
+#### 80ZF Application of Accident Compensation Act 2001 to persons serving home detention sentence
 
 When an offender performs any service or does any work or attends any assessment, course, or programme for the purposes of a home detention sentence, the following provisions apply:
 
-- (a) if the offender suffers any personal injury for which he or she has cover under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) arising out of and in the course of performing the activities described above,—
+- (a) if the offender suffers any personal injury for which he or she has cover under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) arising out of and in the course of performing the activities described above,—
   - (i) the personal injury is deemed, for the purposes of [section 97](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101448) of that Act only, to be a work-related personal injury; and
   - (ii) the Crown is liable to pay compensation to which the offender is entitled under that section:
 - (b) the cost of all other entitlements of the offender under that Act must be met from the Earners' Account in the case of an offender who is an earner and from the Non-Earners' Account in all other cases.
@@ -3593,34 +3810,109 @@ When an offender performs any service or does any work or attends any assessment
 <details><summary>Amendment history</summary>
 
 - Section 80ZF: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80ZF heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 80ZF(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
 <a id="DLM136433"></a>
 
-#### 80ZG Effect of subsequent sentence of imprisonment
+#### 80ZG Effect of subsequent sentence of imprisonment of not more than 12 months
 
-(1) This section applies if an offender who is subject to a sentence of home detention is subsequently sentenced to a term of imprisonment.
+(1) This section applies if an offender who is subject to a sentence of home detention is subsequently sentenced to—
 
-(2) If this section applies, the sentence of home detention is suspended until the earlier of the following events—
+- (a) a term of imprisonment of not more than 12 months; or
+- (b) 2 or more terms of imprisonment to be served concurrently, the total term of which is not more than 12 months; or
+- (c) 2 or more terms of imprisonment that are cumulative, the total term of which is not more than 12 months.
 
-- (a) it resumes under subsection (4)(b); or
-- (b) it is cancelled under subsection (6).
+(2) If this section applies, the court must either—
 
-(3) No period during which a sentence of home detention is suspended under subsection (2) is counted towards the period under [section 80A(3)](#DLM136401).
+- (a) order that the sentence of home detention be suspended; or
+- (b) order that the sentence of home detention be suspended for the duration of the period in which the offender is detained under the sentence or sentences of imprisonment.
 
-(4) If the sentence or sentences of imprisonment are quashed and that results in the offender no longer being detained under a sentence of imprisonment,—
+(3) If the court suspends the sentence of home detention under subsection (2)(b), it may, if it thinks fit and subject to subsection (4), remit, suspend, or vary any detention or post-detention conditions of the sentence imposed by the court, or impose additional detention or post-detention conditions.
+
+(4) The court may not impose post-detention conditions on an offender under subsection (3) unless the court that sentenced the offender to home detention imposed post-detention conditions.
+
+(5) The court must not vary any existing detention or post-detention condition or impose any new detention or post-detention condition of a kind referred to in [section 80D(4)(b)](#DLM136404) or [80P(2)(b)](#DLM136416) (which involve prescription medication) unless the offender—
+
+- (a) has been fully advised by a person who is qualified to prescribe that medication about the nature and likely or intended effect of any variation or new condition in relation to the medication and any known risks; and
+- (b) consents to taking the prescription medication.
+
+(6) If the court suspends the sentence of home detention under subsection (2)(b),—
+
+- (a) a probation officer must, before the statutory release date of the sentence of imprisonment,—
+  - (i) review the suitability of the home detention residence; and
+  - (ii) ensure every relevant occupant (as defined in [section 26A(4)(a)](#DLM135582)) of the home detention residence consents, in accordance with section 26A(3), to the offender resuming the sentence at the home detention residence; and
+  - (iii) if necessary, apply for a variation or cancellation of the sentence under [section 80F](#DLM136406) or obtain from the chief executive of the Department of Corrections a variation of the home detention residence under [section 80FA](#DLM5887642); and
+- (b) the offender must go to and remain at the home detention residence after being released from detention, unless absent in accordance with [section 80C(3)(a) or (b)](#DLM136403); and
+- (c) the sentence of home detention resumes when the offender has arrived at the home detention residence under paragraph (b).
+
+(7) If, for the purpose of subsection (6)(a)(iii), the probation officer makes an application for variation of the sentence under [section 80F](#DLM136406) and approves an alternative residence pending determination of the application—
+
+- (a) the offender must go and remain at the alternative address until the application is decided; and
+- (b) once the application is decided, subsection (6)(b) and (c) apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZG: replaced, on 22 January 2014, by [section 43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
+<a id="DLM5887666"></a>
+
+#### 80ZGA Effect of subsequent sentence of imprisonment of more than 12 months
+
+(1) Subsection (2) applies if an offender who is subject to a sentence of home detention is subsequently sentenced to—
+
+- (a) a term of imprisonment of more than 12 months; or
+- (b) 2 or more terms of imprisonment to be served concurrently, the total term of which is more than 12 months; or
+- (c) 2 or more terms of imprisonment that are cumulative, the total term of which is more than 12 months.
+
+(2) If this section applies, the sentence of home detention is suspended.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZGA: inserted, on 22 January 2014, by [section 43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
+<a id="DLM5887667"></a>
+
+#### 80ZGB Period of suspension not counted towards sentence
+
+No period during which a sentence of home detention is suspended under section 80ZG(2) or 80ZGA(2) is counted towards the period of home detention imposed under section 80A(3).
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZGB: inserted, on 22 January 2014, by [section 43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
+<a id="DLM5887668"></a>
+
+#### 80ZGC Resumption of sentence of home detention
+
+(1) This section applies to a sentence of home detention that is suspended under section 80ZG(2) or 80ZGA(2).
+
+(2) The sentence of home detention is suspended until the earlier of the following events:
+
+- (a) it resumes under subsection (3); or
+- (b) it resumes under section 80ZG(6)(c); or
+- (c) it is cancelled under subsection (5).
+
+(3) If the sentence or sentences of imprisonment are quashed and that results in the offender no longer being detained under a sentence of imprisonment,—
 
 - (a) the offender must report to a probation officer as soon as practicable and not later than 72 hours after being released from detention; and
 - (b) the sentence of home detention resumes when the offender has reported as required under paragraph (a).
 
-(5) The Registrar of the court in which the sentence or sentences of imprisonment are quashed must notify the chief executive of the Department of Corrections.
+(4) The Registrar of the court in which the sentence or sentences of imprisonment are quashed must notify the chief executive of the Department of Corrections.
 
-(6) If the sentence of home detention never resumes under subsection (4)(b), it is cancelled when the offender ceases to be detained under the sentence of imprisonment.
+(5) If the sentence of home detention does not resume under section 80ZG(6)(c) or subsection (3), it is cancelled when the offender ceases to be detained under the sentence or sentences of imprisonment.
 
 <details><summary>Amendment history</summary>
 
-- Section 80ZG: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80ZGC: inserted, on 22 January 2014, by [section 43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -3651,7 +3943,7 @@ When an offender performs any service or does any work or attends any assessment
 
 - (a) review the suitability of the home detention address; and
 - (b) ensure every relevant occupant consents, in accordance with [section 26A(3)](#DLM135582), to the offender resuming the sentence at the home detention residence; and
-- (c) if necessary, apply to the court for a variation or cancellation of the sentence under [section 80F](#DLM136406) or obtain from the chief executive of the Department of Corrections a variation of the home detention residence under section 80FA.
+- (c) if necessary, apply to the court for a variation or cancellation of the sentence under [section 80F](#DLM136406) or obtain from the chief executive of the Department of Corrections a variation of the home detention residence under [section 80FA](#DLM5887642).
 
 (4) This section does not apply if the offender is detained under a sentence of imprisonment.
 
@@ -3832,7 +4124,7 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 <details><summary>Amendment history</summary>
 
-- Section 83(2): substituted, on 7 July 2004, by [section 6](../2004/68-sentencing-amendment-act-2004.md#DLM304582) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 83(2): replaced, on 7 July 2004, by [section 6](../2004/68-sentencing-amendment-act-2004.md#DLM304582) of the Sentencing Amendment Act 2004 (2004 No 68).
 
 </details>
 
@@ -3891,7 +4183,7 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 <details><summary>Amendment history</summary>
 
-- Section 86(2): substituted, on 7 July 2004, by [section 7](../2004/68-sentencing-amendment-act-2004.md#DLM304583) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 86(2): replaced, on 7 July 2004, by [section 7](../2004/68-sentencing-amendment-act-2004.md#DLM304583) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 86(3): repealed, on 7 July 2004, by [section 7](../2004/68-sentencing-amendment-act-2004.md#DLM304583) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 86(5): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
@@ -4269,7 +4561,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 - Section 88(2): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 88(2)(a): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 88(2)(b): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 88(3): added, on 1 October 2007, by [section 47](../2007/27-sentencing-amendment-act-2007.md#DLM410692) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 88(3): inserted, on 1 October 2007, by [section 47](../2007/27-sentencing-amendment-act-2007.md#DLM410692) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -4378,6 +4670,8 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 - (b) the date that is a specified period before the sentence expiry date; or
 - (c) the date that is a specified period of up to 6 months after the sentence expiry date.
 
+(2AB) If the court imposes special conditions on an offender, the special conditions may apply for as long as, but no longer than, the standard conditions apply to the offender.
+
 (2B) In this section,—
 
 **sentence expiry date** has the meaning given to it in [section 4](10-parole-act-2002.md#DLM137641) of the Parole Act 2002
@@ -4413,9 +4707,10 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 <details><summary>Amendment history</summary>
 
-- Section 93(1): substituted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 93(2): substituted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 93(1): replaced, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 93(2): replaced, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 93(2A): inserted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 93(2AB): inserted, on 22 January 2014, by [section 45(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088260) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 93(2B): inserted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 93(2B) **special conditions**: amended, on 1 October 2007, by [section 49(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410694) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 93(7): repealed, on 7 July 2004, by [section 9(2)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
@@ -4521,10 +4816,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 #### 100 Court may defer start date of sentence of imprisonment
 
-(1) The court may defer the start date of a sentence of imprisonment for a specified period of up to 2 months—
-
-- (a) on humanitarian grounds; or
-- (b) *\[Repealed\]*
+(1) The court may defer the start date of a sentence of imprisonment for a specified period of up to 2 months on humanitarian grounds.
 
 (2) *\[Repealed\]*
 
@@ -4545,12 +4837,11 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 <details><summary>Amendment history</summary>
 
-- Section 100(1)(b): repealed, on 1 October 2007, by [section 51](../2007/27-sentencing-amendment-act-2007.md#DLM410696) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 100(2): repealed, on 1 October 2007, by [section 51](../2007/27-sentencing-amendment-act-2007.md#DLM410696) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 100(3A): inserted, on 7 July 2004, by [section 11(2)](../2004/68-sentencing-amendment-act-2004.md#DLM304593) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 100(4)(b): amended, on 7 July 2004, by [section 11(3)](../2004/68-sentencing-amendment-act-2004.md#DLM304593) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 100(4)(c): added, on 7 July 2004, by [section 11(3)](../2004/68-sentencing-amendment-act-2004.md#DLM304593) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 100(4)(d): added, on 7 July 2004, by [section 11(3)](../2004/68-sentencing-amendment-act-2004.md#DLM304593) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 100(4)(c): inserted, on 7 July 2004, by [section 11(3)](../2004/68-sentencing-amendment-act-2004.md#DLM304593) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 100(4)(d): inserted, on 7 July 2004, by [section 11(3)](../2004/68-sentencing-amendment-act-2004.md#DLM304593) of the Sentencing Amendment Act 2004 (2004 No 68).
 
 </details>
 
@@ -4580,7 +4871,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 <details><summary>Amendment history</summary>
 
-- Section 102(3): added, on 1 June 2010, by [section 8](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836313) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 102(3): inserted, on 1 June 2010, by [section 8](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836313) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -4627,8 +4918,8 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 <details><summary>Amendment history</summary>
 
 - Section 103 heading: amended, on 1 June 2010, by [section 10(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 103(1): substituted, on 1 June 2010, by [section 10(2)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 103(2): substituted, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 103(1): replaced, on 1 June 2010, by [section 10(2)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 103(2): replaced, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 103(2A): inserted, on 1 June 2010, by [section 10(3)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 103(2B): inserted, on 1 June 2010, by [section 10(3)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 103(3): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
@@ -4662,7 +4953,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 - Section 104(1)(ea): inserted, on 31 October 2003, by [section 4](../2003/109-sentencing-amendment-act-2003.md#DLM220310) of the Sentencing Amendment Act 2003 (2003 No 109).
 - Section 104(1)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 104(2): added, on 1 June 2010, by [section 11](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845342) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 104(2): inserted, on 1 June 2010, by [section 11](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845342) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
 
@@ -5353,7 +5644,7 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 As soon as an order has been entered in the records of the Family Court under [section 123F(2)](#DLM3051176),—
 
 - (a) the order is to be treated as if it were a final protection order made by that court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and
-- (b) [sections, 22(2)(b) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [29 to 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [38 to 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48 to 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [88 to 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 apply to the order accordingly.
+- (b) [sections 22(2)(b) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [29 to 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [38 to 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48 to 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [88 to 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 apply to the order accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -5478,13 +5769,13 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 127(1) **impoundment costs**: inserted, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 127(1) **lease**: inserted, on 1 August 2012, by [section 15(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 127(1) **leasing agreement**: repealed, on 1 August 2012, by [section 15(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 127(1) **person who is registered**: added, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 127(1) **person who is registered**: inserted, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 127(1) **Police employee**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 127(1) **secured party**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 127(1) **security agreement**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 127(1) **security interest**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 127(1) **written caution**: added, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 127(3): added, on 1 December 2009, by [section 5(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 127(1) **written caution**: inserted, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 127(3): inserted, on 1 December 2009, by [section 5(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 
 </details>
 
@@ -5527,7 +5818,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 - Section 128(1)(b): amended, on 1 December 2009, by [section 6(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 128(1)(b): amended, on 2 May 2003, by [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 128(2): substituted, on 1 December 2009, by [section 6(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 128(2): replaced, on 1 December 2009, by [section 6(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 128(2)(a)(ii): amended, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 128(3A): inserted, on 1 December 2009, by [section 6(3)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 128(5)(a): amended, on 1 December 2009, by [section 6(4)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
@@ -5541,7 +5832,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) This section applies if,—
 
-- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1)](../1998/110-land-transport-act-1998.md#DLM434807), 61(2) or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
+- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434807), or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
 - (b) within 4 years after the date of the commission of that offence, the person commits a further offence (the **second offence**) against any of those provisions of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) For the purpose of subsection (1), it does not matter whether or not the second offence is of the same kind as the first offence, but it must be an offence that arises from a different incident from the one that gave rise to the first offence.
@@ -5881,10 +6172,10 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
-- Section 131(1): substituted, on 1 December 2009, by [section 10(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470228) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 131(1): replaced, on 1 December 2009, by [section 10(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470228) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 131(2)(b): amended, on 1 December 2009, by [section 10(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470228) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 131(3): amended, on 1 December 2009, by [section 10(3)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470228) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 131(3)(b): substituted, on 1 December 2009, by [section 10(4)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470228) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 131(3)(b): replaced, on 1 December 2009, by [section 10(4)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470228) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 
 </details>
 
@@ -5908,7 +6199,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
-- Section 132(1): substituted, on 1 December 2009, by [section 11(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470229) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 132(1): replaced, on 1 December 2009, by [section 11(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470229) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 132(2): amended, on 1 December 2009, by [section 11(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470229) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 132(5): repealed, on 1 August 2012, by [section 23](../2011/47-sentencing-amendment-act-2011.md#DLM3558536) of the Sentencing Amendment Act 2011 (2011 No 47).
 
@@ -5999,8 +6290,8 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 - Section 136(1)(a): amended, on 1 December 2009, by [section 13(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 136(3): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
-- Section 136(4): substituted, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 136(5): substituted, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 136(4): replaced, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 136(5): replaced, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 136(5): amended, on 1 August 2012, by [section 25](../2011/47-sentencing-amendment-act-2011.md#DLM3558538) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
@@ -6060,13 +6351,13 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 - Section 137(1): amended, on 1 December 2009, by [section 15(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 137(2): repealed, on 18 December 2013, by [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557) of the Auctioneers Act 2013 (2013 No 148).
-- Section 137(3): substituted, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 137(3): replaced, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 137(3)(c): replaced, on 1 August 2012, by [section 27(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(3)(e): amended, on 1 August 2012, by [section 27(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(3)(fa): inserted, on 1 August 2012, by [section 27(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(3)(fb): inserted, on 1 August 2012, by [section 27(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(3A): inserted, on 1 August 2012, by [section 27(5)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 137(4): added, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 137(4): inserted, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 137(4): amended, on 1 August 2012, by [section 27(6)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(5): inserted, on 1 August 2012, by [section 27(7)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(6): inserted, on 1 August 2012, by [section 27(7)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -6217,7 +6508,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 <details><summary>Amendment history</summary>
 
-- Section 140: substituted, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 140: replaced, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 140 heading: amended, on 1 August 2012, by [section 33(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 140(1): amended, on 1 August 2012, by [section 33(2)(a)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 140(1): amended, on 1 August 2012, by [section 33(2)(b)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -6279,7 +6570,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 <details><summary>Amendment history</summary>
 
-- Section 141: substituted, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 141: replaced, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 141(1): amended, on 1 August 2012, by [section 35(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 141(1): amended, on 1 August 2012, by [section 35(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 141(3A): inserted, on 1 August 2012, by [section 35(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -6373,8 +6664,8 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 <details><summary>Amendment history</summary>
 
 - Section 142(1): amended, on 1 December 2009, by [section 20(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 142(2): substituted, on 1 December 2009, by [section 20(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 142(3): added, on 1 December 2009, by [section 20(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 142(2): replaced, on 1 December 2009, by [section 20(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 142(3): inserted, on 1 December 2009, by [section 20(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 
 </details>
 
@@ -6755,8 +7046,8 @@ Nothing in [sections 142A to 142P](#DLM2601243) affects [sections 127 to 142](#D
 
 <details><summary>Amendment history</summary>
 
-- Section 143(1): substituted, on 7 July 2004, by [section 18](../2004/68-sentencing-amendment-act-2004.md#DLM304800) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 143(2): substituted, on 7 July 2004, by [section 18](../2004/68-sentencing-amendment-act-2004.md#DLM304800) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 143(1): replaced, on 7 July 2004, by [section 18](../2004/68-sentencing-amendment-act-2004.md#DLM304800) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 143(2): replaced, on 7 July 2004, by [section 18](../2004/68-sentencing-amendment-act-2004.md#DLM304800) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 143(3)(a)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 143(3)(b)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 143(3)(b)(ii): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
@@ -6789,7 +7080,7 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 
 #### 145 Maximum period of detention for administrative tasks
 
-(1) The purpose of this section is to provide for the maximum period for which an offender may be detained in the custody of the court, on any 1 occasion, to allow any administrative tasks to be completed if—
+(1) The purpose of this section is to provide for the maximum period for which an offender may be detained in the custody of the court, on any one occasion, to allow any administrative tasks to be completed if—
 
 - (a) 2 or more of those tasks apply or relate to the offender; and
 - (b) they have to be completed at the same time.
@@ -6814,7 +7105,7 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 
 (5) If an offender is detained in the custody of the court for 2 or more orders for community-based sentences to be drawn up under [section 74](#DLM136090), each order is a separate administrative task for the purposes of subsection (4).
 
-(6) Nothing in this section limits or affects [sections 42A](#DLM4286234), [74(4)](#DLM136090), [80ZC(4)](#DLM136429), [115(2)](#DLM136821), [123E(2)](#DLM3051175), and [130(3)](#DLM136859) if the administrative task described in each of those sections is undertaken separately on any 1 occasion, rather than in conjunction with other administrative tasks.
+(6) Nothing in this section limits or affects [sections 42A](#DLM4286234), [74(4)](#DLM136090), [80ZC(4)](#DLM136429), [115(2)](#DLM136821), [123E(2)](#DLM3051175), and [130(3)](#DLM136859) if the administrative task described in each of those sections is undertaken separately on any one occasion, rather than in conjunction with other administrative tasks.
 
 (7) In this section, **administrative task** means a task of a kind specified in subsection (2) or, as the case may be, subsection (3).
 
@@ -7218,6 +7509,12 @@ Every non-association order, disqualification from driving order, or order for t
 
 ### Amendment to District Courts Act 1947
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 May 2004, pursuant to [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md) of the District Courts Amendment Act 2004 (2004 No 42).
+
+</details>
+
 <a id="DLM137255"></a>
 
 #### 180 Appointment and qualifications
@@ -7231,6 +7528,12 @@ Every non-association order, disqualification from driving order, or order for t
 *\[Repealed\]*
 
 ### Amendment to Judicature Act 1908
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 May 2004, pursuant to [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+
+</details>
 
 <a id="DLM137258"></a>
 
@@ -7630,9 +7933,13 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 1–4, 6(2), 7–11, 13, 14, 16–44, 47, 48, 49(4), 50, 51, 55–58 and Schedule brought into force, on 1 October 2007, by the [Sentencing Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md#DLM972193) (SR 2007/254).
+- Section 2: sections 1–4, 6(2), 7–11, 13, 14, 16–44, 47, 48, 49(4), 50, 51, 55–58, and the Schedule brought into force, on 1 October 2007, by the [Sentencing Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md#DLM972193) (SR 2007/254).
 
 </details>
+
+#### 3 Principal Act amended
+
+This Act amends the Sentencing Act 2002.
 
 ### Transitional provisions
 
@@ -7737,6 +8044,8 @@ The purpose of this Act is to—
 - (a) deny parole to certain repeat offenders and to offenders guilty of the worst murders:
 - (b) impose maximum terms of imprisonment on persistent repeat offenders who continue to commit serious violent offences.
 
+## Part 1 Amendments to Sentencing Act 2002
+
 #### 12 Transitional provision
 
 (1) Sections 86A to 86I of the principal Act (as inserted by section 6) do not apply to any offence committed, whether in whole or in part, before the commencement of this Act.
@@ -7751,7 +8060,7 @@ This is a reprint of the Sentencing Act 2002 that incorporates all the amendment
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -7761,7 +8070,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
-Administration of Community Sentences and Orders Act 2013 (2013 No 88): [sections 38](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825722), [43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253)
+Administration of Community Sentences and Orders Act 2013 (2013 No 88): [Part 3](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088224)
 
 Bail Amendment Act 2013 (2013 No 66): [section 42](../2013/66-bail-amendment-act-2013.md#DLM4454302)
 
@@ -7781,6 +8090,8 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): 
 
 Sentencing and Parole Reform Act 2010 (2010 No 33): [Part 1](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845320)
 
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
+
 [Sentencing Amendment Act (No 3) 2009](../2009/49-sentencing-amendment-act-no-3-2009.md#DLM2491600) (2009 No 49)
 
 [Sentencing Amendment Act (No 2) 2009](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471509) (2009 No 44)
@@ -7797,29 +8108,21 @@ Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-
 
 [Sentencing (Offences Against Children) Amendment Act 2008](../2008/109-sentencing-offences-against-children-amendment-act-2008.md#DLM1763900) (2008 No 109)
 
-Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
-
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iv)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
-[Sentencing Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md#DLM972193) (SR 2007/254)
+[Sentencing Amendment Act 2007](../2007/27-sentencing-amendment-act-2007.md#DLM410228) (2007 No 27)
 
-[Sentencing Amendment Act 2007 (2007 No 27)](../2007/27-sentencing-amendment-act-2007.md#DLM410228)
-
-[Sentencing Amendment Act (No 2) 2006 (2006 No 89)](../2006/89-sentencing-amendment-act-no-2-2006.md#DLM404703)
-
-[Sentencing Amendment Act 2006 (2006 No 12)](../2006/12-sentencing-amendment-act-2006.md#DLM372234)
+[Sentencing Amendment Act (No 2) 2006](../2006/89-sentencing-amendment-act-no-2-2006.md#DLM404703) (2006 No 89)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
 
-[Sentencing Amendment Act 2004 (2004 No 68)](../2004/68-sentencing-amendment-act-2004.md#DLM304573)
+[Sentencing Amendment Act 2004](../2004/68-sentencing-amendment-act-2004.md#DLM304573) (2004 No 68)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
@@ -7829,7 +8132,7 @@ District Courts Amendment Act 2004 (2004 No 42): [section 3(3)](https://github.c
 
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
 
-[Sentencing Amendment Act 2003 (2003 No 109)](../2003/109-sentencing-amendment-act-2003.md#DLM220303)
+[Sentencing Amendment Act 2003](../2003/109-sentencing-amendment-act-2003.md#DLM220303) (2003 No 109)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
