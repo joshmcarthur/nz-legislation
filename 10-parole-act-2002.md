@@ -9,17 +9,17 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 22 January 2014
 
 **Assent:** 5 May 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice and the Department of Corrections.
 
@@ -39,7 +39,7 @@ This Act is the Parole Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Parole Act 2002 (except section 99) brought into force, on 30 June 2002, by the [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 2(1): this Act (except section 99) brought into force, on 30 June 2002, by the [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
 
 </details>
 
@@ -550,6 +550,11 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - (e) conditions prohibiting the offender from entering or remaining in specified places or areas, at specified times, or at all times:
 - (f) conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions, or conditions of an extended supervision order, that relate to the whereabouts of the offender.
 
+(3A) If the Board imposes on an offender special conditions relating to residential restrictions (specified under subsection (3)(ab)),—
+
+- (a) the offender's probation officer must define the area of the residence specified under [section 33(2)(a)](#DLM138811) within which the offender must remain and show that area to the offender and advise every relevant occupant (as defined in [section 34(4)](#DLM138812)) of the residence of that area; and
+- (b) the offender must remain within that area.
+
 (4) No offender may be made subject to a special condition that requires the offender to take prescription medication unless the offender—
 
 - (a) has been fully advised, by a person who is qualified to prescribe that medication, about the nature and likely or intended effect of the medication and any known risks; and
@@ -565,6 +570,7 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - Section 15(3)(ab): inserted, on 1 October 2007, by [section 11(2)](../2007/28-parole-amendment-act-2007.md#DLM411063) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15(3)(e): added, on 7 July 2004, by [section 5](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304071) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 15(3)(f): added, on 7 July 2004, by [section 5](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304071) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15(3A): inserted, on 22 January 2014, by [section 47](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088263) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -654,7 +660,7 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (2AA) Despite subsection (2)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
-(2A) Subsection (2) applies to an offender in respect of whom an extended supervision order is made, in order to ensure that, if the offender is released early under [section 52](#DLM138860), he or she will be subject to release conditions before the extended supervision order comes into force.
+(2A) If an offender in respect of whom an extended supervision order is made is released at his or her statutory release date, or released early under [section 52](#DLM138860), the Board may impose special conditions, the duration of which are determined by [section 107L(2A)](#DLM139640).
 
 (3) If an offender who is subject to a long-term sentence is, while not on parole or compassionate release, sentenced within the year preceding his or her statutory release date to a short-term sentence whose release date is after that statutory release date, then, if the offender is released at the release date of the short-term sentence, that release date must be treated as if it were the release date of a long-term sentence.
 
@@ -668,7 +674,7 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 <details><summary>Amendment history</summary>
 
 - Section 18(2AA): inserted, on 1 October 2007, by [section 14](../2007/28-parole-amendment-act-2007.md#DLM411066) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 18(2A): inserted, on 7 July 2004, by [section 7](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304074) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 18(2A): replaced, on 22 January 2014, by [section 48](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088264) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 18(4): added, on 3 April 2009, by [section 37](../2009/3-corrections-amendment-act-2009.md#DLM1098400) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -926,7 +932,7 @@ An offender who is unlawfully at large on the date on which he or she is due to 
 (3) The standard release conditions imposed on an offender are in force—
 
 - (a) in the case of an offender who is subject to 1 or more determinate sentences, for the period that the Board specifies; and
-- (b) in the case of an offender who is subject to an indeterminate sentence, for the rest of the offender's life.
+- (b) in the case of an offender who is subject to an indeterminate sentence, for the rest of the offender's life, unless the release conditions are varied or discharged by the Board under [section 58](#DLM138876).
 
 (4) The period that the Board specifies under subsection (3)(a) may not be less than 6 months and may not extend for more than 6 months after the offender's statutory release date.
 
@@ -937,6 +943,7 @@ An offender who is unlawfully at large on the date on which he or she is due to 
 <details><summary>Amendment history</summary>
 
 - Section 29: substituted, on 1 October 2007, by [section 18](../2007/28-parole-amendment-act-2007.md#DLM411071) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29(3)(b): amended, on 22 January 2014, by [section 49](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088265) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -983,6 +990,11 @@ The Board, when directing the release on parole of an offender in respect of who
 
 (6) [Sections 57](#DLM138875) and [58](#DLM138876) apply, with any necessary modifications, to any action taken under subsection (5)(a) or (b).
 
+(6A) [Sections 63](#DLM138886) and [65 to 66A](#DLM138890) apply, with any necessary modifications, in respect of an order made under subsection (5)(c) as if—
+
+- (a) the order were an interim recall order made under [section 62](#DLM138885); and
+- (b) a recall application had been made.
+
 (7) In this section, **specified period**, in relation to an offender released from detention, means a period of—
 
 - (a) 12 months from the date of release, if the offender is released on parole or compassionate release:
@@ -991,6 +1003,7 @@ The Board, when directing the release on parole of an offender in respect of who
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 1 October 2007, by [section 19](../2007/28-parole-amendment-act-2007.md#DLM411073) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29B(6A): inserted, on 22 January 2014, by [section 50](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088266) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -1106,7 +1119,11 @@ An offender who has been released on parole ceases to be on parole—
 
 #### 34 Prior report on suitability of residential restrictions
 
-(1) Before the Board imposes residential restrictions on an offender, the Board must request and consider a report from a probation officer on the matters specified in subsection (2).
+(1) Before the Board imposes residential restrictions on an offender, the Board must request and consider a report from the chief executive on the matters specified in subsection (2).
+
+(1A) Nothing in subsection (1) prevents the chief executive from providing a report on the matters specified in subsection (2) without receiving a request from the Board.
+
+(1B) Despite subsection (1), if the chief executive provides a report on the matters specified in subsection (2) without a request from the Board, the Board must consider that report as if it were a report requested by the Board under subsection (1).
 
 (2) The matters are as follows:
 
@@ -1115,7 +1132,7 @@ An offender who has been released on parole ceases to be on parole—
 - (c) the likelihood that the offender's rehabilitation and reintegration will be assisted by residential restrictions:
 - (d) the suitability of the proposed residence, including the safety and welfare of the occupants of the residence where the offender is to reside.
 
-(3) Before completing the report requested under subsection (1), the probation officer must—
+(3) Before completing the report under this section, the chief executive must—
 
 - (a) ensure that every relevant occupant of the residence where it is proposed that the offender reside is aware of the nature of the offender's past and current offending; and
 - (b) tell every relevant occupant that the reason for giving that information is to enable the occupant to make an informed decision about whether to consent to having the offender reside at the residence; and
@@ -1123,14 +1140,20 @@ An offender who has been released on parole ceases to be on parole—
 - (d) obtain the consent of every relevant occupant to having the offender reside at the residence; and
 - (e) inform every relevant occupant of their right to withdraw their consent, at any time, to having the offender reside at the residence.
 
-(4) In subsection (3), **relevant occupant** means, in relation to a residence that the probation officer is considering as a suitable residence for an offender subject to residential restrictions,—
+(4) In subsection (3), **relevant occupant** means, in relation to a residence that the chief executive is considering as a suitable residence for an offender subject to residential restrictions,—
 
 - (a) in the case of a family residence, every person of or over the age of 16 who ordinarily lives there; and
-- (b) in the case of any other residence, every person whom the probation officer identifies as being a relevant occupant for the purpose of subsection (3).
+- (b) in the case of any other residence, every person whom the chief executive identifies as being a relevant occupant for the purpose of subsection (3).
 
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 1 October 2007, by [section 20(2)](../2007/28-parole-amendment-act-2007.md#DLM411077) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 34(1): amended, on 22 January 2014, by [section 51(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088267) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 34(1A): inserted, on 22 January 2014, by [section 51(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088267) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 34(1B): inserted, on 22 January 2014, by [section 51(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088267) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 34(3): amended, on 22 January 2014, by [section 51(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088267) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 34(4): amended, on 22 January 2014, by [section 51(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088267) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 34(4)(b): amended, on 22 January 2014, by [section 51(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088267) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -1155,15 +1178,28 @@ The Board may impose residential restrictions only if satisfied on reasonable gr
 
 <a id="DLM138820"></a>
 
-#### 36 Detention conditions
+#### 36 Chief executive may approve alternative residence pending determination of application for variation of residential restrictions
+
+(1) This section applies if an offender who is subject to residential restrictions or a probation officer intends to apply or has applied to the Board under [section 56](#DLM138872) for a variation of residential restrictions.
+
+(2) If this section applies, the chief executive may approve an alternative residence at which the offender must stay at all times or at times specified by the Board, pending the determination of the application.
+
+(3) If the chief executive approves an alternative residence before the application has been made, a probation officer must apply to the Board under [section 56](#DLM138872) within 5 working days of the chief executive's approval being given.
+
+(4) Subsection (3) does not apply if an offender makes the application within the 5-day period specified in subsection (3).
+
+(5) If the chief executive considers there is no suitable alternative residence available,—
+
+- (a) a probation officer must apply to the Board under [section 56](#DLM138872) at the earliest opportunity; or
+- (b) the chief executive must make a recall application to the Board under [section 60](#DLM138882).
+
+(6) In subsections (2) to (4), an  **application** means application to the Parole Board under [section 56](#DLM138872) for a variation of residential restrictions.
 
 <details><summary>Amendment history</summary>
 
-- Section 36: repealed, on 1 October 2007, by [section 20(2)](../2007/28-parole-amendment-act-2007.md#DLM411077) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 36: replaced, on 22 January 2014, by [section 52](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825725) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM138822"></a>
 
@@ -1746,12 +1782,15 @@ The following apply to an offender released and deported under [sections 55](#DL
 
 (4) When a probation officer applies for the variation or discharge of a condition, the probation officer may suspend the condition until the application is determined.
 
+(5) Subsection (4) does not apply to an application for variation or discharge of standard release conditions imposed on an offender who is subject to an indeterminate sentence.
+
 1985 No 120 [s 107G(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 56(1): amended, on 1 October 2007, by [section 34(1)](../2007/28-parole-amendment-act-2007.md#DLM411099) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 56(2): amended, on 1 October 2007, by [section 34(2)](../2007/28-parole-amendment-act-2007.md#DLM411099) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 56(5): inserted, on 22 January 2014, by [section 53](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088268) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -1851,7 +1890,16 @@ A **recall application** is an application for an order that an offender be reca
 
 (3) A recall application must specify the ground or grounds in [section 61](#DLM138884) on which the applicant relies, and the basis on which the applicant is satisfied that the ground or grounds apply.
 
-(4) When a recall application is made, the sentence to which the application relates ceases to run, except for the period (if any) between the lodgement of the application and the date of its determination during which the offender is under legal custody in accordance with the Corrections Act 2004.
+(4) When a recall application is made, the sentence to which the recall application relates ceases to run as follows:
+
+- (a) if a final recall order is made, for the period between the lodgement of the application and the making of the order during which the offender was at large:
+- (b) if an interim recall order is made but the Board does not make a final recall order, for the period between the making of the interim recall order and the date of the determination of the application during which the offender was at large.
+
+(5) When a recall application is made, the sentence to which the recall application relates continues to run as follows:
+
+- (a) for the period (if any) between the lodgement of the application and the date of its determination during which the offender is under legal custody in accordance with the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
+- (b) if an interim recall order is made, for the period between the lodgement of the application and the making of the interim recall order:
+- (c) if no interim or final recall order is made, for the period between the lodgement of the application and the date of its determination.
 
 1985 No 120 [s 107I(1)–(3), (7)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -1859,7 +1907,8 @@ A **recall application** is an application for an order that an offender be reca
 
 - Section 60(2)(c): amended, on 1 October 2007, by [section 38(1)](../2007/28-parole-amendment-act-2007.md#DLM411403) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 60(2A): inserted, on 1 October 2007, by [section 38(2)](../2007/28-parole-amendment-act-2007.md#DLM411403) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 60(4): substituted, on 1 October 2007, by [section 38(3)](../2007/28-parole-amendment-act-2007.md#DLM411403) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 60(4): replaced, on 22 January 2014, by [section 54](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088269) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 60(5): inserted, on 22 January 2014, by [section 54](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088269) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2621,7 +2670,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 For the purpose of calculating how much time an offender who is subject to a sentence of imprisonment has served, time ceases to run,—
 
 - (a) for an offender detained in a prison, during any period when the offender is unlawfully at large from detention; and
-- (b) for an offender on parole or compassionate release, during any period between the date on which an application for a recall order is lodged and the date on which the offender is next taken into custody.
+- (b) for an offender on parole or compassionate release, as provided in [section 60(4)](#DLM138882).
 - (c) *\[Repealed\]*
 
 1985 No 120 [ss 94(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [107I(8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
@@ -2629,8 +2678,7 @@ For the purpose of calculating how much time an offender who is subject to a sen
 <details><summary>Amendment history</summary>
 
 - Section 94(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 94(b): amended, on 1 October 2007, by [section 51(1)](../2007/28-parole-amendment-act-2007.md#DLM411419) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 94(b): amended, on 1 October 2007, by [section 51(2)](../2007/28-parole-amendment-act-2007.md#DLM411419) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 94(b): replaced, on 22 January 2014, by [section 55](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088270) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 94(c): repealed, on 1 October 2007, by [section 51(3)](../2007/28-parole-amendment-act-2007.md#DLM411419) of the Parole Amendment Act 2007 (2007 No 28).
 
 </details>
@@ -3322,6 +3370,11 @@ The chief executive must ensure that, before an eligible offender is released fr
 - (a) if the order is made while the offender is detained under a sentence of imprisonment or liable to be recalled, on the offender's statutory release date; or
 - (b) if the order is made at any other time, on the date specified in the order.
 
+(1A) If an offender is released early under [section 52](#DLM138860) and the offender is subject to an extended supervision order made in the circumstances described in subsection (1)(a), then—
+
+- (a) the extended supervision conditions and any special conditions (including any special conditions imposed under [section 107IA](#DLM139632)) come into force on the offender's actual release date; but
+- (b) time does not begin to run on the order until the offender's statutory release date.
+
 (2) Any standard release conditions to which the offender is subject when the extended supervision order comes into force are discharged.
 
 (2A) Any special conditions (including any special conditions imposed under [section 107IA](#DLM139632)) to which the offender is subject when an extended supervision order comes into force continue in force—
@@ -3338,6 +3391,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 - Section 107L: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107L(1)(a): amended, on 1 October 2007, by [section 63(1)](../2007/28-parole-amendment-act-2007.md#DLM411435) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(1A): inserted, on 22 January 2014, by [section 56](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088271) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 107L(2): substituted, on 1 October 2007, by [section 63(2)](../2007/28-parole-amendment-act-2007.md#DLM411435) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107L(2A): inserted, on 1 October 2007, by [section 63(2)](../2007/28-parole-amendment-act-2007.md#DLM411435) of the Parole Amendment Act 2007 (2007 No 28).
 
@@ -3437,6 +3491,11 @@ The chief executive must ensure that, before an eligible offender is released fr
 - (a) in the case of an offender who is detained under a sentence of imprisonment, on the offender's statutory release date and in place of any other release conditions that would otherwise apply; and
 - (b) in the case of an offender who is detained under a court order, on the date the offender is released.
 
+(2A) If an offender is released early under [section 52](#DLM138860) and the offender is subject to an extended supervision order that is reactivated in the circumstances described in subsection (2)(a), then—
+
+- (a) the extended supervision conditions and any special conditions (including any special conditions imposed under [section 107IA](#DLM139632)) are reactivated on the offender's actual release date; but
+- (b) time does not begin to run on the order until the offender's statutory release date.
+
 (3) If an offender who is subject to an extended supervision order is detained in a hospital or secure facility under a compulsory care order or under a compulsory treatment order, then—
 
 - (a) the conditions of the extended supervision order are suspended while the offender is detained, but a probation officer may reactivate any condition that is required to ensure that the offender does not pose an undue risk to the community or any person or class of persons; and
@@ -3448,6 +3507,7 @@ The chief executive must ensure that, before an eligible offender is released fr
 - Section 107P: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107P(1): substituted, on 1 October 2007, by [section 64(1)](../2007/28-parole-amendment-act-2007.md#DLM411436) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107P(2)(a): amended, on 1 October 2007, by [section 64(2)](../2007/28-parole-amendment-act-2007.md#DLM411436) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107P(2A): inserted, on 22 January 2014, by [section 57](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088272) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 107P(3): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
 </details>
@@ -4125,7 +4185,7 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 <details><summary>Amendment history</summary>
 
-- Sections 2: Parole Amendment Act 2007 (except sections 4(1), (3), (7), 16, 48, 49, and 67) brought into force, on 1 October 2007, by the [Parole Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/256-parole-amendment-act-2007-commencement-order-2007.md#DLM972250) (SR 2007/256).
+- Section 2: this Act (except sections 4(1), (3), (7), 16, 48, 49, and 67) brought into force, on 1 October 2007, by the [Parole Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/256-parole-amendment-act-2007-commencement-order-2007.md#DLM972250) (SR 2007/256).
 
 </details>
 
@@ -4167,50 +4227,23 @@ Sections 44, 47, and 49 of the principal Act, as in force immediately before the
 
 (2) In relation to an extended supervision order made before the commencement of this section and to the person in respect of whom it is made, each reference to standard extended supervision conditions in sections 107J and 107K must be read as a reference to standard release conditions.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parole Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Administration of Community Sentences and Orders Act 2013 (2013 No 88): [Part 4](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088261)
 
 Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
