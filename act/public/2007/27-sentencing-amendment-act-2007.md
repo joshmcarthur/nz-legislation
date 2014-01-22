@@ -9,15 +9,13 @@ assent: "2007-07-31"
 
 # Sentencing Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/27-sentencing-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/27/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/27-sentencing-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/27/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 22 January 2014
 
 **Assent:** 31 July 2007
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Justice and Department of Corrections.
 
@@ -1581,15 +1579,17 @@ Section [91](../2002/9-sentencing-act-2002.md#DLM136464) is amended by repealing
 
 (2) Section [93(2)](../2002/9-sentencing-act-2002.md#DLM136469) is amended by omitting “12 months but not more than 24 months” and substituting “6 months but not more than 12 months”.
 
-(3) Section [93](../2002/9-sentencing-act-2002.md#DLM136469) is amended by repealing subsection [2A](../2002/9-sentencing-act-2002.md#DLM136469) and substituting the following subsections:
-
-> (2A) The court may specify that any standard conditions or special conditions expire on the date that is a specified period of up to 12 months but no less than 6 months after the sentence expiry date.
->
-> (2AA) If the court imposes special conditions on an offender, the special conditions may apply for as long as, but no longer than, the standard conditions apply to the offender.
+(3) *\[Repealed\]*
 
 (4) The definition of **special conditions** in section [93(2B)](../2002/9-sentencing-act-2002.md#DLM136469) is amended by inserting “, or a residential restriction condition as referred to in section 15(3)(ab) of that Act” after “section 15(3)(f) of that Act”.
 
 (5) Section [93(5)](../2002/9-sentencing-act-2002.md#DLM136469) is amended by omitting “24 months” and substituting “12 months”.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(3): repealed, on 22 January 2014, by [section 59](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088275) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
 
 <a id="DLM410695"></a>
 
@@ -2106,16 +2106,18 @@ Section [137(3)(a)](../1957/87-summary-proceedings-act-1957.md#DLM312983): omit 
 
 Section [47](../2002/39-victims-rights-act-2002.md#DLM158546): omit “47(1) to (3)” and substitute “48A, 48B”.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Sentencing Amendment Act 2007. It incorporates all the amendments to the Sentencing Amendment Act 2007 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Sentencing Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Administration of Community Sentences and Orders Act 2013 (2013 No 88): [section 59](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088275)
 
 [Sentencing Amendment Act 2007 Commencement Order 2007 (SR 2007/254)](../../../secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md#DLM972193)
