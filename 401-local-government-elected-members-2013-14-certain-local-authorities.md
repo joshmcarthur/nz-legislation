@@ -10,7 +10,13 @@ gazetted: "2013-09-26"
 
 # Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/401/en/2013-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/401/en/2014-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 January 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -419,8 +425,8 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Chairperson | 87,342 |
-| Deputy Chairperson | 38,250 |
-| Committee Chairperson (3) | 38,250 |
+| Deputy Chairperson | 42,840 |
+| Committee Chairperson (2) | 38,250 |
 | Councillor | 30,600 |
 
 |  |
@@ -470,9 +476,9 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | --- | --- |
 | Chairperson | 152,859 |
 | Deputy Chairperson/Committee Chairperson | 80,640 |
-| Committee Chairperson (3) | 72,000 |
-| Chairperson, Audit, Risk and Assurance Committee | 63,360 |
-| Chairperson, Hutt Valley Flood Management Subcommittee | 63,360 |
+| Committee Chairperson (2) | 72,000 |
+| Portfolio Leader (2) | 72,000 |
+| Chairperson, Hutt Valley Flood Management Subcommittee | 62,600 |
 | Councillor | 57,600 |
 
 |  |
@@ -494,6 +500,17 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | --- |
 | **Chairperson car** |
 | N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Southland Regional Council: amended (with effect on 30 October 2013), on 31 January 2014, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 1 Southland Regional Council: amended (with effect on 30 October 2013), on 31 January 2014, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 1 Wellington Regional Council: amended (with effect on 21 November 2013), on 31 January 2014, by [clause 4(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 1 Wellington Regional Council: amended (with effect on 21 November 2013), on 31 January 2014, by [clause 4(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 1 Wellington Regional Council: amended (with effect on 21 November 2013), on 31 January 2014, by [clause 4(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 1 Wellington Regional Council: amended (with effect on 21 November 2013), on 31 January 2014, by [clause 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+
+</details>
 
 <a id="DLM5639431"></a>
 
@@ -658,7 +675,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| Full private use |
+| N/A |
 
 <a id="DLM5639662"></a>
 
@@ -755,7 +772,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 116,211 |
+| Mayor | 116,520 |
 | Deputy Mayor | 56,560 |
 | Audit and Finance Chairperson | 48,480 |
 | Councillor | 40,400 |
@@ -789,9 +806,11 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 119,682 |
+| Mayor | 119,216 |
 | Deputy Mayor | 37,080 |
-| Committee Chairperson (6) | 37,080 |
+| Standing Committee Chairperson (5) | 37,080 |
+| Office of Special Committee Chairperson (2) | 33,990 |
+| Office of Rural Councillor | 31,600 |
 | Councillor | 30,900 |
 
 |  |
@@ -805,7 +824,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 69,300 |
+| Mayor | 65,036 |
 | Deputy Mayor | 19,700 |
 | Portfolio Leader (3) | 17,500 |
 | Councillor | 14,200 |
@@ -813,7 +832,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639693"></a>
 
@@ -845,13 +864,13 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 145,800 |
+| Mayor | 141,032 |
 | Councillor | 69,000 |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639701"></a>
 
@@ -859,16 +878,22 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 121,950 |
+| Mayor | 117,031 |
 | Deputy Mayor | 50,051 |
-| Standing Committee Chairperson (5) | 43,225 |
+| Standing Committee Chairperson (4) | 43,225 |
 | Portfolio leader (2) | 39,812 |
 | Councillor | 36,400 |
+
+|  |  |
+| --- | --- |
+| **District Plan Review meetings** | **Conditions** |
+| $120 per day or part day for Chairperson | Total maximum amount payable for all councillors for period 13 October 2013 to 30 June 2014 must not exceed $6,825. |
+| $100 per day or part day for member |  |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639704"></a>
 
@@ -885,7 +910,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 81,600 |
+| Mayor | 77,220 |
 | Deputy Mayor | 23,520 |
 | Ward Committee Chairperson (3) | 20,160 |
 | Deputy Ward Committee Chairperson (3) | 18,480 |
@@ -895,7 +920,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639709"></a>
 
@@ -934,7 +959,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 73,400 |
+| Mayor | 70,744 |
 | Deputy Mayor | 23,660 |
 | Committee Chairperson (2) | 19,857 |
 | Councillor on District Plan review (6) | 19,012 |
@@ -943,7 +968,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639718"></a>
 
@@ -1000,7 +1025,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 109,550 |
+| Mayor | 104,072 |
 | Deputy Mayor | 42,700 |
 | Committee Chairperson (3) | 38,125 |
 | Chairperson, Audit Committee | 34,337 |
@@ -1015,7 +1040,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639732"></a>
 
@@ -1046,7 +1071,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 102,541 |
+| Mayor | 100,728 |
 | Deputy Mayor | 37,700 |
 | Committee Chairperson (3) | 34,800 |
 | Appeals Committee Chairperson | 31,900 |
@@ -1155,7 +1180,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Mayoral use only |
 
 <a id="DLM5639760"></a>
 
@@ -1163,7 +1188,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 123,550 |
+| Mayor | 119,857 |
 | Deputy Mayor | 41,250 |
 | Committee Chairperson (4) | 41,250 |
 | Councillor | 33,000 |
@@ -1176,7 +1201,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639764"></a>
 
@@ -1185,8 +1210,10 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 85,400 |
-| Deputy Mayor | 27,625 |
-| Committee Chairperson (3) | 27,625 |
+| Deputy Mayor/Committee Chairperson | 29,172 |
+| Committee and Task Group Chairperson | 27,625 |
+| Task Group Chairperson (5) | 25,415 |
+| Wellington Regional Council Whaitua Committee Representative | 23,885 |
 | Councillor | 22,100 |
 
 |  |
@@ -1216,13 +1243,13 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 114,350 |
+| Mayor | 113,476 |
 | Councillor | 35,700 |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Private use |
 
 <a id="DLM5639773"></a>
 
@@ -1232,8 +1259,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | --- | --- |
 | Mayor | 121,500 |
 | Deputy Mayor | 49,980 |
-| Committee Chairperson (2) | 41,769 |
-| Portfolio Holder (4) | 40,341 |
+| Committee Chairperson (4) | 43,375 |
 | Councillor | 35,700 |
 
 |  |  |
@@ -1244,7 +1270,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| Full private use |
+| N/A |
 
 <a id="DLM5639777"></a>
 
@@ -1295,14 +1321,14 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 60,850 |
+| Mayor | 57,094 |
 | Deputy Mayor | 24,220 |
 | Councillor | 17,300 |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639789"></a>
 
@@ -1326,7 +1352,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Mayoral use only |
 
 <a id="DLM5639794"></a>
 
@@ -1334,7 +1360,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 124,550 |
+| Mayor | 120,351 |
 | Deputy Mayor | 49,650 |
 | Committee Chairperson (3) | 44,160 |
 | Chairperson, Audit and Risk Committee | 41,280 |
@@ -1344,12 +1370,12 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |  |
 | --- | --- |
 | **District Plan Review meetings** | **Conditions** |
-| $64 per day | Total maximum amount payable for all councillors for period beginning 13 October 2013 and ending 30 June 2014 must not exceed $23,310. |
+| $64 per hour | Total maximum amount payable for all councillors for period beginning 13 October 2013 and ending 30 June 2014 must not exceed $23,310. |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639798"></a>
 
@@ -1357,7 +1383,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 109,900 |
+| Mayor | 106,032 |
 | Deputy Mayor | 41,340 |
 | Standing Committee Chairperson | 41,340 |
 | Councillor | 31,800 |
@@ -1365,7 +1391,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639801"></a>
 
@@ -1375,7 +1401,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | --- | --- |
 | Mayor | 102,850 |
 | Deputy Mayor/Committee Chairperson | 41,020 |
-| Committee Chairperson (3) | 36,625 |
+| Portfolio Leader (3) | 36,625 |
 | Councillor | 29,300 |
 
 |  |
@@ -1430,7 +1456,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 116,220 |
+| Mayor | 117,187 |
 | Deputy Mayor | 45,310 |
 | Committee Chairperson (3) | 45,310 |
 | Deputy Committee Chairperson (3) | 41,370 |
@@ -1529,7 +1555,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 93,550 |
+| Mayor | 90,052 |
 | Deputy Mayor | 28,280 |
 | Chairperson, Environment and Hearings Committee | 25,250 |
 | Member Environment and Hearings Committee (5) | 23,634 |
@@ -1538,7 +1564,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639836"></a>
 
@@ -1564,13 +1590,13 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 82,650 |
+| Mayor | 79,591 |
 | Councillor | 20,400 |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639843"></a>
 
@@ -1594,7 +1620,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Mayoral use only |
 
 <a id="DLM5639848"></a>
 
@@ -1602,7 +1628,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 95,681 |
+| Mayor | 95,101 |
 | Deputy Mayor | 31,220 |
 | Chairperson, Resource Management Committee | 27,875 |
 | Chairperson, Policy Committee | 26,760 |
@@ -1715,7 +1741,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 81,600 |
+| Mayor | 78,976 |
 | Deputy Mayor | 33,320 |
 | Member Forestry Committee or Council Controlled Trading Organisation (4) | 26,300 |
 | Councillor | 23,800 |
@@ -1723,7 +1749,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639874"></a>
 
@@ -1749,7 +1775,8 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 123,850 |
+| Mayor | 120,221 |
+| Deputy Mayor | 41,210 |
 | Standing Committee Chairperson (4) | 38,040 |
 | Chairperson Tasman Regional Transport Committee | 33,285 |
 | Councillor | 31,700 |
@@ -1757,7 +1784,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639881"></a>
 
@@ -1783,14 +1810,14 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 102,700 |
+| Mayor | 98,273 |
 | Deputy Mayor | 38,040 |
 | Councillor | 31,700 |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639888"></a>
 
@@ -1809,7 +1836,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | --- | --- |
 | Mayor | 138,600 |
 | Deputy Mayor | 74,500 |
-| Committee Chairperson (3) | 71,500 |
+| Committee Chairperson (6) | 71,500 |
 | Councillor | 69,500 |
 
 |  |
@@ -1823,7 +1850,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 98,863 |
+| Mayor | 95,265 |
 | Deputy Mayor | 39,900 |
 | Committee Chairperson (5) | 34,770 |
 | Councillor | 28,500 |
@@ -1884,7 +1911,10 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 99,380 |
+| Mayor | 99,225 |
+| Deputy Mayor | 41,600 |
+| Committee Chairperson (4) | 36,900 |
+| Deputy Committee Chairperson (4) | 30,900 |
 | Councillor | 29,800 |
 
 |  |
@@ -1927,7 +1957,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Mayoral use only |
 
 <a id="DLM5639916"></a>
 
@@ -1937,13 +1967,14 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | --- | --- |
 | Mayor | 115,750 |
 | Deputy Mayor | 48,020 |
-| Committee Chairperson (4) | 42,875 |
+| Committee Chairperson (2) | 42,875 |
+| Discretionary and Funding Committee Chairperson | 41,160 |
 | Councillor | 34,300 |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Mayoral use only |
 
 <a id="DLM5639919"></a>
 
@@ -2020,7 +2051,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Mayoral use only |
 
 <a id="DLM5639935"></a>
 
@@ -2078,7 +2109,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| Mayoral use |
+| Mayoral use only |
 
 <a id="DLM5639946"></a>
 
@@ -2086,7 +2117,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 67,550 |
+| Mayor | 64,939 |
 | Deputy Mayor | 30,105 |
 | Portfolio Holder (3) | 26,760 |
 | Councillor | 22,300 |
@@ -2094,7 +2125,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639949"></a>
 
@@ -2102,22 +2133,21 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 104,400 |
-| Deputy Mayor | 32,660 |
-| Committee Chairperson (3) | 32,660 |
-| Chairperson, Hearings and Regulatory Committee | 31,240 |
-| Chairperson, Youth Committee | 29,820 |
+| Mayor | 100,077 |
+| Deputy Mayor | 35,500 |
+| Committee Chairperson (3) | 34,080 |
+| Deputy Committee Chairperson (3) | 31,240 |
 | Councillor | 28,400 |
 
 |  |  |
 | --- | --- |
 | **District Plan Review meetings** | **Conditions** |
-| $100 per day | Total maximum amount payable for all councillors for period beginning 13 October 2013 and ending 30 June 2014 must not exceed $21,300. |
+| $100 per day | Total maximum amount payable for all councillors for period beginning 13 October 2013 and ending 30 June 2014 must not exceed $10,000. |
 
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 <a id="DLM5639953"></a>
 
@@ -2136,10 +2166,11 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | --- | --- |
 | Mayor | 158,300 |
 | Deputy Mayor | 99,580 |
-| Chairperson, Policy and Strategy Committee | 91,920 |
-| Chairperson, Regulatory Processes Committee | 88,090 |
-| Chairperson, Grants Subcommittee | 88,090 |
-| Portfolio Leader (9) | 82,458 |
+| Chairperson, Regulatory Processes Committee | 83,943 |
+| Deputy Chairperson, Economic Growth and Arts Committee | 83,943 |
+| Chairperson, Audit and Risk Subcommittee | 80,490 |
+| Chair, Subject Based Committee (4) | 89,101 |
+| Portfolio Leader (6) | 80,490 |
 | Councillor | 76,600 |
 
 |  |
@@ -2171,7 +2202,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 102,230 |
+| Mayor | 101,334 |
 | Deputy Mayor | 39,200 |
 | Committee Chairperson (2) | 35,000 |
 | Councillor | 28,000 |
@@ -2215,6 +2246,8 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 66,100 |
+| Deputy Mayor | 21,420 |
+| Executive Committee Chairperson | 19,125 |
 | Councillor | 15,300 |
 
 |  |
@@ -2271,7 +2304,7 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 127,600 |
+| Mayor | 126,780 |
 | Deputy Mayor | 54,500 |
 | Committee Chairperson (3) | 54,500 |
 | Councillor | 43,600 |
@@ -2279,7 +2312,94 @@ The [Local Government Elected Members (2012/13) (Certain Local Authorities) Dete
 |  |
 | --- |
 | **Mayoral car** |
-| N/A |
+| Private use |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Christchurch City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Far North District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Gisborne District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Gisborne District Council: amended (with effect on 13 November 2013), on 31 January 2014, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Gisborne District Council: amended (with effect on 13 November 2013), on 31 January 2014, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Gore District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Gore District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hamilton City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hamilton City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hastings District Council: amended (with effect on 31 October 2013), on 31 January 2014, by [clause 5(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hastings District Council: amended (with effect on 31 October 2013), on 31 January 2014, by [clause 5(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hastings District Council: amended (with effect on 31 October 2013), on 31 January 2014, by [clause 5(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hastings District Council: amended (with effect on 31 October 2013), on 31 January 2014, by [clause 5(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hauraki District Council: amended (with effect on 4 November 2013), on 31 January 2014, by [clause 5(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hauraki District Council: amended (with effect on 4 November 2013), on 31 January 2014, by [clause 5(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hurunui District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Hurunui District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Invercargill City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Invercargill City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Kapiti Coast District Council: amended (with effect on 25 October 2013), on 31 January 2014, by [clause 5(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Manawatu District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Marlborough District Council: amended (with effect on 15 November 2013), on 31 January 2014, by [clause 5(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Marlborough District Council: amended (with effect on 15 November 2013), on 31 January 2014, by [clause 5(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Masterton District Council: amended (with effect on 30 October 2013), on 31 January 2014, by [clause 5(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Masterton District Council: amended (with effect on 30 October 2013), on 31 January 2014, by [clause 5(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Napier City Council: amended (with effect on 5 November 2013), on 31 January 2014, by [clause 5(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Napier City Council: amended (with effect on 5 November 2013), on 31 January 2014, by [clause 5(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Nelson City Council: amended (with effect on 12 November 2013), on 31 January 2014, by [clause 5(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Nelson City Council: amended (with effect on 12 November 2013), on 31 January 2014, by [clause 5(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Nelson City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Opotiki District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Opotiki District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(32)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Otorohanga District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(33)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Palmerston North City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(34)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Palmerston North City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(35)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Palmerston North City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(36)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Porirua City Council: amended (with effect on 21 November 2013), on 31 January 2014, by [clause 5(37)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Porirua City Council: amended (with effect on 21 November 2013), on 31 January 2014, by [clause 5(38)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Queenstown Lakes District Council: amended (with effect on 14 November 2013), on 31 January 2014, by [clause 5(39)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Rotorua District Council: amended (with effect on 14 November 2013), on 31 January 2014, by [clause 5(40)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 South Taranaki District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(41)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 South Taranaki District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(42)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 South Waikato District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(43)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 South Waikato District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(44)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 South Wairarapa District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(45)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Southland District Council: amended (with effect on 28 November 2013), on 31 January 2014, by [clause 5(46)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Tararua District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(47)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Tararua District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(48)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Tasman District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(49)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Tasman District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(50)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Tasman District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(51)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Taupo District Council: amended (with effect on 24 October 2013), on 31 January 2014, by [clause 5(52)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Taupo District Council: amended (with effect on 24 October 2013), on 31 January 2014, by [clause 5(53)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Tauranga City Council: amended (with effect on 19 November 2013), on 31 January 2014, by [clause 5(54)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Thames–Coromandel District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(55)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Thames–Coromandel District Council: amended (with effect on 4 December 2013), on 31 January 2014, by [clause 5(56)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Timaru District Council: amended (with effect on 5 December 2013), on 31 January 2014, by [clause 5(57)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Timaru District Council: amended (with effect on 29 October 2013), on 31 January 2014, by [clause 5(58)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Upper Hutt City Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(59)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Waikato District Council: amended (with effect on 29 October 2013), on 31 January 2014, by [clause 5(60)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Waikato District Council: amended (with effect on 29 October 2013), on 31 January 2014, by [clause 5(61)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Waikato District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(62)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Waimate District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(63)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Waitaki District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(64)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Waitomo District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(65)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Waitomo District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(66)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wanganui District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(67)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wanganui District Council: amended (with effect on 3 December 2013), on 31 January 2014, by [clause 5(68)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wanganui District Council: amended (with effect on 3 December 2013), on 31 January 2014, by [clause 5(69)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wanganui District Council: amended (with effect on 3 December 2013), on 31 January 2014, by [clause 5(70)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wanganui District Council: amended (with effect on 3 December 2013), on 31 January 2014, by [clause 5(71)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wanganui District Council: amended (with effect on 3 December 2013), on 31 January 2014, by [clause 5(72)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wanganui District Council: amended (with effect on 13 October 2013), on 31 January 2014, by [clause 5(73)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wellington City Council: amended (with effect on 14 November 2013), on 31 January 2014, by [clause 5(74)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wellington City Council: amended (with effect on 14 November 2013), on 31 January 2014, by [clause 5(75)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wellington City Council: amended (with effect on 14 November 2013), on 31 January 2014, by [clause 5(76)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wellington City Council: amended (with effect on 14 November 2013), on 31 January 2014, by [clause 5(77)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Wellington City Council: amended (with effect on 14 November 2013), on 31 January 2014, by [clause 5(78)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Western Bay of Plenty District Council: amended (with effect on 2 December 2013), on 31 January 2014, by [clause 5(79)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Westland District Council: amended (with effect on 28 November 2013), on 31 January 2014, by [clause 5(80)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Whangarei District Council: amended (with effect on 9 December 2013), on 31 January 2014, by [clause 5(81)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+- Schedule 2 Whangarei District Council: amended (with effect on 9 December 2013), on 31 January 2014, by [clause 5(82)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014 (LI 2014/8).
+
+</details>
 
 Dated at Wellington this 24th day of September 2013.
 
@@ -2290,6 +2410,10 @@ D Morcom,<br>Member.
 <a id="DLM5639987"></a>
 
 ## Explanatory memorandum
+
+**Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to:**
+
+- [Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md)
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -2317,6 +2441,28 @@ The communications allowance is amended to provide greater clarity on the compon
 
 The communications allowance is prorated from that which would apply for a 12-month period, and also requires payment to be further prorated if members do not serve for the full period of the determination. The determination also provides an ability for councils to approach the Authority for approval of rules under which additional assistance can be provided where unique circumstances apply for geographic reasons.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to:**
+
+- [Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md)
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 September 2013.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) (LI 2014/8)
