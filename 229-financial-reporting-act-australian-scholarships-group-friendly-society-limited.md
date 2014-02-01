@@ -10,7 +10,21 @@ gazetted: "2008-08-07"
 
 # Financial Reporting Act (Australian Scholarships Group Friendly Society Limited) Exemption Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/229-financial-reporting-act-australian-scholarships-group-friendly-society-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/229-financial-reporting-act-australian-scholarships-group-friendly-society-limited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/229-financial-reporting-act-australian-scholarships-group-friendly-society-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/229/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/229-financial-reporting-act-australian-scholarships-group-friendly-society-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/229-financial-reporting-act-australian-scholarships-group-friendly-society-limited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/229-financial-reporting-act-australian-scholarships-group-friendly-society-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/229/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Reporting Act (Australian Scholarships Group Friendly Society Limited) Exemption Notice 2008: expired, on 1 February 2014, by [clause 3](#DLM1472508).
+
+</details>
 
 Pursuant to [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -84,8 +98,24 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - there will not be any significant detriment to subscribers in New Zealand because the exemption only applies in respect of benefit funds offered in Australia. Australian Scholarships Group Friendly Society Limited will still be required to include in its annual financial statements separate statements of cash flows for each benefit fund offered to New Zealand subscribers; and
 - the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption because New Zealand subscribers will still have full access to cash flow information in respect of the benefit funds in which they have invested.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 August 2008.
 
-This notice is administered by the Securities Commission.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Reporting Act (Australian Scholarships Group Friendly Society Limited) Exemption Notice 2008 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Reporting Act (Australian Scholarships Group Friendly Society Limited) Exemption Notice 2008 (SR 2008/229): [clause 3](#DLM1472508)
