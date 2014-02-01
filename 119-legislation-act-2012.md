@@ -9,15 +9,15 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 February 2014
 
 **Assent:** 11 December 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](#DLM2998524) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](#DLM2998524) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -46,7 +46,8 @@ This Act is the Legislation Act 2012.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and the Schedule (except the items relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by the [Legislation Act Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/242-legislation-act-commencement-order-2013.md) (SR 2013/242).
+- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and the Schedule (except the item relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by the [Legislation Act Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/242-legislation-act-commencement-order-2013.md) (SR 2013/242).
+- Section 2(2)(a): the item relating to the Biosecurity Act 1993 in the Schedule brought into force, on 1 February 2014, by the [Legislation Act Commencement Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/479-legislation-act-commencement-order-no-2-2013.md) (SR 2013/479).
 
 </details>
 
@@ -3749,13 +3750,15 @@ This is a reprint of the Legislation Act 2012 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](#DLM2998516) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](#DLM2998515) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](#DLM2998516) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](#DLM2998515) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Legislation Act Commencement Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/479-legislation-act-commencement-order-no-2-2013.md) (SR 2013/479)
 
 [Legislation Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) (2013 No 122)
 
