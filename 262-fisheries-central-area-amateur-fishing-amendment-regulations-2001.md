@@ -2,6 +2,7 @@
 title: "Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/262"
 number: "SR 2001/262"
+made: "2001-09-17"
 gazetted: "2001-09-20"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2001-09-20"
 
 # Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/262/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/262/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Fisheries.
+**Version as at:** 1 February 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered in the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001: revoked, on 1 February 2014, pursuant to [regulation 161(1)(c)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
+
+</details>
 
 Pursuant to section [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -124,6 +135,20 @@ Acting for Clerk of the Executive Council.
 
 These regulations, which come into force on 1 October 2001, amend the [Fisheries (Central Area Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) by restructuring certain prohibitions and offences to reflect appropriate penalty levels.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 September 2001.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2013/482): [regulation 161(1)(c)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427)
