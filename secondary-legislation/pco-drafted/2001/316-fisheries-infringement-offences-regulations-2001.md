@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2013
+**Version as at:** 1 February 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 15th day of October 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -99,58 +99,11 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 ##### Fisheries (Amateur Fishing) Regulations 1986 (SR 1986/221)
 
-| **Provision** | **Description of offence** | **Fee**<br>**($)** |
-| --- | --- | --- |
-| [r 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using a net with undersized mesh | 250 |
-| [r 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing undersized fish | 250 |
-| [r 6A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of eels, but not more than 2 times the daily limit | 250 |
-| [r 6A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of eels, but not more than 3 times the daily limit | 500 |
-| [r 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Setting or using a net that is not properly marked | 250 |
-| [r 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Setting or using a fyke net that is not properly marked | 250 |
-| [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Hauling a net, etc, other than by hand | 250 |
-| [r 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using or setting a net that, either by itself or together with any other net, extends more than one-quarter across the width of any river, stream, or channel (as measured in accordance with the regulations) | 250 |
-| [r 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using or setting a net that, either by itself or together with or in conjunction with any other net, wing, or leader, extends more than one-quarter of the width of any arm of the sea, including any estuary, inlet, bay, or sound (as measured in accordance with the regulations) | 250 |
-| [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Setting a net in a way that causes stalling or allows stalling to occur | 250 |
-| [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Erecting a pole or stake in conjunction with a fishing net | 250 |
-| [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using a set net contrary to the regulations, etc | 250 |
-| [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Setting, using, or possessing a drag net contrary to the regulations | 250 |
-| [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Setting, using, or possessing a fyke net or Hinaki trap contrary to the regulations | 250 |
-| [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Line fishing contrary to the regulations | 250 |
-| [r 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using or possessing pots without required markings | 250 |
-| [r 15B(2)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using, setting, or possessing 4 pots in New Zealand fisheries waters | 250 |
-| [r 15B(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using, setting, or possessing 5 or 6 pots in New Zealand fisheries waters | 500 |
-| [r 15B(3)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using, setting, or possessing on or from a vessel more than 6 pots, but not more than 9 pots in New Zealand fisheries waters | 250 |
-| [r 15B(3)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using, setting, or possessing on or from a vessel more than 9 pots, but not more than 12 pots in New Zealand fisheries waters | 500 |
-| [r 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Possessing a live brown bullhead catfish | 500 |
-| [r 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking a live brown bullhead catfish without killing it immediately | 500 |
-| [r 17(1), (2), (3), or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using fishing gear in taking quinnat salmon, etc, contrary to the regulations | 250 |
-| [r 17(5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of quinnat salmon, but not more than 2 times the daily limit | 250 |
-| [r 17(5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of quinnat salmon, but not more than 3 times the daily limit | 500 |
-| [r 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of shellfish, but not more than 2 times the daily limit | 250 |
-| [r 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of shellfish, but not more than 3 times the daily limit | 500 |
-| [r 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing undersized shellfish | 250 |
-| [r 19(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing undersized dredge oysters | 250 |
-| [r 19B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Possessing more than the limit of paua specified in regulation 19B(2), but not more than 2 times that limit | 250 |
-| [r 19B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Possessing more than 2 times the limit of paua specified in regulation 19B(2), but not more than 3 times that limit | 500 |
-| [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking unmeasurable shellfish | 250 |
-| [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using underwater breathing apparatus for taking paua contrary to the regulations | 250 |
-| [r 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking, possessing, or disturbing up to 50 toheroa | 500 |
-| [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Opening, taking, or possessing oysters contrary to the regulations | 250 |
-| [r 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing scallops contrary to the regulations | 250 |
-| [r 25(1), (2), or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing rock lobster, etc, contrary to the regulations | 250 |
-| [r 25(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of rock lobsters, but not more than 2 times the daily limit | 250 |
-| [r 25(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of rock lobsters, but not more than 3 times the daily limit | 500 |
-| [r 25B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using rock lobster pots without correct apertures, etc | 250 |
-| [r 25BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using or possessing specified loops in a manner contrary to regulation 25BA | 250 |
-| [r 25C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Using or possessing pots to take octopus without latches or similar devices | 250 |
-| [r 26A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Operating as amateur-fishing charter vessel operator without registering with chief executive | 250 |
-| [r 26B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) | Failing to comply with reporting obligations of amateur-fishing charter vessel operator | 250 |
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Fisheries (Amateur Fishing) Regulations 1986: substituted, on 1 June 2009, by [regulation 4(1)](../2009/95-fisheries-infringement-offences-amendment-regulations-2009.md#DLM1939807) of the Fisheries (Infringement Offences) Amendment Regulations 2009 (SR 2009/95).
-- Schedule 1 Fisheries (Amateur Fishing) Regulations 1986: amended, on 1 October 2010, by [regulation 4(1)](../2010/295-fisheries-infringement-offences-amendment-regulations-2010.md#DLM3188408) of the Fisheries (Infringement Offences) Amendment Regulations 2010 (SR 2010/295).
-- Schedule 1 Fisheries (Amateur Fishing) Regulations 1986: amended, on 1 October 2009, by [regulation 4(1)](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2286606) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009 (SR 2009/246).
+- Schedule 1 Fisheries (Amateur Fishing) Regulations 1986: revoked, on 1 February 2014, by [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
 
 </details>
 
@@ -158,42 +111,11 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 ##### Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986 (SR 1986/222)
 
-| **Provision** | **Description of offence** | **Fee**<br>**($)** |
-| --- | --- | --- |
-| [r 3A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
-| [r 3A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit | 500 |
-| [r 3AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of shellfish, but not more than 2 times the daily limit | 250 |
-| [r 3AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of shellfish, but not more than 3 times the daily limit | 500 |
-| [r 3AC(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit for green-lipped mussels, but not more than 2 times the daily limit | 250 |
-| [r 3AC(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit for green-lipped mussels, but not more than 3 times the daily limit | 500 |
-| [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Using or possessing a net with undersized mesh | 250 |
-| [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing undersized snapper | 250 |
-| [r 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing undersized blue cod | 250 |
-| [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing fish from Manukau Harbour contrary to the regulations | 250 |
-| [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Using prohibited fishing method to take fish in the vicinity of Mimiwhangata Peninsula | 250 |
-| [r 5(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Using, in person or from a vessel, 2 rock lobster pots in the vicinity of Mimiwhangata Peninsula | 250 |
-| [r 5(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Using, in person or from a vessel, 3 rock lobster pots in the vicinity of Mimiwhangata Peninsula | 500 |
-| [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking fish or seaweed from the prohibited area | 250 |
-| [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Fishing within 1 nautical mile of Mayor (Tuhua) Island contrary to the regulations | 250 |
-| [r 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Fishing in the Bay of Islands contrary to the regulations | 250 |
-| [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) (other than 6C(1)(l)(iii)) | Set netting in a prohibited area | 250 |
-| [r 6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing shellfish from Cheltenham Beach contrary to the regulations | 250 |
-| [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing shellfish from Karekare Beach contrary to the regulations | 250 |
-| [r 6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing shellfish from Eastern Beach contrary to the regulations | 250 |
-| [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing fish near Motu River contrary to the regulations | 250 |
-| [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing scallops contrary to the regulations | 250 |
-| [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) | Taking or possessing spotted black groper contrary to the regulations | 250 |
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 1 October 2013, by [regulation 4(1)](../2013/332-fisheries-infringement-offences-amendment-regulations-2013.md#DLM5546007) of the Fisheries (Infringement Offences) Amendment Regulations 2013 (SR 2013/332).
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 1 October 2009, by [regulation 4(2)](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2286606) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009 (SR 2009/246).
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 1 October 2009, by [regulation 4(3)](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2286606) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009 (SR 2009/246).
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 1 June 2009, by [regulation 4(2)](../2009/95-fisheries-infringement-offences-amendment-regulations-2009.md#DLM1939807) of the Fisheries (Infringement Offences) Amendment Regulations 2009 (SR 2009/95).
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 1 October 2004, by [regulation 3(2)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) of the Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287).
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 1 October 2004, by [regulation 3(3)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) of the Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287).
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 15 January 2004, by [regulation 3](../2003/379-fisheries-infringement-offences-amendment-regulations-no-3-2003.md#DLM234743) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2003 (SR 2003/379).
-- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: amended, on 2 October 2003, by [regulation 3(2)](../2003/20-fisheries-infringement-offences-amendment-regulations-2003.md#DLM181874) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2003 (SR 2003/220).
+- Schedule 1 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986: revoked, on 1 February 2014, by [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
 
 </details>
 
@@ -201,24 +123,11 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 ##### Fisheries (Central Area Amateur Fishing) Regulations 1986 (SR 1986/223)
 
-| **Provision** | **Description of offence** | **Fee**<br>**($)** |
-| --- | --- | --- |
-| [r 3A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
-| [r 3A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit | 500 |
-| [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Using or possessing a net with undersized mesh | 250 |
-| [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Using a net at the Wairoa Hard contrary to the regulations | 250 |
-| [r 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Set netting at Pauatahanui Inlet contrary to the regulations | 250 |
-| [r 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Taking or possessing undersized snapper | 250 |
-| [r 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Taking or possessing undersized paua from Amateur Taranaki Paua Fishery Area | 250 |
-| [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Fishing around the Sugar Loaf Islands contrary to the regulations | 250 |
-| [r 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Set netting within prohibited area of coast adjacent to Cape Runaway | 250 |
-| [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) | Fishing in Pukerua Bay except by hand-held line | 250 |
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Fisheries (Central Area Amateur Fishing) Regulations 1986: amended, on 1 October 2009, by [regulation 4(4)](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2286606) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009 (SR 2009/246).
-- Schedule 1 Fisheries (Central Area Amateur Fishing) Regulations 1986: amended, on 1 October 2004, by [regulation 3(4)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) of the Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287).
-- Schedule 1 Fisheries (Central Area Amateur Fishing) Regulations 1986: amended, on 31 August 2002, by [regulation 3](../2002/247-fisheries-infringement-offences-amendment-regulations-no-2-2002.md#DLM142252) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2002 (SR 2002/247).
+- Schedule 1 Fisheries (Central Area Amateur Fishing) Regulations 1986: revoked, on 1 February 2014, by [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
 
 </details>
 
@@ -226,35 +135,11 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 ##### Fisheries (Challenger Area Amateur Fishing) Regulations 1986 (SR 1986/224)
 
-| **Provision** | **Description of offence** | **Fee**<br>**($)** |
-| --- | --- | --- |
-| [r 2B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of blue cod for the Marlborough Sounds Area | 500 |
-| [r 2B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
-| [r 2B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit | 500 |
-| [r 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing blue cod in breach of the size limits for the Marlborough Sounds Area | 500 |
-| [r 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking from or possessing in the Challenger (East) Area undersized blue cod | 250 |
-| [r 2E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Possessing blue cod in the Marlborough Sounds Area or Challenger (East) Area other than in a whole or gutted state | 500 |
-| [r 2F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking blue cod from, possessing blue cod in, or possessing blue cod taken from, the Marlborough Sounds Area during the closed season | 500 |
-| [r 3A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of scallops, but not more than 2 times that limit | 250 |
-| [r 3A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of scallops, but not more than 3 times that limit | 500 |
-| [r 3A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing scallops contrary to the regulations | 250 |
-| [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using or possessing a net with undersized mesh | 250 |
-| [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing a sand flounder that is less than 25 cm in length in the Challenger Fishery Management Area | 250 |
-| [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Finfishing at Double Cove contrary to the regulations | 250 |
-| [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking finfish from within the Maud Island closed area | 500 |
-| [r 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Set netting contrary to the regulations | 250 |
-| [r 4AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using a set net in the waters described in [r 4AC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), other than a flatfish set net during the period commencing on 1 April in each year and ending on 30 September in that year | 500 |
-| [r 4AAC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using a set net in the waters described in [r 4AAC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) unless the set net is used in the period specified in r 4AAC(1)(a) and the person using the set net remains in the immediate vicinity of the set net while it is being used | 500 |
-| [r 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking finfish from within the Marlborough Sounds Area using a rod and reel line, or a hand line, with more than 2 hooks | 250 |
-| [r 4E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Longlining in Pelorus Sound contrary to the regulations | 250 |
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 3 January 2013, by [regulation 4](../2012/352-fisheries-infringement-offences-amendment-regulations-2012.md#DLM4901507) of the Fisheries (Infringement Offences) Amendment Regulations 2012 (SR 2012/352).
-- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 April 2011, by [regulation 4](../2011/24-fisheries-infringement-offences-amendment-regulations-2011.md#DLM3554407) of the Fisheries (Infringement Offences) Amendment Regulations 2011 (SR 2011/24).
-- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 16 December 2010, by [regulation 4](../2010/404-fisheries-infringement-offences-amendment-regulations-no-2-2010.md#DLM3346407) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2010 (SR 2010/404).
-- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 October 2008, by [regulation 4(1)](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563253) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008 (SR 2008/273).
-- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 October 2008, by [regulation 4(2)](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563253) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008 (SR 2008/273).
+- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: revoked, on 1 February 2014, by [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
 
 </details>
 
@@ -262,43 +147,11 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 ##### Fisheries (South-East Area Amateur Fishing) Regulations 1986 (SR 1986/225)
 
-| **Provision** | **Description of offence** | **Fee**<br>**($)** |
-| --- | --- | --- |
-| [r 3A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
-| [r 3A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit | 500 |
-| [r 3AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the maximum daily number of finfish in the East Otago taiapure, but not more than 2 times the maximum daily number | 250 |
-| [r 3AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the maximum daily number of finfish in the East Otago taiapure, but not more than 3 times the daily limit | 500 |
-| [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using or possessing a set net with undersized mesh | 250 |
-| [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking blue cod contrary to the regulations | 250 |
-| [r 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Set netting contrary to the regulations | 250 |
-| [r 3E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Leaving set net unattended in East Otago Taiapure contrary to regulations | 250 |
-| [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Netting in North Canterbury contrary to the regulations | 250 |
-| [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using a net in Lake Ellesmere with undersized mesh | 250 |
-| [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using nets at and near Lake Ellesmere contrary to the regulations | 250 |
-| [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using drag nets in Akaroa Harbour and Lyttleton Harbour contrary to the regulations | 250 |
-| [r 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing undersized quinnat salmon from Otago Harbour | 250 |
-| [r 6C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit in Akaroa Harbour taiapure | 250 |
-| [r 6C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit in Akaroa Harbour taiapure | 500 |
-| [r 6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing a sea horse in Akaroa Harbour taiapure | 250 |
-| [r 6DA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing shellfish in Onawe Peninsula marine area | 250 |
-| [r 6DB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the maximum daily number of paua in the East Otago taiapure, but not more than 2 times the maximum daily number | 250 |
-| [r 6DB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the maximum daily number of paua in the East Otago taiapure, but not more than 3 times the daily limit | 500 |
-| [r 6DC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the maximum daily number of kina in the East Otago taiapure, but not more than 2 times the maximum daily number | 250 |
-| [r 6DC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the maximum daily number of kina in the East Otago taiapure, but not more than 3 times the daily limit | 500 |
-| [r 6DD(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the maximum daily number of shellfish in the East Otago taiapure, but not more than 2 times the maximum daily number | 250 |
-| [r 6DD(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the maximum daily number of shellfish in the East Otago taiapure, but not more than 3 times the daily limit | 500 |
-| [r 6DE(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing paua in the Huriawa Peninsula area | 250 |
-| [r 6EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using a set net in the waters described in [r 6EA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), other than a flatfish set net during the period commencing on 1 April in each year and ending on 30 September in that year | 500 |
-| [r 6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Drag netting in Catlins River | 250 |
-| [r 7B(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing rock lobster from Chatham Islands contrary to the regulations | 250 |
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Fisheries (South-East Area Amateur Fishing) Regulations 1986: amended, on 1 October 2010, by [regulation 4(2)](../2010/295-fisheries-infringement-offences-amendment-regulations-2010.md#DLM3188408) of the Fisheries (Infringement Offences) Amendment Regulations 2010 (SR 2010/295).
-- Schedule 1 Fisheries (South-East Area Amateur Fishing) Regulations 1986: amended, on 1 October 2009, by [regulation 4(5)](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2286606) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009 (SR 2009/246).
-- Schedule 1 Fisheries (South-East Area Amateur Fishing) Regulations 1986: amended, on 1 June 2009, by [regulation 4(4)](../2009/95-fisheries-infringement-offences-amendment-regulations-2009.md#DLM1939807) of the Fisheries (Infringement Offences) Amendment Regulations 2009 (SR 2009/95).
-- Schedule 1 Fisheries (South-East Area Amateur Fishing) Regulations 1986: amended, on 1 October 2008, by [regulation 4(4)](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563253) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008 (SR 2008/273).
-- Schedule 1 Fisheries (South-East Area Amateur Fishing) Regulations 1986: amended, on 1 October 2007, by [regulation 4(1)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
+- Schedule 1 Fisheries (South-East Area Amateur Fishing) Regulations 1986: revoked, on 1 February 2014, by [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
 
 </details>
 
@@ -306,39 +159,11 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 ##### Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 (SR 1991/57)
 
-| **Provision** | **Description of offence** | **Fee**<br>**($)** |
-| --- | --- | --- |
-| [r 3A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing blue cod in Milford or Doubtful Sounds contrary to the regulations | 250 |
-| [r 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
-| [r 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit | 500 |
-| [r 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Using or possessing a set net with undersized mesh | 250 |
-| [r 4AA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
-| [r 4AA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit | 500 |
-| [r 4AAB(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Possessing, using, or setting dahn lines, rock lobster pots, rock lobster holding pots, dredges, set nets, or blue cod pots contrary to the regulations | 250 |
-| [r 4AAB(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Using, setting, possessing, or having on board a vessel or vehicle a rock lobster holding pot not marked as required | 250 |
-| [r 5(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing not more than 10 scallops during a closed season | 250 |
-| [r 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than the daily limit of scallops, but not more than 2 times the daily limit | 250 |
-| [r 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than 2 times the daily limit of scallops, but not more than 3 times the daily limit | 500 |
-| [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Dredging in Paterson Inlet | 250 |
-| [r 5AA(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Using or possessing set nets, longlines, or blue cod pots in Paterson Inlet contrary to the regulations | 250 |
-| [r 5AA(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Using 3 rock lobster pots in Paterson Inlet contrary to the regulations | 250 |
-| [r 5AA(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Using 4 rock lobster pots in Paterson Inlet contrary to the regulations | 500 |
-| [r 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than the daily limit of mussels in Southland Fishery Management Area, but not more than 2 times the daily limit | 250 |
-| [r 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than 2 times the daily limit of mussels in Southland Fishery Management Area, but not more than 3 times the daily limit | 500 |
-| [r 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Dredging in Foveaux Strait contrary to regulations | 250 |
-| [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Using or setting a rock lobster pot or rock lobster holding pot in Pendulo Reach, Doubtful Sound, contrary to the regulations | 250 |
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 1 October 2013, by [regulation 4(2)](../2013/332-fisheries-infringement-offences-amendment-regulations-2013.md#DLM5546007) of the Fisheries (Infringement Offences) Amendment Regulations 2013 (SR 2013/332).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 1 October 2009, by [regulation 4(6)](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2286606) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009 (SR 2009/246).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 1 October 2009, by [regulation 4(7)](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2286606) of the Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009 (SR 2009/246).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 30 June 2009, by [regulation 4](../2009/178-fisheries-infringement-offences-amendment-regulations-no-2-2009.md#DLM2134335) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2009 (SR 2009/178).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 1 October 2007, by [regulation 4(2)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 30 June 2005, by [regulation 3](../2005/142-fisheries-infringement-offences-amendment-regulations-2005.md#DLM331372) of the Fisheries (Infringement Offences) Amendment Regulations 2005 (SR 2005/142).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 21 October 2004, by [regulation 4(1)](../2004/327-fisheries-infringement-offences-amendment-regulations-no-2-2004.md#DLM290062) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2004 (SR 2004/327).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 21 October 2004, by [regulation 4(2)](../2004/327-fisheries-infringement-offences-amendment-regulations-no-2-2004.md#DLM290062) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2004 (SR 2004/327).
-- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: amended, on 1 October 2004, by [regulation 3(5)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) of the Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287).
+- Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: revoked, on 1 February 2014, by [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
 
 </details>
 
@@ -639,7 +464,7 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 October 2001.
 
@@ -651,7 +476,7 @@ This is a reprint of the Fisheries (Infringement Offences) Regulations 2001 that
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -659,23 +484,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Fisheries (Infringement Offences) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/247-fisheries-cost-recovery-levies-for-conservation-services-order-2012.md) (SR 2013/332)
-
-[Fisheries (Infringement Offences) Amendment Regulations 2012](../2012/352-fisheries-infringement-offences-amendment-regulations-2012.md#DLM4901500) (SR 2012/352)
-
-[Fisheries (Infringement Offences) Amendment Regulations 2011](../2011/24-fisheries-infringement-offences-amendment-regulations-2011.md#DLM3554400) (SR 2011/24)
-
-[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2010](../2010/404-fisheries-infringement-offences-amendment-regulations-no-2-2010.md#DLM3346400) (SR 2010/404)
-
-[Fisheries (Infringement Offences) Amendment Regulations 2010](../2010/295-fisheries-infringement-offences-amendment-regulations-2010.md#DLM3188415) (SR 2010/295)
+Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482): [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427)
 
 [Fisheries (Infringement Offences) Amendment Regulations (No 3) 2009](../2009/246-fisheries-infringement-offences-amendment-regulations-no-3-2009.md#DLM2287907) (SR 2009/246)
 
-[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2009](../2009/178-fisheries-infringement-offences-amendment-regulations-no-2-2009.md#DLM2134328) (SR 2009/178)
-
 [Fisheries (Infringement Offences) Amendment Regulations 2009](../2009/95-fisheries-infringement-offences-amendment-regulations-2009.md#DLM1939800) (SR 2009/95)
-
-[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563246) (SR 2008/273)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2008](../2008/27-fisheries-infringement-offences-amendment-regulations-2008.md#DLM1164911) (SR 2008/27)
 
@@ -685,16 +498,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Fisheries (Infringement Offences) Amendment Regulations 2006](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404578) (SR 2006/238)
 
-[Fisheries (Infringement Offences) Amendment Regulations 2005](../2005/142-fisheries-infringement-offences-amendment-regulations-2005.md#DLM331365) (SR 2005/142)
-
 [Fisheries (Infringement Offences) Amendment Regulations (No 2) 2004](../2004/327-fisheries-infringement-offences-amendment-regulations-no-2-2004.md#DLM290053) (SR 2004/327)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2004](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285317) (SR 2004/287)
-
-[Fisheries (Infringement Offences) Amendment Regulations (No 3) 2003](../2003/379-fisheries-infringement-offences-amendment-regulations-no-3-2003.md#DLM234736) (SR 2003/379)
-
-[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2003](../2003/220-fisheries-infringement-offences-amendment-regulations-no-2-2003.md#DLM206777) (SR 2003/220)
-
-[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2002](../2002/247-fisheries-infringement-offences-amendment-regulations-no-2-2002.md#DLM142245) (SR 2002/247)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2002](../2002/165-fisheries-infringement-offences-amendment-regulations-2002.md#DLM130951) (SR 2002/165)
