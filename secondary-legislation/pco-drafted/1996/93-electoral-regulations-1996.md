@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 February 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 6th day of May 1996
 
 Present:<br>The Right Hon Don McKinnon presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -52,6 +52,8 @@ Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1
 
 **Commonwealth representative** means an Ambassador, High Commissioner, Minister, Chargé d'Affaires, Consular Officer, Trade Commissioner or Tourist Commissioner of a Commonwealth country (including New Zealand); and includes any person lawfully acting for any such officer; and also includes any diplomatic secretary on the staff of any such Ambassador, High Commissioner, Minister, or Chargé d'Affaires
 
+**electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and phototonic, and **electronically** has a corresponding meaning
+
 **Issuing Officer**—
 
 - (a) means any person, whether in New Zealand or overseas, who is authorised to issue ballot papers to special voters; and
@@ -76,6 +78,7 @@ Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **electronic**: inserted, on 1 February 2014, by [regulation 4](../2013/41-electoral-amendment-regulations-2013.md#DLM5093236) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 2(1) **Issuing Officer**: substituted, on 16 May 2002, by [regulation 3(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120212) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 2(1) **Overseas Deputy Returning Officer** or **Deputy Returning Officer**: revoked, on 16 May 2002, by [regulation 3(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120212) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 2(1) **Overseas Issuing Officer**: inserted, on 16 May 2002, by [regulation 3(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120212) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
@@ -866,7 +869,7 @@ Every Issuing Officer shall, either before or immediately after the close of the
 
 - (a) was not received before the close of the poll by an Issuing Officer, as provided by [regulation 27(6) or regulation 27(7)](#DLM210074); or
 - (b) in the case of a vote issued under [Part 3](#DLM210510), was not received as provided in [regulation 50(1)(a), (b), or (c)](#DLM210534); or
-- (c) in the case of a vote issued under [Part 4](#DLM210540), was not received either as provided in [regulation 61(1) or (2)](#DLM210558), or in accordance with the requirements of the Electoral Commission under [regulation 62](#DLM210560),—
+- (c) in the case of a vote issued under [Part 4](#DLM210540), was not received either as provided in [regulation 61](#DLM210558), [61A](#DLM5897547), or [61B(1)](#DLM5897548), or in accordance with the requirements of the Electoral Commission under [regulation 62](#DLM210560),—
 
 the Returning Officer shall disallow the vote.
 
@@ -875,6 +878,7 @@ the Returning Officer shall disallow the vote.
 <details><summary>Amendment history</summary>
 
 - Regulation 34(2)(b): amended, on 16 May 2002, by [regulation 15(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120230) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 34(2)(c): amended, on 1 February 2014, by [regulation 5](../2013/41-electoral-amendment-regulations-2013.md#DLM5093240) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 34(2)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 34(2)(c): amended, on 16 May 2002, by [regulation 15(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120230) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -1112,7 +1116,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 - (a) be in [form 14](#DLM211024) or, as the case may be, [form 15](#DLM211026); and
 - (b) have inserted, in the space provided for a declaration number, the consecutive number printed on the declaration.
 
-(3) The declaration form issued with the special ballot paper under subclause (1) must be in [form 21](#DLM211039).
+(3) The declaration form issued with the special ballot paper under subclause (1) must be in [form 20](#DLM211037) or [form 21](#DLM211039), as appropriate.
 
 (4) The following provisions apply, with any necessary modifications, to the issue of special ballot papers and special voting papers under this regulation:
 
@@ -1131,6 +1135,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 
 - Regulation 45A: inserted, on 16 May 2002, by [regulation 23](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120240) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 45A(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 45A(3): amended, on 1 February 2014, by [regulation 6](../2013/41-electoral-amendment-regulations-2013.md#DLM5093241) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 45A(5): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -1145,7 +1150,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 
 (3) *\[Revoked\]*
 
-(4) A person to whom subclause (3) applies shall be deemed to have complied with the requirements of that subclause if that person's name is included in a certificate in the required terms that is delivered to the Issuing Officer by the officer commanding that person's unit.
+(4) *\[Revoked\]*
 
 (5) Every person who knowingly and wilfully makes a false statement for the purpose of voting under [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act, or who votes under that provision when that person has already received a ballot paper for the same election, shall be liable on conviction or on conviction by the Court Martial to a fine not exceeding $1,000.
 
@@ -1163,6 +1168,7 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 <details><summary>Amendment history</summary>
 
 - Regulation 46(3): revoked, on 16 May 2002, by [regulation 24](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120242) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 46(4): revoked, on 1 February 2014, by [regulation 7](../2013/41-electoral-amendment-regulations-2013.md#DLM5093242) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 46(5): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 46(5): amended, on 1 July 2009, by [section 87](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
@@ -1206,6 +1212,40 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 
 - Regulation 47A: inserted, on 16 May 2002, by [regulation 25](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120243) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 47A(1)(b): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM5897514"></a>
+
+#### 47B Votes may be returned electronically if secure transmission available
+
+(1) Electors to whom special ballot papers, special voting papers, and declaration forms are issued under [regulation 45](#DLM210519) or [45A](#DLM210521) may return those papers in accordance with subclause (2) if, for that particular election, a system allowing secure electronic transmission is made available by the Electoral Commission for that purpose.
+
+(2) If subclause (1) applies, an elector may, after voting in the manner prescribed for special voters,—
+
+- (a) if applicable, remove any gummed paper that is fixed over the consecutive number on the ballot paper or any voting papers; and
+- (b) forward the ballot paper, any voting papers, and the declaration to the Electoral Commission electronically in a manner specified by the Electoral Commission on its Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47B: inserted, on 1 February 2014, by [regulation 8](../2013/41-electoral-amendment-regulations-2013.md#DLM5093243) of the Electoral Amendment Regulations 2013 (SR 2013/41).
+
+</details>
+
+<a id="DLM5897515"></a>
+
+#### 47C Receipt of special votes electronically
+
+If the Electoral Commission or an authorised person receives a ballot paper, any voting papers, and a declaration forwarded electronically in accordance with [regulation 47B](#DLM5897514), an Electoral Commissioner, or the authorised person, must—
+
+- (a) print the ballot paper, any voting papers, and the declaration; and
+- (b) ensure that particulars of the time and date of receipt of the ballot paper, any voting papers, and the declaration at the Electoral Commission are endorsed on those papers; and
+- (c) after taking all reasonable steps to preserve the secrecy of the ballot, place the ballot paper, any voting papers, and the declaration in the appropriate compartments of a special voter envelope; and
+- (d) mark the envelope with the official mark of the Electoral Commission or of the authorised person, as the case may be, and post or deliver it to the Returning Officer for the district for which the vote was issued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47C: inserted, on 1 February 2014, by [regulation 8](../2013/41-electoral-amendment-regulations-2013.md#DLM5093243) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 
 </details>
 
@@ -1347,19 +1387,18 @@ This Part applies to—
 
 <a id="DLM210544"></a>
 
-#### 54 Electoral Commission may approve application for issue of ballot papers from special voter to whom Part applies
+#### 54 Electoral Commission may approve application from special voter to whom Part applies for issue of ballot papers
 
-The Electoral Commission may approve an application made by a special voter to whom this Part applies for ballot papers to be issued to that voter by—
+The Electoral Commission may approve an application made by a special voter to whom this Part applies for ballot papers to be issued to that voter—
 
-- (a) post; or
-- (b) if by post is impracticable, facsimile; or
-- (c) if no facsimile machine is available, dictation.
+- (a) electronically in accordance with [regulation 58A](#DLM5897531); or
+- (b) by post, if it is impracticable to issue them electronically; or
+- (c) by facsimile, if it is impracticable to issue them electronically or by post; or
+- (d) by dictation, if it is impracticable to issue them by any method described in paragraphs (a) to (c).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 54: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 54 heading: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Regulation 54: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 54: replaced, on 1 February 2014, by [regulation 9](../2013/41-electoral-amendment-regulations-2013.md#DLM5093246) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 
 </details>
 
@@ -1381,7 +1420,7 @@ The Electoral Commission may appoint an Issuing Officer for the issuing of ballo
 
 #### 56 Ballot paper and party list
 
-(1) The Electoral Commission must send to each special voter whose application for the issue of ballot papers is approved under [regulation 54](#DLM210544) and to each Issuing Officer appointed under [regulation 55](#DLM210546),—
+(1) The Electoral Commission must issue to each special voter whose application for the issue of ballot papers is approved under [regulation 54](#DLM210544), and send to each Issuing Officer appointed under [regulation 55](#DLM210546),—
 
 - (a) in the case of a general election,—
   - (i) a copy or copies, as may be appropriate, of the ballot paper printed in accordance with [regulation 17(2)(a)](#DLM210037); and
@@ -1405,6 +1444,8 @@ The Electoral Commission may appoint an Issuing Officer for the issuing of ballo
 <details><summary>Amendment history</summary>
 
 - Regulation 56: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 56(1): amended, on 1 February 2014, by [regulation 10(1)](../2013/41-electoral-amendment-regulations-2013.md#DLM5093248) of the Electoral Amendment Regulations 2013 (SR 2013/41).
+- Regulation 56(1): amended, on 1 February 2014, by [regulation 10(2)](../2013/41-electoral-amendment-regulations-2013.md#DLM5093248) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 56(1): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 56(2): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 56(2)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -1451,11 +1492,26 @@ Every Issuing Officer must, before acting in that capacity, make a declaration i
 - (a) in accordance with [Part 2](#DLM210035); and
 - (b) completed before 4 pm New Zealand time on the Thursday before polling day.
 
-(3) An elector must be issued with a consent form in [form 22](#DLM211041) if his or her vote is to be forwarded by facsimile by the Issuing Officer.
+(3) An elector must be issued with a consent form in [form 22](#DLM211041) if his or her vote is to be forwarded electronically or by facsimile by the Issuing Officer.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 58: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 58(3): amended, on 1 February 2014, by [regulation 11](../2013/41-electoral-amendment-regulations-2013.md#DLM5093249) of the Electoral Amendment Regulations 2013 (SR 2013/41).
+
+</details>
+
+<a id="DLM5897531"></a>
+
+#### 58A Electronic issue of ballot papers, etc
+
+(1) The Electoral Commission may issue ballot papers, voting papers, and declaration forms electronically to special voters to whom this Part applies.
+
+(2) [Regulation 45A](#DLM210521) applies to ballot papers, voting papers, and declaration forms issued under subclause (1), except that the declaration form issued under regulation 45A(3) may be in [form 19](#DLM211035).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58A: inserted, on 1 February 2014, by [regulation 12](../2013/41-electoral-amendment-regulations-2013.md#DLM5093250) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 
 </details>
 
@@ -1466,13 +1522,14 @@ Every Issuing Officer must, before acting in that capacity, make a declaration i
 After voting in the manner prescribed for special voters by [Part 2](#DLM210035), any special voter may,—
 
 - (a) in the case of a special voter to whom special ballot papers and special voting papers are issued under [regulation 56](#DLM210548), post or forward an envelope containing the special ballot papers and special voting papers (if any) to the Returning Officer for the district in respect of which the voter has voted; or
-- (b) in the case of a special voter to whom special ballot papers and special voting papers are issued under [regulation 58](#DLM210552), either—
+- (b) in the case of a special voter to whom special ballot papers and special voting papers are issued under [regulation 58](#DLM210552) or [58A](#DLM5897531), either—
   - (i) post or forward an envelope containing the special ballot papers and special voting papers (if any) to the Returning Officer for the district in respect of which the voter has voted; or
   - (ii) deliver an envelope containing the special ballot papers and special voting papers (if any) to the Issuing Officer, together with [form 22](#DLM211041) (which must be attached to the envelope) if the voter has completed that form.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 59: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 59(b): amended, on 1 February 2014, by [regulation 13](../2013/41-electoral-amendment-regulations-2013.md#DLM5093252) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 
 </details>
 
@@ -1485,42 +1542,60 @@ After voting in the manner prescribed for special voters by [Part 2](#DLM210035)
 - (a) endorse on the envelope particulars of the place at which, and the time and date on which, he or she receives the envelope; and
 - (b) add his or her initials and official mark on the envelope.
 
-(2) After completing the tasks set out in subclause (1), the Issuing Officer must immediately post or forward every envelope that appears to contain a special vote to the Returning Officer to whom it is addressed unless the contents of the declaration and the ballot paper contained in the envelope are forwarded by facsimile in accordance with [regulation 61](#DLM210558).
+(2) After completing the tasks set out in subclause (1), the Issuing Officer must immediately post or forward every envelope that appears to contain a special vote to the Returning Officer to whom it is addressed unless the contents of the declaration and the ballot paper contained in the envelope are forwarded electronically or by facsimile in accordance with [regulation 61B](#DLM5897548).
 
 (3) For the purposes of [regulations 34](#DLM210089), [46](#DLM210523), [50](#DLM210534), and [51](#DLM210538), every special vote contained in an envelope posted or forwarded under [regulation 59(a)](#DLM210554) or subclause (2) must be treated as having been issued under [Part 3](#DLM210510).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 60: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 60(2): amended, on 1 February 2014, by [regulation 14(1)](../2013/41-electoral-amendment-regulations-2013.md#DLM5093253) of the Electoral Amendment Regulations 2013 (SR 2013/41).
+- Regulation 60(2): amended, on 1 February 2014, by [regulation 14(2)](../2013/41-electoral-amendment-regulations-2013.md#DLM5093253) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 
 </details>
 
 <a id="DLM210558"></a>
 
-#### 61 Forwarding special votes by facsimile
+#### 61 Votes may be returned by facsimile
 
-(1) Any special voter to whom this Part applies may, after voting in the manner prescribed for special voters by [Part 2](#DLM210035),—
-
-- (a) remove any gummed paper that is fixed over the consecutive number on the ballot paper or any voting paper; and
-- (b) forward the ballot paper, any voting papers, and the declaration to the Electoral Commission by facsimile before the close of poll.
-
-(2) If an Issuing Officer appointed to act under this Part considers that it is doubtful whether an envelope containing a special vote will reach the Returning Officer within the time specified by [regulation 34(1)](#DLM210089), the Issuing Officer must, if a completed consent form in [form 22](#DLM211041) is attached to that envelope, deal with that envelope in accordance with this regulation.
-
-(3) If the Issuing Officer is satisfied that no other person is present at the facsimile transmission area, the Issuing Officer must, before the close of the poll, take each envelope required to be dealt with under this regulation and must—
-
-- (a) extract the declaration form from the declaration compartment of each envelope, write the consecutive number from the declaration form on to the outside of that envelope, and forward those declarations by facsimile to the Electoral Commission; and
-- (b) replace each declaration in the declaration compartment of the corresponding envelope, together with the consent form in [form 22](#DLM211041); and
-- (c) extract the ballot paper and any voting papers from the compartments of each of the envelopes marked “BALLOT AND/OR VOTING PAPERS”, remove the piece of gummed paper covering the consecutive number on the ballot paper and any voting papers, and forward the ballot paper and any voting papers to the Electoral Commission by facsimile; and
-- (d) replace the ballot paper and any voting papers in the compartment of the corresponding envelope marked “BALLOT AND/OR VOTING PAPERS”; and
-- (e) reseal both compartments of the envelope; and
-- (f) endorse on the envelope the words “Opened and forwarded by facsimile under Part 4 of the Electoral Regulations 1996”, and sign and date that endorsement.
+Any special voter to whom this Part applies may, after voting in the manner prescribed for special voters by [Part 2](#DLM210035), return his or her ballot paper, any voting papers, and the declaration by facsimile in accordance with [regulation 47A](#DLM210527).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 61: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 61(1)(b): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Regulation 61(3)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Regulation 61(3)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 61: replaced, on 1 February 2014, by [regulation 15](../2013/41-electoral-amendment-regulations-2013.md#DLM5093254) of the Electoral Amendment Regulations 2013 (SR 2013/41).
+
+</details>
+
+<a id="DLM5897547"></a>
+
+#### 61A Votes may be returned electronically if secure transmission available
+
+Any special voter to whom this Part applies may, after voting in the manner prescribed for special voters by [Part 2](#DLM210035), return his or her ballot paper, any voting papers, and the declaration electronically in accordance with [regulation 47B(2)](#DLM5897514) if, for that particular election, a system allowing secure electronic transmission is made available by the Electoral Commission for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61A: inserted, on 1 February 2014, by [regulation 15](../2013/41-electoral-amendment-regulations-2013.md#DLM5093254) of the Electoral Amendment Regulations 2013 (SR 2013/41).
+
+</details>
+
+<a id="DLM5897548"></a>
+
+#### 61B Issuing Officer may forward special votes electronically or by facsimile
+
+(1) If an Issuing Officer appointed to act under this Part considers that it is doubtful whether an envelope containing a special vote will reach the Returning Officer within the time specified by [regulation 34(1)](#DLM210089), the Issuing Officer must, if a completed consent form in [form 22](#DLM211041) is attached to that envelope, deal with that envelope in accordance with this regulation.
+
+(2) If the Issuing Officer is satisfied that no other person is present, the Issuing Officer must, before the close of the poll, take each envelope required to be dealt with under this regulation and must—
+
+- (a) extract the declaration form from the declaration compartment of each envelope, write the consecutive number from the declaration form on the outside of that envelope, and forward those declarations electronically or by facsimile to the Electoral Commission; and
+- (b) replace each declaration in the declaration compartment of the corresponding envelope, together with the consent form in [form 22](#DLM211041); and
+- (c) extract the ballot paper and any voting papers from the compartments of each of the envelopes marked “BALLOT AND/OR VOTING PAPERS”, remove any gummed paper covering the consecutive number on the ballot paper and any voting papers, and forward the ballot paper and any voting papers to the Electoral Commission electronically or by facsimile; and
+- (d) replace the ballot paper and any voting papers in the compartment of the corresponding envelope marked “BALLOT AND/OR VOTING PAPERS”; and
+- (e) reseal both compartments of the envelope; and
+- (f) endorse on the envelope the words “Opened and forwarded under Part 4 of the Electoral Regulations 1996”, and sign and date that endorsement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61B: inserted, on 1 February 2014, by [regulation 15](../2013/41-electoral-amendment-regulations-2013.md#DLM5093254) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 
 </details>
 
@@ -1593,7 +1668,7 @@ If the Returning Officer receives an envelope that appears to contain a copy of 
   - (i) all unused ballot papers and all unused voting papers and all unused declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
   - (ii) all spoilt ballot papers and all spoilt voting papers and all spoilt declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
   - (iii) any other papers; and
-  - (iv) all envelopes dealt with in accordance with [regulation 61(3)](#DLM210558); and
+  - (iv) all envelopes dealt with in accordance with [regulation 61B](#DLM5897548); and
 - (b) mark each parcel made up under paragraph (a) to show the nature of its contents; and
 - (c) post or forward the parcels to the Electoral Commission as soon as practicable.
 
@@ -1604,7 +1679,7 @@ If the Returning Officer receives an envelope that appears to contain a copy of 
   - (i) all unused ballot papers and all unused declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
   - (ii) all spoilt ballot papers and all spoilt declarations in [form 19](#DLM211039) or [form 20](#DLM211037) or [form 21](#DLM211039); and
   - (iii) any other papers; and
-  - (iv) all envelopes dealt with in accordance with [regulation 61(3)](#DLM210558); and
+  - (iv) all envelopes dealt with in accordance with [regulation 61B](#DLM5897548); and
 - (c) mark each parcel made up under paragraph (b) to show the nature of its contents; and
 - (d) post or forward the parcels to the Electoral Commission as soon as practicable.
 
@@ -1620,7 +1695,9 @@ If the Returning Officer receives an envelope that appears to contain a copy of 
 <details><summary>Amendment history</summary>
 
 - Regulation 64A: inserted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 64A(1)(a)(iv): amended, on 1 February 2014, by [regulation 16(1)](../2013/41-electoral-amendment-regulations-2013.md#DLM5093258) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 64A(1)(c): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 64A(2)(b)(iv): amended, on 1 February 2014, by [regulation 16(2)](../2013/41-electoral-amendment-regulations-2013.md#DLM5093258) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 64A(2)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 64A(3): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 64A(3)(a): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -2030,27 +2107,25 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 <a id="DLM211041"></a>
 
-### 22 Consent by elector to special vote being forwarded by facsimile machine to Electoral Commission
+### 22 Consent by elector to special vote being forwarded electronically or by facsimile to Electoral Commission
 
-[rr 56](#DLM210548), [57](#DLM210550), [59](#DLM210554)
+[rr 58](#DLM210552), [59](#DLM210554), [61B](#DLM5897548)
 
-|  |  |
-| --- | --- |
-|  |  |
-| My surname is  \_\_\_\_ |  |
-| My full given or first names are  \_\_\_\_ |  |
-| The envelope to which this form is attached contains my declaration and ballot and voting papers. |  |
-| I hereby give my consent to the Issuing Officer to whom this envelope is delivered inspecting my declaration and my ballot and voting papers and forwarding by facsimile machine the contents of the declaration and ballot and voting papers to the Electoral Commission or to a person authorised by the Electoral Commission. |  |
-|  |  |
-|  | \_\_\_\_ <br>Signature of elector |
-|  | \_\_\_\_ <br>Date |
-|  |  |
+My surname is:
+
+My full given or first names are:
+
+The envelope to which this form is attached contains my declaration and ballot and voting papers.
+
+I hereby give my consent to the Issuing Officer to whom this envelope is delivered inspecting my declaration and my ballot and voting papers and forwarding electronically or by facsimile the contents of the declaration and ballot and voting papers to the Electoral Commission or to a person authorised by the Electoral Commission.
+
+Signature of elector
+
+Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 22 heading: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Schedule 1 form 22: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Schedule 1 form 22: amended, on 16 May 2002, by [regulation 33(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Schedule 1 form 22: replaced, on 1 February 2014, by [regulation 17](../2013/41-electoral-amendment-regulations-2013.md#DLM5093223) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 
 </details>
 
@@ -2098,50 +2173,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 9 May 1996.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Regulations 1996 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Electoral Amendment Regulations 2013](../2013/41-electoral-amendment-regulations-2013.md#DLM5093228) (SR 2013/41)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
