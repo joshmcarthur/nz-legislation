@@ -2,6 +2,7 @@
 title: "Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/141"
 number: "SR 2005/141"
+made: "2005-05-30"
 gazetted: "2005-06-02"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2005-06-02"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/141/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/141/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Fisheries.
+**Version as at:** 1 February 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered in the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005: revoked, on 1 February 2014, pursuant to [regulation 161(1)(f)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
+
+</details>
 
 Pursuant to section [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -233,17 +244,31 @@ Acting for Clerk of the Executive Council.
 
 These regulations, which come into force on 30 June 2005, amend the [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) ( “the principal regulations”) by—
 
-- • revoking the existing definition of **rock lobster pot**, and substituting a new definition of that term:
-- • inserting definitions of **dropline** or **dahn line**, **Fiordland (Te Moana o Atawhenua) Marine Area**, **internal waters of Fiordland**, **paua**, **rock lobster**, and **sea perch** or **Jock Stewart** (regulation [3](#DLM331337)):
-- • inserting, as new regulation 3A, a prohibition on the taking of blue cod from certain areas of Milford and Doubtful Sounds during the period commencing on 30 June 2005 and ending on 29 June 2007 (both dates inclusive) (regulation [4](#DLM331352)):
-- • requiring any hapuku/bass taken or possessed in accordance with new regulation 4AA to be included as part of the total number of fish referred to in regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) of the principal regulations (regulation [5](#DLM331354)):
-- • imposing, in new regulation 4AA, limits on the numbers of certain species of fish that may be taken or possessed in the Fiordland (Te Moana o Atawhenua) Marine Area, including the internal waters of Fiordland (regulation [6](#DLM331355)):
-- • specifying, in new regulation 4AAB, restrictions and prohibitions on the possession, use, or setting of certain fishing equipment in the Fiordland (Te Moana o Atawhenua) Marine Area, including the internal waters of Fiordland (regulation [6](#DLM331355)):
-- • updating and modifying the offences and penalties specified in regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) of the principal regulations, including—
-  - • removing the regulation [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) defence in relation to fish taken within the Fiordland (Te Moana o Atawhenua) Marine Area, including the internal waters of Fiordland; but
-  - • permitting the accumulation of up to 15 rock lobster taken within those areas, provided certain specified conditions are complied with (regulation [7](#DLM331359)):
-- • adding a Schedule to the principal regulations, describing the areas of the internal waters of Fiordland (regulation [8](#DLM331360)).
+- revoking the existing definition of **rock lobster pot**, and substituting a new definition of that term:
+- inserting definitions of **dropline** or **dahn line**, **Fiordland (Te Moana o Atawhenua) Marine Area**, **internal waters of Fiordland**, **paua**, **rock lobster**, and **sea perch** or **Jock Stewart** (regulation [3](#DLM331337)):
+- inserting, as new regulation 3A, a prohibition on the taking of blue cod from certain areas of Milford and Doubtful Sounds during the period commencing on 30 June 2005 and ending on 29 June 2007 (both dates inclusive) (regulation [4](#DLM331352)):
+- requiring any hapuku/bass taken or possessed in accordance with new regulation 4AA to be included as part of the total number of fish referred to in regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) of the principal regulations (regulation [5](#DLM331354)):
+- imposing, in new regulation 4AA, limits on the numbers of certain species of fish that may be taken or possessed in the Fiordland (Te Moana o Atawhenua) Marine Area, including the internal waters of Fiordland (regulation [6](#DLM331355)):
+- specifying, in new regulation 4AAB, restrictions and prohibitions on the possession, use, or setting of certain fishing equipment in the Fiordland (Te Moana o Atawhenua) Marine Area, including the internal waters of Fiordland (regulation [6](#DLM331355)):
+- updating and modifying the offences and penalties specified in regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) of the principal regulations, including—
+  - removing the regulation [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) defence in relation to fish taken within the Fiordland (Te Moana o Atawhenua) Marine Area, including the internal waters of Fiordland; but
+  - permitting the accumulation of up to 15 rock lobster taken within those areas, provided certain specified conditions are complied with (regulation [7](#DLM331359)):
+- adding a Schedule to the principal regulations, describing the areas of the internal waters of Fiordland (regulation [8](#DLM331360)).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 June 2005.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482): [regulation 161(1)(f)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427)
