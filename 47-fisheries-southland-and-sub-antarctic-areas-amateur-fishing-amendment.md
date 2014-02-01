@@ -2,6 +2,7 @@
 title: "Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/47"
 number: "SR 2007/47"
+made: "2007-03-05"
 gazetted: "2007-03-08"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2007-03-08"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/47/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/47/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Fisheries.
+**Version as at:** 1 February 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007: revoked, on 1 February 2014, pursuant to [regulation 161(1)(f)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
+
+</details>
 
 <a id="DLM427864"></a>
 
@@ -68,3 +79,17 @@ These regulations come into force on 1 April 2007.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 8 March 2007.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482): [regulation 161(1)(f)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427)
