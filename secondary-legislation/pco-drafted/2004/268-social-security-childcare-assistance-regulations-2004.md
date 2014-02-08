@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2013-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2014-02-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2013
+**Version as at:** 8 February 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 30th day of August 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -381,17 +381,20 @@ A childcare subsidy for an eligible child's participation in approved early-chil
 
 #### 18 Rate of childcare subsidy
 
-(1) A childcare subsidy is payable,—
+(1) A childcare subsidy is payable to a person at the appropriate rate stated in [Schedule 1](#DLM282580).
 
-- (a) until the close of 7 February 2014, at the appropriate rate stated in [Schedule 2](#DLM3260305) to a person who was receiving childcare assistance on or at any time within the period of 12 months before the commencement of this subclause; or
-- (b) if paragraph (a) does not apply to the person, at the appropriate rate stated in [Schedule 1](#DLM282580).
+(1A) However, until the close of 8 February 2015, a childcare subsidy is payable at the appropriate rate stated in [Schedule 2](#DLM3260305) to a person in respect of a child if the person—
 
-(2) Subclause (1) is subject to [regulation 6](#DLM282533) (which provides that the hourly rate of childcare assistance paid in respect of a child's participation in an approved early-childhood education programme must be no more than the actual hourly fee payable).
+- (a) was receiving childcare assistance at any time between 27 September 2009 and 27 September 2010 (inclusive); and
+- (b) before the close of 7 February 2014 received childcare assistance in respect of the child at the rate determined in accordance with [Schedule 2](#DLM3260305).
+
+(2) Subclauses (1) and (1A) are subject to [regulation 6](#DLM282533) (which provides that the hourly rate of childcare assistance paid in respect of a child's participation in an approved early-childhood education programme must be no more than the actual hourly fee payable).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18(1): substituted, on 27 September 2010, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Regulation 18(1)(a): amended, on 26 September 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/372-social-security-childcare-assistance-amendment-regulations-no-3-2013.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 3) 2013 (SR 2013/372).
+- Regulation 18(1): replaced, on 8 February 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/7-social-security-childcare-assistance-amendment-regulations-2014.md) of the Social Security (Childcare Assistance) Amendment Regulations 2014 (LI 2014/7).
+- Regulation 18(1A): inserted, on 8 February 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/7-social-security-childcare-assistance-amendment-regulations-2014.md) of the Social Security (Childcare Assistance) Amendment Regulations 2014 (LI 2014/7).
+- Regulation 18(2): amended, on 8 February 2014, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/7-social-security-childcare-assistance-amendment-regulations-2014.md) of the Social Security (Childcare Assistance) Amendment Regulations 2014 (LI 2014/7).
 - Regulation 18(2): amended, on 20 August 2012, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
 
 </details>
@@ -542,15 +545,16 @@ An OSCAR subsidy may be paid to the provider of the OSCAR programme concerned, o
 
 #### 24 Rate of OSCAR subsidy
 
-An OSCAR subsidy is payable,—
+(1) An OSCAR subsidy is payable to a person at the appropriate rate stated in [Schedule 1](#DLM282580).
 
-- (a) until the close of 7 February 2014, at the appropriate rate stated in [Schedule 2](#DLM3260305) to a person who was receiving childcare assistance on or at any time within the period of 12 months before the commencement of this subclause; or
-- (b) if paragraph (a) does not apply to the person, at the appropriate rate stated in [Schedule 1](#DLM282580).
+(2) However, until the close of 8 February 2015, an OSCAR subsidy is payable at the appropriate rate stated in [Schedule 2](#DLM3260305) to a person in respect of a child if the person—
+
+- (a) was receiving childcare assistance at any time between 27 September 2009 and 27 September 2010 (inclusive); and
+- (b) before the close of 7 February 2014 received childcare assistance in respect of the child at the rate determined in accordance with [Schedule 2](#DLM3260305).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24: substituted, on 27 September 2010, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Regulation 24(a): amended, on 26 September 2013, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/372-social-security-childcare-assistance-amendment-regulations-no-3-2013.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 3) 2013 (SR 2013/372).
+- Regulation 24: replaced, on 8 February 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/7-social-security-childcare-assistance-amendment-regulations-2014.md) of the Social Security (Childcare Assistance) Amendment Regulations 2014 (LI 2014/7).
 
 </details>
 
@@ -683,14 +687,14 @@ The approval of an out-of-school programme or proposed out of school programme b
 
 <a id="DLM3260305"></a>
 
-## Schedule 2 Rates of childcare and OSCAR subsidies applicable until close of 7 February 2014 for persons receiving childcare assistance on 27 September 2010 or who received childcare assistance at any time within the 12-month period before 27 September 2010
+## Schedule 2 Grandparented rates of childcare and OSCAR subsidies under regulations 18(1A) and 24(2)
 
 [rr 18](#DLM282551), [24](#DLM282569)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2: added, on 27 September 2010, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Schedule 2 heading: amended, on 26 September 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/372-social-security-childcare-assistance-amendment-regulations-no-3-2013.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 3) 2013 (SR 2013/372).
+- Schedule 2 heading: replaced, on 8 February 2014, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/7-social-security-childcare-assistance-amendment-regulations-2014.md) of the Social Security (Childcare Assistance) Amendment Regulations 2014 (LI 2014/7).
 
 </details>
 
@@ -719,7 +723,7 @@ The approval of an out-of-school programme or proposed out of school programme b
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 September 2004.
 
@@ -731,7 +735,7 @@ This is a reprint of the Social Security (Childcare Assistance) Regulations 2004
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -739,7 +743,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Social Security (Childcare Assistance) Amendment Regulations (No 3) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/372-social-security-childcare-assistance-amendment-regulations-no-3-2013.md) (SR 2013/372)
+[Social Security (Childcare Assistance) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/7-social-security-childcare-assistance-amendment-regulations-2014.md) (LI 2014/7)
 
 [Social Security (Childcare Assistance) Amendment Regulations (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/246-social-security-childcare-assistance-amendment-regulations-no-2-2013.md) (SR 2013/246)
 
