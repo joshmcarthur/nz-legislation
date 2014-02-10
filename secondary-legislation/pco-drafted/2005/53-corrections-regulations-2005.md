@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2014-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 10 February 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 7th day of March 2005
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -184,8 +184,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4(3)(c): amended, on 4 June 2013, by [regulation 4](../2013/197-corrections-amendment-regulations-2013.md#DLM5191508) of the Corrections Amendment Regulations 2013 (SR 2013/197).
-- Regulation 4(4): added, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
-- Regulation 4(5): added, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 4(4): inserted, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 4(5): inserted, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
 
@@ -369,7 +369,7 @@ SR 2000/81 r 22
 - (b) the chief executive, if the staff member is the manager and is appointed by the chief executive; or
 - (c) the contractor concerned, if the staff member is the manager and is appointed by a contractor.
 
-SR 2000 rr 23, 27
+SR 2000/81 rr 23, 27
 
 <a id="DLM315808"></a>
 
@@ -800,7 +800,7 @@ SR 2000/81 r 117
 
 (8) The maximum liability of the Crown for any loss of, or damage to, an item of prisoner property is $400.
 
-SR 2000/11 r 118
+SR 2000/81 r 118
 
 <a id="DLM315834"></a>
 
@@ -972,7 +972,7 @@ SR 2000/81 r 127
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44(2): substituted, on 19 July 2007, by [regulation 4](../2007/168-corrections-amendment-regulations-2007.md#DLM440472) of the Corrections Amendment Regulations 2007 (SR 2007/168).
+- Regulation 44(2): replaced, on 19 July 2007, by [regulation 4](../2007/168-corrections-amendment-regulations-2007.md#DLM440472) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1556,11 +1556,139 @@ SR 2000/81 r 155
 
 <a id="DLM316211"></a>
 
-#### 65 Female and male quarters
+#### 65 Accommodation of male and female prisoners
 
-If male and female prisoners are detained in the same prison, they must be detained in separate quarters that are secured by different locking systems.
+(1) Male and female prisoners must be detained—
 
-SR 2000/81 r 8
+- (a) in separate prisons; or
+- (b) within the same prison in separate quarters that are secured by different locking systems.
+
+(2) Where there is doubt about whether a prisoner is male or female, the chief executive must determine whether the prisoner is a male or female prisoner for the purpose of subclause (1).
+
+(3) If a prisoner supplies a copy of the prisoner's birth certificate that records the prisoner's sex as female or male, the determination under subclause (2) must be made in accordance with that sex.
+
+(4) If a prisoner supplies a copy of the prisoner's birth certificate that records the prisoner's sex as indeterminate, or records no sex, the chief executive must—
+
+- (a) undertake a review of the determination made under subclause (2); and
+- (b) inform the prisoner that a review is being undertaken.
+
+(5) If a prisoner is not satisfied with the determination made under subclause (2), the prisoner may make an application for review under [regulation 65B](#DLM5922409).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65: replaced, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
+
+<a id="DLM5922402"></a>
+
+#### 65A Interpretation
+
+In [regulations 65B to 65D](#DLM5922409),—
+
+**nominated sex** means the sex, whether male or female, nominated by a prisoner
+
+**sentence expiry date** has the same meaning as in [section 4(1)](../../../act/public/2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002
+
+**serious sexual offence** means a sexual offence under [Part 7](../../../act/public/1961/43-crimes-act-1961.md#DLM329034) of the Crimes Act 1961 that is punishable by a period of imprisonment of 7 years or more.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65A: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
+
+<a id="DLM5922409"></a>
+
+#### 65B Prisoner may apply for review of determination as to sex
+
+(1) A prisoner may apply to the chief executive for a review of the determination made under [regulation 65(2)](#DLM316211).
+
+(2) However, a prisoner may not make an application under subclause (1) if the prisoner—
+
+- (a) is serving a sentence of imprisonment for a serious sexual offence against a person of the prisoner's nominated sex; or
+- (b) is remanded in custody charged with, or awaiting sentence for, a serious sexual offence against a person of the prisoner's nominated sex; or
+- (c) has served a sentence of imprisonment for a serious sexual offence against a person of the prisoner's nominated sex, and the sentence expiry date is 7 years or less before the date on which the application is made.
+
+(3) An application must state the prisoner's nominated sex for the purpose of [regulation 65(1)](#DLM316211).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65B: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
+
+<a id="DLM5922410"></a>
+
+#### 65C Review of determination as to sex
+
+(1) This regulation applies if—
+
+- (a) a prisoner applies under [regulation 65B](#DLM5922409) for a review of a determination made under [regulation 65(2)](#DLM316211); or
+- (b) the chief executive is required by [regulation 65(4)](#DLM316211) to undertake a review of the determination made under regulation 65(2).
+
+(2) The chief executive must review the determination as soon as is reasonably practicable and—
+
+- (a) confirm the original determination that the prisoner is a male or female prisoner; or
+- (b) determine that the prisoner should be recognised as being of the opposite sex to that originally determined.
+
+(3) In reviewing a determination, the chief executive must consider the following matters:
+
+- (a) the prisoner's nominated sex; and
+- (b) any evidence provided by the prisoner about whether, and, if so, for how long, the prisoner has lived as a person of the nominated sex; and
+- (c) any evidence provided by the prisoner about whether the prisoner intends to live permanently as a person of the nominated sex; and
+- (d) the advice of—
+  - (i) a senior employee of the department who has responsibility for custodial services; and
+  - (ii) a senior employee of the department who has responsibility for health services for prisoners; and
+  - (iii) any other person that the chief executive considers has relevant expertise; and
+- (e) any advice from a medical practitioner who has seen the prisoner; and
+- (f) any evidence provided by the prisoner about whether the prisoner has undergone, or is undergoing, medical treatment to acquire a physical conformation that accords with the gender identity of a person of the nominated sex; and
+- (g) the safety and well-being of the prisoner; and
+- (h) the safety and well-being of other prisoners (of either sex) with whom the prisoner may be accommodated; and
+- (i) the security of the prison; and
+- (j) whether any determination could make it more likely that the prisoner will be segregated from other prisoners in accordance with [section 57 to 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295472) of the Act; and
+- (k) the likely effect of any determination on the prisoner's rehabilitation, including the prisoner's access to special treatment programmes; and
+- (l) any other matters raised by the prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65C: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
+
+<a id="DLM5922411"></a>
+
+#### 65D Further review where birth certificate inconclusive
+
+(1) Where the chief executive has made a determination under [regulation 65C(2)](#DLM5922410) in any case to which regulation 65C(1)(b) applies, a prisoner may apply to the chief executive for a further review of the determination.
+
+(2) [Regulation 65C](#DLM5922410) applies with any necessary modifications to the further review.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65D: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
+
+<a id="DLM5922412"></a>
+
+#### 65E Expiry of determination
+
+(1) A determination made under [regulation 65(2)](#DLM316211) or [65C(2)](#DLM5922410) in respect of a prisoner applies until the date on which the prisoner is first released from prison following the determination (excluding any temporary release from custody or temporary removal from prison under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act).
+
+(2) However, if the determination was made under [regulation 65C(2)](#DLM5922410) following an application for a review under [regulation 65B](#DLM5922409), the chief executive must revoke the determination if—
+
+- (a) the prisoner supplies a copy of the prisoner's birth certificate and requests to be recognised in accordance with the sex (if male or female) recorded on the birth certificate; or
+- (b) the prisoner is charged with a serious sexual offence against a person of the same sex as the prisoner's nominated sex; or
+- (c) the chief executive determines, on reasonable grounds, that 1 or more of the factors on which the determination was based have changed to such an extent that the determination is no longer appropriate.
+
+(3) If the chief executive revokes a determination under subclause (2), the original determination that applied to the prisoner before the prisoner applied for a review under [regulation 65B](#DLM5922409) is reinstated.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65E: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
 
 <a id="DLM316212"></a>
 
@@ -1587,7 +1715,7 @@ SR 2000/81 r 51
 
 <details><summary>Amendment history</summary>
 
-- Regulation 66(2): substituted, on 1 January 2010, by [regulation 6](../2009/374-corrections-amendment-regulations-2009.md#DLM2577711) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 66(2): replaced, on 1 January 2010, by [regulation 6](../2009/374-corrections-amendment-regulations-2009.md#DLM2577711) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 - Regulation 66(2A): inserted, on 1 January 2010, by [regulation 6](../2009/374-corrections-amendment-regulations-2009.md#DLM2577711) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 
 </details>
@@ -2195,7 +2323,7 @@ SR 2000/81 r 80
 
 <details><summary>Amendment history</summary>
 
-- Regulation 100(2): added, on 22 September 2011, by [regulation 13](../2011/284-corrections-amendment-regulations-2011.md#DLM3952121) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 100(2): inserted, on 22 September 2011, by [regulation 13](../2011/284-corrections-amendment-regulations-2011.md#DLM3952121) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
 
@@ -2790,7 +2918,7 @@ All reports on the use of force, a non-lethal weapon, or a mechanical restraint 
 
 ## Part 10 Drug and alcohol testing
 
-### Procedure for drug and alcohol testing: Urine samples
+### Procedure for drug and alcohol testing: urine samples
 
 <details><summary>Amendment history</summary>
 
@@ -2896,7 +3024,7 @@ SR 2000/81 r 164
 
 <details><summary>Amendment history</summary>
 
-- Regulation 136 heading: substituted, on 22 September 2011, by [regulation 18(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 136 heading: replaced, on 22 September 2011, by [regulation 18(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 136(1): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 136(2): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 136(3): amended, on 22 September 2011, by [regulation 18(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952126) of the Corrections Amendment Regulations 2011 (SR 2011/284).
@@ -3054,12 +3182,12 @@ SR 2000/81 r 171
 
 <details><summary>Amendment history</summary>
 
-- Regulation 143(d)(ii): substituted, on 22 September 2011, by [regulation 22](../2011/284-corrections-amendment-regulations-2011.md#DLM3952130) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 143(d)(ii): replaced, on 22 September 2011, by [regulation 22](../2011/284-corrections-amendment-regulations-2011.md#DLM3952130) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 143(e): amended, on 4 June 2013, by [regulation 19](../2013/197-corrections-amendment-regulations-2013.md#DLM5191528) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
 </details>
 
-### Procedure for drug and alcohol testing: Hair samples
+### Procedure for drug and alcohol testing: hair samples
 
 <details><summary>Amendment history</summary>
 
@@ -3355,7 +3483,7 @@ SR 2000/81 r 172
 
 <details><summary>Amendment history</summary>
 
-- Regulation 144(3)(c): substituted, on 1 October 2007, by [regulation 4](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972334) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+- Regulation 144(3)(c): replaced, on 1 October 2007, by [regulation 4](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972334) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
 
 </details>
 
@@ -3458,7 +3586,7 @@ SR 2000/81 r 177
 
 (4) A prisoner who considers himself or herself to be aggrieved by a lawful order must obey that order but may, on the first convenient occasion, make a complaint under [Part 12](#DLM317035).
 
-2000/81 rr 140, 142
+SR 2000/81 rr 140, 142
 
 <a id="DLM317024"></a>
 
@@ -3603,7 +3731,7 @@ The penalty of forfeiture or postponement of privileges that may be imposed on a
 <details><summary>Amendment history</summary>
 
 - Regulation 159(1)(ab): inserted, on 1 October 2007, by [regulation 5(1)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
-- Regulation 159(1)(c): substituted, on 1 October 2007, by [regulation 5(2)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+- Regulation 159(1)(c): replaced, on 1 October 2007, by [regulation 5(2)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
 - Regulation 159(2)(a): amended, on 1 October 2007, by [regulation 5(3)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
 - Regulation 159(3)(ab): inserted, on 1 October 2007, by [regulation 5(4)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
 - Regulation 159(3)(c): amended, on 1 October 2007, by [regulation 5(5)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
@@ -3952,7 +4080,7 @@ SR 2000/81 r 133
 
 <details><summary>Amendment history</summary>
 
-- Regulation 180(3): added, on 22 September 2011, by [regulation 29](../2011/284-corrections-amendment-regulations-2011.md#DLM3952152) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 180(3): inserted, on 22 September 2011, by [regulation 29](../2011/284-corrections-amendment-regulations-2011.md#DLM3952152) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
 
@@ -3992,7 +4120,13 @@ SR 2000/81 r 135
 - (a) the prisoner's segregation or cell confinement; and
 - (b) the reasons for the prisoner's segregation or cell confinement.
 
-### Accused prisoners and Immigration Act 1987 detainees
+### Accused prisoners and Immigration Act 2009 detainees
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, at 2 am on 29 November 2010, pursuant to [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM317068"></a>
 
@@ -4041,7 +4175,7 @@ SR 2000/81 r 134
 <details><summary>Amendment history</summary>
 
 - Regulation 186(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
-- Regulation 186(6): added, on 19 September 2011, by [section 7(8)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 186(6): inserted, on 19 September 2011, by [section 7(8)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 
 </details>
 
@@ -4087,11 +4221,23 @@ SR 2000/81 r 139
 
 ### Transgender prisoners
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 10 February 2014, by [regulation 5](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811450) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
+
 <a id="DLM317076"></a>
 
 #### 190 Accommodation of transgender prisoners who have completed gender reassignment surgery
 
-Where the chief executive is satisfied that a transgender prisoner has completed gender reassignment surgery, the chief executive must promptly ensure that the prisoner is placed in accommodation that accords with the prisoner's new gender.
+<details><summary>Amendment history</summary>
+
+- Regulation 190: revoked, on 10 February 2014, by [regulation 5](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811450) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+
+</details>
+
+*\[Revoked\]*
 
 ### Service prisoners
 
@@ -4145,7 +4291,7 @@ SR 2000/81 r 137
 <details><summary>Amendment history</summary>
 
 - Regulation 193(1)(c): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Regulation 193(2): substituted, on 1 December 2008, by [regulation 12](../2008/371-corrections-amendment-regulations-2008.md#DLM1659015) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 193(2): replaced, on 1 December 2008, by [regulation 12](../2008/371-corrections-amendment-regulations-2008.md#DLM1659015) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 - Regulation 193(2): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
@@ -4165,7 +4311,7 @@ SR 2000/81 r 137
 
 (4) In this regulation, **proceedings** are civil proceedings, or criminal proceedings, within the meaning of [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000.
 
-SR 2000/8 r 185
+SR 2000/81 r 185
 
 <a id="DLM317083"></a>
 
@@ -4270,7 +4416,7 @@ Located close to the prison's health centre
 
 <a id="DLM317099"></a>
 
-### Part E Items and features of cells for assessment of prisoners mental health
+### Part E Items and features of cells for assessment of prisoners’ mental health
 
 A window that allows a complete view of the cell from a vantage point outside the cell door.
 
@@ -4571,13 +4717,13 @@ The mechanical restraints authorised for use by a staff member are—
 - (f) tie-down beds:
 - (g) wrist bed restraints:
 - (h) torso restraints:
-- (i) head protectors.
+- (i) head protectors:
 - (j) spit hoods.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 3(ea): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
-- Schedule 5 clause 3(j): added, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Schedule 5 clause 3(j): inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 
 </details>
 
@@ -4594,7 +4740,7 @@ The mechanical restraints authorised for use by a security officer are—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 4(d): added, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 4(d): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -4735,7 +4881,7 @@ The only type of handcuffs that may be used for escorting a prisoner are—
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 14(c): amended, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
-- Schedule 5 clause 14(d): added, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 14(d): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -5385,9 +5531,11 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
 
 [Section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097), Corrections Act 2004
 
-*Name*:  \_\_\_\_  *PRN*:  \_\_\_\_
+Name:
 
-*Driver licence No*:  \_\_\_\_
+PRN:
+
+Driver licence No:
 
 - (1) You are required to give a sample of urine under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Corrections Act 2004 (the **Act**).
 
@@ -5435,7 +5583,13 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
 - (17A) You will have 14 days (after the close of the day on which the 48 hours expires) to arrange and pay for sample B to be tested independently.
 - (18) You will have 21 days (after the close of the day on which the 48 hours expires) to produce the result of the sample B tests.
 
-\_\_\_\_ <br> Prisoner to sign<br>  \_\_\_\_ <br> Date<br>  \_\_\_\_ <br> Prisoner copy<br>  \_\_\_\_ <br>CPO copy
+Signature of prisoner:
+
+Date:
+
+Prisoner copy:
+
+CPO copy:
 
 <details><summary>Amendment history</summary>
 
@@ -5729,7 +5883,7 @@ Residue of sample destroyed (after 6 months) by \[*name*\], \[*date*\]
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 March 2005.
 
@@ -5741,13 +5895,15 @@ This is a reprint of the Corrections Regulations 2005 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Corrections Amendment Regulations (No 2) 2013](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811429) (SR 2013/489)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
