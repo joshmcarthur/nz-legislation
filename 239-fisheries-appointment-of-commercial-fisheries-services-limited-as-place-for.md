@@ -2,6 +2,7 @@
 title: "Fisheries (Appointment of Commercial Fisheries Services Limited as Place for Receipt of Returns) Notice 2007"
 work: "secondary-legislation/pco-drafted/2007/239"
 number: "SR 2007/239"
+made: "2007-08-22"
 gazetted: "2007-08-23"
 ---
 
@@ -9,11 +10,25 @@ gazetted: "2007-08-23"
 
 # Fisheries (Appointment of Commercial Fisheries Services Limited as Place for Receipt of Returns) Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/239-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/239-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/239-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/239/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/239-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/239-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/239-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/239/en/2014-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered by the Ministry of Fisheries.
+**Version as at:** 14 February 2014
 
-Pursuant to section [295(1)(c)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the acting chief executive of the Ministry of Fisheries gives the following notice.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Appointment of Commercial Fisheries Services Limited as Place for Receipt of Returns) Notice 2007: revoked, on 14 February 2014, by clause 4 of the Fisheries (Appointment of Commercial Fisheries Services Limited as Place for Receipt of Returns) Notice 2014 (Notice No MPI 307) (*Gazette* 2014, p 382).
+
+</details>
+
+Pursuant to [section 295(1)(c)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the Fisheries Act 1996, the acting chief executive of the Ministry of Fisheries gives the following notice.
+
+**Notice**
 
 <a id="DLM445816"></a>
 
@@ -33,8 +48,8 @@ This notice comes into force on 24 August 2007.
 
 In this notice, **returns**—
 
-- (a) means all of the kinds of returns referred to in regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
-- (b) includes all returns of that kind that are approved by the chief executive under section [296(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399501) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) to be transmitted electronically.
+- (a) means all of the kinds of returns referred to in [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of the Fisheries (Reporting) Regulations 2001 (SR 2001/188); and
+- (b) includes all returns of that kind that are approved by the chief executive under [section 296(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399501) of the Fisheries Act 1996 to be transmitted electronically.
 
 <a id="DLM445820"></a>
 
@@ -50,11 +65,9 @@ The [Fisheries (Appointment of Commercial Fisheries Services Limited as Place fo
 
 Dated at Wellington this 22nd day of August 2007.
 
-G T Crothers,
+G T Crothers,<br>Acting Chief Executive of the Ministry of Fisheries.
 
-Acting Chief Executive of the Ministry of Fisheries.
-
-<a id="DLM445823"></a>
+<a id="DLM1345400"></a>
 
 ## Explanatory note
 
@@ -62,6 +75,24 @@ Acting Chief Executive of the Ministry of Fisheries.
 
 This notice, which comes into force on 24 August 2007, appoints the new offices of Commercial Fisheries Services Limited as the place where returns required under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) are to be provided or received.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 August 2007.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Appointment of Commercial Fisheries Services Limited as Place for Receipt of Returns) Notice 2007 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Fisheries (Appointment of Commercial Fisheries Services Limited as Place for Receipt of Returns) Notice 2014 (Notice No MPI 307) (*Gazette* 2014, p 382): clause 4
