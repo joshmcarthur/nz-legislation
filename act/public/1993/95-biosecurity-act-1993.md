@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2014
+**Version as at:** 15 February 2014
 
 **Assent:** 26 August 1993
 
@@ -7459,9 +7459,12 @@ A declaration of a restricted place or a controlled area shall remain in force u
 - (f) charges imposed on users of services or third parties:
 - (g) in the case only of the Director-General or some other chief executive, liens on property in the possession of the Crown.
 
+(4) This section does not apply to costs incurred by a recovering authority in processing travellers to which the [Airports (Cost Recovery for Processing of International Travellers) Act 2014](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186502) applies.
+
 <details><summary>Amendment history</summary>
 
 - Section 135(1): amended, on 18 September 2012, by [section 56](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388427) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 135(4): inserted, on 15 February 2014, by [section 21(1)](../../../secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 
 </details>
 
@@ -10231,6 +10234,8 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 - (d) the persons liable for their payment:
 - (e) the circumstances in which their recovery may be wholly or partly waived or remitted.
 
+(12A) This section does not authorise the making of regulations prescribing fees and charges to recover the costs of processing travellers to which the [Airports (Cost Recovery for Processing of International Travellers) Act 2014](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186502) applies.
+
 **Part 8 matters**
 
 (13) The Governor-General may from time to time, by Order in Council, make regulations prescribing methods of implementing and enforcing standards prescribed under this Act.
@@ -10309,6 +10314,7 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 <details><summary>Amendment history</summary>
 
 - Section 165: replaced, on 18 September 2012, by [section 78](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388523) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 165(12A): inserted, on 15 February 2014, by [section 21(1)](../../../secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 
 </details>
 
@@ -11432,6 +11438,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(1)](../../../secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
