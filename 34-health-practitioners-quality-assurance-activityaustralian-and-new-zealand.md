@@ -10,7 +10,7 @@ gazetted: "2009-02-26"
 
 # Health Practitioners (Quality Assurance Activity—Australian and New Zealand Tripartite Anaesthetic Data Committee) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/34-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/34-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/34-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/34/en/2014-02-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/34-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/34-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/34-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/34/en/2014-02-16B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 16 February 2014
 
