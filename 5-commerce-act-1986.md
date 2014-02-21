@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 21 February 2014
 
 **Assent:** 28 April 1986
 
@@ -7876,9 +7876,11 @@ Material incorporated by reference in a [Part 4](#DLM88433) determination that e
 | Origin Energy Resources NZ (Rimu) Ltd | Rimu Production Station—Mokoia Mixing station gas pipeline |
 | TAG Oil (NZ) Limited | Sidewinder Production Station—Vector 300 Line at Durham Road Upper |
 | Cheal Petroleum Limited | Cheal Gas Export Pipeline |
+| Contact Energy Limited | Ahuroa Gas Storage Facility—Taranaki Combined Cycle and Stratford Peaker power stations gas pipeline |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 21 February 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/19-commerce-part-4-regulationgas-pipeline-services-order-2014.md#DLM5893806) of the Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2014 (LI 2014/19).
 - Schedule 6: amended, on 13 June 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/145-commerce-part-4-regulationgas-pipeline-services-order-2013.md#DLM5126905) of the Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2013 (SR 2013/145).
 - Schedule 6: amended, on 15 September 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/274-commerce-part-4-regulationgas-pipeline-services-order-2011.md#DLM3893405) of the Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2011 (SR 2011/274).
 
@@ -7982,6 +7984,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2014](../../../secondary-legislation/pco-drafted/2014/19-commerce-part-4-regulationgas-pipeline-services-order-2014.md#DLM5893800) (LI 2014/19)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
