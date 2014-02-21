@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2014-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2013
+**Version as at:** 21 February 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 17th day of September 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -57,6 +57,8 @@ In these regulations, unless the context otherwise requires,—
 **albacore** means a fish of the species *Thunnus alalunga*
 
 **anchovy** means a fish of the species *Engraulis australis*
+
+**automatic location communicator** has the same meaning as in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the Fisheries (Satellite Vessel Monitoring) Regulations 1993
 
 **beachcast seaweed**, for the purposes of these regulations, means any beachcast seaweed except,—
 
@@ -249,7 +251,7 @@ In these regulations, unless the context otherwise requires,—
 
 **permit** means a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act
 
-**pilchard** means a fish of the species *Sardinops neopilchardus*
+**pilchard** means a fish of the species *Sardinops sagax*
 
 **pipi** means a shellfish of the species *Paphies australis*
 
@@ -343,9 +345,11 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **automatic location communicator**: inserted, on 21 February 2014, by [regulation 4(1)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
 - Regulation 3 **brown bullhead catfish**: substituted, on 1 April 2007, by [regulation 4](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426793) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 3 **deepwater clam**: inserted, on 1 October 2006, by [regulation 4](../2006/235-fisheries-commercial-fishing-amendment-regulations-no-2-2006.md#DLM404518) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006 (SR 2006/235).
 - Regulation 3 **New Zealand authorities**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Regulation 3 **pilchard**: amended, on 21 February 2014, by [regulation 4(2)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
 - Regulation 3 **prawn killer**: inserted, on 1 October 2007, by [regulation 4](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972171) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
 - Regulation 3 **seabird mitigation measure**: inserted, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 3 **seabird scaring device**: revoked, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
@@ -2470,7 +2474,7 @@ The space between adjacent letters that have sloping sides must not be more that
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the Legislation Act 2012.
 
 Date of notification in *Gazette*: 20 September 2001.
 
@@ -2482,13 +2486,15 @@ This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2014](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906900) (LI 2014/17)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2013](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548010) (SR 2013/325)
 
