@@ -9,15 +9,15 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 27 February 2014
 
 **Assent:** 18 December 1991
 
 **Commencement:** see section 1(3), (4)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -279,10 +279,11 @@ Subject to [section 186](#DLM257035), this Act shall bind the Crown.
 
 #### 3A Transitional and savings provisions relating to amendments to this Act
 
-[Schedule 1](#DLM5151105) contains transitional and savings provisions (relating to amendments made to this Act on or after 1 April 2014) that affect other provisions of this Act (*see* [section 276](#DLM5151103)).
+[Schedule 1](#DLM5151105) contains transitional and savings provisions (relating to amendments made to this Act on or after 1 April 2015) that affect other provisions of this Act (*see* [section 276](#DLM5151103)).
 
 <details><summary>Amendment history</summary>
 
+- Section 3A: amended (with effect on 17 April 2013), on 27 February 2014, by [section 147](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 3A: inserted, on 17 April 2013, by [section 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -8122,22 +8123,24 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 
 #### 276 Transitional and savings provisions relating to amendments to Act
 
-The transitional and savings provisions set out in [Schedule 1](#DLM5151105), which relate to amendments to this Act that come into force on and after 1 April 2014, have effect for the purposes of this Act.
+The transitional and savings provisions set out in [Schedule 1](#DLM5151105), which relate to amendments to this Act that come into force on and after 1 April 2015, have effect for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 276: amended (with effect on 17 April 2013), on 27 February 2014, by [section 148](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933109) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 276: inserted, on 17 April 2013, by [section 31](../2013/12-child-support-amendment-act-2013.md#DLM4837653) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM5151105"></a>
 
-## Schedule 1 Transitional and savings provisions relating to amendments to Act made on or after 1 April 2014
+## Schedule 1 Transitional and savings provisions relating to amendments to Act made on or after 1 April 2015
 
 [ss 3A](#DLM5151155), [276](#DLM5151103)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 heading: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 1: inserted, on 17 April 2013, by [section 32](../2013/12-child-support-amendment-act-2013.md#DLM4837655) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -8148,9 +8151,9 @@ The transitional and savings provisions set out in [Schedule 1](#DLM5151105), wh
 
 In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise requires,—
 
-**commencement date** means 1 April 2014 (which is the date on which [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) (except [sections 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603), [31](../2013/12-child-support-amendment-act-2013.md#DLM4837653), and [32](../2013/12-child-support-amendment-act-2013.md#DLM4837655)) of the Child Support Amendment Act 2013 comes into force)
+**commencement date** means 1 April 2015 (which is the date on which [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) (except [sections 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603), [18](../2013/12-child-support-amendment-act-2013.md#DLM4837640), [19](../2013/12-child-support-amendment-act-2013.md#DLM4837641), 19A, [31](../2013/12-child-support-amendment-act-2013.md#DLM4837653), and [32](../2013/12-child-support-amendment-act-2013.md#DLM4837655)) of the Child Support Amendment Act 2013 comes into force)
 
-**new assessment** means a formula assessment made or applied for under the new provisions and applying after the commencement date to the child support year ending on 31 March 2015
+**new assessment** means a formula assessment made or applied for under the new provisions and applying after the commencement date to the child support year ending on 31 March 2016
 
 **new formula** means the formula assessment as provided for by the new provisions
 
@@ -8162,11 +8165,19 @@ In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise r
 
 **old provisions** means the provisions of this Act as they are immediately before [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013 comes into force; and references to **old section** and **old Part** have a corresponding meaning.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 **commencement date**: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 1 clause 1 **commencement date**: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(2)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 1 clause 1 **new assessment**: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM5151125"></a>
 
 #### 2 New provisions treated as if in force for certain purposes
 
-(1) This clause applies for the purpose of ensuring that, at the start of the child support year commencing 1 April 2014, the annual rate of child support payable under the new formula has been ascertained in relation to every person who is or will be subject to a formula assessment on the commencement date.
+(1) This clause applies for the purpose of ensuring that, at the start of the child support year commencing 1 April 2015, the annual rate of child support payable under the new formula has been ascertained in relation to every person who is or will be subject to a formula assessment on the commencement date.
 
 (2) For the purpose described in subclause (1),—
 
@@ -8174,6 +8185,12 @@ In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise r
 - (b) the Commissioner may exercise any powers under the new provisions, and take any steps necessary, to enable that purpose to be achieved.
 
 (3) However, until the commencement date, nothing in the new provisions affects an old assessment, and no new assessment may take effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1): amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM5151126"></a>
 
@@ -8225,7 +8242,13 @@ After the commencement date, if any person applies for a variation of a court or
 
 (3) The Minister may recommend the making of regulations under this clause only if satisfied that the regulations are consistent with the purposes of this Act and [clauses 1 to 7](#DLM5151106) of this schedule, and are necessary or desirable for the orderly implementation of [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013.
 
-(4) This clause expires and is repealed on 1 April 2016.
+(4) This clause expires and is repealed on 1 April 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8(4): amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 **Child Support Amendment Act 1992**
 
@@ -8799,13 +8822,15 @@ This is a reprint of the Child Support Act 1991 that incorporates all the amendm
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 147–149](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
