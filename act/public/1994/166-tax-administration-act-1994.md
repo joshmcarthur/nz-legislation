@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 27 February 2014
 
 **Assent:** 20 December 1994
 
@@ -493,7 +493,7 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 
 **promoter** is defined in [section 141EC](#DLM356481)
 
-**property**, in  [section 90](#DLM353323), has the same meaning as in paragraph (b) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+**property**, in [section 90](#DLM353323), has the same meaning as in paragraph (b) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **proposed adjustment** means—
 
@@ -2239,7 +2239,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (1D) If information in writing is required, or documents must be produced, the Commissioner may require that the information be furnished, or the documents be produced, to a particular office of the department.
 
-(2) Without limiting subsection (1), the information in writing which may be required under this section shall include lists of shareholders of companies, with the amount of capital contributed by and dividends paid to each shareholder, copies of balance sheets and of profit and loss accounts and other accounts, and statements of assets and liabilities.
+(2) *\[Repealed\]*
 
 (3) The Commissioner may, if the Commissioner considers it reasonable to do so, remove and retain any documents produced for inspection under this section for so long as is necessary for a full and complete inspection of those documents.
 
@@ -2262,6 +2262,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - Section 17(1C)(a): substituted, on 1 April 2010, by [section 599(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 17(1D): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1D): amended, on 29 August 2011, by [section 146(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 17(2): repealed (applying for the income year after the income year in which the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is repealed, and later income years), on 27 February 2014, by [section 133(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 17(3): amended, on 29 August 2011, by [section 146(4)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(3): amended, on 29 August 2011, by [section 146(4)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(4): amended, on 29 August 2011, by [section 146(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -2787,12 +2788,50 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 
 ### Taxpayer's obligations to keep records
 
+<a id="DLM5966518"></a>
+
+#### 21B Preparing financial statements
+
+(1) A company must prepare financial statements in accordance with the applicable minimum requirements prescribed in an Order in Council made under [section 21C](#DLM5966515), unless the company is of a class specified as exempt from the minimum requirements in an Order in Council made under section 21C.
+
+(2) A taxpayer of a class specified in an Order in Council under section 21C must prepare financial statements in accordance with the applicable minimum requirements prescribed in an Order in Council made under [section 21C](#DLM5966515).
+
+(3) If an enactment other than this one provides applicable minimum requirements for preparing financial statements for a company or taxpayer, the company or taxpayer must prepare financial statements using those minimum requirements and subsection (1) and (2) do not apply.
+
+(4) [Section 22](#DLM350462) applies to keeping and retaining the financial statements.
+
+<details><summary>Amendment history</summary>
+
+- Section 21B: inserted, on 27 February 2014, by [section 134(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198431) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM5966515"></a>
+
+#### 21C Preparing financial statements: Orders in Council
+
+(1) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister of Revenue, prescribe, for the purposes of [section 21B](#DLM5966518),—
+
+- (a) minimum requirements for preparing financial statements:
+- (b) classes of taxpayers to whom the minimum requirements apply:
+- (c) classes of companies that are exempt from the minimum requirements:
+- (d) the period for which financial statements must be prepared.
+
+(2) Before recommending the making or amending of an Order in Council under this section, the Minister of Revenue must, whether before or after the date on which the [Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198101) receives the Royal assent, consult with professional accounting bodies that the Minister decides it is reasonable to consult for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 21C: inserted, on 27 February 2014, by [section 134(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198431) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM350462"></a>
 
 #### 22 Keeping of business and other records
 
 (1) Without limiting the generality of subsection (7), the records required to be kept and retained under subsection (2) in respect of any business carried on during any income year by any person, shall contain—
 
+- (aa) the financial statements required to be prepared by [section 21B](#DLM5966518); and
 - (a) a record of the assets and liabilities of the person (in relation to that business); and
 - (b) a record of all entries from day to day of all sums of money received and expended by the person (in relation to that business) and the matters in respect of which the receipt and expenditure takes place; and
 - (c) where that business involves dealing in goods—
@@ -2903,6 +2942,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 - Section 22 heading: amended, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(1): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(1)(aa): inserted, on 27 February 2014, by [section 135](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198434) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 22(1)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)(c)(iii): added, on 26 November 1998, by [section 26](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433491) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)(c)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3435,14 +3475,17 @@ SR 1979/259 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the name and tax file number of the employer; and
 - (b) the name of the person who received the payment; and
 - (c) the tax file number of the person who received the payment if the employer has been supplied the number; and
-- (d) the gross amount of the payment; and
-- (e) the date of the payment; and
-- (f) the number of an exemption certificate or special tax rate certificate provided to the person who received the payment if the employer has been supplied the number.
+- (d) the gross amount of the payment.
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
 
 SR 1979/259 [r 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 24O(4)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 136(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198435) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 24O(4)(e): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 136(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198435) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 24O(4)(f): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 136(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198435) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 24O: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -8666,7 +8709,7 @@ the Commissioner may take action under subsection (6).
 
 <a id="DLM352639"></a>
 
-#### 84 Disclosure of information for family support double payment identification
+#### 84 Disclosure of information for WFF tax credit double payment identification
 
 (1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purposes of—
 
@@ -8704,6 +8747,7 @@ the Commissioner may take action under subsection (6).
 
 <details><summary>Amendment history</summary>
 
+- Section 84 heading: amended (with effect on 1 April 2008), on 27 February 2014, by [section 138](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747978) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 84(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 84(1)(a): amended, on 1 April 2008, by [section 223(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 84(1)(a): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
@@ -8941,7 +8985,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 **earnings as a shareholder-employee** has the meaning given to it by [section 15](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100645) of the Accident Compensation Act 2001
 
-**earnings as an employee, employer, private domestic worker,** and **self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
+**earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
 
 <details><summary>Amendment history</summary>
 
@@ -8952,7 +8996,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 - Section 85E(2)(h): added, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(3) **earnings as a self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(3) **earnings as a shareholder-employee**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 85E(3) **earnings as an employee, employer, private domestic worker**, and **self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 85E(3) **earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -12507,7 +12551,7 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 
 - (a) the term **tax already assessed**, in [section 113](#DLM354948), included qualifying company election tax and any late payment penalty already assessed under this section; and
 - (b) the term **taxpayer**, in [sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948), included a company which is chargeable with qualifying company election tax; and
-- (c) the term **income tax** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term **income** in section 108(2).
+- (c) the term **income tax** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term  **income** in section 108(2).
 
 (3) An assessment made under subsection (1) is subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act applies accordingly.
 
@@ -13015,7 +13059,7 @@ the validity of the amended assessment in respect of the income derived during a
 - (a) a taxpayer furnishes an income tax return and an assessment has been made; and
 - (b) 4 years have passed from the end of the tax year in which the taxpayer provides the tax return,—
 
-the Commissioner may not amend the assessment so as to increase the amount assessed.
+the Commissioner may not amend the assessment so as to increase the amount assessed or decrease the amount of a net loss.
 
 (1A) Unless subsection (2) or [section 108B](#DLM354915) applies, the Commissioner must not issue an income statement under [Part 3A](#DLM352126) if 4 years have passed since the end of the tax year that follows the tax year to which the income statement would apply.
 
@@ -13049,6 +13093,7 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 
 - Section 108: substituted, on 1 October 1996, by [section 29](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392982) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 108 heading: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 213(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108(1): amended (with effect on 24 October 2001 and applying for the 2002–03 and later income years), on 27 February 2014, by [section 139(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198437) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 108(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(1)(a): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 213(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -13981,7 +14026,7 @@ Estimation instalments: interest calculated on unpaid tax of:
 
 <details><summary>Amendment history</summary>
 
-- Section 120KD: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KD: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](#DLM355166) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KD(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KD(1): amended (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 238(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KD(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -21003,7 +21048,7 @@ commencement of this Act, taxation law
 
 **Income Tax Act 2007**
 
-1 November 2007
+2007-11-01
 
 see section A 2
 
@@ -21145,7 +21190,7 @@ commencement of this Act, Commissioner, taxation law
 
 **Taxation (Limited Partnerships) Act 2008**
 
-13 March 2008
+2008-03-13
 
 see section 2
 
@@ -21536,6 +21581,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 133–139](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
