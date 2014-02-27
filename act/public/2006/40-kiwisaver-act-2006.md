@@ -9,15 +9,15 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2013-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2013
+**Version as at:** 27 February 2014
 
 **Assent:** 6 September 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -463,7 +463,7 @@ This Act binds the Crown.
 
 (4) [Schedule 1](#DLM379487) sets out the KiwiSaver scheme rules. These are some of the main terms and conditions of KiwiSaver schemes, and are implied in the trust deeds of those schemes.
 
-(5) [Part 5](#DLM379444) and [Schedules 2](#DLM379715) and [3](#DLM379721) contain miscellaneous provisions.
+(5) [Part 5](#DLM379444) and [Schedules 2](#DLM379715) and [3](#DLM1434100) contain miscellaneous provisions.
 
 (6) This Act also contains some of the rules that apply to complying superannuation funds. However, other rules about those funds are contained in the Income Tax Act 2007 and the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
@@ -5888,7 +5888,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 #### 224 Administration of Act
 
-(1) [Parts 1 to 3](#DLM378377) and [Schedule 3](#DLM379721) are administered in the Inland Revenue Department.
+(1) [Parts 1 to 3](#DLM378377) and [Schedule 3](#DLM1434100) are administered in the Inland Revenue Department.
 
 (2) [Part 4](#DLM379122) and [Schedules 1](#DLM379487) and [2](#DLM379715) are administered in the department of State that, with the authority of the Prime Minister, is responsible for the administration of those provisions.
 
@@ -6139,7 +6139,7 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 
 #### 231 Amendments to other Acts
 
-The enactments specified in [Schedule 3](#DLM379721) are amended in the manner shown in that schedule.
+The enactments specified in [Schedule 3](#DLM1434100) are amended in the manner shown in that schedule.
 
 <a id="DLM379483"></a>
 
@@ -6745,7 +6745,7 @@ A employee member may, at any time, take a contributions holiday in accordance w
 
 #### 17 Crown contributions: tax credits
 
-Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
+Despite [rules 4 to 14C](#DLM379491), the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
 
 - (a) before the member, the personal representative, or the relevant person under [section 65](../1969/52-administration-act-1969.md#DLM393030) of the Administration Act 1969 (as the case may be) gives the provider a statutory declaration stating, to the best of their knowledge, the periods for which the member has their principal place of residence in New Zealand; and
 - (b) to the extent to which the provider has notice that their claim for a tax credit is wrong, because they have got the time for which the member meets the requirements of [section MK 2](../2007/97-income-tax-act-2007.md#DLM1518602) of the Income Tax Act 2007 wrong.
@@ -6753,6 +6753,7 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 17: added, on 1 July 2007, by [section 69(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408530) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Schedule 1 clause 17: amended, on 27 February 2014, by [section 140(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198439) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by [section 733(5)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 1 clause 17(a): substituted (with effect on 1 July 2007), on 6 October 2009, by [section 733(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 1 clause 17(a): amended, on 1 May 2011, by [section 54(13)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
@@ -7062,13 +7063,15 @@ This is a reprint of the KiwiSaver Act 2006 that incorporates all the amendments
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [section 140(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198439)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 91](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5566302), [101(3), (6), (7)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470), [105](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561489), [107](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561494)
 
