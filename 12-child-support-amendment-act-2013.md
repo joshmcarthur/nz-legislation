@@ -9,15 +9,15 @@ assent: "2013-04-16"
 
 # Child Support Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 27 February 2014
 
 **Assent:** 16 April 2013
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -37,9 +37,19 @@ This Act is the Child Support Amendment Act 2013.
 
 (1) [Sections 6](#DLM4837603), [31](#DLM4837653), and [32](#DLM4837655) come into force on the day after the date of Royal assent.
 
-(2) The rest of this Act, except [Part 2](#DLM4071852), comes into force on 1 April 2014.
+(2) [Sections 18](#DLM4837640), [19](#DLM4837641), and 19A come into force on 1 April 2014.
 
-(3) [Part 2](#DLM4071852) comes into force on 1 April 2015.
+(3) Sections in [Part 1](#DLM4071717) not referred to in subsection (1) or (2) come into force on 1 April 2015.
+
+(4) [Part 2](#DLM4071852) comes into force on 1 April 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): replaced, on 27 February 2014, by [section 151](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933115) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 2(3): replaced, on 27 February 2014, by [section 151](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933115) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 2(4): inserted, on 27 February 2014, by [section 151](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933115) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM4071716"></a>
 
@@ -57,9 +67,15 @@ Sections 6, 31 & 32
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
-Part 1 (except sections 6, 31 & 32)
+Sections 18, 19 & 19A
 
 2015-04-01
+
+[Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
+
+Part 1 (except sections 6, 18, 19, 19A, 31, 32)
+
+2016-04-01
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
@@ -220,7 +236,13 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (3) A child who is enrolled at a registered school and attends it until the end of the school's academic year is deemed to be enrolled at and attending the school until 31 December in that year.
 >
-> (4) In relation to the child support year commencing on 1 April 2014, subsection (1) must be read as if the whole of paragraph (a) were replaced by a reference to a child under 19 years of age.
+> (4) In relation to the child support year commencing on 1 April 2015, subsection (1) must be read as if the whole of paragraph (a) were replaced by a reference to a child under 19 years of age.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 27 February 2014, by [section 152](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933116) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM4071759"></a>
 
@@ -464,7 +486,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (1) The formula for assessing the annual amount of child support payable under a formula assessment by a liable parent in a child support year in respect of a qualifying child is the parent's income percentage minus the parent's care cost percentage, multiplied by the child expenditure amount for the child. This formula can be expressed as—
 >
-> (i% – c%) × p
+> (i% − c%) × p
 >
 > where—
 >
@@ -504,11 +526,11 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > - (c) for a parent to whom section 36A applies (whether or not section 36 also applies),—
 >   - (i) the amount determined in accordance with the formula set out in section 30(1); or
 >   - (ii) if the multi-group cap applies, the amount determined under the multi-group cap applying to the child, but only if it is less than the amount referred to in subparagraph (i); or
->   - (iii) the amount payable in respect of a receiving carer under section 36A, but only if it is less than each of the amounts referred to in subparagraph (i) or (ii).
+>   - (iii) the amount payable in respect of a receiving carer under section 36A, but only if it is less thaneach of the amounts referred to in subparagraph (i) or (ii).
 >
 > (3) The **multi-group cap** for a child is the amount determined as follows:
 >
-> (100% – c%) × m
+> (100% − c%) × m
 >
 > where—
 >
@@ -554,7 +576,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > - (b) income referred to in section MB 11 of the Income Tax Act 2007 (income derived by dependent children):
 > - (c) income referred to in section MB 12 of the Income Tax Act 2007 (non-residents' foreign-sourced income of the person's spouse or partner).
 >
-> (2) However, for the purposes of an assessment of child support for the child support year commencing 1 April 2014 only, the adjustments referred to in subsection (1) must not be applied to a person's taxable income.
+> (2) However, for the purposes of an assessment of child support for the child support year commencing 1 April 2015 only, the adjustments referred to in subsection (1) must not be applied to a person's taxable income.
 >
 > (3) A person's taxable income must be taken to be their income from employment for the calendar year immediately preceding the start of the child support year if, in the most recent tax year,—
 >
@@ -702,6 +724,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 
 <details><summary>Amendment history</summary>
 
+- Section 12: amended, on 27 February 2014, by [section 153](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933117) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 12: amended, on 17 July 2013, by [section 169](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342412) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -1040,6 +1063,20 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 
 > (1A) For the purposes of subsection (1)(a), a liable person's income during a period of long-term imprisonment does not include any amounts received by the person during that imprisonment for, or in respect of, any time up to and including the day on which the period of imprisonment began.
 
+<a id="DLM5967315"></a>
+
+#### 19A Section 89F amended (Exemption does not apply at any time during child support year if income criteria not met at any time during relevant period)
+
+(1) In [section 89F(1)(a)(i)](../1991/142-child-support-act-1991.md#DLM254750), after “income”, insert “(subject to section 89C(1A))”.
+
+(2) In [section 89F(1)(a)(ii)](../1991/142-child-support-act-1991.md#DLM254750), after “income”, insert “(subject to sections 89C(1A) and 89D(1A))”.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 27 February 2014, by [section 154](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933118) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 ### Amendments to Part 6 (objections)
 
 <a id="DLM4071835"></a>
@@ -1284,7 +1321,7 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 
 [Section 16(6)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 is amended by omitting “section 25(1)(b)(iii)” and substituting “section 25(2)(b)”.
 
-2014-04-01
+2015-04-01
 
 [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660)
 
@@ -1300,7 +1337,7 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 > | --- |
 > | - (c) for child support purposes, details of the parentage, birth, and death of qualifying children or dependent children |
 
-2014-04-01
+2015-04-01
 
 [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
@@ -1341,7 +1378,7 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 >
 > #### 129 Financial support generally to be paid only by automatic deduction
 >
-> (1) All financial support that an automatic deduction person is required by this Act to pay on or after 1 April 2015 must be paid only by way of automatic deduction under Part 10 except insofar as the Commissioner considers that method inappropriate.
+> (1) All financial support that an automatic deduction person is required by this Act to pay on or after 1 April 2016 must be paid only by way of automatic deduction under Part 10 except insofar as the Commissioner considers that method inappropriate.
 >
 > (2) The Commissioner considers automatic deduction under Part 10 to be an inappropriate method of payment for some or all of the financial support specified in subsection (1) only if, and to the extent that, all or any of the following apply:
 >
@@ -1354,7 +1391,7 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 > (4) **Automatic deduction person**, in this section and section 130, means (subject to subsections (5) to (7)) a person who is 1 or more of the following:
 >
 > - (a) a person who is a PAYE or ACC income recipient, but only if or to the extent that he or she is not a person who is in receipt of a benefit specified in paragraph (c) or a grant specified in paragraph (d):
-> - (b) a person who, on or after 1 April 2015, defaults in a payment of financial support under this Act:
+> - (b) a person who, on or after 1 April 2016, defaults in a payment of financial support under this Act:
 > - (c) a person who is in receipt of a benefit under the Social Security Act 1964, the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, Part 6 of the War Pensions Act 1954, or the New Zealand Superannuation and Retirement Income Act 2001:
 > - (d) a person who is in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998.
 >
@@ -1363,7 +1400,7 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 > - (a) income specified in paragraph (a) of the definition of withholding income in section 2(1):
 > - (b) earnings related compensation (as defined in section 82(9) of the Tax Administration Act 1994).
 >
-> (6) A person mentioned in subsection (4)(a) to (d) is an automatic deduction person regardless of whether the person's liability to pay that financial support arises before, on, or after 1 April 2015.
+> (6) A person mentioned in subsection (4)(a) to (d) is an automatic deduction person regardless of whether the person's liability to pay that financial support arises before, on, or after 1 April 2016.
 >
 > (7) A person mentioned in subsection (4)(a), (c), and (d) is an automatic deduction person regardless of whether the person defaults or has defaulted in a payment or payments of that financial support.
 >
@@ -1371,7 +1408,7 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 >
 > #### 130 Payments to be made by other methods if automatic deduction not required or inappropriate
 >
-> All financial support that a person is required by this Act to pay on or after 1 April 2015 must be paid by a payment method or methods (other than automatic deduction under Part 10) acceptable to the Commissioner to the extent that either or both of the following apply:
+> All financial support that a person is required by this Act to pay on or after 1 April 2016 must be paid by a payment method or methods (other than automatic deduction under Part 10) acceptable to the Commissioner to the extent that either or both of the following apply:
 >
 > - (a) the person is not an automatic deduction person (as defined in section 129(4) to (7)):
 > - (b) the Commissioner under section 129(1) considers payment of financial support referred to in section 129(1) by way of automatic deduction under Part 10 to be inappropriate.
@@ -1446,6 +1483,10 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 
 <details><summary>Amendment history</summary>
 
+- Section 38: amended, on 27 February 2014, by [section 155(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 38: amended, on 27 February 2014, by [section 155(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 38: amended, on 27 February 2014, by [section 155(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 38: amended, on 27 February 2014, by [section 155(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 38: amended, on 5 December 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
@@ -1462,9 +1503,9 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 >
 > **Late payment penalties (initial and incremental)**
 >
-> (1) A person liable to pay a financial support debt (whether that debt is incurred before, on, or after 1 April 2015) is liable to pay to the Commissioner a penalty of the amount stated in subsection (2), (3), (4), (5), or (6) if—
+> (1) A person liable to pay a financial support debt (whether that debt is incurred before, on, or after 1 April 2016) is liable to pay to the Commissioner a penalty of the amount stated in subsection (2), (3), (4), (5), or (6) if—
 >
-> - (a) the time stated in that subsection (which is a time after the time at which all of the debt became due and payable) occurs on or after 1 April 2015; and
+> - (a) the time stated in that subsection (which is a time after the time at which all of the debt became due and payable) occurs on or after 1 April 2016; and
 > - (b) at the time stated in that subsection, some or all of the debt remains unpaid.
 >
 > **Initial late payment penalty: due date**
@@ -1516,6 +1557,12 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 >
 > This Act's provisions on a liable person's financial support debt (including, without limitation, sections 134 and 135 to 135N) also apply, in accordance with sections 151(2) and 151AA(5) and (6), to payees' debts arising from overpayments.
 
+<details><summary>Amendment history</summary>
+
+- Section 39: amended, on 27 February 2014, by [section 156](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933121) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 ### Amendments to Part 8 (relief from penalties)
 
 <a id="DLM4071872"></a>
@@ -1528,15 +1575,21 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 
 > **incremental penalty** means a penalty that is imposed—
 >
-> - (a) before 1 April 2015 under section 134(1)(b) or (c) (as repealed by the Child Support Amendment Act 2013); or
-> - (b) on or after 1 April 2015 under section 134(4), (5), or (6) (as substituted by the Child Support Amendment Act 2013)
+> - (a) before 1 April 2016 under section 134(1)(b) or (c) (as repealed by the Child Support Amendment Act 2013); or
+> - (b) on or after 1 April 2016 under section 134(4), (5), or (6) (as substituted by the Child Support Amendment Act 2013)
 >
 > **initial late payment penalty** means a penalty that is imposed—
 >
-> - (a) before 1 April 2015 under section 134(1)(a) (as repealed by the Child Support Amendment Act 2013); or
-> - (b) on or after 1 April 2015 under section 134(2) or (3) (as substituted by the Child Support Amendment Act 2013)
+> - (a) before 1 April 2016 under section 134(1)(a) (as repealed by the Child Support Amendment Act 2013); or
+> - (b) on or after 1 April 2016 under section 134(2) or (3) (as substituted by the Child Support Amendment Act 2013)
 
 .
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2): amended, on 27 February 2014, by [section 157](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933122) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Amendment to Part 8 (payment agreements)
 
@@ -1578,13 +1631,13 @@ The following heading and section are inserted after [section 135](../1991/142-c
 
 The following section is inserted after [section 135F](../1991/142-child-support-act-1991.md#DLM256047):
 
-> #### 135FA Discretionary relief from incremental penalties unpaid before agreement entered into on or after 1 April 2015
+> #### 135FA Discretionary relief from incremental penalties unpaid before agreement entered into on or after 1 April 2016
 >
 > (1) For the purposes of this section,—
 >
 > **initial debt**, in relation to a payment agreement, means the amount the liable person owes at the time that the agreement is entered into in respect of financial support and initial late payment penalties
 >
-> **payment agreement** means an agreement entered into on or after 1 April 2015 between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
+> **payment agreement** means an agreement entered into on or after 1 April 2016 between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
 >
 > - (a) the amount of the initial debt; and
 > - (b) the amount of financial support (if any) that the person will become liable to pay during the term of the payment agreement.
@@ -1595,6 +1648,13 @@ The following section is inserted after [section 135F](../1991/142-child-support
 > - (b) involve an inefficient use of the Commissioner's resources.
 >
 > (3) Before making a decision under subsection (2)(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 43: amended, on 27 February 2014, by [section 158(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933123) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 43: amended, on 27 February 2014, by [section 158(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933123) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM4071891"></a>
 
@@ -1636,12 +1696,12 @@ The following section is inserted after [section 135G](../1991/142-child-support
 
 [Section 135H](../1991/142-child-support-act-1991.md#DLM256055) is repealed and the following sections are inserted:
 
-> #### 135GB Relief from initial late payment penalty if full or substantial compliance with payment arrangement entered into or made on or after 1 April 2015 and within 3-month period
+> #### 135GB Relief from initial late payment penalty if full or substantial compliance with payment arrangement entered into or made on or after 1 April 2016 and within 3-month period
 >
 > (1) The Commissioner must write off an initial late payment penalty if satisfied that—
 >
-> - (a) that penalty was imposed in respect of a debt that is or includes the first payment of financial support payable by the liable person under a formula assessment, voluntary agreement, or order of the court issued or made before, on, or after 1 April 2015; and
-> - (b) a payment arrangement was entered into or made on or after 1 April 2015 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully or substantially complied with in accordance with subsection (5).
+> - (a) that penalty was imposed in respect of a debt that is or includes the first payment of financial support payable by the liable person under a formula assessment, voluntary agreement, or order of the court issued or made before, on, or after 1 April 2016; and
+> - (b) a payment arrangement was entered into or made on or after 1 April 2016 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully or substantially complied with in accordance with subsection (5).
 >
 > (2) The payment arrangement referred to in subsection (1)(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
 >
@@ -1662,12 +1722,12 @@ The following section is inserted after [section 135G](../1991/142-child-support
 >
 > (6) If an initial late payment penalty written off under subsection (1) has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the penalty paid.
 >
-> #### 135H Relief from initial late payment penalty if full compliance with payment arrangement entered into or made before 1 April 2015 and within 3-month period
+> #### 135H Relief from initial late payment penalty if full compliance with payment arrangement entered into or made before 1 April 2016 and within 3-month period
 >
 > (1) The Commissioner must write off an initial late payment penalty if satisfied that—
 >
-> - (a) that penalty was imposed in respect of a debt that is or includes the first payment of financial support payable by the liable person under a formula assessment, voluntary agreement, or order of the court issued or made before, on, or after 1 April 2015; and
-> - (b) a payment arrangement was entered into or made on or after 26 September 2006 and before 1 April 2015 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully complied with in accordance with subsection (5).
+> - (a) that penalty was imposed in respect of a debt that is or includes the first payment of financial support payable by the liable person under a formula assessment, voluntary agreement, or order of the court issued or made before, on, or after 1 April 2016; and
+> - (b) a payment arrangement was entered into or made on or after 26 September 2006 and before 1 April 2016 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully complied with in accordance with subsection (5).
 >
 > (2) The payment arrangement referred to in subsection (1)(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
 >
@@ -1687,6 +1747,15 @@ The following section is inserted after [section 135G](../1991/142-child-support
 > - (b) it is a deduction notice, and every one of the 2 or more deductions and payments specified in subsection (4) is made in accordance with that notice.
 >
 > (6) If an initial late payment penalty written off under subsection (1) has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the penalty paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 46: amended, on 27 February 2014, by [section 159(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933124) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 46: amended, on 27 February 2014, by [section 159(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933124) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 46: amended, on 27 February 2014, by [section 159(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933124) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 46: amended, on 27 February 2014, by [section 159(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933124) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Amendments to Part 8 (mandatory relief from incremental penalties)
 
@@ -1747,9 +1816,16 @@ The heading to [section 14](../1991/142-child-support-act-1991.md#DLM256538)8 is
 
 #### 52 Overpayments to payees
 
-(1) The heading to [section 151](../1991/142-child-support-act-1991.md#DLM256544) is amended by adding “**before 1 April 2015**”.
+(1) The heading to [section 151](../1991/142-child-support-act-1991.md#DLM256544) is amended by adding “**before 1 April 2016**”.
 
-(2) [Section 151(1)](../1991/142-child-support-act-1991.md#DLM256544) is amended by inserting “before 1 April 2015” before “paid an amount under any provision of this Part”.
+(2) [Section 151(1)](../1991/142-child-support-act-1991.md#DLM256544) is amended by inserting “before 1 April 2016” before “paid an amount under any provision of this Part”.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1): amended, on 27 February 2014, by [section 160(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933125) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 52(2): amended, on 27 February 2014, by [section 160(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933125) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM4837660"></a>
 
@@ -1757,9 +1833,9 @@ The heading to [section 14](../1991/142-child-support-act-1991.md#DLM256538)8 is
 
 The following section is inserted after [section 15](../1991/142-child-support-act-1991.md#DLM256544)1:
 
-> #### 151AA Overpayments to payees on or after 1 April 2015
+> #### 151AA Overpayments to payees on or after 1 April 2016
 >
-> (1) This subsection applies to an amount that on or after 1 April 2015 is paid to a payee under any provision of this Part if—
+> (1) This subsection applies to an amount that on or after 1 April 2016 is paid to a payee under any provision of this Part if—
 >
 > - (a) the payee was not entitled to be paid the amount; or
 > - (b) the amount is, because of a subsequent variation in the liability of the liable person, repayable by the Commissioner to the liable person; or
@@ -1784,6 +1860,13 @@ The following section is inserted after [section 15](../1991/142-child-support-a
 > (7) The Commissioner must notify the payee in writing of a determination under subsection (6), and the determination may be combined with an assessment under subsection (3).
 >
 > (8) If the payee is entitled to receive further payments under any provision of this Part, the amount of the debt due to the Crown by the payee may be recovered by reducing such of those payments by such amount as is determined in writing by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: amended, on 27 February 2014, by [section 161(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933126) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 53: amended, on 27 February 2014, by [section 161(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933126) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM4837662"></a>
 
@@ -1900,18 +1983,26 @@ The following sections are inserted after [section 180](../1991/142-child-suppor
 
 #### 62 New section 276 substituted
 
-Section 276 (as added by [section 31](#DLM4837653) of this Act) is repealed and the following section substituted:
+Section 276 (as added by [section 31](#DLM4837653) of this Act and amended by the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014) is repealed and the following section substituted:
 
 > #### 276 Transitional and savings provisions relating to amendments to Act
 >
-> (1) The transitional and savings provisions set out in Schedule 1, which relate to amendments to this Act that come into force on and after 1 April 2014, have effect for the purposes of this Act.
+> (1) The transitional and savings provisions set out in Schedule 1, which relate to amendments to this Act that come into force on and after 1 April 2015, have effect for the purposes of this Act.
 >
 > (2) The transitional and savings provisions relating to, or to the provisions of, the amendment Acts specified in the first column of the following table are set out in the Parts of Schedule 1 specified in the second column of that table:
 >
 > | **Amendment Act or provisions of it** | **Schedule 1 Part** |
 > | --- | --- |
-> | Child Support Amendment Act 2013: Part 1 (except sections 6, 31, and 32) | Part 1 |
+> | Child Support Amendment Act 2013: Part 1 (except sections 6, 18, 19, 19A, 31, and 32) | Part 1 |
 > | Child Support Amendment Act 2013: Part 2 | Part 2 |
+
+<details><summary>Amendment history</summary>
+
+- Section 62: amended, on 27 February 2014, by [section 162(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933127) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 62: amended, on 27 February 2014, by [section 162(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933127) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 62: amended, on 27 February 2014, by [section 162(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933127) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Amendments to Schedule 1
 
@@ -1921,34 +2012,52 @@ Section 276 (as added by [section 31](#DLM4837653) of this Act) is repealed and 
 
 (1) [Schedule 1](#DLM4837678) (as inserted by [section 32](#DLM4837655) of this Act) is amended by inserting the following Part heading before clause 1:
 
-> ## Part 1 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2014
+> ## Part 1 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2015
 
 .
 
 (2) [Schedule 1](#DLM4837678) (as inserted by [section 32](#DLM4837655) of this Act) is amended by adding the following Part:
 
-> ## Part 2 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2015
+> ## Part 2 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2016
 >
 > #### 9 Amendments to Part 7 (grounds for departure from formula assessment)
 >
-> Section 105(2)(d), (7), and (8) (as substituted or added on 1 April 2015 by the Child Support Amendment Act 2013) apply only to the following made on or after 1 April 2015:
+> Section 105(2)(d), (7), and (8) (as substituted or added on 1 April 2016 by the Child Support Amendment Act 2013) apply only to the following made on or after 1 April 2016:
 >
 > - (a) applications under section 96B:
 > - (b) applications under section 104.
 >
-> #### 10 Amendments to Part 8 (penalties imposed under section 134 before 1 April 2015)
+> #### 10 Amendments to Part 8 (penalties imposed under section 134 before 1 April 2016)
 >
-> (1) Section 134 (as substituted on 1 April 2015 by the Child Support Amendment Act 2013) does not limit or affect a person's liability to pay any penalties imposed in respect of the same debt under section 134 (as in force before 1 April 2015).
+> (1) Section 134 (as substituted on 1 April 2016 by the Child Support Amendment Act 2013) does not limit or affect a person's liability to pay any penalties imposed in respect of the same debt under section 134 (as in force before 1 April 2016).
 >
-> (2) The reference in section 134(1) (as substituted on 1 April 2015) to a financial support debt incurred before 1 April 2015 includes any initial late payment penalties or incremental penalties or both that are imposed under section 134(1) (as in force before 1 April 2015) in respect of, and that are deemed under section 134(2) (as in force before 1 April 2015) to be of the same nature as, that debt.
+> (2) The reference in section 134(1) (as substituted on 1 April 2016) to a financial support debt incurred before 1 April 2016 includes any initial late payment penalties or incremental penalties or both that are imposed under section 134(1) (as in force before 1 April 2016) in respect of, and that are deemed under section 134(2) (as in force before 1 April 2016) to be of the same nature as, that debt.
 >
-> (3) An initial late payment penalty (seventh day after due date) under section 134(3) (as substituted on 1 April 2015) must not be imposed on a financial support debt on which an initial late payment penalty under section 134(1)(a) (as in force before 1 April 2015) was imposed on or after 25 March 2015.
+> (3) An initial late payment penalty (seventh day after due date) under section 134(3) (as substituted on 1 April 2016) must not be imposed on a financial support debt on which an initial late payment penalty under section 134(1)(a) (as in force before 1 April 2016) was imposed on or after 25 March 2016.
 >
-> (4) Section 134(4) (as substituted on 1 April 2015) applies to a financial support debt on which an initial late payment penalty under section 134(1)(a) (as in force before 1 April 2015) was imposed on or after 1 March 2015.
+> (4) Section 134(4) (as substituted on 1 April 2016) applies to a financial support debt on which an initial late payment penalty under section 134(1)(a) (as in force before 1 April 2016) was imposed on or after 1 March 2016.
 >
-> (5) Section 134(5) or (6) (as substituted on 1 April 2015) applies (as the case requires) to a financial support debt on which an incremental penalty under (as the case requires) section 134(1)(b) or (c) (as in force before 1 April 2015) was imposed on or after 1 March 2015.
+> (5) Section 134(5) or (6) (as substituted on 1 April 2016) applies (as the case requires) to a financial support debt on which an incremental penalty under (as the case requires) section 134(1)(b) or (c) (as in force before 1 April 2016) was imposed on or after 1 March 2016.
 >
-> (6) The Commissioner may, in the Commissioner's discretion, grant relief from initial late payment penalties, incremental penalties, or both, imposed on a person under section 134 (as substituted on 1 April 2015) if satisfied that the relief is necessary or desirable to prevent unfairness arising from corresponding equivalent penalties also having been imposed on the person under section 134 (as in force before 1 April 2015).
+> (6) The Commissioner may, in the Commissioner's discretion, grant relief from initial late payment penalties, incremental penalties, or both, imposed on a person under section 134 (as substituted on 1 April 2016) if satisfied that the relief is necessary or desirable to prevent unfairness arising from corresponding equivalent penalties also having been imposed on the person under section 134 (as in force before 1 April 2016).
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1): amended, on 27 February 2014, by [section 163(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(7)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(7)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(8)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(8)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(9)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(9)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(2): amended, on 27 February 2014, by [section 163(10)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM4837678"></a>
 
@@ -2226,12 +2335,6 @@ Subsection (3): repeal.
 #### Section 87(3)(d)
 
 Omit “to the acceptance of an application for” and substitute “to a”.
-
-<a id="DLM4837706"></a>
-
-#### Section 89F(1)(a)(ii)
-
-Insert after “income”, “(subject to sections 89C(1A) and 89D(1A))”.
 
 <a id="DLM4071955"></a>
 
@@ -2646,6 +2749,7 @@ Subsection (9): omit “returns of income supplied by” and substitute “incom
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 27 February 2014, by [section 164](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933129) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 3: amended, on 17 July 2013, by [section 171](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342416) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -2658,13 +2762,15 @@ This is a reprint of the Child Support Amendment Act 2013 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 150–164](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933114)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
