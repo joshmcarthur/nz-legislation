@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 July 2013
+**Version as at:** 27 February 2014
 
 **Assent:** 7 May 2004
 
@@ -66615,7 +66615,7 @@ short-term agreement for the sale and purchase of property or services means an 
   - (ib) *\[Repealed\]*
   - (ii) a company that is not a unit trust, is not resident in New Zealand, and is established mainly for the purpose of providing retirement benefits to members or relatives of members who are natural persons; or
   - (iii) an arrangement constituted under an Act of the Parliament of New Zealand, other than the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), mainly for the purpose of providing retirement benefits to natural persons; or
-  - (iv) an arrangement constituted under the legislation of a country, territory, state, or local authority outside New Zealand mainly for the purpose of providing retirement benefits to natural persons; and
+  - (iv) an arrangement constituted under the legislation of a country, territory, state, or local authority outside New Zealand mainly for the purpose of providing retirement benefits to natural persons other than retirement benefits resembling New Zealand superannuation; and
 - (b) when referring to a superannuation scheme that is a trust, means the trustees of the scheme
 
 **superannuitant** means a New Zealand superannuitant
@@ -67431,6 +67431,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **stapled debt security**: inserted (with effect on 25 February 2008), on 6 October 2009, by [section 844(30)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **superannuation scheme** paragraph (a)(ib): repealed, on 19 December 2007, by [section 12(10)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - superannuation scheme: paragraph (a)(ib) of this definition was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section OB 1 **superannuation scheme** paragraph (a)(iv): amended (with effect on 1 April 2005), on 27 February 2014, by [section 142](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747979) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 1 **surrender**: inserted, on 26 September 2008, by [section 66(11)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **taxable period**: substituted, on 1 October 2007, by [section 191(65)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **third instalment date**: repealed, on 1 October 2007, by [section 191(66)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -82353,7 +82354,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. The eprint incorporates all the amendments to the Act as at 17 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2004. The eprint incorporates all the amendments to the Act as at 27 February 2014. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -82362,6 +82363,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [section 142](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747979)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 152–160](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166159)
 
