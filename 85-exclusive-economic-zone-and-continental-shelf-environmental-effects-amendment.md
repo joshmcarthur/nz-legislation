@@ -9,11 +9,19 @@ assent: "2013-10-22"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/85/en/2013-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/85/en/2014-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 February 2014
 
 **Assent:** 22 October 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,17 +37,23 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
 
+<details><summary>Amendment history</summary>
+
+- Section 2: Sections 4(2), 5(1), 13(1), 15, 18, 25–32, 34–38, 43, 45, and 46 brought into force, on 28 February 2014, by the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/42-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5933800) (LI 2014/42).
+
+</details>
+
 <a id="DLM5644765"></a>
 
 #### 3 Principal Act
 
 This Act amends the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) (the **principal Act**).
 
-OIC
+OIC LI 2015/227 2015-10-31
 
 [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
 
-This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates. NB. Section 47(1) of this Act which amends the Maritime Transport Act 1994 comes into force by OIC.
+This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates. NB. Section 47(1) of this Act which amends the Maritime Transport Act 1994 comes into force by OIC. LI 2015/227 brings in force all remaining provisions not yet in force.
 
 OIC SR 2014/42 2014-02-28
 
@@ -167,8 +181,6 @@ Sections 4(2), 5(1), 13(1), 15, 18, 25–32, 34–38, 43, 45, 46 into force on 2
 > - (a) in relation to the exclusive economic zone and continental shelf, means an activity described in section 20 or subpart 2 of Part 2; and
 > - (b) in relation to the sea above the continental shelf beyond the outer limits of the exclusive economic zone, means an activity described in subpart 2 of Part 2
 
-.
-
 (3) In [section 4(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955436), definition of **applicant**, after “section 38”, insert “or 87B”.
 
 (4) In [section 4(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955436), replace the definition of **marine consent** or **consent** with:
@@ -178,19 +190,13 @@ Sections 4(2), 5(1), 13(1), 15, 18, 25–32, 34–38, 43, 45, 46 into force on 2
 > - (a) a marine consent granted under section 62; or
 > - (b) an emergency dumping consent, a marine discharge consent, or a marine dumping consent
 
-.
-
 (5) In [section 4(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955436), definition of **structure**, replace paragraph (b) with:
 
 > - (b) includes an offshore installation, an artificial island, or a floating platform; but
 
-.
-
 (6) In [section 4(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955436), replace the definition of **waste or other matter** with:
 
 > **waste or other matter** means material and substances of any kind, form, or description
-
-.
 
 <a id="DLM5644811"></a>
 
@@ -559,8 +565,6 @@ In the cross-heading above [section 27](../2012/72-exclusive-economic-zone-and-c
 (3) Replace [section 27(1)(b)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956172) with:
 
 > - (b) the effects of the activities referred to in paragraph (a), including effects that occur in the territorial sea or in the sea above and beyond the continental shelf:
-
-.
 
 (4) In [section 27(2)(d)(i)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956172), replace “section 21, 22, or 23” with “section 21, 22, or 23”.
 
@@ -995,8 +999,6 @@ Replace [section 94(2)(b)](../2012/72-exclusive-economic-zone-and-continental-sh
 
 > - (b) one application must be publicly notified, but not the other; or
 
-.
-
 <a id="DLM5644739"></a>
 
 #### 36 Section 96 amended (Environmental Protection Authority to administer process)
@@ -1032,8 +1034,6 @@ Replace [section 94(2)(b)](../2012/72-exclusive-economic-zone-and-continental-sh
 > - (c) section 149R (which requires the board to produce a final report), but not subsections (3)(e) and (f) and (4)(b) and (c):
 > - (d) section 149RA(1) and (2) (which allows the board to make minor corrections to board decisions and resource consents):
 > - (da) section 149S (which allows the Minister to extend the time by which the board must report), but not subsection (4)(b):
-
-.
 
 (3) After [section 99(5)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956274), insert:
 
@@ -1371,9 +1371,6 @@ After [section 164](../2012/72-exclusive-economic-zone-and-continental-shelf-env
 > - (h) rule 200.23(1) and (3), as if in each case paragraph (b) were replaced with:
 >   > - (b) the Environmental Protection Authority and the Director, if the spill occurs in the exclusive economic zone; or
 >   > - (c) the Director, if the spill occurs beyond the exclusive economic zone,
->
->   :
->
 > - (i) rule 200.24 as if the reference to the Director in subrule (2)(a) included a reference to the Environmental Protection Authority:
 > - (j) rule 200.25 as if the reference to the Director in subrule (2) were a reference to the Environmental Protection Authority.
 >
@@ -1403,8 +1400,6 @@ After [section 167](../2012/72-exclusive-economic-zone-and-continental-shelf-env
 >
 > 2000 No 91 s 114
 
-.
-
 <a id="DLM5644750"></a>
 
 #### 46 New Schedule inserted
@@ -1419,7 +1414,7 @@ After [section 177](../2012/72-exclusive-economic-zone-and-continental-shelf-env
 
 (2) Amend the Marine Protection Rules: Part 180 in the manner set out in [Part 2](#DLM5644984) of Schedule 1.
 
-OIC
+OIC LI 2015/227 2015-10-31
 
 [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)
 
@@ -1450,8 +1445,6 @@ In [section 222(1)](../1994/104-maritime-transport-act-1994.md#DLM336955), inser
 > **New Zealand structure** has the meaning given in section 257
 >
 > **structure** has the meaning given in section 257
-
-.
 
 In [section 222(1)](../1994/104-maritime-transport-act-1994.md#DLM336955), definition of **marine protection document**, paragraph (a), replace “section 262” with “section 262 or 262A”.
 
@@ -1496,8 +1489,6 @@ In [section 225](../1994/104-maritime-transport-act-1994.md#DLM337265), insert i
 > - (c) the taking or extraction of minerals from the sea or seabed, and associated processing of those minerals
 >
 > **mining discharge**, in relation to a harmful substance, means a discharge made as an integral part of, or as a direct result of, mining activity
-
-.
 
 In [section 225](../1994/104-maritime-transport-act-1994.md#DLM337265), definition of **pollution incident**, after “Resource Management Act 1991”, insert “or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012”.
 
@@ -1676,8 +1667,6 @@ Replace the [Part 21](../1994/104-maritime-transport-act-1994.md#DLM337351) head
 
 > ## Part 21 Protection of marine environment beyond New Zealand continental waters from dumping, incineration, and storing of wastes
 
-.
-
 <a id="DLM5644951"></a>
 
 #### Section 257
@@ -1693,8 +1682,6 @@ In [section 257](../1994/104-maritime-transport-act-1994.md#DLM337352), insert i
 > - (c) a company registered under the Companies Act 1993
 >
 > **structure** includes an offshore installation, artificial island, or floating platform, but does not include a submarine pipeline
-
-.
 
 <a id="DLM5644958"></a>
 
@@ -1725,8 +1712,6 @@ After [section 257](../1994/104-maritime-transport-act-1994.md#DLM337352), inser
 Replace [section 258(c)](../1994/104-maritime-transport-act-1994.md#DLM337379) with:
 
 > - (c) dumped from any ship or aircraft into the sea above the continental shelf beyond the outer limits of the exclusive economic zone; or
-
-.
 
 Repeal [section 258(d)](../1994/104-maritime-transport-act-1994.md#DLM337379).
 
@@ -1887,8 +1872,6 @@ After [section 272(1)(e)(iv)](../1994/104-maritime-transport-act-1994.md#DLM3376
 > - (v) section 20B or 20C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 > - (vi) any regulations made under section 29A or 29B of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
-.
-
 <a id="DLM5644973"></a>
 
 #### Section 276
@@ -1924,8 +1907,6 @@ Replace [section 389(1)(g)](../1994/104-maritime-transport-act-1994.md#DLM338337
 > - (gb) to authorise the Director to specify the duration of a permit granted under section 262 or 262A by reference to—
 >   - (i) a period of time that must be no longer than the maximum duration specified for the permit under paragraph (ga) (if one is specified); or
 >   - (ii) the duration of the dumping operation authorised by the permit:
-
-.
 
 <a id="DLM5644977"></a>
 
@@ -2108,12 +2089,20 @@ Replace rule 180.12 with:
 >
 > (3) The EPA must provide copies of the advice or information to the applicant.
 
-**Legislative history**
+**Reprints notes**
 
-2013-09-24 Divided from Marine Legislation Bill (Bill 58–2) by committee of the whole House as Bill 58–3B
+### 1 General
 
-2013-10-15 Third reading
+This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-10-22 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry for the Environment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/42-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5933800) (LI 2014/42)
