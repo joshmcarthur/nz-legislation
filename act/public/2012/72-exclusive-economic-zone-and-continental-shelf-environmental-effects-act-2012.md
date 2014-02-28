@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2014-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 28 February 2014
 
 **Assent:** 3 September 2012
 
@@ -103,7 +103,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (b) matters that the Minister must take into account in developing regulations; and
 - (c) information principles that apply to the Minister in developing regulations.
 
-(8) [Subpart 2](#DLM3956187) sets out the standard process for applying for a marine consent and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
+(8) [Subpart 2](#DLM3956187) sets out the standard process for applying for a marine consent for a non-notified activity, the standard process for applying for a marine consent for a publicly notifiable activity, and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
 
 (9) [Subpart 3](#DLM3956244) sets out the process for applying for consent for an activity that straddles the boundary between the territorial sea and the exclusive economic zone, including a cross-boundary activity that includes a matter of national significance.
 
@@ -133,6 +133,12 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 (14) [Subpart 3](#DLM3956357) makes a number of amendments to other Acts.
 
+<details><summary>Amendment history</summary>
+
+- Section 3(8): amended, on 28 February 2014, by [section 4(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM3955436"></a>
 
 #### 4 Interpretation
@@ -155,11 +161,29 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **Crown organisation** has the same meaning as in [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
 
+**customary marine title group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+**discharge**—
+
+- (a) includes any release, disposal, spilling, leaking, pumping, emitting, or emptying; but
+- (b) does not include dumping
 
 **discretionary activity** means an activity that is a discretionary activity under [section 36(1)](#DLM3956185)
 
 **disturb** includes excavate, drill, tunnel, or dredge
+
+**dumping**—
+
+- (a) means,—
+  - (i) in relation to waste or other matter, its deliberate disposal or storage; and
+  - (ii) in relation to a ship, an aircraft, or a structure, its deliberate disposal or abandonment; but
+- (b) does not include—
+  - (i) the disposal into the sea of waste or other matter from a ship, an aircraft, or a structure, or the equipment of a ship, an aircraft, or a structure, if the disposal is incidental to, or derived from, the normal operation of the ship, aircraft, structure, or equipment; or
+  - (ii) the disposal or storage of waste or other matter directly arising from, or related to, a mining activity
+
+**emergency dumping consent** means a marine consent granted under section 20H
 
 **enforcement officer** means an enforcement officer appointed under [section 138](#DLM3956320)
 
@@ -185,7 +209,14 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (e) the settlement of a contemporary claim under the Treaty of Waitangi as provided for in an Act, including the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432):
 - (f) a protected customary right or customary marine title recognised under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
 
+**harmful substance** means any substance specified as a harmful substance by regulations made under this Act
+
 **impact assessment** means the impact assessment described in [section 39](#DLM3956190)
+
+**incinerate at sea**—
+
+- (a) means to deliberately dispose of waste or other matter by thermal destruction on board a ship or a structure at sea; but
+- (b) does not include incinerating on board a ship or structure at sea waste or other matter that has been generated during the normal operation of a ship or a structure while at sea
 
 **information** includes analysis
 
@@ -195,6 +226,20 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **marine consent** or **consent** means a consent granted under [section 62](#DLM3956214)
 
+**marine discharge consent** means a marine consent granted under section 87F to discharge harmful substances
+
+**marine dumping consent** means a marine consent granted under section 87F to dump waste or other matter
+
+**mineral** has the meaning given in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
+
+**mining activity** means an activity carried out for, or in connection with,—
+
+- (a) the identification of areas of the seabed likely to contain mineral deposits; or
+- (b) the identification of mineral deposits; or
+- (c) the taking or extraction of minerals from the sea or seabed, and associated processing of those minerals
+
+**mining discharge**, in relation to a harmful substance, means a discharge made as an integral part of, or as a direct result of, a mining activity
+
 **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **natural resources**,—
@@ -202,7 +247,28 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (a) in relation to the exclusive economic zone, includes seabed, subsoil, water, air, minerals, and energy, and all forms of organisms (whether native to New Zealand or introduced); and
 - (b) in relation to the continental shelf, means the mineral and other non-living resources of the seabed and subsoil and sedentary species
 
+**New Zealand ship**—
+
+- (a) means a ship that is registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); and
+- (b) includes a ship that is not registered under that Act but that is required or entitled to be registered under that Act
+
+**New Zealand structure** means a structure that is owned by—
+
+- (a) a New Zealand citizen; or
+- (b) a person ordinarily resident in New Zealand; or
+- (c) a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+
+**non-notified activity** means a discretionary activity that—
+
+- (a) is described in regulations as non-notified; or
+- (b) is an activity for which regulations provide that an application for a marine consent is not to be publicly notified
+
 **notice of review** means a notice served under [section 78](#DLM3956233)
+
+**offshore installation**—
+
+- (a) includes an artificial structure used or intended to be used in or on, or anchored or attached to, the seabed for the purpose of the exploration for, or the exploitation or associated processing of, any mineral; but
+- (b) does not include a ship or a pipeline
 
 **permitted activity** means an activity that is permitted under [section 35(1)](#DLM3956184)
 
@@ -212,12 +278,18 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **prohibited activity** means an activity that is prohibited under [section 37(1)](#DLM3956186)
 
+**protected customary rights group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **public notice** means a notice—
 
 - (a) published in a daily newspaper in—
   - (i) each of the cities of Auckland, Wellington, Christchurch, and Dunedin; and
   - (ii) the region adjacent to the area that is the subject of an application for a marine consent; and
 - (b) which must also be published on the EPA's Internet site
+
+**publicly notifiable activity** means a discretionary activity other than emergency dumping or a non-notified activity
+
+**radioactive waste or other radioactive matter** means any waste or other matter that contains any radioactive material within the meaning of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
 
 **regional council**—
 
@@ -234,6 +306,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (b) are unable to move except in constant physical contact with the seabed or subsoil
 
 **serve** means serve in accordance with [section 148](#DLM3956339) or [149](#DLM3956340), and **service** has a corresponding meaning
+
+**ship** has the meaning given in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **standard** means a standard prescribed by regulations made under [section 27](#DLM3956172)
 
@@ -258,11 +332,19 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (a) falls within the definition of threatened species in [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993; or
 - (b) is declared to be a threatened species or an at-risk species by the Minister of Conservation under [section 19](#DLM4464007)
 
+**toxic or hazardous waste** means any waste or other matter specified as toxic or hazardous waste by regulations made under this Act
+
 **wāhi tapu** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
 
 **warship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **waste or other matter** has the same meaning as in [section 257](../1994/104-maritime-transport-act-1994.md#DLM337352) of the Maritime Transport Act 1994.
+
+**working day** means a day of the week other than—
+
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
 (2) The following terms have the same meanings as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
 
@@ -270,6 +352,32 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (b) **iwi authority**:
 - (c) **region**:
 - (d) **tikanga Māori**.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **customary marine title group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **discharge**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **dumping**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **emergency dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **harmful substance**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **incinerate at sea**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **marine discharge consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **marine dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **mineral**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **mining activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **mining discharge**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **New Zealand ship**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **New Zealand structure**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **non-notified activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **offshore installation**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **protected customary rights group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **publicly notifiable activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **radioactive waste or other radioactive matter**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **ship**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **toxic or hazardous waste**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **working day**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956137"></a>
 
@@ -673,7 +781,7 @@ To avoid doubt,—
 
 #### 27 Regulations prescribing standards, methods, or requirements
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe technical standards, methods, or requirements for—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe requirements, methods, or technical standards for—
 
 - (a) activities that are carried out in the exclusive economic zone or in or on the continental shelf:
 - (b) the effects of activities carried out in the exclusive economic zone or in or on the continental shelf, including effects that occur in the territorial sea or in the waters above and beyond the continental shelf:
@@ -690,6 +798,12 @@ To avoid doubt,—
   - (iii) provide for any other matters necessary for facilitating or ensuring an orderly transition when applicable regulations are amended or replaced.
 
 (3) However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of [sections 32 to 34](#DLM3956179) have been met.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 28 February 2014, by [section 13(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956173"></a>
 
@@ -729,6 +843,128 @@ To avoid doubt,—
 - (a) the activity has or is likely to have adverse effects on the environment or an existing interest that are significant in the circumstances; and
 - (b) it is more appropriate for the adverse effects of the activity to be considered in relation to an application for a marine consent.
 
+### Regulation of discharges and dumping
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5965677"></a>
+
+#### 29A Regulations for discharges and dumping
+
+(1) This section applies to the exclusive economic zone, continental shelf, and the waters above the continental shelf beyond the outer limits of the exclusive economic zone.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that—
+
+- (a) prescribe requirements, methods, or technical standards for the discharge of harmful substances, the dumping of waste or other matter, and the effects of the discharge or dumping:
+- (b) in relation to a harmful substance,—
+  - (i) prohibit its discharge; or
+  - (ii) allow the discharge without a marine consent or describe the discharge as permitted; or
+  - (iii) allow the discharge with a marine consent or describe the discharge as discretionary:
+- (c) in relation to the dumping of specified waste or other matter (other than emergency dumping),—
+  - (i) prohibit the dumping; or
+  - (ii) allow the dumping with a marine consent or describe the dumping as discretionary.
+
+(3) However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of [sections 32](#DLM3956179) and 34A have been met.
+
+(4) The regulations may—
+
+**Harmful substances**
+
+- (a) prescribe a substance to be a harmful substance:
+- (b) in relation to an offshore installation, regulate—
+  - (i) the removal or retention on board of a harmful substance:
+  - (ii) the stowage, packaging, containment, marking, labelling, documentation, and notification of a harmful substance carried in packaged form:
+  - (iii) plans for emergencies involving a harmful substance:
+- (c) prescribe requirements and procedures for the discharge of water produced from geologic formations by a mining activity:
+
+**Waste and other matter**
+
+- (d) prescribe waste or other matter to be toxic or hazardous waste:
+- (e) specify the matters an applicant for a marine dumping consent must include in the impact assessment for the activity, in addition to the matters required by [section 39](#DLM3956190):
+- (f) specify sites at which burial at sea may be approved:
+- (g) specify criteria to be considered in deciding an application for a marine dumping consent or an application to change or cancel a condition of a marine dumping consent.
+
+(5) Regulations may apply to different classes of persons, ships involved in mining activities, offshore installations, or submarine pipelines.
+
+(6) Despite subsection (2)(b)(ii), the regulations must not provide for the discharge of a harmful substance to be a permitted activity if, in the Minister's opinion,—
+
+- (a) the activity has or is likely to have adverse effects on the environment or an existing interest that are significant in the circumstances; and
+- (b) it is more appropriate for the adverse effects of the activity to be considered in relation to an application for a marine consent.
+
+(7) [Section 27(2)](#DLM3956172) applies to regulations made under subsection (2)(a).
+
+(8) [Section 29(2) and (3)](#DLM3956174) applies to the regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5965678"></a>
+
+#### 29B Regulations for emergency dumping
+
+(1) This section applies to the exclusive economic zone, continental shelf, and the waters above the continental shelf beyond the outer limits of the exclusive economic zone.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe requirements, methods, or technical standards for emergency dumping of waste or other matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 29B: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5965679"></a>
+
+#### 29C Regulations implementing international obligations
+
+(1) Regulations may be made under [section 29A](#DLM5965677) to—
+
+- (a) implement New Zealand's international obligations relating to the exclusive economic zone, continental shelf, or the sea above the continental shelf beyond the outer limits of the exclusive economic zone:
+- (b) enable New Zealand to become a party to an international convention, protocol, or agreement relating to the protection of the marine environment:
+- (c) implement international practices and standards relating to the protection of the marine environment recommended by the International Maritime Organization.
+
+(2) This section does not limit [section 29A](#DLM5965677).
+
+<details><summary>Amendment history</summary>
+
+- Section 29C: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Non-notified activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5965681"></a>
+
+#### 29D Non-notified activities
+
+(1) Regulations may describe any discretionary activity as non-notified or provide that an application for a marine consent for an activity is not to be publicly notified.
+
+(2) Regulations must only provide that a discretionary activity is to be non-notified if, in the Minister's opinion,—
+
+- (a) the activity has a low probability of significant adverse effects on the environment or existing interests; and
+- (b) the activity is—
+  - (i) routine or exploratory in nature; or
+  - (ii) an activity of brief duration; or
+  - (iii) a dumping activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 29D: inserted, on 28 February 2014, by [section 15](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644850) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 ### Regulations generally
 
 <a id="DLM3956176"></a>
@@ -762,7 +998,7 @@ To avoid doubt,—
 
 #### 32 Process for developing or amending regulations
 
-(1) Before making a recommendation to the Governor-General under [section 27](#DLM3956172) or [30(1)(a)](#DLM3956176) or (c), the Minister must comply with subsection (2).
+(1) Before making a recommendation to the Governor-General under [section 27](#DLM3956172) or [30(1)(a) or (c)](#DLM3956176), the Minister must comply with subsection (2).
 
 (2) The Minister must—
 
@@ -775,7 +1011,7 @@ To avoid doubt,—
 
 <a id="DLM3956180"></a>
 
-#### 33 Matters to be considered for regulations
+#### 33 Matters to be considered for regulations under section 27
 
 (1) This section and [section 34](#DLM4464016) apply when the Minister is developing regulations for the purposes of [section 27](#DLM3956172).
 
@@ -797,8 +1033,15 @@ To avoid doubt,—
 - (h) the efficient use and development of natural resources; and
 - (i) the nature and effect of other marine management regimes; and
 - (j) best practice in relation to an industry or activity; and
-- (k) in relation to whether an activity is classified as permitted or discretionary, the desirability of allowing the public to be heard in relation to the activity or type of activity; and
+- (k) in relation to whether an activity is classified as permitted, discretionary, non-notified, or publicly notifiable, the desirability of allowing the public to be heard in relation to the activity or type of activity; and
 - (l) any other relevant matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 33 heading: amended, on 28 February 2014, by [section 18(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644719) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 33(3)(k): amended, on 28 February 2014, by [section 18(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644719) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM4464016"></a>
 
@@ -931,6 +1174,23 @@ After receiving an application for a marine consent, the Environmental Protectio
 - (a) the day on which the EPA receives the information:
 - (b) the date on which the submitter makes a submission.
 
+<a id="DLM5966102"></a>
+
+#### 42A Joint processing and decision making on related applications
+
+(1) This section applies if the Environmental Protection Authority receives more than 1 application for a marine consent in relation to the same proposal (**related applications**) and at least 1 of the applications must be publicly notified under [section 45(2)](#DLM3956196).
+
+(2) The EPA may extend a time period that applies to the processing of an application for a non-notified activity in order to ensure that—
+
+- (a) the application and a related application are heard (if both are to be heard) at the same time and place:
+- (b) the EPA makes its decisions on the related applications on the same date.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 28 February 2014, by [section 25](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644721) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM3956194"></a>
 
 #### 43 Response to request
@@ -954,14 +1214,14 @@ After receiving an application for a marine consent, the Environmental Protectio
 
 <a id="DLM3956195"></a>
 
-#### 44 Environmental Protection Authority may obtain advice
+#### 44 Environmental Protection Authority may obtain advice or information
 
 (1) The Environmental Protection Authority may—
 
 - (a) commission an independent review of the impact assessment:
 - (b) commission any person to provide a report on a matter described in paragraph (d):
 - (c) seek advice from the Māori Advisory Committee on any matter related to the application:
-- (d) seek advice from any person on any aspect of—
+- (d) seek advice or information from any person on any aspect of—
   - (i) an application for a marine consent; or
   - (ii) the activity to which an application relates.
 
@@ -972,6 +1232,79 @@ After receiving an application for a marine consent, the Environmental Protectio
 (4) The applicant for a consent may object under [section 101](#DLM3956279) to a decision to commission a review or a report, or to seek advice.
 
 (5) The EPA must, as soon as is reasonably practicable after receiving the advice or report (including a report on the results of a review), notify the applicant and every submitter that the advice or report is available at the EPA's office.
+
+<details><summary>Amendment history</summary>
+
+- Section 44 heading: amended, on 28 February 2014, by [section 26(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644724) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 44(1)(d): amended, on 28 February 2014, by [section 26(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644724) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Disclosure and hearings of applications for marine consents for non-notified activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5966109"></a>
+
+#### 44A Copy of consent applications for non-notified activities
+
+If the Environmental Protection Authority is satisfied that an application for a marine consent for a non-notified activity is complete, the EPA—
+
+- (a) must serve a copy of the application on any of the following that the EPA considers may be affected by the application:
+  - (i) iwi authorities:
+  - (ii) customary marine title groups:
+  - (iii) protected customary rights groups:
+- (b) may serve a copy of the application on the following if the EPA considers it appropriate in the circumstances:
+  - (i) Ministers with responsibilities that may be affected by the activity for which consent is sought:
+  - (ii) Maritime New Zealand:
+  - (iii) other persons that the EPA considers have existing interests that may be affected by the application:
+  - (iv) regional councils whose regions may be affected by the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5966110"></a>
+
+#### 44B Hearings in respect of consent applications for non-notified applications
+
+(1) The Environmental Protection Authority may conduct a hearing on an application for a marine consent for a non-notified activity if the EPA considers it necessary or desirable.
+
+(2) Despite subsection (1), the EPA must conduct a hearing if the applicant requests a hearing.
+
+(3) The Schedule applies to hearings of applications for marine consents for non-notified activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Public notification and hearings of applications for marine consents for publicly notifiable activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5966112"></a>
+
+#### 44C Application of sections 45 to 58
+
+[Sections 45 to 58](#DLM3956196) apply to applications for marine consents for publicly notifiable activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 44C: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956196"></a>
 
@@ -1346,10 +1679,19 @@ In considering the effects of an activity on existing interests under [section 5
 
 #### 68 Time limits for Environmental Protection Authority's decision
 
-The Environmental Protection Authority must make its decision on an application for a marine consent as soon as is reasonably practicable and,—
+(1) The Environmental Protection Authority must make its decision on an application for a marine consent for a publicly notifiable activity as soon as is reasonably practicable and,—
 
 - (a) if a hearing is held, no later than 20 working days after the conclusion of the hearing; or
 - (b) if a hearing is not held, no later than 20 working days after the closing date for making submissions under [section 47](#DLM3956199).
+
+(2) The EPA must make its decision on an application for a marine consent for a non-notified activity as soon as is reasonably practicable and no later than 50 working days after the date on which the EPA is satisfied that the application is complete.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 28 February 2014, by [section 28(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644731) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 68(2): inserted, on 28 February 2014, by [section 28(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644731) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956220"></a>
 
@@ -1483,7 +1825,16 @@ Every decision of the EPA on an application for a marine consent must be in writ
 - (d) if the information made available to the EPA by the applicant for the consent for the purposes of the application contained inaccuracies that materially influenced the decision made on the application and the effects of the exercise of the consent are such that it is necessary to apply more appropriate conditions:
 - (e) if information becomes available to the EPA that was not available to the EPA when the consent was granted and the information shows that more appropriate conditions are necessary to deal with the effects of the exercise of the consent.
 
-(2) The EPA must, in accordance with [section 78](#DLM3956233), serve notice on a consent holder of its intention to review the conditions of a marine consent if required by an order made under [section 133(5)(b)](#DLM3956314).
+(2) The EPA must serve notice on a consent holder of its intention to review the conditions of a marine consent if required by an order made under [section 133(5)(b)](#DLM3956314).
+
+(3) A notice of review must comply with [section 77](#DLM3956232).
+
+<details><summary>Amendment history</summary>
+
+- Section 76(2): amended, on 28 February 2014, by [section 29(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644732) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 76(3): inserted, on 28 February 2014, by [section 29(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644732) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956232"></a>
 
@@ -1505,9 +1856,9 @@ Every decision of the EPA on an application for a marine consent must be in writ
 
 <a id="DLM3956233"></a>
 
-#### 78 Notice of review to consent holder and public notice
+#### 78 Public notice of review
 
-(1) If the Environmental Protection Authority serves a notice of review on a consent holder, the EPA must also give public notice of its intention to review the conditions or duration of a marine consent.
+(1) If the Environmental Protection Authority serves a notice of review of a publicly notifiable activity on a consent holder, the EPA must also give public notice of its intention to review the conditions or duration of a marine consent.
 
 (2) The EPA must serve a copy of the public notice on the persons specified in [section 45(1)](#DLM3956196) and that provision applies as if reference to an application for a marine consent were reference to a notice of review.
 
@@ -1522,16 +1873,44 @@ Every decision of the EPA on an application for a marine consent must be in writ
 - (a) 30 working days after the date on which the EPA serves the notice of review on the consent holder, if the consent holder is invited to propose new conditions; or
 - (b) 10 working days after the date on which the EPA serves the notice of review on the consent holder, if paragraph (a) does not apply.
 
+<details><summary>Amendment history</summary>
+
+- Section 78 heading: amended, on 28 February 2014, by [section 30(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644733) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 78(1): amended, on 28 February 2014, by [section 30(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644733) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5966405"></a>
+
+#### 78A Copy of notice of review of non-notified activity
+
+If the Environmental Protection Authority serves a notice of review of a non-notified activity on a consent holder, the EPA must serve a copy of the notice on the persons specified in [section 44A(a)](#DLM5966109) as if the reference in that paragraph to an application for a marine consent were a reference to a notice of review.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 28 February 2014, by [section 31](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644734) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM3956234"></a>
 
 #### 79 Further information, advice, submissions, and hearing
 
-(1) [Sections 42 to 58](#DLM3956193) apply, with all necessary modifications, to a review of a marine consent as if—
+(1) [Sections 42 to 44](#DLM3956193) and [45 to 58](#DLM3956196) apply, with all necessary modifications, to a review of a marine consent for a publicly notifiable activity as if—
 
 - (a) the notice of review were an application for a marine consent; and
 - (b) the consent holder were the applicant for the marine consent.
 
+(1A) [Sections 42 to 44B](#DLM3956193) (and the [Schedule](#DLM5968419)) apply, with all necessary modifications, to a review of a marine consent for a non-notified activity as if the notice of review were an application for a marine consent.
+
 (2) However, [section 44(1)(a)](#DLM3956195) does not apply to a review.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1): amended, on 28 February 2014, by [section 32(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644736) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 79(1A): inserted, on 28 February 2014, by [section 32(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644736) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956235"></a>
 
@@ -1746,12 +2125,19 @@ A person who intends to undertake a cross-boundary activity may—
 
 (3) In the case described in subsection (1), the EPA may decide—
 
-- (a) not to proceed with the notification or hearing of the application for a marine consent until the application for resource consent is lodged with it and the relevant consent authority; or
-- (b) return the application for a marine consent to the applicant as incomplete under [section 41](#DLM3956192).
+- (a) not to continue with the processing or hearing of the application for a marine consent until the application for resource consent is lodged with it and the relevant consent authority; or
+- (b) to return the application for a marine consent to the applicant as incomplete under [section 41](#DLM3956192).
 
 (4) The EPA must inform the applicant of its decision under subsection (1) as soon as practicable after making the decision.
 
 (5) If the EPA makes the decision in subsection (3)(a) and the applicant then lodges an application for a resource consent for the cross-boundary activity, the application for resource consent and the application for a marine consent are a new joint application for consent made on the date on which the application for a resource consent was lodged.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(3)(a): amended, on 28 February 2014, by [section 34(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644737) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 93(3)(b): amended, on 28 February 2014, by [section 34(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644737) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956267"></a>
 
@@ -1762,7 +2148,7 @@ A person who intends to undertake a cross-boundary activity may—
 (2) Subsection (1) applies only if—
 
 - (a) the EPA and the relevant consent authority agree that the applications are sufficiently unrelated that a joint process is not necessary; or
-- (b) the application for resource consent does not require public notification under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) one application must be publicly notified, but not the other; or
 - (c) a hearing is required for one application but not the other; or
 - (d) the joint processing of the applications for resource consent and marine consent that comprise the joint application for consent is not administratively efficient.
 
@@ -1782,6 +2168,12 @@ A person who intends to undertake a cross-boundary activity may—
 
 (7) In both cases described in subsection (4), the EPA must resume processing the application for a marine consent under [subpart 2](#DLM3956187).
 
+<details><summary>Amendment history</summary>
+
+- Section 94(2)(b): replaced, on 28 February 2014, by [section 35](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644738) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 ### Processing of joint application
 
 <a id="DLM3956269"></a>
@@ -1799,20 +2191,29 @@ A person who intends to undertake a cross-boundary activity may—
 (2) The EPA must, in relation to the joint application, liaise with the relevant consent authority to—
 
 - (a) prepare a request for further information under [section 42](#DLM3956193) so that, where practicable, the request covers all the information needed in relation to the whole cross-boundary activity; and
-- (b) ensure that the application is notified jointly by the EPA and the relevant consent authority; and
-- (c) set a closing date for the making of submissions; and
+- (b) ensure that if both applications must be publicly notified, they are notified jointly by the EPA and the relevant consent authority; and
+- (c) set a closing date for the making of submissions (if applicable); and
 - (d) receive submissions and provide copies of them to the consent authority; and
-- (e) set the hearing time, date, and venue, and notify submitters of those matters; and
+- (e) set the hearing time, date, and venue, and (if applicable) notify submitters of those matters; and
 - (f) set the procedure for the hearing; and
 - (g) provide general administrative services.
 
-(3) The EPA may extend a time period that applies to the processing of the application for a marine consent in order to ensure that—
+(3) The EPA may extend a time period that applies to the processing of the application for a marine consent in order to ensure that (where applicable)—
 
 - (a) the application for a marine consent is notified jointly with the application for resource consent:
 - (b) submissions on the applications close on the same date:
 - (c) the applications are heard (if there is a hearing) at the same time and place.
 
 (4) [Section 160(1)](#DLM3956352) and (2) do not apply to the exercise by the EPA of the power to extend a time period under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 96(2)(b): amended, on 28 February 2014, by [section 36(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 96(2)(c): amended, on 28 February 2014, by [section 36(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 96(2)(e): amended, on 28 February 2014, by [section 36(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 96(3): amended, on 28 February 2014, by [section 36(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956271"></a>
 
@@ -1844,27 +2245,39 @@ A person who intends to undertake a cross-boundary activity may—
 
 (2) The Environmental Protection Authority may delegate to the board of inquiry the EPA's functions in relation to an application for a marine consent that relates to the part of the activity that is to be carried out in the exclusive economic zone or in or on the continental shelf.
 
-(3) If the EPA delegates its functions under subsection (2), [sections 50 to 58](#DLM3956203) of this Act do not apply to the application for a marine consent and, instead,—
+(3) If the EPA delegates its functions under subsection (2), [sections 44B](#DLM5966110), [50 to 58](#DLM3956203), and [68](#DLM3956219) of this Act do not apply to the application for a marine consent and, instead,—
 
-- (a) the EPA must process and the board of inquiry must decide the application for a marine consent together with the associated application for a resource consent; and
-- (b) the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) specified in subsection (5) apply to the processing of the application for marine consent as if the application for a marine consent were a matter lodged with the EPA under [section 145(1)(a)](../1991/69-resource-management-act-1991.md#DLM235409) of the Resource Management Act 1991.
+- (a) the EPA must process the application for a marine consent together with the associated application for a resource consent; and
+- (b) the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) specified in subsection (5) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent.
 
-(4) If subsection (3) applies, the EPA must—
+(4) If subsection (3) applies,—
 
-- (a) notify the application for a marine consent under [section 45](#DLM3956196) of this Act, if it has not already been notified; and
-- (b) receive submissions made under [section 46](#DLM3956198).
+- (a) the EPA must, if the application must be publicly notified under [section 45(2)](#DLM3956196) of this Act,—
+  - (i) notify the application, if it has not already been notified; and
+  - (ii) receive submissions made under [section 46](#DLM3956198); and
+- (b) the board of inquiry must apply [sections 59 to 67](#DLM3956212) in making its decision on the application as if the board were the EPA.
 
 (5) The provisions referred to in subsection (3)(b) are—
 
 - (a) [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) (which deals with the conduct of the inquiry):
 - (b) [section 149Q](../1991/69-resource-management-act-1991.md#DLM2417785) (which requires the board to produce a draft report) except subsections (2)(e) and (f) and (3)(b) and (c):
-- (c) [section 149R](../1991/69-resource-management-act-1991.md#DLM2417786) (which requires the board to produce a final report)—
-  - (i) as if subsection (2)(a) of that section referred to the day on which the EPA gave public notice under [section 45](#DLM3956196) of this Act; but
-  - (ii) not including subsections (3)(e) and (f) and (4)(b) and (c):
-- (d) [section 149S](../1991/69-resource-management-act-1991.md#DLM2417787) (which allows the Minister to extend the time by which the board must report)—
-  - (i) as if subsection (2)(b)(i) of that section referred to the day on which the EPA gave public notice under [section 45](#DLM3956196) of this Act; but
-  - (ii) not including subsection (4)(b):
+- (c) [section 149R](../1991/69-resource-management-act-1991.md#DLM2417786) (which requires the board to produce a final report), but not subsections (3)(e) and (f) and (4)(b) and (c):
+- (d) [section 149RA(1) and (2)](../1991/69-resource-management-act-1991.md#DLM5596236) (which allows the board to make minor corrections to board decisions and resource consents):
+- (da) [section 149S](../1991/69-resource-management-act-1991.md#DLM2417787) (which allows the Minister to extend the time by which the board must report), but not subsection (4)(b):
 - (e) [section 149V](../1991/69-resource-management-act-1991.md#DLM2417792) (which provides for appeals against decisions to be on questions of law only) as if the reference to [section 149R(4)(a) to (f)](../1991/69-resource-management-act-1991.md#DLM2417786) were a reference to section 149R(4)(a), (d), (e), and (f).
+
+(6) An application for a resource consent is associated with an application for a marine consent if the applications relate to the same cross-boundary activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 99(3): replaced, on 28 February 2014, by [section 37(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 99(4): replaced, on 28 February 2014, by [section 37(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 99(5)(c): replaced, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 99(5)(d): replaced, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 99(5)(da): inserted, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 99(6): inserted, on 28 February 2014, by [section 37(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956275"></a>
 
@@ -1973,13 +2386,19 @@ A person who intends to undertake a cross-boundary activity may—
 
 - (a) change a condition of a consent under [section 81(1)](#DLM3956236); or
 - (b) shorten, extend, or refuse to extend the duration of a consent under [section 82](#DLM3956237); or
-- (c) cancel a consent under [section 81(2)](#DLM3956236).
+- (c) cancel a consent under [section 81(3)](#DLM3956236).
 
 (3) The holder of a consent or any submitter may appeal to the High Court against the whole or a part of a decision of the EPA to refuse to change or cancel a condition as requested by the consent holder under [section 87](#DLM3956243).
 
 (4) An appeal lodged under this section may be only on a question of law.
 
 (5) This section is in addition to the rights provided for in [section 101](#DLM3956279).
+
+<details><summary>Amendment history</summary>
+
+- Section 105(2)(c): amended, on 28 February 2014, by [section 38](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644741) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956285"></a>
 
@@ -2855,6 +3274,54 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (8) In this section, **information** includes any document or evidence.
 
+<a id="DLM5968400"></a>
+
+#### 158A EPA and Maritime New Zealand to share information
+
+(1) The Environmental Protection Authority may provide Maritime New Zealand with any information that the EPA holds and that the EPA considers may assist Maritime New Zealand in the performance of Maritime New Zealand's functions under the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
+
+(2) Maritime New Zealand may provide the EPA with any information that Maritime New Zealand holds and that it considers may assist the EPA in the performance of the EPA's functions under this Act.
+
+(3) If any information provided by the EPA under subsection (1) is the subject of a direction made under [section 158](#DLM3956348), that section continues to apply to the information and Maritime New Zealand must comply with that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 158A: inserted, on 28 February 2014, by [section 43](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644903) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5968401"></a>
+
+#### 158B EPA may provide information to other regulatory agencies for purposes of this Act
+
+(1) A regulatory agency may provide to the EPA any information or a copy of any document that the agency believes would assist the EPA in the performance or exercise of the EPA's functions, duties, or powers under this Act.
+
+(2) The EPA may provide to a regulatory agency any information or a copy of any document that the EPA believes would assist the agency in the performance or exercise of its functions, duties, or powers under a specified Act.
+
+(3) A person or an agency that receives information provided under this section must not disclose the information to any other person or organisation unless—
+
+- (a) the disclosure is made for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed by this Act or a specified Act on the person or agency; or
+- (b) the information is publicly available; or
+- (c) the disclosure is made with the consent of the person to whom the information relates or to whom the information is confidential; or
+- (d) the disclosure is made in connection with proceedings, or any investigation or inquiry for proceedings, for an offence against this Act or any other enactment; or
+- (e) the disclosure is required by another enactment; or
+- (f) the disclosure is required by a court of competent jurisdiction.
+
+(4) In this section,—
+
+**regulatory agency** means—
+
+- (a) a consent authority as that term is defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
+- (b) a department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of any specified Act
+
+**specified Act** means any Act specified in [section 7(2)](#DLM3956141) other than the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
+
+<details><summary>Amendment history</summary>
+
+- Section 158B: inserted, on 28 February 2014, by [section 43](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644903) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 ### Waivers and extension of time limits
 
 <a id="DLM3956351"></a>
@@ -3068,6 +3535,28 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 - (a) stop the activity; and
 - (b) comply with any instructions of the Environmental Protection Authority that relate to the stopping of the activity.
+
+### Transitional and savings provision relating to regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 February 2014, by [section 45](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644747) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5968414"></a>
+
+#### 167A Transitional and savings provision relating to regulations
+
+Any consultation undertaken before the commencement of this section by the Minister on proposals as to whether certain discretionary activities should be classified as non-notified activities may be taken to be consultation for the purposes of [section 32(2)](#DLM3956179) for the first non-notified activities regulations made after this section comes into force.
+
+2000 No 91 [s 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 167A: inserted, on 28 February 2014, by [section 45](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644747) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956357"></a>
 
@@ -3320,6 +3809,107 @@ OIC SR 2013/282 2013-06-28
 
 Brought into force on 28 June 2013 by SR 2013/282
 
+<a id="DLM5968419"></a>
+
+## Schedule Hearings of applications for marine consents for non-notified activities
+
+[s 44B](#DLM5966110)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 28 February 2014, by [section 46](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644750) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM5968420"></a>
+
+#### 1 Hearing date and notice
+
+(1) If a hearing of an application for a marine consent for a non-notified activity is to be held, the Environmental Protection Authority must fix a commencement date and time and the place of the hearing.
+
+(2) The EPA—
+
+- (a) must give the applicant reasonable notice of the commencement date and time and the place of a hearing:
+- (b) may give the applicant directions as to evidence and the general conduct of the hearing.
+
+<a id="DLM5968421"></a>
+
+#### 2 Hearings to be without unnecessary formality
+
+(1) The EPA may hold a hearing of an application for a marine consent for a non-notified activity in public or in private.
+
+(2) The EPA must establish a procedure for a hearing that is appropriate and fair in the circumstances.
+
+(3) In determining an appropriate and fair procedure for a hearing, the EPA must—
+
+- (a) avoid unnecessary formality; and
+- (b) recognise tikanga Māori where appropriate, and receive evidence written or spoken in Māori, and the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) applies accordingly.
+
+(4) The applicant may question a party or witness if the EPA gives permission.
+
+<a id="DLM5968422"></a>
+
+#### 3 Persons who may be heard at hearings
+
+(1) At a hearing, the applicant may speak (either personally or through a representative) and call evidence.
+
+(2) The Environmental Protection Authority may proceed with a hearing even if the applicant fails to appear at the hearing if the EPA considers it fair and reasonable to do so.
+
+<a id="DLM5968423"></a>
+
+#### 4 Provisions relating to hearings
+
+(1) The following provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply to every hearing:
+
+- (a) [section 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) (which gives powers to maintain order):
+- (b) [section 4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) (which relates to evidence):
+- (c) [section 4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) (which gives power to summon witnesses):
+- (d) [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) (which relates to the service of a summons):
+- (e) [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161) (which relates to the protection of persons appearing before the Commission):
+- (f) [section 7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163) (which relates to allowances for witnesses).
+
+(2) Every summons to a witness to appear at a hearing must be in the prescribed form and be signed on behalf of the Environmental Protection Authority or by the chairperson of the committee that is to conduct the hearing.
+
+(3) All allowances for a witness must be paid by the party on whose behalf the witness is called.
+
+(4) At a hearing, the following persons must give to the EPA any information and advice that is relevant and reasonably necessary to decide the application if the EPA asks for it:
+
+- (a) a person who reviewed the impact assessment or provided advice or information under [section 44](#DLM3956195):
+- (b) a person who is heard or represented at the hearing.
+
+<a id="DLM5968424"></a>
+
+#### 5 Control of hearings
+
+The Environmental Protection Authority may exercise a power under clause 6 or 7 after considering whether the scale and significance of the hearing makes the exercise of the power appropriate.
+
+<a id="DLM5968425"></a>
+
+#### 6 Directions to provide evidence within time limits
+
+(1) The Environmental Protection Authority may direct the applicant to provide briefs of evidence to the EPA before the hearing.
+
+(2) The EPA must set a reasonable time within which the applicant must provide the briefs of evidence.
+
+(3) The applicant must provide its briefs of evidence as required by the EPA under subclauses (1) and (2).
+
+<a id="DLM5968426"></a>
+
+#### 7 Directions before or at hearings
+
+(1) Before or at the hearing, the Environmental Protection Authority may do 1 or more of the following:
+
+- (a) specify the order of business at the hearing, including the order in which evidence is presented:
+- (b) direct that evidence be—
+  - (i) recorded; or
+  - (ii) taken as read; or
+  - (iii) limited to matters in dispute:
+- (c) direct the applicant, when presenting evidence or his or her own submission, to present it within a time limit.
+
+(2) At the hearing, the EPA may seek advice or information under [section 44(1)](#DLM3956195) on an application or the activity to which the application relates, if the applicant agrees.
+
+(3) The EPA must provide copies of the advice or information to the applicant.
+
 **Reprints notes**
 
 ### 1 General
@@ -3335,6 +3925,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644759) (2013 No 85)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
