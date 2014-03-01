@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2014-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 11th day of August 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -106,7 +106,7 @@ These regulations provide for the monitoring and enforcement of the following ga
   - (i) a registry participant and the registry operator; or
   - (ii) a facility owner; or
   - (iii) an allocation participant and the allocation agent; and
-- (c) for the purposes of the monitoring and enforcement of the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494), also includes a transmission system owner, retailer, shipper, interconnected party, consumer, industry expert, expert adviser, and the critical contingency operator, as defined in those regulations
+- (c) for the purposes of the monitoring and enforcement of the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494), also includes a transmission system owner, retailer, shipper, interconnected party, industry expert, expert adviser, technical expert, and the critical contingency operator, as defined in those regulations
 
 **publish** means, in relation to a document, to make that document available at no cost —
 
@@ -115,10 +115,17 @@ These regulations provide for the monitoring and enforcement of the following ga
 
 **registry operator** means the service provider appointed by the industry body to establish, maintain, and operate the registry
 
+**reporting participant** means any of the following persons:
+
+- (a) the registry operator:
+- (b) the allocation agent:
+- (c) the critical contingency operator:
+- (d) any other participant that, under an agreement between that participant and the market administrator, is required to notify the market administrator of an alleged breach of the rules
+
 **rules** means any of the following, as they may be amended from time to time:
 
 - (a) the Gas (Switching Arrangements) Rules 2008; and
-- (b) the Gas (Processing Facilities Information Disclosure) Rules 2008; and
+- (b) *\[Revoked\]*
 - (c) the Gas (Downstream Reconciliation) Rules 2008; and
 - (d) the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494)
 
@@ -132,6 +139,9 @@ These regulations provide for the monitoring and enforcement of the following ga
 
 - Regulation 4(1) **critical contingency operator**: inserted, on 4 December 2008, by [regulation 5(1)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
 - Regulation 4(1) **participant**: substituted, on 4 December 2008, by [regulation 5(2)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 4(1) **participant** paragraph (c): amended, on 1 March 2014, by [regulation 4(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795760) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 4(1) **reporting participant**: inserted, on 1 March 2014, by [regulation 4(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795760) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 4(1) **rules** paragraph (b): revoked, on 1 March 2014, by [regulation 4(3)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795760) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 - Regulation 4(1) **rules** paragraph (c): amended, on 4 December 2008, by [regulation 5(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
 - Regulation 4(1) **rules** paragraph (d): added, on 4 December 2008, by [regulation 5(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
 
@@ -216,32 +226,62 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
 - (a) a participant has breached the rules; and
 - (b) the consumer or other person is affected by that alleged breach.
 
-(2) The industry body may notify the market administrator of an alleged breach of the rules by a participant of which the industry body becomes aware by other means.
+(2) If the industry body becomes aware of an alleged breach of the rules by a participant, the industry body may notify the market administrator of that alleged breach at any time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2): replaced, on 1 March 2014, by [regulation 5](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795765) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 ### Mandatory reporting to market administrator of alleged breaches
 
 <a id="DLM1452951"></a>
 
-#### 11 Registry operator or allocation agent must notify market administrator of alleged breach
+#### 11 Reporting participants must notify market administrator of alleged breaches
 
-(1) If the registry operator or the allocation agent or the critical contingency operator believes, on reasonable grounds, that any other participant has breached the rules, then the registry operator or allocation agent or the critical contingency operator must notify the market administrator of the alleged breach as soon as possible.
+(1) If a reporting participant believes on reasonable grounds that any other participant has breached the rules, the reporting participant must, subject to regulation 11A, notify the market administrator of the alleged breach as soon as possible.
 
-(2) The notice must be in writing and must specify—
+(2) A notice under subclause (1) must be in writing and must specify—
 
 - (a) the participant that is alleged to have breached the rules; and
-- (b) the rule allegedly breached; and
+- (b) the rule or rules that are alleged to have been breached; and
 - (c) the alleged circumstances relating to the alleged breach; and
-- (d) the estimated date and time on which the alleged breach occurred.
+- (d) the estimated date and time that the alleged breach occurred.
 
-(3) The registry operator or allocation agent or critical contingency operator may include notices under subclause (2) in regular reports to the market administrator as agreed between the registry operator or allocation agent or critical contingency operator and the market administrator.
+(3) The reporting participant may include notices under subclause (1) in regular reports to the market administrator as agreed between that reporting participant and the market administrator.
 
-(4) If, during the course of an audit carried out under Part 4 of the Gas (Downstream Reconciliation) Rules 2008 or an audit carried out under [regulations 42](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683477) and [83](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683393) of the Gas Governance (Critical Contingency Management) Regulations 2008, the auditor determines that there may have been an alleged breach of those rules, then the auditor must notify the market administrator of that alleged breach at the same time as it provides the final audit report to the industry body.
+(4) If, during the course of an audit carried out under Part 4 of the Gas (Downstream Reconciliation) Rules 2008 or [regulation 42](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683477), [65A](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM5972616), or [83](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683393) of the Gas Governance (Critical Contingency Management) Regulations 2008, the auditor determines that there may have been an alleged breach of those rules or regulations, the auditor must notify the market administrator of that alleged breach at the same time it provides the final audit report to the industry body.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(1): amended, on 4 December 2008, by [regulation 6(1)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706415) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
-- Regulation 11(3): amended, on 4 December 2008, by [regulation 6(2)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706415) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
-- Regulation 11(4): amended, on 4 December 2008, by [regulation 6(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706415) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 11: replaced, on 1 March 2014, by [regulation 6](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795766) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
+
+<a id="DLM5971200"></a>
+
+#### 11A Exception to regulation 11 for certain rule breaches
+
+(1) [Regulation 11(1)](#DLM1452951) does not apply to the extent that—
+
+- (a) the rules that a reporting participant believes to have been breached are 1 or more of the following:
+  - (i) rule 37 of the Gas (Downstream Reconciliation) Rules 2008:
+  - (ii) rules 67.3, 69.1, 69.2, 70.2, and 72.2 of the Gas (Switching Arrangements) Rules 2008; and
+- (b) the reporting participant is satisfied that, if it were to notify the market administrator of the alleged breach of any rule specified in paragraph (a), there is no likelihood that the market administrator would determine under regulation 18 that the alleged breach raises a material issue on the basis of information known to the reporting participant.
+
+(2) In making a decision for the purpose of subclause (1)(b), a reporting participant must have regard to—
+
+- (a) any determinations published by the market administrator under [regulation 22](#DLM1452964); and
+- (b) any guidelines issued by the market administrator under [regulation 19(2)](#DLM1452961) or [19A](#DLM5971224).
+
+(3) Each reporting participant must ensure that the market administrator receives a monthly report detailing any alleged breaches that the reporting participant, in reliance on this regulation, does not notify under [regulation 11(1)](#DLM1452951).
+
+(4) This regulation does not limit [regulations 9](#DLM1452948) and [10](#DLM1452949) (voluntary reporting of alleged breaches).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 1 March 2014, by [regulation 6](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795766) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 
 </details>
 
@@ -264,11 +304,22 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
 
 #### 13 Alleged breach must be notified and affected participants may join as parties
 
-(1) At the same time as the market administrator gives notice under [regulation 12(1)(b)](#DLM1452952), the market administrator must notify all other participants of the contents of that notice.
+(1) At the same time as the market administrator notifies a participant under [regulation 12(1)(b)](#DLM1452952) of the information specified in that paragraph (the **information**), the market administrator must—
 
-(2) Within 5 business days after the market administrator notifies the participants of the content of the notice under subclause (1), any participant may notify the market administrator that it considers that it is affected by the alleged breach and wishes to become a party to the breach notice.
+- (a) notify the industry body of the information; and
+- (b) use reasonable endeavours to identify all other participants and notify them of the information.
 
-(3) The participant is then joined as a party to the breach notice.
+(2) Within 5 business days after the market administrator notifies participants under subclause (1)(b), any participant may notify the market administrator that the participant considers that it is affected by the alleged breach and wishes to become a party to the matter.
+
+(3) The participant is then joined as a party to the matter.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): replaced, on 1 March 2014, by [regulation 7(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795769) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 13(2): replaced, on 1 March 2014, by [regulation 7(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795769) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 13(3): amended, on 1 March 2014, by [regulation 7(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795769) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452954"></a>
 
@@ -279,13 +330,40 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
 - (a) the notifying participant or other person that gave the breach notice:
 - (b) the participant that is allegedly in breach:
 - (c) the registry operator or the allocation agent or the critical contingency operator:
-- (d) any other participant that has joined as a party to the breach notice.
+- (d) any other participant that has joined as a party to the matter:
+- (e) the industry body.
 
 (2) Any person who is requested to provide information in accordance with subclause (1) must disclose it to the market administrator as soon as practicable, to the extent practicable.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14(1)(c): amended, on 4 December 2008, by [regulation 7](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706416) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 14(1)(d): amended, on 1 March 2014, by [regulation 8(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795771) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 14(1)(e): inserted, on 1 March 2014, by [regulation 8(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795771) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
+
+<a id="DLM5971216"></a>
+
+#### 14A Market administrator may amend or consolidate breach notices
+
+(1) The market administrator may, at any time prior to determining, under [regulation 18](#DLM1452960), the materiality of an alleged breach,—
+
+- (a) amend a breach notice to correct a typographical or factual error; or
+- (b) if the market administrator considers that 2 or more breach notices relate to substantially the same matter or have substantially the same factual basis, consolidate those notices into 1 breach notice.
+
+(2) Within 5 business days after taking any action under subclause (1) (the **action**), the market administrator must—
+
+- (a) notify the following parties in writing of the action:
+  - (i) the notifying participant or other person that gave the breach notice; and
+  - (ii) each participant that is allegedly in breach; and
+  - (iii) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918); and
+  - (iv) the industry body; and
+- (b) use reasonable endeavours to identify all other participants and notify them of the action.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 March 2014, by [regulation 9](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795772) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 
 </details>
 
@@ -298,7 +376,14 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
 - (a) is required to enable the market administrator to carry out its obligations under these regulations or the rules; or
 - (b) is otherwise compelled by a law other than these regulations.
 
-(2) Participants that provide or disclose information to the market administrator must identify to the market administrator any information that the participant considers to be confidential and should not be published under [regulation 22](#DLM1452964).
+(2) Any person that provides or discloses information to the market administrator must identify to the market administrator any information that the person considers to be confidential and should not be published under [regulation 22](#DLM1452964).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): amended, on 1 March 2014, by [regulation 10(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795775) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 15(2): amended, on 1 March 2014, by [regulation 10(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795775) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 ### Notices and receipt of information
 
@@ -367,7 +452,7 @@ In the absence of proof to the contrary, notices are taken to be given,—
 - (ha) the extent to which the breach was caused by an event or circumstance beyond the reasonable control of the participant allegedly in breach:
 - (i) whether the breach allegation is frivolous or vexatious or is not made in good faith:
 - (j) whether, considering the length of time that has elapsed, an investigation of the alleged breach is no longer practicable or desirable:
-- (k) whether the participant allegedly in breach is, or has been, subject to any other orders under the Act or these regulations:
+- (k) whether the participant allegedly in breach is, or has been, subject to any other orders made by the Rulings Panel under the Act or these regulations:
 - (l) the likelihood that the same breach or a similar breach may occur in the future:
 - (m) whether the participant allegedly in breach has benefited from the breach:
 - (n) whether the complexity of the facts warrant investigation:
@@ -378,6 +463,25 @@ In the absence of proof to the contrary, notices are taken to be given,—
 <details><summary>Amendment history</summary>
 
 - Regulation 19(1)(ha): inserted, on 4 December 2008, by [regulation 8](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706417) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 19(1)(k): amended, on 1 March 2014, by [regulation 11](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795776) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
+
+<a id="DLM5971224"></a>
+
+#### 19A Market administrator may publish guidelines on how it will determine materiality
+
+(1) The market administrator may publish guidelines, in addition to any guidelines published under [regulation 19(2)](#DLM1452961), to assist reporting participants to assess, for the purpose of [regulation 11A](#DLM5971200), the likelihood that the market administrator would determine under [regulation 18](#DLM1452960) that an alleged breach raises a material issue.
+
+(2) The market administrator must consult participants before publishing guidelines under this regulation.
+
+(3) The market administrator may amend or revoke guidelines published under this regulation at any time after consulting participants.
+
+(4) The market administrator must revoke guidelines published under this regulation if the market administrator considers that participants' reliance on the guidelines is contributing to an increase in the number of breaches of the rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 1 March 2014, by [regulation 12](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795777) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 
 </details>
 
@@ -391,7 +495,15 @@ In the absence of proof to the contrary, notices are taken to be given,—
 
 - (a) the notifying participant or other person that gave the breach notice; and
 - (b) the participant allegedly in breach; and
-- (c) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953).
+- (c) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918); and
+- (d) the industry body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(2)(c): replaced, on 1 March 2014, by [regulation 13](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795779) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 20(2)(d): inserted, on 1 March 2014, by [regulation 13](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795779) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452963"></a>
 
@@ -401,7 +513,12 @@ In the absence of proof to the contrary, notices are taken to be given,—
 
 - (a) the notifying participant or other person that gave the breach notice; and
 - (b) the participant allegedly in breach; and
-- (c) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953).
+- (c) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918).
+
+(1A) However, the agreement of the notifying participant under subclause (1)(a) is not required if—
+
+- (a) the notifying participant is a reporting participant; and
+- (b) the notifying participant has notified the market administrator in writing that it does not want to be involved in endeavouring to resolve an alleged breach under this regulation.
 
 (2) In effecting an agreement, the market administrator may use any process that the market administrator thinks fit.
 
@@ -411,7 +528,15 @@ In the absence of proof to the contrary, notices are taken to be given,—
 - (b) specify the details of any breach of the rules that is admitted by a participant; and
 - (c) record the terms of the resolution.
 
-(4) The persons referred to in subclause (1) must notify their acceptance of the terms of the resolution in writing to the market administrator.
+(4) The persons referred to in subclause (1) must notify their acceptance of the terms of the resolution in writing to the market administrator, unless subclause (1A) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1)(c): replaced, on 1 March 2014, by [regulation 14(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795780) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 21(1A): inserted, on 1 March 2014, by [regulation 14(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795780) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 21(4): amended, on 1 March 2014, by [regulation 14(3)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795780) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452964"></a>
 
@@ -433,10 +558,18 @@ The market administrator must notify the industry body in a monthly report to th
 - (b) notify the following parties that the alleged breach has been referred to an investigator:
   - (i) the notifying participant or other person that gave the breach notice; and
   - (ii) the participant allegedly in breach; and
-  - (iii) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953); and
+  - (iii) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918); and
+  - (iv) the industry body; and
 - (c) provide the investigator with all relevant materials provided to, or created by, the market administrator concerning the alleged breach.
 
 (3) The notification referred to in subclause (2)(b) must include the identity and contact details of the investigator.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(2)(b)(iii): replaced, on 1 March 2014, by [regulation 15](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795781) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 23(2)(b)(iv): inserted, on 1 March 2014, by [regulation 15](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795781) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452967"></a>
 
@@ -451,9 +584,15 @@ The market administrator must notify the industry body in a monthly report to th
 
 - (a) the notifying participant or other person that gave the breach notice; or
 - (b) the participant allegedly in breach; or
-- (c) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953).
+- (c) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918).
 
 (3) If the market administrator is required to refer the alleged breach to an investigator under subclause (2), [regulation 23(2)](#DLM1452966) applies to the market administrator.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(2)(c): replaced, on 1 March 2014, by [regulation 16](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795782) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 ### Investigation of alleged breaches
 
@@ -471,6 +610,33 @@ The market administrator must notify the industry body in a monthly report to th
 
 In carrying out an investigation, the investigator may, subject to the agreement of the market administrator, appoint any external auditor, technical expert, or other persons that the investigator thinks fit to give advice or assistance to the investigator.
 
+<a id="DLM5971244"></a>
+
+#### 26A Investigator may amend or consolidate breach notices or join affected participants as parties
+
+(1) The investigator may, at any time before effecting a settlement under [regulation 32](#DLM1452977), do any of the following:
+
+- (a) amend a breach notice to correct a typographical or factual error:
+- (b) if the investigator considers that 2 or more breach notices relate to substantially the same matter or have substantially the same factual basis, consolidate those notices into 1 breach notice:
+- (c) allow a participant to join as a party to the matter if the investigator is satisfied that—
+  - (i) the participant considers that it has been affected by the alleged breach; and
+  - (ii) at the time the participant was notified of the alleged breach under [regulation 13(1)](#DLM1452953), the participant did not anticipate how it could be affected by the alleged breach.
+
+(2) Within 5 business days after taking any action under subclause (1) (the **action**), the investigator must—
+
+- (a) notify the following parties in writing of the action:
+  - (i) the notifying participant or other person that gave the breach notice; and
+  - (ii) each participant that is allegedly in breach; and
+  - (iii) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918); and
+  - (iv) the industry body; and
+- (b) use reasonable endeavours to identify all other participants and notify them of the action.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26A: inserted, on 1 March 2014, by [regulation 17](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795783) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
+
 <a id="DLM1452971"></a>
 
 #### 27 Investigator must keep information confidential
@@ -480,10 +646,17 @@ In carrying out an investigation, the investigator may, subject to the agreement
 - (a) is required to enable the investigator or other person to carry out his or her obligations under these regulations; or
 - (b) is otherwise compelled by a law other than these regulations.
 
-(2) The investigator must require participants that provide or disclose information to the investigator to identify any information that the participant—
+(2) The investigator must require any person that provides or discloses information to the investigator to identify any information that the person—
 
 - (a) considers to be confidential; and
 - (b) considers should not be included in the investigator's report under [regulation 38(2)](#DLM1452984).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(2): amended, on 1 March 2014, by [regulation 18(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795786) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 27(2): amended, on 1 March 2014, by [regulation 18(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795786) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452972"></a>
 
@@ -519,9 +692,21 @@ The investigative powers of the investigator are limited by [section 43W](../../
 
 - (a) the notifying participant or other person that gave the breach notice; and
 - (b) the participant allegedly in breach; and
-- (c) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953).
+- (c) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918).
 
 (2) In effecting a settlement, the investigator may use any process that the investigator thinks fit, after consultation with the persons referred to in subclause (1).
+
+(3) However, the agreement of the notifying participant under subclause (1)(a) and consultation with the notifying participant under subclause (2) are not required if—
+
+- (a) the notifying participant is a reporting participant; and
+- (b) the notifying participant has notified the investigator in writing that it does not want to be involved in endeavouring to effect a settlement under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1)(c): replaced, on 1 March 2014, by [regulation 19(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795787) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 32(3): inserted, on 1 March 2014, by [regulation 19(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795787) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452978"></a>
 
@@ -533,7 +718,13 @@ The investigative powers of the investigator are limited by [section 43W](../../
 - (b) specify the details of any breach of the rules that is admitted by a participant; and
 - (c) record the terms of the settlement.
 
-(2) The persons referred to in [regulation 32(1)](#DLM1452977) must notify their acceptance of the terms of the settlement in writing to the investigator.
+(2) The persons referred to in [regulation 32(1)](#DLM1452977) must notify their acceptance of the terms of the settlement in writing to the investigator, unless [regulation 32(3)](#DLM1452977) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(2): amended, on 1 March 2014, by [regulation 20](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795788) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452979"></a>
 
@@ -614,7 +805,15 @@ If the Rulings Panel rejects a settlement under [regulation 34(3)](#DLM1452979),
 
 - (a) the notifying participant or other person that gave the breach notice; and
 - (b) the participant allegedly in breach; and
-- (c) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953).
+- (c) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918); and
+- (d) the industry body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(5)(c): replaced, on 1 March 2014, by [regulation 21](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795789) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 38(5)(d): inserted, on 1 March 2014, by [regulation 21](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795789) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452985"></a>
 
@@ -626,8 +825,16 @@ If the Rulings Panel rejects a settlement under [regulation 34(3)](#DLM1452979),
 
 - (a) the notifying participant or other person that gave the breach notice:
 - (b) the participant allegedly in breach:
-- (c) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953):
+- (c) any other participant that has joined as a party to the matter under [regulation 13](#DLM1452953), [26A](#DLM5971244), or [40A](#DLM5971918):
+- (ca) the industry body:
 - (d) the investigator who investigated the alleged breach.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(2)(c): replaced, on 1 March 2014, by [regulation 22](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795790) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 39(2)(ca): inserted, on 1 March 2014, by [regulation 22](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795790) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1762035"></a>
 
@@ -635,21 +842,29 @@ If the Rulings Panel rejects a settlement under [regulation 34(3)](#DLM1452979),
 
 (1) The industry body may apply to the High Court for the grant of an interim injunction—
 
-- (a) restraining a participant from doing, or omitting to do, anything that is in breach of the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494); or
-- (b) requiring a participant to do, or omit to do, something in accordance with the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494).
+- (a) restraining a participant or consumer from doing, or omitting to do, anything that is in breach of the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494); or
+- (b) requiring a participant or consumer to do, or omit to do, something in accordance with the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494).
 
 (2) The court may grant the injunction if, in the opinion of the court, it is desirable to do so.
 
 (3) Subclause (2) applies, in the case of an injunction under subclause (1)(a),—
 
-- (a) whether or not the participant has done, or omitted to do, that thing; and
-- (b) whether or not there is an imminent danger of substantial damage to any person if the participant does, or omits to do, that thing.
+- (a) whether or not the participant or consumer has done, or omitted to do, that thing; and
+- (b) whether or not there is an imminent danger of substantial damage to any person if the participant or consumer does, or omits to do, that thing.
 
-(4) The court may rescind or vary the injunction on application by the industry body or any participant affected by the injunction.
+(4) The court may rescind or vary the injunction on application by the industry body or any participant or consumer affected by the injunction.
+
+(5) In this regulation, **consumer** has the same meaning as in [regulation 5](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683486) of the Gas Governance (Critical Contingency Management) Regulations 2008.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 39A: inserted, on 4 December 2008, by [regulation 9](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706418) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 39A(1)(a): amended, on 1 March 2014, by [regulation 23(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795791) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 39A(1)(b): amended, on 1 March 2014, by [regulation 23(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795791) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 39A(3)(a): amended, on 1 March 2014, by [regulation 23(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795791) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 39A(3)(b): amended, on 1 March 2014, by [regulation 23(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795791) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 39A(4): amended, on 1 March 2014, by [regulation 23(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795791) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 39A(5): inserted, on 1 March 2014, by [regulation 23(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795791) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 
 </details>
 
@@ -664,6 +879,21 @@ If the Rulings Panel rejects a settlement under [regulation 34(3)](#DLM1452979),
 (1) The Rulings Panel may regulate its own procedures, except as otherwise provided in these regulations, and subject to the requirements of natural justice.
 
 (2) The Panel must provide a summary of its procedures to the industry body and the industry body must publish that summary.
+
+<a id="DLM5971918"></a>
+
+#### 40A Rulings Panel may allow affected participants to join as parties
+
+The Rulings Panel may allow a participant to join as a party to a matter if the Rulings Panel is satisfied that—
+
+- (a) the participant considers that it has been affected by the alleged breach; and
+- (b) at the time the participant was notified of the alleged breach under [regulation 13(1)](#DLM1452953), the participant did not anticipate how it could be affected by the alleged breach.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40A: inserted, on 1 March 2014, by [regulation 24](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795793) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452988"></a>
 
@@ -732,7 +962,15 @@ If the Rulings Panel considers that the subject matter of a hearing involves a s
 
 (2) At any hearing of the Panel, the investigator who has investigated the alleged breach must, if requested to do so by the Panel, speak to his or her report and recommendation provided under [regulation 38(2)](#DLM1452984).
 
+(2A) Despite subclause (2), the Rulings Panel must allow another investigator to speak to the report and recommendation if the investigator who has investigated the alleged breach is not available for any reason.
+
 (3) Subclause (1) is subject to [regulations 41](#DLM1452988) to [43](#DLM1452990).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(2A): inserted, on 1 March 2014, by [regulation 25](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795795) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452994"></a>
 
@@ -742,9 +980,15 @@ If the Rulings Panel considers that the subject matter of a hearing involves a s
 
 (2) The Panel may make the request of its own initiative or following an application by any person referred to in [regulation 39(2)](#DLM1452985).
 
-(3) Participants must provide any information reasonably requested under this regulation.
+(3) Participants and the industry body must provide any information reasonably requested under this regulation.
 
 (4) Subclause (3) is subject to [regulation 30](#DLM1452974).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(3): amended, on 1 March 2014, by [regulation 26](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795796) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452995"></a>
 
@@ -759,11 +1003,17 @@ If the Rulings Panel considers that the subject matter of a hearing involves a s
 
 <a id="DLM1452996"></a>
 
-#### 49 Participant may make written submissions
+#### 49 Written submissions
 
 (1) Any person referred to in [regulation 39(2)](#DLM1452985) may make written submissions to the Rulings Panel on the subject of any order that the Panel may make, including any penalty.
 
 (2) Any submission under this regulation must be made by the date set by the Panel as the closing date for submissions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49 heading: replaced, on 1 March 2014, by [regulation 27](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795797) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1452997"></a>
 
@@ -1118,10 +1368,18 @@ The Rulings Panel must keep confidential all information provided or disclosed t
 
 (3) The Panel may make the prohibition—
 
-- (a) on the application of any participant or on its own initiative; but
+- (a) on the application of any participant or the industry body, or on its own initiative; but
 - (b) only after—
-  - (i) notifying each participant that the Panel considers would be affected by the publication, communication, or prohibition; and
-  - (ii) having regard to any views that the participant may make known to the Panel within the time specified by the Panel.
+  - (i) notifying the industry body and each participant that the Panel considers would be affected by the publication, communication, or prohibition; and
+  - (ii) having regard to any views that the industry body or the participant may make known to the Panel within the time specified by the Panel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76(3)(a): amended, on 1 March 2014, by [regulation 28(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795798) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 76(3)(b)(i): amended, on 1 March 2014, by [regulation 28(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795798) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 76(3)(b)(ii): amended, on 1 March 2014, by [regulation 28(3)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795798) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1453029"></a>
 
@@ -1187,7 +1445,7 @@ At the end of each financial year, the Rulings Panel must provide the industry b
 - (b) through levies under [section 43ZZE](../../../act/public/1992/124-gas-act-1992.md#DLM286278) of the Act; or
 - (c) in any other manner that is available to the industry body.
 
-(4) As soon as practicable after these regulations apply to a set of rules, the industry body must publish on its Internet site how the industry body intends to recover the compliance costs apportioned to the relevant rules.
+(4) As soon as practicable after these regulations apply to a set of rules, the industry body must publish how the industry body intends to recover the compliance costs apportioned to the relevant rules.
 
 (5) Nothing in this regulation limits the ability of the Rulings Panel to make orders under [section 43X](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act relating to the reasonable costs of an investigation.
 
@@ -1195,13 +1453,19 @@ At the end of each financial year, the Rulings Panel must provide the industry b
 
 (7) In this regulation and [regulations 82](#DLM1453035) and [83](#DLM1453037), **year** means a financial year unless the context otherwise requires.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 81(4): amended, on 1 March 2014, by [regulation 29](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795799) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
+
 <a id="DLM1453035"></a>
 
 #### 82 How and when estimated compliance ongoing fees payable
 
 (1) The estimated compliance ongoing fees are payable to the industry body.
 
-(2) As soon as practicable after the commencement date of these regulations, the industry body must determine and publish on its Internet site a breakdown of the estimated compliance costs apportioned to the relevant rules for the first year or part year of operation of these regulations.
+(2) As soon as practicable after the commencement date of these regulations, the industry body must determine and publish a breakdown of the estimated compliance costs apportioned to the relevant rules for the first year or part year of operation of these regulations.
 
 (3) As soon as practicable after publication of those estimated compliance costs, the industry body must notify every person to whom [regulation 84(1)](#DLM1453038) applies of the compliance ongoing fees payable by that person in that year or part year calculated in accordance with the following formula:
 
@@ -1215,10 +1479,17 @@ where—
 
 (4) For each year following the first year or part year of operation, the industry body must—
 
-- (a) estimate and publish on its Internet site, at least 2 months prior to the beginning of that year, a breakdown of the estimated compliance costs apportioned to the relevant rules for that year; and
+- (a) estimate and publish, at least 2 months prior to the beginning of that year, a breakdown of the estimated compliance costs apportioned to the relevant rules for that year; and
 - (b) as soon as practicable after publication of those estimated compliance costs, notify every person to whom [regulation 84(1)](#DLM1453038) applies of the compliance ongoing fees payable by that person in that year calculated in accordance with the formula in subclause (3).
 
 (5) On the first business day of each month, the industry body or the market administrator must invoice every person to whom [regulation 84(1)](#DLM1453038) applies for that person’s share of the compliance ongoing fees payable during that month calculated in accordance with the formula in subclause (3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82(2): amended, on 1 March 2014, by [regulation 30(1)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5796000) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+- Regulation 82(4)(a): amended, on 1 March 2014, by [regulation 30(2)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5796000) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1453037"></a>
 
@@ -1226,12 +1497,18 @@ where—
 
 (1) The actual compliance ongoing fees are payable to the industry body.
 
-(2) As soon as practicable after the end of each year of operation, the industry body must determine and publish on its Internet site a breakdown of the actual compliance costs apportioned to the relevant rules for that year.
+(2) As soon as practicable after the end of each year of operation, the industry body must determine and publish a breakdown of the actual compliance costs apportioned to the relevant rules for that year.
 
 (3) Not less than 10 business days after publication of those actual compliance costs, the industry body or the market administrator must invoice, or issue a credit note to, every person to whom [regulation 84(1)](#DLM1453038) applies for the difference between—
 
 - (a) that person’s share of the actual compliance costs calculated in accordance with the formula in [regulation 82(3)](#DLM1453035), with the necessary modifications; and
 - (b) the amount of the estimated compliance costs paid by that person in respect of the year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 83(2): amended, on 1 March 2014, by [regulation 31](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5796001) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
+
+</details>
 
 <a id="DLM1453038"></a>
 
@@ -1245,54 +1522,27 @@ where—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 August 2008.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Gas Governance (Compliance) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gas Governance (Compliance) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Gas Governance (Compliance) Amendment Regulations 2013](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795752) (SR 2013/495)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
