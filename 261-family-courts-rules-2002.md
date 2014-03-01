@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 1 March 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 16th day of September 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -188,6 +188,8 @@ In these rules, unless the context otherwise requires,—
 
 **family law Act** means an Act that provides for proceedings to be heard and determined by a court
 
+**fee** means a court fee prescribed by the [Family Courts Fees Regulations 2009](../2009/88-family-courts-fees-regulations-2009.md#DLM1847800)
+
 **HCRs** or **High Court Rules** means the rules from time to time set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as amended from time to time)
 
 **incapacitated person** means a person who, by reason of physical, intellectual, or mental impairment, whether temporary or permanent, is—
@@ -212,13 +214,11 @@ In these rules, unless the context otherwise requires,—
 
 **jurat** has the meaning given to it in [rule 158(3)](#DLM144103)
 
-**lawyer** means a barrister or solicitor, as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982
+**lawyer** has the meaning given to it by [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **litigation guardian**—
 
-- (a) means—
-  - (i) a person who is appointed under [rule 90](#DLM144786) to conduct a proceeding; or
-  - (ii) a person who is authorised by or under any enactment to conduct proceedings in the name of, or on behalf of, an incapacitated person or a minor (but only in a proceeding to which the authority extends); and
+- (a) a person who is appointed under [rule 90C](#DLM5972532), [90D](#DLM5972533), or [90F](#DLM5972535) to conduct a proceeding; and
 - (b) has the same meaning as the expression “guardian *ad litem*”
 
 **manager** means a manager of the kind specified in [rule 91(1)](#DLM142998)
@@ -248,14 +248,14 @@ In these rules, unless the context otherwise requires,—
 
 **representative** means—
 
-- (a) a person appointed as a litigation guardian to a minor under [rule 90(1)](#DLM142998); or
-- (b) a person treated as appointed as a next friend to a minor under [rule 90(4)](#DLM144105); or
-- (c) a person appointed under [rule 90(2)](#DLM144101) as a litigation guardian to a person to whom section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity); or
-- (ca) a person appointed as a litigation guardian under [rule 90(3A)](#DLM144786); or
-- (d) a person appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 as a representative to a person who is unable to make an application personally by reason of physical incapacity or fear of harm or other sufficient cause; or
-- (da) a person appointed as the representative of another person under [section 13](../../../act/public/1997/92-harassment-act-1997.md#DLM417749) of the Harassment Act 1997; or
-- (e) a person appointed as a guardian *ad litem* to a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988; or
-- (f) a person appointed as an attorney to another person under an enduring power of attorney for the purpose of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 (but only if that enduring power of attorney authorises the attorney to bring or defend proceedings on behalf of the person, and only in a proceeding to which that authority extends)
+- (a) a person treated as appointed as a next friend for a minor under [rule 90B](#DLM5972531); or
+- (b) a person appointed as a litigation guardian for a minor under [rule 90C](#DLM5972532); or
+- (c) a person appointed under [rule 90D](#DLM5972533) as a litigation guardian for a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity); or
+- (d) a person appointed under [rule 90F](#DLM5972535) as a litigation guardian for an incapacitated person; or
+- (e) a person appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 as a representative of a person who is unable to make an application personally by reason of physical incapacity or fear of harm or other sufficient cause; or
+- (f) a person appointed under [section 13](../../../act/public/1997/92-harassment-act-1997.md#DLM417749) of the Harassment Act 1997 as a representative of a person who is unable or unwilling to make an application personally by reason of physical incapacity or fear of harm or other sufficient cause; or
+- (g) a person appointed as a guardian *ad litem* for a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988; or
+- (h) a person appointed as an attorney for another person under an enduring power of attorney for the purpose of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 (but only if that enduring power of attorney authorises the attorney to bring or defend proceedings on behalf of the person, and only in a proceeding to which that authority extends)
 
 **social worker** has the same meaning as in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989
 
@@ -269,19 +269,16 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Rule 8 **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 8 **DCRs**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 8 **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8 **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8 **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **lawyer**: replaced, on 1 March 2014, by [rule 4(2)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8 **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **litigation guardian** paragraph (a): replaced, on 1 March 2014, by [rule 4(3)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8 **Registrar's list** paragraph (a): amended, on 1 November 2009, by [rule 4(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8 **Registrar's list date**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8 **Registrar's list of section 37 applications**: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 8 **representative** paragraph (a): amended, on 7 August 2008, by [rule 4(2)(a)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **representative** paragraph (c): amended, on 7 August 2008, by [rule 4(2)(a)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **representative** paragraph (ca): inserted, on 7 August 2008, by [rule 4(2)(b)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **representative** paragraph (da): inserted, on 7 August 2008, by [rule 4(2)(c)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **representative** paragraph (e): amended, on 7 August 2008, by [rule 4(2)(d)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **representative** paragraph (e): amended, on 7 August 2008, by [rule 4(2)(e)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **representative** paragraph (f): inserted, on 7 August 2008, by [rule 4(2)(e)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative**: replaced, on 1 March 2014, by [rule 4(4)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8 **without notice**: amended, on 1 November 2009, by [rule 4(3)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8 **working day**: replaced, on 1 November 2009, by [rule 4(4)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
@@ -1512,29 +1509,40 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 
 #### 75 Filing documents
 
-(1) To be filed in a court, a document must be—
+(1) To file a document, the person seeking to file it must—
 
-- (a) presented for filing at the office of the court—
-  - (i) by, or on behalf of, the party seeking to file it; and
-  - (ii) with the applicable fee (if any); and
-- (b) accepted for filing by the Registrar.
+- (a) present the document for filing at the office of the proper court; and
+- (b) pay any applicable fee that has not been waived or postponed by the Registrar.
 
-(2) Nothing in this rule limits [rule 28](#DLM144189) or any special rule in [Part 5](#DLM147518) about the proper court for applications under a family law Act.
+(2) A document is filed when it is accepted for filing by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Rule 75: replaced, on 1 March 2014, by [rule 5](../2014/3-family-courts-amendment-rules-2014.md#DLM5883468) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 <a id="DLM144766"></a>
 
 #### 76 Ways documents may be presented for filing
 
-(1) A party (or a party's agent or employee) may present a document for filing at a court by—
+(1) Any document may be presented for filing at a court office by—
 
-- (a) going in person to the court office and—
-  - (i) giving the Registrar the document, together with the number of copies of the document (if any) that are required for service and any fee payable for filing the document; and
-  - (ii) asking the Registrar to accept the document for filing; or
-- (b) sending to the court office by prepaid post—
-  - (i) the document, together with any copies of the document and any fee that the party (or agent or employee) would have been required to give the Registrar under paragraph (a)(i) if the party (or agent or employee) had gone in person to the office of the court; and
-  - (ii) the amount of any money to be paid or tendered to any party or witness.
+- (a) delivering it to the Registrar by hand; or
+- (b) sending it to the court office by prepaid post.
 
-(2) Nothing in this rule limits [rule 83](#DLM144776) or [rule 94](#DLM144790).
+(2) If the document is an application made without notice or a document required or permitted by a family law Act or these rules to be filed with that kind of application, the document may be presented for filing at a court office—
+
+- (a) by either of the ways specified in subclause (1); or
+- (b) by sending it to an electronic system used by the court.
+
+(3) Where a document has been presented for filing in accordance with subclause (2)(b), the Registrar may require that document to also be presented for filing in either of the ways specified in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 76: replaced, on 1 March 2014, by [rule 6](../2014/3-family-courts-amendment-rules-2014.md#DLM5883470) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 ### Amendment of certain documents filed
 
@@ -1743,112 +1751,222 @@ SR 1992/109 [r 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM144783"></a>
 
-#### 89 Persons who may start, take part in, or defend proceedings only through representatives or managers
+#### 89 Interpretation
 
-(1) In this rule, and [rules 91](#DLM144787) and [96 to 98](#DLM144792), **taking part in proceedings** includes commencing or defending proceedings.
+In [rules 90 to 98](#DLM144786), unless the context otherwise requires,—
 
-(2) A person must not take part in proceedings in his or her own name, but must take part in proceedings through a representative if the person is—
+**litigation guardian** has the meaning given to it by [rule 8](#DLM144114)
 
-- (a) a minor; or
-- (b) *\[Revoked\]*
-- (c) a person who a court, on its own initiative or on an interlocutory application with or without notice for the purpose, orders is a person who needs a representative.
+**representative** has the meaning given to it by [rule 8](#DLM144114)
 
-(2A) An incapacitated person must have a litigation guardian as his or her representative in any proceeding, unless the court orders otherwise.
-
-(2B) If a person becomes an incapacitated person during a proceeding, a party must not take any step in the proceeding without the permission of the court until the incapacitated person has a litigation guardian.
-
-(3) A person must not take part in proceedings in his or her own name, but must take part in proceedings through a manager if—
-
-- (a) a manager has been appointed for the person by a property order made under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988 and—
-  - (i) the order empowers the manager to take part in the proceedings; and
-  - (ii) the proceedings relate to property of the person that is property subject to the property order; or
-- (b) a trustee corporation is acting as a manager for the person under an application under [section 32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [section 33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of the Protection of Personal Property Rights Act 1988 and—
-  - (i) the application empowers the trustee corporation to take part in the proceedings; and
-  - (ii) the proceedings relate to property of the person that is property being managed by the trustee corporation under the application.
-
-(4) Subclause (2) is subject to the following sections and to every other enactment or rule of law that authorises a person referred to in subclause (2) to take part in proceedings without a representative:
-
-- (a) [section 225](../../../act/public/1991/142-child-support-act-1991.md#DLM257337) of the Child Support Act 1991:
-- (b) [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (c) [sections 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [72(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
-- (d) [section 158](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41829) of the Family Proceedings Act 1980:
-- (e) [section 31(2)(e)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004:
-- (f) [section 52](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441913) of the Property (Relationships) Act 1976.
-
-(5) Nothing in this rule limits or affects—
-
-- (a) any power to appoint a lawyer for a party; or
-- (b) any requirement that a lawyer be appointed for a party.
-
-SR 1992/109 [rr 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+**taking part in proceedings** includes commencing or defending proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Rule 89(2)(b): revoked, on 7 August 2008, by [rule 8(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 89(2A): inserted, on 7 August 2008, by [rule 8(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 89(2B): inserted, on 7 August 2008, by [rule 8(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 89(4)(e): replaced, on 1 July 2005, by [rule 12](../2005/101-family-courts-amendment-rules-2005.md#DLM326618) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 89(5): amended, on 7 August 2008, by [rule 8(3)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 89: replaced, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
 <a id="DLM144786"></a>
 
-#### 90 Appointment of representatives
+#### 90 Minor must be represented by next friend or litigation guardian
 
-(1) The court or Registrar may appoint a person as a litigation guardian to a minor who is a party in proceedings or intended proceedings if an interlocutory application for the purpose has been made, with or without notice,—
+(1) A minor under the age of 18 years must not take part in proceedings without—
+
+- (a) a next friend; or
+- (b) a litigation guardian.
+
+(2) Subclause (1) does not apply to a minor who—
+
+- (a) is required by an enactment to take part in proceedings without a next friend or litigation guardian (for example, [sections 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and [71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995); or
+- (b) is permitted by an enactment to take part in proceedings without a next friend or litigation guardian (for example, [section 50(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 52](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441913) of the Property (Relationships) Act 1976, [section 158](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41829) of the Family Proceedings Act 1980, [section 225](../../../act/public/1991/142-child-support-act-1991.md#DLM257337) of the Child Support Act 1991, and [section 31(2)(e)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004); or
+- (c) is authorised under [rule 90A](#DLM5972530) to take part in proceedings without a next friend or litigation guardian.
+
+SR 2002/261 r 89(2), (4) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90: replaced, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5972530"></a>
+
+#### 90A Minor may apply to take part in proceedings without next friend or litigation guardian
+
+(1) This rule applies to a minor under the age of 18 years who—
+
+- (a) is not required or permitted by an enactment to take part in proceedings without a next friend or litigation guardian; and
+- (b) is not prohibited by an enactment from taking part in proceedings without a next friend or litigation guardian.
+
+(2) A minor who wishes to take part in proceedings in his or her own name may apply to the court for authorisation to take part in the proceedings without a next friend or litigation guardian.
+
+(3) On an application under subclause (2), the court or Registrar may make an order allowing the minor to take part in the proceedings without a next friend or litigation guardian if the court or Registrar is satisfied that—
+
+- (a) the minor is capable of making the decisions required or likely to be required in the proceedings; and
+- (b) no reason exists that would make it in the interests of the minor to be represented by a next friend or litigation guardian.
+
+1908 No 89 Schedule 2 [r 4.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90A: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5972531"></a>
+
+#### 90B Appointment of next friend for minor
+
+A person is treated as appointed as the next friend for a minor if the person has filed in the court—
+
+- (a) an affidavit showing that he or she—
+  - (i) is able fairly and competently to conduct proceedings on behalf of the minor; and
+  - (ii) does not have interests adverse to those of the minor; and
+- (b) an undertaking to be responsible for any costs awarded in the proceedings against the minor.
+
+SR 2002/261 r 90(4) (pre-1 March 2014)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90B: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5972532"></a>
+
+#### 90C Appointment of litigation guardian for minor
+
+(1) This rule applies if a minor does not have a next friend or litigation guardian within the meaning of paragraph (a)(ii) of the definition of litigation guardian in rule 8.
+
+(2) The court or Registrar may appoint a litigation guardian if the court or Registrar is satisfied that—
+
+- (a) the person for whom the litigation guardian is to be appointed is a minor; and
+- (b) the litigation guardian—
+  - (i) is able fairly and competently to conduct proceedings on behalf of the minor; and
+  - (ii) does not have interests adverse to those of the minor; and
+  - (iii) consents to being a litigation guardian.
+
+(3) In deciding whether to appoint a litigation guardian, the court or Registrar may have regard to any matters the court or Registrar considers appropriate, including the views of the person for whom the litigation guardian is to be appointed.
+
+(4) The court or Registrar may appoint a litigation guardian under this rule at any time—
+
+- (a) on the court's or Registrar's own initiative; or
+- (b) on an interlocutory application made with or without notice by any person, including a person seeking to be appointed as litigation guardian.
+
+SR 2002/261 r 90(1), (3) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90C: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5972533"></a>
+
+#### 90D Appointment of litigation guardian for person to whom section 11 of Domestic Violence Act 1995 applies
+
+(1) This rule applies in respect of a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity, and includes a person to whom that section applies by virtue of [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act).
+
+(2) The court or Registrar may appoint a litigation guardian for a person to whom this rule applies if the court or Registrar is satisfied that the litigation guardian—
+
+- (a) is able fairly and competently to conduct proceedings on behalf of the person; and
+- (b) does not have interests adverse to those of the person; and
+- (c) consents to being a litigation guardian.
+
+(3) The court or Registrar may appoint a litigation guardian under subclause (2) if an interlocutory application for the purpose has been made with or without notice, in [form DV 7](#DLM2512576),—
 
 - (a) by the proposed litigation guardian; or
-- (b) by the party or intended party to the proceedings.
-
-(2) The court or a Registrar may appoint a person as a litigation guardian to a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity, and includes a person to whom that section applies by virtue of [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act) if an interlocutory application for the purpose has been made with or without notice, in [form DV 7](#DLM151500),—
-
-- (a) by the proposed guardian; or
 - (b) by a party to the proceedings; or
-- (c) with the leave of the court, any other person.
+- (c) by any other person, with the leave of the court.
 
-(3) The court or Registrar may only appoint a person as the litigation guardian to a minor under subclause (1) or to a person lacking capacity under subclause (2) if, in the case of a minor, no next friend is acting for the party and, in either case, the person to be appointed—
+SR 2002/261 r 90(2), (3) (pre-1 March 2014)
 
-- (a) consents in writing to the appointment; and
-- (b) is not unable to perform the functions of the office; and
-- (c) is unlikely to have any interests in the subject matter of the proceedings that conflict with the party's interests in the subject matter of the proceedings.
+<details><summary>Amendment history</summary>
 
-(3A) The court or a Registrar may appoint a litigation guardian for a person if the court or Registrar is satisfied that—
+- Rule 90D: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
-- (a) the person for whom the litigation guardian is to be appointed—
-  - (i) is an incapacitated person; and
-  - (ii) does not have a litigation guardian; and
+</details>
+
+<a id="DLM5972534"></a>
+
+#### 90E Incapacitated person must be represented by litigation guardian
+
+(1) An incapacitated person must not take part in proceedings without a litigation guardian, unless the court otherwise orders.
+
+(2) If a person becomes an incapacitated person during a proceeding, a party must not take any step in the proceeding without the permission of the court until the incapacitated person has a litigation guardian.
+
+SR 2002/261 r 89(2A), (2B) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90E: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5972535"></a>
+
+#### 90F Appointment of litigation guardian for incapacitated person
+
+(1) This rule applies if an incapacitated person does not have a litigation guardian within the meaning of paragraph (a)(ii) of the definition of litigation guardian in [rule 8](#DLM144114).
+
+(2) The court or Registrar may appoint a litigation guardian if the court or Registrar is satisfied that—
+
+- (a) the person for whom the litigation guardian is to be appointed is an incapacitated person; and
 - (b) the litigation guardian—
   - (i) is able fairly and competently to conduct proceedings on behalf of the incapacitated person; and
   - (ii) does not have interests adverse to those of the incapacitated person; and
   - (iii) consents to being a litigation guardian.
 
-(3B) In deciding whether to appoint a litigation guardian under subclause (3A), the court or Registrar may have regard to any matters the court or Registrar considers appropriate, including the views of the person for whom the litigation guardian is to be appointed.
+(3) In deciding whether to appoint a litigation guardian, the court or Registrar may have regard to any matters the court or Registrar considers appropriate, including the views of the person for whom the litigation guardian is to be appointed.
 
-(3C) The court or a Registrar may appoint a litigation guardian under subclause (3A) at any time—
+(4) The court or Registrar may appoint a litigation guardian under this rule at any time—
 
 - (a) on the court's or Registrar's own initiative; or
 - (b) on the application of any person, including a person seeking to be appointed as litigation guardian.
 
-(4) A person must be treated as appointed as the next friend to a minor if the person has filed in the court—
-
-- (a) an affidavit showing that he or she is not unable to perform the functions of the office and that there is unlikely to be any conflict between his or her interests in the subject matter of the proceedings and the minor's interests in the subject matter of the proceedings; and
-- (b) an undertaking to be responsible for any costs awarded in the proceedings against the minor.
-
-(5) A person appointed as a guardian *ad litem* to a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 must file in the court a copy of the order appointing him or her in that capacity unless [rule 92](#DLM144788) applies.
-
-SR 1992/109 [rr 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [85(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [94(2)(a), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 1996/148 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+SR 2002/261 r 90(3A), (3B), (3C) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 90(1): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 90(1)(a): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 90(2): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 90(3): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 90(3A): inserted, on 7 August 2008, by [rule 9(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 90(3B): inserted, on 7 August 2008, by [rule 9(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 90(3C): inserted, on 7 August 2008, by [rule 9(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 90(5): amended, on 7 August 2008, by [rule 9(3)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90F: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5972536"></a>
+
+#### 90G Notification of appointment
+
+(1) A person appointed under [rule 90C](#DLM5972532), [90D](#DLM5972533), or [90F](#DLM5972535) as a litigation guardian for a party to a proceeding must give notice of the appointment to other parties in the proceeding as soon as practicable after the appointment.
+
+(2) A person appointed as a guardian *ad litem* for a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 must file in the court a copy of the order appointing him or her in that capacity unless [rule 92](#DLM144788) applies.
+
+SR 2002/269 r 90(5) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90G: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5972537"></a>
+
+#### 90H Person subject to property order must be represented by manager
+
+A person must not take part in proceedings in his or her own name, but must instead take part in proceedings through a manager, if—
+
+- (a) a manager has been appointed for the person by a property order made under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988 and—
+  - (i) the order empowers the manager to take part in the proceedings; and
+  - (ii) the proceedings relate to property of the person that is property subject to the property order; or
+- (b) a trustee corporation is acting as a manager for the person under an application under [section 32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of the Protection of Personal and Property Rights Act 1988 and—
+  - (i) the application empowers the trustee corporation to take part in the proceedings; and
+  - (ii) the proceedings relate to property of the person that is property being managed by the trustee corporation under the application.
+
+SR 2002/261 r 89(3) (pre-1 March 2014)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90H: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
@@ -1858,9 +1976,9 @@ SR 1992/109 [rr 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A manager who is empowered to do so by a property order made under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988, or an application made under [section 32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [section 33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act, may take part in proceedings relating to property of a party that is property subject to the order or application, but, before doing so, the manager must file in the court a copy of the order or application unless [rule 92](#DLM144788) applies.
 
-(2) If the order or application does not empower the manager to take part in proceedings relating to property of a party that is property subject to the order or application, the party may take part in the proceedings of that kind in his or her own name unless a person is appointed as the party's representative under [rule 90](#DLM144786).
+(2) If the order or application does not empower the manager to take part in proceedings relating to property of a party that is property subject to the order or application, the party may take part in the proceedings of that kind in his or her own name unless a person is appointed as the party's representative under [rule 90D](#DLM5972533) or [90F](#DLM5972535).
 
-(3) If a party to proceedings relating to property has a representative appointed under [rule 90](#DLM144786) but becomes the subject of a property order under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988 relating to the property, or an application made under [section 32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [section 33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act relating to the property, and the manager is empowered by the order or application to take part in the proceedings for the party,—
+(3) If a party to proceedings relating to property has a representative appointed under [rule 90D](#DLM5972533) or [90F](#DLM5972535) but becomes the subject of a property order under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988 relating to the property, or an application made under [section 32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [section 33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act relating to the property, and the manager is empowered by the order or application to take part in the proceedings for the party,—
 
 - (a) the party's manager must take part in the proceedings; and
 - (b) the representative's appointment is terminated.
@@ -1869,6 +1987,13 @@ SR 1992/109 [rr 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1992/109 [rr 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 91(2): amended, on 1 March 2014, by [rule 8](../2014/3-family-courts-amendment-rules-2014.md#DLM5883488) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 91(3): amended, on 1 March 2014, by [rule 8](../2014/3-family-courts-amendment-rules-2014.md#DLM5883488) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
 <a id="DLM144788"></a>
 
 #### 92 Family Courts appointing guardians *ad litem* or managers for proceedings in District Courts
@@ -1876,13 +2001,14 @@ SR 1992/109 [rr 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 If, for the purpose of particular proceedings in a District Court, a Family Court makes an order under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 appointing a guardian *ad litem* to, or a manager for, a person,—
 
 - (a) the Registrar of the Family Court must send a copy of that order to the Registrar of the District Court in which the proceedings are to be, or have been, commenced; and
-- (b) the guardian *ad litem* or manager need not comply with the duty under [rule 90(5)](#DLM144786) or [rule 91(1)](#DLM144787) to file a copy of the order.
+- (b) the guardian *ad litem* or manager need not comply with the duty under [rule 90G](#DLM5972536) or [rule 91(1)](#DLM144787) to file a copy of the order.
 
 SR 1992/109 [r 94(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 92: amended, on 7 August 2008, by [rule 10](../2008/207-family-courts-amendment-rules-2008.md#DLM1425818) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 92(b): amended, on 1 March 2014, by [rule 9](../2014/3-family-courts-amendment-rules-2014.md#DLM5883489) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
@@ -1921,7 +2047,7 @@ SR 1992/109 [r 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) costs awarded against the party he or she represents; and
 - (b) costs (including solicitor and client costs) paid or incurred by the representative while acting as a representative.
 
-(2) The court or the Registrar may, on the appointment of a representative under [rule 90(1) or (2)](#DLM144786) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, order that the representative not be responsible for any costs awarded against the party he or she represents.
+(2) The court or the Registrar may, on the appointment of a representative under [rule 90C](#DLM5972532) or [90D](#DLM5972533) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, order that the representative not be responsible for any costs awarded against the party he or she represents.
 
 (3) A representative may, by an interlocutory application, apply to the court for an order that the representative—
 
@@ -1939,6 +2065,7 @@ SR 1992/109 [rr 84(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <details><summary>Amendment history</summary>
 
+- Rule 95(2): amended, on 1 March 2014, by [rule 10](../2014/3-family-courts-amendment-rules-2014.md#DLM5883490) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 95(3)(b)(i): amended, on 7 August 2008, by [rule 12(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425820) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 95(4)(b): amended, on 7 August 2008, by [rule 12(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425820) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
@@ -1971,12 +2098,18 @@ SR 1992/109 [r 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) If a party's representative in proceedings dies, retires, or is removed, and [rule 98](#DLM144794) does not apply to the party, no further steps may be taken in the proceedings until another person has been appointed as—
 
-- (a) the party's representative in the proceedings under [rule 90](#DLM144786); or
+- (a) the party's representative in the proceedings; or
 - (b) a manager.
 
 (6) In the case of a person appointed as a representative under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, subclause (5) is subject to section 12(5) of that Act.
 
 SR 1992/109 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 97(5)(a): amended, on 1 March 2014, by [rule 11](../2014/3-family-courts-amendment-rules-2014.md#DLM5883491) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 <a id="DLM144794"></a>
 
@@ -1986,7 +2119,7 @@ SR 1992/109 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (a) a person who was a minor but who has turned 20 years of age:
 - (b) a minor taking part in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) if the minor marries or enters into a civil union or turns 17 years of age:
-- (c) a person for whom a representative is appointed under [rule 90(2)](#DLM144786) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 if the person ceases to be a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 12 of that Act applies:
+- (c) a person for whom a representative is appointed under [rule 90D](#DLM5972533) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 if the person ceases to be a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 12 of that Act applies:
 - (d) a person who has been an incapacitated person if the person is no longer incapacitated:
 - (e) a person who, under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), has a manager empowered to take part in the proceedings for the person if, under [section 34](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127026) of that Act,—
   - (i) the person ceases to be subject to a property order; or
@@ -2004,6 +2137,7 @@ SR 1992/109 [rr 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 98(1)(b): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 98(1)(c): amended, on 1 March 2014, by [rule 12](../2014/3-family-courts-amendment-rules-2014.md#DLM5883492) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 98(1)(d): replaced, on 7 August 2008, by [rule 13](../2008/207-family-courts-amendment-rules-2008.md#DLM1425821) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
@@ -2190,7 +2324,7 @@ SR 1996/148 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) Personal service of a document on a person on whose behalf proceedings have been brought by a representative by virtue of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 must be effected by serving the document, in accordance with these rules,—
 
-- (a) on that person's representative appointed under [rule 90(2)](#DLM144101); or
+- (a) on that person's representative appointed under [rule 90D](#DLM5972533); or
 - (b) if there is no such representative for the time being, on any adult person with whom the party resides or in whose care he or she is.
 
 (4) Personal service on a person in relation to whom a representative is appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 must be effected by serving the document, in accordance with these rules, on the representative.
@@ -2198,6 +2332,12 @@ SR 1996/148 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (5) Nothing in subclause (3) or subclause (4) limits [rule 123](#DLM145641).
 
 SR 1989/295 [r 37(1)(b)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132450); SR 1992/109 [r 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 1996/148 [rr 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 107(3)(a): amended, on 1 March 2014, by [rule 13](../2014/3-family-courts-amendment-rules-2014.md#DLM5883493) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 <a id="DLM145616"></a>
 
@@ -2392,7 +2532,7 @@ If an address for service given by a party under these rules is the office of a 
 (4) A document transmitted under [rule 118(c) or (d)](#DLM145634) must be treated as having been received in a complete and legible form unless—
 
 - (a) the contrary is proved; or
-- (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 120(b)](#DLM145636).
+- (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 120(1)(b)](#DLM145636).
 
 SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -2401,6 +2541,7 @@ SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob
 - Rule 119(3): amended, on 17 November 2011, by [rule 6(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Rule 119(3A): inserted, on 11 October 2013, by [rule 10](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499146) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 119(4): amended, on 17 November 2011, by [rule 6(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 119(4)(b): amended, on 1 March 2014, by [rule 14](../2014/3-family-courts-amendment-rules-2014.md#DLM5883494) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
@@ -2536,11 +2677,17 @@ SR 1992/109 [r 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 125 Service on party not invalid just because person incapable of taking part in proceedings
 
-(1) Service of an application on a party is not invalid just because the party is a person who, under [rule 89](#DLM144783), may take part in proceedings only through a representative or manager.
+(1) Service of an application on a party is not invalid just because the party is a person who, under [rule 90](#DLM144786), [90E](#DLM5972534), or [90H](#DLM5972537), may take part in proceedings only through a representative or manager.
 
 (2) However, no further step may be taken in the proceedings until a representative or manager has been appointed for the person or another order as to the representation of the person has been made.
 
 SR 1992/109 [rr 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 125(1): amended, on 1 March 2014, by [rule 15](../2014/3-family-courts-amendment-rules-2014.md#DLM5883495) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 ### Service: Substituted service
 
@@ -2862,22 +3009,22 @@ SR 1992/109 [r 385](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
 
-- (a) [3.58.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interrogatories by notice:
-- (b) [3.58.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—duties of party served:
-- (c) [3.58.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—limitation of interrogatories by notice:
-- (d) [3.58.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—multiple parties:
-- (e) [3.58.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order to answer:
-- (f) [3.58.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contents of statement:
-- (g) [3.58.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—objection to answer:
-- (h) [3.58.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—who may swear affidavit verifying statement in answer to interrogatories:
-- (i) [3.58.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—insufficient answer:
-- (j) [3.58.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—incorrect answer to be amended:
-- (k) [3.58.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—answers as evidence:
-- (l) [3.58.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—public interest.
+- (a) [3.63.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interrogatories by notice:
+- (b) [3.63.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—duties of party served:
+- (c) [3.63.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—limitation of interrogatories by notice:
+- (d) [3.63.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—multiple parties:
+- (e) [3.63.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order to answer:
+- (f) [3.63.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contents of statement:
+- (g) [3.63.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—objection to answer:
+- (h) [3.63.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—who may swear affidavit verifying statement in answer to interrogatories:
+- (i) [3.63.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—insufficient answer:
+- (j) [3.63.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—incorrect answer to be amended:
+- (k) [3.63.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—answers as evidence:
+- (l) [3.63.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—public interest.
 
 <details><summary>Amendment history</summary>
 
-- Rule 137: replaced, on 1 November 2009, by [rule 13](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374334) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 137: replaced, on 1 March 2014, by [rule 16](../2014/3-family-courts-amendment-rules-2014.md#DLM5883496) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
@@ -4045,6 +4192,71 @@ SR 1992/109 [r 481](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1992/109 [r 482](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+### Discontinuance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 March 2014, by [rule 17](../2014/3-family-courts-amendment-rules-2014.md#DLM5883498) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5973482"></a>
+
+#### 195A Discontinuance
+
+(1) At any time before or during the hearing of his or her substantive application, an applicant may make an interlocutory application without notice to the court to discontinue his or her substantive application against,—
+
+- (a) if there is only 1 respondent, that respondent; or
+- (b) if there is more than 1 respondent,—
+  - (i) 1 or more of the respondents; or
+  - (ii) all respondents.
+
+(2) An interlocutory application made under subclause (1) must be determined by—
+
+- (a) a Registrar, if the Registrar has power to hear and determine the applicant's substantive application; or
+- (b) a Judge, in any other case.
+
+(3) Before determining an interlocutory application made under subclause (1), the Registrar or the Judge may, under [rule 224](#DLM146796), direct the applicant to file an affidavit in support.
+
+(4) When determining an interlocutory application made under subclause (1), the Registrar or Judge may—
+
+- (a) make a discontinuance order on the interlocutory application discontinuing the applicant's substantive application against 1 or more specified respondents; or
+- (b) dismiss the interlocutory application.
+
+(5) If a discontinuance order is made under subclause (4)(a),—
+
+- (a) the applicant's substantive application ends against those respondents specified in the order; and
+- (b) the Registrar must serve on every party to the applicant's substantive application a discontinuance order in [form G 29](#DLM5973638).
+
+(6) The discontinuance of an applicant's substantive application does not affect the determination of costs in respect of that application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 195A: inserted, on 1 March 2014, by [rule 17](../2014/3-family-courts-amendment-rules-2014.md#DLM5883498) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM5973483"></a>
+
+#### 195B Court may set discontinuance aside
+
+(1) A respondent against whom a substantive application is discontinued under [rule 195A](#DLM5973482) may make an interlocutory application to the court for an order setting the discontinuance aside.
+
+(2) An interlocutory application under subclause (1) must be made—
+
+- (a) within 21 working days after the date on which the discontinuance order was made under [rule 195A](#DLM5973482); or
+- (b) within such further time as the court, on application, allows.
+
+(3) Before hearing and determining an interlocutory application made under subclause (1), the Judge may, under [rule 224](#DLM146796), direct the respondent making the interlocutory application to file an affidavit in support.
+
+(4) On the hearing of an interlocutory application made under subclause (1), the Judge may make an order setting the discontinuance aside if the Judge is satisfied that in all the circumstances it is appropriate to do so.
+
+<details><summary>Amendment history</summary>
+
+- Rule 195B: inserted, on 1 March 2014, by [rule 17](../2014/3-family-courts-amendment-rules-2014.md#DLM5883498) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
 ### Judgments and orders
 
 <a id="DLM146741"></a>
@@ -4080,14 +4292,27 @@ SR 1992/109 [r 529](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (4) A written judgment is given when the judgment—
 
-- (a) is signed by the Judge (or by the Registrar, in accordance with [rule 12(4)](#DLM144160)); and
-- (b) bears a date and time that purport to be the date on which and the time at which the Judge (or Registrar) signed the judgment.
+- (a) is—
+  - (i) signed by the Judge (or by the Registrar, in accordance with [rule 12(4)](#DLM144160)); or
+  - (ii) authenticated by the Judge in accordance with subclause (4A); and
+- (b) is endorsed with the date and time that purport to be the date on which and the time at which—
+  - (i) the Judge (or Registrar) signed the judgment in accordance with paragraph (a)(i); or
+  - (ii) the Judge authenticated the judgment in accordance with paragraph (a)(ii).
+
+(4A) If an order is made by a Judge on an application without notice and that order is to be transmitted electronically to the Registrar at the court in which the application was filed, the order may be authenticated by the Judge by any electronic means that adequately identifies the Judge.
 
 (5) The date and time referred to in subclause (4)(b) are deemed to be the date on which and the time at which the judgment is given.
 
 (6) A judgment, whether given orally or in writing, may be recalled by the Judge at any time before a formal record of it has been drawn up and sealed.
 
 SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 197(4): replaced, on 1 March 2014, by [rule 18](../2014/3-family-courts-amendment-rules-2014.md#DLM5883702) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 197(4A): inserted, on 1 March 2014, by [rule 18](../2014/3-family-courts-amendment-rules-2014.md#DLM5883702) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 <a id="DLM146747"></a>
 
@@ -7467,7 +7692,7 @@ SR 1992/109 [r 444(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (b) an incapacitated person; or
 - (c) a person who is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
-(2) An appointment under subclause (1A) may be made without the appointment of a representative under [rule 90](#DLM144786) if the court considers that an appointment of that kind is not necessary.
+(2) An appointment under subclause (1A) may be made without the appointment of a representative under [rule 90B](#DLM5972531), [90C](#DLM5972532), [90D](#DLM5972533), or [90F](#DLM5972535) if the court considers that an appointment of that kind is not necessary.
 
 (3) The effect of every order for directions as to service or for representation made under this rule must be noted on the list (*see* [rule 20(1)(a)](#DLM144174)) of names and addresses of the persons on whom the application is required or intended to be served.
 
@@ -7477,6 +7702,7 @@ SR 1992/109 [r 444(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 - Rule 382(1): replaced, on 3 August 2009, by [rule 9(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 382(1A): inserted, on 3 August 2009, by [rule 9(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 382(2): amended, on 1 March 2014, by [rule 19](../2014/3-family-courts-amendment-rules-2014.md#DLM5883703) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 382(2): amended, on 3 August 2009, by [rule 9(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -8021,11 +8247,17 @@ SR 1988/213 r 34(1), (4)
 
 - (a) court offices:
 - (b) sittings on days that are not working days:
-- (c) fees payable in respect of proceedings in a Family Court:
+- (c) *\[Revoked\]*
 - (d) records:
 - (e) proceedings, etc, that originated under previous rules.
 
 (5) This rule is only a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Rule 417(4)(c): revoked, on 1 March 2014, by [rule 20](../2014/3-family-courts-amendment-rules-2014.md#DLM5883704) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 ### Court offices
 
@@ -8178,103 +8410,143 @@ SR 1959/109 [r 5](../1959/109-adoption-regulations-1959.md#DLM13665)
 
 #### 426 Interpretation
 
-In [rules 427 to 431](#DLM150144),—
+In [rules 427 to 430](#DLM150144),—
+
+**access** means to do any or all of the following under the supervision of an officer of the court:
+
+- (a) search any court file:
+- (b) inspect any document on a court file:
+- (c) copy any document, or part or parts of a document or court file
+
+**court file** means a collection of documents in the custody or control of the court that relate to a proceeding
 
 **document**—
 
-- (a) includes—
-  - (i) a record made of oral evidence given at a hearing:
-  - (ii) written evidence given at a hearing:
-  - (iii) the record of reasons given by a Judge for his or her decision; but
-- (b) does not include a note made personally by a Judge
+- (a) means any written material in the custody or control of the court that relates to a proceeding (including any interlocutory application associated with the proceeding), whether or not kept on a court file; and
+- (b) includes documentary exhibits, video recordings, records in electronic form, films, photographs, and images in electronic form; but
+- (c) excludes—
+  - (i) notes made by or for a Judge or Registrar for his or her personal use; and
+  - (ii) any document that discloses the address of an applicant who—
+    - (A) is an applicant for a protection order; and
+    - (B) has advised the court that he or she wishes his or her address to be kept confidential under [rule 311](#DLM148224); and
+  - (iii) any material that relates to the administration of the court
 
-**search** includes inspect or copy.
+**first access period** means the period that—
 
-<a id="DLM150144"></a>
+- (a) is the first period during which a document or court file in relation to a proceeding may be accessed; and
+- (b) commences on the date on which the proceedings are commenced; and
+- (c) ends,—
+  - (i) if there is a sealed judgment or order, 6 years from the date of that sealed judgment or order; or
+  - (ii) if there is no sealed judgment or order, 6 years from the date of the Judge's reasons or minute making the order
 
-#### 427 Who may search, inspect, or copy court records or files
+**second access period** means the period that—
 
-(1) This rule applies to the following persons:
-
-- (a) a party to proceedings:
-- (b) a lawyer on the record as acting for a party to proceedings:
-- (c) an agent of a lawyer on the record:
-- (d) a person who satisfies the Registrar that the person has a proper interest in the proceedings.
-
-(2) A person to whom this rule applies may, without payment of a fee, search—
-
-- (a) records of the court relating to the proceedings; and
-- (b) documents filed in the court relating to the proceedings.
-
-(3) Without limiting subclause (2), in relation to proceedings under the Children, Young Persons, and Their Families Act 1989, the following persons may also do what is stated in subclause (2):
-
-- (a) a lawyer representing a child or young person who is the subject of the proceedings:
-- (b) a lawyer appointed to assist the court in the proceedings:
-- (c) a lay advocate appointed to appear in support of a child or young person who is the subject of the proceedings:
-- (d) a Care and Protection Co-ordinator:
-- (e) a Youth Justice Co-ordinator:
-- (f) the Children's Commissioner, or a person authorised by the Children's Commissioner to act on behalf of that Commissioner.
-
-(4) Except as provided in subclauses (2) and (3), no person may do what is stated in subclause (2).
-
-(5) This rule is subject to [rules 428 to 431](#DLM150146) and orders of the court.
-
-(6) This rule and [rules 428 to 431](#DLM150146) are subject to every provision of any Act, or of any other of these rules, that relates to the search of court records.
-
-SR 1981/261 [r 8](../1981/261-family-proceedings-rules-1981.md#DLM76035); SR 1989/295 [r 9](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132400)
+- (a) is the second period during which a document or court file in relation to a proceeding may be accessed; and
+- (b) commences from the end of the first access period; and
+- (c) ends when the document or file is transferred to Archives New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Rule 427(3)(f): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+- Rule 426: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+<a id="DLM150144"></a>
+
+#### 427 Access to documents and court files during first access period
+
+(1) Only the persons specified in subclause (2) are entitled to have access to a document or court file during the first access period.
+
+(2) The persons referred to in subclause (1) are—
+
+- (a) a party to the proceedings:
+- (b) a lawyer acting for a party to the proceedings:
+- (c) any of the following persons in relation to proceedings under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+  - (i) a lawyer representing a child or young person who is the subject of the proceedings:
+  - (ii) a lawyer appointed to assist the court in the proceedings:
+  - (iii) a lay advocate appointed to appear in support of a child or young person who is the subject of the proceedings:
+  - (iv) a care and protection co-ordinator:
+  - (v) a youth justice co-ordinator:
+  - (vi) the Children's Commissioner, or a person authorised by the Children's Commissioner to act on behalf of that Commissioner:
+- (d) a person who has been permitted access to a document or court file on an application made under [rule 429](#DLM150147).
+
+(3) Despite subclause (1), a person referred to in subclause (2) may not have access to a document or court file if—
+
+- (a) to allow the person access to the document or court file would contravene any order or direction of the court; or
+- (b) the Registrar considers that there is some special reason why the person should not have access to the document or court file.
+
+<details><summary>Amendment history</summary>
+
+- Rule 427: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
 <a id="DLM150146"></a>
 
-#### 428 Registrar to restrict searching, inspecting, or copying in certain cases
+#### 428 Access to documents and court files during second access period
 
-(1) A person may not search a document if—
+A person seeking access to a document or court file during the second access period must make an application to the court under [rule 429](#DLM150147).
 
-- (a) an applicant for a protection order has advised the court that the applicant wishes his or her residential address to be kept confidential under [rule 311](#DLM148224) (applicant for protection order may request that residential address be kept confidential); and
-- (b) the document discloses the applicant's address.
+<details><summary>Amendment history</summary>
 
-(2) A Registrar may decline to allow a person to search a particular document if the Registrar considers—
+- Rule 428: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
-- (a) that to allow the person to search the document would contravene a direction given by a Judge; or
-- (b) that there is some special reason why the person should not search the document.
-
-SR 1996/148 [r 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md); SR 1989/295 [r 9](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132400)
+</details>
 
 <a id="DLM150147"></a>
 
-#### 429 After 6 years, searching, inspection, and copying to be only by leave of Registrar
+#### 429 Application for permission to access documents or court files
 
-(1) No person has the right to search a file or a document on a file in any proceedings or any interlocutory application after the following periods:
+(1) Any person may apply to the court for permission to access a document or court file—
 
-- (a) if there is a sealed judgment or order, the expiration of 6 years from its date:
-- (b) if there is no sealed judgment or order, the expiration of 6 years from the date of the Judge's reasons or minute making the order.
+- (a) under [rule 427(1)(d)](#DLM150144), during the first access period; or
+- (b) under [rule 428](#DLM150146), during the second access period.
 
-(2) A Registrar may grant to a person leave to search a file, part of a file, or document the search of which is prohibited by subclause (1) and must, subject to any directions of a Judge, grant such leave to any person having a genuine or proper interest.
+(2) An application under this rule is made by letter to a Judge and must—
 
-(3) An application under subclause (2) may be made on an informal basis to the Registrar.
+- (a) identify the document or court file that the applicant seeks access to; and
+- (b) state what access is sought to that document or court file by the applicant; and
+- (c) explain the purpose for which the applicant seeks that access to the document or court file.
 
-SR 1992/109 [r 69(7)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(3) If on receipt of an application under subclause (2) the Judge considers that the applicant has a genuine and proper interest, the Judge may—
+
+- (a) make an order permitting the applicant access to the document or court file; or
+- (b) direct that the application be treated as an interlocutory application on notice.
+
+(4) An order or direction made under subclause (3) may be made on such terms and conditions as the Judge thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 429: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 <a id="DLM150148"></a>
 
-#### 430 Review of Registrars' decisions under rules 427 to 429
+#### 430 Rules 426 to 429 are subject to other provisions
 
-(1) If a person disputes a Registrar's decision under [rule 427(1)(d)](#DLM150144) or [rule 428(2)](#DLM150146) or [rule 429(2)](#DLM150147), and asks the Registrar to do so, the Registrar must refer the matter to a Judge.
+[Rules 426 to 429](#DLM150139) are subject to—
 
-(2) The Judge may confirm, vary, or rescind the Registrar's decision.
+- (a) [section 23](../../../act/public/1955/93-adoption-act-1955.md#DLM293315) of the Adoption Act 1955; and
+- (b) every other provision of any Act, or any other of these rules, relating to access to a document or court file.
+
+<details><summary>Amendment history</summary>
+
+- Rule 430: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 <a id="DLM150149"></a>
 
 #### 431 Open searching, inspection, and copying of documents or records filed or lodged more than 60 years ago
 
-Any person is, on payment of the prescribed fee (if any), entitled during office hours to search a document or record filed or lodged in the court more than 60 years before.
+<details><summary>Amendment history</summary>
 
-SR 1992/109 [r 69(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- Rule 431: revoked, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM3076026"></a>
 
@@ -9486,6 +9758,87 @@ Signature:
 
 - Schedule 1 form G 28: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Schedule 1 form G 28: amended, on 11 October 2013, by [rule 19](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499160) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+
+</details>
+
+<a id="DLM5973638"></a>
+
+### G 29 Discontinuance order
+
+[r 195A(5)(b)](#DLM5973482)
+
+###### (General heading—Form G 2)
+
+**This document notifies you that**—
+
+- (1) *For this paragraph select the statement that applies*.
+
+**Statement A**
+
+- The applicant, \[*name*\], made an interlocutory application to the court for an order discontinuing his/her\* application for \[*specify the application discontinued*\] against you.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement B**
+
+- The applicant, \[*name*\], made an interlocutory application to the court for an order discontinuing his/her\* application for \[*specify the application discontinued*\] against you both/all\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement C**
+
+- The applicant, \[*name*\], made an interlocutory application to the court for an order discontinuing his/her\* application for \[*specify the application discontinued*\] against \[*names of those respondents against whom discontinuance was sought*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The interlocutory application was determined by this court without a hearing.
+- (3) On \[*date*\], the court ordered the discontinuance of the application for \[*specify the application discontinued*\] against \[*name of every respondent against whom the application is discontinued*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Important information for respondent
+
+**Effect of discontinuance**
+
+The effect of the discontinuance is that—
+
+- the applicant's application ends against every respondent named in the order and may not be continued against those respondents by any person; and
+- the court may make no further order on the applicant's application in relation to those respondents except in relation to any outstanding issue in respect of costs.
+
+###### Setting aside discontinuance
+
+If the applicant's application has ended against you and you do not wish the application to end against you, you may apply to set aside the discontinuance.
+
+An application to set aside the discontinuance must be made within—
+
+- 21 working days after the date on which the discontinuance order was made; or
+- such further time as the court allows.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 29: inserted, on 1 March 2014, by [rule 22](../2014/3-family-courts-amendment-rules-2014.md#DLM5883430) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
@@ -12717,7 +13070,7 @@ Date of birth:  \_\_\_\_ / \_\_\_\_ / \_\_\_\_   \_\_\_\_  Age in years:  \_\_\_
 
 ### DV 7 Application for appointment as representative
 
-[r 90(2)](#DLM144786)
+[r 90D](#DLM5972533)
 
 [Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), Domestic Violence Act 1995
 
@@ -12838,6 +13191,12 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 ###### Office hours
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 7 heading: amended, on 1 March 2014, by [rule 23](../2014/3-family-courts-amendment-rules-2014.md#DLM5883721) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+
+</details>
 
 <a id="DLM2512577"></a>
 
@@ -20561,7 +20920,7 @@ When filing this application you must, if possible, lodge in the office of the c
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 September 2002.
 
@@ -20569,17 +20928,19 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002 that incorporates all the amendments to those rules as at the date of the last amendment to it.
+This is a reprint of the Family Courts Rules 2002 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Courts Amendment Rules 2014](../2014/3-family-courts-amendment-rules-2014.md#DLM5883450) (LI 2014/3)
 
 [Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499130) (SR 2013/347)
 
@@ -20626,8 +20987,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 8](../../../
 Civil Union Act 2004 (2004 No 102): [section 46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483)
 
 [Family Courts Amendment Rules 2004](../2004/165-family-courts-amendment-rules-2004.md#DLM264095) (SR 2004/165)
-
-Children's Commissioner Act 2003 (2003 No 121): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
