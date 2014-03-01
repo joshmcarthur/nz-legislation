@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Building (Accreditation of Building Consent Authorities) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2013-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2014-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2013
+**Version as at:** 1 March 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 18th day of December 2006
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -324,6 +324,12 @@ A building consent authority must have a system for providing, and for ensuring 
 
 (3) A building consent authority must record who is responsible for managing its quality assurance system.
 
+(3A) The quality assurance system must also include a system that ensures that the building consent authority considers whether to make, and makes whenever they appear to it necessary or desirable, complaints to relevant occupational or professional authorities about practitioners—
+
+- (a) who are practitioners of or within an occupation or profession; and
+- (b) who are not its employees or contractors; and
+- (c) whose work it scrutinises, or otherwise becomes aware of, in performing its building control functions.
+
 (4) A building consent authority must have a system for ensuring that—
 
 - (a) its employees comply with the authority's quality assurance system; and
@@ -343,6 +349,7 @@ A building consent authority must have a system for providing, and for ensuring 
 - Regulation 17(2)(k): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 - Regulation 17(2)(l): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 - Regulation 17(2)(m): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 17(3A): inserted, on 1 March 2014, by [regulation 8(2)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 
 </details>
 
@@ -535,7 +542,7 @@ You might have information that is additional to the information you have alread
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 December 2006.
 
@@ -547,7 +554,7 @@ This is a reprint of the Building (Accreditation of Building Consent Authorities
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
