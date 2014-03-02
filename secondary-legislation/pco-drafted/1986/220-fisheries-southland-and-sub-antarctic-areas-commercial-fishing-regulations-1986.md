@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2014-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2013
+**Version as at:** 2 March 2014
 
 Paul Reeves, Governor-General
 
@@ -1017,6 +1017,37 @@ No commercial fisher shall take, or be in possession of any fish or aquatic life
 
 </details>
 
+### Bounty Islands and Campbell Island prohibitions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 March 2014, by [regulation 4](../2014/45-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5933508) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2014 (LI 2014/45).
+
+</details>
+
+<a id="DLM5974701"></a>
+
+#### 15AA Fishing with Danish seine net prohibited in specified areas
+
+(1) A commercial fisher must not use a Danish seine net for taking fish within the waters of a prohibited area specified by this regulation.
+
+(2) The first prohibited area is any part of the territorial sea around the Bounty Islands that excludes Section 1 on Survey Office plan SO 442748, meaning that the first prohibited area is any part of that territorial sea that is—
+
+- (a) west of longitude 178°54.23′E; or
+- (b) both south of latitude 47°43.73′S and east of longitude 179°09.14′E.
+
+(3) The second prohibited area is Section 2 on Survey Office plan SO 442749, meaning that the second prohibited area is any part of the territorial sea around Campbell Island (and adjacent islands shown on that plan) that is 1 or more of the following:
+
+- (a) north of latitude 52°24.48′S:
+- (b) east of longitude 169°20.28′E:
+- (c) south of latitude 52°39.48′S.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15AA: inserted, on 2 March 2014, by [regulation 4](../2014/45-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5933508) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2014 (LI 2014/45).
+
+</details>
+
 ### Trawling and squid jigging
 
 <details><summary>Amendment history</summary>
@@ -1289,7 +1320,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 (1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3C](#DLM112259), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15I](#DLM112628).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15AA](#DLM5974701), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
 
 <details><summary>Amendment history</summary>
 
@@ -1297,6 +1328,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 - Regulation 16(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(1): amended, on 1 June 2009, by [regulation 14](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944824) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 16(1): amended, on 11 July 2002, by [regulation 4(a)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158).
+- Regulation 16(2): amended, on 2 March 2014, by [regulation 5](../2014/45-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5933511) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2014 (LI 2014/45).
 - Regulation 16(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(2): amended, on 1 October 2008, by [regulation 7](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564123) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
 - Regulation 16(2): amended, on 21 October 2004, by [regulation 5(a)](../2004/335-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM290874) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/335).
@@ -1348,7 +1380,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -1367,6 +1399,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2014](../2014/45-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5933500) (LI 2014/45)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544600) (SR 2013/328)
 
