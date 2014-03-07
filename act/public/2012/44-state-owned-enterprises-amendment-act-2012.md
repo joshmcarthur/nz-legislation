@@ -9,9 +9,9 @@ assent: "2012-06-29"
 
 # State-Owned Enterprises Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/44/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/44/en/2014-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2013
+**Version as at:** 7 March 2014
 
 **Assent:** 29 June 2012
 
@@ -39,8 +39,9 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 1, 2, 3, 4(3), 5(3), 6(1) and (4), 8(1) and (4), 9, 10(3), and 11(3) brought into force, on 8 March 2013, by the [State-Owned Enterprises Amendment Act 2012 (Mighty River Power Limited) Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/34-state-owned-enterprises-amendment-act-2012-mighty-river-power-limited.md#DLM5055923) (SR 2013/34).
-- Section 2: sections 4(2), 5(2), 6(3), 8(3), 10(2), and 11(2) brought into force, on 30 August 2013, by the [State-Owned Enterprises Amendment Act 2012 (Meridian Energy Limited) Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/322-state-owned-enterprises-amendment-act-2012-meridian-energy-limited-commencement.md#DLM5527100) (SR 2013/322).
+- Section 2: sections 1, 2, 3, 4(3), 5(3), 6(1) and (4), 8(1) and (4), 9, 10(3), and 11(3) brought into force, on 8 March 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/34-state-owned-enterprises-amendment-act-2012-mighty-river-power-limited.md#DLM5055928) of the State-Owned Enterprises Amendment Act 2012 (Mighty River Power Limited) Commencement Order 2013 (SR 2013/34).
+- Section 2: sections 4(2), 5(2), 6(3), 8(3), 10(2), and 11(2) brought into force, on 30 August 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/322-state-owned-enterprises-amendment-act-2012-meridian-energy-limited-commencement.md#DLM5527105) of the State-Owned Enterprises Amendment Act 2012 (Meridian Energy Limited) Commencement Order 2013 (SR 2013/322).
+- Section 2: sections 4(1), 5(1), 6(2), 8(2), 10(1), and 11(1) brought into force, on 7 March 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/65-state-owned-enterprises-amendment-act-2012-genesis-energy-limited-commencement.md#DLM5942405) of the State-Owned Enterprises Amendment Act 2012 (Genesis Energy Limited) Commencement Order 2014 (LI 2014/65).
 
 </details>
 
@@ -70,11 +71,11 @@ OIC SR 2014/65 2014-03-07
 
 Sections 4(1) and 5(1)
 
-OIC
+OIC LI 2019/320 2019-12-20
 
 [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
 
-Sections 4–5 (other than 4(1)-(2)-(3) and 5(1)-(2)-(3)) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates
+Sections 4–5 (other than 4(1)-(2)-(3) and 5(1)-(2)-(3)) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates. sections 4(4) and 5(4) come into force 20 December 2019.
 
 <a id="DLM4326320"></a>
 
@@ -146,7 +147,7 @@ OIC SR 2014/65 2014-03-07
 
 Section 6(2)
 
-OIC
+OIC LI 2019/320 2019-12-20
 
 [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
@@ -166,7 +167,7 @@ Sections 6(5) come into force on a date to be appointed by the Governor-General 
 
 (2) In [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921), repeal the item relating to Solid Energy New Zealand Limited.
 
-OIC
+OIC LI 2019/320 2019-12-20
 
 [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
 
@@ -240,11 +241,17 @@ OIC SR 2014/65 2014-03-07
 
 Section 10(1) & 11(1)
 
+OIC LI 2019/320 2019-12-20
+
+[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
+
+Section 10(4) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates
+
 OIC
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-Sections 10(4), and 11(4) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates
+Section 11(4) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates
 
 <a id="DLM4326327"></a>
 
@@ -297,6 +304,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[State-Owned Enterprises Amendment Act 2012 (Genesis Energy Limited) Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/65-state-owned-enterprises-amendment-act-2012-genesis-energy-limited-commencement.md#DLM5942400) (LI 2014/65)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
 
