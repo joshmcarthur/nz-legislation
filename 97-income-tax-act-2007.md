@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2014
+**Version as at:** 7 March 2014
 
 **Assent:** 1 November 2007
 
@@ -101113,8 +101113,6 @@ Crown Forestry Management Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Energy Limited
-
 Government Property Services Limited
 
 Housing New Zealand Corporation
@@ -101149,9 +101147,9 @@ Works and Development Services Corporation (NZ)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 36 Part A: amended, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Schedule 36 Part A: amended, on 7 March 2014, by [section 10(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part A: amended, on 30 August 2013, by [section 10(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 36 Part A: amended, on 8 March 2013, by [section 10(3)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 36 Part A: amended, on 8 March 2013, by [section 10(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part A: amended, on 31 December 2012, by [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 
 </details>
@@ -101168,12 +101166,15 @@ Works and Development Services Corporation (NZ)
 
 Air New Zealand Limited
 
+Genesis Energy Limited
+
 Meridian Energy Limited
 
 Mighty River Power Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 36 Part B: amended, on 7 March 2014, by [section 11(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part B: amended, on 30 August 2013, by [section 11(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part B: amended, on 8 March 2013, by [section 11(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
@@ -119642,9 +119643,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 #### 130 Definitions
 
-(1)–(12) *Amendment(s) incorporated in the Act(s).*
-
-(14)–(15) *Amendment(s) incorporated in the Act(s).*
+(1)–(15) *Amendment(s) incorporated in the Act(s).*
 
 (16) Subsection (5) does not apply in relation to a tax position taken by a person—
 
@@ -119834,7 +119833,7 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 #### 139 ESCT rules and their application
 
-(1)–(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) do not apply for a tax position that is inconsistent with subsections (1) and (2) and that is taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill was introduced.
 
@@ -119874,23 +119873,11 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 #### 154 Definitions
 
-(1)–(17) *Amendment(s) incorporated in the Act(s).*
-
-(18) In the definition of **fully imputed**, paragraph (a), “RF 8, and RF 10” is replaced by “RF 8, RF 10, and schedule 6, table 1B”.
-
-(19)–(24) *Amendment(s) incorporated in the Act(s).*
+(1)–(24) *Amendment(s) incorporated in the Act(s).*
 
 (25) In the definition of **non-filing taxpayer**, paragraph (a), “to whom section 33A(1) of the Tax Administration Act 1994 applies” is replaced by “who meets the requirements of section 33AA(1) of the Tax Administration Act 1994”.
 
-(26)–(28) *Amendment(s) incorporated in the Act(s).*
-
-(29) In the definition of **portfolio investment entity**, after paragraph (d), the following is added:
-
-> - (e) a foreign investment PIE that is either a foreign investment zero-rate PIE or a foreign investment variable-rate PIE
-
-.
-
-(30)–(41) *Amendment(s) incorporated in the Act(s).*
+(26)–(41) *Amendment(s) incorporated in the Act(s).*
 
 (42) Subsections (3) and (4) apply for the 2011–12 and later tax years, except for a tax position that is—
 
@@ -119901,9 +119888,7 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 <details><summary>Amendment history</summary>
 
-- Section 154(18) not yet in force.
 - Section 154(25) not yet in force.
-- Section 154(29) not yet in force.
 
 </details>
 
@@ -119913,13 +119898,9 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 see section 2
 
-<a id="DLM5997039"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198101).
-
-<a id="DLM5997040"></a>
 
 #### 2 Commencement
 
@@ -119965,13 +119946,9 @@ This Act is the [Taxation (Annual Rates, Foreign Superannuation, and Remedial Ma
 
 ## Part 2 Amendments to Income Tax Act 2007
 
-<a id="DLM5998100"></a>
-
 #### 4 Income Tax Act 2007
 
 This Part amends the [Income Tax Act 2007](#DLM1512300).
-
-<a id="DLM5998106"></a>
 
 #### 20 New section CW 55BAB inserted (Rebate of fees paid by FIF)
 
@@ -119982,8 +119959,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 - (a) on or after the date (the **assent date**) on which the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 receives the Royal assent:
 - (b) at or after the beginning of the 2009–10 income year and before the assent date, if the person gives notice to the Commissioner of an election to have the inserted provision apply to rebates derived in the income year of the rebate.
 
-<a id="DLM5998111"></a>
-
 #### 39 Section DR 4 amended (Life insurers' claims reserves)
 
 (1)–(4) *Amendment(s) incorporated in the Act(s).*
@@ -119992,8 +119967,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM5998117"></a>
 
 #### 58 Section EY 15 amended (Policyholder base income: non-participation policies)
 
@@ -120004,8 +119977,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM5998128"></a>
-
 #### 59 Section EY 16 amended (Policyholder base allowable deductions: non-participation policies)
 
 (1)–(3) *Amendment(s) incorporated in the Act(s).*
@@ -120014,8 +119985,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM5998133"></a>
 
 #### 60 Section EY 17 amended (Policyholder base income: profit participation policies)
 
@@ -120026,8 +119995,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM5998134"></a>
-
 #### 61 Section EY 19 amended (Shareholder base income: non-participation policies)
 
 (1)–(4) *Amendment(s) incorporated in the Act(s).*
@@ -120036,8 +120003,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM5998142"></a>
 
 #### 62 Section EY 20 amended (Shareholder base allowable deductions: non-participation policies)
 
@@ -120048,8 +120013,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM5998146"></a>
-
 #### 63 Section EY 21 amended (Shareholder base income: profit participation policies)
 
 (1), (2) *Amendment(s) incorporated in the Act(s).*
@@ -120058,8 +120021,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM5998150"></a>
 
 #### 121 Section OB 47 amended (Debit for policyholder base imputation credits)
 
@@ -120070,8 +120031,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM5998151"></a>
-
 #### 122 Section OP 44 amended (Consolidated ICA debit for policyholder base imputation credits)
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -120080,8 +120039,6 @@ This Part amends the [Income Tax Act 2007](#DLM1512300).
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chose to apply the life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM5998156"></a>
 
 #### 125 Section RE 4 amended (Persons who have withholding obligations)
 
@@ -120116,8 +120073,6 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
-State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
-
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [Part 1](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165806), [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363)
@@ -120144,7 +120099,7 @@ Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): 
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): [sections 10(2), (3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327), [11(2), (3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328)
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [sections 10(1), (2), (3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327), [11(1), (2), (3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328)
 
 Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 1](../2012/38-taxation-budget-measures-act-2012.md#DLM4482511)
 
