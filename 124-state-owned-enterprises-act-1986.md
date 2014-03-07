@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2014-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 7 March 2014
 
 **Assent:** 18 December 1986
 
@@ -923,8 +923,6 @@ AsureQuality Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Energy Limited
-
 KiwiRail Holdings Limited
 
 Kordia Group Limited
@@ -961,7 +959,7 @@ Transpower New Zealand Limited
 - Schedule 1 Crown Forestry Management Limited: repealed, on 28 May 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Forestry Corporation of New Zealand Limited: repealed, on 21 August 1996, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 GCS Limited: repealed, on 18 November 1994, by [section 5(1)](../1994/73-finance-act-1994.md#DLM332897) of the Finance Act 1994 (1994 No 73).
-- Schedule 1 Genesis Energy Limited: amended, on 21 November 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Schedule 1 Genesis Energy Limited: repealed, on 7 March 2014, by [section 4(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326320) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Government Computing Services Limited: repealed, on 8 August 1991, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Government Property Services Limited: repealed, on 15 May 1998, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Government Supply Brokerage Corporation (N.Z.) Limited: repealed, on 17 March 1992, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
@@ -1014,8 +1012,6 @@ AsureQuality Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Energy Limited
-
 KiwiRail Holdings Limited
 
 Kordia Group Limited
@@ -1049,7 +1045,7 @@ Transpower New Zealand Limited
 - Schedule 2 Crown Forestry Management Limited: repealed, on 28 May 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 2 Forestry Corporation of New Zealand Limited: repealed, on 21 August 1996, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 2 GCS Limited: repealed, on 18 November 1994, by [section 5(3)](../1994/73-finance-act-1994.md#DLM332897) of the Finance Act 1994 (1994 No 73).
-- Schedule 1 Genesis Energy Limited: amended, on 21 November 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Schedule 2 Genesis Energy Limited: repealed, on 7 March 2014, by [section 5(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326321) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 2 Government Computing Services Limited: repealed, on 8 August 1991, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 2 Government Property Services Limited: repealed, on 15 May 1998, by [sections 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 2 Government Supply Brokerage Corporation (N.Z.) Limited: repealed, on 22 January 1992, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
