@@ -10,7 +10,9 @@ gazetted: "2013-06-20"
 
 # Public Finance (Transfers Between Outputs) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/261/en/2013-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/261/en/2014-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 March 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 17th day of June 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Treasury.
 
 Pursuant to [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Public Finance Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -35,6 +43,12 @@ This order is the Public Finance (Transfers Between Outputs) Order 2013.
 #### 2 Commencement
 
 This order comes into force on 30 June 2013.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 8 March 2014, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/5-appropriation-2012-13-financial-review-act-2014.md) of the Appropriation (2012/13 Financial Review) Act 2014 (2014 No 5).
+
+</details>
 
 <a id="DLM5270537"></a>
 
@@ -142,31 +156,24 @@ The [Public Finance (Transfers Between Outputs) Order 2012](https://github.com/j
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5270551"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 30 June 2013, is made under [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Public Finance Act 1989 (the **Act**).
-
-[Section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Act authorises the Governor-General, by Order in Council, to direct that an amount appropriated for an output expense appropriation in a Vote be transferred to another output expense appropriation in that Vote if—
-
-- the amount transferred does not increase that appropriation for a financial year by more than 5%; and
-- no other transfer under that section to that appropriation has occurred during that financial year; and
-- the total amount appropriated for that financial year for all output expense appropriations in that Vote is unaltered.
-
-This order directs that, for the financial year ending on 30 June 2013,—
-
-- a total of $4,370,000 is transferred from the amounts appropriated for 4 output expense appropriations in Vote Defence Force to 8 other output expense appropriations in that Vote:
-- a total of $400,000 is transferred from the amount appropriated for 1 output expense appropriation in Vote Parliamentary Counsel to 1 other output expense appropriation in that Vote:
-- a total of $5,257,000 is transferred from the amounts appropriated for 2 output expense appropriations in Vote Police to 4 other output expense appropriations in that Vote:
-- a total of $2,120,000 is transferred from the amounts appropriated for 4 output expense appropriations in Vote Social Development to 2 other output expense appropriations in that Vote.
-
-An order that was made under [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Act in respect of the financial year ending on 30 June 2012 and that is now spent is revoked.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 June 2013.
 
-This order is administered by the Treasury.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Public Finance (Transfers Between Outputs) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Appropriation (2012/13 Financial Review) Act 2014 (2014 No 5): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/5-appropriation-2012-13-financial-review-act-2014.md)
