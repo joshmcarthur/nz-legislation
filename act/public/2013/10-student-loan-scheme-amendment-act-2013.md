@@ -9,11 +9,19 @@ assent: "2013-03-29"
 
 # Student Loan Scheme Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/10-student-loan-scheme-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/10-student-loan-scheme-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/10-student-loan-scheme-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/10/en/2013-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/10-student-loan-scheme-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/10-student-loan-scheme-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/10-student-loan-scheme-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/10/en/2014-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 March 2014
 
 **Assent:** 29 March 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -885,12 +893,6 @@ Replace [Schedule 4](../2011/62-student-loan-scheme-act-2011.md#DLM3180469) with
 > - (b) the close of 31 March 2018.
 >
 > (6) This clause is repealed on 1 April 2018.
->
-> 2018-04-01
->
-> [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)
->
-> Schedule 6 clause 17 is repealed on 1 April 2018
 
 <a id="DLM4683016"></a>
 
@@ -1534,22 +1536,19 @@ In [Schedule 6](../2011/62-student-loan-scheme-act-2011.md#DLM3180475), [clause 
 >
 > #### 8 Borrowers who are shareholders in close companies
 >
-> If a borrower is a major shareholder in a close company on the last day of the company’s balance date for financial purposes and the company has paid the major shareholder a dividend in the income year,—
+> (1) This clause applies to a borrower who is a major shareholder in a close company on the last day of the company’s income year.
 >
-> - (a) the amount of the borrower's adjusted net income calculated under the formula in paragraph (b) is reduced by the total dividends for the income year; and
-> - (b) the borrower's adjusted net income includes an amount calculated using the formula—
+> (2) The borrower's adjusted net income for the income year includes an amount calculated using the following formula, if the amount is greater than zero,—
 >
->   (a ÷ b) × c
+> a × (b – c)
 >
->   where—
+> where—
 >
->   *a* is the number of shares issued by the company and held by the borrower, excluding fixed-rate shares, on the last day of the company's accounting year
+> *a* is the voting interest (in percentage) in the company held by the borrower on the last day of the company's income year
 >
->   *b* is the number of shares issued by the company, excluding fixed-rate shares, on the last day of the company's accounting year
+> *b* is the net income of the company for the company's income year
 >
->   *c* is the net income of the company for the company's accounting year.
->
-> 2007 No 97 s MB 4
+> *c* is the total dividends paid by the company for the company's income year.
 >
 > #### 9 Treatment of distributions from superannuation schemes
 >
@@ -1595,17 +1594,27 @@ In [Schedule 6](../2011/62-student-loan-scheme-act-2011.md#DLM3180475), [clause 
 >
 > (3) If this subclause applies, the adjusted net income of the borrower for that income year includes an amount calculated in accordance with the following formula:
 >
-> (a + b − c) ÷ d
+> (a + b) ÷ d
 >
 > where—
 >
 > *a* is the net income of the trustee of the borrower's trust for the income year reduced, to not less than zero, by the amount of the trustee’s income that vests or is paid by the trustee as beneficiary income for the income year
 >
-> *b* is the total of amounts calculated for companies in which, at the end of the company’s income year, the trustee of the borrower's trust and associated persons hold voting interests of 50% or more, or market value interests of 50% or more if there is a market value circumstance, with the amount for each company being calculated by multiplying the company’s net income for the income year by the trustee’s voting interest or market value interest in the company at the end of the income year
+> *b* is the greater of zero and the total of amounts calculated in accordance with subclause (4) for each company in which the trustee of the borrower's trust and associated persons hold voting interests of 50% or more on the last day of the company’s income year
 >
-> *c* is the total amount, not exceeding b, of dividends that are derived by the trustee of the borrower’s trust in the income year from companies referred to in item b of the formula
+> *d* is the number of settlors of the borrower’s trust who are alive at any time in the income year, including the borrower, to which this clause applies.
 >
-> *d* is the number of settlors of the borrower’s trust, including the borrower, to which this clause applies.
+> (4) The amount referred to in item b of the formula in subclause (3) is to be calculated for each company using the following formula:
+>
+> x × (y – z)
+>
+> where—
+>
+> *x* is the total of the voting interests (in percentage) held by the trustee on the last day of the company’s income year
+>
+> *y* is the net income of the company for the company's income year
+>
+> *z* is the total dividends paid by the company for the company's income year.
 >
 > 2007 No 97 s MB 7
 >
@@ -1613,9 +1622,7 @@ In [Schedule 6](../2011/62-student-loan-scheme-act-2011.md#DLM3180475), [clause 
 >
 > (1) Subclause (2) applies if—
 >
-> - (a) a borrower is an employee of a company in which the borrower and associated persons hold—
->   - (i) voting interests of 50% or more; or
->   - (ii) market value interests of 50% or more (if a market value circumstance exists); and
+> - (a) a borrower is an employee of a company in which the borrower and associated persons hold voting interests of 50% or more on the last day of the income year; and
 > - (b) the company provides a fringe benefit that must be attributed to the borrower under section RD 47 of the Act (Attribution of certain fringe benefits).
 >
 > (2) The adjusted net income of the borrower for the income year includes an amount equal to the total of the following amounts:
@@ -1625,6 +1632,14 @@ In [Schedule 6](../2011/62-student-loan-scheme-act-2011.md#DLM3180475), [clause 
 >
 > 2007 No 97 s MB 8
 >
+> #### 12A Income from employment benefits
+>
+> (1) This clause applies to a borrower to whom clause 12 does not apply if the borrower's employer makes a motor vehicle or a short term charge facility available to the borrower in the income year.
+>
+> (2) If the borrower's employer makes a motor vehicle available for the borrower’s private use (the **benefit**) and, under the terms of the borrower’s employment, the borrower would be entitled to a greater amount of employment income if the borrower chose not to receive the benefit, the borrower's adjusted net income for that income year includes an amount equal to the amount by which the borrower's employment income would be greater without the benefit.
+>
+> (3) If the borrower's employer makes any short term charge facility available to the borrower (the **facility**), and the total value for the income year of any such facilities (excluding any fringe benefit tax) is more than the lesser of $1,200 or 5% of the borrower's salary or wages, then the borrower's adjusted net income for the income year includes the total value of the facilities including any fringe benefit tax.
+>
 > #### 13 Income from deposits in main income equalisation accounts
 >
 > The adjusted net income of a borrower for an income year includes the amount of a deduction under section DQ 1 of the Act (Main income equalisation scheme) allowed for a payment made to the Commissioner under section EH 4 of the Act (Main deposit) for an accounting year, corresponding to the same tax year as does the income year, and for a business of—
@@ -1632,7 +1647,7 @@ In [Schedule 6](../2011/62-student-loan-scheme-act-2011.md#DLM3180475), [clause 
 > - (a) the borrower:
 > - (b) a company that meets the requirements of section MB 4 of the Act for the borrower's adjusted net income to be affected by net income of the company for the accounting year:
 > - (c) a trustee of a trust that meets the requirements of section MB 7 for the borrower's adjusted net income to be affected by net income of the trustee for the accounting year:
-> - (d) a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more, or a market value interest of 50% or more if a market value circumstance exists.
+> - (d) a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more on the last day of the income year.
 >
 > 2007 No 97 s MB 9
 >
@@ -1654,22 +1669,26 @@ In [Schedule 6](../2011/62-student-loan-scheme-act-2011.md#DLM3180475), [clause 
 >
 > (2) The Commissioner may, in his or her discretion, determine the circumstances in which payments from a trust should be excluded for the purposes of calculating adjusted net income.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2012-08-23 Introduction (Bill 56–1)
+- Schedule 3: amended, on 8 March 2014, by [Part 2](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534943) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
-2012-09-20 First reading and referral to Finance and Expenditure Committee
+</details>
 
-2013-02-05 Reported from Finance and Expenditure Committee (Bill 56–2)
+**Reprints notes**
 
-2013-02-28 Second reading
+### 1 General
 
-2013-03-19 Committee of the whole House
+This is a reprint of the Student Loan Scheme Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-03-26 Reported from committee of the whole House (Bill 56–3)
+### 2 Legal status
 
-2013-03-28 Third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-03-29 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Inland Revenue Department.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Student Loan Scheme Amendment Act 2014 (2014 No 6): [Part 2](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534943)
