@@ -9,15 +9,15 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2014-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 8 March 2014
 
 **Assent:** 29 August 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -101,7 +101,10 @@ where—
 
 **borrower** means a person who has received or been charged with a loan advance and who has not fully repaid his or her consolidated loan balance
 
-**borrower deduction** means a deduction from a borrower's salary or wages in accordance with [section 39](#DLM3834508)
+**borrower deduction** means—
+
+- (a) a deduction from a borrower's salary or wages in accordance with [section 39](#DLM3834508):
+- (b) the amount of a standard deduction that exceeds the borrower's loan balance
 
 **challenge**, for the purposes of [subpart 5 of Part 4](#DLM3180362), has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -296,6 +299,7 @@ where—
 
 - Section 4(1) **adjusted net income**: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(7)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **adjusted net income**: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **borrower deduction**: replaced (with effect on 1 April 2012), on 8 March 2014, by [section 4](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534917) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) **consolidated loan balance** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **consolidated loan balance** paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **declaration of adjusted net income**: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -2003,13 +2007,14 @@ where—
   - (i) if the borrower has only 1 payment date, the borrower has only 1 due date; and
   - (ii) if the borrower has an odd number of payment dates, then the last payment date does not apply to the borrower:
 - (c) if a borrower does not pay provisional tax for a tax year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of Schedule 3 of the Income Tax Act 2007 that correspond to the month of the borrower's balance date:
-- (d) if a borrower pays provisional tax on a 6-monthly basis for the 2012–2013 tax year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date.
+- (d) if a borrower pays provisional tax on a 6-monthly basis for the 2012–2013 tax year or any subsequent tax year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date.
 
 (3) In this section, **GST ratio** and **transitional year** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Section 84: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 84(2)(d): amended, on 8 March 2014, by [section 5](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534921) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
 </details>
 
@@ -3136,6 +3141,25 @@ The Commissioner must, as soon as practicable after charging late payment intere
 
 </details>
 
+<a id="DLM5991307"></a>
+
+#### 141A Late payment interest reduced if deduction or extraction notice applies
+
+(1) This section applies if—
+
+- (a) a borrower is liable to pay late payment interest on an unpaid amount under [section 139](#DLM3885565); and
+- (b) the Commissioner has exercised powers available under [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994 to require any person to deduct or extract any amount from any moneys payable by that person to the borrower.
+
+(2) For a month during which any unpaid amount remains unpaid and the Commissioner has received tax withheld or deducted in accordance with the requirements of a notice issued under [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994 (a **deduction or extraction notice**), any late payment interest that the borrower is liable to pay on the unpaid amount must be calculated as if, in the definition of late payment interest rate in [section 139(3)](#DLM3885565), the reference to base interest rate plus 4% were a reference to base interest rate plus 2%.
+
+(3) However, subsection (2) applies only to the days in a month during which a deduction or extraction notice is in effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 141A: inserted (with effect on 1 April 2013), on 8 March 2014, by [section 7](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534932) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+
+</details>
+
 ### Matters of general application to interest
 
 <a id="DLM3180311"></a>
@@ -3650,6 +3674,61 @@ where—
 - (a) every reference to a taxpayer were a reference to a borrower; and
 - (b) every reference to income tax were a reference to a repayment obligation.
 
+<a id="DLM5991315"></a>
+
+#### 162A Offence for default of overseas-based repayment obligation
+
+(1) Every person commits an offence who is in default of his or her overseas-based repayment obligation and who, having been notified by the Commissioner that he or she is in default, knowingly fails, or refuses, by the due date specified in the notification to make reasonable efforts to pay the amount in default or to make arrangements with the Inland Revenue Department to pay the amount in default.
+
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,000.
+
+1994 No 166 [ss 143A](../1994/166-tax-administration-act-1994.md#DLM356691), [143B](../1994/166-tax-administration-act-1994.md#DLM356698)
+
+<details><summary>Amendment history</summary>
+
+- Section 162A: inserted, on 8 March 2014, by [section 8](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534935) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+
+</details>
+
+<a id="DLM5991316"></a>
+
+#### 162B Arrest of liable person
+
+(1) A District Court Judge or, if a District Court Judge is not available and the case appears to be urgent, a Registrar may, on an application in writing by the Commissioner, issue a warrant for the arrest of a person (the **liable person**) if the Judge or Registrar (as the case may be) is satisfied that the person has committed the offence in [section 162A](#DLM5991315) and is about to leave or attempt to leave New Zealand.
+
+(2) The liable person must be brought as soon as possible before a District Court, which, if it is satisfied that the person is about to leave or attempt to leave New Zealand without making reasonable efforts to pay the amount in default or without making arrangements with the Inland Revenue Department to pay the amount in default, may order that the liable person—
+
+- (a) pay the amount in default:
+- (b) make arrangements with the Inland Revenue Department to pay the amount in default:
+- (c) give such security (including the provision of sureties) for the payment of that liability as the court specifies:
+- (d) not leave New Zealand without the written permission of the court:
+- (e) surrender to the court, for such period as the court specifies, any travel documents or tickets in the person's possession:
+- (f) provide the court, within such period as the court specifies, with any information the court thinks appropriate.
+
+(3) To avoid doubt, the court may make an order under subsection (2) even if the Commissioner is able to recover the debt by other means.
+
+(4) On making an order under subsection (2)(d) or (e), the court may direct the Registrar to give notice of the order to such departments of State, offices, or persons as the court or the Registrar thinks appropriate.
+
+(5) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who—
+
+- (a) is a person against whom an order is in force under subsection (2)(d) or (e); and
+- (b) is in default of his or her overseas-based repayment obligation; and
+- (c) either—
+  - (i) leaves New Zealand; or
+  - (ii) attempts, or does any act with the intent, to leave New Zealand.
+
+(6) A person against whom an order under subsection (2) is in force may apply to the court for the discharge of the order, and the court may, if it considers it just or appropriate, discharge the order accordingly.
+
+(7) If the court discharges an order made under subsection (2)(e), it must direct the return of any travel documents or tickets surrendered pursuant to the order (unless the court grants a new order under subsection (2)(e) in relation to the same documents).
+
+1991 No 142 [s 199](../1991/142-child-support-act-1991.md#DLM257063)
+
+<details><summary>Amendment history</summary>
+
+- Section 162B: inserted, on 8 March 2014, by [section 8](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534935) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+
+</details>
+
 <a id="DLM3180350"></a>
 
 #### 163 Offence to prejudice employees because of student loan repayment liability
@@ -3672,11 +3751,12 @@ where—
 
 #### 164 Proceedings to be commenced by Commissioner
 
-A proceeding for an offence against [section 163](#DLM3180350) must be commenced by the filing of a charging document in the name of the Commissioner.
+A proceeding for an offence against [section 162A](#DLM5991315) or [163](#DLM3180350) must be commenced by the filing of a charging document in the name of the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 164: replaced, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 164: amended, on 8 March 2014, by [section 9](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534939) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
 </details>
 
@@ -3684,7 +3764,7 @@ A proceeding for an offence against [section 163](#DLM3180350) must be commenced
 
 #### 165 Charging document may charge several offences
 
-(1) A charging document may charge the defendant with any number of offences against [section 163](#DLM3180350) if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or similar character.
+(1) A charging document may charge the defendant with any number of offences against [section 162A](#DLM5991315) or [163](#DLM3180350) if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or similar character.
 
 (2) If a charging document charges more than 1 offence,—
 
@@ -3696,6 +3776,7 @@ A proceeding for an offence against [section 163](#DLM3180350) must be commenced
 <details><summary>Amendment history</summary>
 
 - Section 165 heading: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 165(1): amended, on 8 March 2014, by [section 9](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534939) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 165(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 165(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 165(2)(a): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -3706,11 +3787,12 @@ A proceeding for an offence against [section 163](#DLM3180350) must be commenced
 
 #### 166 Time for filing charging document
 
-Despite anything to the contrary in [section 25](81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against [section 163](#DLM3180350) ends on the date that is 10 years after the end of the year in which the offence was committed.
+Despite anything to the contrary in [section 25](81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against [section 162A](#DLM5991315) or [163](#DLM3180350) ends on the date that is 10 years after the end of the year in which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
 - Section 166: replaced, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 166: amended, on 8 March 2014, by [section 9](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534939) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
 </details>
 
@@ -4111,7 +4193,7 @@ If this Act does not specify a date by which an amount payable under this Act is
 - (a) to notify the Commissioner of the borrower's current address details; or
 - (b) to ask the borrower to notify the Commissioner of the borrower's current address details.
 
-(3) In subsection (2), **address details**, in relation to a borrower, means—
+(3) In this section and [section 193C](#DLM5135888), **address details**, in relation to a borrower, means—
 
 - (a) all postal addresses for the borrower; and
 - (b) all electronic addresses for the borrower (if the borrower has any); and
@@ -4132,6 +4214,7 @@ If this Act does not specify a date by which an amount payable under this Act is
 <details><summary>Amendment history</summary>
 
 - Section 193A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 48](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989074) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 193A(3): amended, on 8 March 2014, by [section 10](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534940) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
 </details>
 
@@ -4153,11 +4236,14 @@ If this Act does not specify a date by which an amount payable under this Act is
 
 #### 193C Changes relating to contact details of borrower
 
-If there is a change in any of the borrower's contact details, the borrower must promptly notify the Commissioner of the changed details.
+(1) If there is a change in any of the borrower's contact details, the borrower must promptly notify the Commissioner of the changed details.
+
+(2) For the purpose of verifying the borrower's address details, the Commissioner may receive the borrower's address details from any other person if the information is shared in accordance with any other provision of this Act or any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 193C: inserted, on 30 March 2013, by [section 35](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683004) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 193C(2): inserted, on 8 March 2014, by [section 11](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534941) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
 </details>
 
@@ -4410,6 +4496,7 @@ A loan contract entered into by a borrower (whether before or after the commence
 
 - (a) an authorised person from disclosing to another authorised person information required for the purpose of enabling the Commissioner to confirm the identity of a person who applies for a student loan; or
 - (b) an authorised person from disclosing to another authorised person information required for the purpose of enabling the Commissioner to correctly identify a borrower who has received or been charged with a loan advance; or
+- (ba) an authorised person from disclosing to another authorised person any information for the purpose of verifying any declaration made by an applicant for a student loan as to any unpaid amounts owed by the applicant where the declaration is a condition of obtaining the loan; or
 - (c) the Commissioner from disclosing to the chief executive information that is necessary to investigate circumstances in which an authorised person considers—
   - (i) a student loan may have been improperly obtained; or
   - (ii) an attempt has been made to obtain a student loan by improper means.
@@ -4440,6 +4527,12 @@ A loan contract entered into by a borrower (whether before or after the commence
 **specified department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 1992 No 141 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207(1)(ba): inserted, on 8 March 2014, by [section 12](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534942) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+
+</details>
 
 <a id="DLM3180423"></a>
 
@@ -5872,13 +5965,15 @@ This is a reprint of the Student Loan Scheme Act 2011 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Student Loan Scheme Amendment Act 2014](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534903) (2014 No 6)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
