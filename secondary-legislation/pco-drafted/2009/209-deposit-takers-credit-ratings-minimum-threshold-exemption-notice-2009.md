@@ -10,13 +10,13 @@ gazetted: "2009-08-06"
 
 # Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/209/en/2012-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/209/en/2014-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2012
+**Version as at:** 14 March 2014
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Reserve Bank of New Zealand.
 
@@ -60,12 +60,14 @@ date extended to 2 March 2016 on 26 November 2012
 
 This notice applies to—
 
-- (a) the year beginning on 1 March 2010; and
-- (b) each subsequent year up to and including the year beginning on 1 March 2015.
+- (a) the exemption year beginning on 1 March 2010; and
+- (b) each subsequent exemption year up to and including the exemption year beginning on 1 March 2015.
 
 <details><summary>Amendment history</summary>
 
 - Clause 4: replaced, on 26 November 2012, by [clause 3](../2012/344-deposit-takers-extension-of-terms-exemption-notice-2012.md#DLM4871905) of the Deposit Takers (Extension of Terms) Exemption Notice 2012 (SR 2012/344).
+- Clause 4(a): amended, on 14 March 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
+- Clause 4(b): amended, on 14 March 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
 
 </details>
 
@@ -79,28 +81,37 @@ This notice applies to—
 
 **advertisement** has the same meaning as in [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
-**generally accepted accounting practice** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**exemption year** means a period of 12 months beginning on 1 March and ending with the close of the last day of February
+
+**generally accepted accounting practice**—
+
+- (a) has the same meaning as in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013 (unless paragraph (b) applies); or
+- (b) means generally accepted accounting practice within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 if the deposit taker is required to prepare financial statements in accordance with that practice
 
 **investment statement** has the same meaning as in [section 38C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
 **liabilities** does not include contingent liabilities
 
-**measurement date**, in respect of a year, means 1 October of the previous year
+**measurement date**, in respect of an exemption year, means 1 October of the previous exemption year
 
-**notification date**, in respect of a year, means the last working day of the previous year
+**notification date**, in respect of an exemption year, means the last working day of the previous exemption year
 
-**registered prospectus** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
-**year** means a period of 12 months beginning on 1 March and ending with the close of the last day of February.
+**registered prospectus** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
 (2) Any term or expression that is defined in the Act and used, but not defined, in this notice has the same meaning as in the Act.
 
-(3) The example used in [clause 6(2)](#DLM2202106) is only illustrative of that provision and does not limit it. If the example and that provision are inconsistent, the provision prevails.
+(3) The example used in [clause 6(3)](#DLM2202106) is only illustrative of that provision and does not limit it. If the example and that provision are inconsistent, the provision prevails.
 
 <details><summary>Amendment history</summary>
 
+- Clause 5(1) **exemption year**: inserted, on 14 March 2014, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
+- Clause 5(1) **generally accepted accounting practice**: replaced, on 14 March 2014, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
 - Clause 5(1) **measurement date**: replaced, on 26 November 2012, by [clause 3](../2012/344-deposit-takers-extension-of-terms-exemption-notice-2012.md#DLM4871905) of the Deposit Takers (Extension of Terms) Exemption Notice 2012 (SR 2012/344).
+- Clause 5(1) **measurement date**: amended, on 14 March 2014, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
 - Clause 5(1) **notification date**: replaced, on 26 November 2012, by [clause 3](../2012/344-deposit-takers-extension-of-terms-exemption-notice-2012.md#DLM4871905) of the Deposit Takers (Extension of Terms) Exemption Notice 2012 (SR 2012/344).
+- Clause 5(1) **notification date**: amended, on 14 March 2014, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
+- Clause 5(1) **year**: revoked, on 14 March 2014, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
+- Clause 5(3): amended, on 14 March 2014, by [clause 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
 
 </details>
 
@@ -108,54 +119,69 @@ This notice applies to—
 
 #### 6 Exemption from section 157I of Act
 
-(1) Every deposit taker is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act in respect of a year if—
+(1) Every deposit taker that commences business on or after the measurement date for an exemption year is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act until the end of that exemption year if, as soon as practicable after it commences business, the deposit taker provides the Bank with a written statement, signed by all directors of the deposit taker, setting out the following:
 
-- (a) the consolidated liabilities of the borrowing group as at the measurement date for that year, calculated in accordance with subclause (2), are less than $20 million; and
-- (b) on or before the notification date for that year, the deposit taker provides the Bank with a written statement, signed by all directors of the deposit taker, setting out the following:
+- (a) the date on which the deposit taker commenced business:
+- (b) a statement that the deposit taker will be operating on the basis of the exemption until the end of that exemption year.
+
+(2) Every deposit taker other than a deposit taker described in subclause (1) is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act in respect of an exemption year if—
+
+- (a) the average consolidated liabilities of the borrowing group as at the measurement date for that exemption year, calculated in accordance with subclause (3), are less than $20 million; and
+- (b) on or before the notification date for that exemption year, the deposit taker provides the Bank with a written statement, signed by all directors of the deposit taker, setting out the following:
   - (i) a statement that, according to the deposit taker's assessment, it meets the requirements of the exemption (including the requirement in paragraph (a)):
   - (ii) the figures that the deposit taker relies on in support of that assessment:
-  - (iii) a statement that the deposit taker will be operating on the basis of the exemption for that year.
+  - (iii) a statement that the deposit taker will be operating on the basis of the exemption for that exemption year.
 
-(2) The consolidated liabilities of the borrowing group as at the measurement date must be calculated, in accordance with all measurement and recognition requirements under generally accepted accounting practice, using the following formula:
+(3) The average consolidated liabilities of the borrowing group as at the measurement date must be calculated, in accordance with all measurement and recognition requirements under generally accepted accounting practice, using the following formula:
 
 |  |
 | --- |
 | Σ*x* |
-| 12 |
+| n |
 
 where—
 
-*Σx* is the sum of the consolidated liabilities of the borrowing group (but excluding any liabilities owed by one member of the borrowing group to another) as at the end of every month for the 12 months preceding the measurement date.
+*Σx* is the sum of the consolidated liabilities of the borrowing group (but excluding any liabilities owed by one member of the borrowing group to another) as at the end of every month for the 12 months preceding the measurement date
+
+*n* is,—<br>- (a) if the deposit taker commenced business earlier than 12 months before the measurement date, 12; or<br>- (b) if the deposit taker commenced business during the period of 12 months ending immediately before the measurement date, the number of calendar months in that period, including the month in which the deposit taker commenced business.
 
 **Example**
 
 **Example**
 
-The consolidated liabilities of deposit taker A's borrowing group (excluding liabilities between members of the borrowing group), as at the end of each of the 12 months preceding 1 October 2009, are—
+The consolidated liabilities of deposit taker A's borrowing group (excluding liabilities between members of the borrowing group), as at the end of each of the 12 months preceding 1 October 2013, are—
 
 |  |  |
 | --- | --- |
-| 30 September 2009 | 24 million |
-| 31 August 2009 | 23.5 million |
-| 31 July 2009 | 22 million |
-| 30 June 2009 | 20 million |
-| 31 May 2009 | 21 million |
-| 30 April 2009 | 19 million |
-| 31 March 2009 | 20 million |
-| 28 February 2009 | 18 million |
-| 31 January 2009 | 17 million |
-| 31 December 2008 | 18 million |
-| 30 November 2008 | 19 million |
-| 31 October 2008 | 18 million |
+| 30 September 2013 | $24 million |
+| 31 August 2013 | $23.5 million |
+| 31 July 2013 | $22 million |
+| 30 June 2013 | $20 million |
+| 31 May 2013 | $21 million |
+| 30 April 2013 | $19 million |
+| 31 March 2013 | $20 million |
+| 28 February 2013 | $18 million |
+| 31 January 2013 | $17 million |
+| 31 December 2012 | $18 million |
+| 30 November 2012 | $19 million |
+| 31 October 2012 | $18 million |
 
 |  |  |
 | --- | --- |
 | 24+23.5+22+20+21+19+20+18+17+18+19+18 | = 19.9583 |
 | 12 |  |
 
-The consolidated liabilities of deposit taker A's borrowing group as at the measurement date for the year 1 March 2010 to 28 February 2011 are therefore less than $20 million for the purposes of subclause (1)(a).
+The average consolidated liabilities of deposit taker A's borrowing group as at the measurement date for the exemption year 1 March 2014 to 28 February 2015 are therefore less than $20 million for the purposes of subclause (2)(a).
 
-(3) If a deposit taker does not have any guaranteeing subsidiaries, the reference in this clause to the consolidated liabilities of the borrowing group must be treated as a reference to the liabilities of the deposit taker.
+(4) If a deposit taker does not have any guaranteeing subsidiaries, the reference in this clause to the average consolidated liabilities of the borrowing group must be treated as a reference to the average liabilities of the deposit taker.
+
+(5) In this clause, **commenced business** means commenced business as a deposit taker.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: replaced, on 14 March 2014, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
+
+</details>
 
 <a id="DLM2202146"></a>
 
@@ -167,8 +193,14 @@ The exemption in [clause 6](#DLM2202106) is subject to the conditions that—
 - (b) the deposit taker must, in every registered prospectus, and every investment statement under the section headed “What are my risks?”, relating to an offer of its debt securities, prominently—
   - (i) disclose that it is not rated because it is operating under an exemption from the requirement under the Act to have a credit rating; and
   - (ii) describe the general nature and effect of the exemption; and
-  - (iii) disclose that the exemption applies because the deposit taker and its borrowing group has liabilities of less than $20 million, making it unduly onerous and burdensome to comply with the requirement under the Act to have a credit rating; and
+  - (iii) disclose that the exemption applies because the deposit taker and its borrowing group has liabilities of less than $20 million or because the deposit taker has only recently commenced business as a deposit taker (as applicable), making it unduly onerous and burdensome to comply with the requirement under the Act to have a credit rating; and
 - (c) the deposit taker must not disclose, in any registered prospectus, investment statement, or advertisement relating to an offer of its debt securities, an assessment of its creditworthiness that is in substance a credit rating (whether called a rating, grading, scoring, ranking, or by any other name) issued by an agency that is not approved by the Bank under [section 157J](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607355) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(b)(iii): amended, on 14 March 2014, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014 (LI 2014/71).
+
+</details>
 
 Dated at Wellington this 29th day of July 2009.
 
@@ -181,6 +213,7 @@ Grant Spencer,<br>Deputy Governor.
 **Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
 - Deposit Takers (Extension of Terms) Exemption Notice 2012
+- Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014
 
 This notice comes into force on the day after the date of its notification in the *Gazette* and expires on 1 March 2013. It exempts entities that are deposit takers for the purposes of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989 (the **Act**) from the requirement to have a credit rating under [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act if—
 
@@ -199,54 +232,28 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
 **Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
 - Deposit Takers (Extension of Terms) Exemption Notice 2012
+- Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 August 2009.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 26 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2009 that incorporates all the amendments to that Notice as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) (LI 2014/71)
 
 Deposit Takers (Extension of Terms) Exemption Notice 2012 (SR 2012/344):[clause 3](../2012/344-deposit-takers-extension-of-terms-exemption-notice-2012.md#DLM4871905)
