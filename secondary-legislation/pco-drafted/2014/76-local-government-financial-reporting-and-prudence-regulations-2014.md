@@ -10,7 +10,7 @@ gazetted: "2014-03-20"
 
 # Local Government (Financial Reporting and Prudence) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2014-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2014-03-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -310,10 +310,7 @@ A disclosure statement in a long-term plan must disclose the planned performance
 
 - (a) as a percentage calculated by using the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | performance = |  | revenue |
-  |  | operating expenses |  |
+  performance = revenue ÷ operating expenses
 
 - (b) in its annual plan, in a table in the same format as the table in the disclosure statement in [Schedule 4](#DLM5941587):
 - (c) in its annual report and long-term plan, in a graph in the same format as the graph headed “**Balanced budget benchmark**” in the disclosure statement in [Schedule 5](#DLM5941575) or [6](#DLM5941598).
@@ -328,10 +325,7 @@ A disclosure statement in a long-term plan must disclose the planned performance
 
 - (a) as a percentage calculated by using the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | performance = |  | capital expenditure |
-  |  | depreciation |  |
+  performance = capital expenditure ÷ depreciation
 
 - (b) in its annual plan, in a table in the same format as the table in the disclosure statement in [Schedule 4](#DLM5941587):
 - (c) in its annual report and long-term plan, in a graph in the same format as the graph headed “**Essential services benchmark**” in the disclosure statement in [Schedule 5](#DLM5941575) or [6](#DLM5941598).
@@ -348,10 +342,7 @@ A disclosure statement in a long-term plan must disclose the planned performance
 
 - (a) as a percentage calculated by using the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | performance = |  | borrowing costs |
-  |  | revenue |  |
+  performance = borrowing costs ÷ revenue
 
 - (b) in its annual plan, in a table in the same format as the table in the disclosure statement in [Schedule 4](#DLM5941587):
 - (c) in its annual report and long-term plan, in a graph in the same format as the graph headed “**Debt servicing benchmark**” in the disclosure statement in [Schedule 5](#DLM5941575) or [6](#DLM5941598).
@@ -366,10 +357,7 @@ A disclosure statement in a long-term plan must disclose the planned performance
 
 - (a) as a percentage calculated by using the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | performance = |  | actual net debt |
-  |  | planned net debt |  |
+  performance = actual net debt ÷ planned net debt
 
 - (b) in a graph in the same format as the graph headed “**Debt control benchmark**” in the disclosure statement in [Schedule 5](#DLM5941575).
 
@@ -383,10 +371,7 @@ A disclosure statement in a long-term plan must disclose the planned performance
 
 - (a) as a percentage calculated by using the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | performance = |  | actual net cash flow from operations |
-  |  | planned net cash flow from operations |  |
+  performance = actual net cash flow from operations ÷ planned net cash flow from operations
 
 - (b) in a graph in the same format as the graph headed “**Operations control benchmark**” in the disclosure statement in [Schedule 5](#DLM5941575).
 
