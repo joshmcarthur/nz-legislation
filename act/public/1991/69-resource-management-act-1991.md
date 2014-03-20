@@ -9,15 +9,15 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 March 2014
 
 **Assent:** 22 July 1991
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -23840,6 +23840,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 
 Pouakani Claims Settlement Act 2000
 
+Raukawa Claims Settlement Act 2014
+
 Rongowhakaata Claims Settlement Act 2012
 
 Te Arawa Lakes Settlement Act 2006
@@ -23872,6 +23874,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Whātua Ōrākei Claims Settlement Act 2012: inserted, on 1 February 2013, by [section 41](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326157) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 - Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 - Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
+- Schedule 11 Raukawa Claims Settlement Act 2014: inserted, on 20 March 2014, by [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Schedule 11 Rongowhakaata Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 43](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
@@ -24454,13 +24457,15 @@ This is a reprint of the Resource Management Act 1991 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Raukawa Claims Settlement Act 2014 (2014 No 7): [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587)
 
 Resource Management Amendment Act 2013 (2013 No 63): [Parts 1](../2013/63-resource-management-amendment-act-2013.md#DLM5463901), [2](../2013/63-resource-management-amendment-act-2013.md#DLM5463902)
 
