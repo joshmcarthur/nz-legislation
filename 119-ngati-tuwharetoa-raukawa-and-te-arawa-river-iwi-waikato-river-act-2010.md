@@ -9,15 +9,15 @@ assent: "2010-10-26"
 
 # Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2014-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 March 2014
 
 **Assent:** 26 October 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -210,6 +210,8 @@ This Act—
 
 **scoping study** means the independent scoping study concerning the Waikato River commissioned and funded by the Crown
 
+**Te Arawa Lakes** has the meaning given to it by the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397)
+
 **Te Arawa River Iwi** means Ngati Tahu-Ngati Whaoa, Ngati Kearoa-Ngati Tuara, and Tuhourangi-Ngati Wahiao, which are the relevant Affiliate Te Arawa Iwi/Hapu under the deed of settlement between the Crown, the Affiliate Te Arawa Iwi/Hapu, and the trustees of Te Pumautanga o Te Arawa Trust dated 11 June 2008
 
 **Te Arawa River Iwi Trust** means the trust created by the trust deed dated 20 May 2009
@@ -228,10 +230,21 @@ This Act—
 - (a) in [sections 10](#DLM2922904), [17](#DLM2922912), [18](#DLM2922913), [21](#DLM2922917), [23](#DLM2922921), [24](#DLM2922923), [27](#DLM2922927), [33](#DLM2922934), and [46](#DLM2922952) and [Schedules 1 to 4](#DLM2922967),—
   - (i) means the body of water known as the Waikato River flowing continuously or intermittently from Te Waiheke o Huka (from a point that Ngati Tuwharetoa know as Te Toka a Tia) to Te Puaha o Waikato to the extent to which it is within the areas marked “A” and “B” on SO plan 409144:
   - (ii) includes the Waipa River from its junction with the Puniu River to its junction with the Waikato River to the extent to which the rivers are within the areas marked “A” and “B” on SO plan 409144:
-- (b) in [sections 36 to 40](#DLM2922939), [42](#DLM2922947), [44](#DLM2922950), [45](#DLM2922951), [47](#DLM2922953), [49](#DLM2922955), and [58](#DLM2922965) and [Schedule 5](#DLM2923012), means the body of water known as the Waikato River flowing continuously or intermittently from Te Waiheke o Huka (from a point that Ngati Tuwharetoa know as Te Toka a Tia) to Karapiro to the extent to which it is within the area marked “B” on SO plan 409144:
-- (c) in [sections 45](#DLM2922951), [47](#DLM2922953), and [49](#DLM2922955), includes the Waipa River from its source to its junction with the Puniu River to the extent to which—
-  - (i) the Waipa River is within the area marked “C” on SO plan 409144; and
-  - (ii) activities in the catchment of the Waipa River are included in a joint management agreement through the application of [section 44(2)(a)(ii)](#DLM2922950)
+  - (iii) includes all tributaries, streams, and watercourses flowing into the rivers described in subparagraphs (i) and (ii), to the extent to which they are within the areas marked “A” and “B” on SO plan 409144:
+  - (iv) includes lakes and wetlands within the areas marked “A” and “B” on SO plan 409144:
+  - (v) includes the beds and banks of the water bodies described in subparagraphs (i) to (iv):
+- (b) in [sections 36 to 40](#DLM2922939), [42](#DLM2922947), [44](#DLM2922950), [45](#DLM2922951), [47](#DLM2922953), [49](#DLM2922955), and [58](#DLM2922965) and [Schedule 5](#DLM2923012),—
+  - (i) means the body of water known as the Waikato River flowing continuously or intermittently from Te Waiheke o Huka (from a point that Ngati Tuwharetoa know as Te Toka a Tia) to Karapiro to the extent to which it is within the area marked B on SO plan 409144:
+  - (ii) includes all tributaries, streams, and watercourses flowing into the part of the Waikato River described in subparagraph (i) to the extent to which they are within the area marked “B” on SO plan 409144:
+  - (iii) includes lakes and wetlands within the area marked “B” on SO plan 409144 but does not include any of the Te Arawa Lakes:
+  - (iv) includes the beds and banks of the water bodies, other than the Te Arawa Lakes, described in subparagraphs (i) to (iii):
+- (c) in [sections 45](#DLM2922951), [47](#DLM2922953), and [49](#DLM2922955),—
+  - (i) includes the Waipā River from its source to its junction with the Puniu River to the extent to which—
+    - (A) the Waipā River is within the area marked “C” on SO plan 409144:
+    - (B) activities in the catchment of the Waipā River are included in a joint management agreement through the application of section 44(2)(a)(ii):
+  - (ii) includes all tributaries, streams, and watercourses flowing into the part of the Waipā River described in subparagraph (i) to the extent to which they are within the area marked “C” on SO plan 409144:
+  - (iii) includes lakes and wetlands associated with the part of the Waipā River described in subparagraph (i) to the extent to which they are within the area marked “C” on SO plan 409144:
+  - (iv) includes the beds and banks of the water bodies described in subparagraphs (i) to (iii)
 
 **Waikato River Authority** means the body established by [section 23](#DLM2922921)
 
@@ -240,6 +253,12 @@ This Act—
 <details><summary>Amendment history</summary>
 
 - Section 7(2) **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 7(2) **Te Arawa Lakes**: inserted, on 20 March 2014, by [section 138(2)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) **Waikato River** paragraph (a)(iii): inserted, on 20 March 2014, by [section 138(3)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) **Waikato River** paragraph (a)(iv): inserted, on 20 March 2014, by [section 138(3)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) **Waikato River** paragraph (a)(v): inserted, on 20 March 2014, by [section 138(3)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) **Waikato River** paragraph (b): replaced, on 20 March 2014, by [section 138(4)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) **Waikato River** paragraph (c): replaced, on 20 March 2014, by [section 138(4)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 
 </details>
 
@@ -2206,13 +2225,15 @@ This is a reprint of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waika
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Raukawa Claims Settlement Act 2014 (2014 No 7): [section 138](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
