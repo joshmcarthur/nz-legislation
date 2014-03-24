@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2013-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2014-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 September 2013
+**Version as at:** 24 March 2014
 
 Anand Satyanand, Governor-General
 
@@ -889,7 +889,7 @@ A prescribed fee is imposed for the following matters:
   - (ii) [Schedule 4](#DLM3463818) in respect of a temporary visa (work visa under Work Partnership/Work to Residence: Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List) immigration instructions); or
   - (iii) item 7(d)(i), (e)(i), or (h) of Part 1 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the Immigration Regulations 1999.
 
-(5) The prescribed fee specified in [Schedule 4](#DLM3463818) for an application for a temporary visa (Long-term Business Visa) or a temporary work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)), is reduced by NZ$92 in the following cases:
+(5) The prescribed fee specified in [Schedule 4](#DLM3463818) for an application for a temporary visa (Entrepreneur Work Visa) or a temporary work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)), is reduced by NZ$92 in the following cases:
 
 - (a) where the application is made by a person who, on a previous application, made on or after 1 July 2003, paid that fee or the fee specified in item 7(d)(i), (e)(i), or (h) of Part 1 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the Immigration Regulations 1999:
 - (b) where the application is made by a citizen of Samoa.
@@ -900,6 +900,7 @@ A prescribed fee is imposed for the following matters:
 
 - Regulation 26AAB: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 26AAB(3)(a): amended, on 25 July 2011, by [regulation 5](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812819) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
+- Regulation 26AAB(5): amended, on 24 March 2014, by [regulation 13](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975203) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 
 </details>
 
@@ -1398,8 +1399,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [5(1) and (2)(d)(iia)](#DLM3148123) | Residence class visa application—Skilled Migrant Category | 1,810 | 1,550 | 2,400 |
 |  | Residence class visa application—Investor Plus (Investor 1 Category) | 4,100 | 3,990 | 3,990 |
 |  | Residence class visa application—Investor (Investor 2 Category) | 4,100 | 3,990 | 3,990 |
-|  | Residence class visa application—Entrepreneur Plus Category | 3,200 | 3,200 | 3,200 |
-|  | Residence class visa application—Entrepreneur Category | 3,200 | 3,200 | 3,200 |
+|  | Residence class visa application—Entrepreneur Residence Category | 3,200 | 3,200 | 3,200 |
 |  | Residence class visa application—Family Category | 930 | 930 | 1,600 |
 |  | Residence class visa application—Samoan Quota scheme | 710 | 690 |  |
 |  | Residence class visa application—Pacific Access Category | 770 | 750 |  |
@@ -1430,7 +1430,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 |  | Temporary visa application—work visa under working holidaymaker extension | 165 |  | 165 |
 |  | Temporary visa application—work visa under any other category of immigration instruction (physical) | 270 | 230 | 270 |
 |  | Temporary visa application—work visa under any other category of immigration instruction (electronic) | 230 | 230 | 230 |
-|  | Temporary visa application—Long-term Business Visa | 3,200 | 2,700 | 3,200 |
+|  | Temporary visa application—Entrepreneur Work Visa | 3,200 | 2,700 | 3,200 |
 |  | Temporary visa application— group visitor visa per person (made offshore only): Beijing, Shanghai, Taipei |  |  | 80 |
 |  | Temporary visa application— group visitor visa per person (made offshore only): Bangkok (Thai citizens only) |  |  | 80 |
 |  | Temporary visa application— group visitor visa per person (made offshore only): approved destination status (China) |  |  | 50 |
@@ -1465,6 +1465,9 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 24 March 2014, by [regulation 20(1)(a)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Schedule 4: amended, on 24 March 2014, by [regulation 20(1)(b)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Schedule 4: amended, on 24 March 2014, by [regulation 20(2)(b)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Schedule 4: amended, on 9 September 2013, by [regulation 4](../2013/312-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5450708) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2013 (SR 2013/312).
 - Schedule 4: amended, on 19 February 2013, by [regulation 5](../2013/6-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2013.md#DLM5017915) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2013 (SR 2013/6).
 - Schedule 4: amended, on 24 August 2012, by [regulation 4](../2012/224-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4673812) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2012 (SR 2012/224).
@@ -1553,6 +1556,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975241) (LI 2014/79)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2013](../2013/312-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5450700) (SR 2013/312)
 
