@@ -9,15 +9,15 @@ assent: "2011-08-16"
 
 # Electoral (Administration) Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/57-electoral-administration-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/57-electoral-administration-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/57-electoral-administration-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/57/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/57-electoral-administration-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/57-electoral-administration-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/57-electoral-administration-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/57/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 25 March 2014
 
 **Assent:** 16 August 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -218,8 +218,6 @@ The following section is inserted after [section 87](../1993/87-electoral-act-19
 [Section 115(2)](../1993/87-electoral-act-1993.md#DLM309404) is amended by repealing paragraph (b) and substituting the following paragraph:
 
 > - (b) a statutory declaration from a constable to the effect that he or she believes that the personal safety of a person or of a person’s family could be prejudiced by the publication of that person’s name,—
-
-.
 
 <a id="DLM3367630"></a>
 
@@ -430,8 +428,6 @@ The following section is inserted after [section 87](../1993/87-electoral-act-19
 >
 > 1956 No 107 s 7A; 1986 No 124 s 32(1)
 
-.
-
 <a id="DLM3367646"></a>
 
 #### 32 Section 23 repealed
@@ -482,7 +478,7 @@ The following section is inserted after [section 87](../1993/87-electoral-act-19
 
 (1) This section amends the [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM209677).
 
-(2) [Schedule 1](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM210582) is amended by revoking [form 1](../1993/87-electoral-act-1993.md#DLM310870) and substituting the [form 1](#DLM3608208) set out in the [Schedule](#DLM3608207).
+(2) [Schedule 1](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM210582) is amended by revoking [form 1](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM210587) and substituting the [form 1](#DLM3608208) set out in the [Schedule](#DLM3608207).
 
 2011-08-17
 
@@ -490,24 +486,23 @@ The following section is inserted after [section 87](../1993/87-electoral-act-19
 
 ### Transitional provision approving electronic medium for online re-enrolment and updating
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 March 2014, pursuant to [section 50](../2014/8-electoral-amendment-act-2014.md#DLM5559864) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
 <a id="DLM3367657"></a>
 
 #### 38 Deemed approval of electronic medium called igovt logon service
 
-(1) In this section,—
+<details><summary>Amendment history</summary>
 
-**igovt logon service** means the government logon service developed by the Department of Internal Affairs and on the commencement of this section called the igovt logon service
+- Section 38: repealed, on 25 March 2014, by [section 50](../2014/8-electoral-amendment-act-2014.md#DLM5559864) of the Electoral Amendment Act 2014 (2014 No 8).
 
-**online re-enrolment and updating provisions** means [sections 82(4A)](../1993/87-electoral-act-1993.md#DLM308853), [83A(3)](../1993/87-electoral-act-1993.md#DLM308860), and [90(2A)](../1993/87-electoral-act-1993.md#DLM308884) of the principal Act (as inserted by [sections 8](#DLM3367620), [9](#DLM3367621), and [11](#DLM3367627) of this Act).
+</details>
 
-(2) The igovt logon service must, if and insofar as the deemed approval by this section has not been amended, revoked, or replaced, be taken to be an electronic medium approved for the purposes of all of the online re-enrolment and updating provisions.
-
-(3) The Chief Registrar, or on or after 1 July 2012 the Electoral Commission, may in accordance with the online re-enrolment and updating provisions do either or both of the following:
-
-- (a) amend, revoke, or revoke and replace some or all of the deemed approval by this section, and for the purposes of all of those provisions, of the igovt logon service:
-- (b) approve for the purposes of all or any of those provisions 1 or more additional electronic media.
-
-(4) This section does not limit or affect the generality of the online re-enrolment and updating provisions.
+*\[Repealed\]*
 
 ### Transitional provisions relating to abolition of Chief Registrar of Electors
 
@@ -799,8 +794,6 @@ The definition of **New Zealand Post** or **New Zealand Post Limited** in [secti
 
 > **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
-.
-
 (4) [Section 9(1), (2), and (3)](../1981/23-juries-act-1981.md#DLM44689) are amended by omitting “Chief Registrar of Electors” and substituting in each case “Electoral Commission”.
 
 (5) [Section 10](../1981/23-juries-act-1981.md#DLM44693) is amended by omitting “Chief Registrar of Electors” and substituting “Electoral Commission”.
@@ -824,8 +817,6 @@ The definition of **New Zealand Post** or **New Zealand Post Limited** in [secti
 (3) [Section 5](../2001/35-local-electoral-act-2001.md#DLM93310) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
-
-.
 
 (4) [Section 19ZC(2)(c)(i)](../2001/35-local-electoral-act-2001.md#DLM93928) is amended by omitting “Chief Registrar” and substituting “Electoral Commission”.
 
@@ -873,8 +864,6 @@ The definition of **New Zealand Post** or **New Zealand Post Limited** in [secti
 
 > **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
-.
-
 (4) The definition of **roll identifier number** in [section 3(1)](../2000/48-referenda-postal-voting-act-2000.md#DLM73887) is amended by omitting “Chief Registrar” and substituting “Electoral Commission”.
 
 (5) [Section 10](../2000/48-referenda-postal-voting-act-2000.md#DLM74575) is repealed and the following section substituted:
@@ -886,8 +875,6 @@ The definition of **New Zealand Post** or **New Zealand Post Limited** in [secti
 > (2) For the purposes of implementing Part 4, the Electoral Commission may provide such computer and other services, and such facilities, as the Electoral Commission thinks necessary.
 >
 > 1997 No 13 s 9
-
-.
 
 (6) The heading to [section 11](../2000/48-referenda-postal-voting-act-2000.md#DLM74576) is amended by omitting “**Chief Registrar**” and substituting “**Electoral Commission**”.
 
@@ -990,13 +977,13 @@ The definition of **New Zealand Post** or **New Zealand Post Limited** in [secti
 
 ### 1 Enrolling to vote: Application
 
-![Image](57-electoral-administration-amendment-act-2011/ltvrform1p1v2.jpg)
+![Form 1 Enrolling to vote: Application](57-electoral-administration-amendment-act-2011/ltvrform1p1v2.jpg)
 
-![Image](57-electoral-administration-amendment-act-2011/electoralschform1g2v3.jpg)
+![Form 1 Enrolling to vote: Application - continued](57-electoral-administration-amendment-act-2011/electoralschform1g2v3.jpg)
 
-![Image](57-electoral-administration-amendment-act-2011/electoralschform1g3v2.jpg)
+![Form 1 Enrolling to vote: Application - continued](57-electoral-administration-amendment-act-2011/electoralschform1g3v2.jpg)
 
-![Image](57-electoral-administration-amendment-act-2011/electoralschform1g4v2.jpg)
+![Form 1 Enrolling to vote: Application - continued](57-electoral-administration-amendment-act-2011/electoralschform1g4v2.jpg)
 
 **Reprints notes**
 
@@ -1006,12 +993,14 @@ This is a reprint of the Electoral (Administration) Amendment Act 2011 that inco
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electoral Amendment Act 2014 (2014 No 8): [section 50](../2014/8-electoral-amendment-act-2014.md#DLM5559864)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
