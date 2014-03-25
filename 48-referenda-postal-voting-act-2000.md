@@ -9,15 +9,15 @@ assent: "2000-11-14"
 
 # Referenda (Postal Voting) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 25 March 2014
 
 **Assent:** 14 November 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -67,7 +67,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 **electoral roll**, in relation to any district, and subject to [sections 101](../1993/87-electoral-act-1993.md#DLM309133) and [103](../1993/87-electoral-act-1993.md#DLM309138) of the Electoral Act 1993,—
 
 - (a) means the forms that the Registrar keeps of applications for registration of persons registered under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as electors of that district; and
-- (b) includes the forms deemed by [section 83A](../1993/87-electoral-act-1993.md#DLM308860) and [83D](../1993/87-electoral-act-1993.md#DLM308866) of the Electoral Act 1993 to be applications for registration as an elector
+- (b) includes the forms deemed by sections 89C and 89F of the Electoral Act 1993 to be applications for registration as an elector
 
 **electorate code** means a number indicating the district for which any elector is qualified to be enrolled
 
@@ -163,7 +163,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 - Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 60(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **Electoral Commission**: inserted, on 1 July 2012, by [section 60(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 3(1) **electoral roll** paragraph (b): amended, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **electoral roll** paragraph (b): amended, on 25 March 2014, by [section 49](../2014/8-electoral-amendment-act-2014.md#DLM5559861) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) **roll identifier number**: amended, on 1 July 2012, by [section 60(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -1996,7 +1996,7 @@ In the matter of a referendum held on \[*date*\] on \[*describe proposal or ques
 
 *Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318885).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
@@ -2004,13 +2004,15 @@ This is a reprint of the Referenda (Postal Voting) Act 2000 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electoral Amendment Act 2014 (2014 No 8): [section 49](../2014/8-electoral-amendment-act-2014.md#DLM5559861)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
