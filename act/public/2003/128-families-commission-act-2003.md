@@ -9,17 +9,17 @@ assent: "2003-12-17"
 
 # Families Commission Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/128-families-commission-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/128-families-commission-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/128/en/2005-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/128-families-commission-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/128-families-commission-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/128/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 April 2005
+**Version as at:** 25 March 2014
 
 **Assent:** 17 December 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Social Development.
 
@@ -67,8 +67,6 @@ In this Act, unless the context otherwise requires,—
 
 **Commission** means the Families Commission established by [section 6](#DLM236134)
 
-**Commissioner** means a member
-
 **member** means a member of the Commission
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
@@ -76,6 +74,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **board**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4 **Commissioner**: repealed, on 25 March 2014, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 4 **de facto partner** and **de facto relationship**: repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **fees framework**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -93,28 +92,41 @@ This Act binds the Crown.
 
 #### 6 Commission established
 
-This section establishes the Families Commission.
+(1) This section establishes the Families Commission.
+
+(2) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): inserted, on 25 March 2014, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 6(3): inserted, on 25 March 2014, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
 
 ### Commission's functions
 
 <a id="DLM236136"></a>
 
-#### 7 Commission's main function
+#### 7 Commission's main functions
 
-(1) The Commission's main function is to act as an advocate for the interests of families generally.
+The Commission's main functions are—
 
-(2) That function does not include acting as an advocate for the interests of a particular family or particular families in connection with a particular case or issue.
+- (a) to act as an advocate for the interests of families generally (the **advocacy function**); and
+- (b) to monitor and evaluate programmes and interventions in the social sector, and provide social science research into key issues, programmes, and interventions across that sector (the **monitoring, evaluation, and research function**).
 
-(3) In performing that function, the Commission must identify and have regard to factors that help to maintain or enhance either or both of the following:
+<details><summary>Amendment history</summary>
 
-- (a) families' resilience:
-- (b) families' strengths.
+- Section 7: replaced, on 25 March 2014, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
 
 <a id="DLM236137"></a>
 
-#### 8 Commission's additional functions
+#### 8 Commission's advocacy function
 
-In order to perform its main function stated in [section 7](#DLM236136), the Commission has the following additional functions:
+(1) In order to perform its advocacy function, the Commission has the following additional functions:
 
 - (a) to encourage and facilitate informed debate, by any of the following persons, on matters relating to the interests of families:
   - (i) representatives of government, academic, and community sectors; and
@@ -123,6 +135,7 @@ In order to perform its main function stated in [section 7](#DLM236136), the Com
   - (i) the importance of stable family relationships (including those between parties to a marriage, civil union, or a de facto relationship); and
   - (ii) the importance of the parenting role; and
   - (iii) the rights and responsibilities of parents:
+- (ba) to prepare and publish an annual Families Status Report that measures and monitors the well-being of New Zealand families:
 - (c) to encourage and facilitate the development and provision, by Ministers of the Crown, departments of State, and other instruments of the Executive Government, of policies designed to promote or serve the interests of families:
 - (d) to consider, and to report and make recommendations on, any matter (for example, a proposed government policy) relating to families that is referred to it by any Minister of the Crown:
 - (e) to stimulate and promote research into any matter relating to the interests of families, for example,—
@@ -132,10 +145,42 @@ In order to perform its main function stated in [section 7](#DLM236136), the Com
 - (f) to consult with, or to refer a matter to, any 1 or more other official bodies or statutory officers, if the Commission considers it necessary or desirable to do so for the proper performance of any or all of its other functions.
 - (g) *\[Repealed\]*
 
+(2) The advocacy function does not include acting as an advocate for the interests of a particular family or particular families in connection with a particular case or issue.
+
+(3) In performing its advocacy function, the Commission must identify and have regard to factors that help to maintain or enhance either or both of the following:
+
+- (a) families' resilience:
+- (b) families' strengths.
+
 <details><summary>Amendment history</summary>
 
-- Section 8(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 8(g): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 8 heading: amended, on 25 March 2014, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 8(1): amended, on 25 March 2014, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 8(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 8(1)(ba): inserted, on 25 March 2014, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 8(1)(g): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(2): inserted, on 25 March 2014, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 8(3): inserted, on 25 March 2014, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
+
+<a id="DLM6012322"></a>
+
+#### 8A Commission's monitoring, evaluation, and research function
+
+(1) In order to perform its monitoring, evaluation, and research function, the Commission has the following additional functions:
+
+- (a) to identify evidence and research that will assist in determining or achieving the Government's policies and priorities in the social sector:
+- (b) to commission social science research in the social sector on behalf of the Government and others:
+- (c) to manage contracts for social science research in the social sector on behalf of the Government and others:
+- (d) to set standards and specify best practice for monitoring and evaluating programmes and interventions in the social sector:
+- (e) to establish and maintain a database of social science research undertaken by or on behalf of the Government.
+
+(2) When monitoring or evaluating programmes and interventions as part of its monitoring, evaluation, and research function, the Commission must act independently of the programmes and interventions being monitored or evaluated.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 25 March 2014, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
 
 </details>
 
@@ -193,7 +238,7 @@ In the exercise and performance of its powers and functions, the Commission must
 
 #### 13 Mechanisms for obtaining views of specified groups
 
-(1) In the exercise and performance of its powers and functions, the Commission must maintain mechanisms (for example, by appointing advisory committees or forming consultation forums) to ensure that there are at all times readily accessible to it the views—
+(1) In the exercise and performance of its advocacy function and associated powers, the Commission must maintain mechanisms (for example, by appointing advisory committees or forming consultation forums) to ensure that there are at all times readily accessible to it the views—
 
 - (a) of Māori as tangata whenua:
 - (b) of the Pacific Islands peoples of New Zealand:
@@ -215,6 +260,7 @@ In the exercise and performance of its powers and functions, the Commission must
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 25 March 2014, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 13(2)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -240,7 +286,13 @@ In the exercise and performance of its powers and functions, the Commission must
 
 </details>
 
-### Nature and membership of Commission, and board's role
+### Members of Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 25 March 2014, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
 
 <a id="DLM236154"></a>
 
@@ -270,15 +322,13 @@ In the exercise and performance of its powers and functions, the Commission must
 
 #### 17 Commission is Crown entity
 
-(1) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
-
-(2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 17: repealed, on 25 March 2014, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM236160"></a>
 
@@ -286,22 +336,87 @@ In the exercise and performance of its powers and functions, the Commission must
 
 (1) The Commission consists of no more than 7, and no less than 3, members.
 
-(2) The Minister must appoint 1 member to be Chief Commissioner.
+(2) *\[Repealed\]*
 
-(3) The Minister may appoint 1 member to be Deputy Chief Commissioner.
+(3) *\[Repealed\]*
 
-(4) The Chief Commissioner is the chairperson of the board of the Commission, and the Deputy Chief Commissioner (if any) is the deputy chairperson of that board, for the purposes of [clause 1](../2004/115-crown-entities-act-2004.md#DLM331133) of Schedule 5 of the Crown Entities Act 2004.
+(4) *\[Repealed\]*
 
 (5) In addition to the appointment processes and criteria in [sections 28](../2004/115-crown-entities-act-2004.md#DLM329954) and [29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004, the Minister must—
 
 - (a) before appointing a member, notify a vacancy in a manner that enables suitably qualified individuals to apply for appointment; and
-- (b) in appointing a member, take into account the need for Commissioners to have among them a breadth of experience and expertise, and knowledge of, or experience in,—
+- (b) in appointing a member, take into account the need for members to have among them a breadth of experience and expertise, and knowledge of, or experience in,—
   - (i) different aspects of matters likely to come before the Commission; and
   - (ii) the needs and aspirations (including life experiences) of different communities of interest and population groups in New Zealand society.
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 18(2): repealed, on 25 March 2014, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 18(3): repealed, on 25 March 2014, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 18(4): repealed, on 25 March 2014, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 18(5)(b): amended, on 25 March 2014, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
+
+<a id="DLM6012339"></a>
+
+#### 18A Families Commissioner
+
+(1) The Minister must appoint 1 member to be the Families Commissioner.
+
+(2) The functions of the Families Commissioner are as determined by the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 25 March 2014, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
+
+### Social Science Experts Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 March 2014, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
+
+<a id="DLM6012341"></a>
+
+#### 18B Social Science Experts Panel
+
+(1) A Social Science Experts Panel is established.
+
+(2) The Panel's function is to provide academic peer review of any research, evaluations, standards, reports, or other publications done or issued by or on behalf of the Commission, and otherwise to provide guidance to the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 25 March 2014, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
+
+</details>
+
+<a id="DLM6012342"></a>
+
+#### 18C Membership of Social Science Experts Panel
+
+(1) The Social Science Experts Panel comprises a minimum of 4 members.
+
+(2) Each member of the Panel must be appointed by the Commission on the joint recommendation of—
+
+- (a) the Minister; and
+- (b) the person (if any) appointed as principal adviser to the Prime Minister on science matters or, if there is no such person, the chief executive of the department responsible for science matters.
+
+(3) The Commission must appoint 1 member of the Panel to be its chairperson.
+
+(4) Every member of the Panel may be appointed for a period of up to 3 years and may be reappointed at the expiry of each term of appointment.
+
+(5) [Clause 14(2)](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the Crown Entities Act 2004 applies with respect to the appointment of a person to the Panel as if the person were to be appointed as a member of a committee appointed by the board of the Commission under clause 14(1) of that schedule.
+
+(6) [Clause 15](../2004/115-crown-entities-act-2004.md#DLM331148) of Schedule 5 of the Crown Entities Act 2004 applies to each member of the Panel as if he or she were a member of a committee appointed by the board of the Commission under [clause 14(1)](../2004/115-crown-entities-act-2004.md#DLM331147) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 25 March 2014, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
 
 </details>
 
@@ -969,50 +1084,57 @@ The Acts listed in [Schedule 4](#DLM236381) are amended in the manner set out in
 
 *Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163544).*
 
-**Notes**
+**Families Commission Amendment Act 2014**
+
+2014-03-24
+
+see section 2
+
+<a id="DLM6012355"></a>
+
+#### 1 Title
+
+This Act is the [Families Commission Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md).
+
+<a id="DLM6012356"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM6012357"></a>
+
+## Part 2 Transitional provisions
+
+<a id="DLM6012358"></a>
+
+#### 14 Transitional provisions relating to members of Commission
+
+(1) On the day on which this Act comes into force,—
+
+- (a) the Chief Families Commissioner is renamed the Families Commissioner and holds office as the chairperson of the Commission in accordance with Schedule 5 of the Crown Entities Act 2004; and
+- (b) the Deputy Chief Families Commissioner (if any) ceases to be called a Commissioner but holds office as the deputy chairperson of the Commission in accordance with Schedule 5 of the Crown Entities Act 2004; and
+- (c) all other Commissioners cease to be called Commissioners but remain as members of the Commission.
+
+(2) Except as provided in subsection (1), nothing in that subsection or in any other changes made by this Act affects the terms and conditions of appointment of any member of the Commission appointed before this Act comes into force.
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Families Commission Act 2003. The reprint incorporates all the amendments to the Act as at 26 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Families Commission Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Families Commission Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) (2014 No 9)
 
 Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
 
