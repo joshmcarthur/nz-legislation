@@ -9,15 +9,15 @@ assent: "1993-09-28"
 
 # Citizens Initiated Referenda Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 25 March 2014
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -526,7 +526,7 @@ The Speaker, on receiving from the Clerk of the House of Representatives an indi
 
 (4) The provisions of the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) and of any regulations made under that Act, as far as they are applicable and with the necessary modifications, apply to the indicative referendum as if it were an electoral poll.
 
-(5) However, the sections of the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) that do not apply to an indicative referendum are [sections 4B to 9](87-electoral-act-1993.md#DLM2997501), [28 to 38](87-electoral-act-1993.md#DLM308185), [41 to 45(8)](87-electoral-act-1993.md#DLM308505), [46 to 59](87-electoral-act-1993.md#DLM308516), [62 to 71](87-electoral-act-1993.md#DLM308571), [113](87-electoral-act-1993.md#DLM309174), [125 to 140](87-electoral-act-1993.md#DLM309425), [143 to 146L](87-electoral-act-1993.md#DLM309493), [148 to 154](87-electoral-act-1993.md#DLM309637), [157(2)](87-electoral-act-1993.md#DLM309692), [160(1), (3), (4), and (8)](87-electoral-act-1993.md#DLM309803), [165(1)(b)](87-electoral-act-1993.md#DLM309822), [168(1) to (3)](87-electoral-act-1993.md#DLM309831), [170(6)](87-electoral-act-1993.md#DLM309836), [174(4)](87-electoral-act-1993.md#DLM309855), [179(1)(a)](87-electoral-act-1993.md#DLM309893), [180(1) to (5)](87-electoral-act-1993.md#DLM309898), 180(7)(e), [181](87-electoral-act-1993.md#DLM310003), [183](87-electoral-act-1993.md#DLM310008), [185](87-electoral-act-1993.md#DLM310015), [186](87-electoral-act-1993.md#DLM310017), [191 to 193A](87-electoral-act-1993.md#DLM310034), [196A](87-electoral-act-1993.md#DLM310062), [197 to 199](87-electoral-act-1993.md#DLM310065), [203 to 210F](87-electoral-act-1993.md#DLM310085), [221A](87-electoral-act-1993.md#DLM310409), [229 to 231](87-electoral-act-1993.md#DLM310428), [236(3)](87-electoral-act-1993.md#DLM310439), 236(8), [237 to 239](87-electoral-act-1993.md#DLM310440), [243 to 246](87-electoral-act-1993.md#DLM310446), [256(1)(c)](87-electoral-act-1993.md#DLM310463), 256(2), 256(3), [258 to 262](87-electoral-act-1993.md#DLM310465), [264](87-electoral-act-1993.md#DLM310483), [267](87-electoral-act-1993.md#DLM310486), [268](87-electoral-act-1993.md#DLM310495), and [269 to 284](87-electoral-act-1993.md#DLM310497).
+(5) However, the sections of the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) that do not apply to an indicative referendum are [sections 4B to 9](87-electoral-act-1993.md#DLM2997501), [28 to 38](87-electoral-act-1993.md#DLM308185), [41 to 45(8)](87-electoral-act-1993.md#DLM308505), [46 to 59](87-electoral-act-1993.md#DLM308516), [62 to 71](87-electoral-act-1993.md#DLM6011512), [113](87-electoral-act-1993.md#DLM309174), [125 to 140](87-electoral-act-1993.md#DLM309425), [143 to 146L](87-electoral-act-1993.md#DLM309493), [148 to 154](87-electoral-act-1993.md#DLM309637), [157(2)](87-electoral-act-1993.md#DLM309692), [160(1), (3), (4), and (8)](87-electoral-act-1993.md#DLM309803), [165(1)(b)](87-electoral-act-1993.md#DLM309822), [168(1) to (3)](87-electoral-act-1993.md#DLM309831), [170(6)](87-electoral-act-1993.md#DLM309836), [174(4)](87-electoral-act-1993.md#DLM309855), [179(1)(a)](87-electoral-act-1993.md#DLM309893), [180(1) to (5)](87-electoral-act-1993.md#DLM309898), 180(7)(e), [181](87-electoral-act-1993.md#DLM310003), [183](87-electoral-act-1993.md#DLM310008), [185](87-electoral-act-1993.md#DLM310015), [186](87-electoral-act-1993.md#DLM310017), [191 to 193A](87-electoral-act-1993.md#DLM310034), [196A](87-electoral-act-1993.md#DLM310062), [197 to 199](87-electoral-act-1993.md#DLM310065), [203 to 210F](87-electoral-act-1993.md#DLM310085), [221A](87-electoral-act-1993.md#DLM310409), [229 to 231](87-electoral-act-1993.md#DLM310428), [236(3)](87-electoral-act-1993.md#DLM310439), 236(8), [237 to 239](87-electoral-act-1993.md#DLM310440), [243 to 246](87-electoral-act-1993.md#DLM310446), [256(1)(c)](87-electoral-act-1993.md#DLM310463), 256(2), 256(3), [258 to 262](87-electoral-act-1993.md#DLM310465), [264](87-electoral-act-1993.md#DLM310483), [267](87-electoral-act-1993.md#DLM310486), [268](87-electoral-act-1993.md#DLM310495), and [269 to 284](87-electoral-act-1993.md#DLM310497).
 
 <details><summary>Amendment history</summary>
 
@@ -980,7 +980,7 @@ Every person is guilty of a corrupt practice within the meaning of the [Electora
 
 #### 41 Publicity for indicative referendum
 
-(1) No person shall, at any time in the indicative referendum period, or, in the case of a indicative referendum conducted by postal voting, at any time during the voting period, publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement used or appearing to be used in connection with the indicative referendum petition or to promote one of the answers to the precise question in the indicative referendum unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published or broadcast and the address of that person's place of residence or business.
+(1) No person shall, at any time in the indicative referendum period, or, in the case of an indicative referendum conducted by postal voting, at any time during the voting period, publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement used or appearing to be used in connection with the indicative referendum petition or to promote one of the answers to the precise question in the indicative referendum unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published or broadcast and the address of that person's place of residence or business.
 
 (2) For the purposes of this section, the term **indicative referendum period** means, in relation to an indicative referendum, the period commencing on the day after the date of the publication in the *Gazette*, in relation to the indicative referendum petition, of the notice required by [section 13(1)(b)](#DLM318470), and ending with the close of the day before the day on which the referendum is held.
 
@@ -1644,11 +1644,10 @@ An Electoral Commissioner, on behalf of the Electoral Commission, is required—
 
 Signed by Her Excellency the Governor-General at \[*place*\] on \[*date*\].
 
-Signature of Minister of Justice:
-
 <details><summary>Amendment history</summary>
 
 - Form 2: substituted, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Form 2: amended, on 25 March 2014, by [section 48(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559859) of the Electoral Amendment Act 2014 (2014 No 8).
 - Form 2: amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Form 2: amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -1675,11 +1674,10 @@ An Electoral Commissioner, on behalf of the Electoral Commission, is required—
 
 Signed by Her Excellency the Governor-General at \[*place*\] on \[*date*\].
 
-Signature of Minister of Justice:
-
 <details><summary>Amendment history</summary>
 
 - Form 2A: substituted, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Form 2A: amended, on 25 March 2014, by [section 48(3)](../2014/8-electoral-amendment-act-2014.md#DLM5559859) of the Electoral Amendment Act 2014 (2014 No 8).
 - Form 2A: amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Form 2A: amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -1841,13 +1839,15 @@ This is a reprint of the Citizens Initiated Referenda Act 1993 that incorporates
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electoral Amendment Act 2014 (2014 No 8): [section 48](../2014/8-electoral-amendment-act-2014.md#DLM5559859)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
