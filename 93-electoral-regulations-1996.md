@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2014
+**Version as at:** 25 March 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -93,17 +93,11 @@ Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1
 
 #### 3 Application for registration
 
-(1) Every application for registration as an elector shall be—
-
-- (a) in [form 1](#DLM210587); or
-- (b) where the application is made under [section 86](../../../act/public/1993/87-electoral-act-1993.md#DLM308875) of the Act in respect of a person who lacks, wholly or partly, the capacity to understand the nature of the decision to register as an elector, in [form 2](#DLM210594).
-
-(2) *\[Revoked\]*
+Every application for registration as an elector made under [section 83(1)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM308855) of the Act must be in [form 1](#DLM210587).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 heading: amended, on 18 March 2002, by [regulation 3(1)](../2002/56-electoral-amendment-regulations-2002.md#DLM114782) of the Electoral Amendment Regulations 2002 (SR 2002/56).
-- Regulation 3(2): revoked, on 18 March 2002, by [regulation 3(2)](../2002/56-electoral-amendment-regulations-2002.md#DLM114782) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Regulation 3: replaced, on 25 March 2014, by [section 52](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559867) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -117,11 +111,12 @@ Every notice under [section 78(2)](../../../act/public/1993/87-electoral-act-199
 
 #### 4A Updating of electoral rolls
 
-Every inquiry under [section 83(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM308855) of the Act must be in [form 6](#DLM211004).
+Every inquiry under section 89D(1) of the Act must be in [form 6](#DLM211004).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 18 March 2002, by [regulation 4](../2002/56-electoral-amendment-regulations-2002.md#DLM114783) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Regulation 4A: amended, on 25 March 2014, by [section 53](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559869) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -129,11 +124,12 @@ Every inquiry under [section 83(1)](../../../act/public/1993/87-electoral-act-19
 
 #### 4B Transfer of electors between electorates
 
-Every request, under [section 83D(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308866) of the Act, for confimation of an elector's new place of residence must be in [form 7](#DLM211008).
+Every request, made pursuant to section 89C(10)(a) of the Act, for confimation of an elector's new place of residence must be in [form 7](#DLM211008).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4B: inserted, on 18 March 2002, by [regulation 4](../2002/56-electoral-amendment-regulations-2002.md#DLM114783) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Regulation 4B: amended, on 25 March 2014, by [section 54](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559870) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -1801,7 +1797,7 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 ### 1 Enrolling to vote: Application
 
-[r 3(a)](#DLM210006)
+[r 3](#DLM210006)
 
 ![Image](93-electoral-regulations-1996/electoralschform1g1v2.jpg)
 
@@ -1814,6 +1810,7 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 1: substituted, on 17 August 2011, by [section 37(2)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367655) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Schedule 1 form 1 heading: amended, on 25 March 2014, by [section 55(1)](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559871) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -1823,27 +1820,11 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 3(1)(b)](#DLM210006), [7(5)(b)](#DLM210018)
 
-[Section 86](../../../act/public/1993/87-electoral-act-1993.md#DLM308875), Electoral Act 1993
+<details><summary>Amendment history</summary>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 1 | I, \[*full name of applicant*\], of \[*address*\], \[*occupation*\] apply for the registration as an elector of \[*full name*\], the person whose details are set out in the attached form (which is [form 1](#DLM210587) of Schedule 1 of the Electoral Regulations 1996). |  |  |
-| 2 | I have completed and signed that form on behalf of that person. |  |  |
-| 3 | I have signed and dated the statement:<br>“Completed under [section 86](../../../act/public/1993/87-electoral-act-1993.md#DLM308875) of the Electoral Act 1993”, which has been added to that form. |  |  |
-| 4 | The person whose details are given in that form is a person who lacks, wholly or partly, the capacity to understand the nature of the decision to register as an elector. |  |  |
-| \*5 | I make this application in my capacity as a registered elector of the \[*name*\] Electoral District. |  | □ |
-|  | **or** |  |  |
-| \*5 | I make this application in my capacity as the welfare guardian appointed for that person under [section 12(1)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Protection of Personal and Property Rights Act 1988, and I hereby state that the registration of that person as an elector is one of the aspects of the personal care and welfare of that person in relation to which I was appointed. |  | □ |
-|  | **or** |  |  |
-| \*5 | I make this application in my capacity as the attorney appointed by that person under an enduring power of attorney and I hereby state that— |  | □ |
-|  | (a) | registration as an elector of that person is one of the matters relating to the personal care and welfare of that person in relation to which I am authorised to act under an enduring power of attorney; and |  |
-|  | (b) | the occasion for me to act has arisen under [section 98(3)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) of the Protection of Personal and Property Rights Act 1988. |  |
-| 6 | My postal address is  \_\_\_\_ |  |  |
-| 7 | My contact telephone numbers are  \_\_\_\_  (day time) and  \_\_\_\_  (evening). |  |  |
-|  |  |  |  |
-|  |  | \_\_\_\_ <br>Signature of applicant |  |
-|  |  | \_\_\_\_ <br>Date |  |
-| \*Tick the paragraph 5 applicable. |  |  |  |
+- Schedule 1 form 2: revoked, on 25 March 2014, by [section 55(2)](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559871) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
 
 <a id="DLM210596"></a>
 
@@ -2169,7 +2150,7 @@ Date:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 May 1996.
 
@@ -2188,6 +2169,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electoral Amendment Act 2014 (2014 No 8): [sections 51–55](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559866)
 
 [Electoral Amendment Regulations 2013](../2013/41-electoral-amendment-regulations-2013.md#DLM5093228) (SR 2013/41)
 
