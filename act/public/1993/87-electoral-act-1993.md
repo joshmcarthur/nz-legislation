@@ -9,15 +9,15 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 25 March 2014
 
 **Assent:** 17 August 1993
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -66,6 +66,8 @@ This Act may be cited as the Electoral Act 1993.
 
 - (a) means a person of or over the age of 18 years; but
 - (b) where a writ has been issued for an election, includes, on or after the Monday immediately before polling day, a person under the age of 18 years if that person’s 18th birthday falls in the period beginning on that Monday and ending on polling day
+
+**approved electronic medium**, in relation to the making of an application or the providing of any information, means an electronic medium approved by the Electoral Commission for the making of that application or the providing of that information
 
 **bribery** has the meaning assigned to that term by [section 216](#DLM310400)
 
@@ -129,7 +131,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **electoral official** means any person that the Electoral Commission employs or engages for the purpose of assisting with the performance of its functions
 
-**electoral roll**, in relation to any district, means, subject to [sections 101 to 103](#DLM309133), the forms of application for registration kept by the Registrar of persons registered as electors of that district (including a form returned following an inquiry under [section 83](#DLM308855))
+**electoral roll**, in relation to any district, means, subject to [sections 101 to 103](#DLM309133), the forms of application for registration kept by the Registrar of persons registered as electors of that district (including a form returned following an inquiry under [section 89D](#DLM6011672))
 
 **eligible political party** means a political party that has at least 500 current financial members who are eligible to enrol as electors
 
@@ -170,13 +172,15 @@ This Act may be cited as the Electoral Act 1993.
 
 **member of the Defence Force** means any person resident in New Zealand within the meaning of this Act who is for the time being a member of the New Zealand Defence Force constituted by [section 11(1)](../1990/28-defence-act-1990.md#DLM205891) of the Defence Act 1990; and includes any person so resident who is attached to, or employed by, or carries out duties of the New Zealand Defence Force which necessitate his or her being outside New Zealand
 
+**mental impairment**, in relation to any person, means an impairment causing a person to lack, wholly or partly, the capacity to understand the nature of any decision about registering as an elector
+
 **meshblock** means statistical meshblock
 
 **Minister** means the Minister of Justice
 
 **nomination day**, in relation to any election, means the day appointed in the writ for that election as the latest day for the nomination of candidates
 
-**party**, in [Parts 6AA](#DLM3486945) and [6A](#DLM1867438),—
+**party**, in [Parts 6AA](#DLM3486945), [6A](#DLM1867438), and [6B](#DLM6013329),—
 
 - (a) means a political party registered under [Part 4](#DLM308569); and
 - (b) includes a political party that at any time during the regulated period has been registered under [Part 4](#DLM308569)
@@ -203,7 +207,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
-**public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM1868338), [210](#DLM1868345), and [210C](#DLM1868348), the period—
+**public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM1868338), [210](#DLM1868345), [210C](#DLM1868348), [214C](#DLM6013346), and [214F](#DLM6013350), the period—
 
 - (a) beginning 3 working days after the date of receipt by the Electoral Commission of the duly completed return; and
 - (b) ending with the close of polling day for the second general election that takes place after the date of receipt by the Electoral Commission of the duly completed return
@@ -234,6 +238,16 @@ This Act may be cited as the Electoral Act 1993.
 **Registrar of Births and Deaths** means Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
 **regulated period** has the meaning given to it by [section 3B](#DLM3486924)
+
+**representative**, in [Part 5](#DLM308817), means,—
+
+- (a) in relation to a person who is outside New Zealand, or who has a physical impairment,—
+  - (i) a person who is a registered elector:
+  - (ii) an attorney appointed under a power of attorney:
+- (b) in relation to a person who has a mental impairment,—
+  - (i) a person who is a registered elector:
+  - (ii) a welfare guardian appointed under [section 12(1)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Protection of Personal and Property Rights Act 1988:
+  - (iii) an attorney appointed under an enduring power of attorney
 
 **residence** and **to reside** have the meanings assigned thereto by [section 72](#DLM308818)
 
@@ -283,6 +297,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 <details><summary>Amendment history</summary>
 
 - Section 3(1) **anonymous**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 3(1) **approved electronic medium**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **candidate**: substituted, on 1 January 2011, by [section 4(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **candidate advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 52(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -300,6 +315,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **Electoral Commissioner** or **Commissioner**: substituted, on 1 October 2010, by [section 5(2)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **electoral official**: substituted, on 1 October 2010, by [section 5(3)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **electoral roll**: substituted, on 28 February 2002, by [section 3(3)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **electoral roll**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **eligible political party**: substituted, on 6 December 1995, by [section 2(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370809) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 3(1) **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(1) **illegal practice**: substituted, on 20 December 2007, by [section 4(3)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
@@ -310,15 +326,18 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **manager**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Maori electoral population** paragraph (a): substituted, on 28 February 2002, by [section 3(5)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 3(1) **mental impairment**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **mental institution**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 3(1) **New Zealand Post** or **New Zealand Post Limited**: repealed, on 1 July 2012, by [section 49](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367675) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **party**: substituted, on 1 January 2011, by [section 4(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **party**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **party advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party secretary**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **polling place official**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **public inspection period**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 3(1) **public inspection period**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **public inspection period**: amended, on 1 January 2011, by [section 4(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **public inspection period** paragraph (a): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public inspection period** paragraph (b): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -330,6 +349,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **Registrar of Births and Deaths**: inserted, on 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) **regulated period**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **representative**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **Returning Officer**: substituted, on 28 February 2002, by [section 3(6)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **secretary**: repealed, on 1 March 2009, by [section 4(5)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **Speaker**: substituted, on 28 February 2002, by [section 3(7)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -2175,7 +2195,17 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 </details>
 
-<a id="DLM308571"></a>
+<a id="DLM6011598"></a>
+
+### Subpart 1 Registration of political parties
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 25 March 2014, by [section 5](../2014/8-electoral-amendment-act-2014.md#DLM5559723) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011512"></a>
 
 #### 62 Register of Political Parties
 
@@ -2183,7 +2213,7 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 (2) The Electoral Commission shall establish and maintain a Register, to be known as the **Register of Political Parties**, containing a list of the political parties registered under this Part.
 
-<a id="DLM308572"></a>
+<a id="DLM6011514"></a>
 
 #### 63 Application for registration
 
@@ -2211,7 +2241,8 @@ Subject to the provisions of this Act, the following persons, and no others, sha
   - (iii) both; and
 - (d) shall be accompanied by a declaration made by the secretary of the party in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957, which declaration shall—
   - (i) state whether the party is a party in respect of which there are 1 or more component parties; and
-  - (ii) where the party has 1 or more component parties, state the name of each component party.
+  - (ii) where the party has 1 or more component parties, state the name of each component party; and
+- (e) must be accompanied by the application fee payable under [section 63A](#DLM6011522).
 
 (3) Upon receipt of an application for the registration of a political party, the Electoral Commission shall deal with the application in accordance with this Part and determine whether the party can be registered.
 
@@ -2226,46 +2257,31 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 - Section 63(2)(c)(viii): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 63(2)(ca): inserted, on 28 February 2002, by [section 13(1)](../2002/1-electoral-amendment-act-2002.md#DLM130218) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 63(2)(d): added, on 6 December 1995, by [section 15(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 63(2)(d)(ii): amended, on 25 March 2014, by [section 6(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559725) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 63(2)(e): inserted, on 25 March 2014, by [section 6(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559725) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 63(4): added, on 6 December 1995, by [section 15(3)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 63(5): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 
 </details>
 
-<a id="DLM308578"></a>
+<a id="DLM6011522"></a>
 
-#### 63A Application for registration of party logo
+#### 63A Application fee
 
-(1) An application for the registration for the purposes of this Act of a party logo of a political party may be made to the Electoral Commission—
+(1) The fee payable on making an application under [section 63](#DLM6011514) is $500 (inclusive of goods and services tax).
 
-- (a) by the secretary of the party; or
-- (b) by any member of Parliament who is a current financial member of that party.
+(2) The fee must be paid by—
 
-(2) An application for the registration for the purposes of this Act of the logo of a political party—
-
-- (a) shall be in writing; and
-- (b) shall be signed by the applicant; and
-- (c) shall be accompanied—
-  - (i) by 2 identical representations of the party logo, which representations shall be in a form satisfactory to the Electoral Commission and shall show the parts of the logo that are to be in colour and the PMS (Pantone Matching System) colours that are to be used for those parts when the logo is reproduced on the ballot paper; and
-  - (ii) by 2 copies of a black and white reproduction of the party logo, which reproduction shall be in a form satisfactory to the Electoral Commission; and
-- (d) shall be accompanied by a declaration, made by the applicant in the manner prescribed by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957, that the use of that logo by that political party will not be an infringement of an intellectual property right of any person or a breach of any enactment; and
-- (da) if the application is made by a political party that is not registered under this Part, must be accompanied by a declaration made by the secretary of the party in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957, which declaration must state that the party intends, at general elections, to have 1 or more constituency candidates stand for the party or for a related political party; and
-- (e) shall—
-  - (i) set out the name and address of the applicant and the capacity in which he or she makes the application; and
-  - (ii) where the applicant is not the secretary of the party, set out the name and address of the secretary of the party.
-
-(3) Upon receipt of an application for registration of a party logo, the Electoral Commission shall deal with the application in accordance with this Part and determine whether the party logo can be registered.
-
-(4) Notwithstanding subsection (3), the Electoral Commission shall not be obliged to deal with any application for registration of a party logo if it receives notice in writing withdrawing the application from a person entitled to apply for the registration of that party logo and the Electoral Commission is satisfied that the application is made by that person on behalf of the party.
+- (a) direct credit to a bank account nominated by the Electoral Commission; or
+- (b) bank cheque.
 
 <details><summary>Amendment history</summary>
 
-- Section 63A: inserted, on 6 December 1995, by [section 16](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370823) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 63A(2)(c)(ii): amended, on 28 February 2002, by [section 14(1)](../2002/1-electoral-amendment-act-2002.md#DLM130219) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 63A(2)(da): inserted, on 28 February 2002, by [section 14(2)](../2002/1-electoral-amendment-act-2002.md#DLM130219) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 63A: replaced, on 25 March 2014, by [section 7](../2014/8-electoral-amendment-act-2014.md#DLM5559726) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308582"></a>
+<a id="DLM6011526"></a>
 
 #### 64 Times when registration prohibited
 
@@ -2274,24 +2290,21 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 - (a) commences on the date beginning with the issue of the writ for the election of members of Parliament for all electoral districts within New Zealand; and
 - (b) ends with the day appointed as the latest day for the return of the writ containing the names of constituency candidates who are elected,—
 
-shall action be taken in relation to any application for the registration of a political party or any application for the registration of the logo of a political party.
+shall action be taken in relation to any application for the registration of a political party.
 
-(2) At no time in the period that, in relation to a by-election,—
-
-- (a) commences on the date beginning with the issue of the writ for the by-election; and
-- (b) ends with the day appointed as the latest day for the return of the writ for the by-election,—
-
-shall action be taken in relation to any application for the registration of the logo of a political party.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 64: substituted, on 6 December 1995, by [section 17](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370824) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 64(1): amended, on 25 March 2014, by [section 8(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559728) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 64(1)(a): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 64(1)(b): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 64(2): repealed, on 25 March 2014, by [section 8(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559728) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308585"></a>
+<a id="DLM6011530"></a>
 
 #### 65 Parties with certain names not to be registered
 
@@ -2302,27 +2315,19 @@ The Electoral Commission shall refuse an application for the registration of a p
 - (c) is likely to cause confusion or mislead electors; or
 - (d) contains any reference to a title or honour or similar form of identification.
 
-<a id="DLM308586"></a>
+<a id="DLM6011531"></a>
 
 #### 65A Certain logos not to be registered
 
-The Electoral Commission shall refuse an application for the registration of the logo of a political party—
-
-- (a) if the application is not accompanied by both the representations and the black and white reproduction required by [section 63A(2)(c)](#DLM308578) or by the declaration required by section 63A(2)(d); or
-- (b) if the Electoral Commission has reasonable cause to believe that the declaration supplied under [section 63A(2)(d)](#DLM308578) is not correct; or
-- (c) if, in the opinion of the Electoral Commission, the logo submitted by the party—
-  - (i) is indecent or offensive; or
-  - (ii) is likely to cause confusion or mislead electors; or
-  - (iii) contains any reference to a title or honour or similar form of identification; or
-- (d) if the application for registration of a party logo is made by a political party that is not registered under [Part 4](#DLM308569) and the Electoral Commission has reasonable cause to believe that the name of the political party would, if submitted by a candidate for inclusion on the ballot paper, be likely to be rejected by a Returning Officer under [section 151(2)](#DLM309645).
-
 <details><summary>Amendment history</summary>
 
-- Section 65A: inserted, on 6 December 1995, by [section 18](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370825) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 65A: repealed, on 25 March 2014, by [section 9](../2014/8-electoral-amendment-act-2014.md#DLM5559729) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308588"></a>
+*\[Repealed\]*
+
+<a id="DLM6011533"></a>
 
 #### 66 Other grounds on which registration may be refused
 
@@ -2342,7 +2347,7 @@ The Electoral Commission shall refuse an application for the registration of the
 
 </details>
 
-<a id="DLM308591"></a>
+<a id="DLM6011536"></a>
 
 #### 67 Registration
 
@@ -2380,38 +2385,19 @@ The Electoral Commission shall refuse an application for the registration of the
 
 </details>
 
-<a id="DLM308595"></a>
+<a id="DLM6011543"></a>
 
 #### 67A Registration of party logos
 
-(1) Where the Electoral Commission determines that the logo of a political party should be registered, the Electoral Commission shall—
-
-- (a) register the logo of the political party by recording the fact that the logo of the political party is registered with the Electoral Commission; and
-- (b) give written notice to the applicant that the Electoral Commission has registered the logo of the political party; and
-- (c) cause notice of the registration of the logo of the political party to be published in the *Gazette*.
-- (d) *\[Repealed\]*
-- (e) *\[Repealed\]*
-
-(2) Where the Electoral Commission registers the logo of a political party that is registered under this Act, the registration of the logo shall be recorded in the Register of Political Parties, established under [section 62(2)](#DLM308571).
-
-(3) Where the Electoral Commission determines that an application for the registration of the logo of a political party should be refused, the Commission shall, as soon as reasonably practicable, and in any case not later than 10 working days after the date of the determination, give the applicant written notice that the Commission has refused the application, setting out the reasons for the refusal.
-
-(4) It shall be the duty of the secretary of any political party that has a logo registered under this Act—
-
-- (a) to supply the Electoral Commission with an address for service of all correspondence under this Part; and
-- (b) to notify the Electoral Commission of any changes in the address for service of correspondence; and
-- (c) to notify the Electoral Commission whenever a new secretary of the party is appointed.
-
 <details><summary>Amendment history</summary>
 
-- Section 67A: inserted, on 6 December 1995, by [section 20](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370827) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 67A(1)(c): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 67A(1)(d): repealed, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 67A(1)(e): repealed, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 67A: repealed, on 25 March 2014, by [section 10](../2014/8-electoral-amendment-act-2014.md#DLM5559730) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308597"></a>
+*\[Repealed\]*
+
+<a id="DLM6011548"></a>
 
 #### 68 Inspection of Register
 
@@ -2423,53 +2409,48 @@ Members of the public shall be entitled to inspect the Register of Political Par
 
 </details>
 
-<a id="DLM308598"></a>
+<a id="DLM6011550"></a>
 
 #### 68A Inspection of party logos
 
-(1) The Electoral Commission shall hold, at the office of the Commission, a copy of every political party logo that has been registered by the Commission.
-
-(2) Members of the public shall be entitled, at any time between 9 am and 5 pm, on any day on which the office of the Electoral Commission is open, to inspect without payment any party logo registered by the Electoral Commission.
-
 <details><summary>Amendment history</summary>
 
-- Section 68A: inserted, on 6 December 1995, by [section 21](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370828) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 68A(2): amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 68A: repealed, on 25 March 2014, by [section 11](../2014/8-electoral-amendment-act-2014.md#DLM5559731) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308800"></a>
+*\[Repealed\]*
 
-#### 69 Changes to Register
+<a id="DLM6011553"></a>
 
-(1) Where a political party is registered, any person who would be entitled to make an application for registration on behalf of that party may instead make an application for variation of any of the details contained in the Register, and the provisions of [sections 63 to 67](#DLM308572), with any necessary modifications, shall apply to an application for variation.
+#### 69 Changes to Register of Political Parties
 
-(2) Where the Electoral Commission receives notification under [section 67(3)(e)](#DLM308591) of any changes to the details recorded in the Register in respect of that party pursuant to section 67(1)(a)(iii), that notification shall be deemed to be an application for variation of the details recorded in the Register pursuant to section 67(1)(a)(iii), and the provisions of [section 63 to 67](#DLM308572), with any necessary modifications, shall apply accordingly.
+(1) A person described in [section 63(1)](#DLM6011514) may, on behalf of a political party, apply to the Electoral Commission to—
+
+- (a) change the name of the party:
+- (b) change the abbreviation of the name of the party.
+
+(2) [Section 63](#DLM6011514) (except subsection (2)(e)) and [sections 64 to 67](#DLM6011526) apply to that application with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 69: substituted, on 6 December 1995, by [section 22](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370829) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 69: replaced, on 25 March 2014, by [section 12](../2014/8-electoral-amendment-act-2014.md#DLM5559732) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308802"></a>
+<a id="DLM6011555"></a>
 
 #### 69A Changes to party logos
 
-(1) Where the logo of a political party is registered under [section 67A](#DLM308595), any person who would be entitled to make, on behalf of that party, an application for registration of a party logo may instead make—
-
-- (a) an application for variation of the form of the logo or for the substitution of a new logo for the registered logo; or
-- (b) on any change in the name of the party, an application that the registration of the logo be amended by substituting for the reference to the former name of the party a reference to the new name of the party.
-
-(2) The provisions of [sections 63A](#DLM308578), [64](#DLM308582), [65A](#DLM308586), and [67A](#DLM308595) shall, with any necessary modifications, apply to every application under paragraph (a) or paragraph (b) of subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 69A: inserted, on 6 December 1995, by [section 23](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370830) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 69A: repealed, on 25 March 2014, by [section 13](../2014/8-electoral-amendment-act-2014.md#DLM5559734) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308804"></a>
+*\[Repealed\]*
+
+<a id="DLM6011557"></a>
 
 #### 70 Cancellation of registration
 
@@ -2496,35 +2477,19 @@ Members of the public shall be entitled to inspect the Register of Political Par
 
 </details>
 
-<a id="DLM308809"></a>
+<a id="DLM6011562"></a>
 
 #### 70A Cancellation of registration of party logo
 
-(1) The Electoral Commission shall cancel the registration of the logo of a political party at the request of one of the persons specified in [section 63A(1)](#DLM308578) if satisfied that the request for cancellation is made by the applicant on behalf of the party.
-
-(1A) The provisions of [section 64](#DLM308582), with any necessary modifications, apply to every request under subsection (1).
-
-(2) The Electoral Commission shall cancel the registration of the logo of a political party on being satisfied that the use of the logo by that political party constitutes an infringement of an intellectual property right or a breach of an enactment.
-
-(3) Where the Electoral Commission cancels the registration of the logo of any political party, it shall, as soon as reasonably practicable, and in any event not later than 10 working days after the date of the cancellation,—
-
-- (a) give written notice of the cancellation to—
-  - (i) the applicant; and
-  - (ii) the secretary of the political party; and
-  - (iii) *\[Repealed\]*
-- (b) cause notice of the cancellation to be published in the *Gazette*.
-
-(4) The Electoral Commission shall give, in the written notice of cancellation, the reasons for the cancellation.
-
 <details><summary>Amendment history</summary>
 
-- Section 70A: inserted, on 6 December 1995, by [section 25](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370832) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 70A(1A): inserted, on 28 February 2002, by [section 18](../2002/1-electoral-amendment-act-2002.md#DLM130223) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 70A(3)(a)(iii): repealed, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 70A: repealed, on 25 March 2014, by [section 14](../2014/8-electoral-amendment-act-2014.md#DLM5559735) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308812"></a>
+*\[Repealed\]*
+
+<a id="DLM6011566"></a>
 
 #### 71 Requirement for registered parties to follow democratic procedures in candidate selection
 
@@ -2534,7 +2499,7 @@ Every political party that is for the time being registered under this Part shal
 - (b) delegates who have (whether directly or indirectly) in turn been elected or otherwise selected by current financial members of the party; or
 - (c) a combination of the persons or classes of persons referred to in paragraphs (a) and (b).
 
-<a id="DLM308813"></a>
+<a id="DLM6011567"></a>
 
 #### 71A Obligation to provide annual declaration regarding party
 
@@ -2552,7 +2517,7 @@ The secretary of any political party registered under this Act must ensure that 
 
 </details>
 
-<a id="DLM308815"></a>
+<a id="DLM6011569"></a>
 
 #### 71B Obligation to provide copy of party membership rules and candidate selection rules
 
@@ -2572,6 +2537,172 @@ The secretary of any political party registered under this Act must ensure that 
 
 - Section 71B: inserted, on 28 February 2002, by [section 19(1)](../2002/1-electoral-amendment-act-2002.md#DLM130224) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 71B(4): amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+</details>
+
+<a id="DLM6011590"></a>
+
+### Subpart 2 Registration of party logos
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011591"></a>
+
+#### 71C Application for registration of party logo
+
+(1) An application may be made to the Electoral Commission to register the logo of a political party if the political party—
+
+- (a) is registered under [subpart 1](#DLM6011598); or
+- (b) is unregistered, but an application has been made under [subpart 1](#DLM6011598) to register that party and that application has not been determined by the Electoral Commission.
+
+(2) An application to register a party logo—
+
+- (a) may be made by—
+  - (i) the secretary of the party; or
+  - (ii) any member of Parliament who is a current financial member of the party; and
+- (b) must—
+  - (i) be in writing; and
+  - (ii) be signed by the applicant; and
+  - (iii) be accompanied by—
+    - (A) 2 identical representations of the party logo in a form satisfactory to the Electoral Commission that show the parts of the logo that are to be in colour and the PMS (Pantone Matching System) colours that are to be used for those parts when the logo is reproduced on the ballot paper; and
+    - (B) a black and white reproduction of the party logo in a form satisfactory to the Electoral Commission; and
+  - (iv) be accompanied by a declaration, made by the applicant in the manner provided for by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957, that the use of the logo by the political party will not be an infringement of an intellectual property right of any person, or a breach of any enactment; and
+  - (v) set out—
+    - (A) the name and address of the applicant, and the capacity in which he or she makes the application; and
+    - (B) the name and address of the secretary of the political party, if the applicant is not the secretary of the political party.
+
+(3) On receipt of an application to register a party logo, the Electoral Commission must deal with the application in accordance with this subpart and determine whether to register the party logo.
+
+(4) Subsection (3) does not apply if, before determining whether to register a party logo, the Electoral Commission—
+
+- (a) receives from any person described in subsection (2)(a) written notice that the application to register the party logo is withdrawn; and
+- (b) is satisfied the written notice is given by that person on behalf of the party.
+
+<details><summary>Amendment history</summary>
+
+- Section 71C: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011592"></a>
+
+#### 71D Grounds on which registration refused
+
+(1) The Electoral Commission must refuse an application to register the logo of a political party if—
+
+- (a) the Electoral Commission has determined that the political party's application for registration should be refused (in the case of an application made under [section 71C(1)(b)](#DLM6011591)); or
+- (b) the application does not comply with—
+  - (i) [section 71C(2)(b)(iii)](#DLM6011591); or
+  - (ii) [section 71C(2)(b)(iv)](#DLM6011591); or
+- (c) the Electoral Commission has reasonable cause to believe that the declaration accompanying the application under [section 71C(2)(b)(iv)](#DLM6011591) is not correct; or
+- (d) the Electoral Commission is of the opinion that the logo—
+  - (i) is indecent; or
+  - (ii) is offensive; or
+  - (iii) is likely to cause confusion or mislead electors; or
+  - (iv) contains any reference to a title or an honour or a similar form of identification.
+
+(2) If the Electoral Commission refuses an application to register the logo of a political party, the Electoral Commission must, as soon as is reasonably practicable, and in any case not later than 10 working days after the date of refusal, give the applicant written notice of—
+
+- (a) the refusal; and
+- (b) the reasons for the refusal.
+
+<details><summary>Amendment history</summary>
+
+- Section 71D: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011593"></a>
+
+#### 71E Times when registration of party logos prohibited
+
+No action may be taken in relation to any application made under [section 71C](#DLM6011591) during the period that,—
+
+- (a) in relation to a general election,—
+  - (i) commences on the date beginning with the issue of the writ for the election of members of Parliament for all electoral districts within New Zealand; and
+  - (ii) ends with the day appointed as the latest day for the return of the writ containing the names of constituency candidates who are elected; and
+- (b) in relation to a by-election,—
+  - (i) commences on the date beginning with the issue of the writ for the by-election; and
+  - (ii) ends with the day appointed as the latest day for the return of the writ for the by-election.
+
+<details><summary>Amendment history</summary>
+
+- Section 71E: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011594"></a>
+
+#### 71F Registration of party logos
+
+If, on receipt of an application under [section 71C](#DLM6011591), the Electoral Commission determines to register the logo of a political party, the Electoral Commission must—
+
+- (a) register the logo of the political party in the Register of Political Parties established under [section 62(2)](#DLM6011512); and
+- (b) give written notice of the registration to the applicant; and
+- (c) arrange for the registration to be published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 71F: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011595"></a>
+
+#### 71G Inspection of party logos
+
+The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every party logo that is, or has been, registered in the Register of Political Parties.
+
+<details><summary>Amendment history</summary>
+
+- Section 71G: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011596"></a>
+
+#### 71H Changes to party logos
+
+(1) A person described in [section 71C(2)(a)](#DLM6011591) may, on behalf of a party whose logo has been registered, apply to the Electoral Commission to—
+
+- (a) vary the form of the party logo; or
+- (b) substitute a new party logo; or
+- (c) amend the party logo to refer to the new name of the party in any case where there has been a change in the party name.
+
+(2) [Sections 71C to 71F](#DLM6011591) apply, with any necessary modifications, to an application made under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 71H: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011597"></a>
+
+#### 71I Cancellation of registration of party logo
+
+(1) The Electoral Commission must cancel the registration of the logo of a political party if—
+
+- (a) a person described in [section 71C(2)(a)](#DLM6011591) applies to cancel the registration of the logo and the Electoral Commission is satisfied that the application is made on behalf of the political party; or
+- (b) the registration of the political party is cancelled under [section 70](#DLM6011557); or
+- (c) the Electoral Commission is satisfied that the use of the logo by the political party constitutes an infringement of an intellectual property right or a breach of an enactment.
+
+(2) [Section 71E](#DLM6011593) applies, with any necessary modifications, to an application made under subsection (1)(a).
+
+(3) If the Electoral Commission cancels the registration of the logo of a political party, the Electoral Commission must, as soon as is reasonably practicable and in any case not later than 10 working days after the date of cancellation,—
+
+- (a) give written notice of the cancellation and the reasons for the cancellation to—
+  - (i) the applicant, if the registration of the logo was cancelled under subsection (1)(a) on the application of a person described in [section 71C(2)(a)(ii)](#DLM6011591); and
+  - (ii) the secretary of the political party; and
+- (b) arrange for the cancellation to be published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 71I: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -2741,52 +2872,59 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 #### 78 Exercise of Maori option
 
-(1) Every Maori who is registered as an elector on the first day of any period specified in a notice published under [section 77(2)](#DLM308830) may exercise once in that period the option given by [section 76(1)](#DLM308829).
+(1) A Maori who is registered as an elector on the first day of an option period may exercise once in that period the Maori option.
 
-(2) In each period specified in a notice published under [section 77(2)](#DLM308830), the Registrar shall send by post on the first day of that period a notice in the form prescribed for the purposes of this section to—
+(2) The Registrar must send by post on the first day of an option period a notice in the prescribed form to—
 
 - (a) every person registered as an elector of a Maori electoral district; and
-- (b) every person registered as an elector of a General electoral district who has given written notice to the Registrar that that person is of New Zealand Maori descent.
+- (b) every person registered as an elector of a General electoral district who has,—
+  - (i) in his or her application for registration as an elector, specified that he or she is a Maori; or
+  - (ii) in response to an inquiry under [section 89D](#DLM6011672), notified the Registrar that he or she is a Maori.
 
-(3) Every Maori—
+(3) Subsection (4) applies to every Maori—
 
-- (a) who is registered as an elector on the first day of the period in which the notice is sent under subsection (2); and
-- (b) who—
-  - (i) being registered as an elector of a Maori electoral district wishes to be registered as an elector of a General electoral district; or
-  - (ii) being registered as an elector of a General electoral district wishes to be registered as an elector of a Maori electoral district,—
+- (a) who receives a notice sent under subsection (2); and
+- (b) who,—
+  - (i) being registered as an elector of a Maori electoral district, wishes to be registered as an elector of a General electoral district; or
+  - (ii) being registered as an elector of a General electoral district, wishes to be registered as an elector of a Maori electoral district.
 
-shall indicate his or her choice on the prescribed form, sign and date it, and return it to the Registrar.
+(4) A Maori to whom this subsection applies may exercise the Maori option by advising whether he or she wishes to be registered as an elector of—
 
-(3A) If a Maori who wishes to exercise the option given by [section 76(1)](#DLM308829) is physically disabled or is outside New Zealand, the form may be signed on his or her behalf—
+- (a) a General electoral district; or
+- (b) a Maori electoral district.
 
-- (a) by a donee of a power of attorney from the person, which donee must indicate on the form that the person is a physically disabled person or is outside New Zealand, as the case may be; or
-- (b) by a registered elector who signs and returns by direction of the person and who indicates on the form—
-  - (i) that the person is a physically disabled person or is outside New Zealand, as the case may be; and
-  - (ii) that the form is being signed and returned by direction of the person.
+(5) A Maori who wishes to exercise the Maori option under subsection (4) must advise the Registrar as to which option he or she has chosen by—
 
-(4) The Registrar, on receipt of any duly completed form, shall send the form to the Registrar in whose district the elector resides.
+- (a) indicating his or her choice on the notice received under subsection (2), adding his or her signature and the date, and then returning the notice to the Registrar:
+- (b) indicating his or her choice using an approved electronic medium:
+- (c) completing an application for registration as an elector in accordance with [section 83](#DLM308855).
 
-(5) Every duly completed form received by a Registrar pursuant to subsection (4) shall be deemed, for the purposes of the definition of the term electoral roll in [section 3(1)](#DLM307525) and for the purposes of [sections 89](#DLM308881), [98](#DLM309122), and [103](#DLM309138), to be an application for registration as an elector and shall be treated accordingly.
+(6) A Maori who is outside New Zealand, or who has a physical or mental impairment may exercise the Maori option through a representative, and [section 86](#DLM308875) applies with any necessary modifications.
 
-(6) No elector shall, by reason only of a failure to return a form sent to him or her under subsection (2), have his or her name removed from the electoral roll.
+(7) On receipt of any advice under subsection (5), the Registrar must send that advice to the Registrar in whose district the Maori resides.
 
-(7) Every Maori who is registered as an elector of a Maori electoral district on the first day of any period specified in a notice published under [section 77(2)](#DLM308830) and who fails to exercise in that period the option given by [section 76(1)](#DLM308829) shall be deemed to have exercised his or her option to register as an elector of a Maori electoral district.
+(8) Advice received under subsection (5) is deemed to be an application for registration as an elector for the purposes of—
 
-(8) Every Maori who is registered as an elector of a General electoral district on the first day of any period specified in a notice published under [section 77(2)](#DLM308830) and who fails to exercise in that period the option given by [section 76(1)](#DLM308829) shall be deemed to have exercised his or her option to register as an elector of a General electoral district.
+- (a) the definition of electoral roll in [section 3(1)](#DLM307525); and
+- (b) [sections 89A](#DLM6011659), [98](#DLM309122), and [103](#DLM309138).
 
-(9) Where a document by which the option given by [section 76(1)](#DLM308829) may be exercised, being a notice in the form prescribed for the purposes of this section or an application for registration, is received by the Registrar by post after the end of a period specified in a notice published under [section 77(2)](#DLM308830) but not later than noon on the day after the last day of that period, that document shall be deemed to have been received in that period, and the elector shall, if the document is otherwise in order, be deemed to have exercised the option given by section 76(1) in that period.
+(9) A Maori who receives a notice sent under subsection (2) but who does not exercise the option given by [section 76(1)](#DLM308829) in the option period continues to be registered on the roll as an elector of the electoral district in which he or she is currently registered.
 
-(10) Where the Registrar receives, in a period specified in a notice published under [section 77(2)](#DLM308830), a document by which the option given by [section 76(1)](#DLM308829) may be exercised but which does not comply with requirements concerning the signing or dating of that document or the particulars that it must contain, the Registrar may treat the document as being in accordance with those requirements before the end of that period if the non-compliance is remedied within 6 days after the end of that period.
+(10) If a notice returned to a Registrar under subsection (5)(a) is received by the Registrar by post after the end of the option period but not later than noon on the day after the last day of that period, the notice is deemed to have been received in that option period, and the elector must, if the notice is otherwise in order, be deemed to have exercised the option given by [section 76(1)](#DLM308829) in that option period.
 
-(11) For the purposes of this section, a **person registered as an elector** includes a person of or over the age of 17 years who has had an application under [section 82(2)](#DLM308853) to register as an elector accepted as being in order.
+(11) If a notice returned to a Registrar under subsection (5)(a) is received by the Registrar within the option period but that notice does not comply with the requirements for signing and dating, the Registrar may treat the notice as being in accordance with those requirements before the end of that option period if the non-compliance is remedied within 6 days after the end of that option period.
 
-1956 No 107 s 41B; 1981 No 120 s 16; 1983 No 104 s 5(2); 1990 No 1 s 9
+(12) For the purposes of this section,—
+
+**Maori option** means the option provided by [section 76(1)](#DLM308829)
+
+**option period** means the period specified in a notice published under [section 77(2)](#DLM308830)
+
+**person registered as an elector** includes a person of or over the age of 17 years who has had an application under [section 82(2)](#DLM308853) to register as an elector accepted by a Registrar of Electors.
 
 <details><summary>Amendment history</summary>
 
-- Section 78(1): amended, on 18 March 2002, by [section 21(1)](../2002/1-electoral-amendment-act-2002.md#DLM130229) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 78(3A): inserted, on 18 March 2002, by [section 21(2)](../2002/1-electoral-amendment-act-2002.md#DLM130229) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 78(11): added, on 18 March 2002, by [section 21(3)](../2002/1-electoral-amendment-act-2002.md#DLM130229) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 78: replaced, on 25 March 2014, by [section 16](../2014/8-electoral-amendment-act-2014.md#DLM5559745) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -2878,77 +3016,68 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 #### 82 Compulsory registration of electors
 
-(1) Every person qualified to be registered as an elector of any electoral district shall, if he or she is in New Zealand, make application in the prescribed form to a Registrar of Electors for registration as an elector—
+(1) A person who is qualified to be registered as an elector of any electoral district and who is in New Zealand must apply to a Registrar of Electors for registration as an elector—
 
-- (a) within 1 month after the date on which he or she first becomes qualified to be registered as an elector; and also
-- (b) within 1 month after the date on which he or she ceases to be registered as an elector by reason of the inclusion of his or her name on the dormant roll under [section 83C](#DLM308864); and also
-- (c) within 1 month after the date on which, following a change in his or her place of residence from the electoral district to another, he or she first becomes qualified to be registered as an elector of that other electoral district.
+- (a) within 1 month after the date on which he or she first becomes qualified to be registered as an elector:
+- (b) within 1 month after the date on which he or she ceases to be registered as an elector by reason of the inclusion of his or her name on the dormant roll under [section 89G](#DLM6011676).
 
-(2) Notwithstanding anything in subsection (1)(a), any person of or over the age of 17 years may make application in the prescribed form to a Registrar of Electors for registration as an elector, and that person shall, upon attaining the age of 18 years, be registered as an elector without any further application.
+(2) Any person aged 17 years or older, but under 18 years, may apply to a Registrar of Electors for registration as an elector, and that person is not then required to apply for registration as an elector on attaining the age of 18 years.
 
-(3) Every person qualified to be registered as an elector of any electoral district may, if he or she is outside New Zealand, make application in the prescribed form to a Registrar of Electors for registration as an elector of that district at any time.
+(3) A person who is qualified to be registered as an elector of any electoral district and who is outside New Zealand may apply at any time to a Registrar of Electors for registration as an elector.
 
-(4) Where a Maori is qualified to be registered as an elector of both a Maori electoral district and a General electoral district, this section shall apply with respect to only one of those districts, being the district in respect of which he or she has exercised his or her option under [section 76](#DLM308829).
+(4) Where a Maori is qualified to be registered as an elector of both a Maori electoral district and a General electoral district, that person may apply for registration as an elector of only one of those districts, being the district in respect of which that person has exercised his or her option under [section 76](#DLM308829).
 
-(4A) A person who is or has been a registered elector may, instead of using the prescribed form to make an application required by subsection (1)(c), make it by supplying to the Registrar using an electronic medium approved for the purpose by the Electoral Commission information necessary to complete the prescribed form and identified by the Registrar.
+(5) A person commits an offence against this section who, being required by this section to apply for registration as an elector during any period, knowingly and wilfully fails to apply.
 
-(4B) Nothing in [section 85(1) and (2)](#DLM308872) applies to an application required by subsection (1)(c) and that a person intends to make, or makes, in accordance with subsection (4A).
+(6) A person who applies for registration as an elector is not liable to prosecution for his or her earlier failure to apply for registration as an elector.
 
-(5) Where it appears to the Registrar that an applicant is qualified to be registered as an elector of another electoral district, the Registrar shall forthwith send the application to the Registrar of that district.
+(7) A person who commits an offence against this section is liable on conviction to a fine not exceeding—
 
-(6) Every person commits an offence against this section who, being required by this section to apply for registration as an elector during any period, knowingly and wilfully fails to so apply.
-
-(7) No person who applies for registration as an elector shall be liable to prosecution for an earlier failure to apply for registration as an elector.
-
-(8) Every person who commits an offence against this section shall be liable on conviction to a fine not exceeding $100 on a first conviction, and to a fine not exceeding $200 on any subsequent conviction.
-
-(9) Notwithstanding anything in subsections (1) to (7) or in [section 72(9)](#DLM308818), no person is required to apply for registration as an elector while that person is living on Campbell Island or Raoul Island.
-
-1956 No 107 s 43(1)–(3), (5)–(9); 1990 No 1 s 11(1)
+- (a) $100 on a first conviction; and
+- (b) $200 on a second or subsequent conviction.
 
 <details><summary>Amendment history</summary>
 
-- Section 82(1)(b): substituted, on 18 March 2002, by [section 22](../2002/1-electoral-amendment-act-2002.md#DLM130230) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 82(4A): inserted, on 17 August 2011, by [section 8](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367620) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 82(4A): amended, on 1 July 2012, by [section 52(17)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 82(4B): inserted, on 17 August 2011, by [section 8](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367620) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 82(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 82: replaced, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
 <a id="DLM308855"></a>
 
-#### 83 Updating of electoral rolls
+#### 83 Application for registration
 
-(1) Every Registrar must, at the times required by or under this section, direct an inquiry to be made concerning the particulars on the roll of every person registered as an elector of the district.
+(1) An application for registration as an elector may be made to a Registrar of Electors—
 
-(2) An inquiry must be made,—
+- (a) in writing, by completing and signing the prescribed form and returning it to the Registrar of Electors; or
+- (b) in an approved electronic medium, by providing the information necessary to complete the prescribed form.
 
-- (a) where practicable, within the period of 12 months ending with the day on which a Parliament is due to expire; and
-- (b) at any other time directed by the Electoral Commission.
+(2) An application for registration as an elector must state, in respect of the person making the application,—
 
-(3) In any year in which a triennial general election of members of any local authority must be held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), every Registrar of a district that is, in part or in whole, within the local government area of a local authority must direct an inquiry to be made concerning the particulars on the roll of every person who—
+- (a) the person's full name; and
+- (b) the person's date of birth; and
+- (c) the place of residence in respect of which registration is claimed, specified in a manner that enables it to be clearly identified; and
+- (d) the person's postal address, if different from the address given under paragraph (c); and
+- (e) the person's occupation, if any; and
+- (f) the honorific (if any) by which the person wishes to be addressed; and
+- (g) whether or not the person is a Maori; and
+- (h) any other particulars that are prescribed in regulations.
 
-- (a) is registered as an elector of that district; and
-- (b) appears from those particulars to reside within that local government area.
+(3) A Registrar of Electors may reject an application for registration as an elector if—
 
-(4) If a roll that is not yet in force has been compiled under [section 101(1)](#DLM309133), the inquiry directed to be made under this section must be in respect of that roll.
+- (a) the application is made under subsection (1)(a) and the prescribed form is not—
+  - (i) signed; or
+  - (ii) completed with the details specified in subsection (2)(a), (b), (c), and (h); or
+- (b) the application is made under subsection (1)(b) and the information provided does not include the details specified in subsection (2)(a), (b), (c), and (h).
 
-(5) Every inquiry made under subsection (1) must—
+(4) If a person does not specify in his or her application whether he or she is a Maori, this Act applies as if the person had specified in his or her application that he or she is not a Maori.
 
-- (a) be in the prescribed form; and
-- (b) contain both the particulars on the roll of the elector to whom it is addressed and provision for the elector to make the changes to the information contained in the form; and
-- (c) require the elector to return the form if any of those particulars have changed or are incorrect.
+(5) An application for registration as an elector that is rejected by the Registrar of Electors is treated as not having been made.
 
-(6) For the purposes of this section,—
-
-- (a) a **person registered as an elector** includes any person of or over the age of 17 years who has had an application under [section 82(2)](#DLM308853) to register as an elector accepted as being in order; and
-- (b) the particulars contained in the application to register are the particulars on the roll for that person.
+(6) Where it appears to a Registrar of Electors that a person who has applied for registration as an elector in an electoral district is qualified to be registered as an elector in another electoral district, the Registrar must immediately send that person's application to the Registrar of Electors of that other district.
 
 <details><summary>Amendment history</summary>
 
-- Section 83: substituted, on 18 March 2002, by [section 23](../2002/1-electoral-amendment-act-2002.md#DLM130231) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 83(2)(b): amended, on 1 July 2012, by [section 52(17)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 83: replaced, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -2956,215 +3085,97 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 #### 83A Procedure following inquiry under section 83
 
-(1) If, following an inquiry under [section 83](#DLM308855), the Registrar receives a form or information supplied electronically under subsection (3) in which an elector notifies the Registrar that the elector has changed his or her place of residence and now resides in another electoral district,—
-
-- (a) the Registrar must ensure that the form or the information contained in the form, or the information supplied electronically, is transmitted to the Registrar for the new electoral district; and
-- (b) the Registrar for the new electoral district must, as if the form or the information supplied electronically were an application for registration, register that elector, in accordance with [section 87](#DLM308877), on the roll for the district in which the elector resides; and
-- (c) the form or the information supplied electronically is deemed to be an application for registration for the purposes of [section 82](#DLM308853); and
-- (d) the Registrar for the old electoral district must, in accordance with [section 98(1)(a)](#DLM309122), remove from the roll for that district the name of the elector.
-
-(2) If, following an inquiry under [section 83](#DLM308855), the Registrar receives from an elector a form, or information supplied electronically under subsection (3), that contains a change to any particulars other than a change of place of residence referred to in subsection (1), the Registrar must amend the roll in accordance with the information supplied in the form or electronically.
-
-(3) An elector may, instead of returning a form to the Registrar to notify the Registrar that the elector has changed his or her place of residence and now resides in another electoral district or to notify the Registrar of a change to any other of the elector's particulars, notify the Registrar of a change to any of the elector's particulars by supplying that information to the Registrar using an electronic medium approved for the purpose by the Electoral Commission.
-
-(4) An elector remains on the roll and his or her particulars on the roll remain unchanged if—
-
-- (a) the Registrar does not receive from the elector a form, or information supplied electronically under subsection (3); or
-- (b) the Registrar receives from the elector a form, or information supplied electronically under subsection (3), with no changes.
-
-(5) A form that a person intends to return, or returns, in response to an inquiry under [section 83](#DLM308855) must be signed or marked, and may be rejected for incompleteness, in accordance with subsections (1), (2), and (4) of [section 85](#DLM308872) (which apply with all necessary modifications) as if the form were an application or declaration in respect of registration as an elector.
-
-(6) Information that an elector intends to supply, or supplies, electronically under subsection (3) in response to an inquiry under [section 83](#DLM308855)—
-
-- (a) is not an application or declaration in respect of registration as an elector required by subsections (1) and (2) of [section 85](#DLM308872) to be signed or marked; but
-- (b) may be rejected for incompleteness under [section 85(4)](#DLM308872) (which applies with all necessary modifications) if it does not include all the particulars stated or referred to in section 85(3)(a), (b), (c), (f), and (i).
-
 <details><summary>Amendment history</summary>
 
-- Section 83A: substituted, on 17 August 2011, by [section 9](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367621) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 83A(3): amended, on 1 July 2012, by [section 52(17)(e)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-
-</details>
-
-<a id="DLM308862"></a>
-
-#### 83B No form of inquiry required if application for registration as elector received
-
-If the Registrar receives, during an inquiry under [section 83(1)](#DLM308855), or within 28 days before the commencement of an inquiry under that section, a duly completed application for registration as an elector, or information supplied electronically to make an application for registration as an elector under [section 82(1)(c) and (4A)](#DLM308853),—
-
-- (a) that application is deemed to be a completed form for the purposes of [section 83](#DLM308855); and
-- (b) the Registrar must notify that elector that he or she will not receive a form of inquiry under [section 83](#DLM308855).
-
-<details><summary>Amendment history</summary>
-
-- Section 83B: inserted, on 18 March 2002, by [section 23](../2002/1-electoral-amendment-act-2002.md#DLM130231) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 83B: amended, on 17 August 2011, by [section 33](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367650) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-
-</details>
-
-<a id="DLM308864"></a>
-
-#### 83C Elector who cannot be contacted to be included in dormant roll
-
-(1) This section applies if—
-
-- (a) the Registrar is notified that an inquiry made under [section 83(1)](#DLM308855) or a form sent under [section 78(2)](#DLM308834) cannot be delivered to the elector to whom it is addressed because the whereabouts of the elector are not known; or
-- (b) at any other time the elector cannot be contacted at the elector’s address on the roll.
-
-(2) If this section applies, the Registrar must—
-
-- (a) make any inquiry as to the whereabouts of the elector that the Registrar thinks fit or that the Electoral Commission directs; and
-- (b) if the Registrar is then unable to contact the elector, the Registrar must remove the name of the elector from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
-
-<details><summary>Amendment history</summary>
-
-- Section 83C: inserted, on 18 March 2002, by [section 23](../2002/1-electoral-amendment-act-2002.md#DLM130231) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 83C(2)(a): amended, on 1 July 2012, by [section 52(17)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-
-</details>
-
-<a id="DLM308866"></a>
-
-#### 83D Transfer of electors between electorates
-
-(1) This section applies if a Registrar has received advice under [section 82(1)(c)](#DLM308853) or otherwise that an elector has changed his or her place of residence and now resides in an electoral district other than the district in respect of which the elector is registered.
-
-(2) If the Registrar who receives the advice referred to in subsection (1) is the Registrar of the electoral district in which the elector now resides (the **new Registrar**), the new Registrar must inform the Registrar of the electoral district in respect of which the elector is registered (the **old Registrar**) of that information.
-
-(3) If the old Registrar believes that at least 1 month has elapsed since the change in the elector’s place of residence, the old Registrar must send the elector a request for confirmation of the elector’s new place of residence.
-
-(4) A request under subsection (3) must be in the prescribed form and must contain—
-
-- (a) the particulars of the enrolment of the elector to whom it is addressed; and
-- (b) the address of the elector’s new place of residence; and
-- (c) provision for the elector to make changes to the information in paragraph (a) or paragraph (b).
-
-(5) An elector who receives a form under this section must, within the time stated by the Registrar, sign the form and return it to the old Registrar.
-
-(6) If the old Registrar receives a form returned under subsection (5),—
-
-- (a) the old Registrar must ensure that the form, or the information contained in the form, is transmitted to the new Registrar; and
-- (b) the new Registrar must, as if the form were an application for registration, register that elector, in accordance with [section 87](#DLM308877), on the roll for the district in which the elector resides; and
-- (c) the form is deemed to be an application for registration for the purposes of [section 82](#DLM308853); and
-- (d) the old Registrar must, in accordance with [section 98(1)(a)](#DLM309122), remove from his or her roll the name of the elector.
-
-(7) Nothing in this section applies if the Registrar under [section 83A(1)](#DLM308860) receives a form or information supplied electronically under section 83A(3) in which an elector notifies the Registrar that the elector has changed his or her place of residence and now resides in another electoral district.
-
-<details><summary>Amendment history</summary>
-
-- Section 83D: inserted, on 18 March 2002, by [section 23](../2002/1-electoral-amendment-act-2002.md#DLM130231) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 83D(7): amended, on 17 August 2011, by [section 34](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367651) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-
-</details>
-
-<a id="DLM308870"></a>
-
-#### 84 Power to combine revisions of electoral rolls with exercise of Maori option
-
-<details><summary>Amendment history</summary>
-
-- Section 84: repealed, on 18 March 2002, by [section 24](../2002/1-electoral-amendment-act-2002.md#DLM130240) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 83A: repealed, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM308872"></a>
+<a id="DLM308862"></a>
 
-#### 85 Application for registration
-
-(1) Subject to subsection (2), every person making any application or declaration in respect of registration as an elector shall sign or place his or her mark on the application or declaration.
-
-(2) If a person making an application or declaration in respect of registration as an elector is physically disabled or is outside New Zealand, the application or declaration may be signed on his or her behalf—
-
-- (a) by a donee of a power of attorney from the person, which donee must indicate on the application or declaration that the applicant is a physically disabled person or is outside New Zealand, as the case may be; or
-- (b) by a registered elector who signs by direction of the person and who indicates on the application or declaration—
-  - (i) that the person is a physically disabled person or is outside New Zealand, as the case may be; and
-  - (ii) that the application or declaration is being signed and returned by direction of the applicant or declarant.
-
-(3) The application or declaration must state, in respect of the person making the application or declaration,—
-
-- (a) the person’s surname or family name:
-- (b) the person’s full given or first names:
-- (c) the place of residence in respect of which registration is claimed, which place of residence must be specified in a manner that enables it to be clearly identified:
-- (d) the person’s postal address, if different from the address given under paragraph (c):
-- (e) the person’s occupation (if any):
-- (f) the person’s date of birth:
-- (g) the honorific (if any) by which the person wishes to be addressed:
-- (h) whether or not the person is of New Zealand Maori descent:
-- (i) any other particulars that are prescribed.
-
-(4) The Registrar may reject any application or declaration that does not comply with subsection (1) or with any of the provisions of paragraphs (a), (b), (c), (f), and (i) of subsection (3).
-
-(5) Where any applicant or declarant does not comply with subsection (3)(h), this Act shall apply as if the applicant or declarant had stated in that application or declaration that the applicant or declarant was not a person of New Zealand Maori descent and the applicant or declarant shall not be deemed, by reason of that failure, to have failed to comply with subsection (3).
-
-1956 No 107 s 48; 1981 No 120 s 20(1); 1990 No 1 s 17
+#### 83B No form of inquiry required if application for registration as elector received
 
 <details><summary>Amendment history</summary>
 
-- Section 85(2): substituted, on 18 March 2002, by [section 25(1)](../2002/1-electoral-amendment-act-2002.md#DLM130241) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 85(3): substituted, on 18 March 2002, by [section 25(1)](../2002/1-electoral-amendment-act-2002.md#DLM130241) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 85(4): substituted, on 18 March 2002, by [section 25(1)](../2002/1-electoral-amendment-act-2002.md#DLM130241) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 85(5): amended, on 18 March 2002, by [section 25(2)](../2002/1-electoral-amendment-act-2002.md#DLM130241) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 83B: repealed, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM308864"></a>
+
+#### 83C Elector who cannot be contacted to be included in dormant roll
+
+<details><summary>Amendment history</summary>
+
+- Section 83C: repealed, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM308866"></a>
+
+#### 83D Transfer of electors between electorates
+
+<details><summary>Amendment history</summary>
+
+- Section 83D: repealed, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM308870"></a>
+
+#### 84 Registration of persons outside New Zealand
+
+A person who is outside New Zealand may apply for registration as an elector under [section 83](#DLM308855) through a representative, and [section 86](#DLM308875) applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 84: replaced, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM308872"></a>
+
+#### 85 Registration of persons who have physical or mental impairment
+
+A person who has a physical or mental impairment may apply for registration as an elector under [section 83](#DLM308855) through a representative, and [section 86](#DLM308875) applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 85: replaced, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
 <a id="DLM308875"></a>
 
-#### 86 Registration of mentally incapable persons
+#### 86 Representatives
 
-(1) Where a person lacks, wholly or partly, the capacity to understand the nature of the decision to register as an elector, one of the persons listed in subsection (2) may register that person as an elector by making an application in respect of that person in the prescribed form.
+(1) A representative acting on behalf of a person must, when making any application or giving any notification, provide a statement that—
 
-(2) The persons who may register, as an elector, a person to whom subsection (1) applies are—
+- (a) sets out the capacity in which he or she is acting; and
+- (b) confirms that he or she is duly authorised to act in making that application or providing that information.
 
-- (a) any registered elector:
-- (b) the welfare guardian appointed for that person under [section 12(1)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Protection of Personal and Property Rights Act 1988:
-- (c) the attorney appointed by that person under an enduring power of attorney.
+(2) A statement under subsection (1) must be provided—
 
-(3) Where a person described in subsection (2)(b) registers, as an elector, a person to whom subsection (1) applies, the first-mentioned person must state in the application that registration of the person as an elector is one of the aspects of the personal care and welfare of that person in relation to which the welfare guardian was appointed.
-
-(4) Where a person described in subsection (2)(c) registers, as an elector, a person to whom subsection (1) applies, the first-mentioned person must state in the application that—
-
-- (a) registration as an elector of the person is one of the matters relating to the personal care and welfare of that person in relation to which the attorney is authorised to act under an enduring power of attorney; and
-- (b) the occasion for the attorney to act has arisen under [section 98(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) of the Protection of Personal and Property Rights Act 1988.
-
-(5) A person described in subsection (2) who registers, as an elector, a person to whom subsection (1) applies may also, on behalf of that person,—
-
-- (a) sign and return the form for the purposes of [section 78(3)](#DLM308834); or
-- (b) decide whether it is necessary to return a form sent to that person under [section 83](#DLM308855) and, if necessary, sign and return the form together with any corrections to the information contained in it; or
-- (c) sign and return a form for the purposes of [section 83D](#DLM308866); or
-- (d) sign and forward a statement for the purposes of [section 97(3)](#DLM309120).
-
-(6) Nothing in this section has the effect of extending the assistance that may be given to persons voting in accordance with [section 170](#DLM309836).
-
-1956 No 107 s 48A(1)–(4), (5)(b), (c), (6)
+- (a) in writing, by completing and signing a form approved for the purpose by the Electoral Commission; or
+- (b) in an approved electronic medium, by providing the information necessary to complete the form.
 
 <details><summary>Amendment history</summary>
 
-- Section 86(5): substituted, on 18 March 2002, by [section 26](../2002/1-electoral-amendment-act-2002.md#DLM130242) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 86: replaced, on 25 March 2014, by [section 17](../2014/8-electoral-amendment-act-2014.md#DLM5559753) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM308877"></a>
-
-#### 87 Procedure following application for registration
-
-(1) If the Registrar is satisfied that any applicant for registration as an elector (whether by transfer from another district, or otherwise) is qualified to be registered, he or she shall forthwith enter the name of the applicant on the roll.
-
-(2) Where it appears to the Registrar that an applicant who is a Maori is prevented, by the manner in which he or she last exercised the option given by [section 76](#DLM308829), from being registered as an elector of the district to which his or her application relates, the Registrar shall forthwith send the application to the Registrar of the district in respect of which the applicant is entitled to be registered and shall notify the elector of his or her reasons for refusing the application and of the Registrar to whom the application has been sent.
-
-(3) Where an application for registration as an elector has been received before the issue of a writ and it has not been possible for the Registrar to ascertain, at the time of the issue of the writ, whether the applicant is currently registered as an elector of another electoral district, the Registrar shall, subject to subsection (4), include the name of the applicant on any main, supplementary, or composite roll printed as at writ day.
-
-(4) Notwithstanding anything in this Act, where the Registrar has, under subsection (3), included the name of any person on any main, supplementary, or composite roll printed as at writ day, the Registrar shall, within 6 days after writ day determine, either—
-
-- (a) to enter the name of the applicant on the electoral roll; or
-- (b) to delete the name of the applicant from that main, supplementary, or composite roll.
-
-1956 No 107 s 49(1), (4), (5); 1980 No 29 s 17(1); 1981 No 120 s 21
-
 <a id="DLM3955636"></a>
 
-#### 87A Procedure if immigration status means applicant apparently not qualified to be registered
+#### 87 Procedure if immigration status means applicant apparently not qualified to be registered
 
 (1) This section applies in accordance with [section 263A(6)(a)](#DLM310476) if the Electoral Commission under section 263A(5) advises the Registrar of an electoral district that a comparison carried out pursuant to section 263A(4) indicates that a person who has applied to be (but is not yet) registered as an elector of the electoral district is a person who the chief executive of the responsible department (as defined in section 263A(1)) believes is—
 
@@ -3198,8 +3209,9 @@ If the Registrar receives, during an inquiry under [section 83(1)](#DLM308855), 
 
 <details><summary>Amendment history</summary>
 
-- Section 87A: inserted, on 17 August 2011, by [section 10](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367623) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 87A(1): amended, on 1 July 2012, by [section 52(17)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 87 (former section 87A): renumbered, on 25 March 2014, by [section 19](../2014/8-electoral-amendment-act-2014.md#DLM5559760) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 87: inserted, as section 87A, on 17 August 2011, by [section 10](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367623) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 87(1): amended, on 1 July 2012, by [section 52(17)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -3212,8 +3224,8 @@ If the Registrar receives, during an inquiry under [section 83(1)](#DLM308855), 
 (2) For the purposes of subsection (1), an application for registration shall be deemed to have been received before polling day if—
 
 - (a) the application or the envelope in which it is contained bears a postmark or date stamp impressed at any New Zealand Post outlet or agency before polling day; or
-- (b) the applicant for registration produces a receipt which relates to the application and which was issued by any New Zealand Post outlet or agency before polling day; or
-- (c) in the case only of an application required by [section 82(1)(c)](#DLM308853) and made by the applicant for registration supplying information using an electronic medium in accordance with section 82(4A), the electronic medium records the information as having been received by or on behalf of the Registrar before polling day.
+- (b) the applicant for registration produces a receipt which relates to the application and which was issued by any New Zealand Post outlet or agency before polling day.
+- (c) *\[Repealed\]*
 
 (3) Where any person applies for registration after a writ has been issued requiring the conduct of an election in a district and before polling day,—
 
@@ -3225,65 +3237,322 @@ If the Registrar receives, during an inquiry under [section 83(1)](#DLM308855), 
 
 - Section 88: substituted, on 6 December 1995, by [section 27](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370834) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 88(1): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 88(2)(b): amended, on 17 August 2011, by [section 35](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367652) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 88(2)(c): added, on 17 August 2011, by [section 35](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367652) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 88(2)(b): amended, on 25 March 2014, by [section 20(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559761) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 88(2)(c): repealed, on 25 March 2014, by [section 20(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559761) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 88(3): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
-<a id="DLM308881"></a>
+<a id="DLM308877"></a>
 
-#### 89 Notice of registration
+#### 89 Procedure following application for registration
 
-The Registrar must, not later than 14 days after the registration of a person (including registration in accordance with [section 83A(1)(b)](#DLM308860) or [section 83D(6)(b)](#DLM308866) following a transfer from another district), deliver to that person personally, or send to that person by post, notice in writing of the registration.
+(1) If the Registrar is satisfied that any applicant for registration as an elector (whether by transfer from another district, or otherwise) is qualified to be registered, he or she shall forthwith enter the name of the applicant on the roll.
+
+(2) Where it appears to the Registrar that an applicant who is a Maori is prevented, by the manner in which he or she last exercised the option given by [section 76](#DLM308829), from being registered as an elector of the district to which his or her application relates, the Registrar shall forthwith send the application to the Registrar of the district in respect of which the applicant is entitled to be registered and shall notify the elector of his or her reasons for refusing the application and of the Registrar to whom the application has been sent.
+
+(3) Where an application for registration as an elector has been received before the issue of a writ and it has not been possible for the Registrar to ascertain, at the time of the issue of the writ, whether the applicant is currently registered as an elector of another electoral district, the Registrar shall, subject to subsection (4), include the name of the applicant on any main, supplementary, or composite roll printed as at writ day.
+
+(4) Notwithstanding anything in this Act, where the Registrar has, under subsection (3), included the name of any person on any main, supplementary, or composite roll printed as at writ day, the Registrar shall, within 6 days after writ day determine, either—
+
+- (a) to enter the name of the applicant on the electoral roll; or
+- (b) to delete the name of the applicant from that main, supplementary, or composite roll.
+
+1956 No 107 s 49(1), (4), (5); 1980 No 29 s 17(1); 1981 No 120 s 21
 
 <details><summary>Amendment history</summary>
 
-- Section 89: substituted, on 18 March 2002, by [section 27](../2002/1-electoral-amendment-act-2002.md#DLM130243) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 89 (former section 87): renumbered, on 25 March 2014, by [section 18](../2014/8-electoral-amendment-act-2014.md#DLM5559759) of the Electoral Amendment Act 2014 (2014 No 8).
+- Former section 89: repealed, on 25 March 2014, by [section 21](../2014/8-electoral-amendment-act-2014.md#DLM5559762) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011659"></a>
+
+#### 89A Notice of registration
+
+The Registrar must, not later than 14 days after the registration of a person as an elector, deliver to that person personally, or send to that person by post, written notice of the registration.
+
+<details><summary>Amendment history</summary>
+
+- Section 89A: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+### Change of address
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011661"></a>
+
+#### 89B Elector must give notice of change of place of residence within electoral district
+
+(1) This section applies to an elector who, being registered as an elector of an electoral district, changes his or her place of residence within that district.
+
+(2) The elector must, within 2 months after the date on which he or she changed his or her place of residence, give notice of—
+
+- (a) the change of his or her place of residence; and
+- (b) the address of the new place of residence.
+
+(3) Notice under subsection (2) must be given—
+
+- (a) in writing to the Registrar for the electoral district in which the elector resides; or
+- (b) in an approved electronic medium.
+
+(4) An elector who has a physical or mental impairment may give notice under subsection (2) through a representative, and [section 86](#DLM308875) applies with any necessary modifications.
+
+(5) On receiving a notice under subsection (2), a Registrar must—
+
+- (a) amend the roll to record the change in the elector's place of residence; and
+- (b) give confirmation to the elector, in accordance with [section 94A](#DLM309103), of that amendment.
+
+(6) An elector who knowingly and wilfully fails to comply with subsection (2)—
+
+- (a) commits an offence and is liable on conviction to a fine—
+  - (i) not exceeding $50 on a first conviction; and
+  - (ii) not exceeding $100 on any subsequent conviction; but
+- (b) is not, by reason only of that failure, disqualified from voting at an election in the electoral district in which he or she is registered.
+
+(7) Despite subsection (6), an elector who gives notice of the matters specified in subsection (2) after the expiry of the period referred to in that subsection but before the commencement of a prosecution is not liable for prosecution for his or her earlier failure to give notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 89B: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011662"></a>
+
+#### 89C Elector must give notice of change of place of residence to different electoral district
+
+(1) This section applies to an elector who, being registered as an elector of an electoral district, changes his or her place of residence to a different electoral district (the **new electoral district**).
+
+(2) After continuously residing in the new electoral district for a period of 1 month, the elector must, before the end of a further 1-month period, give notice of—
+
+- (a) the change in his or her place of residence; and
+- (b) the address of his or her new place of residence.
+
+(3) Notice under subsection (2) must be given—
+
+- (a) in an approved electronic medium; or
+- (b) by applying, under [section 83](#DLM308855), to Registrar B for registration as an elector; or
+- (c) in writing (personally, or through an agent) to—
+  - (i) Registrar B; or
+  - (ii) Registrar A.
+
+(4) An elector who has a physical or mental impairment may give notice under subsection (2) through a representative, and [section 86](#DLM308875) applies with any necessary modifications.
+
+(5) If notice under subsection (2) is given by an elector in the manner permitted by subsection (3)(a), Registrar B must—
+
+- (a) register that elector, in accordance with [section 89](#DLM308877), on roll B; and
+- (b) give notice of that registration to—
+  - (i) the elector, in accordance with [section 89A](#DLM6011659); and
+  - (ii) Registrar A, who must, in accordance with [section 98(1)(a)](#DLM309122), remove the elector's name from roll A.
+
+(6) If notice under subsection (2) is given by an elector in the manner permitted by subsection (3)(b), Registrar B must—
+
+- (a) deal with the application in accordance with [sections 88 to 89A](#DLM308878); and
+- (b) if he or she registers the name of the elector on roll B, give notice of that registration to Registrar A, who must, in accordance with [section 98(1)(a)](#DLM309122), remove the elector's name from roll A.
+
+(7) If notice under subsection (2) is given by an elector in the manner permitted by subsection (3)(c)(i), Registrar B must send that notification to Registrar A.
+
+(8) If notice under subsection (2) is given by an elector in the manner permitted by subsection (3)(c)(ii), or if a notification is received by Registrar A under subsection (7), subsections (9) to (13) apply.
+
+(9) If Registrar A believes that at least 1 month has elapsed since the change in the elector's place of residence, Registrar A must send to the elector a request for confirmation of the elector's new place of residence.
+
+(10) A request under subsection (9) must be made—
+
+- (a) in writing, in the prescribed form, and contain—
+  - (i) the particulars of the enrolment of the elector to whom it is addressed; and
+  - (ii) the address of the elector's new place of residence; and
+  - (iii) provision for the elector to make changes to the information referred to in subparagraphs (i) and (ii); or
+- (b) in an approved electronic medium that enables the elector to make changes to—
+  - (i) the elector's particulars of enrolment; and
+  - (ii) the particulars of the address of the elector’s new place of residence.
+
+(11) An elector who receives a request made pursuant to subsection (10)(a) must, within the time stated by Registrar A, complete and sign the form and return it to Registrar B.
+
+(12) An elector who receives a request made pursuant to subsection (10)(b) may respond to that request by sending to Registrar B in an approved electronic medium confirmation of his or her new place of residence.
+
+(13) After a form is returned under subsection (11) or a response is received under subsection (12), Registrar B must—
+
+- (a) register that elector, in accordance with [section 89](#DLM308877), on roll B; and
+- (b) give notice of that registration to—
+  - (i) the elector in accordance with [section 89A](#DLM6011659); and
+  - (ii) Registrar A, who must, in accordance with [section 98(1)(a)](#DLM309122), remove the elector's name from roll A.
+
+(14) An elector who knowingly or wilfully fails to comply with subsection (2) commits an offence and is liable on conviction to a fine—
+
+- (a) not exceeding $100 on a first conviction; and
+- (b) not exceeding $200 on any subsequent conviction.
+
+(15) Despite subsection (14), an elector who gives notice of the matters specified in subsection (2) after the expiry of the period referred to in that subsection but before the commencement of a prosecution is not liable for prosecution for his or her earlier failure to give notice.
+
+(16) In this section,—
+
+**Registrar A**, in relation to an elector, means the Registrar for the electoral district in which the elector previously resided
+
+**Registrar B**, in relation to an elector, means the Registrar for the electoral district in which the elector currently resides
+
+**roll A**, in relation to an elector, means the roll for the electoral district in which the elector previously resided
+
+**roll B**, in relation to an elector, means the roll for the electoral district in which the elector currently resides.
+
+<details><summary>Amendment history</summary>
+
+- Section 89C: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+### Updating of electoral rolls
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011672"></a>
+
+#### 89D Inquiry to be made to update electoral rolls
+
+(1) Every Registrar must, at the times required by or under this section, direct an inquiry to be made in relation to the particulars on the roll for every person registered as an elector of the district.
+
+(2) An inquiry must be made,—
+
+- (a) where practicable, within the period of 12 months ending with the day on which a Parliament is due to expire; and
+- (b) at any other time directed by the Electoral Commission.
+
+(3) In any year in which a triennial general election of members of any local authority must be held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), every Registrar of a district that is, in part or in whole, within the local government area of a local authority must direct an inquiry to be made concerning the particulars on the roll of every person who—
+
+- (a) is registered as an elector of that district; and
+- (b) appears from those particulars to reside within that local government area.
+
+(4) If a roll that is not yet in force has been compiled under [section 101(1)](#DLM309133), the inquiry directed to be made under this section must be in respect of that roll.
+
+(5) Every inquiry made under subsection (1) must—
+
+- (a) be in the prescribed form; and
+- (b) contain the particulars on the roll for the elector to whom it is addressed; and
+- (c) require the elector, if any of those particulars have changed or are incorrect, to notify the Registrar by—
+  - (i) changing or correcting on the form where provided any particular that is wrong, and returning the form; or
+  - (ii) using an approved electronic medium to make any change or correction required to the particulars.
+
+(6) An elector who has a physical or mental impairment may give a notification required by subsection (5) through a representative, and [section 86](#DLM308875) applies with any necessary modifications.
+
+(7) For the purposes of this section,—
+
+- (a) a **person registered as an elector** includes any person of or over the age of 17 years who has had an application to register as an elector accepted by a Registrar of Electors; and
+- (b) the particulars contained in the application to register are the particulars on the roll for that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 89D: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011674"></a>
+
+#### 89E No inquiry required if application for registration as elector received
+
+If a Registrar receives, during an inquiry under [section 89D(1)](#DLM6011672), or within 28 days before the commencement of an inquiry under that section, a duly completed application for registration as an elector,—
+
+- (a) that application is deemed to be a completed form for the purposes of [section 89D](#DLM6011672); and
+- (b) the Registrar must notify that elector that he or she will not receive an inquiry under [section 89D](#DLM6011672).
+
+<details><summary>Amendment history</summary>
+
+- Section 89E: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011675"></a>
+
+#### 89F Procedure following inquiry under section 89D
+
+(1) If, following an inquiry under [section 89D](#DLM6011672), the Registrar receives notice under section 89D(5)(c) that an elector has changed his or her place of residence and now resides in another electoral district,—
+
+- (a) the Registrar must,—
+  - (i) in accordance with [section 98(1)(a)](#DLM309122), remove the elector's name from the roll for the district in which the elector previously resided; and
+  - (ii) ensure that the notification is sent to the Registrar for the new electoral district (the **new Registrar**); and
+- (b) the notification is deemed to be an application for registration for the purposes of [section 82](#DLM308853); and
+- (c) the new Registrar must register that elector, in accordance with [section 89](#DLM308877), on the roll for the district in which the elector resides.
+
+(2) If, following an inquiry under [section 89D](#DLM6011672), the Registrar receives notice under section 89D(5)(c) of any change or correction to an elector's particulars, other than a change of place of residence referred to in subsection (1), the Registrar must amend the elector's particulars on the roll in accordance with that notification.
+
+(3) An elector remains on the roll and his or her particulars on the roll remain unchanged if—
+
+- (a) the Registrar does not receive from the elector a form or information under [section 89D(5)(c)](#DLM6011672); or
+- (b) the Registrar receives from the elector a form or information under [section 89D(5)(c)](#DLM6011672) with no changes.
+
+(4) A form that a person intends to return, or returns, under [section 89D(5)(c)(i)](#DLM6011672) must be signed and may be rejected for incompleteness, in accordance with subsections (1)(a), (2), and (3) of [section 83](#DLM308855) (which apply with all necessary modifications), as if the form were an application in respect of registration as an elector.
+
+(5) Information that an elector intends to supply, or supplies, electronically under [section 89D(5)(c)(ii)](#DLM6011672)—
+
+- (a) is not an application in respect of registration as an elector required by [section 83(1)(a)](#DLM308855) to be signed; but
+- (b) may be rejected for incompleteness under [section 83(3)](#DLM308855) (which applies with all necessary modifications) if it does not include all the details specified in section 83(2)(a), (b), (c), and (h).
+
+<details><summary>Amendment history</summary>
+
+- Section 89F: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+<a id="DLM6011676"></a>
+
+#### 89G Elector who cannot be contacted to be included in dormant roll
+
+(1) This section applies if—
+
+- (a) a Registrar is notified that an inquiry made under [section 89D(1)](#DLM6011672) or a notice sent under [section 78(2)](#DLM308834) cannot be delivered to the elector to whom it is addressed because the whereabouts of the elector are not known; or
+- (b) at any other time, the elector cannot be contacted at the elector’s address on the roll.
+
+(2) If this section applies, a Registrar must—
+
+- (a) make any inquiry as to the whereabouts of the elector that the Registrar thinks fit or that the Electoral Commission directs; and
+- (b) if the Registrar is unable to contact the elector, remove the name of the elector from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
+
+<details><summary>Amendment history</summary>
+
+- Section 89G: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
 ### Changes of address
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 March 2014, by [section 23](../2014/8-electoral-amendment-act-2014.md#DLM5559782) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
 <a id="DLM308884"></a>
 
 #### 90 Changes of address to be notified
 
-(1) Every person who, while remaining resident within an electoral district, changes his or her place of residence within that district, shall, within 2 months after the date of the change of his or her place of residence, give a written notice to the Registrar of—
-
-- (a) the change of place of residence; and
-- (b) the address of the new place of residence.
-
-(2) Where a person to whom subsection (1) applies is both—
-
-- (a) a person who lacks, wholly or partly, the capacity to understand the nature of the decision to register as an elector; and
-- (b) a person in respect of whom a welfare guardian appointed for that person under [section 12(1)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Protection of Personal and Property Rights Act 1988 or an attorney appointed by that person under an enduring power of attorney holds office,—
-
-the person holding office as that welfare guardian or the person holding office as that attorney shall, on behalf of the person to whom subsection (1) applies, comply with subsection (1), and the person to whom subsection (1) applies shall not be under any personal obligation to comply with that subsection.
-
-(2A) A person to whom subsection (1) applies (but not a person who is required by subsection (2) to comply with subsection (1)) may, instead of giving a written notice to the Registrar of the change of place of residence and the address of the new place of residence, notify the Registrar of them by supplying that information to the Registrar using an electronic medium approved for the purpose by the Electoral Commission.
-
-(3) Every person commits an offence who knowingly and wilfully fails to comply with subsection (1) or subsection (2).
-
-(4) Every person who commits an offence against this section shall be liable on conviction to a fine not exceeding $50 on a first conviction, and to a fine not exceeding $100 on any subsequent conviction.
-
-1956 No 107 s 44; 1990 No 1 s 13(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 90(2A): inserted, on 17 August 2011, by [section 11](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367627) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 90(2A): amended, on 1 July 2012, by [section 52(17)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 90(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 90: repealed, on 25 March 2014, by [section 23](../2014/8-electoral-amendment-act-2014.md#DLM5559782) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM308885"></a>
 
 #### 91 Effect of failure to notify change of address
 
-A registered elector who has changed his or her place of residence within an electoral district as aforesaid shall not be disqualified from voting at an election in that district by reason only that he or she has not given notice of that change of address as required by [section 90](#DLM308884).
+<details><summary>Amendment history</summary>
 
-1956 No 107 s 45
+- Section 91: repealed, on 25 March 2014, by [section 23](../2014/8-electoral-amendment-act-2014.md#DLM5559782) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 ### Death of registered elector
 
@@ -3396,13 +3665,14 @@ A registered elector who has changed his or her place of residence within an ele
 
 - (a) the place of residence of the person, following a change of residence within an electoral district; or
 - (b) the name of the person; or
-- (c) any other particulars of a kind specified in paragraph (d), (h), or (i) of [section 85(3)](#DLM308872).
+- (c) any other particulars of a kind specified in [section 83(2)(d), (g), or (h)](#DLM308855).
 
 (2) The Registrar must, not later than 14 days after the roll is amended, deliver to that person personally, or send to that person by post, notice in writing of the amendment of the particulars on the roll.
 
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 94A(1)(c): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -3562,6 +3832,8 @@ notice in writing of the objection and of such particulars of the objection as a
 
 (3) In the case of an objection, the person objected to may forward to the Registrar of the court a statement signed by him or her giving reasons why his or her name should be retained on the roll, and the court shall take any such statement into account in determining the objection.
 
+(3A) If a person objected to has a physical or mental impairment, that person's representative may sign and forward to the Registrar a statement giving reasons why the person's name should not be removed from the roll.
+
 (4) If any person objected to does not either appear or forward a statement as aforesaid, the court shall make an order that his or her name be removed from the roll.
 
 (5) Except as otherwise provided in this section, the name of any person objected to shall not be removed from the roll until the objection has been determined.
@@ -3575,6 +3847,12 @@ notice in writing of the objection and of such particulars of the objection as a
 (9) The Registrar of Electors shall make any additions, deletions, and alterations to the roll that may be necessary to give effect to the order of the court.
 
 1956 No 107 s 55; 1975 No 28 s 24(2)(b); 1980 No 29 s 5(8)
+
+<details><summary>Amendment history</summary>
+
+- Section 97(3A): inserted, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
 
 ### Removal of names from roll and alterations to roll
 
@@ -3590,12 +3868,7 @@ notice in writing of the objection and of such particulars of the objection as a
 - (b) the name of every person of whose identity the Registrar is satisfied and whose death has been notified to the Registrar—
   - (i) by any Registrar of Births and Deaths; or
   - (ii) by the father, mother, or spouse, civil union partner, or de facto partner of that person or by a sister or brother of that person:
-- (c) where—
-  - (i) an application for registration has not been marked or signed in accordance with [section 85](#DLM308872) or [section 86](#DLM308875); and
-  - (ii) there has been a failure to supply to the Registrar, in response to a request by the Registrar, a new application for registration marked or signed in accordance with [section 85](#DLM308872) or [section 86](#DLM308875), as the case may require,—
-
-  the name of the person whose application for registration has not been so marked or signed:
-
+- (c) *\[Repealed\]*
 - (d) the name of every person who, as a result of an inquiry made at that person’s address on the roll, the Registrar of Electors has reason to believe has ceased for 1 month or upwards to reside in the district:
 - (e) the name of every person whose name is entered on the Corrupt Practices List made out for any district:
 - (f) the name of every person whose disqualification under [section 80](#DLM308839)—
@@ -3639,8 +3912,7 @@ the Registrar of the district in which the person should have been registered ma
 <details><summary>Amendment history</summary>
 
 - Section 98(1)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 98(1)(c)(i): amended, on 18 March 2002, by [section 31(1)](../2002/1-electoral-amendment-act-2002.md#DLM130255) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 98(1)(c)(ii): amended, on 18 March 2002, by [section 31(2)](../2002/1-electoral-amendment-act-2002.md#DLM130255) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 98(1)(c): repealed, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 98(1)(d): substituted, on 18 March 2002, by [section 31(3)](../2002/1-electoral-amendment-act-2002.md#DLM130255) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 98(4): substituted, on 6 December 1995, by [section 30](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370837) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
@@ -3701,7 +3973,7 @@ the Registrar shall enter the name, residence, and description of that person an
 - (a) decide, on the basis of the then existing rolls, which of the electors are entitled to be registered as electors of each electoral district whose boundaries are fixed by the report to which the notice relates; and
 - (b) compile for each electoral district whose boundaries are fixed by the report to which the notice relates a list of persons appearing to be entitled to be registered as electors of that electoral district (in this section called the **compiled list**).
 
-(2) For the purposes of any inquiry under [section 83](#DLM308855) which is considered before the dissolution or expiration of the Parliament in existence when any list is compiled pursuant to subsection (1)(b), the compiled list shall be the electoral roll for the district to which it relates.
+(2) For the purposes of any inquiry under [section 89D](#DLM6011672) which is considered before the dissolution or expiration of the Parliament in existence when any list is compiled pursuant to subsection (1)(b), the compiled list shall be the electoral roll for the district to which it relates.
 
 (3) For the purposes of the printing of the main rolls and the supplementary rolls, each compiled list shall, if the Electoral Commission so directs, be the electoral roll for the district to which it relates.
 
@@ -3709,12 +3981,12 @@ the Registrar shall enter the name, residence, and description of that person an
 
 (5) The compiled lists shall be compiled immediately before—
 
-- (a) the next succeeding inquiry under [section 83](#DLM308855); or
+- (a) the next succeeding inquiry under [section 89D](#DLM6011672); or
 - (b) the printing of the main rolls (where the Electoral Commission directs that, for the purposes of the printing of the main rolls and the supplementary rolls, each compiled list shall be the electoral roll for the district to which it relates),—
 
 whichever is the earlier.
 
-(6) Every roll to which subsection (4) applies, as it may be updated from time to time following an inquiry under [section 83](#DLM308855), continues in force until a new roll for the district is compiled and comes into force.
+(6) Every roll to which subsection (4) applies, as it may be updated from time to time following an inquiry under [section 89D](#DLM6011672), continues in force until a new roll for the district is compiled and comes into force.
 
 (7) The Registrar shall keep every roll to which subsection (4) applies up to date by making all such additions, alterations, and deletions as become necessary.
 
@@ -3723,11 +3995,14 @@ whichever is the earlier.
 <details><summary>Amendment history</summary>
 
 - Section 101(1): amended, on 1 July 2012, by [section 52(17)(m)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 101(2): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 101(2): amended, on 18 March 2002, by [section 32(1)](../2002/1-electoral-amendment-act-2002.md#DLM130256) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 101(3): amended, on 1 July 2012, by [section 52(17)(m)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 101(5)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 101(5)(a): amended, on 18 March 2002, by [section 32(2)](../2002/1-electoral-amendment-act-2002.md#DLM130256) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 101(5)(b): amended, on 1 July 2012, by [section 52(17)(m)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 101(6): substituted, on 18 March 2002, by [section 32(3)](../2002/1-electoral-amendment-act-2002.md#DLM130256) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 101(6): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -3766,7 +4041,7 @@ whichever is the earlier.
 
 (3) The applications for registration sent, pursuant to a direction under subsection (1)(b), to the Registrar of an electoral district shall, on being received by that Registrar, constitute the electoral roll for the district and the electoral roll specified in subsection (2) shall (without its status as a main roll being affected) then cease to have effect as the electoral roll for the district.
 
-(4) Every electoral roll to which subsection (3) applies, as it may be updated from time to time following an inquiry under [section 83](#DLM308855), continues in force until a new electoral roll for the district is compiled and comes into force.
+(4) Every electoral roll to which subsection (3) applies, as it may be updated from time to time following an inquiry under [section 89D](#DLM6011672), continues in force until a new electoral roll for the district is compiled and comes into force.
 
 (5) The Registrar shall keep every electoral roll to which subsection (2) or subsection (3) applies up to date by making all such additions, alterations, and deletions as become necessary and any additions, alterations, and deletions made to an electoral roll to which subsection (2) applies shall be incorporated, where necessary, in the electoral roll which supersedes it by virtue of subsection (3).
 
@@ -3776,6 +4051,7 @@ whichever is the earlier.
 
 - Section 103(1): amended, on 1 July 2012, by [section 52(17)(o)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 103(4): substituted, on 18 March 2002, by [section 33](../2002/1-electoral-amendment-act-2002.md#DLM130257) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 103(4): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -3899,12 +4175,12 @@ The Electoral Commission—
 
 (1) The Registrar must maintain a dormant roll showing the particulars of those persons whose names have been removed from the roll for the district—
 
-- (a) under [section 83C](#DLM308864); or
+- (a) under [section 89G](#DLM6011676); or
 - (b) as a result of the removal of the name of that person from the roll under [section 95A(4)](#DLM309108) or [section 96(5)](#DLM309117).
 
 (2) The Registrar must remove the name of a person from the dormant roll on the first occurrence of any of the following events:
 
-- (a) in the case of a person whose name has been removed from the electoral roll under [section 83C](#DLM308864), when the person registers as an elector of any district; or
+- (a) in the case of a person whose name has been removed from the electoral roll under [section 89G](#DLM6011676), when the person registers as an elector of any district; or
 - (b) in the case of a person whose name has been removed from the electoral roll under [section 95A(4)](#DLM309108) or [section 96(5)](#DLM309117), when the person registers as an elector of any district; or
 - (c) in the case of a person who dies, when the Registrar is satisfied of the identity of the person and the death has been notified to the Registrar—
   - (i) by any Registrar of Births and Deaths; or
@@ -3921,6 +4197,8 @@ The Electoral Commission—
 <details><summary>Amendment history</summary>
 
 - Section 109: substituted, on 18 March 2002, by [section 34](../2002/1-electoral-amendment-act-2002.md#DLM130258) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 109(1)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 109(2)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 109(2)(c)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -4515,16 +4793,16 @@ any information the production of which contravenes subsection (1).
 
 <a id="DLM309413"></a>
 
-#### 118 False statements or declarations
+#### 118 False statements
 
-Every person who knowingly and wilfully makes a false statement in any application, certificate, declaration, or information supplied (by written notice or electronically) under [section 82(4A)](#DLM308853), [83A(3)](#DLM308860), or [90](#DLM308884) for the purposes of this Part shall be liable on conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months.
+Every person who knowingly and wilfully makes a false statement in any application, certificate, or information supplied for the purposes of this Part is liable on conviction to—
 
-1956 No 107 s 66; 1975 No 28 s 46; 1990 No 1 s 31(1)
+- (a) a term of imprisonment not exceeding 3 months; or
+- (b) a fine not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 118: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 118: amended, on 17 August 2011, by [section 36](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367653) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 118: replaced, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -4629,7 +4907,7 @@ Every person shall be liable on conviction to a fine not exceeding $2,000 who, h
 (2) The records referred to in subsection (1) are records held by the Registrar, being—
 
 - (a) applications for registration as electors; and
-- (b) forms returned following an inquiry under [section 83](#DLM308855); and
+- (b) forms returned following an inquiry under [section 89D](#DLM6011672); and
 - (c) records forming part of the dormant roll maintained under [section 109(1)](#DLM309145).
 
 (3) Nothing in this section authorises any person to destroy any records if he or she has reason to believe that those records are relevant to an election petition or that the time for bringing an election petition to which those records may be relevant has not expired.
@@ -4641,6 +4919,7 @@ Every person shall be liable on conviction to a fine not exceeding $2,000 who, h
 <details><summary>Amendment history</summary>
 
 - Section 124: substituted, on 18 March 2002, by [section 43](../2002/1-electoral-amendment-act-2002.md#DLM130288) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 124(2)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 124(4): added, on 17 August 2011, by [section 18](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367632) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 124(5): added, on 17 August 2011, by [section 18](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367632) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
@@ -4688,7 +4967,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 (3) Every list submitted under this section, and the declaration required by subsection (3A),—
 
 - (a) must be submitted to the Electoral Commission not later than noon on the date specified in the writ for the election of constituency candidates as the latest date for the nomination of constituency candidates; and
-- (b) may be submitted by hand, post, or facsimile transmission.
+- (b) may be submitted by hand, post, or electronically.
 
 (3A) Every list submitted under this section must be accompanied by a declaration, made by the secretary of the party in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957, that must—
 
@@ -4705,7 +4984,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 
 (6) The Electoral Commission shall give a receipt in writing for every list accepted by the Electoral Commission.
 
-(7) Where a list under this section is submitted by a political party that has a logo registered under [section 67A](#DLM308595), the secretary of that political party may submit with the list a copy of the logo so registered for inclusion—
+(7) Where a list under this section is submitted by a political party that has a logo registered under [section 71F](#DLM6011594), the secretary of that political party may submit with the list a copy of the logo so registered for inclusion—
 
 - (a) on the left-hand side of the ballot paper beside the name of that party on the party vote part of the ballot paper; and
 - (b) on the right-hand side of the ballot paper beside the name of any constituency candidate of that party (if any) on the electorate vote part of the ballot paper.
@@ -4713,20 +4992,23 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 (8) Every logo submitted under this section—
 
 - (a) must be submitted to the Electoral Commission not later than noon on the date specified in the writ for the election of constituency candidates as the latest date for the nomination of constituency candidates; and
-- (b) may be submitted by hand, post, or facsimile transmission.
+- (b) may be submitted by hand, post, or electronically.
 
 <details><summary>Amendment history</summary>
 
 - Section 127(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 127(3): substituted, on 28 February 2002, by [section 45(1)](../2002/1-electoral-amendment-act-2002.md#DLM130293) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 127(3)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 127(3)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 127(3A): substituted, on 28 February 2002, by [section 45(1)](../2002/1-electoral-amendment-act-2002.md#DLM130293) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 127(4): substituted, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 127(5): repealed, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 127(6): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 127(7): added, on 6 December 1995, by [section 35(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370842) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 127(7): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 127(8): substituted, on 28 February 2002, by [section 45(3)](../2002/1-electoral-amendment-act-2002.md#DLM130293) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 127(8)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 127(8)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -4739,8 +5021,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 (2) The deposit must be paid by—
 
 - (a) direct credit to a bank account nominated by the Electoral Commission; or
-- (b) bank cheque; or
-- (c) bank draft.
+- (b) bank cheque.
 
 (3) The deposit is forfeit and must be paid into a Crown Bank Account if the party neither—
 
@@ -4762,7 +5043,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 - Section 127A: inserted, on 28 February 2002, by [section 46](../2002/1-electoral-amendment-act-2002.md#DLM130294) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 127A(1): amended, on 5 December 2013, by [section 4(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621807) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 127A(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 127A(2): replaced, on 5 December 2013, by [section 4(2)](../2013/115-electoral-amendment-act-2013.md#DLM5621807) of the Electoral Amendment Act 2013 (2013 No 115).
+- Section 127A(2): replaced, on 25 March 2014, by [section 24](../2014/8-electoral-amendment-act-2014.md#DLM5812101) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 127A(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 127A(4)(a): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 127A(4)(b): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -5126,11 +5407,14 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (1) Any person qualified under this Act may, with his or her consent, be nominated as a constituency candidate for election for any electoral district, by not fewer than 2 registered electors of that district, by a nomination paper on a form provided by the Electoral Commission.
 
-(2) Consent to the nomination of any person shall, subject to subsection (3), be given by that person in writing or, where the Returning Officer has facilities for the receipt of facsimile transmissions, by facsimile transmission, but such consent need not be given at the time when the nomination paper is lodged.
+(2) A person's consent to nomination—
+
+- (a) must, unless subsection (3) applies, be given in writing or electronically; but
+- (b) need not be given at the time the nomination paper is lodged.
 
 (3) Where any person is for the time being outside New Zealand, his or her consent, for the purposes of subsection (2), may be signified to the Returning Officer in any manner approved by the Electoral Commission.
 
-(3A) If a nomination paper is lodged with the Returning Officer under subsection (1) in relation to a candidate for a political party, and the political party has a logo registered under [section 67A](#DLM308595), then in the following cases a copy of the logo may be submitted to the Returning Officer for inclusion on the ballot paper in accordance with [section 150(13)](#DLM309641):
+(3A) If a nomination paper is lodged with the Returning Officer under subsection (1) in relation to a candidate for a political party, and the political party has a logo registered under [section 71F](#DLM6011594), then in the following cases a copy of the logo may be submitted to the Returning Officer for inclusion on the ballot paper in accordance with [section 150(13)](#DLM309641):
 
 - (a) in the case of a general election,—
   - (i) if the political party is not registered under [Part 4](#DLM308569); or
@@ -5153,8 +5437,10 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 - Section 143(1): substituted, on 28 February 2002, by [section 55(1)](../2002/1-electoral-amendment-act-2002.md#DLM130609) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 143(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 143(2): replaced, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 143(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 143(3A): substituted, on 28 February 2002, by [section 55(2)](../2002/1-electoral-amendment-act-2002.md#DLM130609) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 143(3A): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 143(4): substituted, on 6 December 1995, by [section 39(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370846) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 </details>
@@ -5270,22 +5556,24 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 - (a) must be given not later than 1 working day after writ day for the general election; and
 - (b) must be on a form provided by the Electoral Commission; and
-- (c) may be given by hand, post, or facsimile transmission.
+- (c) may be given by hand, post, or electronically.
 
 (3) The secretary of a party may, at any time before lodging a bulk nomination schedule, withdraw a notification under subsection (1) by notifying the withdrawal to the Electoral Commission.
 
 (4) A withdrawal under subsection (3)—
 
 - (a) must be on a form provided by the Electoral Commission; and
-- (b) may be given by hand, post, or facsimile transmission.
+- (b) may be given by hand, post, or electronically.
 
 <details><summary>Amendment history</summary>
 
 - Section 146B: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146B(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146B(2)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146B(2)(c): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146B(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146B(4)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146B(4)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -5323,7 +5611,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (3) A bulk nomination schedule—
 
-- (a) may be lodged by hand, post, or facsimile transmission; and
+- (a) may be lodged by hand, post, or electronically; and
 - (b) must be lodged with the Electoral Commission not later than noon on the day before nomination day.
 
 (4) The Electoral Commission must give a written receipt for every bulk nomination schedule that the Electoral Commission accepts.
@@ -5332,6 +5620,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 - Section 146D: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146D(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146D(3)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146D(3)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146D(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146D(4): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -5356,18 +5645,20 @@ Immediately after receiving a writ requiring an election to be held in a distric
 - (a) a statement in a form provided by the Electoral Commission, signed by the constituency candidate, and confirming the candidate's consent to the nomination; and
 - (b) any statutory declaration made by the constituency candidate received under [section 49(4)(b)](#DLM308521).
 
-(4) If the secretary of a political party lodges a bulk nomination schedule and the political party has a logo registered under [section 67A](#DLM308595), but the political party is not submitting a party list under [section 127](#DLM309429), then a copy of the logo may be lodged with the Electoral Commission for inclusion on the ballot paper in accordance with [section 150(13)](#DLM309641).
+(4) If the secretary of a political party lodges a bulk nomination schedule and the political party has a logo registered under [section 71F](#DLM6011594), but the political party is not submitting a party list under [section 127](#DLM309429), then a copy of the logo may be lodged with the Electoral Commission for inclusion on the ballot paper in accordance with [section 150(13)](#DLM309641).
 
 (5) Every logo lodged under subsection (4)—
 
-- (a) may be lodged by hand, post, or facsimile transmission; and
+- (a) may be lodged by hand, post, or electronically; and
 - (b) must be lodged with the Electoral Commission not later than noon on nomination day.
 
 <details><summary>Amendment history</summary>
 
 - Section 146E: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146E(3): substituted, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146E(4): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146E(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146E(5)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146E(5)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -5381,8 +5672,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 (2) The deposit must be paid in 1 lump sum by—
 
 - (a) direct credit to a bank account nominated by the Electoral Commission; or
-- (b) bank cheque; or
-- (c) bank draft.
+- (b) bank cheque.
 
 (3) If an unsuccessful constituency candidate nominated in a bulk nomination schedule receives in total less than 5% of the total number of votes received by constituency candidates in the district for which the unsuccessful candidate was nominated, the amount of the deposit paid under subsection (1) in respect of that unsuccessful candidate is forfeit and must be paid into a Crown Bank Account.
 
@@ -5393,7 +5683,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 - Section 146F: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146F(1): amended, on 5 December 2013, by [section 5(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621808) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 146F(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146F(2): replaced, on 5 December 2013, by [section 5(2)](../2013/115-electoral-amendment-act-2013.md#DLM5621808) of the Electoral Amendment Act 2013 (2013 No 115).
+- Section 146F(2): replaced, on 25 March 2014, by [section 25](../2014/8-electoral-amendment-act-2014.md#DLM5812102) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146F(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 146F(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146F(4): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -5444,7 +5734,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (1) If the secretary of a party lodges a bulk nomination schedule with the Electoral Commission by noon on the day before nomination day, the secretary may, at any time before noon on nomination day, provide to the Electoral Commission any information necessary to remedy any defect or omission in the schedule, or in any document required to be lodged with the schedule.
 
-(2) Information may be provided under subsection (1) to the Electoral Commission by hand, post, or facsimile transmission.
+(2) Information may be provided under subsection (1) to the Electoral Commission by hand, post, or electronically.
 
 (3) If the Electoral Commission receives any information under subsection (1),—
 
@@ -5460,6 +5750,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 - Section 146H: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146H(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146H(2): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146H(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146H(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146H(3)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -5476,7 +5767,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (2) A bulk nomination schedule may be withdrawn under subsection (1) by notice, on a form provided by the Electoral Commission, signed by the secretary of the party and witnessed by a Justice of the Peace or a solicitor.
 
-(3) The withdrawal of a bulk nomination schedule has no effect unless the withdrawal is lodged with the Electoral Commission, by hand, post, or facsimile transmission, by noon on nomination day.
+(3) The withdrawal of a bulk nomination schedule has no effect unless the withdrawal is lodged with the Electoral Commission, by hand, post, or electronically, by noon on nomination day.
 
 (4) If the secretary of a party withdraws a bulk nomination schedule under subsection (1), any notification given by that party under [section 146B(1)](#DLM309609) automatically ceases to be in force, unless—
 
@@ -5491,6 +5782,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 - Section 146I: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146I(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146I(3): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146I(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -5519,7 +5811,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (1) If a candidate for election for an electoral district withdraws his or her nomination under [section 146J](#DLM309625), or the nomination of a constituency candidate nominated in a bulk nomination schedule is required by [section 152](#DLM309650) or [section 152A(3)](#DLM309652) to be treated as if it had not been made, the secretary of the party may nominate another candidate for election for that electoral district in the following manner:
 
-- (a) written notice of the nomination must be lodged with the Electoral Commission, by hand, post, or facsimile transmission, not later than noon on nomination day:
+- (a) written notice of the nomination must be lodged with the Electoral Commission, by hand, post, or electronically, not later than noon on nomination day:
 - (b) the requirements set out in subsections (1) to (3) of [section 146E](#DLM309615) apply in relation to a notice under this section as if the nomination were made in a bulk nomination schedule:
 - (c) the secretary of the party must lodge with the Electoral Commission, by noon on nomination day, a deposit (in the form of money, a bank draft, or a bank cheque) of the amount payable under [section 146F(1)](#DLM309617) for a constituency candidate nominated in a bulk nomination schedule, unless the Electoral Commission holds the amount of the deposit paid under section 146F(1) in respect of the candidate whose nomination was withdrawn or (as the case may be) who died or became incapacitated.
 
@@ -5528,6 +5820,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 <details><summary>Amendment history</summary>
 
 - Section 146K: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 146K(1)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146K(1)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146K(1)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -5817,7 +6110,7 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 (4) The application—
 
 - (a) must be submitted to the Returning Officer or, as the case requires, the Electoral Commission not later than 4 pm on nomination day; and
-- (b) may be submitted by hand, post, or facsimile transmission.
+- (b) may be submitted by hand, post, or electronically.
 
 <details><summary>Amendment history</summary>
 
@@ -5826,6 +6119,7 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 - Section 152B(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 152B(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 152B(4)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 152B(4)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -6050,7 +6344,7 @@ The provisions of this Act as to an equality of votes between constituency candi
 - (a) must be submitted to the Returning Officer or, as the case requires, the Electoral Commission—
   - (i) as soon as practicable after the candidate becomes incapacitated; and
   - (ii) before the declaration of the result of the poll; and
-- (b) may be submitted by hand, post, or facsimile transmission.
+- (b) may be submitted by hand, post, or electronically.
 
 <details><summary>Amendment history</summary>
 
@@ -6059,6 +6353,7 @@ The provisions of this Act as to an equality of votes between constituency candi
 - Section 153G(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 153G(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 153G(5)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153G(5)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -6434,7 +6729,15 @@ No person not actually engaged in voting may remain in a polling place other tha
 
 (1) Every issuing officer must, in accordance with this section, issue ballot papers to every elector who applies to vote.
 
-(2) The elector must give any particulars that are necessary for finding the elector’s name on the rolls.
+(2) An elector who applies to vote must—
+
+- (a) verbally give or verbally confirm his or her name; and
+- (b) give or confirm any other particulars that may be necessary to find the elector's name on the rolls.
+
+(2A) If an elector is unable to comply with the requirement in subsection (2)(a) because of an inability to understand English or because of a physical disability, the elector may comply with that requirement by—
+
+- (a) gesture; or
+- (b) any other means with the assistance of a person nominated by the elector who is present with the elector.
 
 (3) If the name of the elector is on the rolls, the issuing officer must—
 
@@ -6451,6 +6754,8 @@ No person not actually engaged in voting may remain in a polling place other tha
 <details><summary>Amendment history</summary>
 
 - Section 167: substituted, on 28 February 2002, by [section 65(1)](../2002/1-electoral-amendment-act-2002.md#DLM130655) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 167(2): replaced, on 25 March 2014, by [section 26](../2014/8-electoral-amendment-act-2014.md#DLM5812103) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 167(2A): inserted, on 25 March 2014, by [section 26](../2014/8-electoral-amendment-act-2014.md#DLM5812103) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 167(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -6709,7 +7014,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 (5) A count under this section must be commenced,—
 
-- (a) if the conditions stated in [section 174D(2)](#DLM309865) apply, as soon as practicable after 3 pm on polling day; or
+- (a) if the conditions stated in [section 174D(2)](#DLM309865) apply, as soon as practicable after 2 pm on polling day; or
 - (b) if those conditions do not apply, as soon as practicable after the close of the poll.
 
 (6) If a referendum has, under any Act, been taken with the poll, the Returning Officer must ensure that the count, under this section, of party votes and electorate votes takes priority over the counting of the votes of the referendum.
@@ -6717,6 +7022,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 <details><summary>Amendment history</summary>
 
 - Section 174C: inserted, on 28 February 2002, by [section 67(1)](../2002/1-electoral-amendment-act-2002.md#DLM130658) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 174C(5)(a): amended, on 25 March 2014, by [section 27](../2014/8-electoral-amendment-act-2014.md#DLM5559790) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -6777,7 +7083,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 (3) Every scrutineer must, before being allowed to attend at the count, make a declaration in [form 1](#DLM310870) before the Returning Officer or a Justice of the Peace or a solicitor.
 
-(4) If the count is conducted before the close of the poll, every scrutineer appointed under this section may enter and be present in the restricted area from 2.30 pm on polling day until the conclusion of the count.
+(4) If the count is conducted before the close of the poll, every scrutineer appointed under this section may enter and be present in the restricted area from 1.30 pm on polling day until the conclusion of the count.
 
 (5) No scrutineer may, before the close of the poll, enter a restricted area with a device that enables information to be conveyed to a person or machine outside the area.
 
@@ -6789,6 +7095,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 <details><summary>Amendment history</summary>
 
 - Section 174F: inserted, on 28 February 2002, by [section 67(1)](../2002/1-electoral-amendment-act-2002.md#DLM130658) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 174F(4): amended, on 25 March 2014, by [section 28](../2014/8-electoral-amendment-act-2014.md#DLM5559791) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -6822,7 +7129,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 - (a) shall make arrangements for a scrutiny of the rolls as soon as practicable after the close of the poll; and
 - (b) shall give notice in writing to each of the constituency candidates or their scrutineers of the time and place at which the Returning Officer will commence the scrutiny.
 
-(2) Each constituency candidate may, by writing under his or her hand, appoint 1 or more scrutineers to be present at the scrutiny of the rolls.
+(2) Each constituency candidate may appoint 1 or more scrutineers to be present at the scrutiny of the rolls.
 
 (3) Every scrutineer must, before being allowed to act, make a declaration in [form 1](#DLM310870) before an Electoral Commissioner, the Returning Officer, a Justice of the Peace, or a solicitor.
 
@@ -6838,18 +7145,20 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 (6) No candidate shall act as scrutineer under this section.
 
-(7) A scrutineer appointed under this section may be appointed by facsimile transmission.
+(7) A scrutineer may be appointed under this section electronically.
 
 1956 No 107 s 112; 1990 No 1 s 59(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 175(2): replaced, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 175(3): substituted, on 28 February 2002, by [section 68(1)](../2002/1-electoral-amendment-act-2002.md#DLM130668) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 175(3): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 175(5): substituted, on 28 February 2002, by [section 68(2)](../2002/1-electoral-amendment-act-2002.md#DLM130668) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 175(5)(a): substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 175(5)(c): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 175(5)(d): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 175(7): replaced, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -8615,9 +8924,9 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 205M Return may be filed after time limitation if candidate outside New Zealand
 
-(1) This section applies to a candidate who is outside New Zealand on the day on which the declaration required by [section 179(2)](#DLM309893) is made.
+(1) This section applies to a candidate who is outside New Zealand on the day on which the declaration required by [section 179(2)](#DLM309893) is made (**election result day**).
 
-(2) The candidate must file a return of election expenses with the Electoral Commission within 15 working days after the date he or she returns to New Zealand.
+(2) The candidate must file a return of election expenses with the Electoral Commission within 85 working days after election result day.
 
 (3) A return filed by the candidate in accordance with subsection (2) is deemed to be filed within the time period specified in [section 205K(1)](#DLM1867453).
 
@@ -8626,6 +8935,8 @@ If a candidate considers that there is no relevant information to disclose under
 <details><summary>Amendment history</summary>
 
 - Section 205M: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205M(1): amended, on 25 March 2014, by [section 29(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559802) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 205M(2): replaced, on 25 March 2014, by [section 29(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559802) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 205M(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -8634,10 +8945,12 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 205N Offences relating to return of candidate's election expenses
 
-(1) A candidate who fails to comply with [section 205K](#DLM1867453) is liable on conviction to—
+(1) A candidate commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse, files a return of election expenses under [section 205K](#DLM1867453) during the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later (the **late period**).
 
-- (a) a fine not exceeding $40,000; and
-- (b) if he or she has been elected, a further fine not exceeding $400 for every day that he or she sits or votes in the House of Representatives until the return is filed.
+(1A) A candidate is guilty of a corrupt practice who, without reasonable excuse,—
+
+- (a) files a return of election expenses under [section 205K](#DLM1867453) after the late period; or
+- (b) fails to file a return of election expenses under [section 205K](#DLM1867453).
 
 (2) A candidate who files a return under [section 205K](#DLM1867453) that is false in any material particular is guilty of—
 
@@ -8653,7 +8966,8 @@ If a candidate considers that there is no relevant information to disclose under
 <details><summary>Amendment history</summary>
 
 - Section 205N: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 205N(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 205N(1): replaced, on 25 March 2014, by [section 30](../2014/8-electoral-amendment-act-2014.md#DLM5559804) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 205N(1A): inserted, on 25 March 2014, by [section 30](../2014/8-electoral-amendment-act-2014.md#DLM5559804) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -9008,7 +9322,7 @@ Every payment made in respect of any election expenses of a party, other than a 
 
 #### 206I Return of party's election expenses
 
-(1) Within 50 working days after the day on which the declaration required by [section 193(5)](#DLM310045) is made, a party secretary must file a return of the party's election expenses with the Electoral Commission.
+(1) Within 90 working days after polling day, a party secretary must file a return of the party's election expenses with the Electoral Commission.
 
 (2) The return must be—
 
@@ -9020,6 +9334,7 @@ Every payment made in respect of any election expenses of a party, other than a 
 <details><summary>Amendment history</summary>
 
 - Section 206I: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206I(1): replaced, on 25 March 2014, by [section 31](../2014/8-electoral-amendment-act-2014.md#DLM5559806) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -9127,7 +9442,12 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 206N Offences relating to return of party's election expenses
 
-(1) A party secretary who fails, without reasonable excuse, to comply with [section 206I](#DLM1867474) is liable on conviction to a fine not exceeding $40,000.
+(1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse, files a return of election expenses under [section 206I](#DLM1867474) during the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later (the **late period**).
+
+(1A) A party secretary is guilty of a corrupt practice who, without reasonable excuse,—
+
+- (a) files a return of election expenses under [section 206I](#DLM1867474) after the late period; or
+- (b) fails to file a return of election expenses under [section 206I](#DLM1867474).
 
 (2) A party secretary who files a return under [section 206I](#DLM1867474) that is false in any material particular is guilty of—
 
@@ -9143,7 +9463,8 @@ If a party secretary considers that there is no relevant information to disclose
 <details><summary>Amendment history</summary>
 
 - Section 206N: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 206N(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 206N(1): replaced, on 25 March 2014, by [section 32](../2014/8-electoral-amendment-act-2014.md#DLM5559807) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 206N(1A): inserted, on 25 March 2014, by [section 32](../2014/8-electoral-amendment-act-2014.md#DLM5559807) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -9473,7 +9794,12 @@ Every person is guilty of—
 
 #### 206ZE Offences relating to return of registered promoter's election expenses
 
-(1) A registered promoter who fails, without reasonable excuse, to comply with [section 206ZC](#DLM3489728) is liable on conviction to a fine not exceeding $40,000.
+(1) A registered promoter commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse, files a return of election expenses under [section 206ZC](#DLM3489728) during the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later (the **late period**).
+
+(1A) A registered promoter is guilty of a corrupt practice who, without reasonable excuse,—
+
+- (a) files a return of election expenses under [section 206ZC](#DLM3489728) after the late period; or
+- (b) fails to file a return of election expenses under [section 206ZC](#DLM3489728).
 
 (2) A registered promoter who files a return under [section 206ZC](#DLM3489728) that is false in any material particular is guilty of—
 
@@ -9491,7 +9817,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206ZE: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206ZE(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 206ZE(1): replaced, on 25 March 2014, by [section 33](../2014/8-electoral-amendment-act-2014.md#DLM5559809) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 206ZE(1A): inserted, on 25 March 2014, by [section 33](../2014/8-electoral-amendment-act-2014.md#DLM5559809) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -9679,18 +10006,18 @@ All references to an amount or value of a donation or contribution are inclusive
 
 (1) This section applies to a donation (other than an anonymous donation) that is funded from contributions.
 
-(2) If this section applies to a donation, the donor must, at the time of making the donation,—
+(2) If this section applies to a donation, the donor must, at the time of making the donation, disclose—
 
-- (a) disclose the fact that the donation is funded from contributions; and
-- (b) if 1 or more contributions are each in sum or value $1,500 or less, disclose the total amount of those contributions; and
-- (c) if 1 or more contributions are each in sum or value more than $1,500, disclose the following information about those contributions:
-  - (i) the total amount of those contributions; and
-  - (ii) the information described in subsection (3) about those contributions.
+- (a) the fact that the donation is funded from contributions; and
+- (b) the following information about any contribution that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, exceeds $1,500 in sum or value:
+  - (i) the name of the contributor; and
+  - (ii) the address of the contributor; and
+  - (iii) whether the contributor is an overseas person within the meaning of [section 207K](#DLM1868315); and
+  - (iv) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
+- (c) the total of all of the amounts disclosed under paragraph (b)(iv) in relation to the donation; and
+- (d) the total of all of the other contributions made in relation to the donation.
 
-(3) The information that must be disclosed about contributions under subsection (2)(c)(ii) is—
-
-- (a) the name and address of each contributor and whether each contributor is an overseas person within the meaning of [section 207K](#DLM1868315); and
-- (b) the amount of each contributor's contribution.
+(3) *\[Repealed\]*
 
 (4) A candidate must give back to the donor the entire amount of the donation, or its entire value, if the candidate knows, or has reasonable grounds to believe, that the donor has failed to comply with subsection (2) in any respect.
 
@@ -9704,8 +10031,8 @@ All references to an amount or value of a donation or contribution are inclusive
 
 - Section 207C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 207C(1): amended, on 1 January 2011, by [section 18(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926435) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 207C(2)(b): amended, on 1 January 2011, by [section 18(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926435) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 207C(2)(c): amended, on 1 January 2011, by [section 18(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926435) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207C(2): replaced, on 25 March 2014, by [section 34](../2014/8-electoral-amendment-act-2014.md#DLM5559811) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 207C(3): repealed, on 25 March 2014, by [section 34](../2014/8-electoral-amendment-act-2014.md#DLM5559811) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -9734,13 +10061,14 @@ A donor who fails to comply with [section 207C](#DLM1868307) with the intention 
 - (b) the name and address of the donor; and
 - (c) whether [section 207C](#DLM1868307) applies to the donation and, if so, all information disclosed by the donor under subsections (2) and (3) of that section.
 
-(2) Where a transmitter does not disclose, or is unable to disclose, the information required by subsection (1)(b), then the donation must be treated as an anonymous donation.
+(2) Where a transmitter does not disclose, or is unable to disclose, the information required by subsection (1), then the donation must be treated as an anonymous donation.
 
 2007 No 111 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207E: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207E(2): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -9856,7 +10184,7 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 - (a) return to the overseas person the total amount donated by the overseas person, or its value, less $1,500; or
 - (b) if this is not possible, pay the total amount donated by the overseas person, or its value, less $1,500 to the Electoral Commission.
 
-(3) If a candidate or party secretary receives, from a donor who is not an overseas person (as defined in subsection (1)), a donation funded from contributions that includes any contribution exceeding $1,500 from an overseas person, the candidate or party secretary must, within 20 working days after notification of that fact under [section 207C](#DLM1868307),—
+(3) If a candidate or party secretary receives, from a donor who is not an overseas person (as defined in subsection (1)), a donation funded from contributions that includes any contribution exceeding $1,500 made by or on behalf of an overseas person or any contributions made by or on behalf of the same overseas person that when aggregated exceed $1,500, the candidate or party secretary must, within 20 working days after notification of that fact under [section 207C](#DLM1868307),—
 
 - (a) give back to the donor the amount of the donation, or its value; or
 - (b) if this is not possible, pay the amount of the donation, or its value, to the Electoral Commission.
@@ -9871,6 +10199,7 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 - Section 207K heading: substituted, on 1 January 2011, by [section 21(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207K(2): substituted, on 1 January 2011, by [section 21(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207K(2A): inserted, on 1 January 2011, by [section 21(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207K(3): amended, on 25 March 2014, by [section 35](../2014/8-electoral-amendment-act-2014.md#DLM5559812) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 207K(3): amended, on 1 January 2011, by [section 21(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207K(3)(b): substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 207K(4): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -10192,10 +10521,10 @@ The Electoral Commission—
 (1) A candidate must, at the same time as filing a return of election expenses under [section 205K](#DLM1867453), file with the Electoral Commission a return setting out—
 
 - (a) the details specified in subsection (2) in respect of every candidate donation (other than a donation of the kind referred to in paragraphs (c) and (d)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor for use in the same campaign, exceeds $1,500 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation, and if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution referred to in section 207C notified to him or her that, either on its own or when aggregated with other contributions made by or on behalf of the same person for use in the same campaign, exceeds $1,500 in sum or value; and
+- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, exceeds $1,500 in sum or value; and
 - (c) the details specified in subsection (4) in respect of every anonymous candidate donation received by him or her exceeding $1,500; and
 - (d) the details specified in subsection (5) in respect of every candidate donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person for use in the same campaign, exceeds $1,500; and
-- (e) the details specified in subsection (5A) in respect of every contribution to a candidate donation received by him or her from an overseas person that exceeds $1,500.
+- (e) the details specified in subsection (5A) in respect of every contribution to a candidate donation received by him or her from an overseas person that, either on its own or when aggregated with other contributions made by the same overseas person to the donation, exceeds $1,500.
 
 (2) The details referred to in subsection (1)(a) are—
 
@@ -10208,8 +10537,8 @@ The Electoral Commission—
 
 - (a) the name of the contributor; and
 - (b) the address of the contributor; and
-- (c) the amount of each contribution made by the contributor; and
-- (d) the date on which each related donation funded from contributions was made.
+- (c) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
+- (d) the date on which the donation funded from contributions was made.
 
 (4) The details referred to in subsection (1)(c) are—
 
@@ -10229,7 +10558,7 @@ The Electoral Commission—
 
 - (a) the name of the overseas person; and
 - (b) the address of the overseas person; and
-- (c) the amount of the contribution; and
+- (c) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
 - (d) the date on which the related donation funded from the contribution was made; and
 - (e) the amount returned to the donor or paid to the Electoral Commission under [section 207K(3)](#DLM1868315), and the date of that return or payment, as the case may be.
 
@@ -10242,15 +10571,18 @@ The Electoral Commission—
 - Section 209: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 209(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 209(1)(a): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 209(1)(b): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(b): replaced, on 25 March 2014, by [section 36(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559813) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 209(1)(c): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(1)(d): substituted, on 1 January 2011, by [section 26(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(1)(e): added, on 1 January 2011, by [section 26(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(e): amended, on 25 March 2014, by [section 36(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559813) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 209(2)(c): substituted, on 1 January 2011, by [section 26(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(2)(d): substituted, on 1 January 2011, by [section 26(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(3): replaced, on 25 March 2014, by [section 36(3)](../2014/8-electoral-amendment-act-2014.md#DLM5559813) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 209(4)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 209(5): substituted, on 1 January 2011, by [section 26(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(5A): inserted, on 1 January 2011, by [section 26(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(5A)(c): amended, on 25 March 2014, by [section 36(4)](../2014/8-electoral-amendment-act-2014.md#DLM5559813) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 209(6): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -10273,10 +10605,12 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 209B Offences relating to return of candidate donations
 
-(1) A candidate who fails, without reasonable excuse, to comply with [section 209](#DLM1868338) is liable on conviction to—
+(1) A candidate commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse, files a return of candidate donations under [section 209](#DLM1868338) during the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later (the **late period**).
 
-- (a) a fine not exceeding $40,000; and
-- (b) if he or she has been elected, a further fine not exceeding $400 for every day that he or she sits or votes in the House of Representatives until the return is filed.
+(1A) A candidate is guilty of a corrupt practice who, without reasonable excuse,—
+
+- (a) files a return of candidate donations under [section 209](#DLM1868338) after the late period; or
+- (b) fails to file a return of candidate donations under [section 209](#DLM1868338).
 
 (2) A candidate who files a return under [section 209](#DLM1868338) that is false in any material particular is guilty of—
 
@@ -10290,7 +10624,8 @@ If a candidate considers that there is no relevant information to disclose under
 <details><summary>Amendment history</summary>
 
 - Section 209B: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 209B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 209B(1): replaced, on 25 March 2014, by [section 37](../2014/8-electoral-amendment-act-2014.md#DLM5559814) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 209B(1A): inserted, on 25 March 2014, by [section 37](../2014/8-electoral-amendment-act-2014.md#DLM5559814) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -10361,13 +10696,13 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 210 Annual return of party donations
 
-(1) A party secretary must file with the Electoral Commission, by 30 April in each year, a return of the party donations setting out, for the year ending with the immediately preceding 31 December,—
+(1) A party secretary must file with the Electoral Commission, for each year, a return of party donations setting out—
 
 - (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $15,000 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation, and if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution referred to in section 207C notified to him or her that, either on its own or when aggregated with other contributions made by or on behalf of the same person during the year, exceeds $15,000 in sum or value; and
+- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, or to other donations during the year, exceeds $15,000 in sum or value; and
 - (c) the details specified in subsection (4) in respect of every anonymous party donation received by him or her exceeding $1,500; and
 - (d) the details specified in subsection (5) in respect of every party donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person during the year, exceeds $1,500; and
-- (da) the details specified in subsection (5A) in respect of every contribution to a party donation received by him or her from an overseas person that exceeds $1,500; and
+- (da) the details specified in subsection (5A) in respect of every contribution to a party donation received by him or her from an overseas person that, either on its own or when aggregated with other contributions made by the same overseas person to the donation, exceeds $1,500; and
 - (e) the details specified in subsection (6) in respect of every payment of donations received from the Electoral Commission under [section 208D](#DLM1868332); and
 - (f) the details specified in subsection (6A) in respect of all other party donations received by him or her.
 
@@ -10382,8 +10717,8 @@ If a candidate considers that there is no relevant information to disclose under
 
 - (a) the name of the contributor; and
 - (b) the address of the contributor; and
-- (c) the amount of each contribution made by the contributor; and
-- (d) the date on which each related donation funded from contributions was made.
+- (c) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
+- (d) the date on which the donation, or each related donation, funded from contributions was made.
 
 (4) The details referred to in subsection (1)(c) are—
 
@@ -10403,7 +10738,7 @@ If a candidate considers that there is no relevant information to disclose under
 
 - (a) the name of the overseas person; and
 - (b) the address of the overseas person; and
-- (c) the amount of the contribution; and
+- (c) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
 - (d) the date on which the related donation funded from the contribution was made; and
 - (e) the amount returned to the donor or paid to the Electoral Commission under [section 207K(3)](#DLM1868315), and the date of that return or payment, as the case may be.
 
@@ -10420,30 +10755,39 @@ If a candidate considers that there is no relevant information to disclose under
 - (c) the number of all party donations received of an amount exceeding $1,500 but not exceeding $5,000, and the total amount of all such donations:
 - (d) the number of all party donations received of an amount exceeding $5,000 but not exceeding $15,000, and the total amount of all such donations.
 
-(7) Every return filed under subsection (1) must be—
+(7) A return must—
 
-- (a) in the form required by the Electoral Commission; and
-- (b) accompanied by an auditor's report obtained under [section 210A](#DLM1868346).
+- (a) be filed by 30 April of the following year; and
+- (b) be in the form required by the Electoral Commission; and
+- (c) be accompanied by an auditor's report obtained under [section 210A](#DLM1868346).
 
 (8) Despite anything in subsection (1), if a party secretary is required to file under that subsection a return of party donations that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending with 31 December of that year.
+
+(9) In this section, **year** means the period of 12 months starting on 1 January and ending with the close of 31 December.
 
 2007 No 111 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 210: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 210(1): amended, on 25 March 2014, by [section 38(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(1)(a): amended, on 1 January 2011, by [section 27(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 210(1)(b): amended, on 1 January 2011, by [section 27(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(b): replaced, on 25 March 2014, by [section 38(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(1)(c): amended, on 1 January 2011, by [section 27(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(1)(d): substituted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(1)(da): inserted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(da): amended, on 25 March 2014, by [section 38(3)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(1)(e): amended, on 1 January 2011, by [section 27(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(1)(f): added, on 1 January 2011, by [section 27(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(2)(c): substituted, on 1 January 2011, by [section 27(5)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(2)(d): substituted, on 1 January 2011, by [section 27(5)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(3): replaced, on 25 March 2014, by [section 38(4)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(5): substituted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(5A): inserted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(5A)(c): amended, on 25 March 2014, by [section 38(5)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(6A): inserted, on 1 January 2011, by [section 27(7)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(7): replaced, on 25 March 2014, by [section 38(6)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210(9): inserted, on 25 March 2014, by [section 38(7)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -10508,7 +10852,11 @@ If a party secretary considers that there is no relevant information to disclose
 - (a) the name of the donor (if known); and
 - (b) the address of the donor (if known); and
 - (c) the amount of the donation; and
-- (d) the date the donation was received.
+- (d) the date the donation was received; and
+- (e) the following details in respect of every contribution to the donation made by or on behalf of the same contributor that exceeds $30,000:
+  - (i) the name of the contributor; and
+  - (ii) the address of the contributor; and
+  - (iii) the amount of the contribution.
 
 (5) A return filed under subsection (2) must be in the form required by the Electoral Commission and set out—
 
@@ -10529,6 +10877,8 @@ If a party secretary considers that there is no relevant information to disclose
 - Section 210C heading: amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210C(1): amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210C(2)(b): amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210C(4)(d): amended, on 25 March 2014, by [section 39(1)](../2014/8-electoral-amendment-act-2014.md#DLM5812104) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210C(4)(e): inserted, on 25 March 2014, by [section 39(2)](../2014/8-electoral-amendment-act-2014.md#DLM5812104) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -10536,10 +10886,17 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 210D Offences relating to return of party donations
 
-(1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 who fails, without reasonable excuse, to comply with—
+(1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse,—
 
-- (a) [section 210](#DLM1868345):
-- (b) [section 210C.](#DLM1868348)
+- (a) files a return of party donations under [section 210](#DLM1868345) during the late period:
+- (b) files a return of party donations under [section 210C](#DLM1868348) during the late period.
+
+(1A) A party secretary is guilty of a corrupt practice who, without reasonable excuse,—
+
+- (a) files a return of party donations under [section 210](#DLM1868345) or [210C](#DLM1868348) after the late period; or
+- (b) fails to file a return of party donations under—
+  - (i) [section 210](#DLM1868345):
+  - (ii) [section 210C](#DLM1868348).
 
 (2) A party secretary who files a return under [section 210](#DLM1868345) or [210C](#DLM1868348) that is false in any material particular is guilty of—
 
@@ -10548,13 +10905,16 @@ If a party secretary considers that there is no relevant information to disclose
   - (i) he or she had no intention to misstate or conceal the facts; and
   - (ii) he or she took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
 
+(3) In this section, **late period**, in relation to the filing of a return, means the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later.
+
 2007 No 111 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 210D: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 210D(1): substituted, on 1 January 2011, by [section 29](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926445) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 210D(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 210D(1): replaced, on 25 March 2014, by [section 40(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559818) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210D(1A): inserted, on 25 March 2014, by [section 40(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559818) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210D(3): inserted, on 25 March 2014, by [section 40(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559818)of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -10597,277 +10957,349 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
-<a id="DLM310313"></a>
+<a id="DLM6013329"></a>
 
-#### 211 Return to be available for public inspection
-
-<details><summary>Amendment history</summary>
-
-- Section 211: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM310315"></a>
-
-#### 212 Transmission of copy of return to Chief Electoral Officer and Electoral Commission
+## Part 6B Loans
 
 <details><summary>Amendment history</summary>
 
-- Section 212: repealed, on 28 February 2002, by [section 87(1)](../2002/1-electoral-amendment-act-2002.md#DLM130697) of the Electoral Amendment Act 2002 (2002 No 1).
+- Part 6B: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013330"></a>
 
-<a id="DLM310318"></a>
+#### 211 Application of this Part
 
-#### 213 Maximum amount of election expenses
+This Part applies to loans entered into on behalf of parties.
 
 <details><summary>Amendment history</summary>
 
-- Section 213: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 211: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013331"></a>
 
-<a id="DLM310331"></a>
-
-#### 214 Apportionment of election expenses
+### Subpart 1 General provisions relating to loans
 
 <details><summary>Amendment history</summary>
 
-- Section 214: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Subpart 1: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013332"></a>
 
-### Advertising
+#### 212 Interpretation
+
+In this Part,—
+
+**lender**, in relation to a loan, means the person providing the loan
+
+**loan**—
+
+- (a) means a written or an oral agreement or arrangement under which a lender lends money or agrees to lend money in the future at specified dates or on request or on the occurrence of a particular event; but
+- (b) does not include any money lent by a registered bank at a commercial interest rate
+
+**loan amount** means—
+
+- (a) the amount of money lent by the lender under the loan; or
+- (b) where any money may be lent under the loan in the future, the maximum amount that may be owed at any one time; or
+- (c) the total of the amounts in paragraphs (a) and (b), in any case where the lender has provided, and may in the future provide, money under the loan
+
+**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 212: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM310334"></a>
+<a id="DLM6013341"></a>
 
-#### 214A Advertisements for party lists
+#### 213 Party secretary may enter into loan on behalf of party
+
+(1) A party may enter into a loan only with the authorisation of the party secretary.
+
+(2) Only the party secretary may enter into a loan on behalf of the party.
+
+(3) If the party secretary enters into a loan that is not in writing, the party secretary must, as soon as is reasonably practicable, make a written record of the loan.
+
+(4) A loan entered into in contravention of this section is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 214: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 213: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013342"></a>
 
-### Political parties’ election expenses
+#### 214 Offence to enter into unauthorised loan
+
+A person is guilty of—
+
+- (a) a corrupt practice who wilfully contravenes [section 213](#DLM6013341); and
+- (b) an illegal practice who contravenes [section 213](#DLM6013341) in any other case.
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM310339"></a>
+<a id="DLM6013343"></a>
 
-#### 214B Maximum amount of parties’ election expenses
+#### 214A Offence to enter into arrangement to circumvent section 213, 214C, or 214F
+
+A person who enters into an agreement, arrangement, or understanding with any other person for the purpose of circumventing [section 213](#DLM6013341), or for the purpose of circumventing the disclosure required by [section 214C](#DLM6013346) or [214F](#DLM6013350), is guilty of an illegal practice.
 
 <details><summary>Amendment history</summary>
 
-- Section 214B: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214A: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013344"></a>
 
-<a id="DLM310348"></a>
+#### 214B Records of loans
 
-#### 214BA Periods for claiming and paying expenses
+(1) A party secretary must keep proper records of all loans entered into on behalf of the party.
+
+(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 214BA: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214B: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013345"></a>
 
-<a id="DLM310350"></a>
-
-#### 214BB Procedure if claim disputed
+### Subpart 2 Disclosure of loans
 
 <details><summary>Amendment history</summary>
 
-- Section 214BB: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Subpart 2: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013346"></a>
 
-<a id="DLM310352"></a>
+#### 214C Annual return of loans
 
-#### 214BC Leave to pay claim after time limited
+(1) A party secretary must file with the Electoral Commission, for each year, a return setting out—
+
+- (a) the details specified in subsection (2) in respect of—
+  - (i) every loan entered into during the year that has a loan amount exceeding $15,000; and
+  - (ii) every loan entered into in any previous year that—
+    - (A) has a loan amount exceeding $15,000; and
+    - (B) at the close of 31 December of the year for which the return is filed, has an unpaid balance exceeding $15,000; and
+- (b) the details specified in subsection (3) in respect of every loan entered into during the year that has a loan amount not exceeding $15,000, but which exceeds $15,000 when aggregated with—
+  - (i) the loan amounts of all other loans provided by the same lender during the year; or
+  - (ii) the unpaid balances of any loans provided by the same lender during any previous year; and
+- (c) the details specified in subsection (4) in respect of all other loans entered into during the year that each have loan amounts of not less than $1,500 and not more than $15,000.
+
+(2) The details referred to in subsection (1)(a) are—
+
+- (a) the name of the lender; and
+- (b) the address of the lender; and
+- (c) the loan amount; and
+- (d) the date on which the loan was entered into; and
+- (e) the repayment date for the loan, or a statement that there is no repayment date; and
+- (f) the interest rate or rates; and
+- (g) the unpaid balance of the loan amount, if any; and
+- (h) the name and address of any guarantor of the loan; and
+- (i) the details of any security given for the loan; and
+- (j) whether there is any term of the loan agreement or arrangement that enables the lender to reduce or extinguish the loan amount or interest, or both, or grant any concession in respect of repayment of that amount or interest, or both.
+
+(3) The details referred to in subsection (1)(b) are—
+
+- (a) the details specified in subsection (2); and
+- (b) the total of the aggregated loan amount.
+
+(4) The details referred to in subsection (1)(c) are—
+
+- (a) the number of loans; and
+- (b) the total of the aggregated loan amounts.
+
+(5) A return must—
+
+- (a) be filed by 30 April of the following year; and
+- (b) be in a form required by the Electoral Commission; and
+- (c) be accompanied by an auditor's report obtained under [section 214D](#DLM6013348).
+
+(6) In this section, **year** means the period of 12 months starting on 1 January and ending with the close of 31 December.
+
+(7) Despite anything in subsection (1), if a party secretary is required to file under that subsection a return of party loans that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending with 31 December of that year.
 
 <details><summary>Amendment history</summary>
 
-- Section 214BC: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214C: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013348"></a>
 
-<a id="DLM310354"></a>
+#### 214D Auditor's report on annual return of loans
 
-#### 214BD Payments to be vouched by bill
+(1) A party secretary must, before the Electoral Commission receives the return required by [section 214C](#DLM6013346), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
+
+(2) The auditor must state in the report whether, in the auditor's opinion, the return fairly reflects the loans entered into by the party.
+
+(3) The auditor must make any examinations that the auditor considers necessary.
+
+(4) The auditor must specify in the report any case in which—
+
+- (a) the return does not, in the auditor's opinion, fairly reflect the loans entered into by or on behalf of the party:
+- (b) the auditor has not received from the party secretary all the information that the auditor requires to carry out his or her duties:
+- (c) proper records of loans entered into by or on behalf of the party have not, in the auditor's opinion, been kept by the party secretary.
+
+(5) The auditor—
+
+- (a) must have access at all reasonable times to all records, documents, and accounts that relate to the loans entered into by or on behalf of the party and that are held by the party or the party secretary; and
+- (b) may require the party secretary to provide any information and explanation that, in the auditor's opinion, may be necessary to enable the auditor to prepare the report.
 
 <details><summary>Amendment history</summary>
 
-- Section 214BD: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214D: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013349"></a>
 
-<a id="DLM310356"></a>
+#### 214E Nil return
 
-#### 214C Return of election expenses
+If a party secretary considers that there is no relevant information to disclose under [section 214C](#DLM6013346), the party secretary must file a nil return under that section.
 
 <details><summary>Amendment history</summary>
 
-- Section 214C: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214E: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013350"></a>
 
-<a id="DLM310359"></a>
+#### 214F Return of loan provided by same lender exceeding $30,000
 
-#### 214D Appointment of auditors
+(1) A party secretary must file with the Electoral Commission a return in respect of every loan entered into that has a loan amount exceeding $30,000.
+
+(2) A party secretary must file with the Electoral Commission a return in respect of every loan entered into—
+
+- (a) that is provided by a lender who, in the 12 months immediately preceding the date on which the loan was entered into (the **last 12 months**), has provided 1 or more other loans to the party (**previous loans**); and
+- (b) that exceeds $30,000 when the amount of the loan is aggregated with the loan amounts of all the previous loans.
+
+(3) If a return is made under subsection (2), the loans disclosed in that return must be disregarded when applying this section in relation to a loan that is entered into by the party after that return is filed.
+
+(4) A return filed under subsection (1) must be in the form required by the Electoral Commission and must set out—
+
+- (a) the name of the lender; and
+- (b) the address of the lender; and
+- (c) the loan amount; and
+- (d) the date on which the loan was entered into; and
+- (e) the repayment date for the loan, or a statement that there is no repayment date; and
+- (f) the interest rate or rates; and
+- (g) the unpaid balance of the loan amount, if any; and
+- (h) the name and address of any guarantor of the loan; and
+- (i) the details of any security given for the loan; and
+- (j) whether there is any term of the loan agreement or arrangement that enables the lender to reduce or extinguish the loan amount or interest, or both, or grant any concession in respect of repayment of that amount or interest, or both.
+
+(5) A return filed under subsection (2) must be in the form required by the Electoral Commission and must set out—
+
+- (a) the details specified in subsection (4) in respect of—
+  - (i) the loan; and
+  - (ii) all previous loans; and
+- (b) the total of the aggregated loan amount.
+
+(6) A return must be filed under subsection (1) or (2) within 10 working days of the loan being entered into by the party.
 
 <details><summary>Amendment history</summary>
 
-- Section 214D: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214F: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013351"></a>
 
-<a id="DLM310363"></a>
+#### 214G Offences relating to return of party loans
 
-#### 214E Auditor’s report
+(1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse,—
+
+- (a) files a return of party loans under [section 214C](#DLM6013346) during the late period:
+- (b) files a return of party loans under [section 214F](#DLM6013350) during the late period.
+
+(2) A party secretary is guilty of a corrupt practice who, without reasonable excuse,—
+
+- (a) files a return of party loans under [section 214C](#DLM6013346) or [214F](#DLM6013350) after the late period; or
+- (b) fails to file a return of party loans under—
+  - (i) [section 214C](#DLM6013346):
+  - (ii) [section 214F](#DLM6013350).
+
+(3) A party secretary who files a return under [section 214C](#DLM6013346) or [214F](#DLM6013350) that is false in any material particular is guilty of—
+
+- (a) a corrupt practice if he or she filed the return knowing it to be false in any material particular; or
+- (b) an illegal practice in any other case unless the party secretary proves that—
+  - (i) he or she had no intention to misstate or conceal the facts; and
+  - (ii) he or she took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
+
+(4) A party secretary charged with an offence against subsection (3)(a) may be convicted of an offence against subsection (3)(b).
+
+(5) In this section, **late period**, in relation to the filing of a return, means the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later.
 
 <details><summary>Amendment history</summary>
 
-- Section 214E: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214G: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013353"></a>
 
-### Disclosure of donations to political parties
+#### 214H Duty of Electoral Commission
+
+(1) If the Electoral Commission believes that any person has committed an offence specified in this Part, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+
+(2) Subsection (1) does not apply if the Electoral Commission considers that the offence is so inconsequential that there is no public interest in reporting those facts to the New Zealand Police.
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214H: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-<a id="DLM310369"></a>
+<a id="DLM6013354"></a>
 
-#### 214F Interpretation
+#### 214I Obligation to retain records necessary to verify return of party loans
+
+(1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable returns under [sections 214C](#DLM6013346) and [214F](#DLM6013350) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
+
+(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 214F: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214I: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM6013355"></a>
 
-<a id="DLM310377"></a>
+#### 214J Return of party loans to be publicly available
 
-#### 214G Return of party donations
+(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, the following returns and reports:
+
+- (a) a return filed under [section 214C](#DLM6013346); and
+- (b) a report obtained under [section 214D](#DLM6013348) accompanying a return referred to in paragraph (a); and
+- (c) a return filed under [section 214F](#DLM6013350).
+
+(2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return and report referred to in subsection (1).
+
+(3) The Electoral Commission may make inspection under subsection (2) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 <details><summary>Amendment history</summary>
 
-- Section 214G: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 214J: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
-
-*\[Repealed\]*
-
-<a id="DLM310380"></a>
-
-#### 214H Auditor’s report
-
-<details><summary>Amendment history</summary>
-
-- Section 214H: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM310383"></a>
-
-#### 214I Duties of Electoral Commission
-
-<details><summary>Amendment history</summary>
-
-- Section 214I: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM310386"></a>
-
-#### 214J Inspection of returns and audit reports
-
-<details><summary>Amendment history</summary>
-
-- Section 214J: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
-
-</details>
-
-*\[Repealed\]*
-
-### General provisions relating to returns
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
-
-</details>
-
-<a id="DLM310391"></a>
-
-#### 214K Obligation to file nil returns
-
-<details><summary>Amendment history</summary>
-
-- Section 214K: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM310394"></a>
-
-#### 214L Obligation to retain records necessary to verify returns
-
-<details><summary>Amendment history</summary>
-
-- Section 214L: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
-
-</details>
-
-*\[Repealed\]*
 
 <a id="DLM310397"></a>
 
@@ -11144,9 +11576,10 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 - (a) [section 205N(1)](#DLM1867456):
 - (b) [section 206N(1)](#DLM1867479):
 - (c) [section 209B(1)](#DLM1868340):
-- (d) [section 210D(1)(a)](#DLM1868350).
+- (d) [section 210D(1)(a)](#DLM1868350):
+- (e) [section 214G(1)(a)](#DLM6013351).
 
-(1A) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a prosecution under [section 210D(1)(b)](#DLM1868350) or [206ZE(1)](#DLM3489730) must be commenced—
+(1A) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a prosecution under [section 206ZE(1)](#DLM3489730), [210D(1)(b)](#DLM1868350), or [214G(1)(b)](#DLM6013351) must be commenced—
 
 - (a) within 6 months of the date on which the prosecutor is satisfied that there is sufficient evidence to warrant the commencement of the proceedings; but
 - (b) not later than 3 years after the offence was committed.
@@ -11163,7 +11596,9 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 - Section 226: substituted, on 1 March 2009, by [section 11](../2009/1-electoral-amendment-act-2009.md#DLM1833689) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 226(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 226(1)(d): substituted, on 1 January 2011, by [section 33(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926448) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 226(1)(e): inserted, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 226(1A): inserted, on 1 January 2011, by [section 33(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926448) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 226(1A): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 226(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 226(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -11407,6 +11842,29 @@ All decisions of the High Court under this Part shall be final and conclusive an
 At the conclusion of the trial of an election petition to which [section 229(3)](#DLM310428) applies, the court shall determine whether the member whose election or return is complained of, or any and what other person, was duly elected or returned, or whether the election was void, and shall forthwith certify in writing the determination to the Speaker, and the determination so certified shall be final to all intents and purposes.
 
 1956 No 107 s 169
+
+<a id="DLM6013709"></a>
+
+#### 243A Orders to be made by court after determination under section 243 if list seats allocated
+
+(1) This section applies if, at the conclusion of the trial of an election petition,—
+
+- (a) the court determines, under [section 243](#DLM310446), that the candidate who was duly elected was not declared elected under [section 179(2)](#DLM309893) and the candidate who was declared elected under section 179(2) was not duly elected; and
+- (b) an allocation of seats by the Electoral Commission under [sections 191 to 193](#DLM310034) has been made.
+
+(2) If this section applies, the court must—
+
+- (a) make an order that any declaration of election made pursuant to [section 193(5)](#DLM310045) is invalid so far as it relates to the election of any specified candidate and that the election of any specified candidate is void; and
+- (b) order that the Electoral Commission repeat any or all of the procedures prescribed by [sections 191 to 193](#DLM310034) and make a further declaration under [section 193(5)](#DLM310045); and
+- (c) immediately certify in writing to the Speaker the orders made under paragraphs (a) and (b).
+
+(3) The orders certified under subsection (2)(c) are final for all purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 243A: inserted, on 25 March 2014, by [section 42](../2014/8-electoral-amendment-act-2014.md#DLM5559848) of the Electoral Amendment Act 2014 (2014 No 8).
+
+</details>
 
 <a id="DLM310447"></a>
 
@@ -11749,7 +12207,7 @@ the Electoral Commission must advise the Registrar of the electoral district in 
 
 (6) After receiving advice from the Electoral Commission under subsection (5) that, in relation to any person, either of the circumstances referred to in subsection (5) applies, the Registrar must,—
 
-- (a) if the person has applied to be (but is not yet) registered as an elector for the district, follow the procedure specified in [section 87A](#DLM3955636); or
+- (a) if the person has applied to be (but is not yet) registered as an elector for the district, follow the procedure specified in [section 87](#DLM3955636); or
 - (b) if the person is registered as an elector for the district and the name of the person is on the roll for the district, object under [section 96](#DLM309117) to the name of that person being on the roll for the district.
 
 <details><summary>Amendment history</summary>
@@ -11765,6 +12223,7 @@ the Electoral Commission must advise the Registrar of the electoral district in 
 - Section 263A(5): amended, on 17 August 2011, by [section 26(3)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367636) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(6): substituted, on 17 August 2011, by [section 26(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367636) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(6): amended, on 1 July 2012, by [section 52(18)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263A(6)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -11790,7 +12249,7 @@ the Electoral Commission must advise the Registrar of the electoral district in 
 (3) For the purposes of this section, a **specified agency** means—
 
 - (a) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
-- (b) the Ministry of Transport; and
+- (b) the Registrar of Motor Vehicles; and
 - (c) the New Zealand Transport Agency; and
 - (d) the Department of Internal Affairs.
 
@@ -11800,7 +12259,7 @@ the Electoral Commission must advise the Registrar of the electoral district in 
   - (i) beneficiary; or
   - (ii) student; or
   - (iii) borrower (as that term is defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
-- (b) in the case of the Ministry of Transport, in relation to motor vehicle registration:
+- (b) in the case of the Registrar of Motor Vehicles, in relation to motor vehicle registration:
 - (c) in the case of the New Zealand Transport Agency, in relation to driver licences:
 - (d) in the case of the Department of Internal Affairs, in relation to any persons—
   - (i) who obtain New Zealand citizenship under the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683); or
@@ -11808,16 +12267,21 @@ the Electoral Commission must advise the Registrar of the electoral district in 
 
 (5) If, in relation to any person, information is supplied to the Electoral Commission under subsection (4), the Electoral Commission may cause a comparison of that information to be made with any information that is held by the Electoral Commission and that relates to that person.
 
+(6) In this section, **Registrar of Motor Vehicles** has the same meaning as **Registrar** in [section 233(1)](../1998/110-land-transport-act-1998.md#DLM2214228) of the Land Transport Act 1998.
+
 <details><summary>Amendment history</summary>
 
 - Section 263B: inserted, on 28 February 2002, by [section 97](../2002/1-electoral-amendment-act-2002.md#DLM131130) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 263B(1): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263B(3)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 263B(3)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 263B(4): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263B(4)(a)(iii): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 263B(4)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 263B(4)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 263B(4)(d): substituted, on 17 August 2011, by [section 27](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367637) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263B(5): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263B(6): inserted, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -11892,6 +12356,11 @@ provided that this section shall not apply with respect to the presentation of a
 
 (6) If an adjusted amount has been rounded up in accordance with subsection (4) or (5), the adjustment to that amount made the following year must be based on the adjusted amount as it was before it was rounded up.
 
+(6A) If in any year a regulated period for a general election or a by-election commences before 1 July and ends on or after that date,—
+
+- (a) the adjustments to the amounts referred to in subsection (1) made by the Order in Council that commences on 1 July of that year do not apply in respect of that election or by-election; and
+- (b) the adjustments to the amounts referred to in subsection (1) made by the Order in Council of the previous year apply to that election or by-election.
+
 (7) In this section **CPI** means the Consumers Price Index All Groups published by Statistics New Zealand.
 
 2007 No 111 [s 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
@@ -11899,6 +12368,7 @@ provided that this section shall not apply with respect to the presentation of a
 <details><summary>Amendment history</summary>
 
 - Section 266A: inserted, on 1 January 2011, by [section 34](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926449) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 266A(6A): inserted, on 25 March 2014, by [section 43](../2014/8-electoral-amendment-act-2014.md#DLM5559850) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
 
@@ -12532,11 +13002,10 @@ An Electoral Commissioner, on behalf of the Electoral Commission, is required to
 
 Signed by Her Excellency the Governor-General at \[*place*\] on \[*date*\].
 
-CD,<br>Minister of Justice
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 3: substituted, on 28 February 2002, by [section 100(3)](../2002/1-electoral-amendment-act-2002.md#DLM131137) of the Electoral Amendment Act 2002 (2002 No 1).
+- Schedule 2 form 3: amended, on 25 March 2014, by [section 44(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559851) of the Electoral Amendment Act 2014 (2014 No 8).
 - Schedule 2 form 3: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Schedule 2 form 3: amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -12634,11 +13103,10 @@ An Electoral Commissioner, on behalf of the Electoral Commission, is required to
 
 Signed by Her Excellency, the Governor-General at \[*place*\] on \[*date*\].
 
-CD,<br>Minister of Justice
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 6: substituted, on 28 February 2002, by [section 100(4)](../2002/1-electoral-amendment-act-2002.md#DLM131137) of the Electoral Amendment Act 2002 (2002 No 1).
+- Schedule 2 form 6: amended, on 25 March 2014, by [section 44(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559851) of the Electoral Amendment Act 2014 (2014 No 8).
 - Schedule 2 form 6: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Schedule 2 form 6: amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -12656,10 +13124,9 @@ Pursuant to the Electoral Act 1993, I hereby authorise and direct the Electoral 
 
 Signed by Her Excellency, the Governor-General at \[*place*\] on \[*date*\].
 
-CD,<br>Minister of Justice
-
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 7: amended, on 25 March 2014, by [section 44(3)](../2014/8-electoral-amendment-act-2014.md#DLM5559851) of the Electoral Amendment Act 2014 (2014 No 8).
 - Schedule 2 form 7: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Schedule 2 form 7: amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Schedule 2 form 7: amended, on 28 February 2002, by [section 100(5)](../2002/1-electoral-amendment-act-2002.md#DLM131137) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -13467,6 +13934,54 @@ Proceedings relating to an existing right, interest, title, immunity, or duty, c
 
 2004 No 115 s 199
 
+**Electoral Amendment Act 2014**
+
+2014-03-24
+
+see section 2
+
+<a id="DLM6019400"></a>
+
+#### 1 Title
+
+This Act is the [Electoral Amendment Act 2014](../2014/8-electoral-amendment-act-2014.md#DLM5559701).
+
+<a id="DLM6019401"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 1 Amendments to principal Act
+
+<a id="DLM6019403"></a>
+
+#### 3 Principal Act
+
+This Part amends the Electoral Act 1993 (the **principal Act**).
+
+<a id="DLM6019407"></a>
+
+#### 46 Transitional provision for party logos registered before commencement date
+
+(1) If the logo of a political party was registered before the commencement date and on that date the political party is a registered political party, the logo of that party is deemed to be registered under section 71F.
+
+(2) If the logo of a political party was registered before the commencement date and on that date the political party is not a registered political party, the Electoral Commission must cancel the registration of the party logo.
+
+(3) If the Electoral Commission cancels the registration of a party logo under subsection (2), the Electoral Commission must, where practicable, give written notice of the cancellation to the secretary of the political party.
+
+(4) In this section, **commencement date** means the date on which this section comes into force.
+
+<a id="DLM6019409"></a>
+
+#### 47 Transitional provision for loans entered into on behalf of parties before commencement date
+
+(1) Nothing in Part 6B applies in respect of any loan entered into on behalf of a party before the commencement date.
+
+(2) To avoid doubt, nothing in section 214C or 214F relating to aggregations of loans applies to any loan entered into on behalf of a party before the commencement date.
+
+(3) In this section, **commencement date** means the date of commencement of this section.
+
 **Reprints notes**
 
 ### 1 General
@@ -13475,13 +13990,15 @@ This is a reprint of the Electoral Act 1993 that incorporates all the amendments
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral Amendment Act 2014](../2014/8-electoral-amendment-act-2014.md#DLM5559701) (2014 No 8)
 
 [Electoral Amendment Act 2013](../2013/115-electoral-amendment-act-2013.md#DLM5621800) (2013 No 115)
 
