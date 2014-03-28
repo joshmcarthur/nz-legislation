@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2013-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2014-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 November 2013
+**Version as at:** 28 March 2014
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 18th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -63,22 +63,12 @@ The following are declared to be participating agencies for the purposes of the 
 - (b) every Office of Parliament within the meaning of [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989:
 - (c) every registered bank within the meaning of [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989:
 - (d) every provider (within the meaning of [section 5](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378819) of the KiwiSaver Act 2006) of a scheme that is registered in the KiwiSaver schemes register established under [section 156](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379180) of that Act:
-- (e) each of the following bodies:
-  - (i) Consumer Financial Distribution Limited:
-  - (ii) GE Finance and Insurance:
-  - (iii) KlickEx Corporation Limited:
-  - (iv) NZForex Limited:
-  - (v) Partners Life Limited:
-  - (vi) Private Box Limited:
-  - (vii) Prometheus Finance Limited:
-  - (viii) Real Estate Institute of New Zealand Incorporated:
-  - (ix) Real Finance Limited:
-  - (x) Snapper Services Limited.
+- (e) each of the bodies listed in [Schedule 1](#DLM5025513).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(d): inserted, on 22 November 2013, by [regulation 4](455-electronic-identity-verification-amendment-regulations-2013.md#DLM5717008) of the Electronic Identity Verification Amendment Regulations 2013 (SR 2013/455).
-- Regulation 4(e): inserted, on 22 November 2013, by [regulation 4](455-electronic-identity-verification-amendment-regulations-2013.md#DLM5717008) of the Electronic Identity Verification Amendment Regulations 2013 (SR 2013/455).
+- Regulation 4(e): replaced, on 28 March 2014, by [regulation 4](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932907) of the Electronic Identity Verification Amendment Regulations 2014 (LI 2014/62).
 
 </details>
 
@@ -112,17 +102,70 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 
 (1) The Service may retain the information specified in [section 70(2)(b)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM4529016) of the Act for all electronic information credentials.
 
-(2) The period for which the Service may retain the information specified in [section 70(2)(b)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM4529016) of the Act following the cancellation or expiry of an electronic identity credential is the period specified in the second column of the table in the [Schedule](#DLM5025513), opposite to the provision of the Act specified in the first column under which the electronic identity credential expired or was cancelled.
+(2) The period for which the Service may retain the information specified in [section 70(2)(b)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM4529016) of the Act following the cancellation or expiry of an electronic identity credential is the period specified in the second column of the table in [Schedule 2](#DLM6019603), opposite to the provision of the Act specified in the first column under which the electronic identity credential expired or was cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): amended, on 28 March 2014, by [regulation 5](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932908) of the Electronic Identity Verification Amendment Regulations 2014 (LI 2014/62).
+
+</details>
 
 <a id="DLM5025513"></a>
 
-## Schedule Period for which Service may retain information following cancellation or expiry of electronic identity credential
+## Schedule 1 Other participating agencies
 
-[r 7](#DLM5025515)
+[r 4(e)](#DLM5025524)
 
-|  |  |
-| --- | --- |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 28 March 2014, by [regulation 6](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932909) of the Electronic Identity Verification Amendment Regulations 2014 (LI 2014/62).
+
+</details>
+
+Consumer Financial Distribution Limited
+
+Datacom Payment Manager Limited
+
+European Financial Services Limited
+
+First Credit Union
+
+GE Finance and Insurance
+
+Hospitality New Zealand Incorporated
+
+KlickEx Corporation Limited
+
+NZForex Limited
+
+Partners Life Limited
+
+Personal Information Management Limited
+
+Private Box Limited
+
+Prometheus Finance Limited
+
+Real Estate Institute of New Zealand Incorporated
+
+Real Finance Limited
+
+Snapper Services Limited
+
+<a id="DLM6019603"></a>
+
+## Schedule 2 Period for which Service may retain information following cancellation or expiry of electronic identity credential
+
+[r 7(2)](#DLM5025515)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 28 March 2014, by [regulation 6](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932909) of the Electronic Identity Verification Amendment Regulations 2014 (LI 2014/62).
+
+</details>
+
 | **Relevant provision of Act** | **Period** |
+| --- | --- |
 | [Section 10(1)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777865) | 11 years |
 | [Section 31](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777884) | 11 years |
 | [Section 33(1)(a)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM3967931) | 11 years |
@@ -131,7 +174,7 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 February 2013.
 
@@ -143,12 +186,14 @@ This is a reprint of the Electronic Identity Verification Regulations 2013 that 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electronic Identity Verification Amendment Regulations 2014](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932900) (LI 2014/62)
 
 [Electronic Identity Verification Amendment Regulations 2013](455-electronic-identity-verification-amendment-regulations-2013.md#DLM5717000) (SR 2013/455)
