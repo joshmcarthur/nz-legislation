@@ -9,11 +9,19 @@ assent: "2013-09-24"
 
 # Family Dispute Resolution Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/79-family-dispute-resolution-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/79/en/2014-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/79-family-dispute-resolution-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/79/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2014
 
 **Assent:** 24 September 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -36,6 +44,12 @@ OIC LI 2014/93 2014-03-31
 [Family Dispute Resolution Act 2013](#DLM5616800)
 
 re section 2(2): sections 12 and 13 come into force on 31 March 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 12 and 13 brought into force, on 31 March 2014, by the [Family Dispute Resolution Act Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/93-family-dispute-resolution-act-commencement-order-2014.md#DLM6000405) (LI 2014/93).
+
+</details>
 
 ### Preliminary provisions
 
@@ -106,7 +120,7 @@ This Act binds the Crown.
 - (a) every appointment of an FDR provider made by the organisation under [section 9(1)](#DLM5616834) continues during the suspension period; and
 - (b) all terms or conditions of an appointment continue to apply in respect of that appointment.
 
-(2) If the approval of an organisation as an approved dispute resolution organisation is cancelled under section 7,—
+(2) If the approval of an organisation as an approved dispute resolution organisation is cancelled under [section 7](#DLM5616830),—
 
 - (a) every appointment of an FDR provider made by the organisation under [section 9(1)](#DLM5616834) continues for a period of 6 months from the date of cancellation of the organisation's approval; and
 - (b) the Secretary may—
@@ -231,12 +245,20 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
   - (iii) has become disqualified from appointment as an FDR provider by reason of any matter prescribed by regulations made under paragraph (e):
   - (iv) has breached a term or condition on which the FDR provider's appointment was made.
 
-**Legislative history**
+**Reprints notes**
 
-2013-09-18 Divided from the Family Court Proceedings Reform Bill (Bill 90–2) by committee of the whole House as Bill 90–3F
+### 1 General
 
-2013-09-19 Third reading
+This is a reprint of the Family Dispute Resolution Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-09-24 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Family Dispute Resolution Act Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/93-family-dispute-resolution-act-commencement-order-2014.md#DLM6000405) (LI 2014/93)
