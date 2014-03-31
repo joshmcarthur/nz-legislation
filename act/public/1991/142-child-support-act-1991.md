@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2014
+**Version as at:** 31 March 2014
 
 **Assent:** 18 December 1991
 
@@ -4873,6 +4873,11 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 
 (1) A party to the proceeding may appeal to the High Court against an order or declaration of a Family Court made under this Act.
 
+(1AA) However, no appeal may be made to the High Court under subsection (1) in relation to a decision under—
+
+- (a) [section 226](#DLM257338) to appoint a lawyer to represent a child; or
+- (b) [section 226A](#DLM6026506) to appoint, or to direct the Registrar to appoint, a lawyer to assist the court.
+
 (1A) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 (2) On the *ex parte* application of the appellant, the Family Court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
@@ -4902,6 +4907,7 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 120(1): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(1AA): inserted, on 31 March 2014, by [section 4](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615609) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
 - Section 120(1A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(2A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
@@ -7299,28 +7305,113 @@ No action, prosecution, or other proceeding under, or arising out of, this Act s
 
 <a id="DLM257338"></a>
 
-#### 226 Appointment of barrister or solicitor to assist court or represent children
+#### 226 Appointment of lawyer to represent child in proceedings
 
-(1) In any proceeding under this Act (not being criminal proceedings) a court may, if the court is satisfied that it is necessary or desirable to do so, appoint a barrister or solicitor—
+(1) In any proceedings under this Act (other than criminal proceedings), a court may appoint a lawyer to represent any child who is—
 
-- (a) to assist the court; or
-- (b) to represent any child who is the subject of or who is otherwise a party to the proceeding.
+- (a) the subject of the proceedings; or
+- (b) a party to the proceedings.
 
-(2) A barrister or solicitor appointed under this section may call any person as a witness in the proceeding, and may cross-examine witnesses called by any party to the proceeding or by the court.
-
-(3) The fees and expenses of any barrister or solicitor appointed under this section shall, in accordance with regulations made under this Act, be paid out of a Crown Bank Account from money appropriated by Parliament for the purpose.
-
-(4) The bill of costs rendered by a barrister or solicitor appointed under this section shall be given to the Registrar of the court in which the proceeding was heard and the Registrar may tax the bill of costs.
-
-(5) If the barrister or solicitor is dissatisfied with the decision of the Registrar as to the amount of the bill of costs, that person may within 14 days after the date of the decision apply to a Family Court Judge to review the decision; and the Judge may thereupon make such order varying or confirming the decision as the Judge considers fair and reasonable.
-
-(6) Notwithstanding subsection (3), the court may, if it thinks proper, order any party to the proceeding to refund to the Crown such amount as the court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall then be enforceable in the same manner as a judgment given by the District Court in any civil proceeding.
-
-1980 No 94 [s 162](../1980/94-family-proceedings-act-1980.md#DLM41840)
+(2) An appointment under subsection (1) may be made only if the court is satisfied that the appointment is necessary or desirable.
 
 <details><summary>Amendment history</summary>
 
-- Section 227(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 226: replaced, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+
+</details>
+
+<a id="DLM6026506"></a>
+
+#### 226A Appointment of lawyer to assist court
+
+In any proceedings under this Act (other than criminal proceedings), a court may—
+
+- (a) appoint a lawyer to assist the court; or
+- (b) direct the Registrar of the court to appoint a lawyer to assist the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 226A: inserted, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+
+</details>
+
+<a id="DLM6026507"></a>
+
+#### 226B Fees and expenses of lawyer appointed under section 226 or 226A
+
+(1) The fees and expenses of a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506) must—
+
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(2) An invoice rendered by a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+
+(3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
+
+(4) Where in any proceedings a lawyer has been appointed under [section 226](#DLM257338) or [226A](#DLM6026506) and the fees and expenses relating to that appointment have been paid under subsection (1), the court must make an order under [section 226C](#DLM6026508), unless the court declines to do so in accordance with that section.
+
+(5) However, no order under [section 226C](#DLM6026508) may be made—
+
+- (a) against the Crown, whether acting through the department for the time being responsible for the administration of this Act or otherwise; or
+- (b) in respect of an appointment under [section 226A](#DLM6026506), where a lawyer has been appointed under that section to provide to the court independent legal advice on any complex legal issue.
+
+<details><summary>Amendment history</summary>
+
+- Section 226B: inserted, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+
+</details>
+
+<a id="DLM6026508"></a>
+
+#### 226C Order requiring reimbursement of costs payments
+
+(1) An order referred to in [section 226B(4)](#DLM6026507) must require the parties to reimburse to the Crown the prescribed proportion of the amount paid by the Crown, under section 226B(1)(b), in respect of the fees and expenses of a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506).
+
+(2) Despite subsection (1), the court may decline to make an order against a party if satisfied that the order would cause serious hardship to the party or to a dependent child of the party.
+
+(3) Each party against whom an order is made under subsection (1) must pay an equal share of the prescribed proportion.
+
+(4) Despite subsection (3), if the court is satisfied that, in view of the circumstances of the case, including the conduct of any party, it would be inappropriate to require a party to pay the amount payable in accordance with that subsection, the court may substitute, for that party, a different amount not exceeding the prescribed proportion.
+
+(5) In this section,—
+
+**dependent child,** in relation to a party, means a child whose day-to-day care is substantially the responsibility of the party
+
+**prescribed proportion** means the same proportion that is prescribed by regulations made under [section 147](../2004/90-care-of-children-act-2004.md#DLM317981) of the Care of Children Act 2004 for the purposes of section 135A of that Act
+
+**serious hardship**, in relation to a party or a dependent child of the party,—
+
+- (a) includes significant financial difficulties that arise because of—
+  - (i) the party's inability to meet minimum living expenses according to normal community standards; or
+  - (ii) the cost of medical treatment for an illness or injury of the party or a dependent child of the party; or
+  - (iii) a serious illness suffered by the party or by a dependent child of the party; or
+  - (iv) the cost of education for a dependent child of the party:
+- (b) does not include significant financial difficulties that arise because—
+  - (i) the social activities and entertainment of the party or those of a dependent child of the party may be limited; or
+  - (ii) the party is unable to afford goods or services that are expensive or of a high quality or standard according to normal community standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 226C: inserted, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+
+</details>
+
+<a id="DLM6026515"></a>
+
+#### 226D Enforcement of orders made under section 226C
+
+(1) The amount that a party is ordered to reimburse under [section 226C](#DLM6026508) is a debt due to the Crown by that party and may be enforced in a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+
+(2) Despite section 113 or 123 of the District Courts Act 1947 or [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
+
+- (a) is to be added to the amount sought to be enforced; and
+- (b) must be paid to the Registrar of the court out of any proceeds that result from the enforcement.
+
+(3) For the purposes of [section 14(1)(b)](../1950/54-crown-proceedings-act-1950.md#DLM261944) of the Crown Proceedings Act 1950, the Secretary for Justice may, on behalf of the Crown, enforce a debt under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 226D: inserted, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
 
 </details>
 
@@ -7338,9 +7429,13 @@ No action, prosecution, or other proceeding under, or arising out of, this Act s
 
 #### 228 Evidence
 
-In any proceeding under this Act (other than criminal proceedings), and whether by way of hearing in the first instance or by way of appeal, or otherwise, the court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
+<details><summary>Amendment history</summary>
 
-1980 No 94 [s 164](../1980/94-family-proceedings-act-1980.md#DLM41847)
+- Section 228: repealed, on 31 March 2014, by [section 17A(c)](../1980/161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM257341"></a>
 
@@ -7398,9 +7493,17 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 #### 232 Costs
 
-In any proceeding under this Act the court may make such order as to costs as it thinks fit but all costs awarded against the Commissioner shall be payable out of public money appropriated by Parliament and not otherwise.
+(1) In any proceeding under this Act the court may make such order as to costs as it thinks fit but all costs awarded against the Commissioner shall be payable out of public money appropriated by Parliament and not otherwise.
+
+(2) This section is subject to [section 226B(4)](#DLM6026507).
 
 1964 No 136 [s 27W](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1980 No 157 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 232(2): inserted, on 31 March 2014, by [section 6](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615626) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+
+</details>
 
 <a id="DLM257347"></a>
 
@@ -7451,7 +7554,7 @@ In any proceeding under this Act the court may make such order as to costs as it
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (ca) *\[Repealed\]*
-- (d) prescribing the fees and expenses payable to any barrister or solicitor appointed under [section 226](#DLM257338):
+- (d) *\[Repealed\]*
 - (e) prescribing the duties and functions of officers and other persons appointed or employed under this Act:
 - (f) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amount of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500:
 - (g) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
@@ -7466,6 +7569,7 @@ In any proceeding under this Act the court may make such order as to costs as it
 - Section 235(1)(b): repealed, on 26 September 2006, by [section 44](../2006/42-child-support-amendment-act-2006.md#DLM381372) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 235(1)(c): repealed, on 24 July 1999, by [section 35(1)(a)](../1999/81-child-support-amendment-act-1999.md#DLM31265) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 235(1)(ca): repealed, on 24 July 1999, by [section 17(2)](../1999/81-child-support-amendment-act-1999.md#DLM31246) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 235(1)(d): repealed, on 31 March 2014, by [section 7](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615627) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
 - Section 235(2): repealed, on 26 September 2006, by [section 44](../2006/42-child-support-amendment-act-2006.md#DLM381372) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 235(3): repealed, on 24 July 1999, by [section 35(1)(b)](../1999/81-child-support-amendment-act-1999.md#DLM31265) of the Child Support Amendment Act 1999 (1999 No 81).
 
@@ -8064,6 +8168,35 @@ child support under a formula assessment shall, notwithstanding [section 18](#DL
 <details><summary>Amendment history</summary>
 
 - Section 268 heading: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+
+</details>
+
+### Child Support Amendment Act (No 3) 2013
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [section 8](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615628) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+
+</details>
+
+<a id="DLM6026526"></a>
+
+#### 268A Transitional provision for proceedings commenced before commencement of Child Support Amendment Act (No 3) 2013 but not completed
+
+(1) This section applies to proceedings under this Act that were commenced before the date of commencement of the [Child Support Amendment Act (No 3) 2013](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615603) but were not by that date completed (a **pending proceeding**).
+
+(2) The following provisions do not apply to a pending proceeding:
+
+- (a) [section 226A](#DLM6026506):
+- (b) [section 226B](#DLM257320):
+- (c) [section 226C](#DLM6026508):
+- (d) [section 226D](#DLM6026515).
+
+(3) [Section 226](#DLM257338), as in force immediately before the date of commencement of the [Child Support Amendment Act (No 3) 2013](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615603), continues to apply to a pending proceeding with any necessary modifications as if the Child Support Amendment Act (No 3) 2013 had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 268A: inserted, on 31 March 2014, by [section 8](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615628) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
 
 </details>
 
@@ -8834,6 +8967,8 @@ Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
+[Child Support Amendment Act (No 3) 2013](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615603) (2013 No 75)
+
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
@@ -8947,3 +9082,5 @@ Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134): section 2(2)
 Child Support Amendment Act 1992 (1992 No 7)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
+
+Family Courts Act 1980 (1980 No 161): [section 17A(c)](../1980/161-family-courts-act-1980.md#DLM6025517)
