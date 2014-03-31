@@ -9,15 +9,15 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 31 March 2014
 
 **Assent:** 12 March 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1258,40 +1258,84 @@ shall be a charge upon the property, but so that no right of sale during the lif
 
 <a id="DLM127087"></a>
 
-#### 65 Appointment of barrister or solicitor by court or Registrar
+#### 65 Appointment of lawyer to represent person in respect of whom application made
 
-(1) On an application for the exercise of the court's jurisdiction under this Act, a court or the Registrar of a court must appoint a barrister or solicitor to represent the person in respect of whom the application is made, unless the court or the Registrar is satisfied that the person has retained or will retain a barrister or solicitor.
+(1) On an application for the exercise of the court's jurisdiction under this Act, a court or the Registrar of a court must appoint a lawyer to represent the person in respect of whom the application is made, unless the court or the Registrar is satisfied that the person has retained or will retain a lawyer.
 
-(2) So far as may be practicable, it shall be the duty of the barrister or solicitor appointed under subsection (1) to—
+(2) So far as may be practicable, it shall be the duty of the lawyer appointed under subsection (1) to—
 
 - (a) contact the person in respect of whom the application is made, explain to that person the nature and purpose of the application, and ascertain and give effect to that person's wishes in respect of the application; and
 - (b) evaluate the solutions for the problem for which an order is sought submitted by other parties to the proceedings, taking account of the need to find a solution that—
   - (i) makes the least restrictive intervention possible in the life of the person in respect of whom the application is made, having regard to the degree of incapacity or incompetence of that person; and
   - (ii) enables or encourages the person in respect of whom the application is made to develop and exercise such capacity or competence that the person may have to the greatest extent possible.
 
-(3) Without limiting anything in the preceding provisions of this section, in respect of any application for the exercise of the court's jurisdiction under this Act, a court may appoint, or direct the Registrar of the court to appoint, a barrister or solicitor to assist the court.
+(3) *\[Repealed\]*
 
-(4) A barrister or solicitor appointed under this section may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the person in respect of whom the application is made or by the court.
+(4) A lawyer appointed under this section may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the person in respect of whom the application is made or by the court.
 
-(5) Fees for professional services provided by barristers or solicitors appointed under this section, and reasonable expenses incurred,—
+(5) Fees for professional services provided by lawyers appointed under this section, and reasonable expenses incurred,—
 
 - (a) may be determined in accordance with regulations made under this Act; and
 - (b) are payable out of public money appropriated by Parliament for the purpose.
 
-(6) The bill of costs rendered by a barrister or solicitor appointed under this section shall be given to the Registrar of the court in which the proceedings were heard, and the Registrar may tax the bill of costs.
+(6) An invoice rendered by a lawyer appointed under this section for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
 
-(7) If the barrister or solicitor is dissatisfied with the decision of the Registrar as to the amount of the bill, the barrister or solicitor may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
+(7) If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the invoice, the lawyer may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
 
 (8) Notwithstanding subsection (5), the court shall have regard to the means of any party to the proceedings or the person in respect of whom the application is made, and shall, if it thinks proper, order any party or the person to refund to the Crown such amount as the court specifies in respect of any fees or expenses paid under that subsection; and the amount ordered to be refunded shall be a debt due to the Crown by that party or by that person and shall be recoverable accordingly in any court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
-- Section 65 heading: amended, on 18 May 2009, by [section 4(1)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65 heading: replaced, on 31 March 2014, by [section 4(1)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65(1): amended, on 31 March 2014, by [section 4(2)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(1): amended, on 18 May 2009, by [section 4(2)(a)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Section 65(1): amended, on 18 May 2009, by [section 4(2)(b)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(2): amended, on 31 March 2014, by [section 4(2)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65(3): repealed, on 31 March 2014, by [section 4(3)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(3): amended, on 18 May 2009, by [section 4(3)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(4): amended, on 31 March 2014, by [section 4(2)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(5): substituted, on 1 July 1994, by section 7 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 65(5): amended, on 31 March 2014, by [section 4(4)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(5)(b): substituted, on 3 June 1998, by [section 2](../1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md#DLM426829) of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
+- Section 65(6): replaced, on 31 March 2014, by [section 4(5)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65(7): amended, on 31 March 2014, by [section 4(2)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65(7): amended, on 31 March 2014, by [section 4(6)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+
+</details>
+
+<a id="DLM6027518"></a>
+
+#### 65A Appointment of lawyer to assist court
+
+In any proceedings under this Act, a court may—
+
+- (a) appoint a lawyer to assist the court; or
+- (b) direct the Registrar of the court to appoint a lawyer to assist the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 31 March 2014, by [section 5](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617509) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+
+</details>
+
+<a id="DLM6027519"></a>
+
+#### 65B Payment of lawyer appointed under section 65A
+
+(1) The fees and expenses of any lawyer appointed under [section 65A](#DLM6027518) must—
+
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(2) An invoice rendered by a lawyer appointed under [section 65A](#DLM6027518) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+
+(3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
+
+(4) Where the fees and expenses of a lawyer appointed under [section 65A](#DLM6027518) have been paid under subsection (1)(b), the court may, if it thinks it appropriate, order a party to the proceedings to refund to the Crown an amount that the court specifies in respect of those fees and expenses, and the amount ordered to be refunded is a debt due to the Crown by that party and, in default of payment of that amount, payment may be enforced, by order of a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+
+<details><summary>Amendment history</summary>
+
+- Section 65B: inserted, on 31 March 2014, by [section 5](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617509) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 
 </details>
 
@@ -1437,10 +1481,10 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 (3) A copy of any report obtained under this section shall be given by the Registrar of the court to—
 
-- (a) the barrister or solicitor for each party to the proceedings and for the person in respect of whom the application is made or, if any party is not represented by a barrister or solicitor, to that party; and
-- (b) any barrister or solicitor appointed under [section 65(3)](#DLM127087).
+- (a) the lawyer for each party to the proceedings and for the person in respect of whom the application is made or, if any party is not represented by a lawyer, to that party; and
+- (b) any lawyer appointed under [section 65A](#DLM6027518).
 
-(4) A report given to a barrister or solicitor under subsection (3) shall not be given or be shown to the person for whom the barrister or solicitor is acting if the court so orders.
+(4) A report given to a lawyer under subsection (3) shall not be given or be shown to the person for whom the lawyer is acting if the court so orders.
 
 (5) Fees for reports prepared pursuant to a request under subsection (1), and reasonable expenses incurred,—
 
@@ -1449,7 +1493,7 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 (5A) Any amount of any fees and expenses ordered to be paid by any party under subsection (5)(b) shall, if paid by the Crown, be a debt due to the Crown by that party and, in default of payment of the amount, payment thereof may be enforced, by order of a District Court or the High Court as the case may require, in the same manner as a judgment of that court.
 
-(6) Any party to the proceedings, or the person in respect of whom the application is made, or any barrister or solicitor appointed under [section 65(3)](#DLM127087) may tender evidence on any matter referred to in any such report.
+(6) Any party to the proceedings, or the person in respect of whom the application is made, or any lawyer appointed under [section 65A](#DLM6027518) may tender evidence on any matter referred to in any such report.
 
 (7) The court may call the person making the report as a witness, either of its own motion or on the application of any party or the person in respect of whom the application is made.
 
@@ -1457,9 +1501,15 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 - Section 76(1): substituted, on 18 May 2009, by [section 5(1)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304108) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Section 76(2): amended, on 18 May 2009, by [section 5(2)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304108) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 76(3)(a): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(3)(b): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(3)(b): amended, on 31 March 2014, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(4): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 76(5): substituted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 76(5)(b): substituted, on 3 June 1998, by [section 3](../1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md#DLM426830) of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
 - Section 76(5A): inserted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 76(6): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 76(6): amended, on 31 March 2014, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 
 </details>
 
@@ -1467,7 +1517,13 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 #### 77 Evidence
 
-In any proceedings under this Act, whether by way of hearing in the first instance or by way of appeal or otherwise, a court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
+<details><summary>Amendment history</summary>
+
+- Section 77: repealed, on 31 March 2014, by [section 17A(i)](../1980/161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM127509"></a>
 
@@ -1477,7 +1533,7 @@ In any proceedings under this Act, whether by way of hearing in the first instan
 
 (2) A witness called by a court under this section shall have the same privilege to refuse to answer any question as the witness would have if the witness had been called by a party to the proceedings.
 
-(3) A witness called by a court under this section may be examined and re-examined by the court, or by any barrister or solicitor assisting the court, and may be cross-examined by or on behalf of any party to the proceedings or the person in respect of whom the application is made.
+(3) A witness called by a court under this section may be examined and re-examined by the court and may be cross-examined by or on behalf of any party to the proceedings or the person in respect of whom the application is made.
 
 (4) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
@@ -1485,6 +1541,7 @@ In any proceedings under this Act, whether by way of hearing in the first instan
 
 <details><summary>Amendment history</summary>
 
+- Section 78(3): amended, on 31 March 2014, by [section 7](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617513) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 78(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 78(5): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
@@ -1501,7 +1558,7 @@ In any proceedings under this Act, whether by way of hearing in the first instan
 - (c) lawyers representing parties to the proceedings:
 - (d) the person in respect of whom the application is made:
 - (e) the lawyer representing the person in respect of whom the application is made:
-- (f) a barrister or solicitor appointed under [section 65(3)](#DLM127087) to assist the court:
+- (f) a lawyer appointed under [section 65A](#DLM6027518) to assist the court:
 - (g) witnesses:
 - (h) accredited news media reporters:
 - (i) persons whom the Judge permits to be present as support persons for any person described in paragraphs (b) and (d):
@@ -1526,6 +1583,7 @@ In any proceedings under this Act, whether by way of hearing in the first instan
 <details><summary>Amendment history</summary>
 
 - Section 79: substituted, on 18 May 2009, by [section 6](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304109) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 79(1)(f): replaced, on 31 March 2014, by [section 8](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617514) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 
 </details>
 
@@ -1762,7 +1820,13 @@ the court may order that the order be discharged.
 
 #### 88 Procedure on review
 
-On any application for the review of any personal order or property order, the provisions of [sections 63 to 65](#DLM127084) and [74 to 81](#DLM127502), so far as they are applicable and with any necessary modifications, shall apply.
+On any application for the review of any personal order or property order, the provisions of [sections 63 to 65A](#DLM127084) and [74 to 81](#DLM127502), so far as they are applicable and with any necessary modifications, shall apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: amended, on 31 March 2014, by [section 9](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617515) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+
+</details>
 
 <a id="DLM127540"></a>
 
@@ -2778,7 +2842,7 @@ Rules may be made regulating the practice and procedure of courts in proceedings
 
 The Governor-General may from time to time, by Order in Council, make regulations—
 
-- (a) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by barristers and solicitors appointed under [section 65](#DLM127087), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
+- (a) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 65](#DLM127087), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (b) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of the preparation of reports requested pursuant to [section 76](#DLM127504), which fees and expenses may differ according to the type of report and the time spent, and according to whether or not professional services are to be available in a specified number of proceedings during a specified period:
 - (ba) prescribing forms for enduring powers of attorney for the purposes of [Part 9](#DLM127554):
 - (bb) prescribing forms for certificates for the purposes of the witnessing requirements in [section 94A(7)](#DLM1634655):
@@ -2790,6 +2854,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Section 112: substituted, on 1 July 1994, by section 12 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 112(a): amended, on 31 March 2014, by [section 10](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617516) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 112(ba): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 112(bb): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 112(bc): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
@@ -2940,7 +3005,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
   provided that the manager shall not, without the consent of the court, grant a lease or sublease for a term of more than 10 years or a lease or sublease with a right or rights of renewal if the aggregate duration of the original and of the renewed terms could exceed 10 years; and shall not, without the consent of the court, grant a lease with an optional or compulsory purchasing clause in any case where the value (as determined in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956) of the property to be leased or of the share or interest of the person therein exceeds the specified sum at the time of the granting of the lease:
 
 - (s) accept the surrender of any lease, sublease, or tenancy:
-- (t) accept a lease, sublease, or tenancy of any property, or a renewal of a lease, sublease, or tenancy, at such rent, on such terms, and subject to such convenants and conditions as the manager thinks fit:
+- (t) accept a lease, sublease, or tenancy of any property, or a renewal of a lease, sublease, or tenancy, at such rent, on such terms, and subject to such covenants and conditions as the manager thinks fit:
 - (u) surrender any lease, sublease, or tenancy:
 - (v) in the name and on behalf of the person subject to a property order exercise any option to purchase property conferred on the person:
 
@@ -3131,13 +3196,15 @@ This is a reprint of the Protection of Personal and Property Rights Act 1988 tha
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Protection of Personal and Property Rights Amendment Act 2013](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617503) (2013 No 83)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
@@ -3192,3 +3259,5 @@ Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [section 36(5)](
 Protection of Personal and Property Rights Amendment Act 1989 (1989 No 133)
 
 Public Finance Act 1989 (1989 No 44): [sections 83(7)](../1989/44-public-finance-act-1989.md#DLM163167), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+
+Family Courts Act 1980 (1980 No 161): [section 17A(i)](../1980/161-family-courts-act-1980.md#DLM6025517)
