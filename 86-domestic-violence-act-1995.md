@@ -9,15 +9,15 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2013-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2013
+**Version as at:** 31 March 2014
 
 **Assent:** 15 December 1995
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -37,8 +37,8 @@ An Act to provide greater protection from domestic violence
 
 <details><summary>Amendment history</summary>
 
-- Section 1: Domestic Violence Act 1995 (except section 29 and sections 108–120 of Part 6 came into force only for certain purposes), brought into force, on 1 July 1996, by the [Domestic Violence Act Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/142-domestic-violence-act-commencement-order-1996.md) (SR 1996/142).
-- Section 1: sections 108–120 brought into force for certain purposes, on 15 December 1998, by the [Domestic Violence Act Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md) (SR 1998/343).
+- Section 1: this Act (but section 29 only to the extent that it authorises the provision of programmes to persons who are not children, and sections 108–120 only for the purposes of the public registers maintained under the public register provisions specified in this order) brought into force, on 1 July 1996, by the [Domestic Violence Act Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/142-domestic-violence-act-commencement-order-1996.md) (SR 1996/142).
+- Section 1: sections 108–120 brought into force only for the purposes of the public registers maintained under the public register provisions specified in this order, on 15 December 1998, by the [Domestic Violence Act Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md) (SR 1998/343).
 
 </details>
 
@@ -68,6 +68,8 @@ In this Act, unless the context otherwise requires,—
 **child** means a person who is under the age of 17 years; but does not include a person who is or has been married or in a civil union or a de facto relationship
 
 **child of the applicant’s family** means a child who ordinarily or periodically resides with the applicant (whether or not the child is a child of the applicant and the respondent or of either of them)
+
+**contact** has the meaning given to it by [section 8](../2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004
 
 **country** includes any State, territory, province, or other part of a country
 
@@ -124,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 - (b) any state or territory of Australia; or
 - (c) any other country outside New Zealand that is declared, by Order in Council made under [section 105](#DLM372489), to be a prescribed foreign country
 
-**programme**, means a programme—
+**programme** means a programme—
 
 - (a) that is for the time being approved in accordance with regulations made under this Act; and
 - (b) that is provided by a programme provider; and
@@ -192,12 +194,13 @@ and **tenancy** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2 **child**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 **contact**: inserted, on 31 March 2014, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 2 **day-to-day care**: inserted, on 16 November 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
-- Section 2 **family member** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 **family member** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **family member** paragraph (c): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2 **lawyer**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2 **parenting order**: inserted, on 16 November 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
-- Section 2 **partner**: substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 **partner**: replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **representative** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **Secretary**: amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
@@ -350,7 +353,7 @@ Any application for a protection order may seek—
 
 #### 9 Applications by minors
 
-(1) Subject to subsections (2) (2A) and (4), a minor may make an application for a protection order under this Act.
+(1) Subject to subsections (2), (2A), and (4), a minor may make an application for a protection order under this Act.
 
 (2) A minor under 16 years of age must make the application for a protection order by a representative pursuant to rules of court.
 
@@ -373,7 +376,7 @@ must make the application on his or her own behalf, without a next friend or gua
 - Section 9(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 9(2A): inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 9(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 9(4)(a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 9(4)(a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -570,8 +573,8 @@ A court must not decline to make a protection order merely because of the existe
 
 - Section 16(1A): inserted, on 16 November 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 - Section 16(1B): inserted, on 16 November 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
-- Section 16(5): added, on 16 November 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
-- Section 16(6): added, on 16 November 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 16(5): inserted, on 16 November 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 16(6): inserted, on 16 November 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 
 </details>
 
@@ -620,7 +623,8 @@ Where the court grants an application for a protection order, it must not also m
   - (i) as is reasonably necessary in any emergency; or
   - (ii) as is permitted under any order or written agreement relating to the role of providing day-to-day care for, or contact with, or custody of any minor; or
   - (iii) as is permitted under any special condition of the protection order; or
-  - (iv) as is necessary for the purposes of attending a family group conference within the meaning of [section 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
+  - (iv) as is necessary for the purposes of attending a family group conference within the meaning of [section 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989; or
+  - (v) as is necessary for the purposes of attending a settlement conference convened under [section 46Q](../2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
 (3) Where, pursuant to a direction made under [section 17](#DLM372152), a protection order applies against an associated respondent, the provisions of this section apply, with all necessary modifications, in respect of the associated respondent.
 
@@ -632,6 +636,8 @@ Where the court grants an application for a protection order, it must not also m
 
 - Section 19(2)(e): amended, on 28 October 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Section 19(2)(e)(ii): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 19(2)(e)(iv): amended, on 31 March 2014, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 19(2)(e)(v): inserted, on 31 March 2014, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 
 </details>
 
@@ -1118,8 +1124,8 @@ Where, in any direction made under [section 32](#DLM372172), the court states, p
 
 <details><summary>Amendment history</summary>
 
-- Section 36(2): substituted, on 16 November 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
-- Section 36(3): substituted, on 16 November 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 36(2): replaced, on 16 November 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 36(3): replaced, on 16 November 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 
 </details>
 
@@ -1316,7 +1322,7 @@ Fees for programmes provided pursuant to [section 29](#DLM372169) or [section 32
 
 <details><summary>Amendment history</summary>
 
-- Section 44(b): substituted, on 3 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) of the Domestic Violence Amendment Act 1998 (1998 No 41).
+- Section 44(b): replaced, on 3 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) of the Domestic Violence Amendment Act 1998 (1998 No 41).
 
 </details>
 
@@ -1426,7 +1432,7 @@ as they apply in relation to the making of an application for a protection order
 
 <details><summary>Amendment history</summary>
 
-- Section 49: substituted, on 28 October 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 49: replaced, on 28 October 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Section 49(3): amended, on 25 September 2013, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 49(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1458,7 +1464,7 @@ Where a protection order is in force, any constable may arrest, without warrant,
 
 <details><summary>Amendment history</summary>
 
-- Section 50: substituted, on 28 October 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 50: replaced, on 28 October 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 
 </details>
 
@@ -1866,7 +1872,7 @@ apply to the court for an order for the possession and use of all or any of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 66: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1982,8 +1988,8 @@ must make the application on his or her own behalf, without a next friend or gua
 <details><summary>Amendment history</summary>
 
 - Section 71 heading: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 71(1)(a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 71(2): added, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 71(1)(a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 71(2): inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2170,7 +2176,7 @@ as if the minor were of full age.
 
 <details><summary>Amendment history</summary>
 
-- Section 80(1)(b): substituted, on 16 November 2011, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 80(1)(b): replaced, on 16 November 2011, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 
 </details>
 
@@ -2204,22 +2210,31 @@ as if the minor were of full age.
   - (i) in any proceedings on an application made, on behalf of that person, in accordance with [section 11(2)](#DLM372141), for any order under this Act; or
   - (ii) in any proceedings relating to or arising out of an order made, under this Act, on any such application made on that person’s behalf.
 
-(2) A lawyer appointed under this section may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the court.
+(2) A lawyer appointed under subsection (1)(c) may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the court.
 
-(3) Fees for professional services provided by lawyers appointed under this section, and reasonable expenses incurred,—
+(2A) The fees and expenses of a lawyer appointed under subsection (1)(a) or (b) must—
 
-- (a) may be determined in accordance with regulations made under this Act; and
-- (b) are payable out of public money appropriated by Parliament for the purpose.
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(4) The bill of costs rendered by a lawyer appointed under this section must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may tax the bill of costs.
+(3) The fees and expenses of a lawyer appointed under subsection (1)(c) must—
 
-(5) If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the bill, the lawyer may, within 14 days after the date of the decision, apply to a Judge of the court to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
+- (a) be determined in accordance with regulations made under this Act or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(4) An invoice rendered by a lawyer appointed under this section for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+
+(5) If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the invoice, the lawyer may, within 14 days after the date of the decision, apply to a Judge of the court to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
 
 1968 No 63 s 30; 1983 No 76 s 3; 1994 No 35 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 81(3)(b): substituted, on 3 June 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) of the Domestic Violence Amendment Act 1998 (1998 No 41).
+- Section 81(2): amended, on 31 March 2014, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 81(2A): inserted, on 31 March 2014, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 81(3): replaced, on 31 March 2014, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 81(4): replaced, on 31 March 2014, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 81(5): amended, on 31 March 2014, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 
 </details>
 
@@ -2298,7 +2313,7 @@ as if the minor were of full age.
 - Section 83(1)(da): inserted, on 16 November 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 - Section 83(1)(fa): inserted, on 18 May 2009, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
 - Section 83(3): amended, on 18 May 2009, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
-- Section 83(5): substituted, on 18 May 2009, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
+- Section 83(5): replaced, on 18 May 2009, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
 
 </details>
 
@@ -2306,9 +2321,13 @@ as if the minor were of full age.
 
 #### 84 Evidence
 
-In any proceedings under this Act (other than criminal proceedings), and whether by way of hearing in the first instance or by way of appeal, or otherwise, the court may receive any evidence that it thinks fit, whether or not it is otherwise admissible in a court of law.
+<details><summary>Amendment history</summary>
 
-1982 No 120 s 33
+- Section 84: repealed, on 31 March 2014, by [section 17A(e)](../1980/161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM372460"></a>
 
@@ -2414,9 +2433,9 @@ Where any person serves a copy of a protection order, or a copy of any order var
 <details><summary>Amendment history</summary>
 
 - Section 91(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 91(1): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 91(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 91(3): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 91(1): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 91(2): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 91(3): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 91(3A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 
 </details>
@@ -2829,7 +2848,7 @@ Nothing in this Part limits or affects—
 
 <details><summary>Amendment history</summary>
 
-- Section 117(b): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 117(b): replaced, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -3078,9 +3097,9 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124H Prompt service of Police safety order required
 
-(1) An order issued under section 124B must be served by a constable as soon as practicable on the person against whom the order is issued.
+(1) An order issued under [section 124B](#DLM3071011) must be served by a constable as soon as practicable on the person against whom the order is issued.
 
-(2) If an order issued under section 124B has not been served within 48 hours from the time of issue, the order lapses.
+(2) If an order issued under [section 124B](#DLM3071011) has not been served within 48 hours from the time of issue, the order lapses.
 
 <details><summary>Amendment history</summary>
 
@@ -3092,9 +3111,9 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124I Detention by constable
 
-(1) A constable who is proposing to issue a Police safety order under section 124B against any person may detain that person for a period, not exceeding 2 hours, that may be necessary to enable the constable to do 1 or more of the following:
+(1) A constable who is proposing to issue a Police safety order under [section 124B](#DLM3071011) against any person may detain that person for a period, not exceeding 2 hours, that may be necessary to enable the constable to do 1 or more of the following:
 
-- (a) obtain authorisation under section 124B(3) to issue the order:
+- (a) obtain authorisation under [section 124B(3)](#DLM3071011) to issue the order:
 - (b) issue the order:
 - (c) serve the order.
 
@@ -3141,7 +3160,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 (2) An order continues in force for the period specified in the order, but that period must not exceed 5 days.
 
-(3) In considering the period to be specified in the order, the qualified constable must have regard to the matters set out in section 124B(2).
+(3) In considering the period to be specified in the order, the qualified constable must have regard to the matters set out in [section 124B(2)](#DLM3071011).
 
 <details><summary>Amendment history</summary>
 
@@ -3161,9 +3180,9 @@ On the issue of an order, and for the period that the order is in force,—
 (2) If this subsection applies, a constable may take the person into custody by—
 
 - (a) using such force as is reasonably necessary; or
-- (b) executing a warrant to arrest issued in respect of that person under section 124O(1)(a).
+- (b) executing a warrant to arrest issued in respect of that person under [section 124O(1)(a)](#DLM3071038).
 
-(3) Where a person has been taken into custody under subsection (2), the constable may apply to a District Court, by making a complaint in the prescribed form, for a direction or an order under section 124N.
+(3) Where a person has been taken into custody under subsection (2), the constable may apply to a District Court, by making a complaint in the prescribed form, for a direction or an order under [section 124N](#DLM3071036).
 
 (4) A person who is taken into custody under subsection (2)(a) must be brought before a District Court within 24 hours.
 
@@ -3178,7 +3197,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124M Issue of summons where person cannot be brought before District Court within 24 hours
 
-(1) If a person who is taken into custody under section 124L(2)(a) is not brought before a District Court within 24 hours, that person must, at or before the expiry of that period,—
+(1) If a person who is taken into custody under [section 124L(2)(a)](#DLM3071032) is not brought before a District Court within 24 hours, that person must, at or before the expiry of that period,—
 
 - (a) be released; and
 - (b) be served by a constable with a summons requiring him or her to appear before a District Court at the place and time specified in the summons.
@@ -3244,7 +3263,7 @@ On the issue of an order, and for the period that the order is in force,—
 (1) Subsection (2) applies if—
 
 - (a) a person against whom a Police safety order is issued refuses or fails to comply with the order, or any condition of the order; or
-- (b) a person who the District Court is satisfied has refused or failed to comply with a Police safety order does not attend personally at the time and place to which proceedings have been adjourned under section 124N(1)(c)(i).
+- (b) a person who the District Court is satisfied has refused or failed to comply with a Police safety order does not attend personally at the time and place to which proceedings have been adjourned under [section 124N(1)(c)(i)](#DLM3071036).
 
 (2) A District Court or Registrar may issue a warrant in the prescribed form.
 
@@ -3263,7 +3282,7 @@ On the issue of an order, and for the period that the order is in force,—
 - (b) must produce it on initial entry and, if requested, at any subsequent time; and
 - (c) if he or she is not in uniform, produce evidence that he or she is a constable.
 
-(6) A person who is arrested under this section must, as soon as possible, be brought before a District Court to enable it to exercise its jurisdiction under section 124N.
+(6) A person who is arrested under this section must, as soon as possible, be brought before a District Court to enable it to exercise its jurisdiction under [section 124N](#DLM3071036).
 
 <details><summary>Amendment history</summary>
 
@@ -3276,7 +3295,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124P Protection order to be issued and served
 
-(1) Where a District Court makes a temporary protection order under section 124N(2)(b), the Registrar of that court must—
+(1) Where a District Court makes a temporary protection order under [section 124N(2)(b)](#DLM3071036), the Registrar of that court must—
 
 - (a) immediately issue the order; and
 - (b) wherever practicable, serve a copy of the order on the person against whom the order is made before that person leaves the court.
@@ -3293,7 +3312,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124Q Protection order to be sent to Family Court
 
-(1) Immediately after the issue of a protection order under section 124N, the District Court must send a copy of the order to the Family Court nearest to the residence of the person for whose safety the Police safety order and temporary protection order were issued.
+(1) Immediately after the issue of a protection order under [section 124N](#DLM3071036), the District Court must send a copy of the order to the Family Court nearest to the residence of the person for whose safety the Police safety order and temporary protection order were issued.
 
 (2) On receipt of a copy of an order under subsection (1), the Registrar of the Family Court must enter the order in the records of the Family Court.
 
@@ -3307,7 +3326,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124R Protection order treated as if made by Family Court
 
-As soon as an order has been entered in the records of the Family Court under section 124Q(2), the order is to be treated as if it were a temporary protection order made by that court.
+As soon as an order has been entered in the records of the Family Court under [section 124Q(2)](#DLM3071042), the order is to be treated as if it were a temporary protection order made by that court.
 
 <details><summary>Amendment history</summary>
 
@@ -3344,7 +3363,7 @@ No action or proceedings may be brought against the Crown or any constable in re
 
 <details><summary>Amendment history</summary>
 
-- Section 125: substituted, on 18 May 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
+- Section 125: replaced, on 18 May 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
 
 </details>
 
@@ -3405,7 +3424,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
-- (f) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 81](#DLM372454), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
+- (f) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 81(1)(c)](#DLM372454), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (g) prescribing the fees, travelling allowances, and expenses payable to persons called by the court under [section 82](#DLM372456); and prescribing the circumstances in which, and the extent (if any) to which, such fees, travelling allowances, and expenses are payable (in whole or in part) to persons to whom that section applies by virtue of [section 42](#DLM372182):
 - (h) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
@@ -3418,6 +3437,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 127(c): repealed, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 127(d): repealed, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 127(e): repealed, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 127(f): amended, on 31 March 2014, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 
 </details>
 
@@ -3433,7 +3453,7 @@ Nothing in this Act limits or affects the power of a court to make an order (inc
 
 <details><summary>Amendment history</summary>
 
-- Section 128: substituted, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 128: replaced, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -3517,7 +3537,7 @@ This is a reprint of the Domestic Violence Act 1995 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -3549,8 +3569,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 
 Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
 
-[Domestic Violence Amendment Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/71-domestic-violence-amendment-act-2003.md) (2003 No 71)
-
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
@@ -3568,3 +3586,5 @@ Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643
 [Domestic Violence Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) (1998 No 41)
 
 [Domestic Violence Act Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/142-domestic-violence-act-commencement-order-1996.md) (SR 1996/142)
+
+Family Courts Act 1980 (1980 No 161): [section 17A(e)](../1980/161-family-courts-act-1980.md#DLM6025517)
