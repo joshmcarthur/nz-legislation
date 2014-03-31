@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 31 March 2014
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -19,7 +19,7 @@ assent: "1976-12-14"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -119,7 +119,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 (1) This Act is arranged in Parts, as follows:
 
-- (a) [Part 1](#DLM440953)—Outline of this Act:
+- (a) Part 1—Outline of this Act:
 - (b) [Part 2](#DLM440997)—Preliminary provisions:
 - (c) [Part 3](#DLM441199)—Application of this Act:
 - (d) [Part 4](#DLM441217)—Division of relationship property:
@@ -717,7 +717,7 @@ Property (Relationships) Act 1984 s 4(1)–(3) (NSW)
 
 - Section 2E: inserted, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 2E(1)(a): replaced, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 2E(1)(ab): repealed, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the  Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 2E(1)(ab): repealed, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2E(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2E(2): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -1253,7 +1253,7 @@ This Act also applies—
 
 </details>
 
-### Division of relationship property: General
+### Division of relationship property: general
 
 <details><summary>Amendment history</summary>
 
@@ -2462,15 +2462,18 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 (2) This section is subject to any other provision of this Act that confers jurisdiction on any other court.
 
-(3) Regardless of subsections (1) and (2), a Family Court Judge may order that proceedings be transferred to the High Court if the Judge is satisfied that the High Court is the more appropriate venue for dealing with the proceedings, because of their complexity or the complexity of a question in issue in them.
+(3) *\[Repealed\]*
 
-(4) The Family Court Judge may transfer proceedings on the application of a party to the proceedings or on his or her own initiative.
+(4) *\[Repealed\]*
 
-(5) Proceedings transferred to the High Court continue in that court as if they had been properly commenced there.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 22: replaced, on 1 February 2002, by [section 23](../2001/5-property-relationships-amendment-act-2001.md#DLM87219) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 22(3): repealed, on 31 March 2014, by [section 4](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617408) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
+- Section 22(4): repealed, on 31 March 2014, by [section 4](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617408) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
+- Section 22(5): repealed, on 31 March 2014, by [section 4](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617408) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
 
 </details>
 
@@ -2681,7 +2684,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 (3) Nothing in this section or in any order made under this section shall be construed to limit or affect the operation of any enactment or rule of law for the time being applicable to any tenancy to which this section applies or to the dwellinghouse held under the tenancy, or to authorise the court to vary, except by vesting or revesting the tenancy pursuant to this section, any express or implied term or condition of the tenancy.
 
-(4) On the application of the other party or his personal representative in any case in which an order is made under subsection (1), the court may, if it thinks fit, make an order discharging the first-mentioned order and revesting the tenancy accordingly.
+(4) On the application of the other party or his or her personal representative in any case in which an order is made under subsection (1), the court may, if it thinks fit, make an order discharging the first-mentioned order and revesting the tenancy accordingly.
 
 (5) On the taking effect of any revesting order made under subsection (4), unless the tenancy is sooner lawfully determined, the person in whose favour it is made shall become the tenant of the dwellinghouse upon and subject to the terms and conditions of the tenancy in force at the time of the making of the revesting order.
 
@@ -3031,7 +3034,13 @@ Where application is made to the court for any order under any provision of this
 
 #### 36 Evidence
 
-In all proceedings under this Act, and whether by way of hearing in the first instance or by way of appeal or otherwise howsoever, the court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
+<details><summary>Amendment history</summary>
+
+- Section 36: repealed, on 31 March 2014, by [section 17A(h)](../1980/161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM441682"></a>
 
@@ -3058,7 +3067,7 @@ In all proceedings under this Act, and whether by way of hearing in the first in
 
 (2) Fees payable to a lawyer appointed under subsection (1), and reasonable expenses incurred,—
 
-- (a) may be determined in accordance with regulations made under this Act; and
+- (a) must be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) must be paid by 1 or more of the parties to the proceedings as ordered by the court.
 
 (3) However, if the court thinks it proper, the court may order that the fees and expenses be paid out of public money appropriated by Parliament for the purpose.
@@ -3069,6 +3078,7 @@ In all proceedings under this Act, and whether by way of hearing in the first in
 
 - Section 37A: inserted, on 1 February 2002, by [section 41](../2001/5-property-relationships-amendment-act-2001.md#DLM87259) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 37A(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 37A(2)(a): replaced, on 31 March 2014, by [section 5](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617409) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
 
 </details>
 
@@ -3095,6 +3105,39 @@ provided that, if the court thinks proper, it may order any party to refund to t
 - Section 38(2): amended, on 1 February 2002, by [section 42(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87261) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 38(4): replaced, on 1 July 1994, by section 4 of the Matrimonial Property Amendment Act 1994 (1994 No 45).
 - Section 38(4)(b): replaced, on 3 June 1998, by section 3 of the Matrimonial Property Amendment Act 1998 (1998 No 54).
+
+</details>
+
+### Transfer of proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [section 6](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617410) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
+
+</details>
+
+<a id="DLM6027408"></a>
+
+#### 38A Transfer of proceedings to High Court
+
+(1) A Family Court Judge may order the transfer of proceedings to the High Court if the Judge is satisfied that the High Court is the more appropriate venue for dealing with the proceedings.
+
+(2) In considering whether to make an order under subsection (1), the Judge must have regard to—
+
+- (a) the complexity of the proceedings or of any question in issue in the proceedings:
+- (b) any proceedings before the High Court that are between the same parties and that involve related issues:
+- (c) any other matter that the Judge considers relevant in the circumstances.
+
+(3) An order may be made under subsection (1) on—
+
+- (a) the application of a party to the proceedings; or
+- (b) the court's initiative.
+
+(4) Any proceedings transferred to the High Court by an order made under subsection (1) continue in that court as if they had been properly commenced there.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 31 March 2014, by [section 6](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617410) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
 
 </details>
 
@@ -3201,7 +3244,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - (c) the period for which the order was made has expired; or
 - (d) the court so directs in any other case.
 
-(3) Where the District Land Registrar or the Registrar of Deeds or the Mining Registrar, as the case may be, is satisfied that an order registered under subsection (1) has ceased to have effect, he shall, on application in that behalf, endorse the register accordingly.
+(3) Where the District Land Registrar or the Registrar of Deeds or the Mining Registrar, as the case may be, is satisfied that an order registered under subsection (1) has ceased to have effect, he or she shall, on application in that behalf, endorse the register accordingly.
 
 (4) Where an order made under any of the provisions of this Act relates to any stocks, shares or other company securities, or to any other property the title to which passes upon or is evidenced by registration, the foregoing provisions of this section shall apply with all necessary modifications to such stocks, shares, securities or other property as if they were estates or interests in land.
 
@@ -3230,7 +3273,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 (2) Notice of a claim under subsection (1) shall be effected by lodging a duly completed notice in the prescribed form with the District Land Registrar.
 
-(3) Every notice so lodged shall have effect as if it were a caveat lodged pursuant to [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act and the provisions of that Act, except subsections (3) and (4) of [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), shall apply subject to the following modifications:
+(3) Every notice so lodged shall have effect as if it were a caveat lodged pursuant to [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and the provisions of that Act, except subsections (3) and (4) of [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), shall apply subject to the following modifications:
 
 - (a) any application under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act in respect of any notice under this section may be made to a Family Court or a District Court or the High Court; and
 - (b) an order under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act authorising the receipt of a second notice under this section may be made by a Family Court or a District Court or the High Court.
@@ -3698,7 +3741,7 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
 
 (2A) The Governor-General may from time to time, by Order in Council, make regulations—
 
-- (a) making provision for determining the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 37A](#DLM441685), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
+- (a) *\[Repealed\]*
 - (b) making provision for determining the amount of fees and expenses payable to any person (other than the Registrar) appointed under subsection (1) or subsection (3) of [section 38](#DLM441688):
 - (ba) requiring the personal representative of a deceased spouse or partner to provide the surviving spouse or partner with information about the estate of the deceased spouse or partner; and providing for the enforcement of any such requirement (including, without limitation, providing for the court, on the application of the surviving spouse or partner, to order the personal representative to provide all or any of the relevant information):
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
@@ -3714,7 +3757,7 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
 - Section 53(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 53(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 53(2A): inserted, on 1 July 1994, by section 5 of the Matrimonial Property Amendment Act 1994 (1994 No 45).
-- Section 53(2A)(a): amended, on 1 February 2002, by [section 59(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87504) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 53(2A)(a): repealed, on 31 March 2014, by [section 7](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617413) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
 - Section 53(2A)(ba): inserted, on 1 February 2002, by [section 59(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87504) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 53(2A)(ba): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 53(3): replaced, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
@@ -4028,7 +4071,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 - (a) a separation order is in force in relation to the marriage or civil union when the deceased spouse or civil union partner dies:
 - (b) the marriage was ended while both spouses were alive by a legal process that occurred within or outside New Zealand:
-- (c) the civil union was ended while both civil union partners were alive by a legal process that occurs within New Zealand.
+- (c) the civil union was ended while both civil union partners were alive by a legal process that occurred within New Zealand.
 
 <details><summary>Amendment history</summary>
 
@@ -4609,7 +4652,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 #### 88 Who can apply
 
-(1) The following persons may apply for an order under [section 25(1)(a) or (b)](#DLM441455)  or an order or declaration under section 25(3):
+(1) The following persons may apply for an order under [section 25(1)(a) or (b)](#DLM441455) or an order or declaration under section 25(3):
 
 - (a) the surviving spouse or partner:
 - (b) any person on whom conflicting claims in respect of property are made by the surviving spouse or partner and the personal representative of the deceased spouse or partner.
@@ -5005,13 +5048,15 @@ This is a reprint of the Property (Relationships) Act 1976 that incorporates all
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Property (Relationships) Amendment Act (No 2) 2013](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617403) (2013 No 82)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
@@ -5053,7 +5098,7 @@ Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145)
 
 Land Transfer Amendment Act 1982 (1982 No 22): section 3
 
-Family Courts Act 1980 (1980 No 161): [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501)
+Family Courts Act 1980 (1980 No 161): [sections 17(1)](../1980/161-family-courts-act-1980.md#DLM43501), [17A(h)](../1980/161-family-courts-act-1980.md#DLM6025517)
 
 District Courts Amendment Act 1979 (1979 No 125): [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
