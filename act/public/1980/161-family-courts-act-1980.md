@@ -9,17 +9,17 @@ assent: "1981-01-21"
 
 # Family Courts Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 31 March 2014
 
 **Assent:** 21 January 1981
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -154,6 +154,70 @@ Every District Court shall have a division, to be known as the Family Court.
 <details><summary>Amendment history</summary>
 
 - Section 9(6): inserted, on 2 September 1996, by section 3(2) of the District Courts Amendment Act 1996 (1996 No 119).
+
+</details>
+
+<a id="DLM6025501"></a>
+
+#### 9A Duty of lawyers to promote conciliation
+
+(1) A lawyer acting for a party in any proceeding in the Family Court must, so far as possible, promote conciliation.
+
+(2) In subsection (1), **party** includes a proposed party.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 31 March 2014, by [section 4](../2013/78-family-courts-amendment-act-2013.md#DLM5616607) of the Family Courts Amendment Act 2013 (2013 No 78).
+
+</details>
+
+<a id="DLM6025503"></a>
+
+#### 9B Role of lawyer appointed to represent child or young person in proceedings
+
+(1) The role of a lawyer who is appointed to represent a child or young person in proceedings is to—
+
+- (a) act for the child or young person in the proceedings in a way that the lawyer considers promotes the welfare and best interests of the child or young person:
+- (b) ensure that any views expressed by the child or young person to the lawyer on matters affecting the child or young person and relevant to the proceedings are communicated to the court:
+- (c) assist the parties to reach agreement on the matters in dispute in the proceedings to the extent to which doing so is in the best interests of the child or young person:
+- (d) provide advice to the child or young person, at a level commensurate with that child's or young person's level of understanding, about—
+  - (i) any right of appeal against a decision of the court; and
+  - (ii) the merits of pursuing any such appeal:
+- (e) undertake any other task required by or under any other Act.
+
+(2) To facilitate the role set out in subsection (1)(b), the lawyer must meet with the child or young person and, if it is appropriate to do so, ascertain the child's or young person's views on matters affecting the child or young person relevant to the proceedings.
+
+(3) However, subsection (2) does not apply if, because of exceptional circumstances, a Judge directs that it is inappropriate for the lawyer to meet with the child or young person.
+
+(4) A lawyer appointed to represent a child or young person in proceedings may—
+
+- (a) call any person as a witness in the proceedings:
+- (b) cross-examine witnesses called by any party to the proceedings or by the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 31 March 2014, by [section 4](../2013/78-family-courts-amendment-act-2013.md#DLM5616607) of the Family Courts Amendment Act 2013 (2013 No 78).
+
+</details>
+
+<a id="DLM6025504"></a>
+
+#### 9C Role of lawyer appointed to assist court
+
+(1) The role of a lawyer who is appointed to assist the court in proceedings is to—
+
+- (a) provide independent legal advice to the court on any complex factual or legal issue requested by the court:
+- (b) offer an impartial perspective in relation to any issue arising in the proceedings:
+- (c) undertake any other task required by or under any other Act.
+
+(2) A lawyer appointed to assist the court in proceedings may—
+
+- (a) call any person as a witness in the proceedings:
+- (b) cross-examine witnesses called by any party to the proceedings or by the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 31 March 2014, by [section 4](../2013/78-family-courts-amendment-act-2013.md#DLM5616607) of the Family Courts Amendment Act 2013 (2013 No 78).
 
 </details>
 
@@ -352,6 +416,45 @@ While any Family Courts Rules are in force, all proceedings in a Family Court (a
 
 </details>
 
+<a id="DLM6025508"></a>
+
+#### 12A Evidence
+
+(1) This section applies to a proceeding—
+
+- (a) under an Act specified in subsection (2); and
+- (b) in a court described in subsection (3).
+
+(2) The Acts referred to in subsection (1)(a) are as follows:
+
+- (a) [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
+- (b) [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
+- (c) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
+- (d) [Children, Young Persons, and Their Families Act 1989:](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+- (e) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+- (f) [Family Proceedings Act 1980](94-family-proceedings-act-1980.md#DLM39722):
+- (g) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
+- (h) [Protection of Personal and Property Rights Act 1988.](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+
+(3) The courts referred to in subsection (1)(b) are as follows:
+
+- (a) a Family Court:
+- (b) a District Court that has concurrent jurisdiction with a Family Court:
+- (c) a District Court acting under [section 15](#DLM42292):
+- (d) a District Court hearing a proceeding under [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989:
+- (e) any other court hearing a proceeding that is—
+  - (i) under an Act specified in subsection (2); and
+  - (ii) not a criminal proceeding; and
+  - (iii) one in which the court receives evidence or further evidence.
+
+(4) The effect of [section 5(3)](../2006/69-evidence-act-2006.md#DLM393564) of the Evidence Act 2006 is that that Act applies to the proceeding. However, the court hearing the proceeding may receive any evidence, whether or not admissible under the Evidence Act 2006, that the court considers may assist it to determine the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 31 March 2014, by [section 5](../2013/78-family-courts-amendment-act-2013.md#DLM5616612) of the Family Courts Amendment Act 2013 (2013 No 78).
+
+</details>
+
 <a id="DLM42290"></a>
 
 #### 13 Court may state case for High Court
@@ -446,7 +549,7 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 <a id="DLM2061227"></a>
 
-#### 16B Regulations
+#### 16B Regulations relating to court fees
 
 (1) The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
@@ -463,14 +566,16 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 - (e) providing for the postponement of the payment of a fee, including (without limitation) providing—
   - (i) for the recovery of the fee after the expiry of the period of postponement; and
   - (ii) for restrictions to apply (after the expiry of the period of postponement and so long as the fee remains unpaid) on the steps that may be taken in the proceedings in respect of which the fee is payable:
-- (f) providing for the manner in which an application for the exercise of a power specified in paragraph (b) or (d) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Ministry of Justice:
-- (g) prescribing the qualifications required to be held by persons appointed as Senior Family Court Registrars.
+- (f) providing for the manner in which an application for the exercise of a power specified in paragraph (b) or (d) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Ministry of Justice.
+- (g) *\[Repealed\]*
 
 (2) No fee is payable for an application for the exercise of a power specified in subsection (1)(b) or (d).
 
 <details><summary>Amendment history</summary>
 
 - Section 16B: inserted, on 18 May 2009, by [section 9](../2008/78-family-courts-amendment-act-2008.md#DLM1302221) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16B heading: amended, on 31 March 2014, by [section 6(1)](../2013/78-family-courts-amendment-act-2013.md#DLM5616614) of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 16B(1)(g): repealed, on 31 March 2014, by [section 6(2)](../2013/78-family-courts-amendment-act-2013.md#DLM5616614) of the Family Courts Amendment Act 2013 (2013 No 78).
 
 </details>
 
@@ -502,13 +607,131 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 </details>
 
+<a id="DLM6025512"></a>
+
+#### 16D Regulations relating to payments to professionals
+
+**Fees and expenses for lawyers for child and lawyers to assist court**
+
+(1) In subsections (2) to (5), **lawyer** means either of the following:
+
+- (a) a lawyer appointed under any of the following provisions to represent a child or young person:
+  - (i) [section 7](../2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004:
+  - (ii) [section 226](../1991/142-child-support-act-1991.md#DLM257338) of the Child Support Act 1991:
+  - (iii) [section 159](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Children, Young Persons, and Their Families Act 1989:
+  - (iv) [section 81(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
+  - (v) [section 162](94-family-proceedings-act-1980.md#DLM41840) of the Family Proceedings Act 1980:
+  - (vi) [section 37A](../1976/166-matrimonial-property-act-1976.md#DLM441685) of the Property (Relationships) Act 1976; or
+- (b) a lawyer appointed under any of the following provisions to assist the court:
+  - (i) [section 130](../2004/90-care-of-children-act-2004.md#DLM317960) of the Care of Children Act 2004:
+  - (ii) section 226A of the Child Support Act 1991:
+  - (iii) [section 160](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Children, Young Persons, and Their Families Act 1989:
+  - (iv) [section 81(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
+  - (v) section 162A of the Family Proceedings Act 1980:
+  - (vi) section 65A of the Protection of Personal and Property Rights Act 1988.
+
+(2) The Governor-General may, from time to time, by Order in Council, make regulations for determining—
+
+- (a) the fees payable to a lawyer in respect of the lawyer's appointment:
+- (b) the expenses payable to a lawyer in respect of the lawyer's appointment.
+
+(3) Regulations under subsection (2)(a) may—
+
+- (a) prescribe the maximum hourly rate or rates for the fee payable, and different rates may be prescribed depending on—
+  - (i) the complexity of the proceedings:
+  - (ii) the number of proceedings in which the lawyer is engaged during a specified period:
+- (b) prescribe the maximum number of hours for which the fee is payable, and different numbers of hours may be prescribed depending on—
+  - (i) the complexity of the proceedings:
+  - (ii) the number of proceedings in which the lawyer is engaged during a specified period:
+- (c) provide that any rate prescribed under paragraph (a), or any number of hours prescribed under paragraph (b), or both, may be increased by the court in a particular proceeding if the court is satisfied that the increase is justified because of exceptional circumstances.
+
+(4) If no regulations are made under subsection (2)(a) in respect of any lawyer, the fees payable to that lawyer are to be determined by the Registrar of the court.
+
+(5) Regulations under subsection (2)(b) may prescribe—
+
+- (a) the types of expenses for which a lawyer may claim reimbursement:
+- (b) the rate of reimbursement of those expenses:
+- (c) the circumstances in which expenses may be reimbursed.
+
+**Fees and expenses for report writers under Care of Children Act 2004**
+
+(6) In subsections (7) to (10), **report writer** means any of the following:
+
+- (a) a person who prepares a cultural report when requested to do so under [section 133(2)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
+- (b) a person who prepares a medical report when requested to do so under [section 133(2)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
+- (c) a person who prepares a psychiatric report when requested to do so under [section 133(2)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
+- (d) a person who prepares a psychological report when requested to do so under [section 133(5)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004.
+
+(7) The Governor-General may, from time to time, by Order in Council, make regulations for determining—
+
+- (a) the fees payable to a report writer for doing either or both of the following:
+  - (i) preparing a report:
+  - (ii) attending as a witness in the proceedings for which the report writer prepared the report:
+- (b) the expenses payable to a report writer for doing either or both of the following:
+  - (i) preparing a report:
+  - (ii) attending as a witness in the proceedings for which the report writer prepared the report.
+
+(8) Regulations under subsection (7)(a) may—
+
+- (a) prescribe the maximum hourly rate or rates for the fee payable, and different rates may be prescribed depending on—
+  - (i) the type of report:
+  - (ii) the complexity of the proceedings:
+  - (iii) the number of proceedings in which the report-writer is engaged during a specified period:
+- (b) prescribe the maximum number of hours for which the fee is payable, and different numbers of hours may be prescribed depending on—
+  - (i) the type of report:
+  - (ii) the complexity of the proceedings:
+  - (iii) the number of proceedings in which the report-writer is engaged during a specified period:
+- (c) provide that any rate prescribed under paragraph (a), or any number of hours prescribed under paragraph (b), or both, may be increased by the court in a particular proceeding if the court is satisfied that the increase is justified because of exceptional circumstances.
+
+(9) If no regulations are made under subsection (7)(a) in respect of any report writer, the fees payable to that report writer are to be determined by the Registrar of the court.
+
+(10) Regulations under subsection (7)(b) may prescribe the following:
+
+- (a) the types of expenses for which a report writer may claim reimbursement:
+- (b) the rate of reimbursement of those expenses:
+- (c) the circumstances in which expenses may be reimbursed.
+
+<details><summary>Amendment history</summary>
+
+- Section 16D: inserted, on 31 March 2014, by [section 7](../2013/78-family-courts-amendment-act-2013.md#DLM5616615) of the Family Courts Amendment Act 2013 (2013 No 78).
+
+</details>
+
 <a id="DLM43501"></a>
 
 #### 17 Certain enactments amended
 
 (1) The enactments specified in the [Schedule](#DLM43503) are hereby consequentially amended in the manner specified in that schedule.
 
-(2) Section 2(1) of the Adoption Amendment Act 1965 is hereby consequentially repealed.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): repealed, on 31 March 2014, by [section 8](../2013/78-family-courts-amendment-act-2013.md#DLM5616619) of the Family Courts Amendment Act 2013 (2013 No 78).
+
+</details>
+
+<a id="DLM6025517"></a>
+
+#### 17A Repeals
+
+The following provisions are repealed:
+
+- (a) [section 24](../1955/93-adoption-act-1955.md#DLM293322) of the Adoption Act 1955:
+- (b) [section 128](../2004/90-care-of-children-act-2004.md#DLM317957) of the Care of Children Act 2004:
+- (c) [section 228](../1991/142-child-support-act-1991.md#DLM257340) of the Child Support Act 1991:
+- (d) [section 195](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151643) of the Children, Young Persons, and Their Families Act 1989:
+- (e) [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
+- (f) [sections 4](../2008/78-family-courts-amendment-act-2008.md#DLM1302207) and [5](../2008/78-family-courts-amendment-act-2008.md#DLM1302210) of the Family Courts Amendment Act 2008:
+- (g) [section 164](94-family-proceedings-act-1980.md#DLM41847) of the Family Proceedings Act 1980:
+- (h) [section 36](../1976/166-matrimonial-property-act-1976.md#DLM441681) of the Property (Relationships) Act 1976:
+- (i) [section 77](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127508) of the Protection of Personal and Property Rights Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 31 March 2014, by [section 9](../2013/78-family-courts-amendment-act-2013.md#DLM5616620) of the Family Courts Amendment Act 2013 (2013 No 78).
+
+</details>
 
 <a id="DLM43502"></a>
 
@@ -568,50 +791,23 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Family Courts Act 1980. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Family Courts Amendment Act 2013](../2013/78-family-courts-amendment-act-2013.md#DLM5616600) (2013 No 78)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
