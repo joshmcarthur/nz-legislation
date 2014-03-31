@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2014
+**Version as at:** 31 March 2014
 
 Silvia Cartwright, Governor-General
 
@@ -72,7 +72,7 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 4 Overview of these rules
 
-(1) These rules are divided into 6 Parts and 9 schedules.
+(1) These rules are divided into 7 Parts and 10 schedules.
 
 (2) [Part 1](#DLM142999) contains preliminary provisions (for example, provisions about the purpose, general scheme and effect, and application of these rules).
 
@@ -84,11 +84,21 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (6) [Part 5](#DLM147518) contains special rules for proceedings under certain family law Acts.
 
+(6A) [Part 5A](#DLM6024533) sets out rules applying to proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (other than proceedings under [subpart 2](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317473) of Part 2 of that Act (which relates to international child abduction)).
+
 (7) [Part 6](#DLM150122) contains rules about Registry matters, fees, and transitional matters (for example, Family Court offices, Family Court office hours, fees payable in respect of proceedings in a Family Court, records, searches, the transfer of records or information, and proceedings, etc, that originated under previous rules).
 
-(8) [Schedules 1 to 9](#DLM150160) set out the forms prescribed by these rules.
+(8) [Schedules 1 to 10](#DLM150160) set out the forms prescribed by these rules.
 
 (9) Subclauses (1) to (8) are only a guide to the general scheme and effect of these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4(1): amended, on 31 March 2014, by [rule 4(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 4(6A): inserted, on 31 March 2014, by [rule 4(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 4(8): amended, on 31 March 2014, by [rule 4(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 ### Application
 
@@ -100,9 +110,12 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) [Parts 1 to 4](#DLM142999) and [6](#DLM150122) (the **general rules**) apply to all proceedings in a Family Court.
 
-(3) However, the application of the general rules to the proceedings is modified by any rules in [Part 5](#DLM147518) that apply to the proceedings (Part 5 contains rules that modify the general rules).
+(3) However, the application of the general rules to any proceedings is modified,—
 
-(4) Rules in [Part 5](#DLM147518) that are referred to in a paragraph of [rule 6](#DLM144109) apply only to proceedings brought under the 1 or more family law Acts referred to in that paragraph of rule 6.
+- (a) in the case of proceedings under the Acts referred to in [rule 6(1)](#DLM144109), by any rules in [Part 5](#DLM147518) that apply to those proceedings; and
+- (b) in the case of proceedings to which [Part 5A](#DLM6024533) applies, by the rules in Part 5A.
+
+(4) Rules in [Part 5](#DLM147518) that are referred to in a paragraph of [rule 6(1)](#DLM144109) apply only to proceedings brought under the 1 or more family law Acts referred to in that paragraph of rule 6(1).
 
 (5) In this rule, **proceedings in a Family Court** includes all proceedings in a District Court under—
 
@@ -110,6 +123,13 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989.
 
 SR 1992/109 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5(3): replaced, on 31 March 2014, by [rule 5(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 5(4): amended, on 31 March 2014, by [rule 5(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM3004201"></a>
 
@@ -127,20 +147,23 @@ A rule in the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-le
 
 #### 6 Special rules for proceedings under certain family law Acts
 
-As well as [rule 239](#DLM147519) (which gives an overview of the Part), [Part 5](#DLM147518) contains the following rules:
+(1) As well as [rule 239](#DLM147519) (which gives an overview of the Part), [Part 5](#DLM147518) contains the following rules:
 
 - (a) [rules 240 to 253](#DLM147522) ([Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)):
 - (b) [rules 254 to 273](#DLM147542) ([Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)):
 - (c) [rules 274 to 303](#DLM147571) ([Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
 - (d) [rules 304 to 332](#DLM148211) ([Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)):
-- (e) [rules 333 to 376](#DLM148249) ([Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)):
+- (e) [rules 333 to 376](#DLM148249) ([Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004):
 - (f) [rules 377 to 387](#DLM149155) ([Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703)):
 - (g) [rules 388 to 404](#DLM149174) ([Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)):
 - (h) [rules 405 to 416](#DLM150109) ([Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)).
 
+(2) [Part 5A](#DLM6024533) sets out special rules prescribing the procedure in Family Courts that apply to applications made under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (other than applications under [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of that Act (which relates to international child abduction)).
+
 <details><summary>Amendment history</summary>
 
-- Rule 6(e): amended, on 1 July 2005, by [rule 3](../2005/101-family-courts-amendment-rules-2005.md#DLM326609) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 6(1)(e): amended, on 31 March 2014, by [rule 6(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884213) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 6(2): inserted, on 31 March 2014, by [rule 6(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884213) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -299,9 +322,16 @@ SR 1981/261 [r 3(2)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 
 #### 10 References to prescribed forms
 
-(1) In these rules, a reference to a numbered form is a reference to that form as set out in [Schedules 1 to 9](#DLM150160).
+(1) In these rules, a reference to a numbered form is a reference to that form as set out in [Schedules 1 to 10](#DLM150160).
 
-(2) For requirements to use forms, *see* [rule 62(1)](#DLM144748) and the special rules in [Part 5](#DLM147518) of the kind referred to in [rule 62(2)](#DLM144748).
+(2) For requirements to use forms, *see* [rules 62](#DLM144748) and [62A](#DLM6021237), and the special rules in [Parts 5](#DLM147518) and 5A.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10(1): amended, on 31 March 2014, by [rule 7(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884214) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 10(2): replaced, on 31 March 2014, by [rule 7(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884214) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 ### Registrars' duties and powers
 
@@ -435,7 +465,7 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 18 Overview of this Part
 
-(1) This Part sets out the general procedure in Family Courts.
+(1) This Part sets out the general procedure in Family Courts in all proceedings other than those to which [Part 5A](#DLM6024533) applies.
 
 (2) It should be read with all other Parts of these rules.
 
@@ -451,6 +481,12 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (f) rehearings and appeals.
 
 (5) This rule is only a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Rule 18(1): amended, on 31 March 2014, by [rule 8](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884216) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 ### Commencement of proceedings
 
@@ -488,14 +524,14 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 - (c) applicants for an urgent maintenance order under [section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381) of the Child Support Act 1991 must file with the other documents to be filed to make their application an affidavit of financial means and their sources (*see* [rule 260](#DLM147556)):
 - (d) applicants (and other parties) under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) must, at least 10 working days before the hearing of the application, file an affidavit of financial means and their sources (*see* [rule 266(1)](#DLM147562)):
 - (e) applicants for a protection order or for a property order (as defined in [rule 304](#DLM148211)) under the Domestic Violence Act 1995 must file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 309(1)(a)](#DLM148222):
-- (f) applicants under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) who make certain applications without notice must file with the other documents to be filed to make their application an affidavit in support (*see* [rule 336](#DLM148265)):
+- (f) applicants under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) who make certain applications without notice must file with the other documents to be filed to make their application an affidavit in support (*see* [rule 336](#DLM148265)):
 - (g) applicants for an order dissolving a marriage or civil union, under [section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403) of the Family Proceedings Act 1980, may file with the other documents to be filed to make their application an accompanying affidavit (*see* [rule 337](#DLM148272)):
 - (h) applicants under the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) or the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) must, if their application is made without notice, file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 383](#DLM149167):
 - (i) applicants under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) must file with the other documents to be filed to make their application an affidavit that includes the information specified in [rule 392](#DLM149192) and, if [rules 398](#DLM150101) and [399](#DLM150102) apply to their application, must also file and serve (within the time specified in [rule 398(1)](#DLM150101)) an affidavit of the kind referred to in rule 398(1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Rule 21(f): amended, on 1 July 2005, by [rule 5](../2005/101-family-courts-amendment-rules-2005.md#DLM326611) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 21(f): amended, on 31 March 2014, by [rule 9](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884217) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 21(g): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -534,7 +570,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 (2) An application need not be made on notice if subclause (1) does not apply and the application, or an application of that kind, is not expressly required to be made on notice by the family law Act under which it is made or by any other of these rules, and the court is satisfied that—
 
 - (a) the delay that would be caused by making the application on notice would or might entail,—
-  - (i) in proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), serious injury or undue hardship, or risk to the personal safety of the applicant or any child of the applicant's family, or both; and
+  - (i) in proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004, serious injury or undue hardship, or risk to the personal safety of the applicant or any child of the applicant's family, or both; and
   - (ii) in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), a risk of harm or undue hardship to the applicant or any child of the applicant's family, or both; and
   - (iii) in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), irreparable injury; or
 - (b) the application affects the applicant only, or is in respect of a routine matter, or is about a matter that does not affect the interests of any other person; or
@@ -542,7 +578,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 <details><summary>Amendment history</summary>
 
-- Rule 24(2)(a)(i): amended, on 1 July 2005, by [rule 6](../2005/101-family-courts-amendment-rules-2005.md#DLM326612) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 24(2)(a)(i): amended, on 31 March 2014, by [rule 10](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884218) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -553,7 +589,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 (1) Two or more applications may be made together if the applications relate to proceedings under—
 
 - (a) the same family law Act; or
-- (b) any of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), and the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944); or
+- (b) the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944); or
 - (c) the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (*see* [rule 385(1)](#DLM149169)).
 
 (2) However, applications made together under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) must not relate to more than 1 child or young person unless the same persons or organisations are to be parties to the proceedings in respect of those children or young persons.
@@ -570,7 +606,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 <details><summary>Amendment history</summary>
 
-- Rule 25(1)(b): amended, on 1 July 2005, by [rule 7](../2005/101-family-courts-amendment-rules-2005.md#DLM326613) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 25(1)(b): replaced, on 31 March 2014, by [rule 11](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884219) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -768,7 +804,7 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660) (*see*, for example, [rule 253](#DLM147540) – directions as to service of application for variation or discharge of adoption order):
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see*, for example, [rule 266](#DLM147562)):
 - (c) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see*, for example, [rules 280](#DLM147584), [281](#DLM147585), and [284](#DLM147588)):
-- (d) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (*see*, for example, [rule 342](#DLM148283) – restriction on service of application for separation order):
+- (d) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (*see*, for example, [rule 342](#DLM148283) – restriction on service of application for separation order):
 - (e) [Family Protection Act 1955, Law Reform (Testamentary Promises) Act 1949](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) (*see*, for example, [rule 382](#DLM149166) – order for directions as to service or for representation):
 - (f) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see*, for example, [rule 394](#DLM149197) – who must be given notice of applications under Act):
 - (g) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see*, for example, [rule 411](#DLM150116) – who must be served with copy of applications under Act, and [rule 412](#DLM150117) – service on persons other than parties).
@@ -778,6 +814,7 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 - Rule 37(b): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 37(c): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 37(d): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(d): amended, on 31 March 2014, by [rule 12](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884220) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 37(e): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 37(f): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 37(g): inserted, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -1060,7 +1097,7 @@ The following rules apply in respect of affidavits:
 (1) A party to proceedings or the Judge may (under the following rules or under the provisions of the family law Acts referred to in those rules) ask the Registrar to arrange for the following conferences, chaired by a Judge, to be convened:
 
 - (a) ([rules 292 to 295](#DLM147597)) a [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) mediation conference or judicial conference:
-- (b) ([rule 349](#DLM148298)) a [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) mediation conference:
+- (b) *\[Revoked\]*
 - (c) ([rule 413](#DLM150118)) a [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) pre-hearing conference.
 
 (2) The Judge may at any time before or during the hearing of an application, either on his or her own initiative or on an interlocutory application for the purpose by a party, direct the Registrar to arrange for—
@@ -1077,6 +1114,7 @@ The following rules apply in respect of affidavits:
 
 <details><summary>Amendment history</summary>
 
+- Rule 52(1)(b): revoked, on 31 March 2014, by [rule 13](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884221) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 52(2): replaced, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 52(2A): inserted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
@@ -1309,7 +1347,7 @@ Certain parties to proceedings have, under the family law Act under which the pr
 
 (2) It should be read with all other Parts of these rules.
 
-(3) The application of this Part to proceedings is modified by any rules in [Part 5](#DLM147518) that apply to the proceedings ([Part 5](#DLM147518) contains rules that modify this Part).
+(3) The application of this Part to any proceedings is modified by any rules in [Part 5](#DLM147518) or [Part 5A](#DLM6024533) that apply to the proceedings.
 
 (4) Among other things, this Part contains rules on the following matters:
 
@@ -1326,17 +1364,27 @@ Certain parties to proceedings have, under the family law Act under which the pr
 
 (5) This rule is only a guide to the general scheme and effect of this Part.
 
+<details><summary>Amendment history</summary>
+
+- Rule 61(3): replaced, on 31 March 2014, by [rule 14](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884223) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
 ### Forms
 
 <a id="DLM144748"></a>
 
 #### 62 Forms
 
-(1) The forms to be used in proceedings in a court are those set out in [Schedule 1](#DLM150160).
+(1) The forms to be used in proceedings in a court are those set out in [Schedule 1](#DLM150160), unless—
 
-(2) However, special rules in [Part 5](#DLM147518) require that, in proceedings under particular family law Acts, other forms (set out in [Schedules 2 to 9](#DLM150820)) be used as well as, or (if they are for the particular purpose) instead of, the forms set out in [Schedule 1](#DLM150160).
+- (a) a rule in [Part 5](#DLM147518) requires or permits, in proceedings under a particular family law Act, the use of a particular form set out in [Schedules 2 to 9](#DLM150820); or
+- (b) a rule in [Part 5A](#DLM6024533) requires or permits, in proceedings to which that Part applies, the use of a particular form set out in [Schedule 10](#DLM6026323); or
+- (c) a rule in [Part 5A](#DLM6024533) requires or permits the use of an approved form (*see* [rules 62A](#DLM6021237) and [416E](#DLM6024561)).
 
-(3) An example of a special rule in [Part 5](#DLM147518) of that kind is [rule 241](#DLM147527), which provides that the forms set out in [Schedule 2](#DLM150820) must be used in proceedings under the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660).
+(2) *\[Revoked\]*
+
+(3) *\[Revoked\]*
 
 (4) Forms prescribed by these rules may be varied as the circumstances of a particular case require.
 
@@ -1345,6 +1393,40 @@ Certain parties to proceedings have, under the family law Act under which the pr
 (6) If these rules do not prescribe a form for a particular purpose, an appropriate form may be devised by the parties or by the court, using as guides the forms prescribed by these rules.
 
 SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 62(1): replaced, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 62(2): revoked, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 62(3): revoked, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6021237"></a>
+
+#### 62A Approved forms for use in proceedings to which Part 5A applies
+
+(1) The chief executive of the Ministry of Justice may approve forms that are to be used by applicants and parties in proceedings to which [Part 5A](#DLM6024533) applies (which are proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), other than proceedings under [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of that Act).
+
+(2) The following rules apply to a document that is an approved form:
+
+- (a) [rule 64](#DLM144752) (about size of paper):
+- (b) [rule 69](#DLM144757) (about fastening and numbering of pages):
+- (c) [rule 70](#DLM144758) (about legibility):
+- (d) [rule 71](#DLM144759) (about signatures).
+
+(3) Every form approved by the chief executive of the Ministry of Justice under this rule—
+
+- (a) must be published on the Ministry of Justice website; and
+- (b) must be available to be downloaded, free of charge, from that Internet site; and
+- (c) if the form corresponds to a form in Schedule 1, must identify the form to which it corresponds; and
+- (d) must include a front page, or require the attachment of a front page on an approved form.
+
+<details><summary>Amendment history</summary>
+
+- Rule 62A: inserted, on 31 March 2014, by [rule 16](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884225) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 ### Shape, etc, of documents to be filed
 
@@ -1355,7 +1437,13 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 In [rules 64 to 69](#DLM144752), **document** means—
 
 - (a) a prescribed form (other than an information sheet); or
-- (b) an affidavit (but not an exhibit to an affidavit).
+- (b) an affidavit (but not an exhibit to an affidavit), other than an affidavit made in proceedings to which [Part 5A](#DLM6024533) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 63(b): amended, on 31 March 2014, by [rule 17](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884227) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM144752"></a>
 
@@ -1453,14 +1541,12 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) If the document being filed is not a document required to be filed to make an application, initials of a person may be used on the front page instead of first or given names of the person.
 
-(4) The following documents need not have a front page:
+(4) The following documents do not need a front page:
 
 - (a) a document tendered in evidence, a certificate, or a report:
-- (b) [form G 7](#DLM150160) (information sheet to accompany certain applications (including certain applications made without notice)):
-- (c) [form CYPF 4](#DLM151262) (information sheet to accompany applications under [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
-- (d) [form DV 6](#DLM151500) (information for Police if application made for protection order):
-- (e) [form FP 1](#DLM151819) (request for counselling in respect of marriage, civil union, or de facto relationship):
-- (f) form [PPPR 14](#DLM152589) (information sheet to accompany applications under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)).
+- (b) an information sheet (for example, [form G 7](#DLM2512085), [form CYPF 4](#DLM2512558), and [form PPPR 14](#DLM2512678)):
+- (c) [form DV 6](#DLM2512575) (information for Police if application made for protection order):
+- (d) an approved form filed in [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) proceedings under [Part 5A](#DLM6024533).
 
 (5) This rule is subject to directions of the court to the contrary (for example, a direction that the address of an applicant or respondent be omitted).
 
@@ -1468,7 +1554,7 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 
 <details><summary>Amendment history</summary>
 
-- Rule 72(4)(e): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 72(4): replaced, on 31 March 2014, by [rule 18](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884228) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -1476,9 +1562,9 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 
 #### 73 Heading
 
-(1) A document (other than a document specified in subclause (4)) to be issued by a court or Registrar must have a heading—
+(1) A document to be issued by a court or Registrar must have a heading—
 
-- (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 9](#DLM150820); or
+- (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 10](#DLM150820); or
 - (b) if no form is prescribed for those particular proceedings, in [form G 2](#DLM150160) (as set out in Schedule 1).
 
 (2) If 1 or more of the parties to the proceedings resides in a country other than New Zealand, the words “New Zealand” must appear on the heading after the location of the court where the proceedings have been filed.
@@ -1488,14 +1574,19 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 - (a) initials may be used; and
 - (b) addresses and occupations may be omitted.
 
-(4) The following documents need not have a heading:
-
-- (a) [form FP 2](#DLM151819) (notice to respondent of reference to counselling):
-- (b) [form FP 4](#DLM151819) (report of counsellor).
+(4) *\[Revoked\]*
 
 (5) This rule is subject to directions of the court to the contrary.
 
 SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
+
+<details><summary>Amendment history</summary>
+
+- Rule 73(1): amended, on 31 March 2014, by [rule 19(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884229) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 73(1)(a): amended, on 31 March 2014, by [rule 19(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884229) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 73(4): revoked, on 31 March 2014, by [rule 19(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884229) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM144763"></a>
 
@@ -1591,6 +1682,8 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A party need not have a lawyer to act for the party in proceedings.
 
+(1A) A lawyer may act for any party to proceedings under any Act, but in proceedings to which [Part 5A](#DLM6024533) applies, a lawyer may act only as provided in [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004.
+
 (2) This rule is subject to enactments that permit or require a court or Registrar to appoint a lawyer for a party, for example,—
 
 - (a) [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Children, Young Persons, and Their Families Act 1989:
@@ -1601,6 +1694,7 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Rule 80(1A): inserted, on 31 March 2014, by [rule 20](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884230) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 80(2)(d): replaced, on 1 July 2005, by [rule 11](../2005/101-family-courts-amendment-rules-2005.md#DLM326617) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -1651,7 +1745,7 @@ SR 1992/109 [rr 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 83 Lawyer filing documents on behalf of party
 
-A lawyer must not file a document on behalf of a party unless—
+(1) A lawyer must not file a document on behalf of a party unless—
 
 - (a) the lawyer is in practice on his or her own account or as a principal in a firm of lawyers; or
 - (b) the lawyer is a Crown Counsel employed at the Crown Law Office; or
@@ -1659,7 +1753,15 @@ A lawyer must not file a document on behalf of a party unless—
 - (d) the party is a department (as defined in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) and the lawyer is employed by that party as its Office Solicitor or principal legal adviser or as a lawyer under the control and direction of its Office Solicitor or principal legal adviser, or is a lawyer of the kind described in paragraph (a) or paragraph (b); or
 - (e) the party is Public Trust and the lawyer is employed by that party as its office solicitor (as defined in [section 4](../../../act/public/2001/100-public-trust-act-2001.md#DLM123406) of the Public Trust Act 2001), or is a lawyer of the kind described in paragraph (a) or paragraph (b).
 
+(2) To avoid doubt, in proceedings to which [Part 5A](#DLM6024533) applies, a lawyer may file a document on behalf of a party only if permitted by [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004 to act for the party.
+
 SR 1992/109 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 83(2): inserted, on 31 March 2014, by [rule 21](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM5678719"></a>
 
@@ -1703,11 +1805,13 @@ SR 1992/109 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 87 Change of representation
 
-(1) A party must file and serve on every other party to the proceedings a notice of change of representation if—
+(1) Except in proceedings to which [Part 5A](#DLM6024533) applies, a party must file and serve on every other party to the proceedings a notice of change of representation if—
 
 - (a) the party has acted in person and appoints a lawyer to act for that party; or
 - (b) the party wishes to change that party's lawyer; or
 - (c) the party for whom a lawyer has acted wishes to act in person.
+
+(1A) In proceedings to which [Part 5A](#DLM6024533) applies, if a lawyer starts to act for a party, or ceases to act for a party, solely as a result of the operation of [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004, the lawyer must notify the Registrar of the change by notice in writing.
 
 (2) If the party's address for service after the change of representation will be different from that which applied before the change, the party must also serve a copy of the notice at the address that was, immediately before the change, the party's address for service.
 
@@ -1723,6 +1827,13 @@ SR 1992/109 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 87(1): amended, on 31 March 2014, by [rule 22(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 87(1A): inserted, on 31 March 2014, by [rule 22(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
 <a id="DLM144781"></a>
 
 #### 88 Court may declare that lawyer no longer acting for party
@@ -1731,6 +1842,7 @@ SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 - (a) the party engages a new lawyer to act for the party under [rule 87](#DLM144780); or
 - (b) the party decides to act in person under [rule 87](#DLM144780); or
+- (ba) in the case of proceedings to which [Part 5A](#DLM6024533) applies, the lawyer ceases, in accordance with [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004, to act for the party; or
 - (c) a court, by an order made on an interlocutory application for the purpose by the lawyer, declares that the lawyer is no longer acting for the party.
 
 (2) An application under subclause (1)(c) must—
@@ -1746,6 +1858,12 @@ SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/
 - (b) does not affect the rights of the lawyer and the party for whom the lawyer acted as between themselves.
 
 SR 1992/109 [r 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 88(1)(ba): inserted, on 31 March 2014, by [rule 23](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884233) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 ### Representatives and managers
 
@@ -2180,7 +2298,7 @@ SR 1992/109 [r 217](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) If no other person is required to do so by an Act or these rules, the Registrar must serve, or cause to be served, without delay, the following documents:
 
-- (a) the documents issued for service under [rule 32(2)(c)](#DLM144194):
+- (a) the documents issued for service under [rule 32(2)(c)](#DLM144194) or [Part 5A](#DLM6024533):
 - (b) any summons issued under a family law Act or these rules:
 - (c) any order or declaration or direction given or made under a family law Act or these rules (for example, an order made on an interlocutory application) (*see* [rule 206](#DLM146755)):
 - (d) any judgment (as defined in [rule 196](#DLM146741)) given under a family law Act or these rules:
@@ -2192,6 +2310,12 @@ SR 1992/109 [r 217](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) However, the Registrar is not obliged by subclause (1)(a) to serve or cause to be served any documents issued for service under [rule 32(2)(c)](#DLM144194) in relation to an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980.
 
 SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
+
+<details><summary>Amendment history</summary>
+
+- Rule 101(1)(a): amended, on 31 March 2014, by [rule 24](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884234) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 ### Service: How documents to be served
 
@@ -2462,7 +2586,7 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A party's address for service is,—
 
-- (a) if the party is the applicant, the address of the party on the information sheet referred to in [rule 20(1)(b)](#DLM144174) (which address must also be stated on any front page required by [rule 72](#DLM144760)); or
+- (a) if the party is the applicant, the address of the party stated on the front page required by [rule 72](#DLM144762); or
 - (b) if the party is not the applicant, the address given by the party under [rule 39(2)](#DLM144706); or
 - (c) the address that the party has changed to under [rule 117](#DLM145632) (change of address for service); or
 - (d) the address of the party's lawyer, if that address is given by the party as the party's address for service under [rule 118](#DLM145634) (service by post, document exchange, or fax if address for service is lawyer's office); or
@@ -2473,6 +2597,12 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) If a party has no address for service, the Judge or Registrar may direct that a particular address is the party's address for service.
 
 (3) Any other person who is given or served with a document in the proceedings must give an address for service, in accordance with [rule 82](#DLM144775), on any front page required by [rule 72](#DLM144760) to be with the first document filed by, or on behalf of, the person in the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Rule 116(1)(a): replaced, on 31 March 2014, by [rule 25](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884235) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM145632"></a>
 
@@ -5074,7 +5204,7 @@ SR 1996/148 [r 64(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see* [rules 254 to 273](#DLM147542)):
 - (c) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rules 274 to 303](#DLM147571)):
 - (d) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (*see* [rules 304 to 332](#DLM148211)):
-- (e) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (*see* [rules 333 to 376](#DLM148249)):
+- (e) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004 (which relates to international child abduction) (*see* [rules 333 to 376](#DLM148249)):
 - (f) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (*see* [rules 377 to 387](#DLM149155)):
 - (g) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see* [rules 388 to 404](#DLM149174)):
 - (h) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see* [rules 405 to 416](#DLM150109)).
@@ -5083,7 +5213,7 @@ SR 1996/148 [r 64(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
-- Rule 239(3)(e): amended, on 1 July 2005, by [rule 19](../2005/101-family-courts-amendment-rules-2005.md#DLM326626) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 239(3)(e): amended, on 31 March 2014, by [rule 26](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884237) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -6615,11 +6745,11 @@ SR 1996/148 [r 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1996/148 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
-### Family Proceedings Act 1980 and Care of Children Act 2004
+### Family Proceedings Act 1980 and subpart 4 of Part 2 of Care of Children Act 2004
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 1 July 2005, by [rule 20](../2005/101-family-courts-amendment-rules-2005.md#DLM326627) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Heading: amended, on 31 March 2014, by [rule 27](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884238) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -6627,19 +6757,17 @@ SR 1996/148 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 333 Interpretation
 
-In this rule and [rules 334 to 376](#DLM148261), unless the context otherwise requires,—
+In [rules 334 to 376](#DLM148261), unless the context otherwise requires,—
 
-**Acts** means the [Family Proceedings Act](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and the [Care of Children Act](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)
+**Acts** means the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004
 
-**Care of Children Act** means the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)
+**Care of Children Act** means [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004
 
 **Family Proceedings Act** means the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722).
 
 <details><summary>Amendment history</summary>
 
-- Rule 333 **Acts**: replaced, on 1 July 2005, by [rule 21](../2005/101-family-courts-amendment-rules-2005.md#DLM326628) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 333 **Care of Children Act**: inserted, on 1 July 2005, by [rule 21](../2005/101-family-courts-amendment-rules-2005.md#DLM326628) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 333 **Guardianship Act**: revoked, on 1 July 2005, by [rule 21](../2005/101-family-courts-amendment-rules-2005.md#DLM326628) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 333: replaced, on 31 March 2014, by [rule 28](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884239) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -6664,10 +6792,10 @@ In this rule and [rules 334 to 376](#DLM148261), unless the context otherwise re
 (1) Applications under the following sections may be made and granted without notice:
 
 - (a) [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act (authority to use faxed copy of warrant):
-- (b) [section 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665) of the Care of Children Act (preventing removal of child from New Zealand):
+- (b) *\[Revoked\]*
 - (c) [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act as applied by [section 119](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317944) of that Act (enforcing order under [section 105(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317928) of that Act for return of child):
-- (d) [section 143(5)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317976) of the Care of Children Act (order dispensing with security for appeal):
-- (e) [section 10(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act (direction that application for separation not be referred to a counsellor or that a reference made by the Registrar be revoked):
+- (d) *\[Revoked\]*
+- (e) *\[Revoked\]*
 - (f) [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act (provisional maintenance order):
 - (g) [section 174(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41865) of the Family Proceedings Act (order dispensing with security for appeal):
 - (h) [section 183](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41898) of the Family Proceedings Act (order restraining disposition):
@@ -6684,9 +6812,10 @@ SR 1981/261 [rr 16(1)(2)(b), (6)](../1981/261-family-proceedings-rules-1981.md#D
 <details><summary>Amendment history</summary>
 
 - Rule 335(1)(a): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 335(1)(b): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(b): revoked, on 31 March 2014, by [rule 29](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884247) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 335(1)(c): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 335(1)(d): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(d): revoked, on 31 March 2014, by [rule 29](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884247) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 335(1)(e): revoked, on 31 March 2014, by [rule 29](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884247) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -6702,64 +6831,37 @@ SR 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 #### 336A Applications for warrants and delivery of child
 
-(1) This rule applies to every application under [section 72(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317658) or [section 73(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317660) of the Care of Children Act seeking a warrant directing that a child be delivered—
-
-- (a) to the applicant; or
-- (b) to some other person or authority named in the warrant on behalf of the applicant.
-
-(2) An application to which this rule applies must be accompanied by a written statement indicating what arrangements are being made for the child to be delivered to the applicant after execution of the warrant.
-
 <details><summary>Amendment history</summary>
 
-- Rule 336A: inserted, on 1 July 2005, by [rule 24](../2005/101-family-courts-amendment-rules-2005.md#DLM326635) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 336A: revoked, on 31 March 2014, by [rule 30](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884248) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148268"></a>
 
 #### 336B Notice of intention to appear in relation to interim parenting order
 
-(1) This rule applies to a parent who is a party to an interim parenting order made under [section 48(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act, if—
-
-- (a) the interim order was made on an application without notice; and
-- (b) the parent has, under that order, neither the role of providing day-to-day care for, nor contact with, the child; and
-- (c) the parent wishes to be heard on whether a final order should be substituted for the interim order.
-
-(2) A parent to whom this rule applies must—
-
-- (a) use [form FP 36B](#DLM151819) in Schedule 6 to give notice of his or her intention to appear in relation to the interim parenting order; and
-- (b) file with the form an affidavit that sets out—
-  - (i) sufficient particulars to indicate the reasons for giving notice; and
-  - (ii) sufficient information to inform the court of the facts being relied on.
-
 <details><summary>Amendment history</summary>
 
-- Rule 336B: inserted, on 1 July 2005, by [rule 24](../2005/101-family-courts-amendment-rules-2005.md#DLM326635) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 336B: revoked, on 31 March 2014, by [rule 30](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884248) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148270"></a>
 
 #### 336C Notice of intention to appear in relation to other interim orders
 
-(1) This rule applies to a person who is a party to an interim order made under [section 53(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317617) or [section 54(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317620) of the Care of Children Act (which relate to certain proceedings under the [Family Proceedings Act](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), if—
-
-- (a) the interim order was made on an application without notice; and
-- (b) the person has, under that order, neither the role of providing day-to-day care for, nor contact with, the child; and
-- (c) the person wishes to be heard on whether a final order should be substituted for the interim order.
-
-(2) A person to whom this rule applies must—
-
-- (a) use [form FP 36B](#DLM151819) in [Schedule 6](#DLM151819) to give notice of his or her intention to appear in relation to the interim order; and
-- (b) file with the form an affidavit that sets out—
-  - (i) sufficient particulars to indicate the reasons for giving notice; and
-  - (ii) sufficient information to inform the court of the facts being relied on.
-
 <details><summary>Amendment history</summary>
 
-- Rule 336C: inserted, on 1 July 2005, by [rule 24](../2005/101-family-courts-amendment-rules-2005.md#DLM326635) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 336C: revoked, on 31 March 2014, by [rule 30](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884248) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148272"></a>
 
@@ -6859,67 +6961,37 @@ SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM7549
 
 #### 341 Application for separation order
 
-(1) If, on the filing of an application for a separation order, neither subclause (2) nor subclause (3) applies, a Registrar must—
+<details><summary>Amendment history</summary>
 
-- (a) arrange for the application to be referred to a counsellor; and
-- (b) send the respondent a notice in [form FP 2](#DLM151819).
+- Rule 341: revoked, on 31 March 2014, by [rule 31](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884249) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
-(2) If, on the applicant filing in a court a request in [form FP 3](#DLM151819) to dispense with reference to counselling and claiming that, by virtue of [section 10(2)(a)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act, the matter should not be referred to a counsellor, the Registrar is satisfied as to the facts on which that claim is based, he or she must (under [rule 32(2)(c)](#DLM144194)) issue for service on the respondent—
+</details>
 
-- (a) the documents relating to the application; and
-- (b) a notice to respondent in [form FP 16](#DLM151819) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM151819).
-
-(3) If the applicant applies for a direction under [section 10(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act that the matter be not referred to a counsellor, the Registrar must submit that application to a Judge unless the Registrar, under section 10(2)(a) of the Family Proceedings Act, dispenses with the reference to a counsellor of the application for a separation order.
-
-(4) If an application for a separation order has been referred by a Registrar to a counsellor, under subclause (1), either the applicant or the respondent may apply to a Judge for a direction under [section 10(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act that the reference made by the Registrar be revoked.
-
-(5) The Registrar must refer every application of that kind (for a direction that the reference of a Registrar be revoked) to a Judge and, if the Judge gives a direction of that kind, the Registrar must (under [rule 32(2)(c)](#DLM144194)) issue for service on the respondent—
-
-- (a) the documents relating to the application for a separation order; and
-- (b) a notice to respondent in [form FP 16](#DLM151819) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM151819).
-
-SR 1981/261 [r 23](../1981/261-family-proceedings-rules-1981.md#DLM76090)
+*\[Revoked\]*
 
 <a id="DLM148283"></a>
 
 #### 342 Restriction on service of application for separation order
 
-(1) If an application for a separation order has been referred to a counsellor under [section 10(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act, the application must not be issued for service on the respondent unless the reference is revoked.
-
-(2) However, if an application for a separation order has been referred to a counsellor under [section 10(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act and the counsellor reports to the Registrar that the spouses or partners do not wish to resume the marriage, civil union, or de facto relationship, the Registrar must—
-
-- (a) issue for service on the respondent (under [rule 32(2)(c)](#DLM144194))—
-  - (i) the documents relating to the application; and
-  - (ii) a notice in [form FP 5](#DLM151819) (notice to respondent of resumption of proceedings); and
-- (b) issue for service on the respondent, or on the respondent's lawyer, as the case may require, a copy of the counsellor's report.
-
-SR 1981/261 [r 24](../1981/261-family-proceedings-rules-1981.md#DLM76092)
-
 <details><summary>Amendment history</summary>
 
-- Rule 342(1): amended, on 1 November 2009, by [rule 30](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374379) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 342(2): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 342: revoked, on 31 March 2014, by [rule 31](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884249) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148285"></a>
 
 #### 343 Report by counsellor
 
-(1) Subclause (2) applies to an application when—
-
-- (a) it has been referred to a counsellor under [section 10(1) or (4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act; and
-- (b) the counsellor reports to the Registrar that the spouses, civil union partners, or de facto partners wish to resume or continue the marriage, civil union, or de facto relationship.
-
-(2) The application must be treated as having been struck out 3 months after the date of the report unless, before the end of that period, either party requests that the hearing be commenced or resumed.
-
-SR 1981/261 [r 25](../1981/261-family-proceedings-rules-1981.md#DLM76094)
-
 <details><summary>Amendment history</summary>
 
-- Rule 343(1)(b): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 343: revoked, on 31 March 2014, by [rule 31](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884249) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148287"></a>
 
@@ -7009,67 +7081,62 @@ SR 1981/261 [r 27E](../1981/261-family-proceedings-rules-1981.md#DLM76311)
 
 #### 349 Mediation conference
 
-(1) A request to the Registrar, under [section 13(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40209) of the Family Proceedings Act, for a mediation conference may be made—
+<details><summary>Amendment history</summary>
 
-- (a) by either party, at any time before the hearing of the proceedings has commenced; and
-- (b) by a Judge, at any stage of the proceedings.
+- Rule 349: revoked, on 31 March 2014, by [rule 32](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884250) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
-(2) If made by a party, the request may be made orally or in writing but, if made orally, must be confirmed in writing as soon as possible.
+</details>
 
-SR 1981/261 [r 29](../1981/261-family-proceedings-rules-1981.md#DLM76316)
+*\[Revoked\]*
 
 <a id="DLM3004232"></a>
 
 #### 349A Mediation conference becomes judicial conference if agreement cannot be reached
 
-(1) If the Judge presiding over a mediation conference is satisfied that no agreement between the parties can be reached on any of the matters in issue, the Judge must, as soon as practicable, indicate to the persons attending the conference that he or she has formed that view.
-
-(2) When an indication has been given under subclause (1), the mediation conference becomes a judicial conference and the Judge may make any orders and directions that the Judge may make under [rule 175D](#DLM2524740).
-
 <details><summary>Amendment history</summary>
 
-- Rule 349A: inserted, on 27 May 2010, by [rule 10](../2010/97-family-courts-amendment-rules-2010.md#DLM2912059) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 349A: revoked, on 31 March 2014, by [rule 32](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884250) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148299"></a>
 
 #### 350 Change of Judge after mediation conference
 
-A Judge who decides, under [section 16](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40222) of the Family Proceedings Act, that he or she should not hear any later proceedings between the parties must make a note to that effect in his or her record of the mediation conference.
+<details><summary>Amendment history</summary>
 
-SR 1981/261 [r 30](../1981/261-family-proceedings-rules-1981.md#DLM76318)
+- Rule 350: revoked, on 31 March 2014, by [rule 32](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884250) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM149100"></a>
 
 #### 350A Request to speak on child's cultural background
 
-A party to proceedings under the Care of Children Act who asks the court (under [section 136(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317967) of that Act) to hear a person speak on a child's cultural background, or any aspects of it that may be relevant to a matter in issue in the proceedings, must make that request in writing.
-
 <details><summary>Amendment history</summary>
 
-- Rule 350A: inserted, on 1 July 2005, by [rule 25](../2005/101-family-courts-amendment-rules-2005.md#DLM326639) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 350A: revoked, on 31 March 2014, by [rule 32](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884250) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM149102"></a>
 
 #### 351 Restrictions on fixing date and time for hearing
 
-If an application (other than one under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act) is made under either of the Acts, then,—
+If an application is made under either of the Acts (other than under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act), then,—
 
-- (a) unless a Judge in a particular case orders otherwise, no date and time may be fixed by the Registrar for the hearing of the application—
-  - (i) before any request for a mediation conference made in respect of the application has been disposed of; or
-  - (ii) before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; or
-  - (iii) where notice must be given under [section 138](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317969) of the Care of Children Act, before the expiry of the period specified in the notice; and
+- (a) unless a Judge in a particular case orders otherwise, no date and time may be fixed by the Registrar for the hearing of the application before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; and
 - (b) all parties must give the Registrar, without delay, all available information affecting any estimated length of the hearing.
-
-SR 1981/261 [r 32](../1981/261-family-proceedings-rules-1981.md#DLM76321)
 
 <details><summary>Amendment history</summary>
 
-- Rule 351(a)(ii): replaced, on 1 July 2005, by [rule 26](../2005/101-family-courts-amendment-rules-2005.md#DLM326641) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 351(a)(iii): inserted, on 1 July 2005, by [rule 26](../2005/101-family-courts-amendment-rules-2005.md#DLM326641) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 351: replaced, on 31 March 2014, by [rule 33](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884251) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -7087,12 +7154,9 @@ SR 1981/261 [r 32](../1981/261-family-proceedings-rules-1981.md#DLM76321)
 
 (4) The Registrar must give the parties notice of the date and time fixed for the hearing of the application.
 
-(5) The Registrar must give a person to whom [section 138(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317969) of the Care of Children Act applies reasonable prior notice in writing of the date and time of the hearing and the period within which the person must advise the court whether he or she intends to attend the hearing.
+(5) *\[Revoked\]*
 
-(6) The Registrar must, before the hearing referred to in subclause (5), give each party to the proceedings—
-
-- (a) details of all persons (if any) who have advised the Registrar, after receiving the notice referred to in subclause (5), that they intend to attend the hearing; and
-- (b) a reasonable opportunity to object to those persons attending.
+(6) *\[Revoked\]*
 
 SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
@@ -7100,8 +7164,8 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 - Rule 352(1): replaced, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 352(1A): inserted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
-- Rule 352(5): inserted, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 352(6): inserted, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 352(5): revoked, on 31 March 2014, by [rule 34](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884253) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 352(6): revoked, on 31 March 2014, by [rule 34](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884253) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -7109,24 +7173,16 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 #### 353 Fixing date and time for hearing: no notice of defence filed
 
-If no respondent has filed a notice of defence to an application (other than one under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act) under either of the Acts,—
+If no respondent has filed a notice of defence to an application made under either of the Acts (other than an application made under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act),—
 
-- (a) the date and time for the hearing of the application must be fixed by the Registrar on a written request by the applicant, and not otherwise; and
+- (a) the date and time for the hearing of the application must be fixed by the Registrar; and
 - (b) the Registrar must give notice of the date and time fixed for the hearing of the application—
   - (i) to the applicant; and
-  - (ii) to the respondent if he or she has filed an address for service, or has been served with the documents issued for service in relation to the application; and
-- (c) the Registrar must give a person to whom [section 138(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317969) of the Care of Children Act applies reasonable prior notice in writing of the date and time of the hearing and the period within which the person must advise the court whether he or she intends to attend the hearing; and
-- (d) the Registrar must, before the hearing referred to in paragraph (c), give each party to the proceedings—
-  - (i) details of all persons (if any) who have advised the Registrar, after the notice referred to in paragraph (c), that they intend to attend the hearing; and
-  - (ii) a reasonable opportunity to object to those persons attending.
-
-SR 1981/261 [r 32B](../1981/261-family-proceedings-rules-1981.md#DLM76326)
+  - (ii) to the respondent if he or she has filed an address for service, or has been served with the documents issued for service in relation to the application.
 
 <details><summary>Amendment history</summary>
 
-- Rule 353(b)(ii): replaced, on 1 July 2005, by [rule 28(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 353(c): inserted, on 1 July 2005, by [rule 28(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 353(d): inserted, on 1 July 2005, by [rule 28(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 353: replaced, on 31 March 2014, by [rule 35](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884254) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -7369,13 +7425,13 @@ SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 
 #### 362A Costs of contravention of parenting order
 
-A party to a parenting order (**party A**) who applies under [section 71](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317654) of the Care of Children Act for an order requiring another party to the parenting order (**party B**) to pay the costs incurred by party A because of party B's contravention of the parenting order must include with that application an affidavit setting out details of those costs.
-
 <details><summary>Amendment history</summary>
 
-- Rule 362A: inserted, on 1 July 2005, by [rule 29](../2005/101-family-courts-amendment-rules-2005.md#DLM326644) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 362A: revoked, on 31 March 2014, by [rule 36](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884256) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM149139"></a>
 
@@ -7798,7 +7854,7 @@ In this rule and [rules 389 to 404](#DLM149188), unless the context otherwise re
 
 **Act** means the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
-**affidavit of assets and liabilities** means an affidavit required to be filed and served under [rule 398(1) or (2)](#DLM150101)
+**affidavit of assets and liabilities** means an affidavit required to be filed and served under [rule 398](#DLM150101)
 
 **applicant**—
 
@@ -7821,6 +7877,7 @@ In this rule and [rules 389 to 404](#DLM149188), unless the context otherwise re
 
 <details><summary>Amendment history</summary>
 
+- Rule 388 **affidavit of assets and liabilities**: amended, on 31 March 2014, by [rule 37](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884257) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 388 **applicant** paragraph (b): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 388 **option B** paragraph (b): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 388 **option B** paragraph (c): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -7935,109 +7992,125 @@ SR 2001/380 r 12(2)
 
 <a id="DLM150100"></a>
 
-#### 397 Applications under Act to which rules 398 and 399 apply
+#### 397 Meaning of party A and party B in rules 398 to 404
 
-(1) [Rules 398](#DLM150101) and [399](#DLM150102) apply to the following applications:
+(1) In [rules 398 to 404](#DLM150101),—
 
-- (a) an application made under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) of the Act; and
-- (b) an application made for any other order or declaration under the Act, but only if a Judge orders that [rules 398](#DLM150101) and [399](#DLM150102) apply to the application.
+**party A** means a party to proceedings who is required, by these rules or by a direction of a Judge, to file an affidavit of assets and liabilities
 
-(2) An order under subclause (1)(b) may be made on the Judge's own initiative or on an interlocutory application for the purpose.
+**party B** means the other party to the proceedings.
 
-SR 2001/380 r 13
+(2) By way of explanation,—
 
-<a id="DLM150101"></a>
-
-#### 398 Affidavit disclosing assets and liabilities
-
-(1) If this rule applies to an application, the applicant must, within 20 working days of filing the application or any longer time that a Judge may allow on an interlocutory application for the purpose,—
-
-- (a) file an affidavit of assets and liabilities in [form P(R) 1](#DLM152563) in the court in which the application was filed; and
-- (b) effect personal service of a copy of the affidavit on the respondent to the application.
-
-(2) The respondent to an application to which this rule applies must, within 20 working days of service on the respondent of the copy of the affidavit referred to in subclause (1)(b) or any shorter or longer time that a Judge may specify on an interlocutory application for the purpose,—
-
-- (a) file an affidavit of assets and liabilities in [form P(R) 1](#DLM152563) in the court in which the applicant's affidavit was filed under subclause (1)(a); and
-- (b) serve a copy of the affidavit on the applicant.
-
-(3) If the respondent to an application to which this rule applies has not, at the time the respondent files an affidavit of assets and liabilities, already filed an address for service, that affidavit must state an address for service, in accordance with [rule 39(2)](#DLM144706).
-
-SR 2001/380 r 14
-
-<a id="DLM150102"></a>
-
-#### 399 Insufficient affidavit of assets and liabilities
-
-(1) Subclause (2) applies to a party to an application to which this rule applies (**party A**) if—
-
-- (a) the other party to the application (**party B**) files an affidavit of assets and liabilities, purporting to set out the property of party B that is or may be in issue in the proceedings; but
-- (b) party A believes on reasonable grounds that the affidavit does not accurately set out the nature and value of the property of party B that is or may be in issue in the proceedings.
-
-(2) Party A may apply to the court, either without notice or on notice, for—
-
-- (a) an order requiring party B to file a sufficient affidavit of assets and liabilities; or
-- (b) an order, under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Act, for an inquiry into the nature and value of the property of party B that is or may be in issue in the proceedings.
-
-SR 2001/380 r 15
-
-<a id="DLM150103"></a>
-
-#### 400 Failure to file affidavit of assets and liabilities or sufficient affidavit of assets and liabilities
-
-(1) Subclause (2) applies to an applicant if a respondent who is required under [rule 398(2)](#DLM150101) to file an affidavit of assets and liabilities—
-
-- (a) fails to file an affidavit of assets and liabilities; or
-- (b) fails to file a sufficient affidavit of assets and liabilities.
-
-(2) The applicant may apply, either without notice or on notice, to the court for—
-
-- (a) an order requiring the respondent to attend at a time and place stated in the order for examination by the court as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities; or
-- (b) an order, under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Act, for an inquiry into the nature and value of the property of the respondent that is or may be in issue in the proceedings.
-
-(3) On an application made under subclause (2)(a) in the circumstances referred to in subclause (1)(a), a Judge or Registrar may make an order for the attendance and examination by the court of the respondent and for the production of any books or documents relating to the respondent's property.
-
-(4) An order under subclause (3) must be in [form P(R) 3](#DLM152563), and must be served personally on the respondent.
-
-(5) If the respondent fails to attend for examination at the time and place appointed, a Judge may issue a warrant in [form P(R) 4](#DLM152563) to arrest the respondent and bring the respondent before the court as soon as possible.
-
-(6) If the applicant fails to file an affidavit of assets and liabilities or, as the case requires, a sufficient affidavit of assets and liabilities, a Judge may order that the application be—
-
-- (a) dismissed; or
-- (b) stayed until the order is complied with.
-
-(7) In exercising the court's power under [section 40](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441715) of the Act to make an order as to costs, a Judge must take into account a failure by the applicant or a respondent to file an affidavit of assets and liabilities or, as the case requires, a sufficient affidavit of assets and liabilities.
-
-SR 2001/380 r 16
+- (a) if an applicant is required to file an affidavit of assets and liabilities, in relation to that affidavit the applicant is party A and the respondent is party B; and
+- (b) if the respondent is required to file an affidavit of assets and liabilities, in relation to that affidavit the respondent is party A and the applicant is party B; and
+- (c) therefore, each party in proceedings may be both party A and party B, but in relation to different affidavits of assets and liabilities.
 
 <details><summary>Amendment history</summary>
 
-- Rule 400(3): amended, on 3 August 2009, by [rule 10](../2009/185-family-courts-amendment-rules-2009.md#DLM2167027) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 397: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM150101"></a>
+
+#### 398 Affidavit of assets and liabilities to be filed and served
+
+(1) An applicant who applies for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) of the Act must file with the application—
+
+- (a) an affidavit of assets and liabilities in [form P(R) 1](#DLM2512659); or
+- (b) an application for a direction as to the time within which he or she must file an affidavit of assets and liabilities, along with an explanation of why the affidavit is not being filed with the application.
+
+(2) The respondent in proceedings for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) of the Act must, within 20 working days after receiving service of the applicant's affidavit of assets and liabilities, file—
+
+- (a) an affidavit of assets and liabilities in [form P(R) 1](#DLM2512659); or
+- (b) an application for a direction as to the time within which he or she must file an affidavit of assets and liabilities, in which case the application must include an explanation of why the affidavit is not filed within the prescribed time.
+
+(3) A Judge may, on his or her own initiative or on an interlocutory application for the purpose, require a party to any proceedings (not being proceedings under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) of the Act) to file, within the time specified by the Judge, an affidavit of assets and liabilities in [form P(R) 1](#DLM2512659).
+
+(4) Party A must serve on party B a copy of any affidavit of assets and liabilities filed in accordance with this rule or a direction of a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Rule 398: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM150102"></a>
+
+#### 399 Failure by applicant to file affidavit of assets and liabilities
+
+If party A is the applicant in the proceedings, and he or she fails to file an affidavit of assets and liabilities as required by these rules or a direction of a Judge, a Judge may order that the application be—
+
+- (a) dismissed; or
+- (b) stayed until the affidavit is filed and served as required.
+
+<details><summary>Amendment history</summary>
+
+- Rule 399: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM150103"></a>
+
+#### 400 Filing inadequate affidavit of assets and liabilities
+
+(1) In this rule, an **inadequate affidavit of assets and liabilities** is an affidavit of assets and liabilities provided by party A that party B believes on reasonable grounds—
+
+- (a) is incomplete; or
+- (b) fails to accurately set out the nature and value of the property of party A.
+
+(2) If party A fails to file an affidavit of assets and liabilities as required by these rules or a direction of a Judge, or if party B considers that party A has filed an inadequate affidavit of assets and liabilities, party B may apply to the court, either without notice or on notice, for—
+
+- (a) an order requiring party A to attend at a time and place stated in the order for examination by the court as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities; or
+- (b) an order, under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Act, for an inquiry into the nature and value of the property of party A that is or may be in issue in the proceedings.
+
+(3) On an application for an order under subclause (2)(a), a Judge or Registrar may make an order for the attendance and examination by the court of party A and for the production of any books or documents relating to party A's property.
+
+(4) An order under subclause (3) must—
+
+- (a) be in [form P(R) 3](#DLM2512661); and
+- (b) be served personally on party A.
+
+(5) In exercising the court's power under section 40 of the Act to make an order as to costs, a Judge must take into account a failure by any party to file an affidavit of assets and liabilities or, as the case requires, the filing of an inadequate affidavit of assets and liabilities.
+
+<details><summary>Amendment history</summary>
+
+- Rule 400: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
 <a id="DLM150104"></a>
 
-#### 401 Failure to attend for examination or to comply with directions in relation to examination
+#### 401 Failure to attend for examination or to comply with directions
 
-(1) A Judge may order that a respondent be allowed to defend the application only on terms that the Judge thinks fit if—
+(1) If party A fails to attend for examination at the time and place appointed, a Judge may issue a warrant in [form P(R) 4](#DLM2512662) to arrest party A and bring him or her before the court as soon as possible.
 
-- (a) the respondent fails to comply with an order made under [rule 400(3)](#DLM144103); or
-- (b) the respondent, on attending or being brought before the court for examination under [rule 400](#DLM150103), wilfully and without lawful excuse disobeys a direction given to the respondent by the Judge in relation to that examination (including a direction to answer questions).
+(2) Subclause (3) applies if party A—
 
-(2) Nothing in subclause (1) limits [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (which relates to committal for contempt).
+- (a) fails to comply with an order made under [rule 400(3)](#DLM150103); or
+- (b) on attending, or being brought before, the court for examination, wilfully and without lawful excuse disobeys a direction given to him or her by the Judge in relation to that examination (including a direction to answer questions).
 
-SR 2001/380 r 17
+(3) Party A may continue in the proceedings (whether as applicant or respondent) only if Judge orders that party A be allowed to continue, and the Judge may make that order on such terms as the Judge thinks fit.
+
+(4) Nothing in subclause (3) limits [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (which relates to committal for contempt).
+
+<details><summary>Amendment history</summary>
+
+- Rule 401: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM150105"></a>
 
 #### 402 Power to summon witness
 
-(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM152563), requiring a person (other than the respondent) to appear before the court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
+(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM152563), requiring a person (other than party A) to appear before the court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
 
-- (a) has possession of a book, paper, or document relating to the affairs or property of the respondent; or
-- (b) is capable of giving information concerning the respondent's property, or liabilities, or both.
+- (a) has possession of a book, paper, or document relating to the affairs or property of party A; or
+- (b) is capable of giving information concerning party A's property, or liabilities, or both.
 
-(2) A person summoned in that way may be required to produce a book, paper, or document relating to the respondent's affairs or property.
+(2) A person summoned in that way may be required to produce a book, paper, or document relating to party A's affairs or property.
 
 (3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the scale prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) are tendered to that person.
 
@@ -8047,7 +8120,11 @@ SR 2001/380 r 18
 
 <details><summary>Amendment history</summary>
 
+- Rule 402(1): amended, on 31 March 2014, by [rule 39(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(1): amended, on 3 August 2009, by [rule 11](../2009/185-family-courts-amendment-rules-2009.md#DLM2167028) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 402(1)(a): amended, on 31 March 2014, by [rule 39(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 402(1)(b): amended, on 31 March 2014, by [rule 39(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 402(2): amended, on 31 March 2014, by [rule 39(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(3): amended, on 1 July 2013, by [rule 6](../2013/181-family-courts-amendment-rules-2013.md#DLM5185524) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
 </details>
@@ -8058,11 +8135,18 @@ SR 2001/380 r 18
 
 (1) A person to whom a warrant under [rule 400(5)](#DLM150103) or [rule 402(4)](#DLM150105) is issued may execute it immediately, but need not do so if the person believes that the person to be arrested could not, within 72 hours after the arrest, be brought before the court.
 
-(2) A warrant under [rule 400(5)](#DLM150103) or [rule 402(4)](#DLM150105) ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
+(2) A warrant under [rule 400(5)](#DLM150103) or [rule 402(4)](#DLM150105) ceases to have effect if a sufficient affidavit of assets and liabilities is filed by party A.
 
-(3) Every respondent or other person apprehended under a warrant under [rule 400(5)](#DLM150103) or [rule 402(4)](#DLM150105) is bailable as of right.
+(3) Every person apprehended under a warrant under [rule 400(5)](#DLM150103) or [rule 402(4)](#DLM150105) is bailable as of right.
 
 SR 2001/380 r 19
+
+<details><summary>Amendment history</summary>
+
+- Rule 403(2): amended, on 31 March 2014, by [rule 40(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884271) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 403(3): amended, on 31 March 2014, by [rule 40(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884271) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM150107"></a>
 
@@ -8070,12 +8154,12 @@ SR 2001/380 r 19
 
 (1) An examination under [rule 400](#DLM150103) must be made orally on oath before the court.
 
-(2) A respondent who is brought before a court under [rule 400](#DLM150103)—
+(2) A party A who is brought before a court under [rule 400](#DLM150103)—
 
 - (a) must appear personally; but
-- (b) may be represented by a lawyer who may examine the respondent and be heard on the matter of the respondent's property.
+- (b) may be represented by a lawyer who may examine party A and be heard on the matter of party A's property.
 
-(3) A witness may be cross-examined by the respondent or his or her lawyer.
+(3) A witness may be cross-examined by party A or his or her lawyer.
 
 (4) An examination under [rule 400](#DLM150103) may from time to time be adjourned by the Judge to a time and place then appointed.
 
@@ -8088,6 +8172,10 @@ SR 2001/380 r 20
 
 <details><summary>Amendment history</summary>
 
+- Rule 404(2): amended, on 31 March 2014, by [rule 41(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 404(2)(b): amended, on 31 March 2014, by [rule 41(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 404(2)(b): amended, on 31 March 2014, by [rule 41(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 404(3): amended, on 31 March 2014, by [rule 41(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 404(5)(a): amended, on 1 July 2013, by [rule 7(1)](../2013/181-family-courts-amendment-rules-2013.md#DLM5185522) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 - Rule 404(5)(b): amended, on 1 July 2013, by [rule 7(2)](../2013/181-family-courts-amendment-rules-2013.md#DLM5185522) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
@@ -8226,6 +8314,915 @@ SR 1988/213 r 22
 (2) If an order in [form G 9](#DLM150160) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM150160)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150160).
 
 SR 1988/213 r 34(1), (4)
+
+<a id="DLM6024533"></a>
+
+## Part 5A Special rules for certain proceedings under Care of Children Act 2004
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024534"></a>
+
+#### 416A Application of Part
+
+(1) This Part applies to proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), other than proceedings under [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of that Act (which are proceedings relating to international child abduction and are dealt with under the general rules and any applicable rules in [Part 5](#DLM147518)).
+
+(2) The rules in [Parts 1](#DLM142999), [3](#DLM144744), [4](#DLM146770), and [6](#DLM150122) of these rules apply to proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) in the same way as they apply to other proceedings, but a rule in [Part 2](#DLM144168) applies only if, and to the extent that, this Part provides.
+
+<details><summary>Amendment history</summary>
+
+- Section 416A: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024535"></a>
+
+#### 416B Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**Act** means the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (excluding [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2)
+
+**approved form** means a form approved by the Secretary for Justice under [rule 62A](#DLM6021237) for use by applicants and parties in proceedings under the Act
+
+**complex case** has the meaning given in [rule 416T](#DLM6024580)
+
+**conference** means any one of the following conferences held during proceedings under the Act:
+
+- (a) an issues conference (*see* [rule 416X](#DLM6024587)):
+- (b) a settlement conference (*see* [rule 416Y](#DLM6024588)):
+- (c) a directions conference (*see* [rules 416Z](#DLM6024589) and [416ZA](#DLM6024590)):
+- (d) a pre-hearing conference (*see* [rule 416ZB](#DLM6024591)):
+- (e) a case management conference (*see* [rule 416ZC](#DLM6024592))
+
+**FDR** means family dispute resolution as defined in the [Family Dispute Resolution Act 2013](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616800) (and referred to in [sections 46E](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027370) and [46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act)
+
+**hearing** means any of the following hearings held during proceedings under the Act:
+
+- (a) a defended hearing (*see* [rule 416ZF](#DLM6024596)):
+- (b) a submissions-only hearing (*see* [rule 416ZG](#DLM6024598)):
+- (c) a formal proof hearing (*see* [rule 416ZH](#DLM6024599)):
+- (d) any other form of hearing as directed by a Judge
+
+**notice of response** means a notice in an approved form that serves the function of a notice of defence, a notice of intention to appear, or an appearance (as required) and that is filed and served by a respondent or other person under [rule 416K](#DLM6024569)
+
+**prescribed form** means a form used or issued by the court or a Registrar and prescribed in [Schedule 1](#DLM150160) or 10
+
+**track** means any one of the following procedural tracks described in this Part:
+
+- (a) the standard track (*see* [rule 416S](#DLM6024579)):
+- (b) the without notice track (*see* [rule 416U](#DLM6024582)):
+- (c) the simple track (*see* [rule 416V](#DLM6024583)).
+
+<details><summary>Amendment history</summary>
+
+- Section 416B: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Overview
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024555"></a>
+
+#### 416C Overview of proceedings
+
+(1) A person may commence proceedings under the Act by filing an application in court, either on notice (*see* [rule 416G](#DLM6024564)) or without notice (*see* [rule 416H](#DLM6024565)).
+
+(2) A respondent who is served with the application and with any orders made (in the case of a without notice application) may respond in various ways, but usually by way of a notice of response (*see* [rules 416K](#DLM6024569) and [416L](#DLM6024570)).
+
+(3) Proceedings are dealt with on the following tracks, in accordance with [rules 416P](#DLM6024575) to [416V](#DLM6024583):
+
+- (a) standard track—for all proceedings other than those on the simple track or the without notice track (*see* [rule 416S](#DLM6024579)):
+- (b) without notice track—for all proceedings commenced by an application made without notice (*see* [rule 416U](#DLM6024582)) or directed by a Judge to proceed as if the proceedings were commenced by an application made without notice (*see* [section 7A(4)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act):
+- (c) simple track—for uncontested proceedings (ie, for proceedings commenced by an application for a consent order and proceedings in which no notice of response is filed) (*see* [rule 416V](#DLM6024583)).
+
+(4) There are 5 kinds of conferences, none of which are mandatory. No more than 1 of each should normally be convened in the course of proceedings, except case management conferences (which are only available for complex cases).
+
+(5) All 5 kinds of conferences are available on the standard track, but on the without notice track, only a directions conference may be held, and on the simple track, only an issues conference may be held.
+
+(6) Any kind of hearing is available on the standard track and the without notice track. Defended hearings and submissions-only hearings are not available on the simple track.
+
+(7) This rule is by way of explanation only. If any other rule in this Part is inconsistent with this rule, the other rule prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 416C: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024556"></a>
+
+#### 416D Flowcharts of proceedings
+
+(1) The way the tracks work is set out, in a simplified form and without reference to possible interlocutory matters, in the following flowcharts:
+
+![Image](261-family-courts-rules-2002/trackassignmentv5.jpg)
+
+![Image](261-family-courts-rules-2002/standardtrackv4.jpg)
+
+![Image](261-family-courts-rules-2002/withoutnoticetrackv4.jpg)
+
+![Image](261-family-courts-rules-2002/simpletrackv3.jpg)
+
+(2) The flowcharts in this rule are by way of explanation only. If any other rule in this Part is inconsistent with these flowcharts, the other rule prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 416D: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024561"></a>
+
+#### 416E Forms
+
+(1) In proceedings to which this Part applies, the court and Registrars must use the forms set out in [Schedule 10](#DLM6026323), but applicants, parties, and other persons must use approved forms (which are available on the Ministry of Justice website), if available.
+
+(2) If a rule in any other part of these rules requires a person (not being the court or a Registrar) to use a particular prescribed form in [Schedule 1](#DLM150160) (for instance, [form G 1](#DLM2512079) or [form G 8](#DLM2512086)), then, if there is an approved form that corresponds to that form, the person must use the corresponding approved form.
+
+(3) If there is no suitable approved form for a particular purpose, the parties may devise an appropriate form, using other approved forms as guides (and noting the requirements of [rule 62A(2)](#DLM6021237)).
+
+(4) A Registrar may refuse to accept for filing any document that does not comply with this rule and any other rule in [Part 2](#DLM144168) that relates to the requirements of documents to be filed.
+
+<details><summary>Amendment history</summary>
+
+- Section 416E: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Applications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024563"></a>
+
+#### 416F Commencing proceedings
+
+(1) To commence proceedings under the Act, a person must file an application on an approved form in court.
+
+(2) There are 2 kinds of applications, namely,—
+
+- (a) applications on notice, which include applications for consent orders; and
+- (b) applications without notice.
+
+(3) Under [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act, the extent to which a lawyer can act for a party is affected by whether an application is made with or without notice.
+
+(4) Every application must be accompanied by—
+
+- (a) an affidavit in support, on an approved form, that sets out all the evidence that the applicant will rely on (*see* [rule 416Q](#DLM6024576)); and
+- (b) an information sheet on an approved form (but if multiple applications are being filed by the applicant, only 1 information sheet is required); and
+- (c) any other document required by the Act, these rules, or the application form to accompany the application.
+
+(5) The following rules apply in relation to applications:
+
+- (a) [rule 26](#DLM144185) (about documents relating to earlier proceedings):
+- (b) [rule 28](#DLM144189) (about the proper court in which to file proceedings):
+- (c) [rule 29](#DLM144191) (which says that [rules 75](#DLM144765) and [76](#DLM144766), which are about how to file documents generally, apply to applications):
+- (d) [rule 30](#DLM144192) (about applications filed or accepted for filing in the wrong court):
+- (e) [rule 31](#DLM144193) (about applications presented for filing but incomplete or otherwise not in order):
+- (f) [rule 49](#DLM144726) (which applies various rules in Part 3 to affidavits).
+
+(6) An application under [section 72(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317658) or [73(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317660) of the Act seeking a warrant directing that a child be delivered to the applicant, or to some other person or authority named in the warrant on behalf of the applicant, must be accompanied by a written statement indicating what arrangements are being made for the delivery of the child to the applicant after execution of the warrant.
+
+(7) An applicant who applies under [section 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665) of the Act for the issue of a warrant and orders to prevent the removal of a child from New Zealand and who wishes to have the child's details listed in the New Zealand Customs Service computer system must file with the application a request for a border alert in the form approved by the Secretary for Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 416F: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024564"></a>
+
+#### 416G Applications to be made on notice unless application can be made without notice
+
+(1) An application must be made on notice unless it is permitted by [rule 416H](#DLM6024565) to be made without notice.
+
+(2) When an application is made on notice, there must also be filed the same number of copies of the documents filed as there are persons on whom the documents are required or intended to be served.
+
+<details><summary>Amendment history</summary>
+
+- Section 416G: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024565"></a>
+
+#### 416H When application without notice can be made
+
+An application without notice may be made only if—
+
+- (a) the Act specifically permits it; or
+- (b) the delay caused by making the application on notice would or might entail serious injury or undue hardship or risk to the personal safety of the applicant or any child of the applicant's family, or both; or
+- (c) the application affects the applicant only, is in respect of a routine matter, or is about a matter that does not affect the interests of any other person; or
+- (d) every person in respect of whom the order is sought has either died or cannot be found; or
+- (e) the application is made under 1 of the following:
+  - (i) [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Act (authority to use faxed copy of warrant):
+  - (ii) [section 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665) of the Act (preventing removal of child from New Zealand):
+  - (iii) [section 143(5)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317976) of the Act (order dispensing with security for appeal costs).
+
+<details><summary>Amendment history</summary>
+
+- Section 416H: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416H(b): amended, on 31 March 2014, by [rule 4](../2014/87-family-courts-amendment-rules-no-3-2014.md#DLM6003306) of the Family Courts Amendment Rules (No 3) 2014 (LI 2014/87).
+
+</details>
+
+<a id="DLM6027685"></a>
+
+#### 416HA Certificate of lawyer to be included in applications without notice
+
+(1) An application without notice must include a certificate signed by the party's lawyer certifying—
+
+- (a) that the lawyer has advised the applicant that every affidavit filed with the application must fully and frankly disclose all relevant circumstances, whether or not they are advantageous to the applicant or any other person; and
+- (b) that the lawyer has made reasonable enquiries of the applicant in order to establish whether the relevant circumstances have been disclosed; and
+- (c) that, to the best of the lawyer's knowledge, every affidavit filed with the application discloses all relevant circumstances; and
+- (d) that the lawyer—
+  - (i) is satisfied that the application and every affidavit filed with it complies with the requirements of the Act and these rules; and
+  - (ii) is satisfied on reasonable grounds that the order or orders sought fall within the grounds on which an order can be made.
+
+(2) A certificate given by a lawyer under subclause (1)—
+
+- (a) must be signed by the lawyer personally in his or her own name; and
+- (b) may be given by the lawyer who has taken the affidavit in support or any other affidavit relevant to the application.
+
+(3) The lawyer is responsible to the court in respect of the matter referred to in subclause (1)(d)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Rule 416HA: inserted, on 31 March 2014, by [rule 5](../2014/87-family-courts-amendment-rules-no-3-2014.md#DLM6003308) of the Family Courts Amendment Rules (No 3) 2014 (LI 2014/87).
+
+</details>
+
+### After application filed
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024567"></a>
+
+#### 416I What happens with applications filed on notice
+
+(1) After an application made on notice is accepted for filing, the Registrar must complete a notice to respondent (referred to in paragraph (c)) and must issue for service (that is, in general terms, make ready and complete for delivery) the following documents:
+
+- (a) the application form:
+- (b) the affidavit or affidavits in support filed with the application:
+- (c) the information sheet:
+- (d) a notice to respondent (which indicates that the application has been made and how, in general terms, it may be responded to or defended) in [form COC 2](#DLM6026325):
+- (e) any other document required, by the Act or these rules, to be issued for service.
+
+(2) The Registrar must either arrange for the service of the documents referred to in subclause (1), or make them available for service, on each person who will be a party to, or is interested in, or is likely to be affected by, the proceedings, unless a Registrar or Judge directs otherwise on an interlocutory application for the purpose.
+
+(3) The documents must be served as provided in [rule 35(1)](#DLM144199), and rule 35(2) applies.
+
+(4) A Judge may, on his or her own initiative or on an interlocutory application for the purpose, order that a copy of an affidavit issued for service under subclause (1)(b)—
+
+- (a) not be served on any or all of the persons required or intended to be served with the application; or
+- (b) not be served on any or all of those persons for the time being.
+
+<details><summary>Amendment history</summary>
+
+- Section 416I: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024568"></a>
+
+#### 416J What happens with applications filed without notice
+
+(1) As soon as practicable after an application without notice is accepted for filing, it must be referred to a Judge for consideration on the papers in Chambers.
+
+(2) Following that consideration, the Judge may make whatever directions he or she thinks fit and must, in relation to each order sought, do 1 of the following:
+
+- (a) make an interim order, in which case he or she must direct the application to proceed to a hearing in accordance with [rule 416U](#DLM6024582):
+- (b) make a final order, but only if the application was made under [rule 416H(c), (d) or (e)](#DLM6024565):
+- (c) decline to make an order, in which case the Judge must,—
+  - (i) if the issues in dispute are urgent, direct that the application proceed to a hearing in accordance with [rule 416U](#DLM6024582); or
+  - (ii) direct that the application be dealt with as if it had been made on notice and that the proceedings be dealt with on the standard track.
+
+(3) Then the Registrar must, without delay,—
+
+- (a) make a copy of any order made available to the applicant; and
+- (b) arrange for service (under [rule 101](#DLM145600)) of any order made on every person against whom it is made; and
+- (c) arrange for service of the application and other documents on the respondent, by doing the things required by [rule 416I(1), (2), and (3)](#DLM6024567) as if the application had been made on notice; and rule 416I(4) applies; and
+- (d) if the application has been directed to proceed to a hearing, do the things required by [rule 416U](#DLM6024582).
+
+<details><summary>Amendment history</summary>
+
+- Section 416J: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024569"></a>
+
+#### 416K Notice of response by respondent who opposes application
+
+(1) A person who is served with an application (whether the application is made on notice or without notice), and who opposes all or any part of it, may file in court a notice of response and must (unless the Registrar arranges to do this) serve a copy of the notice of response on every other party to the proceedings.
+
+(2) Every notice of response must—
+
+- (a) be on an approved form; and
+- (b) be accompanied by a supporting affidavit, on an approved form, that sets out all the evidence on which the respondent will rely (*see* [rule 416Q](#DLM6024576)).
+
+(3) The notice of response must be filed and served—
+
+- (a) within 21 days after the person is served with the application or within any shorter time directed by a Judge or Registrar; or
+- (b) if the person resides outside New Zealand, unless the court orders otherwise, within—
+  - (i) 30 days if the person is served within the Commonwealth of Australia; or
+  - (ii) 50 days if the person is served outside New Zealand or the Commonwealth of Australia; or
+- (c) if the person is the subject of an order for substituted service (*see* [rule 126](#DLM145646)), within the time that the Judge or Registrar must fix on an interlocutory application that the applicant must make for the purpose.
+
+(4) The following rules apply, with all necessary modifications (such as treating the references to a notice of defence as references to a notice of response), in relation to a person who is served with an application:
+
+- (a) [rule 39](#DLM144706) (which is about a person who is served with an application giving an address for service):
+- (b) [rule 42](#DLM144709) (which describes how, when a person who has been served with an application has failed to file a notice of response within the required time, the person can nonetheless be heard at a hearing).
+
+<details><summary>Amendment history</summary>
+
+- Section 416K: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024570"></a>
+
+#### 416L Notice by respondent wishing to protest jurisdiction
+
+[Rule 43](#DLM144710) applies, with all necessary modifications, to a respondent wishing to object to the jurisidiction of the court to hear and determine the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 416L: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024571"></a>
+
+#### 416M Notice by respondent wishing to be heard or reserve rights
+
+[Rules 44](#DLM144711) and [45](#DLM144712) (but not [rule 46](#DLM144713)) apply, with all necessary modifications, to a respondent who does not oppose an application but who wishes to be heard or to reserve his or her rights by filing and serving an appearance.
+
+<details><summary>Amendment history</summary>
+
+- Section 416M: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024572"></a>
+
+#### 416N Party requiring more information
+
+[Rule 47](#DLM144714) applies, with all necessary modifications, to any party to an application who wishes to get more information or an admission from another person.
+
+<details><summary>Amendment history</summary>
+
+- Section 416N: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024573"></a>
+
+#### 416O Witness summons and witness expenses
+
+[Rule 50](#DLM144727) (about when a party wishes to summon a witness) and [rule 51](#DLM144728) (about payment of witnesses who attend court) apply to proceedings under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 416O: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Proceedings generally
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024575"></a>
+
+#### 416P Proceedings dealt with on tracks
+
+(1) All proceedings must be dealt with on the appropriate track, in order to assist the proceedings to progress through to resolution in an orderly and efficient manner.
+
+(2) Whichever track proceedings are on, and whatever stage they are at, except as otherwise specifically provided in the Act or this Part, a Judge may (without limitation) do any of the following:
+
+- (a) make orders by consent:
+- (b) appoint, in accordance with [section 7](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317243) of the Act, a lawyer to represent the child or children:
+- (c) appoint, under [section 130](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317960) of the Act, a lawyer to assist the court:
+- (d) seek a report referred to in [section 132(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317962) of the Act by requesting, or directing the Registrar to request, a copy of an application for guardianship or for a parenting order (other than an interim parenting order) to be supplied to the chief executive of the department responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (e) request, or direct the Registrar to request, under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act, the preparation of a cultural report, medical report, psychiatric report, or psychological report:
+- (f) give approval under [section 133(10)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act for the preparation and presentation of a second opinion:
+- (g) direct the parties to attend FDR (but only in accordance with [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act):
+- (h) refer the parties to counselling services (but only in accordance with [section 46G](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027380) of the Act):
+- (i) direct the parties to attend a parenting information programme (but only in accordance with [section 46O](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027390) of the Act):
+- (j) change the track on which the proceedings are being dealt with.
+
+<details><summary>Amendment history</summary>
+
+- Section 416P: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024576"></a>
+
+#### 416Q Restriction on further evidence being filed
+
+A party may not, after filing an initial affidavit in support (whether with an application or with a notice of response), file a further affidavit of evidence except—
+
+- (a) as directed by a Judge; or
+- (b) with the leave of a Judge; or
+- (c) where the party is seeking, under [rule 47](#DLM144714) (as applied by [rule 416N](#DLM6024572)), further evidence or an admission.
+
+<details><summary>Amendment history</summary>
+
+- Section 416Q: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024577"></a>
+
+#### 416R What happens when FDR is ordered
+
+(1) If the parties to proceedings under the Act are ordered under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act to attend FDR, no further steps may be taken in the proceedings, except with the leave of a Judge, until the court receives the form required by [section 13(1)](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616839) of the Family Dispute Resolution Act 2013.
+
+(2) After the court receives that form, a Judge must review the application on the papers in Chambers in light of the outcome of FDR and make whatever orders or directions he or she thinks fit, including (if necessary) identifying which type of conference or hearing is to follow.
+
+<details><summary>Amendment history</summary>
+
+- Section 416R: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Tracks
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024579"></a>
+
+#### 416S Standard track
+
+(1) Proceedings must be dealt with on the standard track if—
+
+- (a) a notice of response to an application filed on notice is filed and served within the required time; or
+- (b) a Judge directs that the proceedings be dealt with on the standard track.
+
+(2) When proceedings are dealt with on the standard track, as soon as practicable after a notice of response is filed and served, the application and notice must be referred to a Judge for consideration on the papers in Chambers.
+
+(3) Following that consideration, the Judge may make whatever orders and directions he or she thinks fit and must, unless the parties are directed to FDR, do 1 of the following:
+
+- (a) direct that an issues conference be convened (*see* [rule 416X](#DLM6024587)), unless paragraph (b) or (c) applies:
+- (b) direct that a settlement conference be convened (*see* [rule 416Y](#DLM6024588)), but only if it appears that issues in dispute are likely, without an issues conference, to be able to be settled by way of a settlement conference:
+- (c) direct that the application proceed to a hearing (*see* [rules 416ZD to 416ZH](#DLM6024594)), but only if it appears that the issues in dispute will only be able to be resolved by way of a hearing.
+
+(4) If no notice of response is filed and served within the time required by [rule 416K(3)](#DLM6024569), the application must be dealt with on the simple track.
+
+(5) At the end of an issues conference held for proceedings on the standard track, unless the Judge directs the parties to attend FDR, the judge must—
+
+- (a) identify the issues in dispute; and
+- (b) direct—
+  - (i) that a settlement conference be convened; or
+  - (ii) that the application proceed to a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 416S: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024580"></a>
+
+#### 416T Complex case on standard track
+
+(1) A Judge may classify as a **complex case** any proceedings that are being dealt with on the standard track, but only if the Judge is satisfied that the proceedings require a greater degree of judicial oversight than is ordinarily provided in proceedings under the Act.
+
+(2) The kind of features that indicate that particular proceedings require a greater degree of judicial oversight than is ordinarily provided include the following:
+
+- (a) allegations of serious abuse or violence:
+- (b) that the personalities or behaviour of the parties, or any of the parties, indicate that there may be a serious risk to the physical or psychological safety or well-being of any child involved in the case:
+- (c) novel or difficult legal, technical, or evidential issues.
+
+(3) If a case is classified as a complex case,—
+
+- (a) the Judge who so classified the proceedings must personally (wherever practicable) take over all subsequent steps in the proceedings, unless or until the Judge decides that it is no longer a complex case; and
+- (b) case management conferences may be convened at any time in connection with the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 416T: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024582"></a>
+
+#### 416U Without notice track
+
+(1) When proceedings are dealt with on the without notice track, the first steps (which occur before the respondent has been served with notice of the application) are as described in [rule 416J](#DLM6024568).
+
+(2) If a Judge directs that the application proceed to a hearing, a directions conference must be convened before the hearing (*see* [rules 416W](#DLM6024585), [416Z](#DLM6024589), and [416ZA](#DLM6024590)).
+
+(3) On an application made without notice, if it appears to a Judge that the issues in dispute are urgent,—
+
+- (a) the application must proceed on a faster time frame than applies to proceedings on the standard track; and
+- (b) wherever possible, a directions conference must be convened within 3 weeks after the date on which the Judge directs the application to proceed to a hearing.
+
+(4) In no case may a directions conference be held on the without notice track before the expiry of the period within which a notice of response may be filed.
+
+(5) The only conference that can be held for proceedings on the without notice track is a directions conference.
+
+<details><summary>Amendment history</summary>
+
+- Section 416U: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024583"></a>
+
+#### 416V Simple track
+
+(1) Proceedings to be dealt with on the simple track are—
+
+- (a) proceedings commenced by an application for a consent order; and
+- (b) proceedings commenced by an application on notice in which no respondent has filed a notice of response within the time required for the filing of that notice.
+
+(2) When proceedings are dealt with on the simple track, a Judge must consider the application on the papers in Chambers.
+
+(3) That consideration must take place,—
+
+- (a) if the application was made by consent, within 2 weeks after it was filed (where reasonably practicable); and
+- (b) in any other case, as soon as practicable.
+
+(4) Following that consideration, the Judge must, if possible, dispose of the proceedings by making all necessary final orders.
+
+(5) If it is not possible to dispose of the proceedings at that time, the Judge may make any directions and interim orders he or she considers appropriate, and must (whether or not any interim orders are made) do at least 1 of the following:
+
+- (a) direct the parties to attend an issues conference:
+- (b) direct that the application proceed to a formal proof hearing:
+- (c) direct any party to provide further written information or evidence, in which case, on receipt of the information or evidence, a Judge (not necessarily the same Judge who originally considered the application) must again consider the matter on the papers; and subclause (4) and this subclause then apply.
+
+(6) The only conference that can be held for proceedings on the simple track is an issues conference.
+
+(7) At the end of an issues conference held for proceedings on the simple track, the Judge must—
+
+- (a) direct that the application proceed to a formal proof hearing; or
+- (b) direct that the matter be dealt with on the standard track.
+
+<details><summary>Amendment history</summary>
+
+- Section 416V: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Conferences generally
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024585"></a>
+
+#### 416W General rules about conferences
+
+(1) In proceedings under the Act, [rules 174 to 176](#DLM146709) (about conferences) do not apply except as specifically identified in this Part, and every conference must be 1 of the following kinds:
+
+- (a) an issues conference (*see* [rule 416X](#DLM6024587)):
+- (b) a settlement conference (*see* [rule 416Y](#DLM6024588)):
+- (c) a directions conference (*see* [rules 416Z](#DLM6024589) and [416ZA](#DLM6024590)):
+- (d) a pre-hearing conference (*see* [rule 416ZB](#DLM6024591)):
+- (e) a case management conference (*see* [rule 416ZC](#DLM6024592)).
+
+(2) When a Judge directs that a conference be held, the Judge may give the direction on such terms as the Judge thinks fit, and [rule 175B(1) and (2)](#DLM2524738) (about a Registrar giving notice of a conference) applies as if the conference were a judicial conference.
+
+(3) Parties must attend a conference if directed to do so by a Judge and, if permitted under [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act, parties' lawyers may also attend.
+
+(4) Every conference under this Part must be presided over by a Judge.
+
+(5) The presiding Judge may do any of the relevant things listed in [rule 175D(2)](#DLM2524740) at any conference under this Part, other than at a settlement conference (except as provided in [rule 416Y(5)](#DLM6024588)).
+
+(6) A conference may be held by way of teleconference, video conference, or any other electronic means, as directed by a Judge or Registrar.
+
+(7) As soon as practicable after every conference, the Registrar must provide the parties with a record of all orders made and directions given by the Judge at the conference.
+
+(8) [Rule 176](#DLM146711) (about non-compliance with orders made and directions given at a conference) applies to every conference held under this Part as if it were a judicial conference.
+
+<details><summary>Amendment history</summary>
+
+- Section 416W: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Specific kinds of conferences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024587"></a>
+
+#### 416X Issues conference
+
+The purpose of an issues conference is to enable a Judge, having seen and spoken with the parties to an application, to make any orders or give any directions the Judge thinks fit, and to do the things referred to in [rule 416S(5)](#DLM6024579) or [416V(7)](#DLM6024583) (as applicable).
+
+<details><summary>Amendment history</summary>
+
+- Section 416X: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024588"></a>
+
+#### 416Y Settlement conference
+
+(1) Under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Act, the purpose of a settlement conference is to enable a Judge to—
+
+- (a) ascertain whether any or all of the issues in dispute between the parties can be settled; and
+- (b) settle those issues.
+
+(2) [Rules 178 to 180](#DLM146713) do not apply to a settlement conference under this Part, except that—
+
+- (a) [rule 178(3) and (4)](#DLM146713) applies; and
+- (b) [rule 179(3)](#DLM146714) applies.
+
+(3) A Judge may, on request by a party, permit any person to attend a settlement conference as a support person for that party, and the Judge must agree to such a request unless he or she considers there is a good reason why the named support person should not be permitted to be present.
+
+(4) At the conclusion of a settlement conference the Judge may make any direction that he or she thinks fit and must do 1 or more of the following:
+
+- (a) make a consent order (under [section 46Q(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Act) settling some or all of the issues in dispute:
+- (b) direct that the application proceed to a hearing, but only if—
+  - (i) the Judge is satisfied that all the issues in dispute between the parties cannot be settled at the settlement conference; and
+  - (ii) the Judge has indicated to the persons attending the conference that he or she has formed that view:
+- (c) if [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act applies, direct the parties to attend FDR.
+
+(5) If the Judge directs, under subclause (4)(b), that the application proceed to a hearing,—
+
+- (a) the Judge may do any of the relevant things referred to in [rule 175D(2)](#DLM2524740), and may also do anything referred to in [rule 416Z(2)](#DLM6024589); and
+- (b) if the Judge directs also that a directions conference be held, the directions conference must be convened, if reasonably practicable, within 4 weeks after the settlement conference.
+
+(6) A Judge who presides over a settlement conference may also preside over any hearing that follows it, whether or not the parties consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 416Y: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024589"></a>
+
+#### 416Z Directions conference
+
+(1) The purpose of a directions conference is to enable a Judge to make the orders and give the directions that are necessary to ensure that the hearing takes place as early as possible and will enable the determination of the issues in dispute between the parties.
+
+(2) At the conclusion of a directions conference, unless subclause (3) applies, the Judge—
+
+- (a) must—
+  - (i) settle the issues to be determined at the hearing; and
+  - (ii) identify any witnesses who are required for cross-examination; and
+  - (iii) approve a timetable for filing and serving any further evidence; and
+- (b) may require the applicant to prepare and file an agreed bundle of documents (which must be paginated) and direct that the costs of preparing that bundle be shared equally between the parties.
+
+(3) If no respondent (being a person who has been served with the application and required to attend the conference) has filed a notice of response within the required time,—
+
+- (a) the Judge may treat the conference as a hearing and may determine the application at that time; and
+- (b) if a respondent attends the conference, [rule 42](#DLM144709) (which sets out when a respondent may be heard) applies as if the conference were a hearing.
+
+(4) If it appears that some or all of the issues in dispute can be determined by way of a submissions-only hearing, the Judge must direct that a submissions-only hearing be held (*see* [rule 416ZG](#DLM6024598)).
+
+(5) If the proceedings are on the without notice track, the period between the directions conference and any subsequent hearing must, where reasonably practicable, be not more than 3 weeks.
+
+<details><summary>Amendment history</summary>
+
+- Section 416Z: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024590"></a>
+
+#### 416ZA Memoranda filed in advance of directions conference
+
+(1) Not later than 5 working days before the date of a directions conference (or within any other period specified by a Registrar),—
+
+- (a) the parties must file a joint memorandum, in the approved form, that addresses the matters in subclause (2); or
+- (b) if a joint memorandum cannot be agreed, each party must file, and serve on the other parties, a separate memorandum, in the approved form, that addresses the matters in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) the issues (if any) that have been settled between the parties:
+- (b) the issues in dispute to be determined at the hearing:
+- (c) a chronology of relevant events:
+- (d) a list of affidavits filed by the party or parties and that the party or parties intend to rely on:
+- (e) whether the party or parties wish the court to request, under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act, the preparation of a cultural, medical, psychiatric, or psychological report:
+- (f) whether the party or parties wish to obtain the approval of the court under [section 133(10)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act for a second opinion on a report requested by the court under that section:
+- (g) the evidence proposed to be tendered at the hearing, including the identification and availability of any witness:
+- (h) a proposed timetable for filing and serving evidence:
+- (i) which (if any) orders made or directions given in the proceedings—
+  - (i) have been complied with; or
+  - (ii) have not been complied with, and the reasons for non-compliance.
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZA: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024591"></a>
+
+#### 416ZB Pre-hearing conference
+
+(1) After a directions conference, a Judge may, if he or she considers it necessary, direct that a pre-hearing conference be convened.
+
+(2) The purpose of a pre-hearing conference is to enable a Judge to review a proceeding that is set down for hearing and to make any orders or give any directions that the Judge considers necessary to ensure that the proceeding will be ready to be determined at the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZB: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024592"></a>
+
+#### 416ZC Case management conference
+
+(1) Case management conferences may only be convened for complex cases, and only for the purpose of allowing closer judicial management of the case.
+
+(2) A case management conference may be convened at any time, either by a Judge on his or her own initiative or on application by a party.
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZC: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Hearings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024594"></a>
+
+#### 416ZD What happens when Judge directs that application proceed to hearing
+
+(1) When a Judge directs that an application proceed to a hearing, the Judge must at the same time specify what kind of hearing must be held.
+
+(2) [Section 7A(4)(b)(iii)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act provides that a lawyer may act for any party to a proceeding commenced by an application made on notice if a Judge has directed that the application proceed to a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZD: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024595"></a>
+
+#### 416ZE Hearings generally
+
+(1) As soon as practicable after a Judge directs that an application proceed to a hearing, the Registrar must (unless the Judge directs otherwise) fix a date and time for the hearing.
+
+(2) When the Registrar fixes the date and time for a hearing, he or she must give notice of the date, time, and place of the hearing to the parties as soon as practicable.
+
+(3) The following rules in [Part 2](#DLM144168) apply, with any necessary modifications, to all hearings held in proceedings under the Act:
+
+- (a) [rule 48](#DLM144725) (about evidence at hearings being given by affidavit):
+- (b) [rule 49](#DLM144726) (which applies certain rules in [Part 3](#DLM144744) that relate to affidavits):
+- (c) [rules 50](#DLM144727) and [51](#DLM144728) (about witnesses):
+- (d) [rule 53](#DLM144731) (about moving from court to Chambers):
+- (e) [rule 54](#DLM144732) (about ascertaining wishes and views of child or young person):
+- (f) [rule 55](#DLM144735) (about the procedure if parties do not appear):
+- (g) [rule 56](#DLM144736) (about when a judgment can be set aside):
+- (h) [rule 57](#DLM144737) (about the procedure if all parties appear):
+- (i) [rule 58](#DLM144739) (about what happens at the end of a hearing):
+- (j) [rule 59](#DLM144741) (about rehearings):
+- (k) [rule 60](#DLM144743) (about appeals to the High Court).
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZE: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024596"></a>
+
+#### 416ZF Defended hearings
+
+(1) Subclause (2) applies to all defended hearings unless—
+
+- (a) the hearing is for a complex case and the Judge considers that the times should be varied; or
+- (b) the Judge considers that the times should be varied for any other good reason consistent with the purpose of these rules.
+
+(2) The total time allowed for a hearing must not exceed the total time calculated in accordance with this subclause and subclause (3):
+
+|  |  |  |
+| --- | --- | --- |
+|  | **Action** | **Time limit (minutes)** |
+| (a) | Examination of parties and witnesses | 10 per person examined |
+| (b) | Cross-examination of witnesses by— |  |
+|  | (i) each party | 40 per person cross-examined |
+|  | (ii) lawyer for the child | 30 per person cross-examined |
+| (c) | Re-examination of parties and witnesses | 5 per person re-examined |
+| (d) | Submissions on the law by— |  |
+|  | (i) each party | 10 |
+|  | (ii) lawyer for the child | 10 |
+
+(3) The Judge must determine an amount of time to be allocated for all remaining aspects of the hearing (including, for example, dealing with non-party witnesses).
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZF: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024598"></a>
+
+#### 416ZG Submissions-only hearings
+
+(1) A Judge may direct that a hearing be a submissions-only hearing if he or she is satisfied that some or all of the issues in dispute can be determined by a hearing conducted in accordance with subclause (2).
+
+(2) At a submissions-only hearing,—
+
+- (a) the matters must be decided on the basis only of submissions (written or oral) by the parties, any lawyer for the child, and any lawyer appointed to assist the court; and
+- (b) no witnesses may be called; and
+- (c) no cross-examination of the parties may be conducted (and therefore nothing in [rule 169](#DLM146702) applies).
+
+(3) If, at the end of a submissions-only hearing, all the matters in dispute have not been determined, the Judge may do any of the relevant things referred to in [rule 175D(2)](#DLM2524740) and may also do anything referred to in [rule 416Z(2)](#DLM6024589).
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZG: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024599"></a>
+
+#### 416ZH Formal proof hearings
+
+At a formal proof hearing, no witnesses may be called, but the party or parties must prove to the satisfaction of the Judge that making the order sought would be consistent with [section 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317240) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZH: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024601"></a>
+
+#### 416ZI Request to speak on child's cultural background
+
+A party to proceedings under the Act who asks the court (under [section 136(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317967) of the Act) to hear a person speak on a child's cultural background, or on any aspect of it that may be relevant to a matter in issue in the proceedings, must make that request in writing.
+
+[Rule 350A](#DLM149100)
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZI: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6024602"></a>
+
+#### 416ZJ Costs of contravention of parenting order
+
+A party to a parenting order (**party A**) who applies under [section 71](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317654) of the Act for an order requiring another party to the parenting order (**party B**) to pay the costs incurred by party A because of party B's contravention of the parenting order must include, in the affidavit required to be filed with the application under [rule 416F](#DLM6024563), details of those costs.
+
+<details><summary>Amendment history</summary>
+
+- Section 416ZJ: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
 
 <a id="DLM150122"></a>
 
@@ -8588,6 +9585,26 @@ A person seeking access to a document or court file during the second access per
 <details><summary>Amendment history</summary>
 
 - Rule 431B: inserted, on 1 July 2010, by [rule 6](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976776) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+
+</details>
+
+<a id="DLM6027722"></a>
+
+#### 431C Information requested for purpose of enforcing cost contribution orders
+
+(1) This rule applies to cost contribution orders, being orders that require the reimbursement to the Crown of a prescribed proportion of certain fees and expenses and that are made under any of the following provisions:
+
+- (a) [section 135A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6028012) of the Care of Children Act 2004:
+- (b) [section 162C](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM6029207) of the Family Proceedings Act 1980:
+- (c) [section 226C](../../../act/public/1991/142-child-support-act-1991.md#DLM6026508) of the Child Support Act 1991.
+
+(2) The chief executive of the Ministry of Justice may request the Registrar of a Family Court, or the Registrars of all Family Courts, to provide to the chief executive, in a specified manner, the information required to enable the chief executive to enforce a cost contribution order made against any person.
+
+(3) A Registrar of a Family Court to whom a request under subclause (2) is made must respond to the request by providing the information in the specified manner.
+
+<details><summary>Amendment history</summary>
+
+- Rule 431C: inserted, on 31 March 2014, by [rule 43](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884346) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -15281,13 +16298,14 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <a id="DLM151819"></a>
 
-## Schedule 6 Forms for proceedings under Family Proceedings Act 1980 and Care of Children Act 2004
+## Schedule 6 Forms for proceedings under Family Proceedings Act 1980 and subpart 4 of Part 2 of Care of Children Act 2004
 
 [rr 62(2)](#DLM144748), [334](#DLM148261)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 heading: replaced, on 1 July 2005, by [rule 34](../2005/101-family-courts-amendment-rules-2005.md#DLM326652) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 heading: amended, on 31 March 2014, by [rule 44(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -15297,74 +16315,9 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 334](#DLM148261)
 
-[Section 9](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40085), Family Proceedings Act 1980; [Sections 65](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317647) and [66](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317648), Care of Children Act 2004
-
-**To** the Registrar
-
-Family Court at \[*place*\]
-
-Tick applicable type of request
-
-- □ This request relates to—
-- \*a marriage
-- \*a civil union
-- \*a de facto relationship
-- between—
-- \[*full name*\]
-- \[*full residential address*\]
-- Contact telephone numbers:  \_\_\_\_  \[*home*\]  \_\_\_\_  \[*work*\]
-- and
-- \[*full name*\]
-- \[*full residential address*\]
-- Contact telephone numbers:  \_\_\_\_  \[*home*\]  \_\_\_\_  \[*work*\]
-- I (*or* We) request you to arrange counselling in respect of my (*or* our) \*marriage \**or* civil union \**or* defacto relationship.
-
-***or***
-
-- □ This request relates to a dispute with another party to—
-- \*a parenting order of \[*date*\] at \[*place*\] in \[*court*\]
-- \*an agreement between parents or guardians of a child about a child's day-to-day care, or a child's upbringing, or about contact with a child
-- \[*full name of other party*\]
-- \[*full residential address of other party*\]
-- Contact telephone numbers:  \_\_\_\_  \[*home*\]  \_\_\_\_  \[*work*\]
-- Child:
-- \[*full name of child*\], aged \[*specify age in years*\]
-- I request you to arrange counselling in respect of a dispute arising from another party to—
-- \*the order; *or*
-- \*the agreement
-- contravening or appearing to contravene it.
-- \[*full name of applicant*\]
-- \[*full residential address of applicant*\]
-- Contact telephone numbers:  \_\_\_\_  \[*home*\]  \_\_\_\_  \[*work*\]
-
-***or***
-
-- □ This request relates to exercise of guardianship between 2 or more guardians of a child.
-- \[*full name of other guardian*\]
-- \[*full residential address of other guardian*\]
-- Contact telephone numbers:  \_\_\_\_  \[*home*\]  \_\_\_\_  \[*work*\]
-- Child:
-- \[*full name of child*\], aged \[*specify age in years*\]
-- I request you to arrange counselling in respect of a dispute arising from 2 or more guardians of the child being unable to agree on a matter concerning the exercise of our guardianship.
-- \[*full name of applicant*\]
-- \[*full residential address of applicant*\]
-- Contact telephone numbers:  \_\_\_\_  \[*home*\]  \_\_\_\_  \[*work*\]
-
-Complete the following for all requests:
-
-\[*tick if applicable*\]
-
-- □ A protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) applies to me and to another person who is the subject of this request.
-
-  |  |
-  | --- |
-  | \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature(s)<br> \_\_\_\_ <br>Date
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 1: replaced, on 1 July 2005, by [rule 35(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 1: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -15374,65 +16327,9 @@ Complete the following for all requests:
 
 [r 341(1)(b)](#DLM148282)
 
-[Section 10](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089), Family Proceedings Act 1980
-
-In the Family Court
-
-at \[*place*\]
-
-**To**
-
-\_\_\_\_
-
-\_\_\_\_
-
-\_\_\_\_
-
-Your spouse or partner has applied to this court for a separation order \[*if the reference is made under [section 10(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act 1980*\].
-
-***or***
-
-Your spouse or partner has applied to this court for a maintenance order (*or* an order with respect to the role of providing day-to-day care for a child of your marriage or civil union) \[*if a Judge has given a direction under [section 10(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act 1980*\].
-
-The matter has been referred to a counsellor, who will arrange to meet you shortly (unless, and in the case only of an application for a separation order, this reference is revoked under [section 10(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act 1980).
-
-Please co-operate with the counsellor, who may well be able to help. What you say to the counsellor will not be used in court (if the application is heard in court). Please read carefully the information given below.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Information
-
-- The counsellor's first job is to find out whether you and your spouse or partner wish to—
-  - resume or continue the marriage or civil union; or
-  - resolve the question of maintenance; or
-  - resolve the question of the role of providing day-to-day care for the child.
-- If you and your spouse or partner do not wish to resume or continue the marriage or civil union, the counsellor's job is to help you both to reach understandings on matters that might otherwise be in dispute between you.
-- Even if you are sure that you and your spouse or partner do not wish to—
-  - resume or continue the marriage or civil union; or
-  - resolve the question of maintenance; or
-  - resolve the question of the role of providing day-to-day care for the child,—
-- it is important that you see the counsellor with a view to attempting to reach understandings and avoiding unnecessary proceedings in court.
-- The counsellor will file a report.
-- The Registrar of the court will then give a copy of the report to you or, if a lawyer is acting for you, to your lawyer.
-- You have the right to ask for the court hearing of the application to be commenced or resumed. This right is available if more than 28 days have passed since the date on which the Registrar arranged for the matter to be referred to a counsellor.
-- You also have the right to apply to the court, before the end of the period of 28 days, for a direction that the hearing of the application be commenced or resumed.
-
-###### Notes
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 2: amended, on 1 July 2005, by [rule 37(1)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Schedule 6 form FP 2: amended, on 1 July 2005, by [rule 37(1)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Schedule 6 form FP 2: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Schedule 6 form FP 2: amended, on 1 July 2004, by [rule 8(1)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) of the Family Courts Amendment Rules 2004 (SR 2004/165).
+- Schedule 6 form FP 2: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -15442,50 +16339,9 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 341(2)](#DLM148282)
 
-[Section 10](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089), Family Proceedings Act 1980
-
-###### (Front page—Form G 1)
-
-**To** the Registrar
-
-Family Court at \[*place*\]
-
-I, \[*full name*\], am a party to the marriage or civil union to which the application for a separation order dated \[*date*\] relates.
-
-###### Request
-
-I request that the application for a separation order not be referred to a counsellor.
-
-This request is made on the ground that,—
-
-- (\*(a) on \[*date*\], I (*or* my spouse or partner) asked the Registrar of the Family Court at \[*place*\] to arrange counselling under [section 9](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40085) of the Family Proceedings Act 1980.
-- (\*(b) on \[*date(s)*\] at \[*place*\], my spouse or partner and I attended counselling before a counsellor \[*if possible, give name*\] from \[*if possible, give name of organisation*\], although no request under section 9 of the Family Proceedings Act 1980 had been made.
-
-###### Application without notice
-
-I apply for a direction under [section 10(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act 1980 that the application for a separation order not be referred to a counsellor.
-
-This application is made on the ground that—
-
-- (\*(a) on or about \[*date(s)*\], my spouse or partner used violence (within the meaning of [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995) against me or a child of the marriage or civil union.
-- (\*(b) a delay in hearing the application for a separation order would be undesirable or unlikely to serve a useful purpose because \[*give reasons*\].
-- (\*(c) reasonable cause for dispensing with counselling exists, namely \[*describe the reasonable cause*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
-
-###### Notes
-
-Both the request and the application may be completed.
-
-If both are completed and counselling is dispensed with as a result of the request, the application will not be placed before a Judge.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 3: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 6 form FP 3: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -15495,86 +16351,9 @@ If both are completed and counselling is dispensed with as a result of the reque
 
 [r 334](#DLM148261)
 
-[Section 11(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40094), Family Proceedings Act 1980; [Section 66](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40820), Care of Children Act 2004
-
-**To** the Registrar
-
-Family Court at \[*place*\]
-
-I, \[*name of counsellor*\], report that—
-
-\[*name of first party*\]
-
-and \[*name of second party*\]
-
-\*and \[*name of other party*\]
-
-\*and \[*name of additional parties, if necessary*\]
-
-were referred to me for counselling on \[*date*\].
-
-I met the following parties—
-
-- (a) separately—
-- \[*name of first party*\] on \[*date*\]
-- \[*name of second party*\] on \[*date*\]
-- \*\[*name of other party*\] on \[*date*\]
-- \*and \[*name of additional parties and date, if necessary*\]:
-- (b) together—
-
-  \[*list names of parties and date or dates on which they attended joint or multi-party counselling sessions*\].
-
-Other people who attended counselling:
-
-\[*Give name, full residential address, and contact telephone numbers (home and work) of persons (other than the parties listed above) who attended counselling as a result of this referral.*\]
-
-The following people did not attend counselling:
-
-\[*List names of parties who did not attend counselling despite this referral.*\]
-
-\[*Complete A or B below, as appropriate.*\]
-
-- (\*A) (If the referral was made in relation to a marriage, civil union, or de facto relationship.)
-
-The first party (*or* the second party *or* both parties) wish (*or* do not wish) to—
-
-- resume or continue the marriage, civil union, or partnership; or
-- resolve the question of maintenance; or
-- resolve the question of the role of providing day-to-day care for the child.
-
-\[Note: *Complete this section only if the parties do not wish to resume or continue the marriage or civil union or de facto relationship or resolve the question of maintenance or resolve the question of the role of providing day-to-day care for the child*.\]
-
-\*In respect of matters in issue,—
-
-the parties reached the following understandings:
-
-1  \_\_\_\_
-
-2  \_\_\_\_
-
-3  \_\_\_\_
-
-***or***
-
-\*the parties reached no understandings.
-
-- (\*B) (If the referral was made in relation to a dispute about a parenting order or agreement, or about the exercise of guardianship.)
-
-\*the parties have resolved the dispute
-
-***or***
-
-\*the parties have not resolved the dispute.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature of counsellor<br> \_\_\_\_ <br>Date
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 4: replaced, on 1 July 2005, by [rule 35(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 4: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -15584,57 +16363,11 @@ the parties reached the following understandings:
 
 [r 342(2)(a)(ii)](#DLM148283)
 
-[Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+<details><summary>Amendment history</summary>
 
-###### (General heading—Form G 2)
+- Schedule 6 form FP 5: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
-**To**
-
-\_\_\_\_
-
-\_\_\_\_
-
-\_\_\_\_
-
-The application, a copy of which is attached, will now proceed.
-
-###### Notice of defence
-
-If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
-
-- (a) file a notice of defence in this office of the court; and
-- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address given at the bottom of the information sheet that accompanies the application.
-
-If you do not file and serve a notice of defence, the case may proceed without further notice to you.
-
-###### Address for service
-
-If you do not wish to defend the application but you do wish to know what is happening, you should—
-
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
-- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address given at the bottom of the information sheet that accompanies the application.
-
-###### Assistance
-
-A lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of notice of defence at any office of the Family Court.
-
-###### Liability as witness
-
-Even if you take no action, the court may summon you as a witness to help it deal with the application.
-
-###### Copies of orders
-
-You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+</details>
 
 <a id="DLM2512604"></a>
 
@@ -15642,34 +16375,9 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 334](#DLM148261)
 
-[Section 17](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40223), Family Proceedings Act 1980; [Section 69(1)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317652), Care of Children Act 2004
-
-###### (General heading—Form G 2)
-
-**To** \[*full name*\], of \[*address*\], \[*occupation*\]
-
-The counsellor to whom you were referred has reported that you have failed to comply with a letter sent to you by post requesting you to attend before the counsellor at \[*time*\] on \[*date*\] at \[*place*\] \[*in the case of a request under [section 11(1)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40094) of the Family Proceedings Act 1980* *(including as applied by [section 66(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317648) of the Care of Children Act 2004)* *to attend before a counsellor*\].
-
-***or***
-
-You have failed to comply with a letter sent to you by post requesting you to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\] \[*in the case of a request made under [section 13(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40209) of the Family Proceedings Act 1980 to attend a mediation conference*\].
-
-**You are summoned** to attend before the counsellor at \[*time*\] on \[*date*\] at \[*place*\] (*or* to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\]).
-
-\*You are required to bring with you and produce \[*specify what must be produced*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-If, without sufficient cause, you refuse or neglect to attend or to produce anything that you are required to produce, you may be prosecuted and fined.
-
-\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 6 heading: amended, on 1 July 2005, by [rule 37(2)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Schedule 6 form FP 6: amended, on 1 July 2005, by [rule 37(2)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 6: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -16351,7 +17059,7 @@ A completed information sheet ([form G 7](#DLM2512085)) must accompany this appl
 
 <a id="DLM2512615"></a>
 
-### FP 16 Notice to respondent of application under Family Proceedings Act 1980 or Care of Children Act 2004
+### FP 16 Notice to respondent of application under Family Proceedings Act 1980 or subpart 4 of Part 2 of Care of Children Act 2004
 
 [rr 32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282), [367(1)(a)](#DLM149143)
 
@@ -16445,7 +17153,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 16 heading: amended, on 1 July 2005, by [rule 37(8)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 16 heading: amended, on 31 March 2014, by [rule 44(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Schedule 6 form FP 16: amended, on 3 August 2009, by [rule 15(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Schedule 6 form FP 16: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -16453,7 +17161,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <a id="DLM2512616"></a>
 
-### FP 17 Notice to respondent residing outside New Zealand of application under Family Proceedings Act 1980 or Care of Children Act 2004
+### FP 17 Notice to respondent residing outside New Zealand of application under Family Proceedings Act 1980 or subpart 4 of Part 2 of Care of Children Act 2004
 
 [rr 32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282)
 
@@ -16471,7 +17179,7 @@ An application (*see* the attached copy) has been filed in this court by \[*full
 
 ###### Jurisdiction of court
 
-The court may make an order if \[*set out bases for jurisdiction in respect of each order sought, following closely the relevant provisions of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or of the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or of both*\].
+The court may make an order if \[*set out bases for jurisdiction in respect of each order sought, following closely the relevant provisions of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004 or of both*\].
 
 ###### Notice of defence
 
@@ -16553,7 +17261,8 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 17 heading: amended, on 1 July 2005, by [rule 37(9)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 17 heading: amended, on 31 March 2014, by [rule 44(4)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 17: amended, on 31 March 2014, by [rule 44(5)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Schedule 6 form FP 17: amended, on 11 October 2013, by [rule 20](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499161) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 6 form FP 17: amended, on 3 August 2009, by [rule 15(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Schedule 6 form FP 17: amended, on 1 July 2005, by [rule 37(9)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -17104,50 +17813,9 @@ The respondent has now entered into a bail bond with (*or* without) surety (*or*
 
 [r 334](#DLM148261)
 
-[Sections 72](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317658) and [73](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317660), Care of Children Act 2004
-
-###### (General heading—Form G 2)
-
-**To** every constable (*or* social worker) (*or* \[*full name*\])
-
-I am satisfied on the application of \[*full name*\], of \[*address*\], \[*occupation*\], that he (*or* she)—
-
-\*has the role of providing day-to-day care for
-
-\*is entitled under a parenting order or other order specified in [section 73(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317660) of the Care of Children Act 2004 to have direct contact with
-
-\[*full name*\], a child aged \[*specify*\] years.
-
-I direct you to take the child (using reasonable force if necessary) and to deliver the child to \[*full name of applicant or of other person or authority to whom child is to be delivered on behalf of applicant*\], and to report to this court when you have done so.
-
-For the purpose of executing this warrant, you are authorised by [section 75(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317663) of the Care of Children Act 2004 to enter and search any building, aircraft, ship, vehicle, premises, or place, with or without assistance, and by force if necessary.
-
-You are required to have this warrant with you when executing it and to produce it on initial entry and, if requested, at any later time.
-
-You must also comply with any other applicable requirements of [section 75(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317663) of the Care of Children Act 2004.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
-
-###### Notes
-
-###### Arrest of person resisting execution of warrant
-
-Under [section 79](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317669) of the Care of Children Act 2004, you commit an offence for which you may be sentenced to imprisonment if you knowingly resist or obstruct a person executing this warrant, or knowingly fail or refuse to afford a person of that kind immediate entrance to (all or a part of) any premises. Under [section 315(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM331230) of the Crimes Act 1961, a constable (and persons the constable calls to his or her assistance) may arrest and take into custody without a warrant a person whom the constable finds committing, or has good cause to suspect of having committed, an offence punishable by imprisonment.
-
-###### Use of a faxed copy of warrant
-
-If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
-
-- (a) the fact that a faxed copy of the warrant may be used for the purposes of executing the warrant; and
-- (b) the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 32: replaced, on 1 July 2005, by [rule 35(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 32: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -17157,7 +17825,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 
 [r 334](#DLM148261)
 
-[Sections 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665) and [118](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317943), Care of Children Act 2004
+[Section 118](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317943), Care of Children Act 2004
 
 ###### (General heading—Form G 2)
 
@@ -17197,6 +17865,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 33: replaced, on 1 July 2005, by [rule 35(d)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 33 heading: amended, on 31 March 2014, by [rule 44(6)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Schedule 6 form FP 33: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
@@ -17271,144 +17940,9 @@ An order for future maintenance ceases to have effect if the party in whose favo
 
 [r 334](#DLM148261)
 
-[Sections 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) and [49](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317611), Care of Children Act 2004
-
-###### (Front page—Form G 1)
-
-I/We, \[*full name(s)*\], apply (\*without notice) for a parenting order in respect of the following child(ren):
-
-|  |  |
-| --- | --- |
-| Full name(s) of child(ren) | Date(s) of birth |
-| \_\_\_\_ | \_\_\_\_ |
-| \_\_\_\_ | \_\_\_\_ |
-| \_\_\_\_ | \_\_\_\_ |
-
-I/We meet the **eligible person** definition in [section 47](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317606) of the Care of Children Act 2004 (**the Act**). (*See* **Notes** at the end of this form for a checklist to determine whether or not you are an eligible person.)
-
-\*The child(ren) is/are the subject of an interim parenting order of \[*date*\] at \[*place*\] in \[*court*\].
-
-I/We propose that the order provide for me/us to have the role of providing day-to-day care for, and/or contact with, the child(ren) in accordance with the following arrangements: \[*specify arrangements for each child separately*\]
-
-Name of child:
-
-\_\_\_\_
-
-\_\_\_\_
-
-Proposed day-to-day care and contact: \[*specify the proposed times for (each of) you to have the role of providing day-to-day care for, and/or contact with, the child(ren)*\]:
-
-\_\_\_\_
-
-\_\_\_\_
-
-\*Name of child:
-
-\_\_\_\_
-
-\_\_\_\_
-
-\*Proposed day-to-day care and contact: \[*specify the proposed times for (each of) you to have the role of providing day-to-day care for, and/or contact with, the child(ren)*\]:
-
-\_\_\_\_
-
-\_\_\_\_
-
-###### Statement required by section 49 of the Act
-
-I/We \*do/do not consider that the order should provide for persons other than myself/ourselves to have the role of providing day-to-day care for, and/or contact with, the child(ren):
-
-\*Name of other person(s) and relationship to child(ren) or applicant(s):
-
-\_\_\_\_
-
-\_\_\_\_
-
-\*Proposed day-to-day care and contact: \[*specify how you propose that the other person(s) will have the role of providing day-to-day care for, and/or contact with, the child(ren), including proposed times*\]
-
-\_\_\_\_
-
-\_\_\_\_
-
-\*At this stage, I/we do not intend these arrangements to remain in place for more than 12 months.
-
-\*\[*If this application is based on an agreement about arrangements for the day-to-day care for, or contact with, the child(ren), attach a copy of that agreement*.\]
-
-\*\[*If this application is made without notice, set out the reasons why it is made without notice*\]:
-
-\_\_\_\_
-
-\_\_\_\_
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature of applicant(s)<br> \_\_\_\_ <br>Date
-
-**To** the Registrar
-
-Family Court at \[*place*\]
-
-\***and**
-
-**To** \[*set out the names and addresses of the persons intended to be served with the application*\]
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\[*The Registrar must complete the following appointment for hearing if an appearance is necessary or required*.\]
-
-###### Date of hearing
-
-I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Notes
-
-###### Information sheet
-
-A completed information sheet ([form G 7](#DLM2512085)) must accompany this application.
-
-###### Further information
-
-If there is not enough space on the form to describe your proposed arrangements, continue your application on a separate piece of paper and **attach** it to the form.
-
-###### Contact with parent
-
-[Section 52](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40450) of the Act requires the court to consider whether and how a parenting order should provide for contact between a child and parent if the order does not give that parent the role of providing day-to-day care for the child.
-
-*Checklist for being an eligible person as defined in [section 47](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40439) of the Act*
-
-To be an **eligible person** to make this application, either A or B must apply to you.
-
-- (A) You are an **eligible person** because, in relation to the child(ren) named above, you are—
-  - a parent of the child(ren); or
-  - a guardian, but not a parent, of the child(ren); or
-  - a spouse or partner of a parent of the child(ren); or
-  - a member of the child(ren)'s family, whanau, or other culturally recognised family group **and** you have been granted leave to apply by the court; or
-  - not in one of the categories above, but you have been granted leave to apply by the court.
-
-***or***
-
-- (B) You are an **eligible person** because—
-- (a) a parent (called **P**) of the child(ren) named above—
-  - has died; or
-  - has been refused contact with the child(ren) by a court; or
-  - is entitled to have contact with the child(ren), but is making no attempt to have contact.
-
-**and**
-
-- (b) you are—
-  - P's parent; or
-  - P's sibling; or
-  - a sibling of the child(ren).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 35A: inserted, on 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 35A: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -17418,113 +17952,9 @@ To be an **eligible person** to make this application, either A or B must apply 
 
 [r 334](#DLM148261)
 
-[Sections 40(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476), [48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610), and [55](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317621), Care of Children Act 2004; [Section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
-
-###### (General heading—Form G 2)
-
-On application made to it, the court orders that—
-
-- (a) the following person(s), during the times stated has (*or* have) the role of providing day-to-day care for \[*full name of child(ren)*\] born on \[*date of birth of child(ren)*\] until the child reaches (*or* children reach) the age of 16 years (or until an earlier specified date or event as the case may be):
-  - (i) \[*full name of person*\] \[*times during which person has the role of providing day-to-day care*\]:
-  - (\*(ii) \[*full name of person*\] \[*times during which person has the role of providing day-to-day care*\].
-
-  While exercising the role of providing day-to-day care for a child, you have exclusive responsibility for the child's day-to-day living arrangements, subject to any conditions stated below and to any court order. \[*State any conditions imposed under [section 48(5)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40443), including which party and child(ren) the conditions affect, and any bond imposed, as detailed below in the Bond section of this order.*\]
-
-- If you are a guardian, unless your role or another guardian's role is modified by a court order, you must act jointly (eg, consulting whenever practicable with an aim of reaching agreement) when making guardianship decisions for a child.
-- (b) the following person(s) has (*or* have) contact with \[*full name of child(ren)*\] born on \[*date(s) of birth of child(ren)*\] during the following times and in the following ways:
-  - (i) \[*full name of person*\] \[*set out times and nature of contact, eg, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider*\]:
-  - (ii) \[*full name of person*\] \[*set out times and nature of contact, eg, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider*\]:
-  - (iii) \[*full name of person*\] \[*set out times, location, and nature of contact, eg, supervised by an approved provider or person approved by the court*\].
-
-###### \*Interim order
-
-This order is an interim order.
-
-- (1) \*If the parents are parties to the interim order and each has either the role of providing day-to-day care for, or contact, with the child:
-
-  This interim order ceases to have effect 1 year after the day on which this order is made, that is, on \[*date and year*\], and you must take all reasonable steps to obtain a final order as soon as practicable.
-
-- (2) \*If the parents are parties to the interim order and under the order one of them has neither the role of providing day-to-day care for, nor contact with, the child:
-
-  There must be a hearing within 3 months on whether a final order should be substituted for the interim order.
-
-  \*I appoint \[*date within 3 months*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing
-
-  \*(*or*) I will advise you of the date, time, and place of the hearing as soon as practicable.
-
-***or***
-
-- (3) \*If 2 applies and the order was made on an application without notice to you:
-- \*Because this interim order was made without notice to you, you may make an application to the court to vary or discharge this order.
-- \*If you notify the court using [form FP 36B](#DLM2512636) that you wish to be heard on whether a final order is made, the Registrar must assign a hearing date that is—
-  - (a) as soon as practicable; and
-  - (b) unless there are special circumstances, within 42 days after your notice is received by the court.
-
-###### \*Monitoring and review
-
-This order is subject to the following monitoring and review requirements:
-
-\[*Include precise details of the effect of the order (for example, of the obligations it creates), any dates or processes by which the order is to be reviewed or monitored, and any requirements for parties to report back to the court on progress, and how the order can be varied or discharged*\].
-
-See also the information sheet accompanying this order.
-
-###### Variation or discharge of this order
-
-Any person affected by this order or a person acting for a child who is the subject of this order may apply to the court to vary or discharge this order.
-
-###### Consequences of non-compliance
-
-If you do not comply with this order there are a number of things that may happen, such as requiring you to attend counselling, or enter a bond (*see also* the information sheet accompanying this order). The court takes non-compliance very seriously.
-
-\*Because of the history of your case the following actions are likely to be taken in the event of one or other of the parties to the order not complying:
-
-\[*Specify any particular actions (eg, summonses, variation of order, counselling, bond, warrant) that are more likely to be considered because of the parties' previous behaviour in relation to the order*\].
-
-###### \*Bond
-
-This order requires \[*full name of person required to enter into the bond*\] to enter into a bond for the purpose of \[*state purpose of the bond*\].
-
-\[*Full name of person required to enter into the bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\].
-
-The bond may be forfeited to the Crown if \[*full name of person required to enter into the bond*\] does not meet the purpose of the bond or in the following circumstances:
-
-\[*Specify circumstances that may result in forfeiture of the bond.*\]
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Note
-
-This order may include terms of an agreement between parents or guardians of a child, relating to—
-
-- (a) the role of providing day-to-day care for the child; or
-- (b) contact with the child; or
-- (c) the upbringing of the child; or
-- (d) any combination of (a) to (c).
-
-See [section 40](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476) of the Care of Children Act 2004 for the circumstances in which agreement terms may be included.
-
-###### General information to accompany parenting orders (as required by section 55(1)(b) of the Care of Children Act 2004)—
-
-###### Obligations created by a parenting order
-
-This parenting order requires you to conform with its conditions.
-
-If you do not do so, another party may apply to the court to enforce the order. The Family Court may choose from a variety of tools to remedy the non-compliance. For example, you may be required to pay a bond to ensure you do not contravene the parenting order again, or to meet reasonable costs incurred by another party because of your contravention. The court might admonish you, or vary the order, for example, by reducing the amount of time you have with the child.
-
-You or another party to the order or a person acting for a child who is the subject of this order may apply to the court asking for the order to be varied or discharged.
-
-If you and another party or parties to the order are unable to agree about how to exercise guardianship or you are in a dispute arising from one of you contravening, or appearing to contravene, the order, you may request the court to arrange counselling to assist you in resolving the dispute.
-
-It is also an offence to, without reasonable excuse and with the intention of preventing compliance with a parenting order, contravene a parenting order. The penalty for this offence is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 36: replaced, on 1 July 2005, by [rule 35(e)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Schedule 6 form FP 36: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Schedule 6 form FP 36: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -17534,48 +17964,9 @@ It is also an offence to, without reasonable excuse and with the intention of pr
 
 [r 334](#DLM148261)
 
-[Section 70](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317653), Care of Children Act 2004
-
-###### (General Heading—Form G 2)
-
-The court orders that \[*full name of person required to pay bond*\] pay a bond as an assurance that he or she will not again contravene the parenting order dated \[*date*\].
-
-\[*Full name of person required to pay bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\] and in the following way (*or* ways) \[*describe method of payment, eg, cheque or cash, etc*\].
-
-This bond may be forfeited to the Crown if \[*full name of person required to pay bond*\] breaches the following conditions of the parenting order:
-
-\[*Specify conditions the breach of which may lead to some or all of the money being forfeited.*\]
-
-After \[*date*\], the deposited bond money will no longer be required, and will be refunded subject to any direction of the court under section 70(4) of the Act.
-
-\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
-
-###### Important notes for the person required to pay bond
-
-###### Consequences of contravening parenting order
-
-- (A) If you contravene the parenting order again by breaching the conditions specified above, the court may direct that some or all of the bond is forfeited to the Crown. The court will take into account—
-  - (a) the reason the bond was imposed; and
-  - (b) the extent to which the conditions of the bond have been met or breached; and
-  - (c) any explanation given for the breach of the bond conditions; and
-  - (d) all other matters the court considers relevant.
-- (B) If you have contravened a parenting order the court may order you to pay all or part of the costs of another party to the parenting order, if the court is satisfied that—
-  - (a) you contravened the parenting order and had no reasonable excuse for doing so; and
-  - (b) the contravention caused the other party to incur the costs; and
-  - (c) the costs the other party incurred were reasonable in the circumstances.
-
-Any such payment may be required by you or may be forfeited from this bond.
-
-###### Refunds
-
-Any money which is not forfeited by a direction of the court will be refunded to you on the earlier of the following dates:
-
-- (a) the date on which the parenting order comes to have effect:
-- (b) the date specified above your signature on this bond.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 36A: inserted, on 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 36A: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -17585,36 +17976,9 @@ Any money which is not forfeited by a direction of the court will be refunded to
 
 [r 334](#DLM148261)
 
-[Section 57(4)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317624), Care of Children Act 2004
-
-###### (General heading—Form G 2)
-
-I, \[*full name*\], of \[*address*\], \[*occupation*\], state that—
-
-- (a) I am a party to an interim parenting order made on \[*date*\], without notice to me, on the application of another party; and
-- (b) under that interim order, I have neither the role of providing day-to-day care for, nor contact with, the child(ren) named in that order.
-
-I give notice that I wish to be heard on whether a final order should be substituted for that interim order.
-
-###### Affidavit in support
-
-\[Note: *You must file an affidavit containing sufficient particulars to indicate the reasons for giving notice, and sufficient information to inform the court of the facts relied on in support of the application.*\]
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this notice.
-
-\_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
-
-This notice is filed by \[*full name*\], whose address for service is \[*address*\].
-
-###### Date of hearing
-
-I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 36B: inserted, on 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 36B: revoked, on 31 March 2014, by [rule 44(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -18414,317 +18778,492 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 
 ### P(R) 1 Affidavit of assets and liabilities
 
-[r 398(1), (2)](#DLM150101)
+[r 398](#DLM150101)
 
 [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
 ###### (Front page—Form G 1)
 
-I, \[*full name*\] of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that:
+I, \[*full name, address, occupation*\], swear/affirm\* that—
 
-- (1) My assets and liabilities are described in paragraphs 3 to 6.
-- (2) The assets described in paragraph 3 include—
-  - (a) all property owned by me either in my sole name or jointly or in common with any other person or persons:
-  - (b) any interest to which I am beneficially entitled in any property:
-  - (c) all property owned by me, whether it is in New Zealand or elsewhere:
-  - (d) all property owned by me, whether I consider it to be relationship property or separate property:
-  - (e) all property owned by me irrespective of the time at which or the manner in which it was acquired.
+- (1) My assets and liabilities are as described in paragraphs 4 to 9.
+- (2) I am aware that making a false statement in this affidavit could result in any order of the court being set aside and criminal proceedings being brought against me.
+
+|  |
+| --- |
+| \*Select one. |
 
 ###### Assets
 
-- (3) My assets are as follows:
-  - (a) Family home or homestead:
+- (3) I have no interest in any assets other than the assets described in paragraph 4.
+- (4) My assets are as follows:
+  - (a) **Family home or homestead**
 
     Location:
 
-    Share owned:
+    LINZ title reference:
 
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
+    All names on title:
+
+    My legal and beneficial interest in the property:
+
+    Value at end of marriage, civil union, or de facto relationship:
 
     Value at date of affidavit:
 
-  - (b) Land and buildings:
+  - (b) **Land and buildings**
 
     Location:
 
-    Share owned:
+    LINZ title reference:
 
-    Claimed as relationship property or separate property:
+    All names on title:
 
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
+    My legal and beneficial interest in the property:
+
+    Value at end of marriage, civil union, or de facto relationship:
 
     Value at date of affidavit:
 
-  - (c) Household chattels:
+    \[*If you claim this as your separate property, explain why*\]
+
+  - (c) **Household chattels**
 
     Location:
 
-    Share owned:
+    Share owned by me:
 
-    Identify those claimed as relationship property and those claimed as separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
+    Value at end of marriage, civil union, or de facto relationship:
 
     Value at date of affidavit:
 
-  - (d) Superannuation:
+    Chattels claimed as separate property: \[*list chattels and explain why you claim them as separate property*\]
 
-    Name of scheme or schemes:
+  - (d) **Superannuation**
+
+    Name of owner of scheme or schemes:
+
+    Policy name and/or number:
+
+    Proportion of value claimed as separate property:
+
+    How proportion was calculated:
+
+    Value at start of marriage, civil union, or de facto relationship:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+  - (e) **KiwiSaver**
+
+    Name of owner of scheme or schemes:
+
+    Policy name and/or number:
+
+    Proportion of value claimed as separate property:
+
+    How proportion was calculated:
+
+    Value at start of marriage, civil union, or de facto relationship:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+  - (f) **Money in bank accounts**
+
+    Bank:
+
+    Name of account:
+
+    Account No:
+
+    Nobody else has an interest in this account/Another person has or other persons have an interest in this account\*
+
+    |  |
+    | --- |
+    | \*Select one. |
+
+    Share of this account owned by me:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    \[*If this account is claimed as your separate property, explain why*\]
+
+  - (g) **Cash in excess of $300**
+
+    Location:
+
+    Currency held in:
+
+    Amount:
+
+    Nobody else has an interest in this cash/Another person has or other persons have an interest in this cash\*
+
+    |  |
+    | --- |
+    | \*Select one. |
+
+    Share of this cash owned by me:
+
+    \[*If this cash is claimed as your separate property, explain why*\]
+
+  - (h) **Details of any money owed to me**
+
+    Name and address of borrower:
+
+    Amount borrowed:
+
+    Balance outstanding at end of marriage, civil union, or de facto relationship:
+
+    Balance outstanding at date of affidavit:
+
+    Nobody else has an interest in this amount/Another person has or other persons have an interest in this amount\*
+
+    |  |
+    | --- |
+    | \*Select one. |
+
+    Share of this amount owed to me:
+
+    \[*If this amount is claimed as your separate property, explain why*\]
+
+  - (i) **Government stock, debentures, or bonds**
+
+    Name of investment:
+
+    Type of investment:
+
+    Size of holding:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    Name of any other account holder (if applicable):
+
+    Value of my interest at date of affidavit:
+
+    Value of my interest at end of marriage, civil union, or de facto relationship:
+
+    \[*If this investment is claimed as your separate property, explain why*\]
+
+  - (j) **Company shares, debentures, or bonds**
+
+    Name of investment:
+
+    Type of investment:
+
+    Size of holding:
+
+    Current value:
+
+    Name of any other account holder (if applicable):
+
+    Value of my interest at end of marriage, civil union, or de facto relationship:
+
+    Value of my interest at date of affidavit:
+
+    \[*If this investment is claimed as your separate property, explain why*\]
+
+  - (k) **Plant and machinery**
+
+    Description:
+
+    Share owned by me:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    \[*If this is claimed as your separate property, explain why*\]
+
+  - (l) **Livestock**
+
+    Description:
+
+    Share owned by me:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    \[*If livestock is claimed as your separate property, explain why*\]
+
+  - (m) **Interest in business, partnership, stock-in-trade, or venture**
+
+    Name of business/partnership/venture:
+
+    Nature of the business and principal sources of income for the venture and for me: \[*briefly describe*\]
+
+    I am a \[*specify whether you are a sole trader, partner, or shareholder*\].
+
+    Extent of my interest in the business: \[*specify interest if a partner or shareholder*\].
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    Date at which next annual financial statements for the business, partnership, or venture will be available:
+
+    \[*If this interest is claimed as your separate property, explain why*\]
+
+  - (n) **Motor vehicles**
+
+    Description:
+
+    Registered owner:
+
+    Share owned by me:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    \[*If motor vehicle is claimed as your separate property, explain why*\]
+
+  - (o) **Life insurance policy**
+
+    Owner of policy:
+
+    Life assured:
+
+    Insurance company:
+
+    Policy number:
+
+    Share owned by me:
+
+    Value at start of marriage, civil union, or de facto relationship:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
 
     Proportion of value claimed as relationship property and proportion of value claimed as separate property:
 
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
+    How proportion was calculated:
+
+  - (p) **Insurance claims outstanding for events that occurred during relationship**
+
+    Owner of policy:
+
+    Item/property insured:
+
+    Insurance company:
+
+    Policy number:
+
+    Amount of claim:
+
+    Date and amount of payment of claim:
+
+    Share owned by me:
+
+    Proportion of value claimed as relationship property and proportion of value claimed as separate property:
+
+    How proportion was calculated:
+
+  - (q) **Claims for compensation or damages outstanding for events that occurred during relationship**
+
+    Description:
+
+    Amount of claim:
+
+    Date and amount of payment of claim:
+
+    Share owned by me:
+
+    Proportion of value claimed as relationship property and proportion of value claimed as separate property:
+
+    How proportion was calculated:
+
+  - (r) **Interest in estate**
+
+    Description (including whether the interest is a legal or beneficial interest):
+
+    My share:
+
+    Value at end of marriage, civil union, or de facto relationship:
 
     Value at date of affidavit:
 
-  - (e) Money in any bank:
+    \[*If claimed as your separate property, explain why*\]
+
+  - (s) **Interest in trust**
+
+    Description (including whether the interest is a legal or beneficial interest):
+
+    My share:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    \[*If claimed as your separate property, explain why*\]
+
+  - (t) **Accumulated benefits due to me as an employee or customer**
+
+    Description:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    \[*If claimed as your separate property, explain why*\]
+
+  - (u) **Tax refund due to me at end of relationship**
+
+    Amount due:
+
+    Date and amount paid or credited:
+
+  - (v) **Any other property or asset not specified above that is, or could be, the subject of an order in the proceedings**
+
+    Description:
+
+    Share owned by me:
+
+    Value at end of marriage, civil union, or de facto relationship:
+
+    Value at date of affidavit:
+
+    \[*If claimed as your separate property, explain why*\]
+
+- (5) Valuations of items described in paragraph 4(a), (b), (c), (d), (k), (l), and (n) are attached and marked A, B, C, D, E, F, and G respectively.
+- (6) The proof of deposits or holdings of items in paragraph 4(e), (f), (h), (i), and (j) are attached and marked H, I, J, K, and L respectively.
+- (7) The most recent annual financial statements for the items described in paragraph 4(m) are attached and marked M.
+- (8) Copies of the trust deeds for items in paragraph 4(s) are attached and marked N.
+
+###### Liabilities
+
+- (9) My liabilities are as follows:
+  - (a) **Mortgages secured over family home**
+
+    Mortgagee:
+
+    Mortgagor:
+
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (b) **Mortgages secured over any other land or buildings**
+
+    Property:
+
+    Mortgagee:
+
+    Mortgagor:
+
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (c) **Bank overdrafts or term loans**
+
+    Account in the name of:
 
     Bank:
 
     Account No:
 
-    Share owned:
+    Amount owing at end of marriage, civil union, or de facto relationship:
 
-    Claimed as relationship property or separate property:
+    Amount owing at date of affidavit:
 
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (f) Money not in bank or invested:
-
-    Location:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (g) Money lent or in hands of any person:
-
-    Name and address:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (h) Government stock, debentures, or bonds:
-
-    Details:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (i) Company shares, debentures, or bonds:
-
-    Details:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (j) Plant and machinery:
-
-    Description:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (k) Livestock:
-
-    Description:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (l) Interest in business, partnership, stock-in-trade, or venture of any kind:
-
-    Description:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (m) Motor vehicles:
-
-    Description:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (n) Life insurance policy:
-
-    Life assured:
-
-    Name and number:
-
-    Share owned:
-
-    Proportion of value claimed as relationship property and proportion of value claimed as separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (o) Property insurance:
-
-    Name and number:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (p) Compensation or damages:
-
-    Description:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (q) Debt or mortgage owed to me:
-
-    Description:
-
-    Share owed to me:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (r) Interest in trust or estate:
-
-    Description (including whether the interest is a legal or beneficial interest):
-
-    Share:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-  - (s) Any other property or asset not specified above that is, or could be, the subject of an order in the proceedings:
-
-    Description:
-
-    Share owned:
-
-    Claimed as relationship property or separate property:
-
-    Value at end of marriage or civil union (*or* at end of de facto relationship):
-
-    Value at date of affidavit:
-
-- (4) Valuations of items described in paragraphs (a), (b), (c), and (d) of paragraph 3 are attached and marked A, B, C, and D respectively.
-
-###### Liabilities
-
-- (5) My liabilities are as follows:
-  - (a) Mortgages secured over family home:
-
-    Mortgagee:
-
-    Amount owing:
-
-  - (b) Mortgages secured over any other land or buildings:
+  - (d) **Loans secured over chattels, plant, machinery, or livestock**
 
     Property:
 
-    Mortgagee:
-
-    Amount owing:
-
-  - (c) Bank overdrafts or term loans:
-
-    Bank:
-
-    Amount owing:
-
-  - (d) Loans secured over chattels, plant, machinery, or livestock:
-
-    Property:
+    Name of borrower:
 
     Lender:
 
-    Amount owing:
+    Account No:
 
-  - (e) Hire purchase loans:
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (e) **Hire purchase loans**
 
     Goods:
 
-    Lender:
-
-    Amount owing:
-
-  - (f) Other loans:
+    Name of borrower:
 
     Lender:
 
-    Amount owing:
+    Account No:
 
-  - (g) Unsecured debts:
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (f) **Credit card debt**
+
+    Name of account:
+
+    Bank:
+
+    Account No:
+
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (g) **Other loans**
 
     Lender:
 
-    Amount owing:
+    Borrower:
 
-  - (h) Any other liabilities not falling within any of the preceding paragraphs:
+    Reference number (if any):
+
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (h) **Money owed to Inland Revenue Department**
+
+    Type of tax owed:
+
+    Person liable:
+
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (i) **Unsecured debts**
+
+    Lender:
+
+    Evidence of debt (if any):
+
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+  - (j) **Any other liabilities not falling within any of the preceding paragraphs**
 
     Nature of liability:
 
-    Amount owing:
+    Evidence of liability (if any):
 
     To whom owing:
 
+    Amount owing at end of marriage, civil union, or de facto relationship:
+
+    Amount owing at date of affidavit:
+
+- (10) Statements verifying balances are attached and marked \[*insert numbers for each attachment*\].
+
 ###### Income
 
-- (6) Since the end of the marriage or civil union (*or* end of the de facto relationship), I have earned or received, from an asset described in paragraph 3 or from other sources, the following income:
+- (11) Since the end of my marriage, civil union, or de facto relationship, I have not earned or received any income other than as set out below from an asset described in paragraph 4 or from other sources:
 
   Source:
 
@@ -18732,7 +19271,7 @@ I, \[*full name*\] of \[*address*\], \[*occupation*\], **swear** (*or* **affirm*
 
 ###### Capital payments
 
-- (7) Since the end of the marriage or civil union (*or* end of the de facto relationship), I have made the following capital payments to an asset described in paragraph 3:
+- (12) Since the end of my marriage, civil union, or de facto relationship, I have made the following capital payments to an asset described in paragraph 4:
 
   Asset:
 
@@ -18740,7 +19279,7 @@ I, \[*full name*\] of \[*address*\], \[*occupation*\], **swear** (*or* **affirm*
 
 ###### Assets disposed of
 
-- (8) The assets that, since the end of the marriage or civil union (*or* end of the de facto relationship), I have sold or otherwise disposed of, or have agreed to sell or otherwise dispose of, are as follows:
+- (13) Since the end of my marriage, civil union, or de facto relationship, I have not sold or otherwise disposed of (or agreed to sell or dispose of) any asset in which I had an interest at the date on which my marriage, civil union, or de facto relationship ended, other than the following:
 
   Asset:
 
@@ -18752,7 +19291,7 @@ I, \[*full name*\] of \[*address*\], \[*occupation*\], **swear** (*or* **affirm*
 
 ###### Assets acquired
 
-- (9) The assets that, since the end of the marriage or civil union (*or* end of the de facto relationship), I have acquired or agreed to acquire are as follows:
+- (14) Since the end of my marriage, civil union, or de facto relationship, I have not acquired or agreed to acquire any assets using relationship property, other than the following:
 
   Asset:
 
@@ -18762,22 +19301,25 @@ I, \[*full name*\] of \[*address*\], \[*occupation*\], **swear** (*or* **affirm*
 
   Value at date of affidavit:
 
-**Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+Signature of deponent:
 
-\_\_\_\_ <br>Signature of deponent
+Sworn/Affirmed\* at \[*place, date*\]
 
-\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace <br>*or* Solicitor of the High Court)
+|  |
+| --- |
+| \*Select one. |
 
-###### Note
+Before me: \[*name, signature*\]
 
-###### End of marriage or civil union or de facto relationship
+(a solicitor of the High Court/Registrar/Justice of the Peace\*)
 
-As to when a marriage or civil union or de facto relationship ends for the purposes of the Property (Relationships) Act 1976, *see* [sections 2A(2)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441096), [2AB(2)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441102), and [2D(4)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441113) of that Act.
+|  |
+| --- |
+| \*Select one. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 form P(R) 1: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Schedule 8 form P(R) 1: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 8 form P(R) 1: replaced, on 31 March 2014, by [rule 45](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5883682) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -20918,11 +21460,637 @@ When filing this application you must, if possible, lodge in the office of the c
 
 </details>
 
+<a id="DLM6026323"></a>
+
+## Schedule 10 Forms for proceedings under Care of Children Act 2004
+
+[rr 62(2)](#DLM144748), [416E](#DLM6024561)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6026324"></a>
+
+### COC 1 Notice to respondent of application under Care of Children Act 2004
+
+[rr 416E](#DLM6024561), [416I](#DLM6024567)
+
+###### (General heading—Form G 2)
+
+**To** \[*name of respondent*\]
+
+An application (*see* the attached copy) has been filed in this court by \[*full name*\]. The order or orders sought by the applicant are specified in the application.
+
+###### Notice of response
+
+- (1) If you wish to respond to the application, you must, within 21 days after the date on which you receive this notice,—
+  - (a) file a notice of response in this office of the court; and
+  - (b) serve a copy of the notice of response on the other party (or parties) to the proceedings. That copy may be sent to the address for service given by the applicant (or other parties).
+- (2) The notice of response must be on an approved form. Approved forms are available on the Ministry of Justice website (*see* below).
+- (3) If you do not file and serve a notice of response within that time,—
+  - (a) the case may proceed without further notice to you and a Judge may make orders deciding the application; or
+  - (b) you may not be able to oppose the application. On the day of a conference or hearing of the application, should you appear, the Judge may—
+    - (i) allow you to participate only on such terms as the Judge thinks fit; or
+    - (ii) decline to allow you to take part.
+- (4) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
+- (5) A lawyer may prepare a notice of response for you but cannot file the notice in court. You or someone else on your behalf must do this. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer, the Ministry of Justice call centre (*see* below), or an office of the Family Court.
+
+###### Address for service
+
+If you do not wish to oppose the application but you do wish to know what is happening, you must—
+
+- (a) advise this office of the court in writing of an address in New Zealand (not a Post Office box) to which documents may be sent; and
+- (b) provide a copy of the notice to the other party or parties to the proceedings. That copy may be sent to the address for service given by the applicant.
+
+###### Liability as witness
+
+Even if you take no action, the court may summon you as a witness to help it deal with the application.
+
+###### Copies of orders
+
+You will get a copy of any orders made by the court. Orders are normally in force from the time they are made. However, even if you do not receive a copy of an order you will still be required to obey it.
+
+###### Advice
+
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
+
+**Ministry of Justice website: http://www.justice.govt.nz**
+
+**Ministry of Justice call centre: 0800 268 787**
+
+Date:
+
+Signature:
+
+(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form COC 1: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6026325"></a>
+
+### COC 2 Notice to respondent residing outside New Zealand of application under Care of Children Act 2004
+
+[rr 416E](#DLM6024561), [416I](#DLM6024567)
+
+###### (General heading—Form G 2)
+
+**To** \[*name of respondent*\]
+
+An application (*see* the attached copy) has been filed in this court by \[*full name*\]. The order or orders sought by the applicant are described in the application.
+
+###### Jurisdiction of court
+
+The court may make an order if \[*set out bases for jurisdiction in respect of each order sought, following closely the relevant provisions of the Care of Children Act 2004*\].
+
+###### Notice of response
+
+- (1) If you wish to respond to the application or be heard on it, you must, either directly or through a lawyer in the place where you are, send authority to a lawyer in New Zealand instructing him or her to act for you.
+- (2) If you wish to oppose the application, you must, within \[*number*\] days after the date on which you received this notice,—
+  - (a) file a notice of response in this office of the court; and
+  - (b) serve a copy of the notice of response on the other party (or parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (or other parties).
+- (3) The notice of response must be on an approved form. Approved forms are available from the Ministry of Justice's website (*see* below).
+- (4) If you do not file and serve a notice of response within the required time,—
+  - (a) the case may proceed without further notice to you and a judge may make orders deciding the application; or
+  - (b) you may not be able to oppose the application. On the day of a conference or hearing of the application, should you appear, the Judge may—
+    - (i) allow you to participate only on such terms as the Judge thinks fit; or
+    - (ii) decline to allow you to take part and make orders deciding the application without hearing from you.
+- (5) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
+- (6) A lawyer may prepare a notice of response for you but cannot file the notice in court. You or someone else on your behalf must do this. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer or an office of the Family Court.
+
+###### Address for service
+
+If you do not wish to oppose the application but you do want to know what is happening, you must—
+
+- (a) advise this office of the court in writing of an address in New Zealand (not a Post Office box) to which documents may be sent; and
+- (b) provide a copy of the notice to the other party or parties to the proceedings. That copy may be sent to the address for service given by the applicant.
+
+###### Copies of orders
+
+You will get a copy of any orders made by the court. Orders are normally in force from the time they are made. However, even if you do not receive a copy of an order you will still be required to obey it.
+
+###### Advice
+
+If you need help, consult a lawyer immediately in the place where you are and check the Ministry of Justice website. If you intend to employ a lawyer in New Zealand, you should ask about your eligibility for legal aid in this country.
+
+**Ministry of Justice website: http://www.justice.govt.nz**
+
+Date:
+
+Signature:
+
+(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form COC 2: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6026326"></a>
+
+### COC 3 Warrant to enforce role of providing day-to-day care for, or order for contact with, child
+
+[r 416E](#DLM6024561)
+
+[Sections 72](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317658) and [73](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317660), Care of Children Act 2004
+
+###### (General heading—Form G 2)
+
+**To** every constable (*or* social worker) (*or* \[*full name of person*\])
+
+- (1) I am satisfied, on the application of \[*full name, address, occupation*\], that the applicant, in respect of \[*full name*\], a child aged \[*specify*\] years,—
+
+  \*has the role of providing day-to-day care for the child
+
+  \*is entitled under a parenting order or other order specified in [section 73(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317660) of the Care of Children Act 2004 to have direct contact with the child.
+
+  |  |
+  | --- |
+  | \*Omit if inapplicable. |
+
+- (2) I direct you to take the child (using reasonable force if necessary) and to deliver the child to \[*full name of applicant or of other person or authority to whom child is to be delivered on behalf of applicant*\], and to report to this court when you have done so.
+- (3) For the purpose of executing this warrant, you are authorised by [section 75(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317663) of the Care of Children Act 2004 to enter and search any building, aircraft, ship, vehicle, premises, or place, with or without assistance, and by force if necessary.
+- (4) You are required to have this warrant with you when executing it and to produce it on initial entry and, if requested, at any later time.
+- (5) You must also comply with any other applicable requirements of [section 75(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317663) of the Care of Children Act 2004.
+
+Date:
+
+Signature:
+
+(Judge)
+
+###### Notes
+
+###### Arrest of person resisting execution of warrant
+
+Under [section 79](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317669) of the Care of Children Act 2004, it is an offence to—
+
+- knowingly resist or obstruct a person executing this warrant; or
+- knowingly fail or refuse to afford immediate entrance to premises to a person executing this warrant.
+
+The offence is punishable by a fine not exceeding $2,500 or imprisonment for a term not exceeding 3 months.
+
+Under [section 315](../../../act/public/1961/43-crimes-act-1961.md#DLM331230) of the Crimes Act 1961, a constable (and anyone he or she calls to assist) may arrest and take into custody any person whom he or she has good cause to suspect has committed an offence punishable by imprisonment.
+
+###### Use of faxed copy of warrant
+
+If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
+
+- (a) the fact that a faxed copy of the warrant may be used for the purposes of executing the warrant; and
+- (b) the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form COC 3: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6026327"></a>
+
+### COC 4 Warrant to take child to prevent removal from New Zealand
+
+[r 416E](#DLM6024561)
+
+[Section 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665), Care of Children Act 2004
+
+###### (General heading—Form G 2)
+
+**To** every constable (*or* social worker)
+
+- (1) I have reason to believe that \[*full name*\], a child aged \[*specify*\] years, may be taken out of New Zealand with intent to, or in circumstances where the taking of the child would be likely to,—
+
+  *Select the statement that applies.*
+
+  defeat the claim of \[*full name, address, occupation*\], who has applied for/is about to apply for\* the role of providing day-to-day care for, or an order for contact with, the child.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  ***or***
+
+  prevent an order made in the \[*court*\] at \[*place, date*\]/registered under [section 81](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317673) of the Care of Children Act 2004\* about the role of providing day-to-day care for, or about contact with, the child, from being complied with.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The child is said to be in the care of \[*full name, address*\].
+- (3) There being no High Court Judge or District Court Judge or Family Court Judge available,\* I direct you to take the child (using reasonable force if necessary) and place the child in the care of some suitable person pending the order or further order of the court having jurisdiction in the case.
+
+  |  |
+  | --- |
+  | \*Omit this phrase if it does not apply. |
+
+- (4) When you have executed this warrant in accordance with the direction, you must advise this court immediately of the name and address of the person with whom you have placed the child.
+
+Date:
+
+Signature:
+
+Judge/Registrar (not being a constable)\*
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Notes
+
+###### Arrest of person resisting execution of warrant
+
+Under [section 79](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317669) of the Care of Children Act 2004, it is an offence to—
+
+- knowingly resist or obstruct a person executing this warrant; or
+- knowingly fail or refuse to afford immediate entrance to premises to a person executing this warrant.
+
+The offence is punishable by a fine not exceeding $2,500 or imprisonment for a term not exceeding 3 months.
+
+Under [section 315](../../../act/public/1961/43-crimes-act-1961.md#DLM331230) of the Crimes Act 1961, a constable (and anyone he or she calls to assist) may arrest and take into custody any person whom he or she has good cause to suspect has committed an offence punishable by imprisonment.
+
+###### Use of faxed copy of warrant
+
+If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
+
+- (a) the fact that a faxed copy of the warrant may be used for the purposes of executing the warrant; and
+- (b) the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form COC 4: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6026328"></a>
+
+### COC 5 Parenting order(s)
+
+[r 416E](#DLM6024561)
+
+[Sections 40(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476), [48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610), [55](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317621), and [70](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317653), Care of Children Act 2004
+
+###### (General heading—Form G 2)
+
+On application made to it, the court orders that—
+
+- (a) the following person has/people have\* the role of providing day-to-day care of the child(ren) listed below, during the times stated:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  |  |  |  |
+  | --- | --- | --- |
+  | **Full name of child and date of birth** | **Full name of person** | **Times when person has role of providing day-to-day care** |
+  | \[*state*\] | \[*state*\] | \[*specify*\] |
+
+- (b) the following person has/people have\* contact with the child(ren) listed below, during the times and in the ways stated:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  |  |  |  |
+  | --- | --- | --- |
+  | **Full name of child and date of birth** | **Full name of person** | **Times, location, and nature of contact** |
+  | \[*state*\] | \[*state*\] | \[*specify, eg, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider*\] |
+
+###### Effect of parenting order
+
+The role of providing day-to-day care for a child continues until the child turns 16.
+
+While exercising the role of providing day-to-day care for a child, you have exclusive responsibility for the child's day-to-day living arrangements, subject to any court order and the following conditions (if any). \[*State any conditions imposed under [section 48(5)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004, including which party and child(ren) the conditions affect.*\]
+
+If you are a guardian, unless your role or another guardian's role is modified by a court order, you must act jointly (eg, consulting whenever practicable with the aim of reaching agreement) when making guardianship decisions for a child.
+
+###### \*Monitoring and review
+
+This order is subject to the following monitoring and review requirements: \[*specify details of any monitoring or review requirements relating to this order, including any dates or processes by which the order is to be reviewed or monitored, and any requirements for parties to report back to the court on progress*\].
+
+*See also* the information sheet accompanying this order.
+
+|  |
+| --- |
+| \*Omit this paragraph if it does not apply. |
+
+###### Variation or discharge of this order
+
+Any person affected by this order, or a person acting for a child who is the subject of this order, may apply to the court to vary or discharge this order. Leave (permission) of the court is required if the application is substantially similar to previous proceedings and the order was made less than two years ago.
+
+###### Consequences of non-compliance
+
+You must comply with the conditions of this parenting order. If you do not, another party may apply to the court to enforce the order. The Family Court may choose from a variety of tools to remedy the non-compliance. For example, you may be required to pay a bond to ensure you do not contravene the parenting order again, or to meet the reasonable costs incurred by the other party because of your contravention. The court may admonish you, or vary the order, for example, by reducing the amount of time you have with the child. The court takes non-compliance very seriously.
+
+It is also an offence, without reasonable excuse and with the intention of preventing compliance with a parenting order, to contravene a parenting order. The penalty for this offence is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500.
+
+\*Because of the history of your case, the following actions are likely to be taken in the event of one or other of the parties to the order not complying: \[*specify any particular actions (eg, summonses, variation of order, bond, warrant) that are more likely to be considered because of the parties' previous behaviour in relation to the order*\].
+
+|  |
+| --- |
+| \*Omit this paragraph if it does not apply. |
+
+###### \*Bond
+
+This order requires \[*full name of person required to enter into the bond*\] to enter into a bond for the purpose of \[*state purpose of the bond*\].
+
+\[*Full name of person required to enter into the bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\].
+
+The bond may be forfeited to the Crown if \[*full name of person required to enter into the bond*\] does not meet the purpose of the bond or if the following circumstances apply: \[*specify circumstances that may result in forfeiture of the bond*\].
+
+|  |
+| --- |
+| \*Omit this section if it does not apply. |
+
+Date:
+
+Signature:
+
+(Registrar)
+
+###### Note
+
+This order may include terms of an agreement between parents or guardians of a child relating to any 1 or more of the following:
+
+- (a) the role of providing day-to-day care for the child:
+- (b) contact with the child:
+- (c) the upbringing of the child.
+
+*See* [section 40](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476) of the Care of Children Act 2004 for the circumstances in which agreement terms may be included.
+
+###### General information to accompany parenting orders (as required by section 55(1) of the Care of Children Act 2004)
+
+*See* above information about—
+
+- the effect of a parenting order; and
+- the processes for the monitoring and review of the order; and
+- the means by which the order can be varied or discharged; and
+- the consequences that may follow if the order is not complied with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form COC 5: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6026329"></a>
+
+### COC 6 Interim parenting order(s)
+
+[r 416E](#DLM6024561)
+
+[Sections 40(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476), [48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610), [55](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317621), and [70](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317653), Care of Children Act 2004; [Section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+
+###### (General heading—Form G 2)
+
+On application made to it, the court orders that—
+
+- (a) the following person has/people have\* the role of providing day-to-day care of the child(ren) listed below, during the times stated:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  |  |  |  |
+  | --- | --- | --- |
+  | **Full name of child and date of birth** | **Full name of person** | **Times when person has role of providing day-to-day care** |
+  | \[*state*\] | \[*state*\] | \[*specify*\] |
+
+- (b) the following person has/people have\* contact with the child(ren) listed below, during the times and in the ways stated:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  |  |  |  |
+  | --- | --- | --- |
+  | **Full name of child and date of birth** | **Full name of person** | **Times, location, and nature of contact** |
+  | \[*state*\] | \[*state*\] | \[*specify, eg, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider*\] |
+
+**Effect of interim parenting order**
+
+The role of providing day-to-day care for a child continues until the child turns 16.
+
+While exercising the role of providing day-to-day care for a child, you have exclusive responsibility for the child's day-to-day living arrangements, subject to any court order and the following conditions (if any). \[*State any conditions imposed under [section 48(5)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004, including which party and child(ren) the conditions affect.*\]
+
+If you are a guardian, unless your role or another guardian's role is modified by a court order, you must act jointly (eg, consulting whenever practicable with the aim of reaching agreement) when making guardianship decisions for a child.
+
+###### Duration of interim parenting order
+
+*Select the statement that applies*
+
+This order continues in effect until \[*state specific date or specific event*\] or until it is replaced by another interim order or final order, as the case may be.
+
+***or***
+
+The court has directed that this order is to become a final parenting order on \[*date*\] unless, before that date,—
+
+- you notify the court that you wish to be heard; or
+- if a lawyer has been appointed to represent the child/children\*, that lawyer has notified the court that he or she wishes to be heard.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### If a parent has neither the role of providing day-to-day care nor contact
+
+If, under this order, a parent of a child has neither the role of providing day-to-day care for, nor contact with, the child, there must be a hearing within 3 months on whether a further interim order or a final order should replace this order.
+
+*Select the statement that applies*
+
+I appoint \[*date within 3 months*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+***or***
+
+I will advise you of that date, time, and place of the hearing as soon as practicable.
+
+###### Application to vary or discharge
+
+If the order was made on an application without notice to you, you may make an application to the court to vary or discharge this order.
+
+###### \*Monitoring and review
+
+This order is subject to the following monitoring and review requirements: \[*specify details of any monitoring or review requirements relating to this order, including any dates or processes by which the order is to be reviewed or monitored, and any requirements for parties to report back to the court on progress*\].
+
+*See also* the information sheet accompanying this order.
+
+|  |
+| --- |
+| \*Omit this paragraph if it does not apply. |
+
+###### Variation or discharge of this order
+
+Any person affected by this order, or a person acting for a child who is the subject of this order, may apply to the court to vary or discharge this order.
+
+###### Consequences of non-compliance
+
+You must comply with the conditions of this parenting order. If you do not, another party may apply to the court to enforce the order. The Family Court may choose from a variety of tools to remedy the non-compliance. For example, you may be required to pay a bond to ensure you do not contravene the parenting order again, or to meet the reasonable costs incurred by the other party because of your contravention. The court may admonish you, or vary the order, for example, by reducing the amount of time you have with the child. The court takes non-compliance very seriously.
+
+It is also an offence, without reasonable excuse and with the intention of preventing compliance with a parenting order, to contravene a parenting order. The penalty for this offence is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500.
+
+\*Because of the history of your case, the following actions are likely to be taken in the event of one or other of the parties to the order not complying: \[*specify any particular actions (eg, summonses, variation of order, bond, warrant) that are more likely to be considered because of the parties’ previous behaviour in relation to the order*\].
+
+|  |
+| --- |
+| \*Omit this paragraph if it does not apply. |
+
+###### \*Bond
+
+This order requires \[*full name of person required to enter into the bond*\] to enter into a bond for the purpose of \[*state purpose of the bond*\].
+
+\[*Full name of person required to enter into the bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\].
+
+The bond may be forfeited to the Crown if \[*full name of person required to enter into the bond*\] does not meet the purpose of the bond or in the following circumstances: \[*specify circumstances that may result in forfeiture of the bond*\].
+
+|  |
+| --- |
+| \*Omit this section if it does not apply. |
+
+Date:
+
+Signature:
+
+(Registrar)
+
+###### Note
+
+This order may include terms of an agreement between parents or guardians of a child relating to 1 or more of the following:
+
+- (a) the role of providing day-to-day care for the child:
+- (b) contact with the child:
+- (c) the upbringing of the child.
+
+*See* [section 40](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476) of the Care of Children Act 2004 for the circumstances in which agreement terms may be included.
+
+###### General information to accompany parenting orders (as required by section 55(1)(b) of the Care of Children Act 2004)
+
+*See* above information about—
+
+- the effect of a parenting order; and
+- the processes for the monitoring and review of the order; and
+- the means by which the order can be varied or discharged; and
+- the consequences that may follow if the order is not complied with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form COC 6: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
+<a id="DLM6026330"></a>
+
+### COC 7 Bond to ensure compliance with parenting order
+
+[r 416E](#DLM6024561)
+
+[Section 70](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317653), Care of Children Act 2004
+
+###### (General Heading—Form G 2)
+
+The court orders that \[*full name of person required to pay bond*\] pay a bond as an assurance that he or she will not again contravene the parenting order dated \[*date*\].
+
+\[*Full name of person required to pay bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\] and in the following way (or ways) \[*describe method of payment, eg, cheque or cash*\].
+
+This bond may be forfeited to the Crown if \[*full name of person required to pay bond*\] breaches the following conditions of the parenting order: \[*specify conditions the breach of which may lead to some or all of the money being forfeited*\].
+
+After \[*date*\], the deposited bond money will no longer be required, and will be refunded subject to any direction of the court under [section 70(4)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317653) of the Act.
+
+Date:
+
+Signature:
+
+(Judge)
+
+###### Important notes for person required to pay bond
+
+###### Consequences of contravening parenting order
+
+- (1) If you contravene the parenting order again by breaching the conditions specified above, the court may direct that some or all of the bond is forfeited to the Crown. The court will take into account—
+  - (a) the reason the bond was imposed; and
+  - (b) the extent to which the conditions of the bond have been met or breached; and
+  - (c) any explanation given for the breach of the bond conditions; and
+  - (d) all other matters the court considers relevant.
+- (2) If you have contravened a parenting order, the court may order you to pay all or part of the costs of another party to the parenting order if the court is satisfied that—
+  - (a) you contravened the parenting order and had no reasonable excuse for doing so; and
+  - (b) the contravention caused the other party to incur the costs; and
+  - (c) the costs the other party incurred were reasonable in the circumstances.
+
+Any such payment may be required from you or may be forfeited from this bond.
+
+###### Refunds
+
+Any money that is not forfeited by a direction of the court will be refunded to you on the earlier of the following dates:
+
+- (a) the date on which the parenting order comes to have effect:
+- (b) the date specified above your signature on this bond.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form COC 7: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 September 2002.
+
+**Family Courts Amendment Rules (No 2) 2014**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 21st day of January 2014
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 16A of the Family Courts Act 1980, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+
+**Rules**
+
+#### 1 Title
+
+These rules are the [Family Courts Amendment Rules (No 2) 2014](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884201).
+
+#### 2 Commencement
+
+These rules come into force on 31 March 2014.
+
+#### 3 Principal rules
+
+These rules amend the Family Courts Rules 2002 (the **principal rules**).
+
+## Part 3 Other amendments and transitional provisions
+
+### Transitional provision
+
+#### 47 Proceedings commenced before these rules come into force
+
+(1) In this rule, **existing proceeding** means a proceeding—
+
+- (a) that was commenced by an application under the Care of Children Act 2004 (other than an application under subpart 4 of Part 2 of that Act, which relates to international child abduction); and
+- (b) in which the application was filed before the commencement of these rules; and
+- (c) in which the application has not been finally disposed of.
+
+(2) As soon as practicable after the date on which these rules come into force, the Registrar of every Family Court must allocate each existing proceeding to an appropriate track, in accordance with Part 5A of the principal rules (as inserted by these rules), and to an appropriate stage of that track.
+
+(3) The proceeding must, from the time of that allocation, be dealt with in accordance with Part 5A of the principal rules, subject to—
+
+- (a) section 165 of the Care of Children Act 2004; and
+- (b) any direction or order of a Judge.
+
+(4) To avoid doubt, nothing in these rules affects any proceedings under subpart 4 of Part 2 of the Care of Children Act 2004 (which relates to international child abduction), whether those proceedings were commenced before or after these rules come into force.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 23 January 2014.
 
 **Reprints notes**
 
@@ -20939,6 +22107,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Courts Amendment Rules (No 3) 2014](../2014/87-family-courts-amendment-rules-no-3-2014.md#DLM6003312) (LI 2014/87)
+
+[Family Courts Amendment Rules (No 2) 2014](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884201) (LI 2014/4)
 
 [Family Courts Amendment Rules 2014](../2014/3-family-courts-amendment-rules-2014.md#DLM5883450) (LI 2014/3)
 
