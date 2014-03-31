@@ -9,11 +9,19 @@ assent: "2013-09-24"
 
 # Property (Relationships) Amendment Act (No 2) 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/82/en/2013-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/82/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2014
 
 **Assent:** 24 September 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -28,6 +36,12 @@ This Act is the Property (Relationships) Amendment Act (No 2) 2013.
 #### 2 Commencement
 
 This Act comes into force on 1 October 2014 unless it is earlier brought into force on a date appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: this Act brought into force, on 31 March 2014, by the [Property (Relationships) Amendment Act (No 2) 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/96-property-relationships-amendment-act-no-2-2013-commencement-order-2014.md#DLM5999204) (LI 2014/96).
+
+</details>
 
 <a id="DLM5617407"></a>
 
@@ -88,12 +102,20 @@ After [section 38](../1976/166-matrimonial-property-act-1976.md#DLM441688), inse
 
 Repeal [section 53(2A)(a)](../1976/166-matrimonial-property-act-1976.md#DLM441924).
 
-**Legislative history**
+**Reprints notes**
 
-2013-09-18 Divided from the Family Court Proceedings Reform Bill (Bill 90–2) by committee of the whole House as Bill 90–3I
+### 1 General
 
-2013-09-19 Third reading
+This is a reprint of the Property (Relationships) Amendment Act (No 2) 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-09-24 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Property (Relationships) Amendment Act (No 2) 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/96-property-relationships-amendment-act-no-2-2013-commencement-order-2014.md#DLM5999204) (LI 2014/96)
