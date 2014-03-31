@@ -10,9 +10,17 @@ gazetted: "2014-03-20"
 
 # Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/80/en/2014-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/80/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [sections 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507), [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514), [20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549), and 302A of the Fisheries Act 1996, the Minister for Primary Industries gives the following notice after complying with the prerequisites for publication by virtue of section 302A(4) of that Act.
+**Version as at:** 31 March 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry for Primary Industries.
+
+Pursuant to [sections 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507), [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514), [20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549), and [302A](../../../act/public/1996/88-fisheries-act-1996.md#DLM4711719) of the Fisheries Act 1996, the Minister for Primary Industries gives the following notice after complying with the prerequisites for publication by virtue of section 302A(4) of that Act.
 
 **Notice**
 
@@ -103,14 +111,14 @@ The notices set out in [Schedule 2](#DLM6002308) are revoked, or are amended as 
 |  | CHC10 | 0 | 0 |
 |  |  |  |  |
 | Rock lobster—spiny red | CRA1 |  | 130.496 |
-|  | CRA2 | 452.583 | 236.083 |
-|  | CRA3 | 354.500 | 225.500 |
-|  | CRA4 | 694.700 | 499.700 |
+|  | CRA2 | 416.500 | 200.000 |
+|  | CRA3 | 389.950 | 260.950 |
+|  | CRA4 | 662.000 | 467.000 |
 |  | CRA5 | 467.000 | 350.000 |
 |  | CRA6 | 370.000 | 360.000 |
-|  | CRA7 | 64.000 | 44.000 |
+|  | CRA7 | 86.000 | 66.000 |
 |  | CRA8 | 1 053.000 | 962.000 |
-|  | CRA9 |  | 47.008 |
+|  | CRA9 | 115.800 | 60.800 |
 |  | CRA10 |  | 0.086 |
 |  |  |  |  |
 | Surf clam—ringed dosinia | DAN1 | 7 | 7 |
@@ -201,7 +209,7 @@ The notices set out in [Schedule 2](#DLM6002308) are revoked, or are amended as 
 | Southern blue whiting | SBW1 | 8 | 8 |
 |  | SBW6A | 1 640 | 1 640 |
 |  | SBW6B | 7 000 | 6 860 |
-|  | SBW6I | 30 000 | 29 400 |
+|  | SBW6I | 40 000 | 39 200 |
 |  | SBW6R | 5 500 | 5 500 |
 |  |  |  |  |
 | Scallop | SCA1 | 75 | 40 |
@@ -211,7 +219,7 @@ The notices set out in [Schedule 2](#DLM6002308) are revoked, or are amended as 
 |  | SCA3 | 4 | 1 |
 |  | SCA4 | 26 | 23 |
 |  | SCA5 | 8 | 1 |
-|  | SCA7 | 827 | 747 |
+|  | SCA7 | 520 | 400 |
 |  | SCA7A | 4 | 1 |
 |  | SCA7B | 2 | 1 |
 |  | SCA7C | 4 | 1 |
@@ -233,6 +241,12 @@ The notices set out in [Schedule 2](#DLM6002308) are revoked, or are amended as 
 |  | SCC8 | 4 | 2 |
 |  | SCC9 | 4 | 2 |
 |  | SCC10 | 0 | 0 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 31 March 2014 (applying on and from the first day of the fishing year starting on 1 April 2014), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/81-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-amendment.md) of the Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Amendment Notice 2014 (LI 2014/81).
+
+</details>
 
 <a id="DLM6002308"></a>
 
@@ -326,20 +340,24 @@ Dated at Wellington this 18th day of March 2014.
 
 Hon Nathan Guy,<br>Minister for Primary Industries.
 
-<a id="DLM6002362"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice is the Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014. It comes into force on 30 March 2014, but applies on and from the first day of the fishing year starting on 1 April 2014.
-
-The notice consolidates all notices that set the total allowable catch (**TAC**) or total allowable commercial catch (**TACC**) for quota management stocks with a fishing year starting on 1 April.
-
-The TAC and TACC for some stocks are to be varied, with effect from the fishing year starting on 1 April 2014, by the Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Amendment Notice 2014.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 March 2014.
 
-This notice is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/81-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-amendment.md) (LI 2014/81)
