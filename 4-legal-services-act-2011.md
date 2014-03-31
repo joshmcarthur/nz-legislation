@@ -9,15 +9,15 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2013
+**Version as at:** 31 March 2014
 
 **Assent:** 11 April 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -305,6 +305,26 @@ Legal aid may be granted in respect of the following criminal matters:
 
 (3) Paragraphs (o) and (p) of subsection (1) do not restrict any other paragraph of that subsection.
 
+(3A) Despite subsection (1), legal aid is only available in proceedings under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) that are to be heard and determined in a Family Court if—
+
+- (a) a lawyer is acting in the proceedings as permitted by any of the following sections of that Act:
+  - (i) section 7A(2); or
+  - (ii) section 7A(4)(b)(ii) or (iii); or
+  - (iii) section 7A(4)(c); or
+  - (iv) section 7A(6); or
+- (b) a lawyer is acting in the proceedings as permitted by section 7A(4)(a) or (b)(i) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
+- (c) a lawyer is providing legal advice to a party who—
+  - (i) has indicated at a settlement conference an intention to consent to the making of an order settling 1 or more of the issues in dispute in the proceedings; and
+  - (ii) has been advised by the Judge to obtain legal advice before that order is made.
+
+(3B) The kinds of proceedings referred to in subsection (3A)(b) are—
+
+- (a) proceedings commenced by an application that—
+  - (i) affects the applicant only; or
+  - (ii) is in respect of a routine matter; or
+  - (iii) is about a matter that does not affect the interests of any other person; or
+- (b) proceedings where every person in respect of whom the order is sought has either died or cannot be found.
+
 (4) Despite subsection (1), but subject to subsection (5)(e), legal aid is not available in proceedings under [Part 4](../1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 (which relates to proceedings relating to the status of marriage or civil union) unless the Commissioner is of the opinion—
 
 - (a) that the unusual complexity of the case requires that the applicant be legally represented; or
@@ -321,7 +341,17 @@ Legal aid may be granted in respect of the following criminal matters:
 - (g) any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under [section 154](../2009/51-immigration-act-2009.md#DLM1440841) of the Immigration Act 2009 (or any appeal to the Removal Review Authority under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987):
 - (h) proceedings before a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
 
+(6) Subsections (3A) and (3B) do not apply in respect of any proceedings commenced under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) before the date of commencement of [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013.
+
 2000 No 42 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3A): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(3B): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(6): inserted, on 31 March 2014, by [section 4(2)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+
+</details>
 
 <a id="DLM3142818"></a>
 
@@ -3736,13 +3766,15 @@ This is a reprint of the Legal Services Act 2011 that incorporates all the amend
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Legal Services Amendment Act (No 2) 2013](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617303) (2013 No 81)
 
 [Legal Services Amendment Act 2013](../2013/43-legal-services-amendment-act-2013.md#DLM3935402) (2013 No 43)
 
