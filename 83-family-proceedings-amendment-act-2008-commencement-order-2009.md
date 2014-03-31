@@ -10,7 +10,9 @@ gazetted: "2009-04-09"
 
 # Family Proceedings Amendment Act 2008 Commencement Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/83-family-proceedings-amendment-act-2008-commencement-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/83-family-proceedings-amendment-act-2008-commencement-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/83-family-proceedings-amendment-act-2008-commencement-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/83/en/2009-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/83-family-proceedings-amendment-act-2008-commencement-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/83-family-proceedings-amendment-act-2008-commencement-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/83-family-proceedings-amendment-act-2008-commencement-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/83/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2014
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 6th day of April 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Family Proceedings Amendment Act 2008 Commencement Order 2009: repealed, on 31 March 2014, pursuant to [section 189(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42213) of the Family Proceedings Act 1980 (1980 No 94).
+
+</details>
+
+Pursuant to [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the [Family Proceedings Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -64,11 +78,29 @@ This order brings into force, on 18 May 2009, certain provisions of the [Family 
 
 - clarify that where a maintenance order has been registered or confirmed in New Zealand, an order varying or discharging that order must be a provisional order if a reciprocal agreement is in force with the country in which the maintenance order was made and under that agreement only a provisional order may be made; and
 - permit accredited news media reporters and support persons to be present at the hearing of any proceedings; and
-- provide that [sections 11B](../../../act/public/1980/161-family-courts-act-1980.md#DLM42279) to 11D of the Family Courts Act 1980 apply to the publication of a report of any proceedings under the principal Act in any court; and
+- provide that [sections 11B to 11D](../../../act/public/1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under the principal Act in any court; and
 - repeal the requirement that court fees in respect of any proceedings be prescribed by regulations made under [section 187](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42205) of the principal Act.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 April 2009.
 
-This order is administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Family Proceedings Amendment Act 2008 Commencement Order 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Family Proceedings Act 1980 (1980 No 94): [section 189(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42213)
