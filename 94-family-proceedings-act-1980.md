@@ -9,15 +9,15 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 31 March 2014
 
 **Assent:** 21 January 1981
 
 **Commencement:** see section 1(2), (3)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -37,7 +37,7 @@ An Act to revise the law relating to matrimonial and domestic proceedings
 
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 144–146 and 149 brought into force, on 1 March 1986, by the Family Proceedings Act (United Nations Convention) Commencement Order 1986 (1986 No 9).
+- Section 2: sections 144–146 and 149 brought into force, on 1 March 1986, by the Family Proceedings Act (United Nations Convention) Commencement Order 1986 (SR 1986/9).
 
 </details>
 
@@ -49,10 +49,6 @@ In this Act, unless the context otherwise requires,—
 
 **affiliation order** includes an order declaring a person to be a parent of a child (however the order is described, and whether or not it also provides for the maintenance of the child)
 
-**approved marriage or civil union guidance organisation or counselling organisation** means an organisation approved under [section 5](#DLM40059) by the Minister of the Crown who is responsible for the Ministry of Justice
-
-**attachment order** means an attachment order made under [section 105](#DLM41253)
-
 **blood sample** means any of the following, taken in accordance with normal medical procedures:
 
 - (a) a fingerprick sample (that is, a sample of capillary blood taken from the tip of a finger or thumb); or
@@ -62,10 +58,6 @@ In this Act, unless the context otherwise requires,—
 **buccal sample** means a sample of epithelial cells from inside the mouth taken by a device, or provided by other means
 
 **certified copy**, in relation to an order of a court, means a copy of the order certified by the proper officer of the court to be a true copy
-
-**charging order** means a charging order made under [section 118](#DLM41281)
-
-**child of the civil union** means, in relation to a civil union (including a void civil union), a child of both civil union partners, and includes, in relation to any proceedings under this Act, a child (whether or not a child of the partners) who was a member of the family of the partners to the civil union or void civil union at the time the partners ceased to live together or at the time immediately preceding the institution of proceedings, whichever first occurred
 
 **child of the de facto relationship** means a child of both de facto partners, and includes, in relation to any proceedings under this Part, a child (whether or not a child of either de facto partner) who was a member of the family of the de facto partners at the time when they ceased to live together or at the time immediately before the institution of proceedings, whichever first occurred
 
@@ -91,16 +83,6 @@ In this Act, unless the context otherwise requires,—
 - (a) means a country that is a party to the United Nations Convention for the Recovery of Maintenance Abroad done at New York on 20 June 1956; but
 - (b) does not include Australia
 
-**counsellor** means—
-
-- (a) a person—
-  - (i) nominated by an approved marriage or civil union guidance organisation or counselling organisation; or
-  - (ii) nominated by a court from a list of counsellors prepared by an officer of the court appointed under [section 8(2)](161-family-courts-act-1980.md#DLM42273) of the Family Courts Act 1980,—
-
-to act as a counsellor under this Act; or
-
-- (b) a counsellor or counselling supervisor appointed pursuant to the [Family Courts Act 1980](161-family-courts-act-1980.md#DLM42253)
-
 **country** includes any State, territory, province, or other part of a country
 
 **court**, in [Part 8](#DLM41415), includes any body or person exercising judicial functions, outside New Zealand, in relation to maintenance orders
@@ -121,18 +103,9 @@ to act as a counsellor under this Act; or
   - (ii) a benefit which is granted under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and which corresponds to a benefit granted under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 27C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
 - (b) includes a benefit described in paragraph (a)(i) or (ii) as increased by a child supplement under [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
 
-**employer**, for the purposes of [sections 105 to 117](#DLM41253), in relation to a respondent, includes—
-
-- (a) a person by whom a retiring allowance or pension or other payment of a like nature is payable to the respondent:
-- (b) the Accident Compensation Corporation in relation to weekly compensation payable to the respondent under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
-
-**family chattels** has the meaning given to it by [section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) of the Property (Relationships) Act 1976
-
 **Family Court** means the division of a District Court known, in accordance with [section 4](161-family-courts-act-1980.md#DLM42268) of the Family Courts Act 1980, as a Family Court
 
 **Family Court Judge** means a Family Court Judge appointed under [section 5](161-family-courts-act-1980.md#DLM42269) of the Family Courts Act 1980; and includes the Principal Family Court Judge
-
-**family home** has the meaning given to it by [section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) of the Property (Relationships) Act 1976
 
 **interim order**, in relation to maintenance, means an order made under [section 82](#DLM40883)
 
@@ -168,8 +141,6 @@ whether or not the document in which an agreement to which paragraph (a) or para
 
 where the law of the country in which each of the parties is domiciled at the time of the union then permits polygamy
 
-**mediation conference** means a conference held under [section 13](#DLM40209)
-
 **parentage tests** means tests carried out on blood samples or buccal samples to help to determine the parentage of a child
 
 **paternity order** means an order made under [section 51](#DLM40448)
@@ -181,11 +152,6 @@ where the law of the country in which each of the parties is domiciled at the ti
 **report on parentage tests** means a report compiled under [section 54](#DLM40455)
 
 **responsible authority**, in relation to a country other than New Zealand, means the appropriate authority in that country for the discharge of the functions contemplated by [Part 8](#DLM41415) in relation to that authority
-
-**salary** or **wages**, for the purposes of [sections 105 to 117](#DLM41253), includes—
-
-- (a) a retiring allowance or pension or other payment of a like nature:
-- (b) weekly compensation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **Secretary** means the chief executive of the Ministry of Justice
 
@@ -201,23 +167,21 @@ where the law of the country in which each of the parties is domiciled at the ti
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **approved marriage or civil union guidance organisation or counselling organisation**: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 2 **approved marriage or civil union guidance organisation or counselling organisation**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 2 **approved marriage or civil union guidance organisation or counselling organisation**: amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2 **approved marriage or civil union guidance organisation or counselling organisation**: repealed, on 31 March 2014, by [section 4(a)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 2 **attachment order**: repealed, on 31 March 2014, by [section 4(b)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **blood sample**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **blood tests**: repealed, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **buccal sample**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
-- Section 2 **child of the civil union**: inserted, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 2 **charging order**: repealed, on 31 March 2014, by [section 4(c)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 2 **child of the civil union**: repealed, on 31 March 2014, by [section 4(d)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **child of the de facto relationship**: inserted, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **child of the marriage** paragraph (a): replaced, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 **Convention country**: replaced, on 1 July 2000, by [section 37](../1999/81-child-support-amendment-act-1999.md#DLM31269) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 2 **counsellor** paragraph (a)(i): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 2 **counsellor** paragraph (a)(ii): replaced, on 1 July 1994, by section 2 of the Family Proceedings Amendment Act 1994 (1994 No 32).
+- Section 2 **counsellor**: repealed, on 31 March 2014, by [section 4(e)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **DNA profile**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
-- Section 2 **employer**: replaced, on 6 November 1986, by section 2(1) of the Family Proceedings Amendment Act 1986 (1986 No 88).
-- Section 2 **employer** paragraph (b): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 2 **family chattels**: replaced, on 1 February 2002, by [section 3](../2001/7-family-proceedings-amendment-act-2001.md#DLM88148) of the Family Proceedings Amendment Act 2001 (2001 No 7).
-- Section 2 **family home**: inserted, on 1 February 2002, by [section 3](../2001/7-family-proceedings-amendment-act-2001.md#DLM88148) of the Family Proceedings Amendment Act 2001 (2001 No 7).
+- Section 2 **employer**: repealed, on 31 March 2014, by [section 4(f)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 2 **family chattels**: repealed, on 31 March 2014, by [section 4(g)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 2 **family home**: repealed, on 31 March 2014, by [section 4(h)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **maintenance agreement**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **maintenance agreement**: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **maintenance agreement**: amended, on 1 July 1992, by section 2(2) of the Family Proceedings Amendment Act 1991 (1991 No 144).
@@ -229,13 +193,12 @@ where the law of the country in which each of the parties is domiciled at the ti
 - Section 2 **maintenance agreement** paragraph (e): repealed, on 1 July 1992, by section 2(1) of the Family Proceedings Amendment Act 1991 (1991 No 144).
 - Section 2 **maintenance order** paragraph (a)(i): repealed, on 1 July 1992, by [section 2(3)](../1991/142-child-support-act-1991.md#DLM253157) of the Family Proceedings Amendment Act 1991 (1991 No 144).
 - Section 2 **matrimonial home**: repealed, on 1 February 2002, by [section 3](../2001/7-family-proceedings-amendment-act-2001.md#DLM88148) of the Family Proceedings Amendment Act 2001 (2001 No 7).
+- Section 2 **mediation conference**: repealed, on 31 March 2014, by [section 4(i)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **parentage tests**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **registered maintenance agreement**: repealed, on 1 July 1992, by section 2(4) of the Family Proceedings Amendment Act 1991 (1991 No 144).
 - Section 2 **report on blood tests**: repealed, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **report on parentage tests**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
-- Section 2 **salary** or **wages**: replaced, on 6 November 1986, by section 2(2) of the Family Proceedings Amendment Act 1986 (1986 No 88).
-- Section 2 **salary** or **wages** paragraph (b): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 2 **salary** or **wages** paragraph (b): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 2 **salary** or **wages**: repealed, on 31 March 2014, by [section 4(j)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **Secretary**: inserted, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2 **Secretary**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 2 **social worker** paragraph (a): replaced, on 1 April 1990, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
@@ -272,21 +235,13 @@ Subject to [sections 27](#DLM40263), [29](#DLM40270), [32](#DLM40283), [37](#DLM
 
 #### 5 Marriage or civil union guidance or counselling organisations
 
-(1) The Minister of the Crown who is responsible for the Ministry of Justice may from time to time, by notice in the *Gazette*, approve any body of persons (whether incorporated or unincorporated) as a marriage or civil union guidance organisation or counselling organisation for the purposes of this Act.
-
-(2) Any approved marriage or civil union guidance organisation or counselling organisation may nominate any person to act as a counsellor under this Act.
-
-1968 No 62 s 2
-
 <details><summary>Amendment history</summary>
 
-- Section 5 heading: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 5(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 5(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 5(1): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 5(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 5: repealed, on 31 March 2014, by [section 5](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617020) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40063"></a>
 
@@ -318,7 +273,7 @@ Subject to [sections 27](#DLM40263), [29](#DLM40270), [32](#DLM40283), [37](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Part 2 heading: replaced, on 18 May 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Part 2: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
 
@@ -338,36 +293,19 @@ Subject to [sections 27](#DLM40263), [29](#DLM40270), [32](#DLM40283), [37](#DLM
 
 #### 8 Duty of legal advisers to promote reconciliation and conciliation
 
-(1) In all matters in issue between spouses, civil union partners, or de facto partners that are or may become the subject of proceedings under this Act or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), every barrister or solicitor acting for either spouse, civil union partner, or de facto partner shall—
-
-- (a) ensure that the spouse, civil union partner, or de facto partner for whom the barrister or solicitor is acting is aware of the facilities that exist for promoting reconciliation and conciliation; and
-- (b) take such further steps as in the opinion of the barrister or solicitor may assist in promoting reconciliation or, if reconciliation is not possible, conciliation.
-
-(2) Every barrister or solicitor who—
-
-- (a) is acting for a spouse, civil union partner, or de facto partner; and
-- (b) applies to the court to have set down for hearing any matter in issue between the spouses, civil union partners, or de facto partners under this Act or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232)—
-
-shall certify on the application that he has carried out his responsibilities under subsection (1).
-
-1968 No 62 s 13
-
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 8(1): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 8(1)(a): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 8(2)(a): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 8(2)(b): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 8(2)(b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 8: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 ### Counselling
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 May 2009, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Heading: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
 
@@ -375,141 +313,79 @@ shall certify on the application that he has carried out his responsibilities un
 
 #### 9 Requests for counselling
 
-(1) Either party to a marriage, civil union, or de facto relationship may request a Registrar of a Family Court to arrange counselling in respect of the marriage, civil union, or de facto relationship.
-
-(2) Where a request has been made to a Registrar of a Family Court under subsection (1), the Registrar shall, on the completion by the person making the request of the prescribed form, arrange for the matter to be referred to a counsellor.
-
-(3) *\[Repealed\]*
-
-1968 No 62 s 14
-
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 9(3): repealed, on 1 July 1994, by section 3 of the Family Proceedings Amendment Act 1994 (1994 No 32).
+- Section 9: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40089"></a>
 
 #### 10 Counselling where proceedings commenced
 
-(1) On the filing of an application for a separation order, the Registrar shall arrange for the matter to be referred to a counsellor.
-
-(2) Subsection (1) shall not apply if—
-
-- (a) the Registrar is satisfied that, not more than 12 months before the date of the application, either—
-  - (i) the applicant or the respondent has requested counselling in respect of the marriage or civil union under [section 9](#DLM40085); or
-  - (ii) the applicant and the respondent have attended counselling before a counsellor without a request under [section 9](#DLM40085) having been made; or
-- (b) a Family Court Judge gives a direction that the matter be not referred under subsection (1) or that a reference made by the Registrar be revoked.
-
-(3) A direction may be given under subsection (2)(b) if the Family Court Judge is satisfied, on the application of the Registrar or of either party to the marriage or civil union, that—
-
-- (a) the respondent has used violence (within the meaning of [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995) against the applicant or a child of the marriage or civil union; or
-- (b) delay in hearing the application for a separation order would be undesirable or unlikely to serve a useful purpose; or
-- (c) other reasonable cause exists to dispense with a reference to counselling.
-
-(4) On an application under [section 67](#DLM40826) for a maintenance order or on an application by a party to a marriage, civil union, or de facto relationship for an order under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) with respect to the role of providing day-to-day care for a child of the marriage, civil union, or de facto relationship, a Family Court Judge may, if he thinks it expedient to do so, and without limiting his power to make an interim maintenance order, direct the Registrar to arrange for the matter to be referred to a counsellor and, on receipt of a direction under this subsection, the Registrar shall refer the matter accordingly.
-
-(5) If, not less than 28 days after the date on which the Registrar has arranged for a matter to be referred to a counsellor under subsection (1) or subsection (4), either party to the marriage, civil union, or de facto relationship requests that the hearing should proceed, the hearing shall be commenced or resumed unless the court otherwise directs.
-
-(6) Nothing in subsection (5) shall prevent the commencement or resumption of the hearing before the expiration of the period of 28 days if the court, upon application made to it, so directs.
-
-1968 No 62 s 15
-
 <details><summary>Amendment history</summary>
 
-- Section 10(2)(a)(i): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 10(3): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 10(3)(a): replaced, on 1 July 1996, by section 2 of the Family Proceedings Amendment Act 1995 (1995 No 90).
-- Section 10(3)(a): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 10(4): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 10(4): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 10(5): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
+- Section 10: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40094"></a>
 
 #### 11 Reference to counsellor
 
-(1) A counsellor to whom a matter is referred under [section 9](#DLM40085) or [section 10](#DLM40089) shall—
-
-- (a) arrange to meet either or both of the spouses or civil union partners or de facto partners at such times and places (including the home of either party) as the counsellor thinks fit; or
-- (b) by letter sent by post request the either or both of the spouses or civil union partners or de facto partners to attend before the counsellor at a specified time and place—
-
-for the purposes of counselling.
-
-(2) As soon as reasonably practicable after the matter has been referred to the counsellor, the counsellor shall submit a written report to the Registrar stating—
-
-- (a) whether or not the parties wish to resume or continue the marriage, civil union, or de facto relationship; and
-- (b) if not, whether any understandings have been reached between them on matters in issue.
-
-(3) The Registrar shall give a copy of the report to each party or to each party's barrister or solicitor.
-
-1968 No 62 s 16(1)–(3), (6)–(8)
-
 <details><summary>Amendment history</summary>
 
-- Section 11(1)(a): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 11(1)(a): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 11(1)(b): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 11(1)(b): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 11(2)(a): replaced, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
+- Section 11: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40200"></a>
 
 #### 12 Duty on counsellors
 
-A counsellor to whom a matter is referred under [section 9](#DLM40085) or [section 10](#DLM40089)—
-
-- (a) shall explore the possibility of reconciliation between the spouses, civil union partners, or de facto partners; and
-- (b) if reconciliation does not appear to be possible, shall attempt to promote conciliation between the spouses, civil union partners, or de facto partners.
-
 <details><summary>Amendment history</summary>
 
-- Section 12(a): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 12(a): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 12(b): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 12(b): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 12: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40203"></a>
 
 #### 12A Number of sessions of counselling
 
-The number of sessions of counselling to be carried out pursuant to [section 9](#DLM40085) or [section 10](#DLM40089) or [section 19](#DLM40225) shall be determined in accordance with such regulations as may be made under this Act or, if no regulations apply, by the Registrar or the court.
-
 <details><summary>Amendment history</summary>
 
-- Section 12A: inserted, on 1 July 1994, by section 4 of the Family Proceedings Amendment Act 1994 (1994 No 32).
+- Section 12A: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40205"></a>
 
 #### 12B Counselling fees and expenses
 
-Fees in respect of counselling services carried out pursuant to [section 9](#DLM40085) or [section 10](#DLM40089) or [section 19](#DLM40225), and reasonable expenses incurred,—
-
-- (a) may be determined in accordance with regulations made under this Act; and
-- (b) are payable out of public money appropriated by Parliament for the purpose.
-
 <details><summary>Amendment history</summary>
 
-- Section 12B: inserted, on 1 July 1994, by section 4 of the Family Proceedings Amendment Act 1994 (1994 No 32).
-- Section 12B(b): replaced, on 3 June 1998, by [section 2](../1998/44-family-proceedings-amendment-act-1998.md#DLM426498) of the Family Proceedings Amendment Act 1998 (1998 No 44).
+- Section 12B: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 ### Mediation conferences
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 May 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Heading: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
 
@@ -517,191 +393,97 @@ Fees in respect of counselling services carried out pursuant to [section 9](#DLM
 
 #### 13 Mediation conference
 
-(1) Where any of the following applications has been made in a Family Court, either party to the proceedings, or a Family Court Judge, may ask the Registrar of the court to arrange for a mediation conference to be convened:
-
-- (a) an application for a separation order:
-- (b) an application for a maintenance order:
-- (c) an application by one parent of a child against the other parent under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004 about the role of providing day-to-day care for the child, or about contact with the child.
-
-(2) On receiving a request under subsection (1), the Registrar must—
-
-- (a) appoint a time and place for the holding of a mediation conference in accordance with [section 14](#DLM40213); and
-- (b) by letters sent by post to each of the parties to the application, inform them of the time and place of the mediation conference and request them to attend.
-
-(3) The time appointed under subsection (2)(a) must be as soon as reasonably practicable.
-
 <details><summary>Amendment history</summary>
 
-- Section 13: replaced, on 1 February 2002, by [section 4](../2001/7-family-proceedings-amendment-act-2001.md#DLM88153) of the Family Proceedings Amendment Act 2001 (2001 No 7).
-- Section 13(1)(c): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 13: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40213"></a>
 
 #### 14 Procedure at mediation conference
 
-(1) At each mediation conference a Family Court Judge shall be the chairperson.
-
-(2) The objectives of the conference shall be—
-
-- (a) to identify the matters in issue between the parties; and
-- (b) to try to obtain agreement between the parties on the resolution of those matters.
-
-(3) Any barrister or solicitor representing a party may, at the request of that party, be present at the conference to assist and advise that party.
-
-(4) Where the role of providing day-to-day care for, or contact with, a child is in issue at the conference, any barrister or solicitor appointed to represent the child may be present.
-
-(5) Subject to subsections (3) and (4), every mediation conference shall, unless the chairman otherwise directs, be held in private.
-
-(6) The chairperson may from time to time adjourn the conference to a time and place to be appointed by the chairperson.
-
-(7) The chairperson shall record in writing the matters in issue at the conference, showing separately—
-
-- (a) those matters on which agreement is reached between the parties; and
-- (b) those matters on which no agreement is reached between the parties—
-
-and the record shall be filed in the District Court in which the relevant proceedings are filed.
-
 <details><summary>Amendment history</summary>
 
-- Section 14(1): amended, on 18 May 2009, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
-- Section 14(4): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 14(6): amended, on 18 May 2009, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
-- Section 14(7): amended, on 18 May 2009, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Section 14: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40215"></a>
 
 #### 15 Power of chairperson to make consent orders
 
-(1) Subject to subsection (2), the chairperson presiding at a mediation conference may, by consent of the parties, make any orders that could have been made by a Family Court and that relate to an application by either party for—
-
-- (a) a separation order; or
-- (b) the role of providing day-to-day care for any child of the parties, whether or not the child is a child of the marriage, civil union, or de facto relationship, or contact with that child; or
-- (c) a maintenance order; or
-- (d) the possession or disposition of property under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944).
-
-(2) Where a party has no barrister or solicitor, or a party's barrister or solicitor is not present at the conference, a consent order shall not be made unless that party states expressly that that party does not wish the conference to be adjourned to provide an opportunity for legal advice to be taken.
-
-(3) An order made under this section shall for all purposes have the same effect as if it were made by the consent of the parties in proceedings before a Family Court.
-
 <details><summary>Amendment history</summary>
 
-- Section 15 heading: amended, on 18 May 2009, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
-- Section 15(1): amended, on 18 May 2009, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
-- Section 15(1)(b): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 15(1)(b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 15(1)(c): replaced, on 1 February 2002, by [section 5](../2001/7-family-proceedings-amendment-act-2001.md#DLM88155) of the Family Proceedings Amendment Act 2001 (2001 No 7).
-- Section 15(1)(d): replaced, on 1 February 2002, by [section 5](../2001/7-family-proceedings-amendment-act-2001.md#DLM88155) of the Family Proceedings Amendment Act 2001 (2001 No 7).
+- Section 15: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40222"></a>
 
 #### 16 Proceedings after mediation conference
 
-The Family Court Judge who presides over a mediation conference between the parties to an application shall be entitled to hear any subsequent proceedings between those parties under that application unless in all the circumstances he decides, on his own motion or on the application of any party,—
+<details><summary>Amendment history</summary>
 
-- (a) that it would be inappropriate for him to do so; or
-- (b) that there is some other sufficient reason for the application to be heard by another Judge.
+- Section 16: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM40223"></a>
 
 #### 17 Power to require attendance for counselling or mediation
 
-(1) Where a person fails to comply with—
-
-- (a) a request under [section 11(1)(b)](#DLM40094) to attend before a counsellor; or
-- (b) a request under [section 13(2)(b)](#DLM40209) to attend a mediation conference—
-
-a District Court Judge may, on the request of a counsellor or Registrar, issue a summons requiring the person to attend before the counsellor or to attend a mediation conference at a time and place to be specified in the summons.
-
-(2) [Section 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) of the Criminal Procedure Act 2011 applies to a summons under this section as if it were a witness summons issued under that section.
-
-1968 No 62 s 16(4)
-
 <details><summary>Amendment history</summary>
 
-- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 17: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40224"></a>
 
 #### 18 Privilege
 
-(1) No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made—
-
-- (a) to a counsellor exercising his functions under this Part; or
-- (b) in the course of a mediation conference.
-
-(2) Nothing in subsection (1) shall apply to a record made by a Family Court Judge under [section 14(7)](#DLM40213), or to any consent order made under [section 15](#DLM40215), or to any proceedings for the review of such an order.
-
-(3) Except to the extent that it is necessary for a counsellor to do so in the proper discharge of that counsellor's functions, every counsellor commits an offence and is liable on conviction to a fine not exceeding $500 who discloses to any other person any information, statement, or admission received by or made to the counsellor in the exercise of the counsellor's functions under this Part.
-
-1963 No 71 s 5; 1968 No 62 s 18
-
 <details><summary>Amendment history</summary>
 
-- Section 18(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 18: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40225"></a>
 
 #### 19 Duty of courts as to reconciliation and conciliation
 
-(1) In all proceedings under this Act between spouses or civil union partners (other than proceedings under [section 27](#DLM40263) or [section 29](#DLM40270) or [section 32](#DLM40283)), and in all proceedings under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) between spouses, civil union partners, or de facto partners for any order about the role of providing day-to-day care for a child, or about contact with a child, the court shall—
-
-- (a) consider from time to time the possibility of a reconciliation between the spouses, civil union partners, or de facto partners, or of conciliation between them on any matter in issue; and
-- (b) take such further steps as in its opinion may assist in promoting reconciliation or, if reconciliation is not possible, conciliation.
-
-(2) In all proceedings under this Act between spouses, civil union partners, or de facto partners for the dissolution of their marriage or civil union, where it appears to the court from the nature of the case, the evidence, or the attitude of either or both of the spouses, civil union partners, or de facto partners, that there is a reasonable possibility of a reconciliation between them, or of conciliation between them on any matter in issue, the court may—
-
-- (a) adjourn the proceedings to afford the spouses, civil union partners, or de facto partners an opportunity for reconciliation, or for conciliation; and
-- (b) nominate a counsellor or, in special circumstances, any other suitable person, to explore the possibility of reconciliation or, if reconciliation does not appear to be possible, to attempt to promote conciliation.
-
-(3) Where, not less than 28 days after any proceedings have been adjourned under subsection (2), either spouse, civil union partner, or de facto partner so requests, the hearing shall, unless the court otherwise directs, be resumed.
-
-(4) Where the court considers that special circumstances exist, the court may, on the application of either spouse, civil union partner, or de facto partner, resume the hearing before the expiration of the period of 28 days mentioned in subsection (3).
-
-1963 No 71 s 4; 1968 No 62 ss 13, 15
-
 <details><summary>Amendment history</summary>
 
-- Section 19(1): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 19(1): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 19(1): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 19(1)(a): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 19(1)(a): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 19(2): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 19(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 19(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 19(2)(a): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 19(2)(a): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 19(3): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 19(3): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
-- Section 19(4): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
-- Section 19(4): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 19: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40238"></a>
 
 #### 19A Circumstances where joint counselling not to be required
 
-(1) Notwithstanding anything in this Part, a party to a marriage, civil union, or de facto relationship shall not be required, under any provision of this Part, to attend counselling at which the other party to the marriage, civil union, or de facto relationship is also present, in any case where the other party to the marriage, civil union, or de facto relationship has used violence (within the meaning of [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995) against the first-mentioned party, or against a child of the marriage, civil union, or de facto relationship.
-
-(2) Nothing in this section prevents the provision of counselling in the circumstances referred to in subsection (1) with the agreement of the first-mentioned party.
-
 <details><summary>Amendment history</summary>
 
-- Section 19A: inserted, on 1 July 1996, by section 3 of the Family Proceedings Amendment Act 1995 (1995 No 90).
-- Section 19A(1): amended, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
+- Section 19A: repealed, on 31 March 2014, by [section 6](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617021) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM40242"></a>
 
@@ -920,11 +702,11 @@ Every application under [section 29](#DLM40270) shall be heard and determined in
 
 #### 31 Grounds on which marriage or civil union void
 
-(1) A marriage or civil union that is governed by New Zealand law shall be void *ab initio* (whether or not an order has been made declaring the marriage or civil union to be void) only where—
+(1) A marriage or civil union that is governed by New Zealand law shall be void *ab initio* (whether or not an order has been made declaring the marriage or civil union to be void) only where,—
 
-- (a) in the case of a marriage or civil union that is governed by New Zealand law so far as it relates to capacity to marry—
+- (a) in the case of a marriage or civil union that is governed by New Zealand law so far as it relates to capacity to marry,—
   - (i) at the time of the solemnisation of the marriage or civil union, either party was already married or in a civil union; or
-  - (ii) by reason of duress, mistake, or insanity, or for any other reason, there was at the time of the marriage or civil union an absence of consent by either party to marriage or civil union to the other party; or
+  - (ii) by reason of duress, mistake, or insanity, or for any other reason, there was at the time of the marriage or civil union an absence of consent by either party to marriage to or civil union with the other party; or
   - (iii) the parties to the marriage are within the prohibited degrees of relationship set out in [Schedule 2](../1955/92-marriage-act-1955.md#DLM292639) of the Marriage Act 1955, and no order is in force under [section 15(2)](../1955/92-marriage-act-1955.md#DLM292093) of that Act dispensing with the prohibition; or
   - (iv) the parties to the civil union are within the prohibited degrees of civil union set out in [Schedule 2](../2004/102-civil-union-act-2004.md#DLM323488) of the Civil Union Act 2004, and no order is in force under [section 10](../2004/102-civil-union-act-2004.md#DLM323419) of that Act dispensing with the prohibition; or
 - (b) in the case of a marriage or civil union that is governed by New Zealand law so far as it relates to the formalities of marriage or civil union, the parties knowingly and wilfully married without a marriage or civil union licence, or in the absence of a marriage or civil union celebrant or Registrar of Marriages, in contravention of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027); or
@@ -1376,7 +1158,7 @@ An application for a paternity order in respect of a child (whether it is born, 
 
 #### 51 Paternity orders
 
-(1) On hearing an application for a paternity order made under [section 47](#DLM40439) in respect of a child, the Family Court,—
+(1) On hearing an application for a paternity order made under [section 47](#DLM40439) in respect of a child, the Family Court—
 
 - (a) must, if it is satisfied that the respondent is the father of the child, make an order declaring that the respondent is the father of the child; and
 - (b) may, if it is satisfied (either on its own initiative or on an application for the purpose by a party to the proceedings) that the respondent is not the father of the child, make an order declaring that the respondent is not the father of the child.
@@ -1433,7 +1215,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 #### 54 Parentage tests
 
-(1) In any civil proceedings (whether under this Act or not) in which the parentage of a child is in issue—
+(1) In any civil proceedings (whether under this Act or not) in which the parentage of a child is in issue,—
 
 - (a) the court may, of its own motion or on the application of a party to the proceedings, recommend that parentage tests be carried out on—
   - (i) the child; and
@@ -1443,7 +1225,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 - (b) whether or not the court has made a recommendation under paragraph (a), the court may, of its own motion or on the application of a party to the proceedings, adjourn the proceedings in order to allow time for such parentage tests to be carried out and for such a report to be compiled and submitted to the court.
 
-(2) For the purposes of this section—
+(2) For the purposes of this section,—
 
 - (a) parentage tests may be carried out by any person or persons who are qualified to do so, whether or not any of them is the person by whom the report is compiled; and
 - (b) the consent of a minor who has attained the age of 16 years to submit to parentage tests shall have the same effect as the consent of a person of full age.
@@ -2101,7 +1883,7 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 - (a) is not married to, or in a civil union with, the mother; and
 - (b) has never been married to, or in a civil union with, the mother or (if he has been married to, or in a civil union with, the mother) whose marriage or civil union was dissolved before the conception of the child.
 
-(6) On hearing an application under subsection (5), a Family Court may, where it is satisfied that the respondent is a person to whom any of paragraphs (a), (d), (e), or (i) of [section 7(1)](../1991/142-child-support-act-1991.md#DLM253518)  of the Child Support Act 1991 applies, make any order specified under subsection (1) or subsection (2) of this section against the respondent.
+(6) On hearing an application under subsection (5), a Family Court may, where it is satisfied that the respondent is a person to whom any of paragraphs (a), (d), (e), or (i) of [section 7(1)](../1991/142-child-support-act-1991.md#DLM253518) of the Child Support Act 1991 applies, make any order specified under subsection (1) or subsection (2) of this section against the respondent.
 
 1968 No 62 s 53(1), (2), (3), (5)
 
@@ -3625,12 +3407,12 @@ Every application under [section 145A(b)](#DLM41462) shall be heard and determin
 
 #### 145H Contributions by other parent
 
-(1) Where an application is made under [section 145E(a)](#DLM41477) against a parent of a child—
+(1) Where an application is made under [section 145E(a)](#DLM41477) against a parent of a child,—
 
 - (a) that parent may join another person as a respondent in the proceedings; or
 - (b) the court may in any case direct that another parent be joined as a respondent in the proceedings.
 
-(2) Where, pursuant to an application made under [section 145E(a)](#DLM41477), the court has made a maintenance order against a parent of a child, and another parent was not a respondent in those proceedings—
+(2) Where, pursuant to an application made under [section 145E(a)](#DLM41477), the court has made a maintenance order against a parent of a child, and another parent was not a respondent in those proceedings,—
 
 - (a) the parent against whom the order was made may apply to the court for an order requiring another parent to make a monetary contribution towards the maintenance of the child; and
 - (b) on hearing the application, the court may order another parent to make such monetary contribution towards the maintenance of the child as the court thinks fit.
@@ -3762,7 +3544,7 @@ the court may, in the absence of that person, where after hearing the evidence i
 
 (5) The evidence of every witness who is examined on any application under this section shall be put into writing, and the deposition shall be read over to and signed by the witness.
 
-(6) Where an order is made under this section, the court shall send to the Secretary, for transmission to the country in which the respondent resides—
+(6) Where an order is made under this section, the court shall send to the Secretary, for transmission to the country in which the respondent resides,—
 
 - (a) the depositions so taken; and
 - (b) a certified copy of the order; and
@@ -3825,7 +3607,7 @@ the court may, in the absence of that person, where after hearing the evidence i
 (1) Where a person in New Zealand—
 
 - (a) claims to be entitled to recover in a Convention country maintenance from another person; or
-- (b) seeks to apply against another person for the variation, suspension, or discharge, of any order or other provision in force in a Convention country for the payment of maintenance—
+- (b) seeks to apply against another person for the variation, suspension, or discharge of any order or other provision in force in a Convention country for the payment of maintenance—
 
 and that other person is for the time being subject to the jurisdiction of that Convention country, the first person may apply to the Secretary, in accordance with this section, to have the first person's claim for the recovery of maintenance from that other person transmitted to that Convention country.
 
@@ -3925,7 +3707,7 @@ In any proceedings under or for the purposes of this Part, a certificate purport
 
 (1) A person who may apply for a maintenance order under this Act may do so by an agent authorised in writing by that person.
 
-(2) If a person is incapable of authorising an agent under subsection (1) to make an application on that person's behalf—
+(2) If a person is incapable of authorising an agent under subsection (1) to make an application on that person's behalf,—
 
 - (a) the manager of that person's estate under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) may make the application; or
 - (b) where there is no such manager, the next friend of the person may make the application.
@@ -3942,7 +3724,7 @@ In any proceedings under or for the purposes of this Part, a certificate purport
 
 #### 156 Service on disabled person
 
-(1) Where a person against whom an order is sought under this Act (other than an order under [Part 4](#DLM40259)) is a person whose estate is being administered by Public Trust under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), or in respect of whose estate there is a manager appointed under the Protection of Personal and Property Rights Act 1988, notice of the application under this Act shall be served on Public Trust or the manager, as the case may be, instead of on the respondent, and Public Trust or manager shall then represent and act for the respondent, in all the proceedings under this Act, and the like proceedings may be taken and the like order made as if the estate of the respondent were not being administered by Public Trust, or, as the case may be, there were no manager of that person's estate and that person had been duly served with notice of the application.
+(1) Where a person against whom an order is sought under this Act (other than an order under [Part 4](#DLM40259)) is a person whose estate is being administered by Public Trust under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), or in respect of whose estate there is a manager appointed under the Protection of Personal and Property Rights Act 1988, notice of the application under this Act shall be served on Public Trust or the manager, as the case may be, instead of on the respondent, and Public Trust or the manager shall then represent and act for the respondent, in all the proceedings under this Act, and the like proceedings may be taken and the like order made as if the estate of the respondent were not being administered by Public Trust, or, as the case may be, there were no manager of that person's estate and that person had been duly served with notice of the application.
 
 (2) All money payable under any order so made shall be paid by Public Trust or the manager, as the case may be, out of the estate of the respondent according to the tenor of the order, subject to all other debts and liabilities of the respondent so far as Public Trust or the manager, as the case may be, has notice of them.
 
@@ -4041,7 +3823,7 @@ A minor may bring and continue or defend any proceedings under this Act, and an 
 
 #### 160 Applications may be heard together
 
-(1) An application under this Act may be joined with an application under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), and, subject to any rules of procedure made under this Act or under the [Family Courts Act 1980](161-family-courts-act-1980.md#DLM42253), it shall not be necessary to file separate applications.
+(1) An application under this Act may be joined with an application under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), and, subject to any rules of procedure made under this Act or under the [Family Courts Act 1980](161-family-courts-act-1980.md#DLM42253), it shall not be necessary to file separate applications.
 
 (2) A court may hear and determine any proceedings before it under this Act in conjunction with any other proceedings under this Act or under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) in any case where—
 
@@ -4054,7 +3836,7 @@ A minor may bring and continue or defend any proceedings under this Act, and an 
 
 <details><summary>Amendment history</summary>
 
-- Section 160(1): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 160(1): amended, on 31 March 2014, by [section 7](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617022) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 160(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 160(1): amended, on 1 February 2002, by [section 15](../2001/7-family-proceedings-amendment-act-2001.md#DLM88181) of the Family Proceedings Amendment Act 2001 (2001 No 7).
 - Section 160(2): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
@@ -4072,32 +3854,113 @@ In any proceedings under [Part 4](#DLM40259), the Attorney-General shall, if the
 
 <a id="DLM41840"></a>
 
-#### 162 Appointment of barrister or solicitor to assist court or represent children
+#### 162 Appointment of lawyer to represent child in proceedings
 
-(1) In any proceedings under this Act (not being criminal proceedings) a court may, if the court is satisfied that it is necessary or desirable to do so, appoint a barrister or solicitor—
+(1) In any proceedings under this Act (other than criminal proceedings), a court may appoint a lawyer to represent any child who is—
 
-- (a) to assist the court; or
-- (b) to represent any child who is the subject of or who is otherwise a party to the proceedings.
+- (a) the subject of the proceedings; or
+- (b) a party to the proceedings.
 
-(2) A barrister or solicitor appointed under this section may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the court.
-
-(3) Fees for professional services provided by barristers or solicitors appointed under this section, and reasonable expenses incurred,—
-
-- (a) may be determined in accordance with regulations made under this Act; and
-- (b) are payable out of public money appropriated by Parliament for the purpose.
-
-(4) The bill of costs rendered by a barrister or solicitor appointed under this section shall be given to the Registrar of the court in which the proceedings were heard and the Registrar may tax the bill of costs.
-
-(5) If the barrister or solicitor is dissatisfied with the decision of the Registrar as to the amount of the bill of costs, that person may within 14 days after the date of the decision apply to a Family Court Judge to review the decision; and the Judge may thereupon make such order varying or confirming the decision as the Judge considers fair and reasonable.
-
-(6) Notwithstanding subsection (3), the court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and, in default of payment of the amount, payment thereof may be enforced, by order of a District Court or the High Court as the case may require, in the same manner as a judgment of that court.
+(2) An appointment under subsection (1) may be made only if the court is satisfied that the appointment is necessary or desirable.
 
 <details><summary>Amendment history</summary>
 
-- Section 162: replaced, on 1 July 1992, by section 23 of the Family Proceedings Amendment Act 1991 (1991 No 144).
-- Section 162(3): replaced, on 1 July 1994, by section 13(1) of the Family Proceedings Amendment Act 1994 (1994 No 32).
-- Section 162(3)(b): replaced, on 3 June 1998, by [section 3](../1998/44-family-proceedings-amendment-act-1998.md#DLM426499) of the Family Proceedings Amendment act 1998 (1998 No 44).
-- Section 162(6): amended, on 1 July 1994, by section 13(2) of the Family Proceedings Amendment Act 1994 (1994 No 32).
+- Section 162: replaced, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
+
+<a id="DLM6029205"></a>
+
+#### 162A Appointment of lawyer to assist court
+
+In any proceedings under this Act (other than criminal proceedings), a court may—
+
+- (a) appoint a lawyer to assist the court; or
+- (b) direct the Registrar of the court to appoint a lawyer to assist the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 162A: inserted, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
+
+<a id="DLM6029206"></a>
+
+#### 162B Fees and expenses of lawyer appointed under section 162 or 162A
+
+(1) The fees and expenses of a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205) must—
+
+- (a) be determined in accordance with regulations made under [section 16D](161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(2) An invoice rendered by a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+
+(3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
+
+(4) Where in any proceedings a lawyer has been appointed under [section 162](#DLM41840) or [162A](#DLM6029205) and the fees and expenses relating to that appointment have been paid under subsection (1), the court must make an order under [section 162C](#DLM6029207), unless the court declines to do so in accordance with that section.
+
+(5) However, no order under [section 162C](#DLM6029207) may be made—
+
+- (a) against the Crown, whether acting through the department for the time being responsible for the administration of this Act or otherwise; or
+- (b) in respect of an appointment under [section 162A](#DLM6029205), where a lawyer has been appointed under that section to provide to the court independent legal advice on any complex legal issue.
+
+<details><summary>Amendment history</summary>
+
+- Section 162B: inserted, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
+
+<a id="DLM6029207"></a>
+
+#### 162C Order requiring reimbursement of costs payments
+
+(1) An order referred to in [section 162B(4)](#DLM6029206) must require the parties to reimburse to the Crown the prescribed proportion of the amount paid by the Crown, under section 162B(1)(b), in respect of the fees and expenses of a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205).
+
+(2) Despite subsection (1), the court may decline to make an order against a party if satisfied that the order would cause serious hardship to the party or to a dependent child of the party.
+
+(3) Each party against whom an order is made under subsection (1) must pay an equal share of the prescribed proportion.
+
+(4) Despite subsection (3), if the court is satisfied that, in view of the circumstances of the case, including the conduct of any party, it would be inappropriate to require a party to pay the amount payable in accordance with that subsection, the court may substitute, for that party, a different amount not exceeding the prescribed proportion.
+
+(5) In this section,—
+
+**dependent child,** in relation to a party, means a child whose day-to-day care is substantially the responsibility of the party
+
+**prescribed proportion** means the same proportion that is prescribed by regulations made under [section 147](../2004/90-care-of-children-act-2004.md#DLM317981) of the Care of Children Act 2004 for the purposes of [section 135A](../2004/90-care-of-children-act-2004.md#DLM6028012) of that Act
+
+**serious hardship**, in relation to a party or a dependent child of the party,—
+
+- (a) includes significant financial difficulties that arise because of—
+  - (i) the party's inability to meet minimum living expenses according to normal community standards; or
+  - (ii) the cost of medical treatment for an illness or injury of the party or a dependent child of the party; or
+  - (iii) a serious illness suffered by the party or by a dependent child of the party; or
+  - (iv) the cost of education for a dependent child of the party:
+- (b) does not include significant financial difficulties that arise because—
+  - (i) the social activities and entertainment of the party or those of a dependent child of the party may be limited; or
+  - (ii) the party is unable to afford goods or services that are expensive or of a high quality or standard according to normal community standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 162C: inserted, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
+
+<a id="DLM6029214"></a>
+
+#### 162D Enforcement of orders made under section 162C
+
+(1) The amount that a party is ordered to reimburse under [section 162C](#DLM6029207) is a debt due to the Crown by that party and may be enforced in a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+
+(2) Despite [section 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
+
+- (a) is to be added to the amount sought to be enforced; and
+- (b) must be paid to the Registrar of the court out of any proceeds that result from the enforcement.
+
+(3) For the purposes of [section 14(1)(b)](../1950/54-crown-proceedings-act-1950.md#DLM261944) of the Crown Proceedings Act 1950, the Secretary for Justice may, on behalf of the Crown, enforce a debt under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 162D: inserted, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
 
@@ -4115,9 +3978,13 @@ In any proceedings under [Part 4](#DLM40259), the Attorney-General shall, if the
 
 #### 164 Evidence
 
-In any proceedings under this Act (other than criminal proceedings or proceedings under [section 130](#DLM41405)), and whether by way of hearing in the first instance or by way of appeal, or otherwise, the court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
+<details><summary>Amendment history</summary>
 
-1968 No 62 s 114
+- Section 164: repealed, on 31 March 2014, by [section 17A(g)](161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM41848"></a>
 
@@ -4129,7 +3996,10 @@ In any proceedings under this Act (other than criminal proceedings or proceeding
 
 (3) A witness called by the court under this section shall have the same privilege to refuse to answer any question as the witness would have if the witness had been called by a party to the proceedings.
 
-(4) A witness called by the court under this section may be examined and re-examined by the court, or by any barrister or solicitor assisting the court, and may be cross-examined by or on behalf of any party to the proceedings or by any barrister or solicitor appointed to represent a child who is involved in the proceedings.
+(4) A witness called by the court under this section may be—
+
+- (a) examined and re-examined by the court, or by a lawyer appointed to assist the court; and
+- (b) cross-examined by or on behalf of any party to the proceedings.
 
 (5) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
@@ -4140,6 +4010,7 @@ In any proceedings under this Act (other than criminal proceedings or proceeding
 <details><summary>Amendment history</summary>
 
 - Section 165(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 165(4): replaced, on 31 March 2014, by [section 9](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617037) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 165(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 165(6): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
@@ -4216,13 +4087,21 @@ In any proceedings before it under this Act (not being proceedings under [Part 4
 
 (2) An order made by a District Court or Family Court under subsection (1) shall be enforceable in the same manner as money ordered to be paid by a maintenance order under this Act, and all the provisions of this Act as to recovery of such money shall apply.
 
+(3) This section is subject to [section 162B](#DLM6029206).
+
 1963 No 71 s 74; 1968 No 62 s 121
+
+<details><summary>Amendment history</summary>
+
+- Section 171(3): inserted, on 31 March 2014, by [section 10](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617038) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
 
 <a id="DLM41862"></a>
 
 #### 172 Dismissal of application in District Court or Family Court no bar to further proceedings
 
-Neither the dismissal of an application under this Act by a District Court or a Family Court nor the refusal of a District Court or a Family Court to make an order under this Act, shall be a bar to the making of a further application in the same matter and against the same or any other respondent by the same or any other applicant.
+Neither the dismissal of an application under this Act by a District Court or a Family Court nor the refusal of a District Court or a Family Court to make an order under this Act shall be a bar to the making of a further application in the same matter and against the same or any other respondent by the same or any other applicant.
 
 1968 No 62 s 122
 
@@ -4246,15 +4125,22 @@ Neither the dismissal of an application under this Act by a District Court or a 
 
 #### 174 Appeals from decisions of District Courts and Family Courts
 
-(1AA) This subsection applies to a decision of a Family Court or District Court, in proceedings under this Act (other than criminal proceedings or proceedings under [section 130](#DLM41405)), to—
+(1AA) This subsection applies to a decision of a Family Court or District Court, in proceedings under this Act, to—
 
 - (a) make or refuse to make an order; or
 - (b) dismiss the proceedings; or
 - (c) otherwise finally determine the proceedings.
 
-(1) A party to proceedings in which there is made a decision to which subsection (1A) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
+(1) A party to proceedings in which there is made a decision to which subsection (1AA) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
-(1A) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(1A) However, no appeal may be made to the High Court under subsection (1) in relation to—
+
+- (a) criminal proceedings; or
+- (b) a decision under—
+  - (i) [section 162](#DLM41840) to appoint a lawyer to represent a child; or
+  - (ii) [section 162A](#DLM6029205) to appoint, or to direct the Registrar of the court to appoint, a lawyer to assist the court.
+
+(1B) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 (2) On the *ex parte* application of the appellant, the District Court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -4283,8 +4169,11 @@ Neither the dismissal of an application under this Act by a District Court or a 
 <details><summary>Amendment history</summary>
 
 - Section 174(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 174(1AA): amended, on 31 March 2014, by [section 11(1)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 174(1): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 174(1A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 174(1): amended, on 31 March 2014, by [section 11(2)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 174(1A): replaced, on 31 March 2014, by [section 11(3)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 174(1B): inserted, on 31 March 2014, by [section 11(3)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 174(2): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 174(2A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 174(3): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -4542,12 +4431,12 @@ but no such person shall be under any obligation to consider or examine any such
 
 The Governor-General may from time to time, by Order in Council, make regulations—
 
-- (a) prescribing expenses to be paid to any person summoned under [section 17](#DLM40223), and prescribing by whom those expenses shall be paid:
+- (a) *\[Repealed\]*
 - (b) prescribing the matters in respect of which fees are payable under this Act:
 - (c) prescribing fees and expenses for the purposes of this Act:
-- (ca) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of counselling services carried out pursuant to [section 9](#DLM40085) or [section 10](#DLM40089) or [section 19](#DLM40225), which fees and expenses may differ according to the number of sessions of counselling determined to be carried out pursuant to [section 12A](#DLM40203) and according to whether or not counselling services are to be provided in a specified number of proceedings during a specified period:
-- (cb) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by barristers and solicitors appointed under [section 162](#DLM41840), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
-- (cc) making provision for the determination of the number of sessions of counselling that may be carried out pursuant to [section 9](#DLM40085) or [section 10](#DLM40089) or [section 19](#DLM40225):
+- (ca) *\[Repealed\]*
+- (cb) *\[Repealed\]*
+- (cc) *\[Repealed\]*
 - (d) prescribing parentage tests to be carried out for the purposes of [sections 54 to 57](#DLM40455):
 - (e) prescribing the manner in which such parentage tests are to be carried out:
 - (f) prescribing the form of reports on parentage tests:
@@ -4557,10 +4446,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
+- Section 187(a): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 187(c): replaced, on 1 July 1992, by section 27 of the Family Proceedings Amendment Act 1991 (1991 No 144).
-- Section 187(ca): inserted, on 1 July 1994, by section 15 of the Family Proceedings Amendment Act 1994 (1994 No 32).
-- Section 187(cb): inserted, on 1 July 1994, by section 15 of the Family Proceedings Amendment Act 1994 (1994 No 32).
-- Section 187(cc): inserted, on 1 July 1994, by section 15 of the Family Proceedings Amendment Act 1994 (1994 No 32).
+- Section 187(ca): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 187(cb): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 187(cc): repealed, on 31 March 2014, by [section 12](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617040) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 187(d): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 187(e): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 187(f): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
@@ -4615,6 +4505,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 (4) In this section, **former Act** means the Matrimonial Proceedings Act 1963 or any other enactment governing matrimonial causes in New Zealand before the commencement of that Act.
 
 1963 No 71 ss 89, 90; 1968 No 62 ss 133, 134
+
+2014-03-31
+
+[Family Proceedings Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) [Family Proceedings Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/47-family-proceedings-amendment-act-2013.md)
+
+Items inserted in Sch 2 on that date
 
 <a id="DLM42215"></a>
 
@@ -4675,6 +4571,42 @@ as if it had been made under this Act.
 <details><summary>Amendment history</summary>
 
 - Section 192(1)(c): amended, on 1 October 1981, by section 3(2) of the Family Proceedings Amendment Act 1981 (1981 No 64).
+
+</details>
+
+<a id="DLM6031436"></a>
+
+#### 193 Transitional provision for counselling or mediation arranged before commencement of Family Proceedings Amendment Act (No 2) 2013
+
+If any counselling or mediation has been arranged under [Part 2](#DLM40071) before the date of commencement of the [Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003), but that counselling or mediation has not been commenced or completed by that date,—
+
+- (a) the counselling or mediation may be commenced or completed on or after the date of commencement of the [Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003) as if the Family Proceedings Amendment Act (No 2) 2013 had not come into force; but
+- (b) the counselling or mediation may not be commenced or continued 4 months after the date of commencement of the [Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003).
+
+<details><summary>Amendment history</summary>
+
+- Section 193: inserted, on 31 March 2014, by [section 13](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617041) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
+
+<a id="DLM6031437"></a>
+
+#### 194 Transitional provision for proceedings commenced before commencement of Family Proceedings Amendment Act (No 2) 2013
+
+(1) This section applies to proceedings under this Act that were commenced before the date of commencement of the [Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003) but were not by that date completed (a **pending proceeding**).
+
+(2) The following provisions do not apply to a pending proceeding:
+
+- (a) [section 162A](#DLM6029205):
+- (b) [section 162B](#DLM6029206):
+- (c) [section 162C](#DLM6029207):
+- (d) [section 162D](#DLM6029214).
+
+(3) [Section 162](#DLM41840), as in force immediately before the date of commencement of the [Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003), continues to apply to a pending proceeding with any necessary modifications as if the Family Proceedings Amendment Act (No 2) 2013 had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 194: inserted, on 31 March 2014, by [section 13](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617041) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
 
@@ -4806,6 +4738,20 @@ as if it had been made under this Act.
 
 #### Matrimonial Proceedings Amendment Act 1970 (1970 No 86)
 
+<a id="DLM6032084"></a>
+
+#### Family Proceedings Amendment Act 2008 (2008 No 79)
+
+<a id="DLM6032085"></a>
+
+#### Family Proceedings Amendment Act 2013 (2013 No 47)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 31 March 2014, by [section 14](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617045) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+
+</details>
+
 **Child Support Act 1991**
 
 1991-12-18
@@ -4824,7 +4770,7 @@ see section 1(3), (4)
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994  (1994 No 164).
+- Section 1(2): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -4858,13 +4804,15 @@ This is a reprint of the Family Proceedings Act 1980 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003) (2013 No 80)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
@@ -4888,8 +4836,6 @@ District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
 
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
-
 Family Proceedings Amendment Act 2001 (2001 No 7)
 
 Family Proceedings Amendment Act 2000 (2000 No 66)
@@ -4900,17 +4846,11 @@ Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 1
 
 Child Support Amendment Act 1999 (1999 No 81): [section 37](../1999/81-child-support-amendment-act-1999.md#DLM31269)
 
-Accident Insurance Act 1998 (1998 No 114): section 415(1)
-
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
-Family Proceedings Amendment Act 1998 (1998 No 44)
-
 Family Proceedings Amendment Act 1997 (1997 No 66)
-
-Family Proceedings Amendment Act 1995 (1995 No 90)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
@@ -4941,5 +4881,7 @@ Domestic Protection Act 1982 (1982 No 120): section 42
 Family Proceedings Amendment Act 1982 (1982 No 70)
 
 Family Proceedings Amendment Act 1981 (1981 No 64)
+
+Family Courts Act 1980 (1980 No 161): [section 17A(g)](161-family-courts-act-1980.md#DLM6025517)
 
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
