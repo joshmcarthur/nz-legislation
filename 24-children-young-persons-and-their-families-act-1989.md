@@ -9,15 +9,15 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 31 March 2014
 
 **Assent:** 27 May 1989
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -88,22 +88,22 @@ An Act to reform the law relating to children and young persons who are in need 
 **enforcement agency** means—
 
 - (a) the New Zealand Police:
-- (b) any department (as defined in section 2(1) of the State Sector Act 1988):
+- (b) any department (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
 - (c) a local authority
 
 **enforcement agency office** means—
 
 - (a) a Police station:
 - (b) any premises occupied by—
-  - (i) any department (as defined in section 2(1) of the State Sector Act 1988):
+  - (i) any department (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
   - (ii) any local authority
 
 **enforcement officer** means—
 
 - (a) any constable:
-- (b) an enforcement officer (as defined in section 2(1) of the Land Transport Act 1998):
+- (b) an enforcement officer (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the Land Transport Act 1998):
 - (c) any person acting in the course of his or her official duties (being duties that consist of or include the detection, investigation, or prosecution of offences) as an officer or employee of—
-  - (i) the Public Service (as defined in section 2(1) of the State Sector Act 1988); or
+  - (i) the Public Service (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); or
   - (ii) a local authority
 
 *ex parte* **application** means an application made without notice to the respondent to the application
@@ -199,17 +199,17 @@ but nothing in this subsection shall—
 - Section 2(1) **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **child abuse**: inserted, on 8 January 1995, by [section 2(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **child and family support service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2(1) **Commissioner**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **Commissioner**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **community service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **convene**: inserted, on 8 January 1995, by [section 2(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **court**: amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **Cultural Authority**: repealed, on 8 January 1995, by [section 2(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **cultural social service**: inserted, on 8 January 1995, by [section 2(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **cultural social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2(1) **department**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **department**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) **enforcement officer** paragraph (b): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) **enforcement officer** paragraph (b): replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **family group conference** paragraph (b): amended, on 8 January 1995, by [section 2(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **guardianship**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 2(1) **indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
@@ -217,34 +217,34 @@ but nothing in this subsection shall—
 - Section 2(1) **iwi social service**: inserted, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **iwi social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **Minister**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **Minister**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **near relative**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) **parent**: substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) **psychiatric hospital**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **parent**: replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **psychiatric hospital**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **purely indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 2010, by [section 5](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581865) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 2(1) **residence** paragraph (c)(ii): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2(1) **residence** paragraph (c)(ii): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) **residence** paragraph (c)(iii): repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(iv): amended, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2(1) **social worker**: substituted, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 2(1) **social worker**: replaced, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **summary offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
-- Section 2(1) **traffic offence**: substituted, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
+- Section 2(1) **traffic offence**: replaced, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 2(1) **traffic offence** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
-- Section 2(1) **working day**: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 2(1) **working day**: replaced, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2(2): substituted, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(2): replaced, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(2)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(2)(e): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 2(3): added, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(3): inserted, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
-- Section 2(4): added, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(4): inserted, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -330,7 +330,7 @@ In all matters relating to the administration or application of this Act (other 
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 8 January 1995, by [section 3](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343895) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 6: replaced, on 8 January 1995, by [section 3](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343895) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -530,7 +530,7 @@ Subject to [sections 5](#DLM149440) and [6](#DLM149441), any court which, or per
 
 <details><summary>Amendment history</summary>
 
-- Section 14(2)(c): substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 14(2)(c): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 
 </details>
 
@@ -589,7 +589,7 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): substituted, on 8 January 1995, by [section 6](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343898) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 17(1): replaced, on 8 January 1995, by [section 6](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343898) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 17(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 17(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -655,7 +655,7 @@ believes that any child or young person is in need of care or protection on 1 or
 
 - Section 19(1): amended, on 8 January 1995, by [section 7(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 19(1A): inserted, on 8 January 1995, by [section 7(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 19(4): added, on 8 January 1995, by [section 7(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 19(4): inserted, on 8 January 1995, by [section 7(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -709,7 +709,7 @@ Every care and protection co-ordinator shall, before convening any family group 
 <details><summary>Amendment history</summary>
 
 - Section 22(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 22(1)(g): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 22(1)(g): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 22(1)(g): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
@@ -853,7 +853,7 @@ the care and protection co-ordinator who convened the conference—
 
 <details><summary>Amendment history</summary>
 
-- Section 32(1)(e): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 32(1)(e): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -1119,7 +1119,7 @@ Where an application is made to the court under [section 44](#DLM150014), or a c
 
 <details><summary>Amendment history</summary>
 
-- Section 46(a)(ii): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 46(a)(ii): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
 
@@ -1185,7 +1185,7 @@ whichever first occurs.
 <details><summary>Amendment history</summary>
 
 - Section 48(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 48(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 48(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 48(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 48(3): amended, on 8 January 1995, by [section 8](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344600) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
@@ -1521,9 +1521,9 @@ for the purposes of convening a family group conference.
 
 - Section 70(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 70(2)(a): amended, on 1 November 1989, by section 6(1)(a) of the Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70).
-- Section 70(2)(b): substituted, on 8 January 1995, by [section 9(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 70(2)(b): replaced, on 8 January 1995, by [section 9(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 70(2)(ba): inserted, on 8 January 1995, by [section 9(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 70(3): substituted, on 8 January 1995, by [section 9(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 70(3): replaced, on 8 January 1995, by [section 9(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -1626,7 +1626,7 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 8 January 1995, by [section 10](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344602) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Heading: replaced, on 8 January 1995, by [section 10](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344602) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -1651,7 +1651,7 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 <details><summary>Amendment history</summary>
 
-- Section 78: substituted, on 8 January 1995, by [section 10](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344602) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 78: replaced, on 8 January 1995, by [section 10](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344602) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 78(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -1673,8 +1673,8 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 <details><summary>Amendment history</summary>
 
 - Section 79(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 79(1)(b): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 79(1)(c): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 79(1)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 79(1)(c): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 79(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -1700,7 +1700,7 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 <details><summary>Amendment history</summary>
 
-- Section 81: substituted, on 8 January 1995, by [section 11](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344603) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 81: replaced, on 8 January 1995, by [section 11](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344603) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 81(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 81(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -1739,7 +1739,7 @@ without first consulting with the barrister or solicitor representing that child
 
 <details><summary>Amendment history</summary>
 
-- Section 82: substituted, on 8 January 1995, by [section 11](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344603) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 82: replaced, on 8 January 1995, by [section 11](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344603) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 82(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 82(6)(a)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -1849,7 +1849,7 @@ the issue to the person in respect of whom the order was made of a summons, in a
 
 <details><summary>Amendment history</summary>
 
-- Section 86: substituted, on 8 January 1995, by [section 12](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344604) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 86: replaced, on 8 January 1995, by [section 12](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344604) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 86(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 86(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 86(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -1942,7 +1942,7 @@ Where the court makes an order under [section 87](#DLM150095) or [section 88](#D
 
 <details><summary>Amendment history</summary>
 
-- Section 91: substituted, on 8 January 1995, by [section 13](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344605) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 91: replaced, on 8 January 1995, by [section 13](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344605) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 91(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 91(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 91(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -1967,7 +1967,7 @@ Where an order is made under [section 91](#DLM150402) or [section 92](#DLM150405
 
 <details><summary>Amendment history</summary>
 
-- Section 93: substituted, on 8 January 1995, by [section 14](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344606) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 93: replaced, on 8 January 1995, by [section 14](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344606) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 93: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -2100,8 +2100,8 @@ Where, pursuant to [section 91](#DLM150402), any person or organisation is direc
 <details><summary>Amendment history</summary>
 
 - Section 101(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 101(1)(b): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 101(1)(c): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 101(1)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 101(1)(c): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 101(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -2161,12 +2161,12 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 
 <details><summary>Amendment history</summary>
 
-- Section 104(1)(a): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 104(1)(c): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 104(1)(a): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 104(1)(c): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 104(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 104(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 104(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 104(2)(b): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 104(2)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2215,7 +2215,7 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 
 <details><summary>Amendment history</summary>
 
-- Section 106: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 106: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 106(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 106(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -2284,8 +2284,8 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 <details><summary>Amendment history</summary>
 
 - Section 110(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 110(1)(b): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 110(1)(c): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 110(1)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 110(1)(c): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2353,9 +2353,9 @@ Where the court makes an order under [section 110](#DLM150441) appointing the ch
 <details><summary>Amendment history</summary>
 
 - Section 114(1)(a): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 114(1)(b): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 114(1)(b): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 114(1)(b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 114(2)(b): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 114(2)(b): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
 
@@ -2399,7 +2399,7 @@ that young person may apply to the court for a review of that decision or refusa
 
 <details><summary>Amendment history</summary>
 
-- Section 116(5): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 116(5): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2426,9 +2426,9 @@ whichever occurs first.
 <details><summary>Amendment history</summary>
 
 - Section 117(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 117(2): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 117(2): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 117(2): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 117(3): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 117(3): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 
 </details>
 
@@ -2451,7 +2451,7 @@ On the death of any person (being a person referred to in subsection (1)(e) of [
 
 <details><summary>Amendment history</summary>
 
-- Section 119(a): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 119(a): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 119(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -2481,9 +2481,9 @@ On the death of any person (being a person referred to in subsection (1)(e) of [
 <details><summary>Amendment history</summary>
 
 - Section 120 heading: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 120(1): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 120(1): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 120(1A): inserted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 120(2): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 120(2): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 120(2): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
@@ -2584,7 +2584,7 @@ For the purpose of executing any warrant issued under [section 122](#DLM150481),
 <details><summary>Amendment history</summary>
 
 - Section 125(1)(a): amended, on 8 January 1995, by [section 16(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 125(1)(d): substituted, on 8 January 1995, by [section 16(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 125(1)(d): replaced, on 8 January 1995, by [section 16(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2613,8 +2613,8 @@ The following persons may make an application under [section 125](#DLM150486) in
 <details><summary>Amendment history</summary>
 
 - Section 126(g): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 126(i): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 126(k): substituted, on 8 January 1995, by [section 17](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344609) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 126(i): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 126(k): replaced, on 8 January 1995, by [section 17](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344609) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2668,7 +2668,7 @@ The following persons may make an application under [section 125](#DLM150486) in
 
 - Section 127(1)(ca): inserted, on 8 January 1995, by [section 19(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344611) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 127(2)(da): inserted, on 8 January 1995, by [section 19(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344611) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 127(3): substituted, on 8 January 1995, by [section 19(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344611) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 127(3): replaced, on 8 January 1995, by [section 19(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344611) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2704,7 +2704,7 @@ the court may treat that plan as a plan obtained by the court pursuant to subsec
 <details><summary>Amendment history</summary>
 
 - Section 128(2)(a): amended, on 8 January 1995, by [section 20(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 128(4): added, on 8 January 1995, by [section 20(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 128(4): inserted, on 8 January 1995, by [section 20(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 128(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 128(4)(e)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 128(4)(e)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -2824,8 +2824,8 @@ The court may order that the whole or any part of a plan given to any person pur
 <details><summary>Amendment history</summary>
 
 - Section 134(2)(a): amended, on 1 November 1989, by section 6(1)(c) of the Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70).
-- Section 134(4): added, on 8 January 1995, by [section 22(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344614) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 134(5): added, on 8 January 1995, by [section 22(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344614) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 134(4): inserted, on 8 January 1995, by [section 22(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344614) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 134(5): inserted, on 8 January 1995, by [section 22(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344614) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2851,9 +2851,9 @@ The court may order that the whole or any part of a plan given to any person pur
 
 <details><summary>Amendment history</summary>
 
-- Section 135(1): substituted, on 8 January 1995, by [section 23(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 135(4): added, on 8 January 1995, by [section 23(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 135(5): added, on 8 January 1995, by [section 23(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 135(1): replaced, on 8 January 1995, by [section 23(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 135(4): inserted, on 8 January 1995, by [section 23(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 135(5): inserted, on 8 January 1995, by [section 23(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2867,7 +2867,7 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 #### 137 Court to consider report and make directions
 
-(1) Where a report is furnished to the court pursuant to [section 135](#DLM151015) in respect of the review of any plan prepared in relation to any child or young person, the court shall consider the report and the accompanying revised plan, and, after giving such persons (if any) as it thinks fit an opportunity to be heard, may do any 1 or more of the following things:
+(1) Where a report is furnished to the court pursuant to [section 135](#DLM151015) in respect of the review of any plan prepared in relation to any child or young person, the court shall consider the report and the accompanying revised plan, and may do any 1 or more of the following things:
 
 - (a) in relation to any order that is in force under this Part and that relates to that child or young person,—
   - (i) make any order under [section 127](#DLM150495) as if an application had been made under [section 125](#DLM150486) in relation to that order; or
@@ -2881,6 +2881,8 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 - (e) where the court considers that the report furnished under [section 135](#DLM151015), or the revised plan, or both, are inadequate, direct the person who prepared the report to furnish to the court a further report, or a further revised plan, or both, and may indicate any specific matter that it requires to be dealt with in that report or plan:
 - (f) make any order that it is empowered to make under [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633) in relation to the hearing of an application for a declaration under [section 67](#DLM150051), and the provisions of those sections, of [sections 179](#DLM151617), [180](#DLM151621), [182](#DLM151624), [183](#DLM151625), [184](#DLM151626), and [185](#DLM151627), and of [sections 188 to 194](#DLM151634) shall apply with such modifications as may be necessary with respect to every report required to be furnished to the court under this paragraph.
 
+(1A) When considering the report and revised plan, the court may, but need not, give to any person the opportunity to be heard.
+
 (2) The provisions of [section 199](#DLM151654) shall apply with respect to any person required to appear before the court pursuant to subsection (1)(d) as if that person had been called by the court as a witness.
 
 (3) The court shall not make any order under paragraph (a)(i) or paragraph (b) of subsection (1) unless—
@@ -2891,6 +2893,13 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 (4) Nothing in [section 128](#DLM151000) shall apply in respect of any order that the court proposes to make pursuant to subsection (1)(b).
 
 (5) Where a report is furnished to the court pursuant to [section 135](#DLM151015) in respect of the review of any plan prepared in relation to any child or young person, any order that is in force under this Part and that relates to that child or young person shall, unless the court otherwise directs, and subject to [section 108(c) to (e)](#DLM150437) and [section 117](#DLM150460) and to any order made pursuant to this section, continue in force until the court has completed its consideration of the report in accordance with this section and has determined what (if any) decision it should make with respect to that order.
+
+<details><summary>Amendment history</summary>
+
+- Section 137(1): amended, on 31 March 2014, by [section 4(1)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616407) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+- Section 137(1A): inserted, on 31 March 2014, by [section 4(2)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616407) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+
+</details>
 
 <a id="DLM151020"></a>
 
@@ -2907,7 +2916,7 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 <details><summary>Amendment history</summary>
 
-- Section 138(2): substituted, on 8 January 1995, by [section 24](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344616) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 138(2): replaced, on 8 January 1995, by [section 24](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344616) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2927,7 +2936,7 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 <details><summary>Amendment history</summary>
 
-- Section 139: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 139: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 139 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 139(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -2950,7 +2959,7 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 <details><summary>Amendment history</summary>
 
-- Section 140: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 140: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 140 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 140(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -2983,11 +2992,11 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 <details><summary>Amendment history</summary>
 
 - Section 141(1): amended, on 8 January 1995, by [section 25(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(2)(a): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(4): substituted, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(5): added, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(6): added, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(7): substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 141(2)(a): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 141(4): replaced, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 141(5): inserted, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 141(6): inserted, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 141(7): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -3009,7 +3018,7 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 <details><summary>Amendment history</summary>
 
-- Section 142: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 142: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 
 </details>
 
@@ -3120,7 +3129,7 @@ Any agreement entered into under [section 139](#DLM151023) or [section 140](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Part 3 heading: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Part 3 heading: replaced, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 
 </details>
 
@@ -3128,7 +3137,7 @@ Any agreement entered into under [section 139](#DLM151023) or [section 140](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Heading: replaced, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 
 </details>
 
@@ -3180,7 +3189,7 @@ The following proceedings may be heard and determined in a District Court in any
 
 - Section 152(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 152(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 152(1)(d): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 152(1)(d): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -3284,78 +3293,92 @@ The court may hear and determine an application for a declaration under [section
 
 <a id="DLM151084"></a>
 
-#### 159 Appointment of barrister or solicitor to represent child or young person
+#### 159 Appointment of lawyer to represent child or young person in proceedings
 
-(1) Where a child or young person who is the subject of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) is not represented by a barrister or solicitor, the court or the Registrar of the court must appoint a barrister or solicitor to represent the child or young person—
+(1) Where a child or young person who is the subject of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) is not represented by a lawyer, the court or the Registrar of the court must appoint a lawyer to represent the child or young person—
 
 - (a) in those proceedings:
 - (b) for any other specified purpose (including in relation to other proceedings under this Act or any other Act) considered desirable.
 
-(2) Where a court or a Registrar appoints a barrister or solicitor under subsection (1), the court or the Registrar (as the case may be) must, so far as practicable, appoint a barrister or solicitor who is, by reason of personality, cultural background, training, and experience, suitably qualified to represent the child or young person.
+(2) Where a court or a Registrar appoints a lawyer under subsection (1), the court or the Registrar (as the case may be) must, so far as practicable, appoint a lawyer who is, by reason of personality, cultural background, training, and experience, suitably qualified to represent the child or young person.
 
-(3) Although the proceedings in respect of which any barrister or solicitor was appointed under subsection (1)(a) have been disposed of, or that the appointment is no longer required for any other purpose specified under subsection (1)(b), the court may, if it is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
+(3) Although the proceedings in respect of which any lawyer was appointed under subsection (1)(a) have been disposed of, or that the appointment is no longer required for any other purpose specified under subsection (1)(b), the court may, if it is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
 
-- (a) extend the barrister’s or solicitor’s appointment for any specified purpose; or
-- (b) subject to subsection (2), appoint any other barrister or solicitor to represent the child or young person for any specified purpose; or
+- (a) extend the lawyer’s appointment for any specified purpose; or
+- (b) subject to subsection (2), appoint any other lawyer to represent the child or young person for any specified purpose; or
 - (c) direct the Registrar of the court to do either of these things.
 
 1974 No 72 s 29(3); 1977 No 126 s 8; 1980 No 94 [s 162(1), (2)](../1980/94-family-proceedings-act-1980.md#DLM41840)
 
 <details><summary>Amendment history</summary>
 
-- Section 159(1): substituted, on 18 May 2009, by [section 4(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301907) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 159 heading: replaced, on 31 March 2014, by [section 5(1)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616408) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+- Section 159(1): replaced, on 18 May 2009, by [section 4(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301907) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 159(1): amended, on 31 March 2014, by [section 5(2)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616408) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+- Section 159(2): amended, on 31 March 2014, by [section 5(2)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616408) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
 - Section 159(2): amended, on 18 May 2009, by [section 4(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301907) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
-- Section 159(3): substituted, on 18 May 2009, by [section 4(3)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301907) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 159(3): replaced, on 18 May 2009, by [section 4(3)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301907) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 159(3): amended, on 31 March 2014, by [section 5(2)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616408) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+- Section 159(3)(a): amended, on 31 March 2014, by [section 5(3)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616408) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+- Section 159(3)(b): amended, on 31 March 2014, by [section 5(2)](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616408) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
 
 </details>
 
 <a id="DLM151086"></a>
 
-#### 160 Appointment of barrister or solicitor to assist court
+#### 160 Appointment of lawyer to assist court
 
-In any proceedings in a Family Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the court may appoint, or direct the Registrar of the court to appoint, a barrister or solicitor to assist the court.
+In any proceedings in a Family Court under [Part 2](#DLM149452) or [3A](#DLM151673), the court may—
 
-1974 No 72 s 29(3); 1977 No 126 s 8; 1980 No 94 [s 162(1), (2)](../1980/94-family-proceedings-act-1980.md#DLM41840)
+- (a) appoint a lawyer to assist the court; or
+- (b) direct the Registrar of the court to appoint a lawyer to assist the court.
 
 <details><summary>Amendment history</summary>
 
-- Section 160: amended, on 18 May 2009, by [section 5](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301908) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
-- Section 160: amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 160: replaced, on 31 March 2014, by [section 6](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616409) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
 
 </details>
 
 <a id="DLM151088"></a>
 
-#### 161 Further provisions relating to barrister or solicitor appointed under section 159 or section 160
+#### 161 Further provisions relating to appointment under section 159 or 160
 
-A barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086) in respect of any proceedings—
+(1) A lawyer appointed under [section 159](#DLM151084)—
 
-- (a) shall be served with all documents required to be served on the parties to the proceedings; and
+- (a) must be served with all documents required to be served on the parties to the proceedings; and
 - (b) may—
-  - (i) call any person as a witness in the proceedings:
-  - (ii) cross-examine witnesses called by any party to the proceedings or by the court:
-  - (iii) request the court to obtain any report that the court is empowered to obtain for the purposes of the proceedings:
-  - (iv) in the case of a barrister or solicitor appointed under [section 159](#DLM151084) to represent a child or young person, act on behalf of the child or young person in respect of any matter relating to the detention of that child or young person in secure care, or the care of that child or young person in a residence.
+  - (i) request the court to obtain any report that the court is empowered to obtain for the purposes of the proceedings:
+  - (ii) act on behalf of the child or young person in respect of any matter relating to the detention of that child or young person in secure care, or the care of that child or young person in a residence.
 
-1974 No 72 s 29(4); 1980 No 94 [s 162(3)](../1980/94-family-proceedings-act-1980.md#DLM41840)
+(2) A lawyer appointed under [section 160](#DLM151086)—
 
-<a id="DLM151089"></a>
-
-#### 162 Payment of barrister or solicitor appointed under section 159 or section 160
-
-(1) The fees and expenses of any barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086) shall, in accordance with regulations made under this Act, be paid out of a Crown Bank Account from money appropriated by Parliament for the purpose.
-
-(2) The bill of costs rendered by a barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086) shall be given to the Registrar of the court that made the appointment, and the Registrar may tax the bill of costs.
-
-(3) A barrister or solicitor who is dissatisfied with the decision of the Registrar as to the amount of the bill may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
-
-(4) Notwithstanding subsection (1), the court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any court of competent jurisdiction.
-
-1974 No 72 s 29(5); 1980 No 94 [s 162(4)–(7)](../1980/94-family-proceedings-act-1980.md#DLM41840)
+- (a) must be served with all documents required to be served on the parties to the proceedings; and
+- (b) may request the court to obtain any report that the court is empowered to obtain for the purposes of the proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Section 162(1): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163176) of the Public Finance Act 1989 (1989 No 44).
+- Section 161: replaced, on 31 March 2014, by [section 6](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616409) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+
+</details>
+
+<a id="DLM151089"></a>
+
+#### 162 Payment of lawyer appointed under section 159 or 160
+
+(1) The fees and expenses of any lawyer appointed under [section 159](#DLM151084) or [160](#DLM151086) must—
+
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(2) An invoice rendered by a lawyer appointed under [section 159](#DLM151084) or [160](#DLM151086) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+
+(3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
+
+(4) Where the fees and expenses of a lawyer appointed under [section 159](#DLM151084) or [160](#DLM151086) have been paid under subsection (1)(b), the court may, if it thinks it is appropriate, order a party to the proceedings to refund to the Crown an amount that the court specifies in respect of those fees and expenses, and the amount ordered to be refunded is a debt due to the Crown by that party and, in default of payment of that amount, payment may be enforced, by order of a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+
+<details><summary>Amendment history</summary>
+
+- Section 162: replaced, on 31 March 2014, by [section 7](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616412) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
 
 </details>
 
@@ -3465,12 +3488,12 @@ for such purpose as the court may specify.
 <details><summary>Amendment history</summary>
 
 - Section 166(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
-- Section 166(1)(g): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 166(1)(g): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 166(1)(na): inserted, on 18 May 2009, by [section 6(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 166(1)(nb): inserted, on 18 May 2009, by [section 6(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
-- Section 166(2): substituted, on 18 May 2009, by [section 6(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
-- Section 166(3): added, on 18 May 2009, by [section 6(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
-- Section 166(4): added, on 18 May 2009, by [section 6(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 166(2): replaced, on 18 May 2009, by [section 6(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 166(3): inserted, on 18 May 2009, by [section 6(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 166(4): inserted, on 18 May 2009, by [section 6(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 
 </details>
 
@@ -3705,9 +3728,9 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 
 <details><summary>Amendment history</summary>
 
-- Section 179(2): substituted, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
-- Section 179(3): substituted, on 8 January 1995, by [section 27](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344619) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 179(3)(a): substituted, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 179(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 179(3): replaced, on 8 January 1995, by [section 27](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344619) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 179(3)(a): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 
 </details>
 
@@ -3745,7 +3768,7 @@ the court may, if it considers it expedient, make an order for the detention and
 
 <details><summary>Amendment history</summary>
 
-- Section 181(3): substituted, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 181(3): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 - Section 181(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3778,7 +3801,7 @@ In respect of any person to whom an application for a declaration under [section
 
 <details><summary>Amendment history</summary>
 
-- Section 185: substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 185: replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
 </details>
 
@@ -3814,7 +3837,7 @@ unless the court has first obtained and considered a report from a social worker
 - Section 186(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 186(2)(b): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 186(3)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 186(5): added, on 8 January 1995, by [section 28](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344620) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 186(5): inserted, on 8 January 1995, by [section 28](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344620) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -3924,15 +3947,13 @@ The court may if it thinks fit call as a witness the person making any report to
 
 #### 195 Evidence
 
-Subject to [sections 65](#DLM150048) and [198](#DLM151653), in any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
-
-1974 No 72 s 29(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 195: amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 195: repealed, on 31 March 2014, by [section 17A(d)](../1980/161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM151645"></a>
 
@@ -3944,7 +3965,7 @@ Subject to [sections 65](#DLM150048) and [198](#DLM151653), in any proceedings u
 
 <details><summary>Amendment history</summary>
 
-- Section 196: substituted, on 1 November 1989, by section 2 of the Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70).
+- Section 196: replaced, on 1 November 1989, by section 2 of the Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70).
 - Section 196(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 
 </details>
@@ -4133,6 +4154,61 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 </details>
 
+<a id="DLM6028116"></a>
+
+#### 206A Leave required in certain cases to commence substantially similar proceedings
+
+(1) A proceeding (a **new proceeding**) may not be commenced under [Part 2](#DLM149452) without the leave of the court if that new proceeding—
+
+- (a) is substantially similar to a proceeding previously filed in a Family Court by any person (a **previous proceeding**); and
+- (b) is to be commenced less than 2 years after the final direction or order was given in the previous proceeding.
+
+(2) The leave of the court may only be given under subsection (1) if, since the final direction or order was given in the previous proceeding, there has been a material change in the circumstances of—
+
+- (a) any party to the previous proceeding:
+- (b) any child or young person who was the subject of the previous proceeding.
+
+(3) In this section, a new proceeding is **substantially similar** to a previous proceeding if—
+
+- (a) the party commencing the new proceeding was a party to the previous proceeding; and
+- (b) a child who is the subject of the new proceeding was the subject of the previous proceeding; and
+- (c) the new proceeding—
+  - (i) is commenced under the same provision of this Act as the previous proceeding; or
+  - (ii) is for an order varying the order made in the previous proceeding; or
+  - (iii) is for an order discharging the order made in the previous proceeding.
+
+(4) This section does not apply if—
+
+- (a) every party to the new proceeding consents to its commencement; or
+- (b) the new proceeding is commenced by—
+  - (i) the chief executive; or
+  - (ii) a social worker; or
+  - (iii) an iwi social service; or
+  - (iv) a cultural social service; or
+  - (v) the director of a child and family support service; or
+  - (vi) a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 206A: inserted, on 31 March 2014, by [section 8](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616414) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+
+</details>
+
+<a id="DLM6028118"></a>
+
+#### 206B Power to dismiss proceedings
+
+The court may dismiss proceedings before it under [Part 2](#DLM149452) if it is satisfied—
+
+- (a) that the proceedings relate to a specified child and that the continuation of the proceedings is, in the particular circumstances, clearly contrary to the welfare and best interests of the child; or
+- (b) that the proceedings are frivolous or vexatious or an abuse of the procedure of the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 206B: inserted, on 31 March 2014, by [section 8](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616414) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+
+</details>
+
 <a id="DLM151672"></a>
 
 #### 207 Vexatious proceedings
@@ -4300,7 +4376,7 @@ In this Part, unless the context otherwise requires,—
 - Section 207D: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 207D(1)(f)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207D(1)(f)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 207D(1)(f)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 207D(1)(f)(iii): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207D(1)(g): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -4346,7 +4422,7 @@ In deciding whether to transfer a protection order, the chief executive must hav
 <details><summary>Amendment history</summary>
 
 - Section 207F: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
-- Section 207F(2)(c): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 207F(2)(c): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
 
@@ -4458,7 +4534,7 @@ Any review proceedings in respect of a decision to transfer a protection order�
 - Section 207K: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 207K(1)(e)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207K(1)(e)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 207K(1)(e)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 207K(1)(e)(iii): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207K(1)(f): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -4590,7 +4666,7 @@ The following provisions apply to an appeal to the High Court under [section 341
 - Section 207Q: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 207Q(1)(c)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207Q(1)(c)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 207Q(1)(c)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 207Q(1)(c)(iii): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207Q(1)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -5091,7 +5167,7 @@ Subject to [section 5](#DLM149440), any court which, or person who, exercises an
 <details><summary>Amendment history</summary>
 
 - Section 208(fa): inserted, on 1 October 2010, by [section 6(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837938) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 208(g): substituted, on 1 October 2010, by [section 6(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837938) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 208(g): replaced, on 1 October 2010, by [section 6(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837938) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -5186,7 +5262,7 @@ Children's Services Ordinance 1986 s 31 (Australian Capital Territory)
 - Section 214(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 214(3)(b): substituted, on 1 July 1992, by section 36 of the Transport Amendment Act (No 2) 1992 (1992 No 67).
+- Section 214(3)(b): replaced, on 1 July 1992, by section 36 of the Transport Amendment Act (No 2) 1992 (1992 No 67).
 - Section 214(3)(b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(d): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -5231,7 +5307,7 @@ A constable may arrest a child or young person without a warrant if—
 <details><summary>Amendment history</summary>
 
 - Section 215(1): amended, on 8 January 1995, by [section 30(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344622) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 215(3): added, on 8 January 1995, by [section 30(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344622) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 215(3): inserted, on 8 January 1995, by [section 30(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344622) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -5364,7 +5440,7 @@ that enforcement officer may refuse to allow the child or young person to consul
 
 <details><summary>Amendment history</summary>
 
-- Section 222(4): added, on 8 January 1995, by [section 32](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344624) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 222(4): inserted, on 8 January 1995, by [section 32](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344624) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -5481,7 +5557,7 @@ Notwithstanding any other enactment or rule of law, no evidence of any communica
 
 <details><summary>Amendment history</summary>
 
-- Section 231(4): added, on 8 January 1995, by [section 33](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344625) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 231(4): inserted, on 8 January 1995, by [section 33](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344625) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -5513,7 +5589,7 @@ Nothing in the provisions of [sections 214 to 232](#DLM152901) limits or affects
 
 <details><summary>Amendment history</summary>
 
-- Section 233: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 233: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
 
@@ -5537,8 +5613,8 @@ Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967),
 <details><summary>Amendment history</summary>
 
 - Section 234: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 234(b): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 234(c)(ii): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 234(b): replaced, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 234(c)(ii): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 234(c)(iii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 234(c)(iii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -5653,9 +5729,9 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - Section 238(1)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 238(1)(d): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 238(1)(e): amended, on 1 October 2010, by [section 7(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 238(1A): expired, on 30 June 2004, by [section 239A](#DLM152958).
-- Section 238(1B): expired, on 30 June 2004, by [section 239A](#DLM152958).
-- Section 238(1C): expired, on 30 June 2004, by [section 239A](#DLM152958).
+- Section 238(1A): expired, on 1 July 2004, by [section 239A](#DLM152958).
+- Section 238(1B): expired, on 1 July 2004, by [section 239A](#DLM152958).
+- Section 238(1C): expired, on 1 July 2004, by [section 239A](#DLM152958).
 
 </details>
 
@@ -5687,7 +5763,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - Section 239(2)(a): amended, on 1 October 2010, by [section 7(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(2)(b): amended, on 1 October 2010, by [section 7(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 239(3): expired, on 30 June 2004, by [section 239A](#DLM152958).
+- Section 239(3): expired, on 1 July 2004, by [section 239A](#DLM152958).
 
 </details>
 
@@ -5713,7 +5789,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 <details><summary>Amendment history</summary>
 
-- Section 240(2): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 240(2): replaced, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 - Section 240(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -5763,7 +5839,7 @@ Nothing in [section 238](#DLM152948) limits the inherent jurisdiction of the Hig
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 29 November 2010, pursuant to [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Heading: amended, at 2 am on 29 November 2010, pursuant to [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -5775,7 +5851,7 @@ Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of 
 
 <details><summary>Amendment history</summary>
 
-- Section 244: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 244: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -5886,7 +5962,7 @@ the family group conference may make in respect of the latter offence any decisi
 
 <details><summary>Amendment history</summary>
 
-- Section 248: substituted, on 8 January 1995, by [section 34](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344626) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 248: replaced, on 8 January 1995, by [section 34](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344626) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 248(1)(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 248(1)(b): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
@@ -5916,7 +5992,7 @@ the family group conference may make in respect of the latter offence any decisi
 
 <details><summary>Amendment history</summary>
 
-- Section 249(6): substituted, on 8 January 1995, by [section 35](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344627) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 249(6): replaced, on 8 January 1995, by [section 35](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344627) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -5943,7 +6019,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 
 <details><summary>Amendment history</summary>
 
-- Section 250: substituted, on 8 January 1995, by [section 36](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344628) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 250: replaced, on 8 January 1995, by [section 36](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344628) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 250(2)(b)(ii): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -5992,17 +6068,17 @@ in relation to the date on which, and the time and place at which, the conferenc
 - Section 251(1)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 251(1)(e): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 251(1)(h)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 251(1)(h)(ii): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 251(1)(h)(ii): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(h)(iii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 251(1)(h)(iv): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 251(1)(i): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 251(1)(j): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 251(1)(k): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 251(1)(i): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 251(1)(j): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 251(1)(k): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 251(1)(k): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(m): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 251(2): substituted, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 251(3): added, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 251(4): added, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 251(2): replaced, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 251(3): inserted, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 251(4): inserted, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -6055,7 +6131,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 
 <details><summary>Amendment history</summary>
 
-- Section 255: substituted, on 1 October 2010, by [section 9](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837939) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 255: replaced, on 1 October 2010, by [section 9](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837939) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -6227,7 +6303,7 @@ the youth justice co-ordinator who convened the conference shall—
 
 - Section 265(1)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 265(1)(e): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
-- Section 265(1)(h): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 265(1)(h): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -6399,7 +6475,7 @@ shall be brought before a Youth Court to be dealt with in accordance with the pr
 <details><summary>Amendment history</summary>
 
 - Section 272 heading: amended, on 1 October 2010, by [section 14(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 272(1): substituted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 272(1): replaced, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 272(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(1A): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 272(1B): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -6737,9 +6813,9 @@ unless a family group conference has first been convened to consider the matter,
 
 <details><summary>Amendment history</summary>
 
-- Section 281(2)(a): substituted, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 281(2)(b): substituted, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 281(2)(c): substituted, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 281(2)(a): replaced, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 281(2)(b): replaced, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 281(2)(c): replaced, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 281(2)(d): repealed, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
@@ -6854,7 +6930,7 @@ A Youth Court before which a charge against a young person is proved may, subjec
 
 <details><summary>Amendment history</summary>
 
-- Section 283: substituted, on 1 October 2010, by [section 23](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837952) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 283: replaced, on 1 October 2010, by [section 23](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837952) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 283(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 283(g): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 283(j): replaced, on 1 August 2012, by [section 5](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555802) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
@@ -6884,7 +6960,7 @@ A Youth Court before which a charge against a young person is proved may, subjec
 
 <details><summary>Amendment history</summary>
 
-- Section 284(1)(i): added, on 1 October 2010, by [section 24](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837954) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 284(1)(i): inserted, on 1 October 2010, by [section 24](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837954) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -6928,7 +7004,7 @@ unless that other order or that sentence will expire not later than 14 days afte
 - Section 285(5)(b): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 285(5)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 285(5)(c): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 285(6): substituted, on 1 October 2010, by [section 25](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837955) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 285(6): replaced, on 1 October 2010, by [section 25](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837955) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 285(6): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 285(6)(c)(ii): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
@@ -6988,7 +7064,7 @@ No order may be made under [section 283](#DLM153436) in respect of a parent or g
 
 <details><summary>Amendment history</summary>
 
-- Section 288: substituted, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 288: replaced, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -7018,7 +7094,7 @@ No order may be made under [section 283](#DLM153436) in respect of a parent or g
 
 <details><summary>Amendment history</summary>
 
-- Section 289: substituted, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 289: replaced, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -7030,7 +7106,7 @@ A Judge exercising the jurisdiction of the court to make an order under [section
 
 <details><summary>Amendment history</summary>
 
-- Section 290: substituted, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 290: replaced, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -7148,7 +7224,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 <details><summary>Amendment history</summary>
 
-- Section 294: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 294: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 294: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 294(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -7207,7 +7283,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 <details><summary>Amendment history</summary>
 
-- Section 296: substituted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296: replaced, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 296(1)(i): amended, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 296(1)(j): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 296(1)(k): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
@@ -7717,7 +7793,7 @@ When a young person performs any service or does any work for the purposes of a 
 
 <details><summary>Amendment history</summary>
 
-- Section 302: substituted, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
+- Section 302: replaced, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
 - Section 302 heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 302(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 302(a)(i): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
@@ -7840,7 +7916,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 <details><summary>Amendment history</summary>
 
-- Section 307: substituted, on 1 October 2010, by [section 33](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837988) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 307: replaced, on 1 October 2010, by [section 33](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837988) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 307(6): replaced, on 12 December 2012, by [section 7](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989460) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
 </details>
@@ -7978,7 +8054,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 <details><summary>Amendment history</summary>
 
-- Section 311: substituted, on 1 October 2010, by [section 36](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837995) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 311: replaced, on 1 October 2010, by [section 36](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837995) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 311(2A)(a): replaced, on 5 December 2013, by [section 5](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621010) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 
 </details>
@@ -8002,8 +8078,8 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 <details><summary>Amendment history</summary>
 
 - Section 312(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 312(1)(a): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 312(1)(c): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 312(1)(a): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 312(1)(c): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 312(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 312(3): amended, on 1 October 2010, by [section 37](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581883) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -8042,7 +8118,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 <details><summary>Amendment history</summary>
 
-- Section 314: substituted, on 1 October 2010, by [section 38](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837997) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 314: replaced, on 1 October 2010, by [section 38](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837997) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 314(1): amended, on 5 December 2013, by [section 6(1)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621011) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 - Section 314(1): amended, on 5 December 2013, by [section 6(2)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621011) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 - Section 314(2): amended, on 5 December 2013, by [section 6(3)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621011) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
@@ -8080,7 +8156,7 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 - Section 316(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 316(2)(a): amended, on 1 October 2010, by [section 39(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581884) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 316(4): added, on 1 October 2010, by [section 39(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581884) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 316(4): inserted, on 1 October 2010, by [section 39(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581884) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -8236,7 +8312,7 @@ No young person who has been placed in the custody of the chief executive pursua
 - Section 320(2): amended, on 1 October 2010, by [section 41(3)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 320(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 320(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 320(4): substituted, on 1 October 2010, by [section 41(4)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 320(4): replaced, on 1 October 2010, by [section 41(4)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -8269,7 +8345,7 @@ No young person who has been placed in the custody of the chief executive pursua
 
 - Section 321 heading: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 321(3): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
-- Section 321(5): added, on 8 January 1995, by [section 40](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344633) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 321(5): inserted, on 8 January 1995, by [section 40](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344633) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 321(5): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
@@ -8616,7 +8692,7 @@ The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifi
 
 <details><summary>Amendment history</summary>
 
-- Section 340: substituted, on 1 October 2010, by [section 46](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839108) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 340: replaced, on 1 October 2010, by [section 46](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839108) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -8644,7 +8720,7 @@ The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifi
 
 <details><summary>Amendment history</summary>
 
-- Section 341: substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 341: replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 
 </details>
 
@@ -8714,7 +8790,7 @@ Except where the court making the order appealed from otherwise directs, the ope
 
 <details><summary>Amendment history</summary>
 
-- Section 346: substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 346: replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 
 </details>
 
@@ -8728,7 +8804,7 @@ Except where the court making the order appealed from otherwise directs, the ope
 
 <details><summary>Amendment history</summary>
 
-- Section 347: substituted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 347: replaced, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -8817,7 +8893,7 @@ Any parent or guardian or other person having the care of a young person may app
 - (ad) an intensive supervision order made under [section 296G](#DLM3275488) in respect of that young person:
 - (b) any order made under [section 283(e)](#DLM153436) requiring that parent or guardian to pay a sum towards the cost of the prosecution:
 - (c) any order made under [section 283(f)](#DLM153436) requiring that parent or guardian to make reparation to any person:
-- (d) any order made under [section 283(g)](#DLM153436) requiring that parent or guardian to make restitution.
+- (d) any order made under [section 283(g)](#DLM153436) requiring that parent or guardian to make restitution:
 - (e) an order made under [section 283(ja)](#DLM153436) requiring that parent or guardian or other person having the care of that young person to attend a parenting education programme.
 
 1974 No 72 s 54; 1982 No 135 s 12
@@ -8827,7 +8903,7 @@ Any parent or guardian or other person having the care of a young person may app
 - Section 352(ab): inserted, on 1 October 2010, by [section 48(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 352(ac): inserted, on 1 October 2010, by [section 48(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 352(ad): inserted, on 1 October 2010, by [section 48(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 352(e): added, on 1 October 2010, by [section 48(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 352(e): inserted, on 1 October 2010, by [section 48(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -9070,13 +9146,13 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - Section 363(2): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 363(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 363(3): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 363(4): added, on 24 August 2010, by [section 4(1)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
-- Section 363(5): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
-- Section 363(6): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(4): inserted, on 24 August 2010, by [section 4(1)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(5): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(6): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 - Section 363(6): amended, on 24 October 2012, by [section 3](../2012/78-children-young-persons-and-their-families-indexationbudget-measures-amendment.md#DLM4766806) of the Children, Young Persons, and Their Families (Indexation—Budget Measures) Amendment Act 2012 (2012 No 78).
-- Section 363(7): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
-- Section 363(8): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
-- Section 363(9): added, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(7): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(8): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(9): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 
 </details>
 
@@ -9154,9 +9230,9 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - Section 365 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 365(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 365(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 365(3): added, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 365(4): added, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 365(5): added, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 365(3): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 365(4): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 365(5): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 365(5): amended, on 12 December 2012, by [section 11](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989464) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
 </details>
@@ -9174,7 +9250,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 <details><summary>Amendment history</summary>
 
 - Section 366(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 366(2): added, on 1 October 2010, by [section 50](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581886) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 366(2): inserted, on 1 October 2010, by [section 50](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581886) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
 
@@ -9211,7 +9287,7 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 
 <details><summary>Amendment history</summary>
 
-- Section 368: substituted, on 8 January 1995, by [section 41](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344634) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 368: replaced, on 8 January 1995, by [section 41](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344634) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -9361,7 +9437,7 @@ whichever first occurs.
 - Section 373(1)(ka): inserted, on 18 May 2009, by [section 7(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 373(1A): inserted, on 18 May 2009, by [section 7(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 373(2): amended, on 18 May 2009, by [section 7(3)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
-- Section 373(3): substituted, on 18 May 2009, by [section 7(4)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 373(3): replaced, on 18 May 2009, by [section 7(4)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 
 </details>
 
@@ -9411,7 +9487,7 @@ The hearing of an application under [section 371](#DLM154339) shall, where pract
 <details><summary>Amendment history</summary>
 
 - Section 376(4): amended, on 8 January 1995, by [section 42(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 376(5): added, on 8 January 1995, by [section 42(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 376(5): inserted, on 8 January 1995, by [section 42(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 376(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 376(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -9439,7 +9515,7 @@ whichever first occurs.
 <details><summary>Amendment history</summary>
 
 - Section 377(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 377(5): substituted, on 8 January 1995, by [section 43](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344636) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 377(5): replaced, on 8 January 1995, by [section 43](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344636) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -9829,7 +9905,7 @@ A child or young person who has had his or her mail inspected under [section 384
 
 (2) Any child or young person to whom this section applies may be detained without warrant by any constable or a social worker and returned to any residence or to the care of any person or organisation, as the case may be, or otherwise dealt with in accordance with this Act.
 
-(3) A child or young person to whom this section applies, unless that child or young person was being detained pursuant to [section 238(1)(d)](#DLM152948) or (e) or section 34A of the Corrections Act 2004, does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961.
+(3) A child or young person to whom this section applies, unless that child or young person was being detained pursuant to [section 238(1)(d) or (e)](#DLM152948) or [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004, does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961.
 
 (4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on a social worker by subsection (2).
 
@@ -9940,7 +10016,7 @@ The chief executive may, from time to time, make grants or provide financial ass
 
 - Section 390(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 390(1): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 390(2)(b): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 390(2)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 390(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 390(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 390(3): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -9973,6 +10049,12 @@ The chief executive may, from time to time, make grants or provide financial ass
 1974 No 72 s 52
 
 ### Maintenance
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 1992, pursuant to [section 244](../1991/142-child-support-act-1991.md#DLM257703) of the Child Support Act 1991 (1991 No 142).
+
+</details>
 
 <a id="DLM154536"></a>
 
@@ -10011,7 +10093,7 @@ in respect of an act or omission on the part of a child or young person to whom 
 
 <details><summary>Amendment history</summary>
 
-- Section 394: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 394: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 394 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 394(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 394(4): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
@@ -10053,7 +10135,7 @@ Where a child or young person to whom this section applies dies, the following p
 
 <details><summary>Amendment history</summary>
 
-- Part 8 heading: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Part 8 heading: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -10061,7 +10143,7 @@ Where a child or young person to whom this section applies dies, the following p
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 8 January 1995, by [section 45(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344638) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Heading: replaced, on 8 January 1995, by [section 45(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344638) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -10079,7 +10161,7 @@ Where a child or young person to whom this section applies dies, the following p
 
 <details><summary>Amendment history</summary>
 
-- Section 396: substituted, on 8 January 1995, by [section 45(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344638) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 396: replaced, on 8 January 1995, by [section 45(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344638) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 396(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 396(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 396(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -10140,7 +10222,7 @@ The chief executive shall not decline an application for an approval under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 399: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 399: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 399(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 399(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 399(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -10163,7 +10245,7 @@ The chief executive shall not decline an application for an approval under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 400: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 400: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 400(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 400(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -10193,7 +10275,7 @@ The chief executive shall not decline an application for an approval under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 401: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 401: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 401(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 401(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -10207,7 +10289,7 @@ Where, pursuant to any provision of this Act, a child or young person is placed 
 
 <details><summary>Amendment history</summary>
 
-- Section 402: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 402: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -10731,7 +10813,7 @@ Every District Court shall have a division to be known as a Youth Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 434: substituted, on 20 May 2004, by [section 3](../2004/39-children-young-persons-and-their-families-amendment-act-2004.md#DLM293753) of the Children, Young Persons, and Their Families Amendment Act 2004 (2004 No 39).
+- Section 434: replaced, on 20 May 2004, by [section 3](../2004/39-children-young-persons-and-their-families-amendment-act-2004.md#DLM293753) of the Children, Young Persons, and Their Families Amendment Act 2004 (2004 No 39).
 
 </details>
 
@@ -10847,7 +10929,7 @@ Every District Court shall have a division to be known as a Youth Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 438 heading: substituted, on 18 May 2009, by [section 9(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 438 heading: replaced, on 18 May 2009, by [section 9(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(1): amended, on 18 May 2009, by [section 9(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(2)(a)(ii): amended, on 18 May 2009, by [section 9(3)(a)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(2)(a)(ii): amended, on 18 May 2009, by [section 9(3)(b)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
@@ -11007,7 +11089,7 @@ and shall sign that endorsement.
 <details><summary>Amendment history</summary>
 
 - Section 445B: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
-- Section 445B(2): substituted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
+- Section 445B(2): replaced, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
 - Section 445B(2): amended, on 1 October 2012, by [section 208(2)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 445B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 445B(2A): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
@@ -11145,7 +11227,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
   - (v) prescribing procedures by which a child or young person may lay a complaint in relation to an inspection of mail or a search, and how the complaint is to be dealt with:
 - (d) providing for the administration, management, and control of any centre that is established to provide for the part-time care, training, or occupation of children or young persons:
 - (e) prescribing the amounts payable to—
-  - (i) any barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086):
+  - (i) *\[Repealed\]*
   - (ii) any lay advocate appointed under [section 163](#DLM151090) or [section 326](#DLM154039):
   - (iii) any youth advocate appointed under [section 323](#DLM154035):
 - (f) prescribing forms of applications, licences, notices, or other documents for the purposes of this Act, or authorising the chief executive to prescribe or approve forms, and requiring the use of such forms:
@@ -11161,6 +11243,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 447(ac): inserted, on 1 November 1999, by [section 5](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43939) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 447(ad): inserted, on 1 October 2010, by [section 53](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581889) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 447(ca): inserted, on 25 June 2001, by [section 5](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85948) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 447(e)(i): repealed, on 31 March 2014, by [section 9](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616418) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
 - Section 447(e)(ii): amended, on 1 November 1989, by section 5 of the Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70).
 - Section 447(f): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -11180,7 +11263,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Section 448: substituted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 448: replaced, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
 
@@ -11787,7 +11870,7 @@ This is a reprint of the Children, Young Persons, and Their Families Act 1989 th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -11796,6 +11879,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) (2013 No 110)
+
+[Children, Young Persons, and Their Families Amendment Act 2013](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616400) (2013 No 76)
 
 Bail Amendment Act 2013 (2013 No 66): [section 41](../2013/66-bail-amendment-act-2013.md#DLM4454301)
 
@@ -11822,6 +11907,8 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): 
 [Children, Young Persons, and Their Families Amendment Act 2010](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827300) (2010 No 102)
 
 [Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837916) (2010 No 2)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
@@ -11905,8 +11992,12 @@ Child Support Act 1991 (1991 No 142): [section 244](../1991/142-child-support-ac
 
 Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/4-social-welfare-transitional-provisions-amendment-act-1991.md)
 
-Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [sections 33(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [35(1)(d), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [sections 33(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [35(1)(d), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70)
 
 Public Finance Act 1989 (1989 No 44): [section 83(7)](44-public-finance-act-1989.md#DLM163167)
+
+Children, Young Persons, and Their Families Act 1989 (1989 No 24): [section 239A](#DLM152958)
+
+Family Courts Act 1980 (1980 No 161): [section 17A(d)](../1980/161-family-courts-act-1980.md#DLM6025517)
