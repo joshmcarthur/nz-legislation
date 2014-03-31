@@ -9,15 +9,15 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2013-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2013
+**Version as at:** 31 March 2014
 
 **Assent:** 21 November 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -63,48 +63,74 @@ This Act comes into force on 1 July 2005.
 
 <a id="DLM317240"></a>
 
-#### 4 Child’s welfare and best interests to be paramount
+#### 4 Child's welfare and best interests to be paramount
 
-(1) The welfare and best interests of the child must be the first and paramount consideration—
+(1) The welfare and best interests of a child in his or her particular circumstances must be the first and paramount consideration—
 
 - (a) in the administration and application of this Act, for example, in proceedings under this Act; and
 - (b) in any other proceedings involving the guardianship of, or the role of providing day-to-day care for, or contact with, a child.
 
-(2) The welfare and best interests of the particular child in his or her particular circumstances must be considered.
+(2) Any person considering the welfare and best interests of a child in his or her particular circumstances—
 
-(3) A parent’s conduct may be considered only to the extent (if any) that it is relevant to the child’s welfare and best interests.
+- (a) must take into account—
+  - (i) the principle that decisions affecting the child should be made and implemented within a time frame that is appropriate to the child's sense of time; and
+  - (ii) the principles in [section 5](#DLM317241); and
+- (b) may take into account the conduct of the person who is seeking to have a role in the upbringing of the child to the extent that that conduct is relevant to the child's welfare and best interests.
 
-(4) For the purposes of this section, and regardless of a child’s age, it must not be presumed that placing the child in the day-to-day care of a particular person will, because of that person’s sex, best serve the welfare and best interests of the child.
+(3) It must not be presumed that the welfare and best interests of a child (of any age) require the child to be placed in the day-to-day care of a particular person because of that person's gender.
 
-(5) In determining what best serves the child’s welfare and best interests, a court or a person must take into account—
+(4) This section does not—
 
-- (a) the principle that decisions affecting the child should be made and implemented within a time frame that is appropriate to the child’s sense of time; and
-- (b) any of the principles specified in [section 5](#DLM317241) that are relevant to the welfare and best interests of the particular child in his or her particular circumstances.
-
-(6) Subsection (5) does not limit [section 6](#DLM317242) (child’s views) or prevent the court or person from taking into account other matters relevant to the child’s welfare and best interests.
-
-(7) This section does not limit [section 83](#DLM317675) or [subpart 4](#DLM317687) of Part 2.
-
-1968 No 63 s 23(1), (1A), (3); 1989 No 24 [s 6](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149441)
-
-<a id="DLM317241"></a>
-
-#### 5 Principles relevant to child’s welfare and best interests
-
-The principles referred to in [section 4(5)(b)](#DLM317240) are as follows:
-
-- (a) the child’s parents and guardians should have the primary responsibility, and should be encouraged to agree to their own arrangements, for the child’s care, development, and upbringing:
-- (b) there should be continuity in arrangements for the child’s care, development, and upbringing, and the child’s relationships with his or her family, family group, whānau, hapu, or iwi, should be stable and ongoing (in particular, the child should have continuing relationships with both of his or her parents):
-- (c) the child’s care, development, and upbringing should be facilitated by ongoing consultation and co-operation among and between the child’s parents and guardians and all persons exercising the role of providing day-to-day care for, or entitled to have contact with, the child:
-- (d) relationships between the child and members of his or her family, family group, whānau, hapu, or iwi should be preserved and strengthened, and those members should be encouraged to participate in the child’s care, development, and upbringing:
-- (e) the child’s safety must be protected and, in particular, he or she must be protected from all forms of violence as defined in [section 3(2) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (whether by members of his or her family, family group, whānau, hapu, or iwi, or by other persons):
-- (f) the child’s identity (including, without limitation, his or her culture, language, and religious denomination and practice) should be preserved and strengthened.
-
-1989 No 24 [ss 5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), [13](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149454), [208](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152193); 2003 No 116 [s 12](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225187)
+- (a) limit [section 6](#DLM317242) or [83](#DLM317675), or [subpart 4](#DLM317687) of Part 2; or
+- (b) prevent any person from taking into account other matters relevant to the child's welfare and best interests.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(e): amended, on 16 November 2011, by [section 5](../2011/59-care-of-children-amendment-act-2011.md#DLM3315008) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 4: replaced, on 31 March 2014, by [section 4](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896287) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM317241"></a>
+
+#### 5 Principles relating to child's welfare and best interests
+
+The principles relating to a child's welfare and best interests are that—
+
+- (a) a child's safety must be protected and, in particular, a child must be protected from all forms of violence (as defined in [section 3(2) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995) from all persons, including members of the child's family, family group, whānau, hapū, and iwi:
+- (b) a child's care, development, and upbringing should be primarily the responsibility of his or her parents and guardians:
+- (c) a child's care, development, and upbringing should be facilitated by ongoing consultation and co-operation between his or her parents, guardians, and any other person having a role in his or her care under a parenting or guardianship order:
+- (d) a child should have continuity in his or her care, development, and upbringing:
+- (e) a child should continue to have a relationship with both of his or her parents, and that a child's relationship with his or her family group, whānau, hapū, or iwi should be preserved and strengthened:
+- (f) a child's identity (including, without limitation, his or her culture, language, and religious denomination and practice) should be preserved and strengthened.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: replaced, on 31 March 2014, by [section 4](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896287) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027309"></a>
+
+#### 5A Domestic violence to be taken into account
+
+(1) This section applies if—
+
+- (a) an application is made to the court for—
+  - (i) a guardianship order under [section 19](#DLM317422) or [27](#DLM317444); or
+  - (ii) a direction under [section 46R](#DLM6027395) in relation to a guardianship dispute; or
+  - (iii) a parenting order under [section 48](#DLM317610); or
+  - (iv) a variation of a parenting order under [section 56](#DLM317622); and
+- (b) a final protection order made under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 is, or at any time has been, in force against 1 or more parties to the application.
+
+(2) In taking into account the principle in [section 5(a)](#DLM317241), the court must have regard in particular to the following matters:
+
+- (a) whether the protection order is still in force:
+- (b) the circumstances in which the protection order was made:
+- (c) any written reasons given by the Judge who made the protection order for his or her decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 31 March 2014, by [section 4](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896287) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -127,25 +153,84 @@ The principles referred to in [section 4(5)(b)](#DLM317240) are as follows:
 
 <a id="DLM317243"></a>
 
-#### 7 Lawyer to act for child
+#### 7 Appointment of lawyer to represent child in proceedings
 
-(1) A court may appoint, or direct the Registrar of the court to appoint, a lawyer to act for a child who is the subject of, or who is a party to, proceedings (other than criminal proceedings) under this Act.
+A court may appoint, or direct the Registrar of the court to appoint, a lawyer to represent a child who is the subject of, or who is a party to, proceedings (other than criminal proceedings) under this Act if the court—
 
-(2) However, unless it is satisfied the appointment would serve no useful purpose, the court must make an appointment or a direction under subsection (1) if the proceedings—
-
-- (a) involve the role of providing day-to-day care for the child, or contact with the child; and
-- (b) appear likely to proceed to a hearing.
-
-(3) To facilitate performance of the lawyer’s duties and compliance with [section 6](#DLM317242) (child’s views), the lawyer must, unless he or she considers it inappropriate to do so because of exceptional circumstances, meet with the child.
-
-(4) The lawyer may call any person as a witness in the proceedings, and may cross-examine witnesses called by a party to the proceedings or by the court.
-
-1968 No 63 s 30(1)(b), (2), (3)
+- (a) has concerns for the safety or well-being of the child; and
+- (b) considers an appointment necessary.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): amended, on 18 May 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
-- Section 7(2): amended, on 18 May 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
+- Section 7: replaced, on 31 March 2014, by [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027320"></a>
+
+#### 7A Lawyers acting for parties
+
+(1) A lawyer may act for a party to a proceeding under this Act that is to be heard and determined in a Family Court only as provided in subsections (2) to (6).
+
+(2) A lawyer may act for a party to a proceeding commenced by an application made under [subpart 4](#DLM317687) of Part 2.
+
+(3) A lawyer may act for a party to a proceeding if that party is the Crown.
+
+(4) A lawyer may act for a party to a proceeding that is—
+
+- (a) commenced by an application made without notice until such time (if at all) as a Family Court Judge directs that the application proceed on notice:
+- (b) commenced by an application made on notice from such time (if at all) as a Family Court Judge directs that—
+  - (i) the application proceed as if it were an application made without notice; or
+  - (ii) the application be heard by the court in conjunction with an application that is filed under any other Act; or
+  - (iii) the application proceed to a hearing:
+- (c) commenced by an application made without notice that a Family Court Judge has directed proceed on notice, from such time (if at all) as the Judge makes a direction of a kind specified in paragraph (b)(ii) or (iii).
+
+(5) A lawyer may act for a child who is a party to a proceeding if the lawyer has been appointed by the court under [section 7](#DLM317243) to represent that child.
+
+(6) A lawyer may act for a party at a settlement conference convened under [section 46Q](#DLM6027393) if a Judge directs that the parties may be represented at that conference.
+
+(7) A direction referred to in subsection (6) may be made by a Judge if the Judge considers that—
+
+- (a) at least 1 of the parties needs legal representation at the settlement conference; and
+- (b) the parties having legal representation at the settlement conference will be likely to facilitate settlement of the issues in dispute by agreement between the parties.
+
+(8) In this section,—
+
+**act**, in relation to a party, means—
+
+- (a) to sign any document for the party:
+- (b) to file any document for the party:
+- (c) to accept service for the party:
+- (d) to represent the party in court, or otherwise attend with the party before a Judge or Registrar
+
+**party to a proceeding** includes a party to a proposed proceeding.
+
+(9) To avoid doubt, nothing in this section prevents a lawyer from—
+
+- (a) giving legal advice to a party:
+- (b) preparing any document for a party:
+- (c) conducting negotiations for a party.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 31 March 2014, by [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027325"></a>
+
+#### 7B Duties of lawyer when giving advice
+
+A lawyer providing legal advice to a person about arrangements for the guardianship or care of a child, or both, must ensure that the person is aware of—
+
+- (a) the need for the child's welfare and best interests to be the first and paramount consideration when settling arrangements; and
+- (b) the mechanisms for assisting resolution of family disputes; and
+- (c) the steps for commencing a proceeding under this Act and subsequently pursuing the proceeding through the court process to obtain a resolution; and
+- (d) the types of directions and orders that the court may make if a proceeding is commenced.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 31 March 2014, by [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -155,6 +240,8 @@ The principles referred to in [section 4(5)(b)](#DLM317240) are as follows:
 
 In this Act, unless the context otherwise requires,—
 
+**approved counselling organisation** means a counselling organisation that is approved by the Secretary under [section 46H](#DLM5649002)
+
 **certified copy**, in relation to an order of a court, means a copy certified by the proper officer of the court to be a true copy of the order
 
 **chief executive** means the chief executive of the department
@@ -162,6 +249,10 @@ In this Act, unless the context otherwise requires,—
 **child** means a person under the age of 18 years
 
 **contact**, in relation to a child, includes all forms of direct and indirect interaction with the child
+
+**counselling services** means counselling services provided by a counsellor for the purposes specified in [section 46G(2)](#DLM6027380)
+
+**counsellor** means a person who is appointed as a counsellor under [section 46K](#DLM5649006)
 
 **country** includes any State, territory, province, or other part of a country
 
@@ -193,9 +284,9 @@ In this Act, unless the context otherwise requires,—
   - (i) an interim order or an order made without notice; or
   - (ii) an order made by a court in a prescribed overseas country and that varies or discharges or is made in substitution for an order, made in New Zealand, that is registered or is otherwise enforceable in the prescribed overseas country
 
-**parenting order** means an order under [section 48(1)](#DLM317610)
+**parenting information programme** means a programme specified as a parenting information programme in regulations made under this Act
 
-**prescribed** means prescribed by rules of court, regulations, or Order in Council
+**parenting order** means an order under [section 48(1)](#DLM317610)
 
 **prescribed overseas country** means—
 
@@ -223,12 +314,17 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 8 **approved counselling organisation**: inserted, on 31 March 2014, by [section 6(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 8 **counselling services**: inserted, on 31 March 2014, by [section 6(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 8 **counsellor**: inserted, on 31 March 2014, by [section 6(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 8 **de facto partner**: repealed (without coming into force), on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 8 **de facto relationship**: repealed (without coming into force), on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
-- Section 8 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 8 **lawyer**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 8 **parenting information programme**: inserted, on 31 March 2014, by [section 6(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 8 **partner of a parent**: repealed (without coming into force), on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 8 **prescribed**: repealed, on 31 March 2014, by [section 6(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 8 **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 8 **spouse or partner of a parent**: added, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 8 **spouse or partner of a parent**: inserted, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 
 </details>
 
@@ -303,7 +399,7 @@ This Act binds the Crown.
 
 <a id="DLM317409"></a>
 
-### Subpart 1 Guardianship: Responsibility for children, and decisions about children
+### Subpart 1 Guardianship: responsibility for children, and decisions about children
 
 ### Guardianship
 
@@ -394,7 +490,7 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 18: replaced, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -443,7 +539,7 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Heading: replaced, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 
 </details>
 
@@ -522,7 +618,7 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 - (a) has taken all reasonable steps to ascertain and consider any views on the appointment expressed by the child; and
 - (b) agrees to the appointment in writing.
 
-(5) The appointment must be in the prescribed form (which must include the agreements in writing referred to in subsection (4)(b)), and must be accompanied by—
+(5) The appointment must be in a form approved by the Secretary (which must include the agreements in writing referred to in subsection (4)(b)), and must be accompanied by—
 
 - (a) the declarations specified in [section 24](#DLM317438); and
 - (b) the proposed additional guardian’s criminal record.
@@ -536,6 +632,7 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 - Section 23 heading: amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 23(1): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 23(2): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 23(5): amended, on 31 March 2014, by [section 7](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574201) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -911,7 +1008,7 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 
 <a id="DLM317473"></a>
 
-### Subpart 2 Care of children: Making arrangements and resolving disputes
+### Subpart 2 Care of children: making arrangements and resolving disputes
 
 ### Making arrangements
 
@@ -925,10 +1022,7 @@ The purpose of [sections 40 to 43](#DLM317476) is to encourage parents, guardian
 
 #### 40 Agreements between parents and guardians
 
-(1) A party to an agreement to which subsection (2) applies—
-
-- (a) may request counselling in respect of a dispute relating to the agreement, under [section 65(1)](#DLM317647); and
-- (b) may seek to have terms of the agreement embodied in an order of the court that may be enforced, as provided in subsections (3) and (4).
+(1) A party to an agreement to which subsection (2) applies may seek to have the terms of the agreement embodied in an order of the court that may be enforced, as provided in subsections (3) and (4).
 
 (2) This subsection applies to an agreement between parents or guardians of a child so far as it relates to when 1 or more specified persons have the role of providing day-to-day care for the child or have contact with the child, or to the upbringing of the child, or to any combination of those matters.
 
@@ -940,6 +1034,12 @@ The purpose of [sections 40 to 43](#DLM317476) is to encourage parents, guardian
 (4) The order may be enforced under this Act in the same way as an order that does not embody terms of an agreement to which subsection (2) applies.
 
 1968 No 63 s 18
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1): replaced, on 31 March 2014, by [section 8](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897308) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317477"></a>
 
@@ -1005,65 +1105,47 @@ In this section and [section 41](#DLM317477),—
 
 ### Resolving disputes
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 31 March 2014, by [section 9](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897309) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
 <a id="DLM317490"></a>
 
 #### 44 Disputes between guardians
 
-(1) If 2 or more guardians of a child are unable to agree on a matter concerning the exercise of their guardianship, any of them may—
-
-- (a) request counselling in respect of their dispute under [section 65(2)](#DLM317647); or
-- (b) apply to the court for its direction.
-
-(2) Subsection (1)(a) does not limit [section 45](#DLM317492) (which relates to counselling between certain spouses, civil union partners, or de facto partners).
-
-(3) On an application under subsection (1)(b), the court may make any order relating to the matter that it thinks proper.
-
-(4) If, under an order of the High Court, 2 or more persons are guardians of, or have the role of providing day-to-day care for, a child, the High Court has exclusive jurisdiction to settle disputes, unless the order has been removed into a Family Court under [section 127](#DLM317955).
-
-1968 No 63 s 13(1), (3)
-
 <details><summary>Amendment history</summary>
 
-- Section 44(2): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 44: repealed, on 31 March 2014, by [section 9](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897309) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM317492"></a>
 
 #### 45 Family Proceedings Act 1980 dispute resolution provisions apply to certain proceedings
 
-(1) This subsection applies to proceedings resulting from a spouse, civil union partner, or de facto partner applying for an order under this Act relating to the role of providing day-to-day care for a child of the marriage, civil union, or de facto relationship, or contact with a child of that kind, or both of those matters.
-
-(2) The following sections of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) apply to proceedings to which subsection (1) applies:
-
-- (a) [section 10(4) and (5)](../1980/94-family-proceedings-act-1980.md#DLM40089) (under which a Family Court Judge may refer the matter to a counsellor, in which case a Family Court hearing generally does not proceed unless either spouse, civil union partner, or de facto partner, not less than 28 days after the date of the reference, requests that the hearing should proceed); and
-- (b) [section 19(1)](../1980/94-family-proceedings-act-1980.md#DLM40225) (which, among other things, requires the court to consider the possibility of a reconciliation between the spouses, civil union partners, or de facto partners, or of conciliation between them on any matter in issue).
-
 <details><summary>Amendment history</summary>
 
-- Section 45(1): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
-- Section 45(2)(a): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
-- Section 45(2)(b): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 45: repealed, on 31 March 2014, by [section 9](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897309) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM317497"></a>
 
 #### 46 Certain children may seek review of parent’s or guardian’s decision or refusal to give consent
 
-(1) A child of or over the age of 16 years who is affected by a decision or by a refusal of consent by a parent or guardian in an important matter may (unless the child is under the guardianship of the court) apply to a Family Court Judge who may, if he or she thinks it reasonable in all the circumstances to do so, review the decision or refusal and make any order in respect of it that he or she thinks fit.
-
-(2) A consent given by a Family Court Judge under this section has the same effect as if it had been given by the parent or guardian.
-
-(3) This section does not apply where a parent or guardian refuses to give consent to a child’s marriage, civil union, or entry into a de facto relationship. In those cases, [sections 18 to 20](../1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955, [sections 19](102-civil-union-act-2004.md#DLM323431) and [20](102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004, and [section 46A](#DLM317601) of this Act, respectively, apply instead.
-
-1968 No 63 s 14
-
 <details><summary>Amendment history</summary>
 
-- Section 46(3): substituted, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 46: repealed, on 31 March 2014, by [section 9](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897309) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
+
+*\[Repealed\]*
 
 ### Consent to certain decisions
 
@@ -1112,11 +1194,136 @@ In this section and [section 41](#DLM317477),—
 
 </details>
 
+<a id="DLM6027362"></a>
+
+#### 46C Certain children may seek review of parent's or guardian's decision or refusal to give consent
+
+(1) A child of or over the age of 16 years who is affected by a decision or by a refusal of consent by a parent or guardian in an important matter may (unless the child is under the guardianship of the court) apply to a Family Court Judge, who may, if he or she thinks it reasonable in all the circumstances to do so, review the decision or refusal and make any order in respect of it that he or she thinks fit.
+
+(2) A consent given by a Family Court Judge under this section has the same effect as if it had been given by the parent or guardian.
+
+(3) This section does not apply where a parent or guardian refuses to give consent to a child's marriage, civil union, or entry into a de facto relationship. In those cases, [sections 18 to 20](../1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955, [sections 19](102-civil-union-act-2004.md#DLM323431) and [20](102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004, and [section 46A](#DLM317601) of this Act, respectively, apply instead.
+
+<details><summary>Amendment history</summary>
+
+- Section 46C: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+### Family dispute resolution
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027366"></a>
+
+#### 46D Meaning of family dispute resolution
+
+In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resolution**, **family dispute resolution form**, and **FDR provider** have the meanings given to them by the [Family Dispute Resolution Act 2013](../2013/79-family-dispute-resolution-act-2013.md#DLM5616800).
+
+<details><summary>Amendment history</summary>
+
+- Section 46D: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027370"></a>
+
+#### 46E Family dispute resolution mandatory before commencement of proceedings
+
+(1) This section applies to an application under [section 46R](#DLM6027395) or [48](#DLM317610).
+
+(2) The application must be accompanied by a family dispute resolution form that has been signed by an FDR provider within the preceding 12 months.
+
+(3) Subsection (2) does not apply if subsection (4) applies.
+
+(4) A family dispute resolution form is not required to accompany an application that—
+
+- (a) is in response to an application that another party to the proceedings has made for an order under [section 46R](#DLM6027395) or [48](#DLM317610); or
+- (b) is without notice; or
+- (c) is for a consent order; or
+- (d) seeks the enforcement of an existing order; or
+- (e) relates to a child who is the subject of proceedings already begun under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989; or
+- (f) is accompanied by an affidavit that provides evidence of either of the following matters:
+  - (i) that at least 1 of the parties to the family dispute is unable to participate effectively in family dispute resolution:
+  - (ii) that at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to domestic violence by one of the other parties to the dispute.
+
+(5) A Registrar may refuse to accept for filing an application that is accompanied by an affidavit of the kind referred to in subsection (4)(f) if the affidavit does not provide sufficient evidence of either of the matters set out in subparagraphs (i) and (ii) of that paragraph.
+
+(6) A Registrar who is unsure, under subsection (5), whether to refuse to accept an application for filing may refer that application and accompanying affidavit to a Judge, and the Judge must determine whether the affidavit provides sufficient evidence of either of the matters set out in subsection (4)(f).
+
+<details><summary>Amendment history</summary>
+
+- Section 46E: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027371"></a>
+
+#### 46F Family dispute resolution after proceedings commenced
+
+(1) This section applies after an application has been made to a Family Court for—
+
+- (a) a direction under [section 46R](#DLM6027395); or
+- (b) a parenting order under [section 48](#DLM317610).
+
+(2) At any time before the application is finally determined, a Family Court Judge may direct the parties to attend family dispute resolution.
+
+(3) A direction under subsection (2) may only be made by a Judge if—
+
+- (a) the Judge considers that there is a reasonable prospect that family dispute resolution will assist the parties in reaching an agreement on the resolution of the matters in dispute; and
+- (b) the parties—
+  - (i) have not participated in family dispute resolution in the preceding 12 months; or
+  - (ii) have participated in family dispute resolution in the preceding 12 months but consent to the direction being made.
+
+(4) A direction under subsection (2) may be made only once.
+
+<details><summary>Amendment history</summary>
+
+- Section 46F: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
 ### Counselling
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 25 September 2013, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027380"></a>
+
+#### 46G Counselling after proceedings commenced
+
+(1) This section applies after an application has been made to a Family Court for—
+
+- (a) a direction under [section 46R](#DLM6027395); or
+- (b) a parenting order under [section 48](#DLM317610).
+
+(2) A Family Court Judge may direct the Registrar of the court to refer the parties to the application to counselling services for either or both of the following purposes:
+
+- (a) to improve the relationship between the parties:
+- (b) to encourage compliance with any direction or order made by the court.
+
+(3) A direction under subsection (2) may only be made by a Family Court Judge if the Judge considers that the provision of counselling services is the best means of assisting the parties with their relationship or the implementation of any decision of the court, or both of those matters.
+
+(4) A Family Court Judge may make a direction under subsection (2)—
+
+- (a) at any stage of the proceedings, including when making a final order; but
+- (b) once only.
+
+(5) On receipt of a direction under subsection (2), the Registrar must—
+
+- (a) arrange for the parties to be referred to a counsellor or an approved counselling organisation; and
+- (b) inform the parties accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 46G: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -1150,6 +1357,21 @@ In this section and [section 41](#DLM317477),—
 
 </details>
 
+<a id="DLM6027383"></a>
+
+#### 46J Duties of approved counselling organisation
+
+An approved counselling organisation to which any parties are referred under [section 46G(5)(a)](#DLM6027380) must—
+
+- (a) nominate a counsellor to provide counselling services to the parties; and
+- (b) arrange for the counsellor to meet with the parties.
+
+<details><summary>Amendment history</summary>
+
+- Section 46J: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
 <a id="DLM5649006"></a>
 
 #### 46K Appointment of counsellors
@@ -1161,6 +1383,141 @@ In this section and [section 41](#DLM317477),—
 <details><summary>Amendment history</summary>
 
 - Section 46K: inserted, on 25 September 2013, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027386"></a>
+
+#### 46L Privilege
+
+(1) This section applies to a statement a party makes to a counsellor for the purpose of enabling the counsellor to provide counselling services.
+
+(2) No evidence of the statement is admissible in any court or before any person acting judicially.
+
+(3) A counsellor commits an offence and is liable on conviction to a fine not exceeding $500 who discloses to any other person a statement made to the counsellor for the purpose of enabling the counsellor to provide counselling services.
+
+<details><summary>Amendment history</summary>
+
+- Section 46L: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027387"></a>
+
+#### 46M Number of sessions of counselling
+
+The maximum number of sessions of counselling to be carried out under [section 46G](#DLM6027380) must be determined in accordance with regulations made under [section 147(2)(ae)](#DLM317981) or, if no such regulations are made, by the Registrar of the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 46M: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027388"></a>
+
+#### 46N Counselling fees and expenses
+
+Fees in respect of counselling carried out under [section 46G](#DLM6027380), and reasonable expenses incurred, must—
+
+- (a) be determined in accordance with regulations made under [section 147(2)(af)](#DLM317981) or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 46N: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+### Parenting information programmes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027390"></a>
+
+#### 46O Judge may direct party to undertake parenting information programme
+
+(1) At any time after an application has been made to the court for a parenting order under [section 48](#DLM317610), a Family Court Judge may direct 1 or more parties to the application to attend a parenting information programme.
+
+(2) However, the Family Court Judge may not make a direction under subsection (1) in respect of a party if that party has undertaken a parenting information programme within the preceding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 46O: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+### Settlement conferences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027392"></a>
+
+#### 46P Purpose of settlement conferences
+
+The purpose of a settlement conference is to enable a Family Court Judge to—
+
+- (a) ascertain whether any or all of the issues in dispute between the parties can be settled; and
+- (b) settle those issues.
+
+<details><summary>Amendment history</summary>
+
+- Section 46P: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027393"></a>
+
+#### 46Q Settlement conferences
+
+(1) A Family Court Judge may, before the hearing of a proceeding, direct the Registrar to convene a settlement conference.
+
+(2) However, a settlement conference may be convened under subsection (1) on 1 occasion only, but may be adjourned at any time and to any place.
+
+(3) At a settlement conference, a Family Court Judge may, with the consent of the parties, make an order settling some or all of the issues in dispute between the parties.
+
+(4) Before a party consents to the making of an order, a Family Court Judge may advise that party to obtain legal advice.
+
+<details><summary>Amendment history</summary>
+
+- Section 46Q: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+### Guardianship disputes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027395"></a>
+
+#### 46R Disputes between guardians
+
+(1) If 2 or more guardians of a child are unable to agree on a matter concerning the exercise of their guardianship, any of them may apply to the court for its direction.
+
+(2) An application under subsection (1) must be made to a Family Court unless subsection (3) applies.
+
+(3) An application under subsection (1) must be made to the High Court, and the High Court has exclusive jurisdiction to settle the dispute, where,—
+
+- (a) under an order of the High Court, 2 or more persons are guardians of, or have the role of providing day-to-day care for, a child, and that order has not been removed into a Family Court under [section 127](#DLM317955); or
+- (b) a child is under the guardianship of the High Court.
+
+(4) On an application under subsection (1), the court may make any order relating to the matter that it thinks proper.
+
+<details><summary>Amendment history</summary>
+
+- Section 46R: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -1192,6 +1549,46 @@ In this section and [section 41](#DLM317477),—
 
 </details>
 
+<a id="DLM6027816"></a>
+
+#### 47A Mandatory statement in applications
+
+(1) This section applies to an application for a parenting order under [section 48](#DLM317610).
+
+(2) The application must include a statement made by or on behalf of the applicant for the order about whether and how the order can and should provide for any other person or persons to have the role of providing day-to-day care for, or contact with, the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: inserted, on 31 March 2014, by [section 11](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897319) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027817"></a>
+
+#### 47B Mandatory statement and evidence in applications
+
+(1) This section applies to—
+
+- (a) an application for a parenting order under [section 48](#DLM317610):
+- (b) an application to vary a parenting order under [section 56](#DLM317622).
+
+(2) The application must include a statement made by or on behalf of the applicant for the order—
+
+- (a) that the applicant has undertaken a parenting information programme within the preceding 2 years; or
+- (b) that the applicant is not required to undertake a parenting information programme because—
+  - (i) the applicant is unable to participate effectively in a parenting information programme; or
+  - (ii) the applicant is making the application without notice.
+
+(3) Evidence in support of a statement made under subsection (2)(a) or (b)(i) must be included in the application.
+
+(4) A Registrar may refuse to accept an application if the Registrar considers that the evidence provided does not adequately support the statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 47B: inserted, on 31 March 2014, by [section 11](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897319) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
 <a id="DLM317610"></a>
 
 #### 48 Parenting orders
@@ -1209,19 +1606,92 @@ In this section and [section 41](#DLM317477),—
 - (b) the duration and timing of that contact:
 - (c) any arrangements that are necessary or desirable to facilitate that contact.
 
-(4) A parenting order may be a final order or it may be an interim order that has effect until a specified date or event or until the court orders otherwise.
+(4) A parenting order (whether an interim parenting order or a final parenting order) may be made subject to any terms or conditions the court considers appropriate (for example, a condition requiring a party to enter into a bond).
 
-(5) A parenting order may also be subject to any other terms or conditions (including, without limitation, a condition requiring a party to enter into a bond) the court determines.
+(5) *\[Repealed\]*
 
-(6) This section is subject to [sections 50 to 52](#DLM317612) and [60](#DLM317639).
+(6) *\[Repealed\]*
 
 1968 No 63 ss 11, 15, 16
 
+<details><summary>Amendment history</summary>
+
+- Section 48(4): replaced, on 31 March 2014, by [section 12](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574205) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 48(5): repealed, on 31 March 2014, by [section 12](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574205) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 48(6): repealed, on 31 March 2014, by [section 12](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574205) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
 <a id="DLM317611"></a>
 
-#### 49 Applications to include statement on others’ involvement
+#### 49 Interim parenting orders
 
-An application for a parenting order must include a statement made by or on behalf of the applicant for the order about whether and how the order can and should provide for any other person or persons to have the role of providing day-to-day care for, or contact with, the child.
+(1) At any time before an application for a parenting order is finally determined in a court, a Judge may make an interim parenting order that has effect until—
+
+- (a) a specified date; or
+- (b) a specified event; or
+- (c) it is replaced by—
+  - (i) another interim order; or
+  - (ii) a final order.
+
+(2) However, a Judge must not make an interim order unless the Judge is satisfied that an interim order serves the welfare and best interests of the child better than a final order.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: replaced, on 31 March 2014, by [section 13](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897323) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027830"></a>
+
+#### 49A Interim parenting order where parent does not have day-to-day care for, or contact with, child
+
+(1) This section applies if—
+
+- (a) an interim parenting order is made; and
+- (b) the parents of the child in respect of whom the interim parenting order is made are parties to the order; and
+- (c) under the interim parenting order, one of the parents has neither the role of providing day-to-day care for nor contact with the child.
+
+(2) If this section applies, the court must, as soon as practicable, assign a hearing date that is not more than 3 months after the date of the interim parenting order, and at the hearing on that date the court may replace the interim order with—
+
+- (a) a further interim order; or
+- (b) a final parenting order.
+
+<details><summary>Amendment history</summary>
+
+- Section 49A: inserted, on 31 March 2014, by [section 13](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897323) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027831"></a>
+
+#### 49B Interim parenting order may become final order on specified date
+
+(1) When making an interim parenting order that has effect until a specified date (the **specified date**), a Family Court Judge may direct that the interim parenting order is to become a final parenting order on the specified date unless before that date a party to the proceeding or any lawyer appointed under [section 7](#DLM317243) notifies the court that he or she wishes to be heard.
+
+(2) If a party to the proceeding or any lawyer appointed under [section 7](#DLM317243) does not, before the specified date, notify the court that he or she wishes to be heard, the interim parenting order becomes a final parenting order on the specified date.
+
+(3) When an interim parenting order becomes a final parenting order under subsection (2), the final parenting order comes into effect immediately.
+
+<details><summary>Amendment history</summary>
+
+- Section 49B: inserted, on 31 March 2014, by [section 13](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897323) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027833"></a>
+
+#### 49C Final parenting orders
+
+(1) At any time during a proceeding, a Judge may make a final parenting order if the parties consent.
+
+(2) When an application for a parenting order is finally determined by the court, a Judge must make a final parenting order.
+
+<details><summary>Amendment history</summary>
+
+- Section 49C: inserted, on 31 March 2014, by [section 13](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897323) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317612"></a>
 
@@ -1246,13 +1716,14 @@ An application for a parenting order must include a statement made by or on beha
 
 (2) The court must consider whether the order should be subject to conditions imposed for the purpose of protecting the safety of person B while person A’s contact with the child takes place (including while the child is being collected from, or returned to, person B).
 
-(3) This section does not limit [section 48(4) or (5)](#DLM317610) or [section 60](#DLM317639).
+(3) *\[Repealed\]*
 
 1968 No 63 s 15(2B)
 
 <details><summary>Amendment history</summary>
 
 - Section 51(1)(b): amended, on 16 November 2011, by [section 6](../2011/59-care-of-children-amendment-act-2011.md#DLM3315009) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 51(3): repealed, on 31 March 2014, by [section 14](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897326) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -1309,7 +1780,7 @@ If a court proposes to make a parenting order that does not give a parent the ro
   - (i) the effect of the order (for example, of the obligations the order creates); and
   - (ii) any processes for the monitoring and review of the order, and the means by which the order can be varied or discharged; and
   - (iii) the consequences that may follow if the order is not complied with; and
-- (b) without limiting paragraph (a), must be accompanied by general information, in the prescribed form, about the matters stated in paragraph (a)(i) to (iii).
+- (b) without limiting paragraph (a), must be accompanied by general information, in a form approved by the Secretary, about the matters stated in paragraph (a)(i) to (iii).
 
 (2) A lawyer acting for, or other person representing, a party to an order under [section 48(1)](#DLM317610) must explain to the party the effect of the order.
 
@@ -1320,6 +1791,12 @@ If a court proposes to make a parenting order that does not give a parent the ro
 (5) A failure to comply with a requirement imposed by this section does not affect the validity of the order concerned.
 
 1989 No 24 [s 10](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149449); 1995 No 86 [s 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1)(b): amended, on 31 March 2014, by [section 15](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574208) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317622"></a>
 
@@ -1349,203 +1826,84 @@ If a court proposes to make a parenting order that does not give a parent the ro
 
 <a id="DLM317624"></a>
 
-#### 57 Procedure if child’s parents are parties to interim order
+#### 57 Variation of final parenting order by consent memorandum instead of application
 
-(1) If the parents of a child are parties to an interim order and, under the order, each of them has either the role of providing day-to-day care for, or contact with, the child,—
+(1) This section applies if the parties to a final parenting order made under this Act agree to a variation of the order, or to a variation of any term or condition to which the order is subject (the **proposed variation**).
 
-- (a) the order ceases to have effect (if it has not ceased to have effect sooner) on the following date:
-  - (i) the date that is 1 year after the day on which the order is made (the **specified date**); or
-  - (ii) a later date the court appoints, before or after the specified date, on an application for the purpose under this subsection before the specified date; and
-- (b) the parents must take all reasonable steps to obtain a final order as soon as practicable.
+(2) A party to the final parenting order may, instead of applying under [section 56](#DLM317622) for a variation of the order, file a consent memorandum seeking an order in terms of the proposed variation.
 
-(2) In making an order as to costs, the court may have regard to a failure to comply with subsection (1)(b); but nothing in this subsection limits the court’s powers under [section 142](#DLM317975).
+(3) The consent memorandum must—
 
-(3) The court must, as soon as practicable, assign a date that is within the next 3 months as the date for a hearing on whether a final order should be substituted for the interim order if—
+- (a) set out the proposed variation; and
+- (b) state that all persons affected by the final parenting order (other than children) agree to the proposed variation; and
+- (c) be signed by all parties.
 
-- (a) an interim order is made on an application with notice or an application without notice; and
-- (b) the parents of a child are parties to the order and, under it, one of them (**parent A**) has neither the role of providing day-to-day care for, nor contact with, the child.
-
-(4) However, if the interim order referred to in subsection (3)(a) was made on an application without notice, parent A may notify the court that he or she wishes to be heard on whether a final order should be substituted for that interim order and, if he or she does so, the Registrar of the court must, as soon as practicable, assign a hearing date that is—
-
-- (a) as soon as practicable; and
-- (b) unless there are special circumstances, within 42 days after parent A’s notice is received by the court.
-
-(5) In this section, **interim order** means—
-
-- (a) an interim parenting order under [section 48(1)](#DLM317610); or
-- (b) an interim order under [section 53(2)](#DLM317617).
-
-1995 No 86 [s 76(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+(4) On the filing of a consent memorandum, the Registrar may make and seal an order varying the final parenting order in terms of the proposed variation set out in the memorandum.
 
 <details><summary>Amendment history</summary>
 
-- Section 57(5)(b): amended, on 16 November 2011, by [section 8](../2011/59-care-of-children-amendment-act-2011.md#DLM3315011) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 57: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
-### Cases involving violence
+### Supervised contact
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317629"></a>
 
 #### 58 Interpretation
 
-In this section and [sections 59 to 62](#DLM317638), unless the context otherwise requires,—
-
-**allegation of violence**, in relation to a party to proceedings, means an allegation that that party has physically or sexually abused—
-
-- (a) another party to the proceedings; or
-- (b) a child who is the subject of the proceedings; or
-- (c) a child of the family
+In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 **approved provider** means a supervised contact service provider who is—
 
 - (a) approved—
-  - (i) by the chief executive as a Community Service under [section 403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Children, Young Persons, and Their Families Act 1989; or
+  - (i) by the chief executive as a community service under [section 403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Children, Young Persons, and Their Families Act 1989; or
   - (ii) by the Secretary; or
   - (iii) by an officer of the court appointed under [section 8(2)](../1980/161-family-courts-act-1980.md#DLM42273) of the Family Courts Act 1980; and
 - (b) nominated by the court or Registrar for the particular case
 
-**child of the family**, in relation to any proceedings, means—
-
-- (a) a child of the applicant and the respondent, or of either of them; or
-- (b) any child who was a member of the family of the applicant and the respondent, or either of them, immediately before the commencement of the proceedings
-
-**protection order** means—
-
-- (a) a protection order, including a temporary protection order, made under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
-- (b) a protection order made under [section 123B](../2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002
-
-**supervised contact** means direct (that is, face to face) contact between a party and a child, being contact that occurs—
+**supervised contact** means direct (that is, face-to-face) contact between a party and a child, being contact that occurs—
 
 - (a) under the supervision of an approved provider; or
-- (b) in the immediate presence of a person approved by the court (for example, a relative, a friend of the family of the child, or any other person whom the court considers suitable)
-
-**violent party** means a party to the proceedings against whom—
-
-- (a) there is currently in force a protection order for the protection of any of the following persons:
-  - (i) another party to the proceedings:
-  - (ii) a child who is the subject of the proceedings:
-  - (iii) a child of the family; or
-- (b) an allegation of violence is made that, on the basis of the evidence presented by, or on behalf of, the parties to the proceedings (without the court being required to make inquiries on its own initiative), the court is satisfied is proved
-
-1968 No 63 s 16A
+- (b) in the immediate presence of a person approved by the court (for example, a relative, a friend of the family of the child, or any other person whom the court considers suitable).
 
 <details><summary>Amendment history</summary>
 
-- Section 58 **allegation of violence**: inserted, on 16 November 2011, by [section 9(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 58 **approved provider**: substituted, on 18 May 2009, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
-- Section 58 **protection order**: inserted, on 16 November 2011, by [section 9(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 58 **violence**: repealed, on 16 November 2011, by [section 9(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 58 **violent party**: added, on 16 November 2011, by [section 9(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315012) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 58: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
 <a id="DLM317638"></a>
 
-#### 59 Application of section 60
+#### 59 Court may order supervised contact
 
-(1) [Section 60](#DLM317639) applies to proceedings—
+(1) This section applies if the court—
 
-- (a) relating to an application under this Act for any of the following:
-  - (i) an order about the person or persons who have the role of providing day-to-day care for a child:
-  - (ii) an order about contact with a child:
-  - (iii) the variation or discharge of, or of any condition of, an order in subparagraph (i) or subparagraph (ii); and
-- (b) in which there is a violent party.
+- (a) is making or varying a parenting order determining the time or times when a person may have contact with a child; and
+- (b) is not satisfied that the child will be safe with that person.
 
-(2) [Section 60](#DLM317639) applies to proceedings specified in subsection (1) whether or not those proceedings also relate to any other matter (whether arising under this Act or any other enactment).
+(2) The court may make an order for supervised contact between the child and that person, and, if it does so, the court must specify in the order whether the supervised contact is to occur—
 
-1968 No 63 s 16B(1), (2)
+- (a) under the supervision of an approved provider; or
+- (b) in the immediate presence of a person approved by the court (for example, a relative, a friend of the family of the child, or any other person whom the court considers suitable).
 
 <details><summary>Amendment history</summary>
 
-- Section 59 heading: substituted, on 16 November 2011, by [section 10(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315020) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 59(1)(b): substituted, on 16 November 2011, by [section 10(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315020) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 59: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
 <a id="DLM317639"></a>
 
-#### 60 Procedure for dealing with proceedings in section 59(1)
+#### 60 Costs of formal supervised contact
 
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) In proceedings to which this section applies in accordance with section 59 (the **proceedings**), the court must not make—
-
-- (a) an order giving the violent party the role of providing day-to-day care for the child to whom the proceedings relate; or
-- (b) any order allowing the violent party contact (other than supervised contact) with that child.
-
-(3A) Subsection (3) is subject to subsection (4).
-
-(4) In the situation in subsection (3), the court may make an order in subsection (3)(a) or (b) if, after complying with [section 61](#DLM317642), the court is satisfied that the child will be safe while the violent party—
-
-- (a) provides day-to-day care for the child; or (as the case may be)
-- (b) has contact with the child.
-
-(5) If, in the situation in subsection (3), the court is not satisfied as provided in subsection (4), it may make an order for supervised contact between the child and the violent party, and, if it does so, the court must specify in the order whether the supervised contact is to occur—
-
-- (a) under the supervision of an approved provider; or
-- (b) in the immediate presence of a person approved by the court (for example, a relative, a friend of the family of the child, or any other person whom the court considers suitable).
-
-(6) *\[Repealed\]*
-
-1968 No 63 s 16B(2)–(6)
-
-<details><summary>Amendment history</summary>
-
-- Section 60(1): repealed, on 16 November 2011, by [section 11(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 60(2): repealed, on 16 November 2011, by [section 11(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 60(3): substituted, on 16 November 2011, by [section 11(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 60(3A): inserted, on 16 November 2011, by [section 11(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
-- Section 60(6): repealed, on 16 November 2011, by [section 11(3)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315021) of the Care of Children Amendment Act 2011 (2011 No 59).
-
-</details>
-
-<a id="DLM317642"></a>
-
-#### 61 Matters relevant to question in section 60(4)
-
-In considering, for the purposes of [section 60(4)](#DLM317639), whether a child will be safe if a violent party provides day-to-day care for, or has contact (other than supervised contact) with, the child, the court must, so far as is practicable, have regard to the following matters:
-
-- (a) the nature and seriousness of the violence used:
-- (b) how recently the violence occurred:
-- (c) the frequency of the violence:
-- (d) the likelihood of further violence occurring:
-- (e) the physical or emotional harm caused to the child by the violence:
-- (f) whether the other party to the proceedings—
-  - (i) considers that the child will be safe while the violent party provides day-to-day care for, or has contact with, the child; and
-  - (ii) consents to the violent party providing day-to-day care for, or having contact (other than supervised contact) with, the child:
-- (g) any views the child expresses on the matter (as required by [section 6](#DLM317242)):
-- (h) any steps taken by the violent party to prevent further violence occurring:
-- (i) all other matters the court considers relevant.
-
-1968 No 63 s 16B(5)
-
-<a id="DLM4169376"></a>
-
-#### 61A Court may make orders to ensure safety of child in other cases
-
-(1) This section applies if—
-
-- (a) there are proceedings before the court relating to any of the kinds of application specified in [section 59(1)(a)](#DLM317638); and
-- (b) [section 60](#DLM317639) does not apply to the proceedings because—
-  - (i) the court is not satisfied that an allegation of violence (as defined in [section 58](#DLM317629)) is proved; and
-  - (ii) there is not otherwise a violent party (as defined in [section 58](#DLM317629)) to the proceedings.
-
-(2) If the court is satisfied that there is a real risk to the safety of a child, the court may make any order under this Act that it thinks fit in order to ensure the safety of the child.
-
-<details><summary>Amendment history</summary>
-
-- Section 61A: inserted, on 16 November 2011, by [section 12](../2011/59-care-of-children-amendment-act-2011.md#DLM3315030) of the Care of Children Amendment Act 2011 (2011 No 59).
-
-</details>
-
-<a id="DLM317643"></a>
-
-#### 62 Costs of formal supervised contact
-
-(1) This section applies only to supervised contact that is ordered under [section 60(5)](#DLM317639) and supervised by an approved provider.
+(1) This section applies only to supervised contact that is ordered under [section 59](#DLM317638) and supervised by an approved provider.
 
 (2) The number of sessions of the contact that will be funded out of public money must be determined in accordance with regulations made under [section 147(2)(a)](#DLM317981) or, in the absence of regulations of that kind, by the Registrar or the court.
 
@@ -1554,7 +1912,47 @@ In considering, for the purposes of [section 60(4)](#DLM317639), whether a child
 - (a) must be determined in accordance with regulations made under [section 147(2)(b)](#DLM317981) or, in the absence of regulations of that kind, by the Registrar or the court; and
 - (b) are payable out of public money appropriated by Parliament for the purpose.
 
-1980 No 94 [ss 12A](../1980/94-family-proceedings-act-1980.md#DLM40203), [12B](../1980/94-family-proceedings-act-1980.md#DLM40205)
+<details><summary>Amendment history</summary>
+
+- Section 60: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM317642"></a>
+
+#### 61 Matters relevant to question in section 60(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 61: repealed, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4169376"></a>
+
+#### 61A Court may make orders to ensure safety of child in other cases
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: repealed, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM317643"></a>
+
+#### 62 Costs of formal supervised contact
+
+<details><summary>Amendment history</summary>
+
+- Section 62: repealed, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+*\[Repealed\]*
 
 ### Making parenting orders work
 
@@ -1562,20 +1960,13 @@ In considering, for the purposes of [section 60(4)](#DLM317639), whether a child
 
 #### 63 Purpose and overview of sections 64 to 80
 
-(1) The purpose of [sections 64 to 80](#DLM317646) is to provide to the court, and to parties to a parenting order, a range of options for making the order work.
+<details><summary>Amendment history</summary>
 
-(2) To that end, [sections 64 to 80](#DLM317646)—
+- Section 63: repealed, on 31 March 2014, by [section 17](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897337) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
-- (a) provide for the parties to request counselling to resolve a dispute over observing and carrying out the order:
-- (b) provide for the court to make orders of various kinds, or to respond in various other ways, if a dispute over contravention of a parenting order is not resolved by the parties themselves:
-- (c) make it an offence for a party to the parenting order to intentionally—
-  - (i) contravene the order; or
-  - (ii) prevent compliance with the order:
-- (d) make it an offence to knowingly resist or obstruct the execution of—
-  - (i) a warrant to enforce the role of providing day-to-day care for, or an order for contact with, a child; or
-  - (ii) a warrant relating to preventing removal of a child from New Zealand:
-- (e) make it an offence to knowingly fail or refuse to afford immediate entrance to (all or a part of) any premises to a person executing a warrant of that kind:
-- (f) make it an offence in certain circumstances to take or attempt to take a child out of New Zealand.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM317646"></a>
 
@@ -1583,54 +1974,53 @@ In considering, for the purposes of [section 60(4)](#DLM317639), whether a child
 
 (1) In determining whether to make an order or to issue a warrant or to respond in another way under any of [sections 68 to 77](#DLM317651), the court must (as required by [section 4](#DLM317240)) consider whether the order or other response would serve the welfare and best interests of the child who is the subject of the parenting order concerned.
 
-(2) The court must, unless the circumstances are exceptional, make orders or issue warrants under any of [sections 70 to 77](#DLM317653) only as a matter of last resort.
+(2) *\[Repealed\]*
 
 (3) The court may not make orders or issue warrants under any of [sections 72 to 77](#DLM317658) contrary to the views of a child of or over the age of 16 years, unless the circumstances are exceptional.
 
 1968 No 63 s 23(1), (1A)
 
+<details><summary>Amendment history</summary>
+
+- Section 64(2): repealed, on 31 March 2014, by [section 18](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897338) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
 <a id="DLM317647"></a>
 
 #### 65 Request for counselling
 
-(1) A party to a parenting order (or to an agreement of the kind described in [section 40(2)](#DLM317476)) may ask a Registrar of a Family Court to arrange counselling in respect of a dispute arising from another party to the order (or to the agreement) contravening or appearing to contravene the order (or the agreement).
+<details><summary>Amendment history</summary>
 
-(2) If 2 or more guardians of a child are unable to agree on a matter concerning the exercise of their guardianship, any of them may ask a Registrar of a Family Court to arrange counselling in respect of their dispute.
+- Section 65: repealed, on 31 March 2014, by [section 19](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897339) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM317648"></a>
 
 #### 66 Procedure for request under section 65(1) or (2)
 
-The following sections of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) apply, with the following and all other necessary modifications, to a request under [section 65(1) or (2)](#DLM317647) as if the request were one under [section 9(1)](../1980/94-family-proceedings-act-1980.md#DLM40085) of that Act by a party to a marriage, civil union, or de facto relationship for counselling in respect of the marriage, civil union, or de facto relationship:
-
-- (a) [section 9(2)](../1980/94-family-proceedings-act-1980.md#DLM40085) (which requires the Registrar to whom the request is made, on the person making the request completing the prescribed form, to arrange for the matter to be referred to a counsellor):
-- (b) [section 11](../1980/94-family-proceedings-act-1980.md#DLM40094) (which relates to the procedure the counsellor must follow on being referred the matter), except that the reference in subsection (2)(a) to whether or not the parties wish to resume or continue the marriage, civil union, or de facto relationship must be read as a reference to whether or not the parties to the parenting order (or the agreement), or the 2 or more guardians, have resolved the dispute:
-- (c) [section 12](../1980/94-family-proceedings-act-1980.md#DLM40200) (which relates to the counsellor’s duties in relation to reconciliation or conciliation):
-- (d) [section 12A](../1980/94-family-proceedings-act-1980.md#DLM40203) (which relates to the number of sessions of counselling):
-- (e) [section 12B](../1980/94-family-proceedings-act-1980.md#DLM40205) (which relates to counselling fees and expenses).
-
 <details><summary>Amendment history</summary>
 
-- Section 66: amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
-- Section 66(b): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 66: repealed, on 31 March 2014, by [section 19](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897339) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM317650"></a>
 
 #### 67 Registrar may decline requests for counselling and recommend instead applications under section 68
 
-(1) The Registrar may decline a request under [section 65(1)](#DLM317647) that relates to a parenting order if he or she considers that arranging for the matter to be referred to a counsellor is unlikely to help the parties to resolve the dispute.
+<details><summary>Amendment history</summary>
 
-(2) Without limiting the discretion in subsection (1), in exercising that discretion the Registrar must have regard to whether a party to the order has used violence (as defined in [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995) against—
+- Section 67: repealed, on 31 March 2014, by [section 19](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897339) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
-- (a) another party to the order; or
-- (b) a child in the care of another party to the order; or
-- (c) both.
+</details>
 
-(3) In declining a request under subsection (1), the Registrar may recommend that any or all of the parties to the order make an application under [section 68](#DLM317651).
-
-(4) This section overrides [sections 65](#DLM317647) and [66](#DLM317648).
+*\[Repealed\]*
 
 <a id="DLM317651"></a>
 
@@ -1655,11 +2045,11 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 <a id="DLM317652"></a>
 
-#### 69 Court may require parties to attend for counselling or for hearing of application under section 68
+#### 69 Court may require parties to attend for hearing of application under section 68
 
 (1) On an application for the purpose or on its own initiative, the court may issue a summons requiring a person to attend at a time and place to be specified in the summons if the person fails to comply with—
 
-- (a) a request under [section 11(1)(b)](../1980/94-family-proceedings-act-1980.md#DLM40094) of the Family Proceedings Act 1980 (as modified and applied by [section 66(b)](#DLM317648) of this Act) that the person attend before a counsellor; or
+- (a) *\[Repealed\]*
 - (b) a request under [section 68(4)(b)](#DLM317651) to attend the hearing of an application under section 68.
 
 (2) [Section 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) of the Criminal Procedure Act 2011 applies to a summons under this section as if it were a witness summons issued under that section.
@@ -1668,6 +2058,8 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 <details><summary>Amendment history</summary>
 
+- Section 69 heading: amended, on 31 March 2014, by [section 20(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897340) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 69(1)(a): repealed, on 31 March 2014, by [section 20(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897340) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 69(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1833,8 +2225,8 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 <details><summary>Amendment history</summary>
 
-- Section 76(1): substituted, on 20 September 2007, by [section 4(1)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
-- Section 76(3): substituted, on 20 September 2007, by [section 4(2)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
+- Section 76(1): replaced, on 20 September 2007, by [section 4(1)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
+- Section 76(3): replaced, on 20 September 2007, by [section 4(2)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
 - Section 76(6): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1876,7 +2268,7 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 - Section 77(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 77(2): amended, on 16 November 2011, by [section 13(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 77(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 77(3)(c): substituted, on 16 November 2011, by [section 13(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 77(3)(c): replaced, on 16 November 2011, by [section 13(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 77(3A): inserted, on 16 November 2011, by [section 13(3)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
 
 </details>
@@ -1921,19 +2313,27 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 <a id="DLM317668"></a>
 
-#### 78 Contravening parenting order
+#### 78 Contravening parenting or guardianship order
 
-(1) Every person commits an offence and is liable on conviction to the penalty stated in subsection (2) who, without reasonable excuse and with intent to prevent a parenting order from being complied with, contravenes, or prevents compliance with, the parenting order.
+(1) A person commits an offence who, without reasonable excuse, intentionally—
 
-(2) The penalty is imprisonment for a term not exceeding 3 months, or a fine not exceeding $2,500.
+- (a) contravenes—
+  - (i) a parenting order; or
+  - (ii) a guardianship order made under [section 40](#DLM317476) or [46R](#DLM6027395); or
+- (b) prevents compliance with—
+  - (i) a parenting order; or
+  - (ii) a guardianship order made under [section 40](#DLM317476) or [46R](#DLM6027395).
+
+(2) A person who commits an offence under subsection (1) is liable on conviction to—
+
+- (a) a term of imprisonment not exceeding 3 months; or
+- (b) a fine not exceeding $2,500.
 
 (3) Nothing in this section limits the power of a court to punish a person for contempt of court.
 
-1968 No 63 s 20A
-
 <details><summary>Amendment history</summary>
 
-- Section 78(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 78: replaced, on 31 March 2014, by [section 21](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897341) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -2323,11 +2723,17 @@ Subject to Articles 39 and 40 of the Convention, for the purposes of this subpar
 - (c) that at the time of the removal those rights of custody were actually being exercised by that person, or would have been so exercised but for the removal; and
 - (d) that the child was habitually resident in New Zealand immediately before the removal.
 
-(2) Every application under subsection (1) must be in the form prescribed by rules made under, or referred to in, [section 146](#DLM317980).
+(2) Every application under subsection (1) must be in a form approved by the Secretary.
 
 (3) If the Authority is satisfied that an application made under subsection (1) is in accordance with the requirements of the Convention, the Authority must take on behalf of the applicant any action required to be taken by the Authority under the Convention.
 
 1991 No 19 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 102(2): replaced, on 31 March 2014, by [section 22](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574209) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317926"></a>
 
@@ -2498,11 +2904,17 @@ A court that has jurisdiction under this subpart may, if requested by the Centra
 - (b) that the child is habitually resident in a Contracting State; and
 - (c) that the child is present in the Contracting State other than New Zealand.
 
-(2) Every application under subsection (1) must be in the form prescribed by rules made under, or referred to in, [section 146](#DLM317980).
+(2) Every application under subsection (1) must be in a form approved by the Secretary.
 
 (3) If the Authority is satisfied that an application made under subsection (1) is in accordance with the requirements of the Convention, the Authority must take on behalf of the applicant any action required to be taken by the Authority under the Convention.
 
 1991 No 19 s 19
+
+<details><summary>Amendment history</summary>
+
+- Section 112(2): replaced, on 31 March 2014, by [section 23](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574210) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317937"></a>
 
@@ -2754,7 +3166,7 @@ Nothing in this subpart prevents a court, at any time, from making an order for 
 
 (2) A Family Court must not entertain an application in respect of a child (except an application specified in subsection (3))—
 
-- (a) if an order of the High Court about the guardianship of, or about the role of providing day-to-day care for, or about contact with, the child (other than an order under [section 44](#DLM317490)) is in force, and has not been removed into a Family Court under [section 127](#DLM317955); or
+- (a) if an order of the High Court about the guardianship of, or about the role of providing day-to-day care for, or about contact with, the child (other than an order under [section 46R](#DLM6027395)) is in force, and has not been removed into a Family Court under [section 127](#DLM317955); or
 - (b) if the child is under the guardianship of the High Court.
 
 (3) Despite subsection (2), a Family Court may entertain—
@@ -2769,6 +3181,12 @@ Nothing in this subpart prevents a court, at any time, from making an order for 
 (6) Nothing in this section limits the power of a Family Court to punish a person for contempt of court.
 
 1968 No 63 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 125(2)(a): amended, on 31 March 2014, by [section 24](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574211) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317953"></a>
 
@@ -2823,9 +3241,13 @@ Nothing in this subpart prevents a court, at any time, from making an order for 
 
 #### 128 Evidence
 
-In all proceedings under this Act (other than criminal proceedings, but including appeals or any other proceedings), the court may receive any evidence that it thinks fit, whether or not it is otherwise admissible in a court of law.
+<details><summary>Amendment history</summary>
 
-1968 No 63 s 28
+- Section 128: repealed, on 31 March 2014, by [section 17A(b)](../1980/161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM317958"></a>
 
@@ -2857,36 +3279,66 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 <a id="DLM317960"></a>
 
-#### 130 Counsel to assist court
+#### 130 Appointment of lawyer to assist court
 
-(1) In proceedings before it under this Act (other than criminal proceedings), a court may appoint, or direct the Registrar of the court to appoint, a lawyer to assist the court.
+In any proceedings under this Act (other than criminal proceedings), a court may—
 
-(2) The lawyer may call a person as a witness in the proceedings, and may cross-examine witnesses called by a party to the proceedings or by the court.
-
-1968 No 63 s 30(1)(a), (3)
+- (a) appoint a lawyer to assist the court; or
+- (b) direct the Registrar of the court to appoint a lawyer to assist the court.
 
 <details><summary>Amendment history</summary>
 
-- Section 130(1): amended, on 18 May 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
+- Section 130: replaced, on 31 March 2014, by [section 25](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897343) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
 <a id="DLM317961"></a>
 
-#### 131 Costs of court-appointed counsel
+#### 131 Fees and expenses of lawyer appointed under section 7 or 130
 
-(1) Fees for professional services provided by lawyers appointed under [section 7(1)](#DLM317243) or [section 130(1)](#DLM317960), and reasonable expenses incurred,—
+(1) The fees and expenses of a lawyer appointed under [section 7](#DLM317243) or [130](#DLM317960) must—
 
-- (a) may be determined in accordance with regulations made under [section 147(2)(c)](#DLM317981); and
-- (b) are payable out of public money appropriated by Parliament for the purpose.
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(2) The bill of costs rendered by a lawyer appointed under [section 7(1)](#DLM317243) or [section 130(1)](#DLM317960) must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may tax the bill of costs.
+(2) An invoice rendered by a lawyer appointed under [section 7](#DLM317243) or [130](#DLM317960) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
 
-(3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the bill may, within 14 days after the date of the decision, apply to a Judge of the court to review the decision; and the Judge may on the application make any order varying or confirming the decision the Judge considers fair and reasonable.
+(3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
-(4) Despite subsection (1), the court may, if it thinks proper, order a party to the proceedings to refund to the Crown an amount the court specifies in respect of any fees and expenses paid under subsection (1), and the amount ordered to be refunded is a debt due to the Crown by that party and, in default of payment of the amount, payment of it may be enforced, by order of a District Court or the High Court as the case may require, in the same manner as a judgment of that court.
+(4) Where in any proceedings a lawyer has been appointed under [section 7](#DLM317243) or [130](#DLM317960) and the fees and expenses relating to that appointment have been paid under subsection (1), the court must make an order under [section 135A](#DLM6028012), unless the court declines to do so in accordance with that section.
 
-1968 No 63 s 30(4)–(7)
+(5) However, no order under [section 135A](#DLM6028012) may be made—
+
+- (a) in any proceedings commenced by an application under [section 105](#DLM317928) or a request under [section 111](#DLM317934); or
+- (b) against—
+  - (i) the Crown, whether acting through the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or otherwise; or
+  - (ii) a person in whose custody the child concerned has been placed pursuant to an order made under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (c) in respect of an appointment under [section 130](#DLM317960), where a lawyer has been appointed under that section to provide to the court independent advice on any complex legal issue.
+
+<details><summary>Amendment history</summary>
+
+- Section 131: replaced, on 31 March 2014, by [section 26](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5242823) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6027885"></a>
+
+#### 131A Advice from chief executive or social worker
+
+(1) For the purpose of expediting an application for a guardianship order or parenting order, a Registrar, on his or her own initiative, may—
+
+- (a) refer the application to the chief executive; and
+- (b) request the chief executive to provide brief written advice on the nature and extent of any involvement that the department has had with the parties.
+
+(2) On receipt of a request for advice made under subsection (1), the chief executive or a social worker must provide the advice.
+
+(3) The Registrar must refer advice received under subsection (2) to the Family Court Judge who is considering the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 131A: inserted, on 31 March 2014, by [section 27](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5242825) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317962"></a>
 
@@ -2902,27 +3354,119 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 #### 133 Reports from other persons
 
-(1) This section applies to the following applications:
+**Definitions**
 
-- (a) an application for guardianship:
-- (b) an application for a parenting order (other than an application for an interim order about the role of providing day-to-day care for a child):
-- (c) an application under [section 105(1)](#DLM317928).
+(1) In this section,—
 
-(2) If satisfied that it is necessary for the proper disposition of an application, the court may—
+**application**—
 
-- (a) request a person whom the court considers qualified for the purpose to prepare a written cultural, medical, psychiatric, or psychological report on the child who is the subject of the application; or
-- (b) direct the Registrar of the court to request a person whom the Registrar considers qualified for the purpose to prepare a written cultural, medical, psychiatric, or psychological report on the child who is the subject of the application.
+- (a) means—
+  - (i) an application for guardianship; or
+  - (ii) an application for a parenting order; or
+  - (iii) an application under [section 105(1)](#DLM317928); but
+- (b) does not include an application for an interim order about the role of providing day-to-day care for a child
 
-(3) A cultural report on the child who is the subject of the application may address any aspect or aspects of that child’s cultural background (for example, that child’s religious denomination and practice).
+**approval** means an approval under subsection (10)
 
-(4) In deciding whether to request a report or to direct the Registrar of the court to request a report, the court must, if the wishes of the parties are known to the court or can be speedily ascertained, have regard to those wishes.
+**cultural report** means a report that is about the child who is the subject of an application and that covers an aspect or aspects of the child’s cultural background, including the child’s religious denomination and practice
 
-1968 No 63 s 29A(1), (2)
+**materials** means—
+
+- (a) the psychological report; and
+- (b) the report writer's notes; and
+- (c) other materials the report writer used in preparing the psychological report
+
+**medical report** means a medical report that is about the child who is the subject of an application
+
+**psychiatric report** means a psychiatric report that is about the child who is the subject of an application
+
+**psychological report** means a report that is about the child who is the subject of an application and that covers any or all of the following matters:
+
+- (a) how current arrangements for the child’s care are working for the child:
+- (b) the child’s relationship with each party, including, if appropriate, the child's attachment to each party:
+- (c) the child's relationship with other significant persons in the child's life:
+- (d) the effect or likely effect on the child of each party's parenting skills:
+- (e) the effect or likely effect on the child of the parties' ability or otherwise to co-operate in the parenting of the child:
+- (f) the advantages and disadvantages for the child of the options for the care of the child:
+- (g) any matter that the court specifies under subsection (5)(b)(ii)
+
+**report writer** means—
+
+- (a) the person requested under subsection (2) to prepare a report:
+- (b) the psychologist requested under subsection (5) to prepare a report
+
+**second opinion** means—
+
+- (a) a critique of a psychological report; and
+- (b) a report covering the same matters as those covered by a psychological report.
+
+**Court's power to obtain cultural reports, medical reports, or psychiatric reports**
+
+(2) To obtain a written cultural report, medical report, or psychiatric report, the court may—
+
+- (a) request a person whom the court considers qualified for the purpose to prepare one; or
+- (b) direct the Registrar to request a person whom the Registrar considers qualified for the purpose to prepare one.
+
+(3) The court may act under subsection (2) only if satisfied that—
+
+- (a) the information that the report will provide is essential for the proper disposition of the application; and
+- (b) the report is the best source of the information, having regard to the quality, timeliness, and cost of other sources; and
+- (c) the proceedings will not be unduly delayed by the time taken to prepare the report; and
+- (d) any delay in the proceedings will not have an unacceptable effect on the child.
+
+(4) If the court is entitled by subsection (3) to act under subsection (2) and if the court knows the parties' wishes about the obtaining of a report or can speedily ascertain them, the court must have regard to the parties' wishes before deciding whether or not to act under subsection (2).
+
+**Court's power to obtain psychological reports**
+
+(5) To obtain a written psychological report,—
+
+- (a) the court may—
+  - (i) request a psychologist whom the court considers qualified for the purpose to prepare one; or
+  - (ii) direct the Registrar to request a psychologist whom the Registrar considers qualified for the purpose to prepare one; and
+- (b) the court—
+  - (i) must specify which of the matters listed in paragraphs (a) to (f) of the definition of psychological report in subsection (1) that the report is to cover; and
+  - (ii) may specify any matter not listed in paragraphs (a) to (f) of the definition of psychological report in subsection (1) that the report is to cover.
+
+(6) The court may act under subsection (5) only if—
+
+- (a) the court is satisfied that the information that the psychological report will provide is essential for the proper disposition of the application; and
+- (b) the court is satisfied that the psychological report is the best source of the information, having regard to the quality, timeliness, and cost of other sources; and
+- (c) the court is satisfied that the proceedings will not be unduly delayed by the time taken to prepare the psychological report; and
+- (d) the court is satisfied that any delay in the proceedings will not have an unacceptable effect on the child; and
+- (e) the court does not seek the psychological report solely or primarily to ascertain the child's wishes.
+
+(7) If the court is entitled by subsection (6) to act under subsection (5) and if the court knows the parties' wishes about the obtaining of a psychological report or can speedily ascertain them, the court must have regard to the parties' wishes before deciding whether or not to act under subsection (5).
+
+**Court's power to direct meetings**
+
+(8) If the court acts under subsection (2) or (5), it may give directions at the same time on arrangements for—
+
+- (a) the child to meet with the report writer; or
+- (b) 1 or more of the parties to meet with the report writer; or
+- (c) the child and 1 or more of the parties to meet with the report writer.
+
+(9) If a party or the child fails to meet with the report writer as directed by the court,—
+
+- (a) the report writer must notify the court; and
+- (b) the court may make further directions.
+
+**Second opinions**
+
+(10) The approval of the court must be obtained before a second opinion may be prepared and presented.
+
+(11) The court may give approval only if there are exceptional circumstances.
+
+(12) A party who obtains the approval of the court for the preparation and presentation of a second opinion is liable for the costs of that opinion.
+
+(13) If the court gives approval, it may permit disclosure of the materials to the psychologist preparing the second opinion.
+
+(14) If the court declines to give approval to a party, or if a party does not seek approval, the court may permit disclosure of the materials to a psychologist who is employed by the party and who is not the report writer.
+
+(15) The court may permit disclosure under subsection (14) only if the court is satisfied that the psychologist requires the materials to assist the party to prepare the party's cross-examination.
 
 <details><summary>Amendment history</summary>
 
-- Section 133(2): substituted, on 18 May 2009, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
-- Section 133(4): amended, on 18 May 2009, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
+- Section 133: replaced, on 31 March 2014, by [section 28](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897346) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -2940,7 +3484,7 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 (3) If a party has no lawyer acting for that party and the court is satisfied that information in the report would, if provided directly to that party, place the child concerned or another person at risk of physical abuse, sexual abuse, or psychological abuse, the court may—
 
 - (a) order that the report not be copied to that party under subsection (1)(a); and
-- (b) appoint counsel to assist the court under [section 130(1)](#DLM317960) for the purpose of explaining the contents of the report to that party.
+- (b) appoint counsel to assist the court under [section 130](#DLM317960) for the purpose of explaining the contents of the report to that party.
 
 (4) Before the report is copied to a lawyer under subsection (1)(b), the court must consider whether the report may be given or shown to the child for whom the lawyer is acting.
 
@@ -2952,18 +3496,85 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 1968 No 63 ss 29(3)–(7), 29A(3)–(5), (7), (8)
 
+<details><summary>Amendment history</summary>
+
+- Section 134(3)(b): amended, on 31 March 2014, by [section 29](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897366) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
 <a id="DLM317966"></a>
 
-#### 135 Costs of reports under section 133
+#### 135 Costs of reports requested under section 133
 
-(1) Fees for reports prepared under a request under [section 133(2)](#DLM317963), and reasonable expenses incurred,—
+(1) Fees for the preparation of reports requested under [section 133](#DLM317963), and reasonable expenses incurred, must—
 
-- (a) may be determined in accordance with regulations made under [section 147(2)(d)](#DLM317981); and
-- (b) are payable by any party or parties to the proceedings the court orders or, if the court so decides, are payable out of public money appropriated by Parliament for the purpose.
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(2) An amount of any fees and expenses ordered to be paid by a party under subsection (1)(b) is, if paid by the Crown, a debt due to the Crown by that party and, in default of payment of the amount, payment of the amount may be enforced, by order of a District Court or the High Court as the case may require, in the same manner as a judgment of that court.
+(2) Where in any proceedings a report requested under [section 133](#DLM317963) has been prepared and the fees and expenses relating to that report have been paid under subsection (1), the court must make an order under [section 135A](#DLM6028012) unless the court declines to do so in accordance with that section.
 
-1968 No 63 s 29A(6), (6A)
+<details><summary>Amendment history</summary>
+
+- Section 135: replaced, on 31 March 2014, by [section 30](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897367) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6028012"></a>
+
+#### 135A Order requiring reimbursement of costs payments
+
+(1) An order referred to in [section 131(4)](#DLM317961) or [135(2)](#DLM317966) must require the parties to reimburse to the Crown the prescribed proportion of the amount paid by the Crown,—
+
+- (a) under [section 131(1)(b)](#DLM317961), in respect of the fees and expenses of a lawyer appointed under [section 7](#DLM317243) or [130](#DLM317960):
+- (b) under [section 135(1)(b)](#DLM317966), in respect of a report requested under [section 133](#DLM317963).
+
+(2) Despite subsection (1), the court may decline to make an order against a party if satisfied that the order would cause serious hardship to the party or to a dependent child of the party.
+
+(3) Each party against whom an order is made under subsection (1) must pay an equal share of the prescribed proportion.
+
+(4) Despite subsection (3), if the court is satisfied that, in view of the circumstances of the case, including the conduct of any party, it would be inappropriate to require a party to pay the amount payable in accordance with that subsection, the court may substitute, for that party, a different amount not exceeding the prescribed proportion.
+
+(5) In this section,—
+
+**dependent child**, in relation to a party, means a child whose day-to-day care is substantially the responsibility of the party
+
+**prescribed proportion** means the proportion that is prescribed by regulations made under [section 147](#DLM317981) for the purposes of this section
+
+**serious hardship**, in relation to a party or a dependent child of a party,—
+
+- (a) includes significant financial difficulties that arise because of—
+  - (i) the party's inability to meet minimum living expenses according to normal community standards; or
+  - (ii) the cost of medical treatment for an illness or injury of the party or a dependent child of the party; or
+  - (iii) a serious illness suffered by the party or by a dependent child of the party; or
+  - (iv) the cost of education for a dependent child of the party:
+- (b) does not include significant financial difficulties that arise because—
+  - (i) the social activities and entertainment of the party or those of a dependent child of the party may be limited; or
+  - (ii) the party is unable to afford goods or services that are expensive or of a high quality or standard according to normal community standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 135A: inserted, on 31 March 2014, by [section 30](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897367) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6028019"></a>
+
+#### 135B Enforcement of orders made under section 135A
+
+(1) The amount that a party is ordered to reimburse under [section 135A](#DLM6028012) is a debt due to the Crown by that party and may be enforced in a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+
+(2) Despite [section 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
+
+- (a) is to be added to the amount sought to be enforced; and
+- (b) must be paid to the Registrar of the court out of any proceeds that result from the enforcement.
+
+(3) For the purposes of [section 14(1)(b)](../1950/54-crown-proceedings-act-1950.md#DLM261944) of the Crown Proceedings Act 1950, the Secretary may, on behalf of the Crown, enforce a debt under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 135B: inserted, on 31 March 2014, by [section 30](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897367) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317967"></a>
 
@@ -2987,11 +3598,12 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 (1) Only the following persons may attend a hearing of proceedings (other than criminal proceedings) under this Act:
 
 - (a) officers of the court:
-- (b) parties to the proceedings and their lawyers:
-- (c) lawyers appointed under [section 7(1)](#DLM317243) or [section 130(1)](#DLM317960):
+- (b) parties to the proceedings:
+- (ba) lawyers acting for the parties (if any):
+- (c) lawyers appointed under [section 7](#DLM317243) or [130](#DLM317960):
 - (d) witnesses:
 - (e) persons the court agrees to hear under [section 136](#DLM317967):
-- (f) persons who may attend under [section 138(2)(b)](#DLM317969):
+- (f) *\[Repealed\]*
 - (g) accredited news media reporters:
 - (h) persons whom the Judge permits to be present as support persons for a party on a request by that party:
 - (i) any other persons whom the Judge permits to be present.
@@ -3004,11 +3616,11 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 - (a) a witness:
 - (b) a person the court agrees to hear under [section 136](#DLM317967):
-- (c) a person who may attend under [section 138(2)(b)](#DLM317969):
+- (c) *\[Repealed\]*
 - (d) an accredited news media reporter:
 - (e) a support person whom the Judge permits to be present under subsection (1)(h).
 
-(5) However, in considering, at or before a hearing, whether to exclude from the courtroom a person who may attend under [section 138(2)(b)](#DLM317969), the Judge must take into account all relevant objections under section 138(3)(b).
+(5) *\[Repealed\]*
 
 (6) Nothing in this section limits any other power of the court—
 
@@ -3020,6 +3632,12 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 <details><summary>Amendment history</summary>
 
+- Section 137(1)(b): replaced, on 31 March 2014, by [section 31(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 137(1)(ba): inserted, on 31 March 2014, by [section 31(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 137(1)(c): replaced, on 31 March 2014, by [section 31(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 137(1)(f): repealed, on 31 March 2014, by [section 31(3)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 137(4)(c): repealed, on 31 March 2014, by [section 31(4)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 137(5): repealed, on 31 March 2014, by [section 31(5)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 137(6)(ab): inserted, on 18 May 2009, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
 
 </details>
@@ -3028,33 +3646,57 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 #### 138 Attendance at hearings of persons involved in counselling or conciliation under Family Proceedings Act 1980
 
-(1) This subsection applies to a person (other than a party to the proceedings, the counsellor, or the Family Court Judge who presided over the mediation conference) who attended one of the following kinds of event involving a matter under this Act that is to proceed to a hearing:
+<details><summary>Amendment history</summary>
 
-- (a) 1 or more sessions of counselling carried out under [section 9](../1980/94-family-proceedings-act-1980.md#DLM40085) or [section 10](../1980/94-family-proceedings-act-1980.md#DLM40089) or [section 19](../1980/94-family-proceedings-act-1980.md#DLM40225) of the Family Proceedings Act 1980:
-- (b) a mediation conference held under [section 13](../1980/94-family-proceedings-act-1980.md#DLM40209) of that Act.
+- Section 138: repealed, on 31 March 2014, by [section 32](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897379) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
-(2) A person to whom subsection (1) applies—
+</details>
 
-- (a) must be given reasonable prior notice in writing of the date and time of the hearing and of the period within which he or she must advise the court whether he or she intends to attend the hearing; and
-- (b) may attend the hearing if he or she has, within the period specified in that notice, advised the court that he or she intends to do so.
-
-(3) Each party to the proceedings must, before the hearing, be given—
-
-- (a) details of all persons (if any) who have advised under subsection (2) that they intend to attend the hearing; and
-- (b) a reasonable opportunity to object to those persons attending.
+*\[Repealed\]*
 
 <a id="DLM317970"></a>
 
 #### 139 Publication of reports of proceedings
 
-Sections 11B to 11D of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings)—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings)—
 
 - (a) in a Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
-- Section 139: substituted, on 18 May 2009, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
+- Section 139: replaced, on 18 May 2009, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
+
+</details>
+
+<a id="DLM6028038"></a>
+
+#### 139A Leave required in certain cases to commence substantially similar proceedings
+
+(1) A proceeding (a **new proceeding**) may not be commenced under [section 46R](#DLM6027395), [48](#DLM317610), or [56](#DLM317622)without the leave of the court if that new proceeding—
+
+- (a) is substantially similar to a proceeding previously filed in a Family Court by any person (a **previous proceeding**); and
+- (b) is to be commenced less than 2 years after the final direction or order was given in the previous proceeding.
+
+(2) The leave of the court may only be given under subsection (1) if, since the final direction or order was given in the previous proceeding, there has been a material change in the circumstances of—
+
+- (a) any party to the previous proceeding:
+- (b) any child who was the subject of the previous proceeding.
+
+(3) In this section, a new proceeding is **substantially similar** to a previous proceeding if—
+
+- (a) the party commencing the new proceeding was a party to the previous proceeding; and
+- (b) a child who is the subject of the new proceeding was the subject of the previous proceeding; and
+- (c) the new proceeding—
+  - (i) is commenced under the same provision of this Act as the previous proceeding; or
+  - (ii) is for an order varying the order made in the previous proceeding; or
+  - (iii) is for an order discharging the order made in the previous proceeding.
+
+(4) This section does not apply if every party to the new proceeding consents to its commencement.
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 31 March 2014, by [section 33](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897380) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
 
@@ -3071,7 +3713,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 
 <a id="DLM317973"></a>
 
-#### 141 Power to restrict commencement of proceedings
+#### 141 Power to restrict commencement of proceedings if vexatious proceedings previously instituted
 
 (1) This section applies to a court if, and only if, the court—
 
@@ -3089,6 +3731,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 
 <details><summary>Amendment history</summary>
 
+- Section 141 heading: amended, on 31 March 2014, by [section 34](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897382) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 141(3): amended, on 15 December 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
 
 </details>
@@ -3101,7 +3744,15 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 
 (2) An order under this section may be made either in addition to, or instead of, an order under [section 71](#DLM317654) or [section 87](#DLM317679) or [section 121](#DLM317946).
 
+(3) This section is subject to [sections 131](#DLM317961) and [135](#DLM317966).
+
 1968 No 63 s 27B
+
+<details><summary>Amendment history</summary>
+
+- Section 142(3): inserted, on 31 March 2014, by [section 35](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5242829) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317976"></a>
 
@@ -3113,9 +3764,21 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 - (b) dismiss the proceedings; or
 - (c) otherwise finally determine the proceedings.
 
-(2) A party to proceedings in which there is made a decision to which subsection (1) applies, or a child to whom those proceedings relate, may appeal to the High Court against the decision. However, if the proceedings are under [section 44](#DLM317490) or [section 46](#DLM317497), the party or child may appeal only with the leave of the High Court.
+(2) A party to proceedings in which there is made a decision to which subsection (1) applies, or a child to whom those proceedings relate, may appeal to the High Court against the decision. However, if the proceedings are under [section 46C](#DLM6027362) or [46R](#DLM6027395), the party or child may appeal only with the leave of the High Court.
 
-(3) A party to proceedings under this Act in a Family Court or District Court (other than criminal proceedings or proceedings under [section 44](#DLM317490) or [section 46](#DLM317497)) in which an interlocutory or interim order is made, or a child to whom those proceedings relate, may, with the leave of the Family Court or District Court (as the case requires), appeal to the High Court against the order.
+(3) A party to proceedings under this Act in a Family Court or District Court in which an interlocutory or interim order is made, or a child to whom those proceedings relate, may, with the leave of the Family Court or District Court (as the case requires), appeal to the High Court against the order.
+
+(3A) However, no appeal may be made to the High Court under subsection (3) in relation to—
+
+- (a) any interlocutory or interim order made in the following kinds of proceedings:
+  - (i) criminal proceedings; or
+  - (ii) proceedings under [section 46C](#DLM6027362); or
+  - (iii) proceedings under [section 46R](#DLM6027395); or
+- (b) a decision under—
+  - (i) [section 7](#DLM317243) to appoint, or to direct the Registrar of the court to appoint, a lawyer to represent a child; or
+  - (ii) [section 130](#DLM317960) to appoint, or to direct the Registrar of the court to appoint, a lawyer to assist the court; or
+  - (iii) [section 133](#DLM317963) to obtain a written cultural report, medical report, psychiatric report, or psychological report; or
+- (c) a direction under [section 7A(6)](#DLM6027320) that the parties may, or may not, be represented at a settlement conference.
 
 (4) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 73 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
@@ -3124,6 +3787,14 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 (6) Subsection (5) overrides subsection (4).
 
 1968 No 63 s 31
+
+<details><summary>Amendment history</summary>
+
+- Section 143(2): amended, on 31 March 2014, by [section 36(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 143(3): amended, on 31 March 2014, by [section 36(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 143(3A): inserted, on 31 March 2014, by [section 36(3)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317977"></a>
 
@@ -3139,7 +3810,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 
 (1) An appeal lies to the Court of Appeal from an order or decision of the High Court under this Act, but—
 
-- (a) no appeal lies from an order or decision under [section 44](#DLM317490) or [section 46](#DLM317497):
+- (a) no appeal lies from an order or decision under [section 46C](#DLM6027362) or [46R](#DLM6027395):
 - (b) if the order or decision was made on appeal from a Family Court or a District Court, an appeal lies only with the leave of the Court of Appeal.
 
 (2) The Court of Appeal may, in its discretion, if it thinks that the interests of justice so require,—
@@ -3148,6 +3819,12 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 - (b) receive further evidence.
 
 1968 No 63 s 31B
+
+<details><summary>Amendment history</summary>
+
+- Section 145(1)(a): amended, on 31 March 2014, by [section 37](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574215) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -3159,7 +3836,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 
 (2) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 regulating the practice and procedure of Family Courts in proceedings under this Act.
 
-(3) An application or other document required to be made in a form prescribed by rules made under this Act must instead, if it relates to proceedings in a Family Court, be made in a form prescribed by rules made under the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253).
+(3) *\[Repealed\]*
 
 (4) In addition to the powers conferred by [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, the Governor-General may, by Order in Council, make rules—
 
@@ -3167,6 +3844,12 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 - (b) providing for any matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 1968 No 63 s 32(1)–(1B), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(3): repealed, on 31 March 2014, by [section 38](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574216) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317981"></a>
 
@@ -3187,19 +3870,17 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
   - (ii) to have a specified qualification:
   - (iii) to have a specified level of counselling experience:
 - (ad) prescribing for the purposes of [section 46K](#DLM5649006) any matters that disqualify a person from being appointed as a counsellor, which, without limitation, may include having a conviction for certain types of offences:
-- (ae) prescribing for the purposes of section 46M the maximum number of counselling sessions that may be carried out under section 46G:
-- (af) prescribing for the purposes of section 46N the amount of fees and expenses payable for counselling services provided under section 46G:
-- (ag) specifying for the purposes of sections 46O and 47B(2) 1 or more parenting information programmes that provide information about the effects of a relationship breakdown, including—
+- (ae) prescribing for the purposes of [section 46M](#DLM6027387) the maximum number of counselling sessions that may be carried out under [section 46G](#DLM6027380):
+- (af) prescribing for the purposes of [section 46N](#DLM6027388) the amount of fees and expenses payable for counselling services provided under [section 46G](#DLM6027380):
+- (ag) specifying for the purposes of [sections 46O](#DLM6027390) and [47B(2)](#DLM6027817) 1 or more parenting information programmes that provide information about the effects of a relationship breakdown, including—
   - (i) how a child may be affected when parents separate; and
   - (ii) how the needs of a child may be met when parents separate:
-- (a) providing for the determination, for the purposes of [section 62(2)](#DLM317643), of the number of sessions of supervised contact (ordered under [section 60(5)](#DLM317639), and supervised by an approved provider) that will be funded out of public money:
-- (b) providing for the determination, for the purposes of [section 62(3)](#DLM317643), of the amount of fees and expenses, including minimum and maximum amounts, payable to approved providers in respect of supervised contact carried out under an order under [section 60(5)](#DLM317639), which fees and expenses may differ—
-  - (i) according to the number of sessions of supervised contact determined to be carried out under [section 62(2)](#DLM317643); and
+- (a) providing for the determination, for the purposes of [section 60(2)](#DLM317639), of the number of sessions of supervised contact (ordered under [section 59(2)](#DLM317638), and supervised by an approved provider) that will be funded out of public money:
+- (b) providing for the determination, for the purposes of [section 60(3)](#DLM317639), of the amount of fees and expenses, including minimum and maximum amounts, payable to approved providers in respect of supervised contact carried out under an order under [section 59(2)](#DLM317638), which fees and expenses may differ—
+  - (i) according to the number of sessions of supervised contact determined to be carried out under [section 60(2)](#DLM317639); and
   - (ii) according to whether supervision services are to be provided in a specified number of proceedings during a specified period:
-- (c) providing for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 7(1)](#DLM317243) or [section 130(1)](#DLM317960), which fees and expenses may differ—
-  - (i) according to the complexity of the proceedings and the time spent; and
-  - (ii) according to whether professional services are to be provided in a specified number of proceedings during a specified period:
-- (d) prescribing, for the purposes of section 135A, the proportion of any amount paid by the Crown under—
+- (c) *\[Repealed\]*
+- (d) prescribing, for the purposes of [section 135A](#DLM6028012), the proportion of any amount paid by the Crown under—
   - (i) [section 131(1)(b)](#DLM317961):
   - (ii) [section 135(1)(b)](#DLM317966):
 - (e) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -3215,6 +3896,12 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 - Section 147(2)(ae): inserted, on 25 September 2013, by [section 39(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 147(2)(af): inserted, on 25 September 2013, by [section 39(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 147(2)(ag): inserted, on 25 September 2013, by [section 39(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 147(2)(a): amended, on 31 March 2014, by [section 39(2)(a)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 147(2)(a): amended, on 31 March 2014, by [section 39(2)(b)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 147(2)(b): amended, on 31 March 2014, by [section 39(3)(a)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 147(2)(b): amended, on 31 March 2014, by [section 39(3)(b)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 147(2)(b)(i): amended, on 31 March 2014, by [section 39(3)(c)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 147(2)(c): repealed, on 31 March 2014, by [section 39(4)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 147(2)(d): replaced, on 25 September 2013, by [section 39(5)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
@@ -3228,9 +3915,15 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 - (a) [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (b) [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722).
 
-(2) This section is subject to [sections 66](#DLM317648) and [69](#DLM317652) and [149 to 151](#DLM317984) and [Schedules 2 to 4](#DLM318163).
+(2) This section is subject to [sections 66](#DLM317648) and [149 to 151](#DLM317984) and [Schedules 2 to 4](#DLM318163).
 
 1968 No 63 s 34
+
+<details><summary>Amendment history</summary>
+
+- Section 148(2): amended, on 31 March 2014, by [section 40](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897384) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 ### Amendments to Family Proceedings Act 1980 (extending counselling and conciliation provisions to same-sex de facto partners)
 
@@ -3258,11 +3951,31 @@ The Acts listed in [Schedule 4](#DLM318199) are amended in the manner specified 
 
 <a id="DLM317989"></a>
 
-#### 152 Repeal
+#### 152 Repeals
 
-The Guardianship Act 1968 (1968 No 63) is repealed.
+The following Acts are repealed:
 
-### Saving and transitional provisions
+- (a) Guardianship Act 1968 (1968 No 63):
+- (b) [Care of Children Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) (2008 No 74):
+- (c) [Care of Children Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/45-care-of-children-amendment-act-2013.md) (2013 No 45).
+
+2014-03-31
+
+[Care of Children Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/45-care-of-children-amendment-act-2013.md) [Care of Children Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 152: replaced, on 31 March 2014, by [section 41](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574217) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+### Saving and transitional provisions on enactment of this Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 31 March 2014, by [section 42](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574219) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM317991"></a>
 
@@ -3364,6 +4077,47 @@ The repeal of the Guardianship Amendment Act 1991 by [section 152](#DLM317989) o
 - (a) as if the United Kingdom of Great Britain and Northern Ireland were a prescribed country under this Act; and
 - (b) if the order was registered under section 22A of the Guardianship Act 1968, as if the order were registered under [section 81](#DLM317673) of this Act; and
 - (c) if the order was not registered under section 22A of the Guardianship Act 1968, as if section 31(2) of the Guardianship Amendment Act 1991 continued in force and permitted the order to be registered under [section 81](#DLM317673) of this Act.
+
+### Transitional provision applying on enactment of Care of Children Amendment Act (No 2) 2013
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2014, by [section 43](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897386) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+<a id="DLM6028077"></a>
+
+#### 165 Proceedings commenced before commencement of this section but not completed
+
+(1) This section applies to proceedings under this Act that were commenced before the date of commencement of this section but were not by that date completed (a **pending proceeding**).
+
+(2) The following provisions do not apply to a pending proceeding:
+
+- (a) [section 7A](#DLM6027320); and
+- (b) [section 135A](#DLM6028012); and
+- (c) [section 135B](#DLM6028019).
+
+(3) The following provisions, as in force immediately before the date of commencement of this section, continue to apply to a pending proceeding with any necessary modifications as if the [Care of Children Amendment Act (No 2) 2013](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896268) had not been enacted:
+
+- (a) [section 131](#DLM317961); and
+- (b) [section 135](#DLM317966); and
+- (c) [section 137](#DLM317968).
+
+(4) If [section 57](#DLM317624), as in force immediately before the date of commencement of this section, applied in respect of any interim order, section 57 continues to apply in respect of that order as if the [Care of Children Amendment Act (No 2) 2013](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896268) had not been enacted.
+
+(5) If in any pending proceeding there is in force immediately before the date of commencement of this section an order for supervised contact between a child who is the subject of the proceeding and any party, [sections 62](#DLM317643) and [147(2)(a) and (b)](#DLM317981) continue to apply in respect of that proceeding as if the [Care of Children Amendment Act (No 2) 2013](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896268) had not been enacted.
+
+(6) If in any pending proceeding a referral to counselling was made either on the court's initiative (under [section 45](#DLM317492)) or on the request of a party (under [section 65](#DLM317647)) and that counselling was arranged or was in progress immediately before the date of commencement of this section,—
+
+- (a) [sections 66](#DLM317648), [67](#DLM317650), [69](#DLM317652), and [138](#DLM317969) continue to apply as if the [Care of Children Amendment Act (No 2) 2013](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896268) had not been enacted; but
+- (b) the counselling may not start or continue 4 months after the date of commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 165: inserted, on 31 March 2014, by [section 43](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897386) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
 
 <a id="DLM318104"></a>
 
@@ -3536,7 +4290,7 @@ The judicial or administrative authorities of a Contracting State may, prior to 
 
 #### Article 16
 
-After receiving notice of a wrongful removal or retention of a child in the sense of Article 3, the judicial or administrative authorities of the Contracting State to which the child has been removed or in which it has been retained shall not decide on the merits of rights of custody until is has been determined that the child is not to be returned under this Convention or unless an application under this Convention is not lodged within a reasonable time following receipt of the notice.
+After receiving notice of a wrongful removal or retention of a child in the sense of Article 3, the judicial or administrative authorities of the Contracting State to which the child has been removed or in which it has been retained shall not decide on the merits of rights of custody until it has been determined that the child is not to be returned under this Convention or unless an application under this Convention is not lodged within a reasonable time following receipt of the notice.
 
 <a id="DLM2017125"></a>
 
@@ -3782,7 +4536,7 @@ The Ministry of Foreign Affairs of the Kingdom of the Netherlands shall notify t
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 26 April 2005, by [section 45](102-civil-union-act-2004.md#DLM323482) of the Civil Union Act 2004 (2004 No 102).
+- Schedule 2: replaced, on 26 April 2005, by [section 45](102-civil-union-act-2004.md#DLM323482) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -3966,7 +4720,7 @@ This is a reprint of the Care of Children Act 2004 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -3997,3 +4751,5 @@ Judicature Amendment Act (No 2) 2005 (2005 No 107): [section 5(2)](https://githu
 [Care of Children Amendment Act 2005](../2005/5-care-of-children-amendment-act-2005.md#DLM334759) (2005 No 5)
 
 Civil Union Act 2004 (2004 No 102): [sections 45](102-civil-union-act-2004.md#DLM323482), [46](102-civil-union-act-2004.md#DLM323483)
+
+Family Courts Act 1980 (1980 No 161): [section 17A(b)](../1980/161-family-courts-act-1980.md#DLM6025517)
