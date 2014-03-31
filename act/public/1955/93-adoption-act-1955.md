@@ -9,15 +9,15 @@ assent: "1955-10-27"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 31 March 2014
 
 **Assent:** 27 October 1955
 
 **Commencement:** 27 October 1955
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -538,7 +538,7 @@ provided that,—
 
 - (a) for the purposes of any appointment, affiliation order, maintenance order, or agreement to which paragraph (h) or paragraph (i) of subsection (2) applies, the adoption order, if made before the commencement of this Act, shall be deemed to have been made on the date of the commencement of this Act:
 - (b) for the purposes of any other deed or instrument (except a will) made before the commencement of this Act, or of the will or intestacy of any testator or intestate who died before the commencement of this Act, or of any vested or contingent right of the adopted child or any other person under any such deed, instrument, will, or intestacy, this section shall not apply, and the adoption order shall have effect for the purposes of the deed, instrument, will, or intestacy according to the law existing at the date on which the deed, instrument, will, or intestacy took effect:
-- (c) an adoption order made before 1 April 1954, shall not affect the operation of any rule of Maori custom as to intestate succession to Maori land.
+- (c) an adoption order made before 1 April 1954 shall not affect the operation of any rule of Maori custom as to intestate succession to Maori land.
 
 (4) Subsection (2)(i) applies to all maintenance orders, whether made before, on, or after 1 July 1992.
 
@@ -793,7 +793,13 @@ An adoption order may be made under this Act on the application of any person, w
 
 #### 24 Evidence in adoption cases
 
-The court to which any application is made under this Act may receive as evidence any statement, document, information, or matter that may in its opinion assist it to deal effectually with the application, whether or not the same would be otherwise admissible in a court of law.
+<details><summary>Amendment history</summary>
+
+- Section 24: repealed, on 31 March 2014, by [section 17A(a)](../1980/161-family-courts-act-1980.md#DLM6025517) of the Family Courts Act 1980 (1980 No 161).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM293323"></a>
 
@@ -855,7 +861,7 @@ Adoption Act 1950 s 38 (UK)
 
 #### 27 Offences
 
-(1) Every person commits an offence against this section who,—
+(1) Every person commits an offence against this section who—
 
 - (a) places or receives or keeps any child in the home of any person for the purpose of adoption in contravention of [section 6](#DLM293134):
 - (b) takes out of New Zealand without leave of the court any child in respect of whom an interim order is in force:
@@ -1112,7 +1118,7 @@ This is a reprint of the Adoption Act 1955 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1162,7 +1168,7 @@ Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-ac
 
 Adult Adoption Information Act 1985 (1985 No 127): [section 15](../1985/127-adult-adoption-information-act-1985.md#DLM80590)
 
-Family Courts Act 1980 (1980 No 161): [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501)
+Family Courts Act 1980 (1980 No 161): [sections 17(1)](../1980/161-family-courts-act-1980.md#DLM43501), [17A(a)](../1980/161-family-courts-act-1980.md#DLM6025517)
 
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
