@@ -9,15 +9,15 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 19 May 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -65,10 +65,17 @@ If not brought into force by a previous order, sections 8 to 10 of Part 1, subpa
 
 #### 3 Purpose
 
-The purpose of this Act is to regulate auditors who carry out audits in respect of issuers and to establish an independent oversight system in order to—
+The purpose of this Act is to regulate auditors who carry out audits in respect of FMC reporting entities and to establish an independent oversight system in order to—
 
-- (a) promote, in respect of issuer audits, quality, expertise, and integrity in the profession of auditors; and
+- (a) promote, in respect of FMC audits, quality, expertise, and integrity in the profession of auditors; and
 - (b) promote the recognition of the professional status of New Zealand auditors in overseas jurisdictions.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 1 April 2014, by [section 128(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 3(a): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3230579"></a>
 
@@ -77,7 +84,7 @@ The purpose of this Act is to regulate auditors who carry out audits in respect 
 (1) In this Act,—
 
 - (a) this Part—
-  - (i) requires auditors who carry out audits of financial statements and group financial statements of issuers, or otherwise in respect of issuers, to hold a licence; and
+  - (i) requires auditors who carry out audits of financial statements and group financial statements of FMC reporting entities, or otherwise in respect of FMC reporting entities, to hold a licence; and
   - (ii) requires audit firms appointed or engaged in respect of those audits to be registered; and
   - (iii) provides for other preliminary provisions, including purposes and interpretation; and
 - (b) [Part 2](#DLM3231437) provides for—
@@ -89,6 +96,12 @@ The purpose of this Act is to regulate auditors who carry out audits in respect 
 - (c) [Part 3](#DLM3231523) provides for amendments to other enactments, regulations, and transitional and other miscellaneous matters.
 
 (2) This section is only a guide to the general scheme and effect of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(a)(i): amended, on 1 April 2014, by [section 128(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3230580"></a>
 
@@ -116,7 +129,7 @@ The FMA's functions under this Act are as follows:
 
 **audit regulatory systems** means, in relation to an accredited body, the body's systems and processes for performing its regulatory functions
 
-**auditing and assurance standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **Auditor-General** has the same meaning as in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001
 
@@ -129,25 +142,32 @@ The FMA's functions under this Act are as follows:
   - (i) set up to take disciplinary action in respect of the members of the accredited body; and
   - (ii) approved by the FMA to act as the disciplinary body
 
-**engagement partner**, in respect of an issuer audit where an audit firm is acting, means the partner or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
+**engagement partner**, in respect of an FMC audit where an audit firm is acting, means the partner or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
 
-**financial statements** has the same meaning as in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **FMA** means the Financial Markets Authority established under the [Financial Markets Authority Act 2011](5-financial-markets-authority-act-2011.md#DLM3231004)
 
-**group financial statements** has the same meaning as in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
-**Institute** means the New Zealand Institute of Chartered Accountants constituted under the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)
-
-**issuer** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
-**issuer audit**—
+**FMC audit**—
 
 - (a) means the audit of—
-  - (i) the financial statements of an issuer and, if the issuer is required to complete group financial statements, of those group financial statements (being financial statements or group financial statements that are prepared under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)); or
-  - (ii) the financial statements of a scheme, a fund, or a retirement village referred to in [section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
-- (b) includes any audit or review required to be carried out under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or regulations made or exemptions granted under that Act, by a qualified auditor (within the meaning of that Act); but
-- (c) does not include any audit carried out under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (whether the Auditor-General or any other person is acting as the auditor)
+  - (i) the financial statements or group financial statements of an FMC reporting entity that are prepared under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
+  - (ii) the financial statements of a scheme or a fund prepared under [section 461A](../2013/69-financial-markets-conduct-act-2013.md#DLM6027067) of the Financial Markets Conduct Act 2013; or
+  - (iii) the financial statements referred to in [section 461B](../2013/69-financial-markets-conduct-act-2013.md#DLM6027068) of the Financial Markets Conduct Act 2013; and
+- (b) includes any audit or review required to be carried out under the regulations made, or exemptions granted, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) by a qualified auditor (within the meaning of either of those Acts); and
+- (c) includes any audit of the financial statements or group financial statements prepared under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) in accordance with [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013; and
+- (d) includes any issuer audit (as defined in this Act before the commencement of this paragraph); but
+- (e) does not include any audit carried out under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (whether the Auditor-General or any other person is acting as the auditor)
+
+**FMC reporting entity**—
+
+- (a) has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+- (b) includes a person to which [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013 applies; and
+- (c) includes any issuer (as defined in this Act before the commencement of this paragraph)
+
+**group financial statements** has the same meaning as in [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013
+
+**Institute** means the New Zealand Institute of Chartered Accountants constituted under the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)
 
 **licence**—
 
@@ -195,13 +215,27 @@ The FMA's functions under this Act are as follows:
 
 (2) In this Act, unless the context otherwise requires, audit regulatory systems are **adequate and effective** if they are designed and operate in a manner that—
 
-- (a) promotes, in respect of issuer audits, quality, expertise, and integrity in the profession of auditors; and
+- (a) promotes, in respect of FMC audits, quality, expertise, and integrity in the profession of auditors; and
 - (b) promotes the recognition of the professional status of New Zealand auditors in overseas jurisdictions.
 
 (3) In this Act, unless the context otherwise requires, a person is **ordinarily resident** in a country, state, or territory if that person—
 
 - (a) is domiciled in the country, state, or territory; or
 - (b) is living in the country, state, or territory and the place where that person usually lives is, and has been for the immediately preceding 12 months, in the country, state, or territory, whether or not that person has on occasions been away from the country, state, or territory during that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1) **auditing and assurance standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **engagement partner**: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **FMC audit**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **group financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **issuer**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **issuer audit**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(2)(a): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231433"></a>
 
@@ -213,30 +247,34 @@ This Act binds the Crown.
 
 <a id="DLM3231435"></a>
 
-#### 8 Auditors in respect of issuer audits must be licensed
+#### 8 Auditors in respect of FMC audits must be licensed
 
-(1) Every natural person who acts as the auditor in respect of an issuer audit must hold a licence that—
+(1) Every natural person who acts as the auditor in respect of an FMC audit must hold a licence that—
 
-- (a) authorises the person to act as the auditor in respect of that kind of issuer audit; and
+- (a) authorises the person to act as the auditor in respect of that kind of FMC audit; and
 - (b) is recorded in the register.
 
-(2) A person who acts as the auditor in respect of an issuer audit in breach of subsection (1) commits an offence and is liable on conviction to a fine not exceeding $50,000.
+(2) A person who acts as the auditor in respect of an FMC audit in breach of subsection (1) commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 8 heading: amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(1): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(1)(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 8(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM3616753"></a>
 
-#### 9 Audit firms engaged or appointed to act as auditor in respect of issuer audits must be registered
+#### 9 Audit firms engaged or appointed to act as auditor in respect of FMC audits must be registered
 
-(1) An audit firm must not accept an engagement or appointment to act as the auditor in respect of an issuer audit unless it is a partnership that is a registered audit firm.
+(1) An audit firm must not accept an engagement or appointment to act as the auditor in respect of an FMC audit unless it is a partnership that is a registered audit firm.
 
-(2) If an audit firm is engaged or appointed to act as the auditor in respect of an issuer audit,—
+(2) If an audit firm is engaged or appointed to act as the auditor in respect of an FMC audit,—
 
-- (a) the partners of the audit firm, from time to time, who are licensed auditors must, for the purposes of this Act, be treated as acting as the auditor or auditors in respect of the issuer audit; and
+- (a) the partners of the audit firm, from time to time, who are licensed auditors must, for the purposes of this Act, be treated as acting as the auditor or auditors in respect of the FMC audit; and
 - (b) the audit firm must ensure that each engagement partner is a licensed auditor.
 
 (3) If an audit firm breaches subsection (1) or (2)(b), every partner or director of the audit firm commits an offence and is liable on conviction to a fine not exceeding $50,000 if—
@@ -246,25 +284,58 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 9 heading: amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 9(1): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 9(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 9(2)(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 9(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM3616754"></a>
 
-#### 10 Partners who are responsible if issuer audit not carried out in accordance with requirements
+#### 10 Partners who are responsible if FMC audit not carried out in accordance with requirements
 
-(1) Subsection (2) applies if a registered audit firm is engaged or appointed to act as the auditor in respect of an issuer audit and that issuer audit is not being, or has not been, carried out—
+(1) Subsection (2) applies if a registered audit firm is engaged or appointed to act as the auditor in respect of an FMC audit and that FMC audit is not being, or has not been, carried out—
 
-- (a) in accordance with this Act or any other enactment that relates to the conduct of an issuer audit; or
+- (a) in accordance with this Act or any other enactment that relates to the conduct of an FMC audit; or
 - (b) in accordance with auditing and assurance standards; or
 - (c) otherwise with reasonable care, diligence, and skill.
 
-(2) Despite [section 9(2)(a)](#DLM3616753), a partner of the registered audit firm may have his or her licence cancelled under [section 20(1)(c)](#DLM3231458) or suspended under [section 21(1)(b)](#DLM3231460), or be subject to an order under [section 78](#DLM3231518), in relation to the failure to carry out the issuer audit in accordance with the matters referred to in subsection (1)(a) or (b) or otherwise with reasonable care, diligence, and skill only if—
+(2) Despite [section 9(2)(a)](#DLM3616753), a partner of the registered audit firm may have his or her licence cancelled under [section 20(1)(c)](#DLM3231458) or suspended under [section 21(1)(b)](#DLM3231460), or be subject to an order under [section 78](#DLM3231518), in relation to the failure to carry out the FMC audit in accordance with the matters referred to in subsection (1)(a) or (b) or otherwise with reasonable care, diligence, and skill only if—
 
-- (a) he or she was the engagement partner in respect of the issuer audit; or
+- (a) he or she was the engagement partner in respect of the FMC audit; or
 - (b) the failure took place with his or her authority, permission, or consent; or
 - (c) he or she could reasonably have known of the failure and failed to take all reasonable steps to prevent or stop it.
+
+<details><summary>Amendment history</summary>
+
+- Section 10 heading: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(1): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(1)(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(2)(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6040603"></a>
+
+#### 10A Licence and registration requirements do not apply if FMA exemption applies
+
+[Sections 8](#DLM3231435) and [9](#DLM3616753) do not apply to an FMC audit if—
+
+- (a) the FMA has granted an exemption under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) that applies in relation to the FMC audit; and
+- (b) the effect of the exemption is that, for the purposes of that Act, the FMC audit is not required to be carried out by a qualified auditor (within the meaning of that Act); and
+- (c) the terms and conditions of the exemption are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 10A: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10A(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10A(b): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231437"></a>
 
@@ -300,9 +371,9 @@ This Act binds the Crown.
 - (c) the person is required, under the law or the regulatory requirements of the person's home jurisdiction, to comply with requirements for maintaining the person's ongoing competence, and that those requirements are equivalent to, or as satisfactory as, the requirements under [section 18](#DLM3231455); and
 - (d) the person's practice is subject to review arrangements that are equivalent to, or as satisfactory as, the quality review arrangements under [subpart 6](#DLM3231503); and
 - (e) the systems, policies, and procedures of the person's practice are satisfactory in terms of—
-  - (i) promoting compliance with the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; and
+  - (i) promoting compliance with the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
   - (ii) promoting compliance with auditing and assurance standards; and
-  - (iii) otherwise promoting reasonable care, diligence, and skill in the carrying out of issuer audits; and
+  - (iii) otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits; and
 - (f) the person is otherwise a fit and proper person to hold a licence.
 
 (2) In subsection (1), **home jurisdiction**, in relation to a person, means the country, state, or territory outside New Zealand in which the person is—
@@ -319,6 +390,13 @@ This Act binds the Crown.
 (4) Every applicant under subsection (1) must provide to the FMA the information that is required by the FMA to assist it in determining the application.
 
 (5) This section does not prevent a licence from being issued to an overseas auditor under [section 11](#DLM3231440).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(e)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(1)(e)(iii): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231444"></a>
 
@@ -366,9 +444,9 @@ This Act binds the Crown.
 
 - (a) must be subject to any applicable conditions of the kinds prescribed under [section 32(1)(b)(i)](#DLM3231466); and
 - (b) may be subject to any other conditions of a kind prescribed under [section 32(1)(b)(ii)](#DLM3231466) that the accredited body or the FMA thinks fit; and
-- (c) must specify a condition relating to the kinds of issuer audits in respect of which the person is authorised to act under the licence.
+- (c) must specify a condition relating to the kinds of FMC audits in respect of which the person is authorised to act under the licence.
 
-(2) The condition under subsection (1)(c) may specify that the person is authorised to act in respect of all kinds of issuer audits.
+(2) The condition under subsection (1)(c) may specify that the person is authorised to act in respect of all kinds of FMC audits.
 
 (3) The accredited body or the FMA may, at any time after the licence is issued, vary, remove, add to, or substitute any conditions of the licence.
 
@@ -378,6 +456,13 @@ This Act binds the Crown.
   - (i) that the accredited body or the FMA may exercise a power under subsection (3); and
   - (ii) the reasons why it is considering exercising that power; and
 - (b) the accredited body or the FMA gives the licensed auditor or his or her representative an opportunity to make written submissions on the matter within that notice period.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(c): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 15(2): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231450"></a>
 
@@ -447,8 +532,8 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
   - (iv) the person has failed to comply with a condition of the licence; or
   - (v) the person has failed to comply with [section 13](#DLM3231444), [85(3)](#DLM3231530), or [86(3)](#DLM3231531); or
   - (vi) the person is otherwise not a fit and proper person to hold a licence; or
-- (c) if the relevant authority is satisfied on reasonable grounds that 1 or more issuer audits carried out by the person are not being, or have not been, carried out—
-  - (i) in accordance with this Act or any other enactment that relates to the conduct of an issuer audit; or
+- (c) if the relevant authority is satisfied on reasonable grounds that 1 or more FMC audits carried out by the person are not being, or have not been, carried out—
+  - (i) in accordance with this Act or any other enactment that relates to the conduct of an FMC audit; or
   - (ii) in accordance with auditing and assurance standards; or
   - (iii) otherwise with reasonable care, diligence, and skill.
 
@@ -466,6 +551,13 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 - (a) treated as cancelled under [section 61](#DLM3231498):
 - (b) cancelled by the FMA under [subpart 6](#DLM3231503) or [7](#DLM3231513).
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(c): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 20(1)(c)(i): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 <a id="DLM3231460"></a>
 
 #### 21 Suspension of licences
@@ -476,8 +568,8 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
   - (i) has failed to comply with a condition of the licence; or
   - (ii) has failed to comply with [section 13](#DLM3231444), [85(3)](#DLM3231530), or [86(3)](#DLM3231531); or
   - (iii) has not satisfied the requirements of a competence programme that he or she is required to complete (in the case of a licence issued under [section 11](#DLM3231440)) or has failed to comply with the requirements referred to in [section 12(1)(c)](#DLM3231442) (in the case of a licence issued under section 12); or
-- (b) that 1 or more issuer audits carried out by the person are not being, or have not been, carried out—
-  - (i) in accordance with this Act or any other enactment that relates to the conduct of an issuer audit; or
+- (b) that 1 or more FMC audits carried out by the person are not being, or have not been, carried out—
+  - (i) in accordance with this Act or any other enactment that relates to the conduct of an FMC audit; or
   - (ii) in accordance with auditing and assurance standards; or
   - (iii) otherwise with reasonable care, diligence, and skill.
 
@@ -491,6 +583,13 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 - (a) treated as suspended under section 61:
 - (b) suspended by the FMA under [subpart 6](#DLM3231503) or [7](#DLM3231513).
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 21(1)(b)(i): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231461"></a>
 
@@ -512,31 +611,43 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 <a id="DLM3231462"></a>
 
-#### 23 FMA may authorise person to continue to act in respect of issuer audit despite cancellation or suspension of licence
+#### 23 FMA may authorise person to continue to act in respect of FMC audit despite cancellation or suspension of licence
 
 (1) This section applies if—
 
 - (a) a person's licence is cancelled or suspended; and
-- (b) the person is acting, or has been appointed to act, as the auditor in respect of an issuer audit at the time that the licence is cancelled or suspended.
+- (b) the person is acting, or has been appointed to act, as the auditor in respect of an FMC audit at the time that the licence is cancelled or suspended.
 
-(2) The FMA may, on an application made under subsection (4), authorise the person whose licence is cancelled or suspended to act, or to continue to act, as the auditor in respect of the issuer audit referred to in subsection (1)(b).
+(2) The FMA may, on an application made under subsection (4), authorise the person whose licence is cancelled or suspended to act, or to continue to act, as the auditor in respect of the FMC audit referred to in subsection (1)(b).
 
-(3) The FMA may act under subsection (2) only if the FMA is satisfied that the issuer audit will be carried out—
+(3) The FMA may act under subsection (2) only if the FMA is satisfied that the FMC audit will be carried out—
 
 - (a) in accordance with—
-  - (i) this Act and any other enactment that relates to the conduct of the issuer audit; and
+  - (i) this Act and any other enactment that relates to the conduct of the FMC audit; and
   - (ii) auditing and assurance standards; and
 - (b) otherwise with reasonable skill, diligence, and care.
 
 (4) An application—
 
-- (a) may be made only by the issuer in respect of the issuer audit referred to in subsection (1)(b); and
+- (a) may be made only by the FMC reporting entity in respect of the FMC audit referred to in subsection (1)(b); and
 - (b) must otherwise be made in the manner that is specified by the FMA; and
 - (c) must be accompanied by payment of the prescribed fee for the application (if any).
 
 (5) The authorisation may be subject to the terms and conditions that the FMA thinks fit.
 
-(6) A person who acts, or continues to act, as the auditor in respect of an issuer audit in accordance with the terms and conditions of an authorisation does not commit an offence under [section 8](#DLM3231435).
+(6) A person who acts, or continues to act, as the auditor in respect of an FMC audit in accordance with the terms and conditions of an authorisation does not commit an offence under [section 8](#DLM3231435).
+
+<details><summary>Amendment history</summary>
+
+- Section 23 heading: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 23(1)(b): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 23(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 23(3): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 23(3)(a)(i): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 23(4)(a): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 23(6): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 ### Appeals in respect of licensing and related matters
 
@@ -586,14 +697,21 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 - (a) 1 or more of the partners of the firm are licensed auditors; and
 - (b) the firm is subject to review arrangements that are equivalent to, or as satisfactory as, the quality review arrangements under [subpart 6](#DLM3231503); and
 - (c) the systems, policies, and procedures of the firm are satisfactory in terms of—
-  - (i) promoting compliance with the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; and
+  - (i) promoting compliance with the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
   - (ii) promoting compliance with auditing and assurance standards; and
-  - (iii) otherwise promoting reasonable care, diligence, and skill in the carrying out of issuer audits; and
+  - (iii) otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits; and
 - (d) the firm meets the prescribed minimum standards.
 
 (2) A limited partnership may not apply under subsection (1) (and may not be a registered audit firm).
 
 (3) The application must be accompanied by payment of the prescribed registration fee (which the FMA must either send to the Registrar under [section 27(1)(c)](#DLM3616758) or refund to the audit firm if it is not registered).
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(c)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 26(1)(c)(iii): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3616758"></a>
 
@@ -708,11 +826,18 @@ The relevant body must not exercise a power referred to in [section 28(2)](#DLM3
 (1) A notice under [section 32](#DLM3231466) may prescribe minimum standards for the registration of an audit firm in any way the FMA thinks fit, including prescribing requirements relating to the firm's systems, policies, and procedures that relate to—
 
 - (a) promoting compliance with—
-  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; and
+  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
   - (ii) auditing and assurance standards; and
-- (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of issuer audits.
+- (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits.
 
 (2) The FMA may recognise any overseas certificate, registration, licence, or other authorisation as satisfying a particular minimum standard for the registration of an audit firm (in whole or in part) if, in the opinion of the FMA, that overseas certificate, registration, licence, or authorisation is equivalent to, or as satisfactory as, the standard, or part of the standard, that is treated as being satisfied.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 34(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231468"></a>
 
@@ -721,11 +846,18 @@ The relevant body must not exercise a power referred to in [section 28(2)](#DLM3
 In prescribing matters under this subpart, the FMA must be guided by the following principles:
 
 - (a) the matters must be necessary or desirable to—
-  - (i) promote, in respect of issuer audits, quality, expertise, and integrity in the profession of auditors; or
+  - (i) promote, in respect of FMC audits, quality, expertise, and integrity in the profession of auditors; or
   - (ii) promote the recognition of the professional status of New Zealand auditors in overseas jurisdictions; or
   - (iii) carry out, give effect to, or provide for a matter that is incidental to, or consequential on, the matters relating to subparagraph (i) or (ii); and
 - (b) the matters should not unnecessarily restrict the licensing of auditors or the registration of audit firms; and
-- (c) the matters should not impose undue costs on auditors, on audit firms, or on issuers.
+- (c) the matters should not impose undue costs on auditors, on audit firms, or on FMC reporting entities.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 35(c): amended, on 1 April 2014, by [section 128(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231469"></a>
 
@@ -733,12 +865,18 @@ In prescribing matters under this subpart, the FMA must be guided by the followi
 
 (1) Before the FMA publishes a notice in the *Gazette* under [section 32](#DLM3231466), the FMA must consult the following about its proposal for the contents of the notice:
 
-- (a) persons who the FMA considers are able to represent the views of auditors who carry out issuer audits (including the Institute); and
+- (a) persons who the FMA considers are able to represent the views of auditors who carry out FMC audits (including the Institute); and
 - (b) organisations—
   - (i) that the FMA considers will be substantially affected by the proposal; or
   - (ii) whose members the FMA considers will be substantially affected by the proposal.
 
 (2) A failure to comply with subsection (1) does not affect the validity of any notice under [section 32](#DLM3231466).
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1)(a): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231470"></a>
 
@@ -797,9 +935,15 @@ The purpose of the register is—
 - (a) to enable any person to—
   - (i) determine whether a person is a licensed auditor and, if so, the status and relevant history of the person's licence; and
   - (ii) determine whether a partnership is a registered audit firm and, if so, the status and relevant history of the firm's registration; and
-  - (iii) choose a suitable person or audit firm to carry out an issuer audit; and
+  - (iii) choose a suitable person or audit firm to carry out an FMC audit; and
   - (iv) know which licensed auditors have been disciplined within the last 7 years; and
 - (b) to assist any person in the exercise of the person’s powers or the performance of the person’s functions under this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(a)(iii): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231475"></a>
 
@@ -812,7 +956,7 @@ The purpose of the register is—
 - (c) the date of each licence that has been issued to the licensed auditor; and
 - (d) the date on which each licence was recorded in the register; and
 - (e) the expiry date of each licence that is currently in force (and whether the licence continues in force under [section 17(4)](#DLM3231452)); and
-- (f) the kinds of issuer audits in respect of which the licensed auditor is authorised to act under each licence; and
+- (f) the kinds of FMC audits in respect of which the licensed auditor is authorised to act under each licence; and
 - (g) the conditions placed on each licence that is currently in force; and
 - (h) any suspension or cancellation of a licence that has been issued to the licensed auditor or any other action that has been taken on a disciplinary matter against the licensed auditor under this Act by an accredited body, a disciplinary body, or the FMA in the last 7 years; and
 - (i) any other prescribed information.
@@ -833,6 +977,12 @@ The purpose of the register is—
 - (c) any other information or documentation that the Registrar considers necessary or desirable for the purposes of the register.
 
 (4) The Registrar must remove from the register information about a former licensed auditor contained in the register under subsection (3)(a) if the last licence held by the person was cancelled or expired more than 7 years ago.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(f): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3616764"></a>
 
@@ -901,7 +1051,7 @@ The Registrar may refuse to accept a document received by the Registrar under th
 - (a) the name, or any part of the name, of a person or audit firm:
 - (b) the business address of a person or audit firm:
 - (c) the name of an accredited body:
-- (d) any kind of issuer audit in respect of which a licensed auditor is authorised to act under a licence:
+- (d) any kind of FMC audit in respect of which a licensed auditor is authorised to act under a licence:
 - (e) any other prescribed criteria:
 - (f) any combination of the criteria in paragraphs (a) to (e).
 
@@ -911,6 +1061,12 @@ The Registrar may refuse to accept a document received by the Registrar under th
 - (b) by a person for a purpose referred to in [section 40](#DLM3231474).
 
 (4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as having breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2)(d): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231482"></a>
 
@@ -1155,7 +1311,7 @@ An order made under [section 59](#DLM3231496) must—
 
 (3) If 1 or more classes of licences issued by A continue in force as a result of an order under subsection (2), the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may perform regulatory functions in respect of those licences as if the other accredited body issued those licences (and that other accredited body may be the FMA acting under [section 91](#DLM3616772)).
 
-(4) The FMA may authorise a person whose licence is suspended or cancelled under subsection (1) to act, or continue to act, in respect of an issuer audit under [section 23](#DLM3231462).
+(4) The FMA may authorise a person whose licence is suspended or cancelled under subsection (1) to act, or continue to act, in respect of an FMC audit under [section 23](#DLM3231462).
 
 (5) Subsection (1) is subject to subsections (2) and (4).
 
@@ -1163,6 +1319,12 @@ An order made under [section 59](#DLM3231496) must—
 
 - (a) the cancellation or suspension of A's accreditation under [section 59](#DLM3231496) does not result in the cancellation or suspension of the registration of the audit firm; but
 - (b) the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may act as the relevant body under that subpart (and that other accredited body may be the FMA acting under [section 91](#DLM3616772)).
+
+<details><summary>Amendment history</summary>
+
+- Section 61(4): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231500"></a>
 
@@ -1218,9 +1380,9 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 (2) The quality review is for the purpose of ensuring that the systems, policies, and procedures are satisfactory in terms of—
 
 - (a) promoting compliance with—
-  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; and
+  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
   - (ii) auditing and assurance standards; and
-- (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of issuer audits.
+- (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits.
 
 (3) A quality review must be carried out at least once in every 4-year period during which,—
 
@@ -1228,6 +1390,13 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 - (b) in the case of subsection (1)(b), the person holds a licence issued under [section 11](#DLM3231440).
 
 (4) The audit firm or licensed auditor (as the case may be) must pay to the FMA the prescribed fees and charges in respect of a quality review at the prescribed time or times.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(2)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231505"></a>
 
@@ -1262,21 +1431,30 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 (1) A quality review must include—
 
 - (a) an assessment of the design of the internal quality control system of the audit firm or licensed auditor in connection with the provision of audit services; and
-- (b) reasonable compliance testing of procedures, and a review of audit files in respect of a reasonable number of issuer audits, in order to verify the effectiveness of the internal quality control system; and
+- (b) reasonable compliance testing of procedures, and a review of audit files in respect of a reasonable number of FMC audits, in order to verify the effectiveness of the internal quality control system; and
 - (c) a review of the systems, policies, and procedures of the audit firm or licensed auditor in respect of—
-  - (i) compliance with this Act and other enactments that relate to the conduct of issuer audits:
+  - (i) compliance with this Act and other enactments that relate to the conduct of FMC audits:
   - (ii) compliance with auditing and assurance standards:
   - (iii) the quantity and quality of resources used:
   - (iv) compliance with competence programmes.
 
 (2) A quality review must otherwise be carried out in the prescribed manner.
 
-(3) If an audit file has been reviewed under subsection (1)(b), the quality review may include any further inquiries in respect of the issuer audit for the purpose of determining whether the issuer audit has been carried out—
+(3) If an audit file has been reviewed under subsection (1)(b), the quality review may include any further inquiries in respect of the FMC audit for the purpose of determining whether the FMC audit has been carried out—
 
 - (a) in accordance with—
-  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; and
+  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
   - (ii) auditing and assurance standards; and
 - (b) otherwise with reasonable care, diligence, and skill.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 68(1)(c)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 68(3): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 68(3)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231508"></a>
 
@@ -1286,14 +1464,14 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 - (a) every partner, director, and employee of the audit firm; and
 - (b) every person who provides services to the audit firm under a contract for services; and
-- (c) every issuer in relation to which the audit firm (or any of its partners, directors, or employees) has carried out, or is carrying out, an issuer audit.
+- (c) every FMC reporting entity in relation to which the audit firm (or any of its partners, directors, or employees) has carried out, or is carrying out, an FMC audit.
 
 (2) This section applies, in respect of a quality review of the systems, policies, and procedures of a licensed auditor, to—
 
 - (a) the licensed auditor; and
 - (b) every employee of the licensed auditor; and
 - (c) every person who provides services to the licensed auditor under a contract for services; and
-- (d) every issuer in relation to which the licensed auditor (or any of his or her employees) has carried out, or is carrying out, an issuer audit.
+- (d) every FMC reporting entity in relation to which the licensed auditor (or any of his or her employees) has carried out, or is carrying out, an FMC audit.
 
 (3) Every person to whom this section applies commits an offence if the person hinders, obstructs, or delays the FMA (or a person referred to in [section 66(1)](#DLM3231505)) in connection with the carrying out of a quality review and is liable on conviction,—
 
@@ -1302,6 +1480,10 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1)(c): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 69(1)(c): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 69(2)(d): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 69(2)(d): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 69(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1313,24 +1495,34 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 (1) Subsection (2) applies if, after a quality review is completed, the FMA is satisfied on reasonable grounds that the systems, policies, and procedures of the audit firm or the licensed auditor are not sufficient in terms of—
 
 - (a) promoting compliance with—
-  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; or
+  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; or
   - (ii) auditing and assurance standards; or
-- (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of issuer audits.
+- (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits.
 
 (2) The FMA may give directions to the audit firm or the licensed auditor that require the audit firm or the licensed auditor, within the time and in the manner specified by the FMA in the directions, to amend the systems, policies, and procedures of the audit firm or the licensed auditor to effectively address the matters that caused the FMA to give the directions.
 
-(3) Subsection (4) applies if, after inquiries are made under [section 68(3)](#DLM3231507) in respect of an issuer audit, the FMA is satisfied on reasonable grounds that the issuer audit has not been carried out—
+(3) Subsection (4) applies if, after inquiries are made under [section 68(3)](#DLM3231507) in respect of an FMC audit, the FMA is satisfied on reasonable grounds that the FMC audit has not been carried out—
 
 - (a) in accordance with—
-  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; or
+  - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; or
   - (ii) auditing and assurance standards; or
 - (b) otherwise with reasonable care, diligence, and skill.
 
-(4) The FMA may give directions to the audit firm or the licensed auditor that require the audit firm or the licensed auditor, within the time and in the manner specified by the FMA in the directions, to take reasonable steps to mitigate or remedy the failure to carry out the issuer audit in accordance with the matters referred to in subsection (3)(a) or otherwise with reasonable care, diligence, and skill (for example, by making a public announcement relating to the auditor's report).
+(4) The FMA may give directions to the audit firm or the licensed auditor that require the audit firm or the licensed auditor, within the time and in the manner specified by the FMA in the directions, to take reasonable steps to mitigate or remedy the failure to carry out the FMC audit in accordance with the matters referred to in subsection (3)(a) or otherwise with reasonable care, diligence, and skill (for example, by making a public announcement relating to the auditor's report).
 
 (5) However, the FMA may not require a person, under subsection (4), to pay compensation to any other person in respect of the failure.
 
 (6) Subsection (4) does not limit the action that the FMA may take in respect of the matter under [subpart 7](#DLM3231513) (and, for that purpose, the FMA's inquiries under [section 68(3)](#DLM3231507) may form part of or constitute the FMA's investigation under that subpart).
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(3): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(3)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(4): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231510"></a>
 
@@ -1428,16 +1620,23 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 - (b) take over an investigation started by an accredited body; or
 - (c) conduct an investigation in conjunction with an accredited body.
 
-(2) However, the FMA may not investigate, under this subpart, the conduct of a member of an accredited body in respect of an issuer audit unless—
+(2) However, the FMA may not investigate, under this subpart, the conduct of a member of an accredited body in respect of an FMC audit unless—
 
 - (a) the FMA is satisfied on reasonable grounds that—
   - (i) the accredited body has decided not to investigate the matter; or
   - (ii) the matter is not being investigated promptly or otherwise in a reasonable manner by, or on behalf of, the accredited body; or
 - (b) the accredited body has asked the FMA to act under this subpart in respect of the matter.
 
-(3) In this subpart, an **investigation** is an investigation into the conduct of a licensed auditor in respect of 1 or more issuer audits (whether he or she holds a licence issued under [section 11](#DLM3231440) or [12](#DLM3231442)).
+(3) In this subpart, an **investigation** is an investigation into the conduct of a licensed auditor in respect of 1 or more FMC audits (whether he or she holds a licence issued under [section 11](#DLM3231440) or [12](#DLM3231442)).
 
 (4) This subpart does not limit any other powers of the FMA, under any other enactment, to investigate or inquire into any matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(2): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 75(3): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231516"></a>
 
@@ -1473,10 +1672,10 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 #### 78 Disciplinary powers of FMA
 
-(1) The FMA may, after acting under [section 75](#DLM3231514), make 1 or more of the orders specified in subsection (2) if it is satisfied on reasonable grounds that 1 or more issuer audits carried out by the licensed auditor are not being, or have not been, carried out—
+(1) The FMA may, after acting under [section 75](#DLM3231514), make 1 or more of the orders specified in subsection (2) if it is satisfied on reasonable grounds that 1 or more FMC audits carried out by the licensed auditor are not being, or have not been, carried out—
 
 - (a) in accordance with—
-  - (i) the requirements imposed by or under this Act or any other enactments that relate to the conduct of issuer audits; or
+  - (i) the requirements imposed by or under this Act or any other enactments that relate to the conduct of FMC audits; or
   - (ii) auditing and assurance standards; or
 - (b) otherwise with reasonable care, diligence, and skill.
 
@@ -1485,7 +1684,7 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 - (a) an order that the licensed auditor's licence be cancelled:
 - (b) an order that the person whose licence is cancelled may not apply to be relicensed, whether with the same or a different accredited body, before the expiry of a specified period:
 - (c) an order that the licensed auditor's licence be suspended for the period that the FMA thinks fit:
-- (d) an order prohibiting the licensed auditor from acting in respect of a specified issuer audit, or a specified class or classes of issuer audit,—
+- (d) an order prohibiting the licensed auditor from acting in respect of a specified FMC audit, or a specified class or classes of FMC audit,—
   - (i) permanently; or
   - (ii) for any period that the FMA thinks fit:
 - (e) an order that the licensed auditor pay to the FMA any sum that the FMA considers just and reasonable towards the costs and expenses of, and incidental to, the FMA's investigation and the proceedings.
@@ -1498,6 +1697,14 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 - (b) the FMA gives the licensed auditor or his or her representative an opportunity to make written submissions and to be heard on the matter within that notice period.
 
 (4) The FMA may order that an order under this section is to take effect immediately or at some later time.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 78(1)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 78(2)(d): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231519"></a>
 
@@ -1636,7 +1843,7 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
 (2) The person must, on and after the commencement of this section, be treated as holding a licence issued by the Institute under [section 11](#DLM3231440) that—
 
 - (a) is recorded in the register; and
-- (b) is subject to a condition that authorises the person to act as the auditor in respect of all kinds of issuer audits; and
+- (b) is subject to a condition that authorises the person to act as the auditor in respect of all kinds of FMC audits; and
 - (c) expires on the earliest of—
   - (i) the date that the person is issued with another licence under [section 11](#DLM3231440); or
   - (ii) the date that the licence is cancelled; or
@@ -1645,6 +1852,12 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
 (3) For the purpose of including information in the register in respect of a person that is treated as holding a licence under this section, the person must provide to the Registrar the prescribed information within 40 working days after the commencement of this section.
 
 (4) If a person fails to comply with subsection (3), the licence may be cancelled under [section 20](#DLM3231458) or suspended under [section 21](#DLM3231460).
+
+<details><summary>Amendment history</summary>
+
+- Section 85(2)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231531"></a>
 
@@ -1658,7 +1871,7 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
 (2) The person must, on and after the commencement of this section, be treated as holding a licence issued by the FMA under [section 12](#DLM3231442) that—
 
 - (a) is recorded in the register; and
-- (b) is subject to a condition that authorises the person to act as the auditor in respect of all kinds of issuer audits; and
+- (b) is subject to a condition that authorises the person to act as the auditor in respect of all kinds of FMC audits; and
 - (c) expires on the earliest of—
   - (i) the date that the person is issued with another licence under [section 12](#DLM3231442); or
   - (ii) the date that the licence is cancelled; or
@@ -1667,6 +1880,12 @@ Brought into force on 1 July 2012 unless brought into force by OIC before then.
 (3) For the purpose of including information in the register in respect of a person that is treated as holding a licence under this section, the person must provide to the Registrar the prescribed information within 40 working days after the commencement of this section.
 
 (4) If a person fails to comply with subsection (3), the licence may be cancelled under [section 20](#DLM3231458) or suspended under [section 21](#DLM3231460).
+
+<details><summary>Amendment history</summary>
+
+- Section 86(2)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3616770"></a>
 
@@ -1710,9 +1929,15 @@ Nothing in [section 85](#DLM3231530) or [86](#DLM3231531) or [87](#DLM3616770) p
 
 #### 89 Requirements do not apply to accounting periods that have ended
 
-(1) The requirements in [sections 8](#DLM3231435) and [9](#DLM3616753) do not apply to issuer audits in respect of financial statements, or group financial statements, prepared for accounting periods that ended before the commencement of this section.
+(1) The requirements in [sections 8](#DLM3231435) and [9](#DLM3616753) do not apply to FMC audits in respect of financial statements, or group financial statements, prepared for accounting periods that ended before the commencement of this section.
 
 (2) The amendments made by [section 82](#DLM3231525) and the [Schedule](#DLM3231602) do not apply to audits in respect of financial statements, or group financial statements, prepared for accounting periods that ended before the commencement of this section and, accordingly, the requirements and provisions that would have applied if those amendments had not been made continue to apply to those audits.
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3231533"></a>
 
@@ -2061,13 +2286,17 @@ This is a reprint of the Auditor Regulation Act 2011 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665), [128](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
