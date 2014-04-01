@@ -9,17 +9,17 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 15 September 1908
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
-An Act to make provision for the incorporation of societies which are not established for the purpose of pecuniary gain
+An Act to make provision for the incorporation of societies that are not established for the purpose of pecuniary gain
 
 <a id="DLM175779"></a>
 
@@ -95,7 +95,7 @@ Persons shall not be deemed to be associated for pecuniary gain merely by reason
 - (k) the disposition of the property of the society in the event of the society being put into liquidation:
 - (l) such other matters as the Registrar may require to be provided for in any particular instance.
 
-(2) The rules of the society may contain any other provisions which are not inconsistent with this Act or with law.
+(2) The rules of the society may contain any other provisions that are not inconsistent with this Act or with law.
 
 (3) The rules of the society and any amendment of those rules shall be printed or typewritten.
 
@@ -164,9 +164,9 @@ Upon the issue of the certificate of incorporation the subscribers to the rules 
 
 #### 11 Name of society not to be the same as the name of another society or body corporate
 
-(1) No society shall be registered under a name which is identical with that of any other society registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or so nearly resembles that name as to be calculated to deceive, except where that other society or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the society by the proposed name will not be contrary to the public interest.
+(1) No society shall be registered under a name that is identical with that of any other society registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or so nearly resembles that name as to be calculated to deceive, except where that other society or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the society by the proposed name will not be contrary to the public interest.
 
-(2) Except with the consent of the High Court, no society shall be registered by a name which, in the opinion of the Registrar, is undesirable.
+(2) Except with the consent of the High Court, no society shall be registered by a name that, in the opinion of the Registrar, is undesirable.
 
 <details><summary>Amendment history</summary>
 
@@ -182,7 +182,7 @@ Upon the issue of the certificate of incorporation the subscribers to the rules 
 (1) If—
 
 - (a) Through inadvertence or otherwise, a society at its first registration, or on its registration by a new name, is registered by a name which is in contravention of [section 11](#DLM176101) of this Act, or of any enactment, other than this Act, relating to restrictions on the use of any name; or
-- (b) A society is for the time being registered by a name which, in the opinion of the Registrar, is undesirable,—
+- (b) A society is for the time being registered by a name that, in the opinion of the Registrar, is undesirable,—
 
 the society shall, within a period of 6 weeks from the date of its being required by the Registrar to do so, or such longer period as he may allow, change its name in accordance with [section 21](#DLM176120) of this Act to a name that is not in contravention as aforesaid and is not, in the opinion of the Registrar, undesirable.
 
@@ -225,11 +225,11 @@ Except when otherwise expressly provided by this Act or by the rules of a societ
 
 #### 15 Contracts by society
 
-(1) Any contract which, if made between private persons, must be by deed shall, when made by a society, be in writing under the common seal of the society.
+(1) Any contract that, if made between private persons, must be by deed shall, when made by a society, be in writing under the common seal of the society.
 
-(2) Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith may, when made by a society, be in writing signed by any person acting on behalf of and under the express or implied authority of the society.
+(2) Any contract that, if made between private persons, must be in writing signed by the parties to be charged therewith may, when made by a society, be in writing signed by any person acting on behalf of and under the express or implied authority of the society.
 
-(3) Any contract which, if made between private persons, might be made without writing may, when made by a society, be made without writing by any person acting on behalf of and under the express or implied authority of the society.
+(3) Any contract that, if made between private persons, might be made without writing may, when made by a society, be made without writing by any person acting on behalf of and under the express or implied authority of the society.
 
 <a id="DLM176114"></a>
 
@@ -267,15 +267,15 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 #### 19 Restriction of operations of society
 
-(1) If any society carries on or proposes to carry on any operation which is beyond the scope of the objects of the society as defined in its rules, the Registrar may give notice in writing to the society not to carry on that operation.
+(1) If any society carries on or proposes to carry on any operation that is beyond the scope of the objects of the society as defined in its rules, the Registrar may give notice in writing to the society not to carry on that operation.
 
-(2) If after the receipt of that notice the society fails or refuses to conform thereto, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 1 pound for every day during which that failure or refusal continues, unless he proves that the failure or refusal has taken place without his authority or consent.
+(2) If, after the receipt of that notice, the society fails or refuses to conform thereto, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 1 pound for every day during which that failure or refusal continues, unless he proves that the failure or refusal has taken place without his authority or consent.
 
 <a id="DLM176119"></a>
 
 #### 20 Society not to engage in operations involving pecuniary gain
 
-(1) No society shall do any act of such a nature that if the doing thereof were one of the objects for which the society was established the members of the society would be deemed to be associated for pecuniary gain within the meaning of [sections 4](#DLM175790) and [5](#DLM175791) hereof.
+(1) No society shall do any act of such a nature that, if the doing thereof were one of the objects for which the society was established, the members of the society would be deemed to be associated for pecuniary gain within the meaning of [sections 4](#DLM175790) and [5](#DLM175791) hereof.
 
 (2) Every society which does any such act shall be liable to a fine not exceeding 100 pounds.
 
@@ -336,18 +336,18 @@ Any summons, notice, order, or other document required to be served upon a socie
 - (b) the assets and liabilities of the society at the close of the said year:
 - (c) all mortgages, charges, and securities of any description affecting any of the property of the society at the close of the said year.
 
-(2) The said statement shall be accompanied by a certificate signed by some officer of the society to the effect that the statement has been submitted to and approved by the members of the society at a general meeting.
+(2) The said statement shall be accompanied by a certificate signed by some officer of the society to the effect that the statement has been submitted to, and approved by, the members of the society at a general meeting.
 
 (3) If any default is made by a society in the observance of the provisions of this section, every officer of the society shall be liable to a fine not exceeding 1 shilling for every day during which the default continues.
 
 (4) Nothing in this section applies to a society that is—
 
-- (a) an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; or
-- (b) a charitable entity within the meaning of [section 4](../2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005.
+- (a) an FMC reporting entity (as defined in [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the Financial Markets Conduct Act 2013) or a person that is subject to [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013; or
+- (b) a charitable entity within the meaning of [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005.
 
 <details><summary>Amendment history</summary>
 
-- Section 23(4): replaced, on 1 July 2005, by [section 76](../2005/39-charities-act-2005.md#DLM345521) of the Charities Act 2005 (2005 No 39).
+- Section 23(4): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -363,7 +363,7 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 (4) If a society makes default in complying with subsection (3) of this section, the society and every officer of the society who is in default shall be liable on conviction to a fine not exceeding $2 for each copy in respect of which default is made.
 
-(5) In this section and in [section 23B](#DLM176137) of this Act—
+(5) In this section and in [section 23B](#DLM176137) of this Act,—
 
 **creditor** includes every person who has a claim that in the liquidation of a society would be admitted as a claim in accordance with [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (as applied by [section 24(3)](#DLM176139) and [section 26(3)](#DLM176146) of this Act)
 
@@ -388,8 +388,8 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 (1) Where a meeting of creditors or any class of creditors or of members or any class of members is summoned under [section 23A](#DLM176128) of this Act, there shall—
 
-- (a) with every notice summoning the meeting which is sent to a creditor or member, be sent also a statement explaining the effect of the compromise or arrangement and in particular stating any material interests of the officers of the society, whether as officers or as members or as creditors of the society or otherwise, and the effect thereon of the compromise or arrangement, in so far as it is different from the effect on the like interests and of other persons; and
-- (b) in every notice summoning the meeting which is given by advertisement, be included either such a statement as aforesaid or a notification of the place at which and the manner in which creditors or members entitled to attend the meeting may obtain copies of such a statement as aforesaid.
+- (a) with every notice summoning the meeting that is sent to a creditor or member, be sent also a statement explaining the effect of the compromise or arrangement and in particular stating any material interests of the officers of the society, whether as officers or as members or as creditors of the society or otherwise, and the effect thereon of the compromise or arrangement, in so far as it is different from the effect on the like interests and of other persons; and
+- (b) in every notice summoning the meeting that is given by advertisement, be included either such a statement as aforesaid or a notification of the place at which and the manner in which creditors or members entitled to attend the meeting may obtain copies of such a statement as aforesaid.
 
 (2) Where the compromise or arrangement affects the rights of creditors of the society, the said statement shall give the like explanation as respects any trustees appointed on behalf of creditors as it is required to give as respects the society's officers.
 
@@ -466,7 +466,7 @@ A society may be put into liquidation by the appointment by the High Court as li
 
 #### 27 Division of surplus assets on winding up
 
-(1) On the liquidation of a society or on its dissolution by the Registrar all surplus assets after the payment of all costs, debts, and liabilities shall, subject to any trust affecting the same, be disposed of in manner provided by the rules of the society or if such assets cannot be disposed of in accordance with the rules, then as the Registrar directs.
+(1) On the liquidation of a society or on its dissolution by the Registrar, all surplus assets after the payment of all costs, debts, and liabilities shall, subject to any trust affecting the same, be disposed of in manner provided by the rules of the society or, if such assets cannot be disposed of in accordance with the rules, then as the Registrar directs.
 
 (2) If the said surplus assets are subject to any trust, they shall be disposed of as the High Court or a Judge thereof directs in the case where a liquidator was appointed by the court, or as the Registrar directs in a case where a liquidator was appointed by a resolution of the members or in the case of a dissolution by the Registrar, but an appeal shall lie from any such decision of the Registrar to the High Court at the suit of any person interested. No appeal under this subsection or under subsection (1) of this section from any decision of the Registrar shall lie unless notice thereof is delivered to the Registrar within one month after the date on which the decision was given.
 
@@ -479,7 +479,7 @@ A society may be put into liquidation by the appointment by the High Court as li
 (4) Every direction given under subsection (3) of this section shall have effect according to its tenor as soon as the direction becomes final; and for the purposes of this subsection such a direction shall become final—
 
 - (a) on the date specified therein if that date commences after the time determined under paragraph (b) of this subsection:
-- (b) on any case where no date on which the direction is to become final is specified therein, or where the date for finality that is specified therein does not commence after the time specified in this paragraph—
+- (b) on any case where no date on which the direction is to become final is specified therein, or where the date for finality that is specified therein does not commence after the time specified in this paragraph,—
   - (i) when the direction under the said subsection (3) is given, if at that time no right of appeal without special leave is subsisting in respect of the direction providing for the distribution of the said surplus assets, and all appeals duly made against that direction have been determined; or
   - (ii) upon the expiration of the time allowed for any appeal without special leave that may lie against the direction providing for the distribution of the said surplus assets, or upon the determination of all appeals against that direction that are duly made either within that time or while any other appeal against that direction is awaiting determination, whichever is later, if when the direction under the said subsection (3) is given a right of appeal without special leave is subsisting in respect of the direction providing for the distribution of the said surplus assets or any appeal duly made against that direction has not been determined.
 
@@ -559,7 +559,7 @@ When any corporate body is a member of a society incorporated under this Act, an
 In estimating—
 
 - (a) the number of subscribers to the rules of a society for the purposes of [section 4](#DLM175790) or [section 7](#DLM175794) of this Act, or to the rules of a branch or group of branches for the purposes of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the Incorporated Societies Amendment Act 1920; or
-- (b) the number of members of a society for the purposes of [section 4](#DLM175790) or [section 25](#DLM176143) of this Act or of a branch for the purposes of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) or [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the Incorporated Societies Amendment Act 1920—
+- (b) the number of members of a society for the purposes of [section 4](#DLM175790) or [section 25](#DLM176143) of this Act or of a branch for the purposes of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) or [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the Incorporated Societies Amendment Act 1920,—
 
 every corporate body that is a subscriber or member shall be taken as the equivalent of 3 subscribers or 3 members, as the case may require.
 
@@ -636,7 +636,7 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 #### 34A Powers of inspection of Registrar
 
-(1) Subject to subsection (3) of this section, the Registrar or any person authorised by him may, for the purpose of ascertaining whether a society or any officer of a society is complying or has complied with this Act, or of ascertaining whether the Registrar should exercise any of his rights or powers under this Act, or of detecting offences against this Act—
+(1) Subject to subsection (3) of this section, the Registrar or any person authorised by him may, for the purpose of ascertaining whether a society or any officer of a society is complying or has complied with this Act, or of ascertaining whether the Registrar should exercise any of his rights or powers under this Act, or of detecting offences against this Act,—
 
 - (a) require a society or any officer of a society to produce for inspection any registers, records, accounts, books, or papers that are kept by the society; and
 - (b) in any case where the Registrar or the person authorised by him considers that the aforesaid purpose cannot be achieved by inspecting only the documents specified in paragraph (a) of this subsection, or where such documents are not produced for inspection, require any person (including any officer employed in or in connection with any Government Department) to produce for inspection any registers, records, accounts, books, or papers that contain information relating to any money or other property that is or has been managed, supervised, controlled, or held in trust by or for the society; and
@@ -692,7 +692,7 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 #### 34B Appeals from decisions of Registrar
 
-(1) Any person who is aggrieved by the refusal of the Registrar to register a society, or to register or receive any document submitted to him under this Act or who is aggrieved by any other act or decision of the Registrar under this Act, may appeal to the High Court within 21 days after the date of the refusal or other act or decision, or within such further time as the High Court may allow.
+(1) Any person who is aggrieved by the refusal of the Registrar to register a society, or to register or receive any document submitted to him under this Act, or who is aggrieved by any other act or decision of the Registrar under this Act, may appeal to the High Court within 21 days after the date of the refusal or other act or decision, or within such further time as the High Court may allow.
 
 (2) On hearing the appeal, the High Court may confirm the refusal or other act or decision of the Registrar, or give such directions or make such determination in the matter as the High Court thinks fit.
 
@@ -766,17 +766,23 @@ Dated this day of  \_\_\_\_ , 19 \_\_\_\_  .
 
 </details>
 
-**Eprint notes**
+**Reprints notes**
 
 ### 1 General
 
-This is an eprint of the Incorporated Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Incorporated Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 Legal status
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-### 3 Amendments incorporated in this eprint
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
