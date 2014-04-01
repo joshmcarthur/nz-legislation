@@ -9,15 +9,15 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 18 December 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -125,8 +125,6 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 
 **approved evidence of age system** means a system of a kind approved by regulations made under this Act for the purposes of this definition; and **using an approved evidence of age system in the approved manner** means using an approved evidence of age system in the manner approved for it by the regulations that approved the system
 
-**approved financial reporting standard** has the meaning given by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
 **banned alcohol product** means a product—
 
 - (a) declared by regulations made under this Act to be a banned product; or
@@ -213,12 +211,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - (b) available free in larger containers from which it may easily be poured or drawn by customers, together with clean drinking vessels that are also available free nearby; or
 - (c) available free from a tap to which customers have easy access, together with clean drinking vessels that are also available free nearby
 
-**generally accepted accounting practice**, in relation to a community trust or a licensing trust,—
-
-- (a) means approved financial reporting standards (so far as they apply to community trusts or licensing trusts (as the case requires)); and
-- (b) in relation to matters that are not provided for in approved financial reporting standards and are not subject to any applicable rule of law, includes accounting policies that—
-  - (i) are appropriate to the community trust or a licensing trust; and
-  - (ii) have authoritative support within the accounting profession in New Zealand
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **grocery store** has the meaning given by [section 33(1)](#DLM3858100)
 
@@ -386,6 +379,13 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 (2) Any term or expression that is defined in the [Local Electoral Act 2001](../2002/84-local-government-act-2002.md#DLM170872) and used in any of [sections 300 to 396](#DLM3339829) (which relate to licensing trusts and community trusts), but not defined in this Act, has the same meaning as in the Local Electoral Act 2001.
 
 1989 No 63 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **approved financial reporting standard**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4925316"></a>
 
@@ -5338,17 +5338,38 @@ The financial year of a licensing trust begins on 1 April in each year and ends 
 
 <a id="DLM3339872"></a>
 
-#### 333 Records of financial transactions
+#### 333 Accounting records
 
-(1) The members of a licensing trust must ensure that full and correct accounts of all the financial transactions of the licensing trust and its assets, liabilities, and funds are kept.
+(1) The members of a licensing trust must ensure that there are kept at all times accounting records that—
 
-(2) If the members fail to comply with subsection (1), each member commits an offence and is liable on conviction to the penalty set out in [section 374(2)](../1993/105-companies-act-1993.md#DLM323235) of the Companies Act 1993 but subject to [section 376](../1993/105-companies-act-1993.md#DLM323243) of that Act, which applies as if the members were the board of a company.
+- (a) correctly record the transactions of the licensing trust; and
+- (b) will enable the members to ensure that the financial statements of the licensing trust comply with this Act; and
+- (c) will enable the financial statements of the licensing trust to be readily and properly audited.
+
+(1A) The members of a licensing trust must establish and maintain a satisfactory system of control of the accounting records.
+
+(1B) The accounting records must be kept—
+
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
+
+(2) If the members fail to comply with this section, each member commits an offence and is liable on conviction to the penalty set out in [section 374(2)](../1993/105-companies-act-1993.md#DLM323235) of the Companies Act 1993 but subject to [section 376](../1993/105-companies-act-1993.md#DLM323243) of that Act, which applies as if the members were the board of a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 333 heading: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 333(1): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 333(1A): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 333(1B): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 333(2): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3339873"></a>
 
 #### 334 Financial statements
 
-(1) The members of a licensing trust must ensure that financial statements are prepared for the trust for each financial year.
+(1) The members of a licensing trust must ensure that, within 5 months after the end of each financial year, financial statements are prepared for the trust for the financial year.
 
 (2) The financial statements must be prepared in accordance with generally accepted accounting practice.
 
@@ -5357,6 +5378,12 @@ The financial year of a licensing trust begins on 1 April in each year and ends 
 (4) The audited financial statements must, as soon as practicable after the completion of their audit, be publicly notified in accordance with regulations made under this Act.
 
 (5) If the members fail to comply with the requirements of this section, each member commits an offence and is liable on conviction to the penalty set out in [section 374(2)](../1993/105-companies-act-1993.md#DLM323235) of the Companies Act 1993 but subject to [section 376](../1993/105-companies-act-1993.md#DLM323243) of that Act, which applies as if the members were the board of a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 334(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3339874"></a>
 
@@ -6054,17 +6081,38 @@ The financial year of a community trust begins on 1 April in each year and ends 
 
 <a id="DLM3339936"></a>
 
-#### 382 Records of financial transactions
+#### 382 Accounting records
 
-(1) The trustees of a community trust must ensure that full and correct accounts of all the financial transactions of the community trust and its assets, liabilities, and funds are kept.
+(1) The trustees of a community trust must ensure that there are kept at all times accounting records that—
 
-(2) If the trustees fail to comply with subsection (1), each trustee commits an offence and is liable on conviction to the penalty set out in [section 374(2)](../1993/105-companies-act-1993.md#DLM323235) of the Companies Act 1993 but subject to [section 376](../1993/105-companies-act-1993.md#DLM323243) of that Act, which applies as if the trustees were the board of a company.
+- (a) correctly record the transactions of the community trust; and
+- (b) will enable the trustees to ensure that the financial statements of the community trust comply with this Act; and
+- (c) will enable the financial statements of the community trust to be readily and properly audited.
+
+(1A) The trustees of a community trust must establish and maintain a satisfactory system of control of the accounting records.
+
+(1B) The accounting records must be kept—
+
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
+
+(2) If the trustees fail to comply with this section, each trustee commits an offence and is liable on conviction to the penalty set out in [section 374(2)](../1993/105-companies-act-1993.md#DLM323235) of the Companies Act 1993 but subject to [section 376](../1993/105-companies-act-1993.md#DLM323243) of that Act, which applies as if the trustees were the board of a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 382 heading: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 382(1): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 382(1A): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 382(1B): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 382(2): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3339937"></a>
 
 #### 383 Financial statements
 
-(1) The trustees of a community trust must ensure that financial statements are prepared for the trust for each financial year.
+(1) The trustees of a community trust must ensure that, within 5 months after the end of each financial year, financial statements are prepared for the trust for the financial year.
 
 (2) The financial statements must be prepared in accordance with generally accepted accounting practice.
 
@@ -6073,6 +6121,12 @@ The financial year of a community trust begins on 1 April in each year and ends 
 (4) The audited financial statements must, as soon as practicable after the completion of their audit, be publicly notified in accordance with regulations made under this Act.
 
 (5) If the trustees fail to comply with the requirements of this section, each trustee commits an offence and is liable on conviction to the penalty set out in [section 374(2)](../1993/105-companies-act-1993.md#DLM323235) of the Companies Act 1993 but subject to [section 376](../1993/105-companies-act-1993.md#DLM323243) of that Act, which applies as if the trustees were the board of a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 383(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3339938"></a>
 
@@ -7188,7 +7242,7 @@ This is a reprint of the Sale and Supply of Alcohol Act 2012 that incorporates a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -7199,5 +7253,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 [Sale and Supply of Alcohol Amendment Act 2013](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5627301) (2013 No 131)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
