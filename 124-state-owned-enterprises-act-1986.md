@@ -9,15 +9,15 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2014-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 18 December 1986
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -56,6 +56,13 @@ In this Act, unless the context otherwise requires,—
 
 **equity bond** means a State enterprise equity bond issued pursuant to [section 12](#DLM98038)
 
+**financial statements**, in relation to a State enterprise, means—
+
+- (a) group financial statements within the meaning of [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013 for the group comprising the State enterprise and its subsidiaries; or
+- (b) if the State enterprise does not have any subsidiaries, financial statements within the meaning of [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013 for the State enterprise
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
 **Minister** means a Minister of the Crown
 
 **organisation** includes a company, a body corporate, a partnership, and a joint venture
@@ -89,6 +96,8 @@ and **shareholder** has a corresponding meaning
 
 - Section 2 **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **equity bond**: inserted (with effect on 1 April 1987), on 1 July 1987, by section 2(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **rules**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **share** paragraph (a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 **share** paragraph (a): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
@@ -319,12 +328,12 @@ and any board to whom such a notice is given shall comply with the notice.
 
 <a id="DLM98052"></a>
 
-#### 15 Annual report, accounts, and dividend
+#### 15 Annual report, financial statements, and dividend
 
 (1) Within 3 months after the end of each financial year of a State enterprise, the board of the State enterprise shall deliver to the shareholding Ministers—
 
 - (a) a report of the operations of the State enterprise and those of its subsidiaries during that financial year; and
-- (b) audited consolidated financial statements for that financial year consisting of statements of financial position, financial performance, changes in financial position, and such other statements as may be necessary to show the financial position of the State enterprise and its subsidiaries and the financial results of their operations during that financial year; and
+- (b) audited financial statements for that financial year prepared in accordance with generally accepted accounting practice; and
 - (c) the auditor's report on those financial statements.
 
 (2) Every report under subsection (1)(a) shall—
@@ -334,7 +343,8 @@ and any board to whom such a notice is given shall comply with the notice.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1)(b): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 15 heading: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 15(1)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -400,13 +410,14 @@ and any board to whom such a notice is given shall comply with the notice.
 
 #### 19 Auditor-General to be auditor of State enterprises and subsidiaries
 
-(1) Despite [sections 196 to 203](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993, every State enterprise and every subsidiary of every State enterprise is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+(1) Despite [sections 207P to 207V](../1993/105-companies-act-1993.md#DLM6041591) of the Companies Act 1993, every State enterprise and every subsidiary of every State enterprise is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 (2) Without limiting subsection (1), the board of a State enterprise may, after consultation with the Auditor-General and if its responsible Minister so approves, appoint a person or firm that is qualified for appointment as an auditor of a company to be an additional auditor of the State enterprise or any subsidiary of a State enterprise.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 19(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1980,7 +1991,7 @@ This Part shall come into force on a date to be appointed by the Governor-Genera
 <details><summary>Amendment history</summary>
 
 - Section 3: section 4(3) and (4) brought into force, on 14 June 1990, by the [Finance Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/138-finance-act-commencement-order-1990.md#DLM138177) (SR 1990/138).
-- Section 3: sections 4(1), (2), and (5), 5, 6, 7, and 8 brought into force, on 12 September 1990, by the Finance Act Commencement Order (No 3) 1990 (SR 1990/194).
+- Section 3: sections 4(1), (2), and (5), 5, 6, 7, and 8 brought into force, on 12 September 1990, by the [Finance Act Commencement Order (No 3) 1990](../../../secondary-legislation/pco-drafted/1990/194-finance-act-commencement-order-no-3-1990.md#DLM139458) (SR 1990/194).
 
 </details>
 
@@ -2020,7 +2031,7 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): section 4 brought into force, on 20 July 1990, by the State-Owned Enterprises Amendment Act (No 2) Commencement Order 1990 (SR 1990/166).
+- Section 1(3): section 4 brought into force, on 20 July 1990, by the [State-Owned Enterprises Amendment Act (No 2) Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/166-state-owned-enterprises-amendment-act-no-2-commencement-order-1990.md#DLM138984) (SR 1990/166).
 
 </details>
 
@@ -2376,7 +2387,7 @@ This is a reprint of the State-Owned Enterprises Act 1986 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -2385,6 +2396,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234)
 
@@ -2431,8 +2444,6 @@ State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101): [cla
 State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299):[clause 2](../../../secondary-legislation/pco-drafted/1997/299-state-owned-enterprises-transpower-new-zealand-limited-order-1997.md#DLM242248)
 
 State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277): [clause 2](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239991)
-
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
 [State-Owned Enterprises Amendment Act 1996](../1996/82-state-owned-enterprises-amendment-act-1996.md#DLM394107) (1996 No 82)
 
