@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2014-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 March 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 29 August 2011
 
@@ -80,14 +80,10 @@ The purposes of this Act are to—
 
 **adjusted net income** has the meaning given to it in [section 73](#DLM3180163)
 
-**annual gross income** has the same meaning as in [section BC 2](../2007/97-income-tax-act-2007.md#DLM1512333) of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced income as if the borrower were a New Zealand resident
-
 **annual repayment threshold** means—
 
 - (a) $19,084 for the tax year commencing on 1 April 2012 and for each subsequent tax year to which regulations referred to in paragraph (b) do not apply; or
 - (b) the amount prescribed by regulations for a tax year and subsequent tax years
-
-**annual total deduction** has the same meaning as in [section BC 3](../2007/97-income-tax-act-2007.md#DLM1512336) of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced deductions that may be offset against the borrower's non-residents' foreign-sourced income as if the borrower were a New Zealand resident
 
 **base interest rate** means the interest rate that applies for a tax year, calculated in accordance with the formula—
 
@@ -202,14 +198,6 @@ where—
 
 **PAYE rules** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**pre-taxed income** means annual gross income derived from 1 or more of the following:
-
-- (a) interest, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
-- (b) a dividend, as defined in [sections CD 3 to CD 20](../2007/97-income-tax-act-2007.md#DLM1512545) of the Income Tax Act 2007:
-- (c) a taxable Māori authority distribution, as defined in [section HF 7](../2007/97-income-tax-act-2007.md#DLM1517486) of the Income Tax Act 2007:
-- (d) salary or wages from employment as a casual agricultural employee, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
-- (e) salary or wages from employment as an election day worker, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
 **primary employment earnings** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, except that it—
 
 - (a) includes an extra pay paid to the borrower in the pay period; but
@@ -299,6 +287,8 @@ where—
 
 - Section 4(1) **adjusted net income**: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(7)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **adjusted net income**: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **annual gross income**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **annual total deduction**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **borrower deduction**: replaced (with effect on 1 April 2012), on 8 March 2014, by [section 4](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534917) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) **consolidated loan balance** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **consolidated loan balance** paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
@@ -311,6 +301,7 @@ where—
 - Section 4(1) **new borrower**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **other income**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **other income repayment obligation**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **pre-taxed income**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **pre-taxed repayment obligation**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **remaining repayment**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **repayment obligation** paragraph (c): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -1698,35 +1689,11 @@ This subpart applies to the following New Zealand-based borrowers, other than ne
 
 #### 73 Meaning of adjusted net income
 
-(1) In this Act, **adjusted net income** means a borrower's income calculated in accordance with the formula—
-
-a = b − c
-
-where—
-
-*a* is the borrower's adjusted net income
-
-*b* is the borrower's annual gross income other than from salary or wages
-
-*c* is the borrower's annual total deductions.
-
-(2) However, the income and deductions for any investment activity, or for any business, for a tax year are ignored when calculating a borrower's adjusted net income for that tax year if, treating the borrower as having only the income and deductions of that investment activity or of that business, the borrower would have a net loss for that year.
-
-(3) For the purposes of applying subsection (2), 2 or more business or investment activities may be treated as a single activity if the Commissioner considers that those business or investment activities are of a kind that are normally carried on in association with each other.
-
-(4) For the purposes of applying subsection (2), as modified by subsection (3), deductions that relate to an asset used in carrying on 2 or more business or investment activities must be appropriately apportioned between those activities on the basis of the use of that asset in those activities.
-
-(5) Subsections (2) to (4) do not apply to a borrower whose only income for the tax year is from pre-taxed income, or pre-taxed income and salary and wages.
-
-(6) In this section,—
-
-**business** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
-**investment activity** has the same meaning as in [section MB 3(5)](../2007/97-income-tax-act-2007.md#DLM1518463) of the Income Tax Act 2007.
+In this Act, **adjusted net income** means **net income**, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, with the adjustments set out in [Schedule 3](#DLM3180467) of this Act (including any adjustment determined by the Commissioner under [clause 15](#DLM6030556) of that schedule) and excluding salary or wages.
 
 <details><summary>Amendment history</summary>
 
-- Section 73: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 73: replaced, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 72](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683062) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -1734,7 +1701,7 @@ where—
 
 #### 74 Declaration of adjusted net income
 
-(1) If this subpart applies to a borrower and the borrower is not required to file a return of his or her income for the tax year or provide details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260), the borrower must make a declaration of the borrower's adjusted net income.
+(1) If this subpart applies to a borrower and the borrower is not required to file a return of his or her income for the tax year or provide details of his or her adjusted net income under [section 114](#DLM3180260), the borrower must make a declaration of the borrower's adjusted net income.
 
 (2) The declaration of adjusted net income must be made—
 
@@ -1747,6 +1714,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 74: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 74(1): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -1773,7 +1741,7 @@ A borrower may apply to the Commissioner for an extension of time for the making
 (1) The Commissioner must assess the amount (if any) of a borrower's end-of-year repayment obligation for a tax year as soon as practicable after the borrower provides—
 
 - (a) his or her return of income for that tax year; or
-- (b) details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260); or
+- (b) details of his or her adjusted net income under [section 114](#DLM3180260); or
 - (c) his or her declaration of adjusted net income.
 
 (2) In making the assessment, the Commissioner may have regard to—
@@ -1796,6 +1764,7 @@ A borrower may apply to the Commissioner for an extension of time for the making
 <details><summary>Amendment history</summary>
 
 - Section 76: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 76(1)(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -1881,7 +1850,7 @@ where—
 (2) Subsection (3) applies to a borrower if—
 
 - (a) the borrower's end-of-year repayment obligation for a tax year is $1,000 or more; or
-- (b) the borrower has not made a declaration of adjusted net income for a tax year, provided a return of income, or provided details of his or her annual gross income and annual gross deductions under [section 114](#DLM3180260) for a tax year, and the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year was $1,000 or more.
+- (b) the borrower has not made a declaration of adjusted net income for a tax year, provided a return of income, or provided details of his or her adjusted net income under [section 114](#DLM3180260) for a tax year, and the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year was $1,000 or more.
 
 (3) A borrower must also pay interim payments for the next tax year—
 
@@ -1893,6 +1862,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 79: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 79(2)(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -1983,7 +1953,7 @@ where—
 (1) The Commissioner may assess a borrower's interim payments for a tax year in the manner set out in [section RC 6(3)](../2007/97-income-tax-act-2007.md#DLM1519812) of the Income Tax Act 2007 if, for the immediately preceding tax year, the borrower did not provide—
 
 - (a) his or her return of income; or
-- (b) details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260); or
+- (b) details of his or her adjusted net income under [section 114](#DLM3180260); or
 - (c) his or her declaration of adjusted net income under [section 74](#DLM3180170).
 
 (2) [Section 82](#DLM3885534) does not apply if the Commissioner makes an assessment in accordance with subsection (1).
@@ -1991,6 +1961,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 83: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 83(1)(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2500,44 +2471,43 @@ In this subpart, **repayment holiday** means a period during which a borrower’
 - (a) is not or is no longer entitled to a repayment holiday under [section 107B](#DLM4425737) or [108A(2)](#DLM4425752); and
 - (b) has not had his or her overseas-based repayment obligation reassessed under [section 115A](#DLM5135853).
 
-(2) If the borrower's consolidated loan balance is less than $1,000, the borrower's repayment obligation for a tax year (or, if applicable, part of a tax year) during which this section applies to the borrower is the amount of the borrower's consolidated loan balance.
+(2) The borrower's repayment obligation for every full tax year during which this section applies to the borrower is—
 
-(3) If the borrower's consolidated loan balance is—
+- (a) $1,000, if the relevant loan balance is less than or equal to $15,000:
+- (b) $2,000, if the relevant loan balance is more than $15,000 but less than or equal to $30,000:
+- (c) $3,000, if the relevant loan balance is more than $30,000 but less than or equal to $45,000:
+- (d) $4,000, if the relevant loan balance is more than $45,000 but less than or equal to $60,000:
+- (e) $5,000, if the relevant loan balance is more than $60,000.
 
-- (a) $1,000 or more, but less than or equal to $15,000, the borrower's repayment obligation is $1,000 for each full tax year during which the borrower is overseas-based:
-- (b) more than $15,000, but less than or equal to $30,000, the borrower's repayment obligation is $2,000 for each full tax year during which the borrower is overseas-based:
-- (c) more than $30,000, the borrower's repayment obligation is $3,000 for each full tax year during which the borrower is overseas-based.
+(3) The borrower's repayment obligation for any portion of a tax year (being less than a full tax year) during which this section applies to the borrower must be calculated in accordance with the following formula:
 
-(4) The borrower's repayment obligation for the portion of a tax year (being less than a full tax year) during which this section applies is calculated in accordance with the formula—
-
-|  |  |
-| --- | --- |
-| a | × b |
-| 365 |  |
+|  |  |  |
+| --- | --- | --- |
+| x | × | y |
+| 365 |  |  |
 
 where—
 
-*a* is the number of days in the tax year during which this section applies to the borrower
+*x* is the number of days in the tax year during which this section applies to the borrower
 
-*b* is one of the following:<br>- (a) $1,000, if the borrower's consolidated loan balance is $1,000 or more, but less than or equal to $15,000; or<br>- (b) $2,000, if the borrower's consolidated loan balance is more than $15,000, but less than or equal to $30,000; or<br>- (c) $3,000, if the borrower's consolidated loan balance is more than $30,000.
+*y* is the amount that would apply under subsection (2) if this section applied to the borrower for the full tax year.
 
-(5) If the amount of a threshold or the amount of a repayment obligation set out in subsections (2) to (4) is changed by regulations, that amount is changed accordingly.
+(4) In this section—
 
-(6) In this section, **consolidated loan balance** means,—
+**existing borrower** means a borrower who was overseas-based on 31 March 2014 and has been continuously overseas-based since that date
 
-- (a) if a borrower was not overseas-based at the start of the tax year, the borrower's consolidated loan balance on the date on which the borrower became overseas-based; and
-- (b) if a borrower was overseas-based at the start of the tax year (**year A**), the sum determined by—
-  - (i) including the amount of the borrower's consolidated loan balance on 31 March in the year prior to year A (the **previous year**); and
-  - (ii) including the amount of any annual administration fee charged under [section 189](#DLM3180381) for the previous year; and
-  - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year.
+**relevant loan balance** means the borrower's consolidated loan balance on the start date or, if the borrower's consolidated loan balance increases, the greatest balance on any 31 March after the start date but before the last day of the tax year
+
+**start date** means,—
+
+- (a) for an existing borrower, 31 March 2014:
+- (b) for any other borrower, the day when the borrower becomes overseas-based.
 
 1992 No 141 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 110(1): replaced, on 30 March 2013, by [section 15(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682976) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 110(6)(a): replaced, on 30 March 2013, by [section 15(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682976) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 110(6)(b): replaced, on 30 March 2013, by [section 15(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682976) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 110: replaced, on 1 April 2014, by [section 6](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534922) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
 </details>
 
@@ -2564,7 +2534,7 @@ where—
 - (b) if a borrower was overseas-based at the start of the tax year (**year A**), the sum determined by—
   - (i) including the amount of the borrower's loan balance on 31 March in the year prior to year A (the **previous year**); and
   - (ii) including the amount of any annual administration fee charged under [section 189](#DLM3180381) for the previous year; and
-  - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year; and
+  - (iii) *\[Repealed\]*
   - (iv) subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
 1992 No 141 [ss 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
@@ -2573,6 +2543,7 @@ where—
 
 - Section 111(4): replaced, on 30 March 2013, by [section 16(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 111(5): replaced, on 30 March 2013, by [section 16(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 111(5)(b)(iii): repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 75](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004244) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2619,20 +2590,22 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 (1) This section applies to a New Zealand-based borrower who is a non-resident.
 
-(2) For each tax year and each part of a tax year to which this section applies to a borrower, the borrower must notify the Commissioner, in a manner acceptable to the Commissioner, of the borrower's annual gross income and annual total deductions.
+(2) For each tax year and each part of a tax year to which this section applies to a borrower, the borrower must notify the Commissioner, in a manner acceptable to the Commissioner, of the borrower's adjusted net income.
 
 (3) The borrower must notify the Commissioner at the time when, if the borrower were a New Zealand resident, he or she would have had to provide—
 
 - (a) a declaration of adjusted net income; or
 - (b) a return of income for a tax year.
 
-(4) The Commissioner may require the borrower to provide evidence of the borrower's annual gross income and annual total deductions.
+(4) The Commissioner may require the borrower to provide evidence of the borrower's adjusted net income.
 
 1992 No 141 [s 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 114(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 114(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 18](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682984) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 114(4): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2642,15 +2615,17 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 (1) This section applies if [section 114(2)](#DLM3180260) applies.
 
-(2) A borrower may apply to the Commissioner for an extension of time for the making of a notification of the borrower's annual gross income and annual total deductions in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
+(2) A borrower may apply to the Commissioner for an extension of time for the making of a notification of the borrower's adjusted net income in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
 
 - (a) the reference to “the due date required under this section” were a reference to “the due date required under [section 114(3)](#DLM3180260) of the Student Loan Scheme Act 2011”; and
 - (b) every reference to a taxpayer were a reference to a borrower; and
-- (c) every reference to a return or a return of income were a reference to a notification of the borrower's annual gross income and annual total deductions.
+- (c) every reference to a return or a return of income were a reference to a notification of the borrower's adjusted net income.
 
 <details><summary>Amendment history</summary>
 
 - Section 114A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 34](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337315) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 114A(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 114A(2)(c): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2662,7 +2637,7 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 - (a) [subparts 1](#DLM3180098) and [2](#DLM3180161) apply to the borrower for the period in the tax year during which he or she is New Zealand-based (the **New Zealand-based period**), except that, for the purposes of subpart 2, the amount of the annual repayment threshold for the tax year must be proportionately decreased to the same proportion as the number of days in the New Zealand-based period bears to the number of days in a year; and
 - (b) only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under [subparts 1](#DLM3180098) and [2](#DLM3180161); and
-- (c) [section 110(4)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in [section 106](#DLM3180239)); and
+- (c) [section 110(3)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in [section 106](#DLM3180239)); and
 - (d) the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 
 (2) Subsection (1) applies despite anything to the contrary in this Act, except as provided in [section 115A](#DLM5135853).
@@ -4413,13 +4388,14 @@ The Commissioner must, as soon as practicable,—
 - (a) every reference to a taxpayer or a person were a reference to a borrower; and
 - (b) every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
 - (c) every reference to income tax were a reference to a repayment obligation; and
-- (d) every reference to a return were a reference to, as applicable, a declaration of adjusted net income or a notification of a borrower's annual gross income and annual total deductions under [section 114](#DLM3180260).
+- (d) every reference to a return were a reference to, as applicable, a declaration of adjusted net income or a notification of a borrower's adjusted net income under [section 114](#DLM3180260).
 
 1992 No 141 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 202: amended (with effect on 1 April 2013), on 17 July 2013, by [section 148](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166154) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 202(d): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 202(d): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
@@ -5003,11 +4979,12 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 (1) This clause applies to a borrower who is treated as being physically in New Zealand under any of paragraphs (b), (g), (h), (i), and (j) of [section 25(1)](#DLM3180088).
 
-(2) The borrower must notify the Commissioner of the borrower's annual gross income and annual total deductions in accordance with [section 114(2)](#DLM3180260), and sections 114(3) and (4) and [114A](#DLM4425766) apply accordingly.
+(2) The borrower must notify the Commissioner of the borrower's adjusted net income in accordance with [section 114(2)](#DLM3180260), and sections 114(3) and (4) and [114A](#DLM4425766) apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 11: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 53](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337328) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Schedule 1 clause 11(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -5046,15 +5023,233 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 <a id="DLM3180467"></a>
 
-## Schedule 3 Application of provisional tax rules for purposes of section 86
+## Schedule 3 Adjustments to net income for purposes of section 73, applying from 1 April 2014 for 2014–2015 and later tax years
 
-[s 86](#DLM3180198)
+[s 73](#DLM3180163)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 41](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683010) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Schedule 3: replaced, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 74](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683067) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
+
+<a id="DLM6030534"></a>
+
+#### 1 Interpretation
+
+In this schedule, unless the context otherwise requires—
+
+- (a) any term or expression that is defined in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and used, but not defined, in this schedule has the same meaning as in the Income Tax Act 2007; and
+- (b) **Act** means the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+<a id="DLM6030536"></a>
+
+#### 2 Adjustments to net income for purpose of determining adjusted net income
+
+For the purposes of [section 73](#DLM3180163) of this Act, the adjustments to net income in [clauses 3 to 15](#DLM6030537) apply for the purposes of determining adjusted net income.
+
+<a id="DLM6030537"></a>
+
+#### 3 Non-resident's foreign-sourced income
+
+The adjusted net income of a borrower who is non-resident includes the net income of the non-resident's foreign-sourced income, as if the borrower were a New Zealand resident.
+
+<a id="DLM6030538"></a>
+
+#### 4 Borrowers who carry on business and investment activities
+
+(1) The income and deductions for any investment activity, or for any business, for a tax year are ignored when calculating a borrower's adjusted net income for that tax year if, treating the borrower as having only the income and deductions of that investment activity or of that business, the borrower would have a net loss for that year.
+
+(2) For the purposes of applying subclause (1), 2 or more business or investment activities may be treated as a single activity if the Commissioner considers that those business or investment activities are of a kind that are normally carried on in association with each other.
+
+(3) For the purposes of applying subclause (1), as modified by subclause (2), deductions that relate to an asset used in carrying on 2 or more business or investment activities must be appropriately apportioned between those activities on the basis of the use of that asset in those activities.
+
+2007 No 97 [s MB 3](../2007/97-income-tax-act-2007.md#DLM1518463)
+
+<a id="DLM6030539"></a>
+
+#### 5 Exempt income included
+
+An amount derived by the borrower is not treated as exempt income if it is—
+
+- (a) an overseas pension within the meaning of [section CW 28(2)(a)](../2007/97-income-tax-act-2007.md#DLM1513229) of the Act:
+- (b) an amount of salary or wages that is exempt from income tax under an Act, or under a regulation or Order in Council made under an Act, that is listed in [Schedule 38](../2007/97-income-tax-act-2007.md#DLM3683727) of the Act (Acts exempting income from tax: income included in family scheme income).
+
+2007 No 97 [s MB 1(2)](../2007/97-income-tax-act-2007.md#DLM1518454)
+
+<a id="DLM6030540"></a>
+
+#### 6 Income from portfolio investment entities
+
+(1) An amount of income attributed by a portfolio investment entity to the borrower for an income year—
+
+- (a) is not included in adjusted net income of the borrower for the income year if the portfolio investment entity is a superannuation fund or retirement savings scheme:
+- (b) is included in adjusted net income of the borrower for the income year if paragraph (a) does not apply.
+
+(2) A distribution from a listed PIE that is derived by the borrower in an income year is included in adjusted net income of the borrower for the income year.
+
+2007 No 97 [s MB 1(5)](../2007/97-income-tax-act-2007.md#DLM1518454)
+
+<a id="DLM6030541"></a>
+
+#### 7 Refunds from main income equalisation accounts
+
+A refund under [sections EH 8 to EH 26](../2007/97-income-tax-act-2007.md#DLM1514837) of the Act (which relate to refunds from main income equalisation accounts) of a deposit made on or after 1 April 2014 is not included in adjusted net income of a borrower, except to the extent that the refund is interest payable to the borrower under [section EH 6](../2007/97-income-tax-act-2007.md#DLM1514831) of the Act (Interest on deposits in main income equalisation account).
+
+2007 No 97 [s MB 9](../2007/97-income-tax-act-2007.md#DLM3661991)
+
+<a id="DLM6030542"></a>
+
+#### 8 Borrowers who are shareholders in close companies
+
+(1) This clause applies to a borrower who is a major shareholder in a close company on the last day of the company’s income year.
+
+(2) The borrower's adjusted net income for the income year includes an amount calculated using the following formula, if the amount is greater than zero,—
+
+a × (b – c)
+
+where—
+
+*a* is the voting interest (in percentage) in the company held by the borrower on the last day of the company's income year
+
+*b* is the net income of the company for the company's income year
+
+*c* is the total dividends paid by the company for the company's income year.
+
+<a id="DLM6030544"></a>
+
+#### 9 Treatment of distributions from superannuation schemes
+
+(1) Subclause (3) applies if a borrower receives a distribution from a superannuation scheme in an income year and—
+
+- (a) an employer of the borrower has made contributions to the superannuation scheme in the income year in which the distribution was received or in the 2 income years immediately before that income year; and
+- (b) the borrower continues to work for the employer for 1 month or more after the date of the distribution.
+
+(2) Subclause (3) does not apply if a borrower receives a distribution from a superannuation scheme—
+
+- (a) as a result of, and on or after, the person's retirement from employment with an employer who was a contributor to the scheme; or
+- (b) if the superannuation scheme is a KiwiSaver scheme or a complying superannuation fund.
+
+(3) For the purposes of calculating adjusted net income, the distribution (excluding any amount attributable to a contribution by the borrower as a member of the superannuation scheme) is adjusted net income of the borrower derived in the tax year or tax years that corresponds to the income year or years in which the employer contributions were made.
+
+2007 No 97 [s MB 5](../2007/97-income-tax-act-2007.md#DLM1518472)
+
+<a id="DLM6030545"></a>
+
+#### 10 Treatment of distributions from retirement savings schemes
+
+(1) Subclause (2) applies if—
+
+- (a) a borrower receives a distribution of a retirement scheme contribution from a retirement savings scheme in an income year; and
+- (b) RSCT has been withheld from the contribution; and
+- (c) at the time of the distribution, the person—
+  - (i) is not eligible for New Zealand superannuation; and
+  - (ii) is eligible for a distribution of a retirement scheme contribution from a retirement scheme contributor.
+
+(2) For the purposes of calculating adjusted net income, the distribution is adjusted net income of the person derived in the income year in which the distribution is made.
+
+2007 No 97 [s MB 6](../2007/97-income-tax-act-2007.md#DLM1635847)
+
+<a id="DLM6030546"></a>
+
+#### 11 Borrowers who are settlors of trusts
+
+(1) Subclause (3) applies if a borrower is the settlor of a trust (the **borrower’s trust**) at a time in the income year, other than solely as a result of providing personal services for less than market value in the administration of the trust or the maintenance of trust property.
+
+(2) However, subclause (3) does not apply if—
+
+- (a) the trustee of the borrower’s trust is registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
+- (b) the borrower’s trust is solely for the benefit of a local authority:
+- (c) interest and dividends derived by the trustee of the borrower’s trust would be exempt income of the trustee under [section CW 45](../2007/97-income-tax-act-2007.md#DLM1513277) (Funeral trusts) of the Act:
+- (d) the borrower’s trust is a superannuation fund:
+- (e) the borrower and the members of the borrower’s family are not permitted to benefit from the borrower’s trust except under an order of a court.
+
+(3) If this subclause applies, the adjusted net income of the borrower for that income year includes an amount calculated in accordance with the following formula:
+
+(a + b) ÷ d
+
+where—
+
+*a* is the net income of the trustee of the borrower's trust for the income year reduced, to not less than zero, by the amount of the trustee’s income that vests or is paid by the trustee as beneficiary income for the income year
+
+*b* is the greater of zero and the total of amounts calculated in accordance with subclause (4) for each company in which the trustee of the borrower's trust and associated persons hold voting interests of 50% or more on the last day of the company’s income year
+
+*d* is the number of settlors of the borrower’s trust who are alive at any time in the income year, including the borrower, to which this clause applies.
+
+(4) The amount referred to in item b of the formula in subclause (3) is to be calculated for each company using the following formula:
+
+x × (y – z)
+
+where—
+
+*x* is the total of the voting interests (in percentage) held by the trustee on the last day of the company’s income year
+
+*y* is the net income of the company for the company's income year
+
+*z* is the total dividends paid by the company for the company's income year.
+
+2007 No 97 [s MB 7](../2007/97-income-tax-act-2007.md#DLM3661986)
+
+<a id="DLM6030550"></a>
+
+#### 12 Income from fringe benefits
+
+(1) Subclause (2) applies if—
+
+- (a) a borrower is an employee of a company in which the borrower and associated persons hold voting interests of 50% or more on the last day of the income year; and
+- (b) the company provides a fringe benefit that must be attributed to the borrower under [section RD 47](../2007/97-income-tax-act-2007.md#DLM1520080) of the Act (Attribution of certain fringe benefits).
+
+(2) The adjusted net income of the borrower for the income year includes an amount equal to the total of the following amounts:
+
+- (a) the taxable value of the fringe benefits that the company must attribute to the borrower under [sections RD 47 to RD 49](../2007/97-income-tax-act-2007.md#DLM1520080) of the Act for the income year; and
+- (b) the company’s FBT liability in relation to the borrower under [section RD 50](../2007/97-income-tax-act-2007.md#DLM1520086) of the Act (Employer’s liability for attributed benefits) for the income year.
+
+2007 No 97 [s MB 8](../2007/97-income-tax-act-2007.md#DLM3661989)
+
+<a id="DLM6030551"></a>
+
+#### 12A Income from employment benefits
+
+(1) This clause applies to a borrower to whom [clause 12](#DLM6030550) does not apply if the borrower's employer makes a motor vehicle or a short term charge facility available to the borrower in the income year.
+
+(2) If the borrower's employer makes a motor vehicle available for the borrower’s private use (the **benefit**) and, under the terms of the borrower’s employment, the borrower would be entitled to a greater amount of employment income if the borrower chose not to receive the benefit, the borrower's adjusted net income for that income year includes an amount equal to the amount by which the borrower's employment income would be greater without the benefit.
+
+(3) If the borrower's employer makes any short term charge facility available to the borrower (the **facility**), and the total value for the income year of any such facilities (excluding any fringe benefit tax) is more than the lesser of $1,200 or 5% of the borrower's salary or wages, then the borrower's adjusted net income for the income year includes the total value of the facilities including any fringe benefit tax.
+
+<a id="DLM6030554"></a>
+
+#### 13 Income from deposits in main income equalisation accounts
+
+The adjusted net income of a borrower for an income year includes the amount of a deduction under [section DQ 1](../2007/97-income-tax-act-2007.md#DLM1514004) of the Act (Main income equalisation scheme) allowed for a payment made to the Commissioner under [section EH 4](../2007/97-income-tax-act-2007.md#DLM1514826) of the Act (Main deposit) for an accounting year, corresponding to the same tax year as does the income year, and for a business of—
+
+- (a) the borrower:
+- (b) a company that meets the requirements of [section MB 4](../2007/97-income-tax-act-2007.md#DLM1518465) of the Act for the borrower's adjusted net income to be affected by net income of the company for the accounting year:
+- (c) a trustee of a trust that meets the requirements of [section MB 7](../2007/97-income-tax-act-2007.md#DLM3661986) for the borrower's adjusted net income to be affected by net income of the trustee for the accounting year:
+- (d) a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more on the last day of the income year.
+
+2007 No 97 [s MB 9](../2007/97-income-tax-act-2007.md#DLM3661991)
+
+<a id="DLM6030555"></a>
+
+#### 14 Income from certain pensions and annuities
+
+If, in the income year, a borrower derives a pension or an annuity that is exempt income of the borrower under [section CW 4](../2007/97-income-tax-act-2007.md#DLM1513134) of the Act (Annuities under life insurance policies) or is a pension from a superannuation fund, the adjusted net income of the borrower for the income year—
+
+- (a) includes half the amount of pension or annuity derived in the income year; and
+- (b) does not include the other half of the amount of pension or annuity derived in the income year.
+
+2007 No 97 [s MB 10](../2007/97-income-tax-act-2007.md#DLM3661993)
+
+<a id="DLM6030556"></a>
+
+#### 15 Payments from trusts, not being beneficiary income, and where borrower not settlor
+
+(1) For the purposes of calculating adjusted net income, a borrower must include all payments from trusts in the adjusted net income of the person derived in the income year in which the distribution is made where—
+
+- (a) the distribution is not beneficiary income in relation to the borrower; and
+- (b) the borrower is not the settlor of the trust.
+
+(2) The Commissioner may, in his or her discretion, determine the circumstances in which payments from a trust should be excluded for the purposes of calculating adjusted net income.
 
 <a id="DLM3180469"></a>
 
