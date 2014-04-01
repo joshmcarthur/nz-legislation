@@ -9,15 +9,15 @@ assent: "1996-06-04"
 
 # Co-operative Companies Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 4 June 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -214,8 +214,8 @@ This Act binds the Crown.
 
 (1) The board of a company registered under this Act must, not later than—
 
-- (a) the date on which the annual report of the company is prepared under [section 208](../1993/105-companies-act-1993.md#DLM321105) of the Companies Act 1993; or
-- (b) the date by which the annual report of the company is required to be prepared under that section,—
+- (a) the date on which the annual report of the company is prepared under [section 208](../1993/105-companies-act-1993.md#DLM321105) of the Companies Act 1993 (if any); or
+- (b) the date that is 5 months after the balance date of the company,—
 
 whichever is the earlier, resolve whether or not, in the opinion of the board, the company has, throughout the accounting period to which the report relates or would relate, as the case may be, been a co-operative company.
 
@@ -223,7 +223,7 @@ whichever is the earlier, resolve whether or not, in the opinion of the board, t
 
 (3) Every director who does not vote in favour of the resolution must sign a certificate stating his or her reasons.
 
-(4) The board of the company must ensure that there is attached to the annual report for, and the annual return of, the company, a statement setting out—
+(4) The board of the company must ensure that there is attached to the annual report (if any) for, and the annual return of, the company, a statement setting out—
 
 - (a) the date and terms of the resolution; and
 - (b) the name of any director who did not vote in favour of the resolution and the director's reasons.
@@ -249,6 +249,9 @@ whichever is the earlier, resolve whether or not, in the opinion of the board, t
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(a): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(1)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(4): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 10(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1219,13 +1222,15 @@ This is a reprint of the Co-operative Companies Act 1996 that incorporates all t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
