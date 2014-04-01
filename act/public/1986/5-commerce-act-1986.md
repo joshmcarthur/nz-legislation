@@ -9,15 +9,15 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 28 April 1986
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -57,7 +57,7 @@ The purpose of this Act is to promote competition in markets for the long-term b
 
 (1) In this Act, unless the context otherwise requires,—
 
-**accounting period** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, except that every reference to an entity is a reference to a body corporate
+**accounting period** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **acquire**,—
 
@@ -255,7 +255,7 @@ and **interconnected bodies corporate** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **accounting period**: inserted, on 26 May 2001, by [section 5](../2001/32-commerce-amendment-act-2001.md#DLM92225) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 2(1) **accounting period**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **assets**: inserted, on 1 January 1991, by [section 2(1)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1) **associate member**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Authority**: inserted, on 1 November 2010, by [section 146(1)](../2010/116-electricity-industry-act-2010.md#DLM2634577) of the Electricity Industry Act 2010 (2010 No 116).
@@ -7977,7 +7977,7 @@ This is a reprint of the Commerce Act 1986 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -7988,6 +7988,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2014](../../../secondary-legislation/pco-drafted/2014/19-commerce-part-4-regulationgas-pipeline-services-order-2014.md#DLM5893800) (LI 2014/19)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2013](../../../secondary-legislation/pco-drafted/2013/145-commerce-part-4-regulationgas-pipeline-services-order-2013.md#DLM5141105) (SR 2013/145)
 
