@@ -10,9 +10,9 @@ gazetted: "2006-09-28"
 
 # Retirement Villages (General) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2006-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2006
+**Version as at:** 1 April 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 25th day of September 2006
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-The Retirement Villages (General) Regulations 2006 are administered by the Department of Building and Housing.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 101](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220972) and [104](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220975) of the Retirement Villages Act 2003, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -55,6 +55,18 @@ These regulations come into force on 1 May 2007.
 (1) In these regulations, unless the context otherwise requires, **Act** means the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364).
 
 (2) Terms defined in the Act have the same meaning in these regulations as they have in the Act, unless the context otherwise requires.
+
+<a id="DLM6079700"></a>
+
+#### 3A Provisions affecting application of amendments to these regulations
+
+[Schedule 1AA](#DLM6079727) contains application, savings, and transitional provisions (relating to amendments made to these regulations after 1 January 2014) that affect other provisions of the regulations (*see* [regulation 57](#DLM6079724)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 April 2014, by [regulation 4](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940527) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
 
 <a id="DLM409899"></a>
 
@@ -135,18 +147,25 @@ An occupation right agreement must include a provision requiring the operator of
 
 #### 9 Operator’s obligation to provide financial statements
 
-(1) An occupation right agreement must include a provision requiring the operator of the retirement village, on request, to give the resident, free of charge, a copy of the audited financial statements, relating to the operator or the village, most recently delivered by the operator under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+(1) An occupation right agreement must include a provision requiring the operator of the retirement village, on request, to give the resident, free of charge, a copy of the most recent audited financial statements prepared by the operator under [section 35B](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043944) of the Act or under an Act referred to in [section 35F](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043948) of the Act and a copy of the most recent audited financial statements prepared by the operator under [section 35C](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043945) of the Act (if any).
 
 (2) The provision described in subclause (1) must survive termination of the occupation right agreement to apply in relation to the former resident until the former resident is refunded the capital sum, less the deductions (if any) the agreement provided for.
 
 (3) An occupation right agreement must include a provision requiring the operator of the retirement village—
 
-- (a) to prepare, at the start of each accounting period (as defined in the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) of the operator, a statement forecasting for the period—
+- (a) to prepare, at the start of each accounting period of the operator, a statement forecasting for the period—
   - (i) the operating expenditure relating to the village; and
   - (ii) all expenditure relating to the village (including amounts repayable to residents, former residents, and their estates); and
   - (iii) all income relating to the village; and
   - (iv) the amounts of the operating expenditure that must be met by the residents of the village; and
 - (b) to give a copy of the statement to each resident of the village within 3 months of the start of the accounting period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 1 April 2014, by [regulation 5(1)](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940529) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+- Regulation 9(3)(a): amended, on 1 April 2014, by [regulation 5(2)](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940529) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
 
 <a id="DLM410510"></a>
 
@@ -444,20 +463,28 @@ The form in [Schedule 2](#DLM410597) is prescribed for the purposes of [section 
 
 (2) The details are as follows:
 
-- (a) whether the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) requires the operator of the village to prepare—
+- (a) whether the Act or an Act referred to in [section 35F](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043948) of the Act requires the operator of the village to prepare—
   - (i) only financial statements relating to the operator; or
   - (ii) separate financial statements for both the operator and the village:
-- (b) what the process is for preparing, auditing, and disclosing financial statements that the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) requires the operator to prepare:
+- (b) what the process is for preparing, auditing, and disclosing financial statements that the Act or an Act referred to in [section 35F](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043948) of the Act requires the operator to prepare:
 - (c) the basis on which those statements are available to a resident of the village:
-- (d) whether accounts or financial statements (other than those required by the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) are prepared in relation to the operation of the village and charges to residents of the village and, if they are,—
+- (d) whether accounts or financial statements (other than those required by the Act or an Act referred to in [section 35F](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043948) of the Act) are prepared in relation to the operation of the village and charges to residents of the village and, if they are,—
   - (i) what the accounts or financial statements cover; and
   - (ii) how they are dealt with; and
   - (iii) whether they are audited; and
   - (iv) whether they are available to residents of the village:
-- (e) whether accounts are prepared for the manager of the village separately from those the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) requires the operator to prepare and, if they are, whether they are available to residents of the village on request:
-- (f) whether the financial statements attached to the disclosure statement—
-  - (i) consist only of financial statements relating to the operator or consist of financial statements for the operator and separate financial statements for the village; and
-  - (ii) have been audited.
+- (e) whether accounts are prepared for the manager of the village separately from those the Act or an Act referred to in [section 35F](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043948) of the Act requires the operator to prepare and, if they are, whether they are available to residents of the village on request:
+- (f) whether the audited financial statements attached to the disclosure statement consist only of financial statements relating to the operator or consist of financial statements for the operator and financial statements of the village.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2)(a): amended, on 1 April 2014, by [regulation 6(1)](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940530) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+- Regulation 22(2)(b): amended, on 1 April 2014, by [regulation 6(1)](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940530) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+- Regulation 22(2)(d): amended, on 1 April 2014, by [regulation 6(1)](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940530) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+- Regulation 22(2)(e): amended, on 1 April 2014, by [regulation 6(1)](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940530) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+- Regulation 22(2)(f): replaced, on 1 April 2014, by [regulation 6(2)](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940530) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
 
 <a id="DLM410530"></a>
 
@@ -625,10 +652,8 @@ A disclosure statement must not contain a statement to the effect that entering 
 
 (1) The following must be made available to the resident or his or her personal representative:
 
-- (a) the most recent audited financial statements that—
-  - (i) relate to the operator of the village; and
-  - (ii) comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), if that Act applied to the operator during the period to which the statements relate; and
-- (b) if that Act requires preparation of financial statements in respect of the village, the most recent audited financial statements in respect of the village that comply with that Act.
+- (a) the most recent audited financial statements prepared by the operator under [section 35B](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043944) of the Act or under an Act referred to in [section 35F](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043948) of the Act; and
+- (b) if [section 35C](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043945) of the Act applies, a copy of the most recent audited financial statements prepared by the operator under that section.
 
 (2) However, if there are no audited financial statements relating to the operator and a period during which the operator carried on the business of the village, financial statements that meet the requirements in [Schedule 6](#DLM410905) must be made available.
 
@@ -639,6 +664,12 @@ A disclosure statement must not contain a statement to the effect that entering 
 - (a) a copy of the rules (if any) that apply specifically to the village and affect a resident in living in or using a residential unit in the village; and
 - (b) a copy of the agreement (if any) between the operator of the village and the manager (if any) of the village for the management of the village; and
 - (c) a copy of the deed of supervision (if any) between the operator of the village and the statutory supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1): replaced, on 1 April 2014, by [regulation 7](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940531) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
 
 ### Presentation of disclosure statement and attachments
 
@@ -784,12 +815,18 @@ A deed of supervision relating to the statutory supervisor of a retirement villa
 - (n) [section 98](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220969) (disclosure of information and reports):
 - (o) Schedule 4, [clause 4](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM221417) (resident’s right to complain to the operator and to receive a response within a reasonable time).
 
-(2) A deed of supervision relating to the statutory supervisor of a retirement village must include provisions setting out the operator’s obligations under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
+(2) A deed of supervision relating to the statutory supervisor of a retirement village must include provisions setting out the operator's financial reporting obligations under the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364).
 
 (3) A deed of supervision relating to the statutory supervisor of a retirement village must contain a provision stating that—
 
 - (a) the statutory supervisor must exercise reasonable care and skill to ascertain whether the financial position of the retirement village, the security interests of the residents, and the management of the retirement village are adequate; and
 - (b) if a statutory supervisor believes that they are inadequate, the statutory supervisor must do everything that he or she is empowered to do under [section 43](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220889) of the Act unless he or she is satisfied that the inadequacy does not materially prejudice the interests of the residents of the village.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(2): amended, on 1 April 2014, by [regulation 8](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940532) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
 
 <a id="DLM410569"></a>
 
@@ -924,6 +961,70 @@ A statutory supervisor of a retirement village must—
 
 - (a) supervise the process to be followed before the termination of an occupation right agreement by the operator of the village; and
 - (b) accept a request under [section 24](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220858) of the Act (receiver, liquidator, and statutory manager must ask statutory supervisor to represent residents).
+
+<a id="DLM6079723"></a>
+
+## Part 6 Application, savings, and transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 6: inserted, on 1 April 2014, by [regulation 9](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940533) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
+
+<a id="DLM6079724"></a>
+
+#### 57 Application, savings, and transitional provisions relating to amendments made to regulations after 1 January 2014
+
+The application, savings, and transitional provisions set out in [Schedule 1AA](#DLM6079727) have effect for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57: inserted, on 1 April 2014, by [regulation 9](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940533) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
+
+<a id="DLM6079727"></a>
+
+## Schedule 1AA Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
+
+[rr 3A](#DLM6079700), [57](#DLM6079724)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2014, by [regulation 10](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940517) of the Retirement Villages (General) Amendment Regulations 2014 (LI 2014/61).
+
+</details>
+
+### Transitional provisions relating to Retirement Villages (General) Amendment Regulations 2014
+
+<a id="DLM6079729"></a>
+
+#### 1 Interpretation
+
+In [clauses 2](#DLM6079736) and [3](#DLM6079737),—
+
+**amendment Act** means the [Financial Reporting (Amendments to Other Enactments) Act 2013](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901)
+
+**amendment regulations** means the [Retirement Villages (General) Amendment Regulations 2014](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940519)
+
+**relevant date** means the date on which the financial statements are first prepared under [section 35B](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043944) of the Retirement Villages Act 2003 or under an Act referred to in [section 35F](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM6043948) of that Act.
+
+<a id="DLM6079736"></a>
+
+#### 2 Transitional provision relating to regulation 9 (Operator's obligation to provide financial statements)
+
+(1) [Regulation 9](#DLM410509), as amended by [regulation 5](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940529) of the amendment regulations, applies in relation to an occupation right agreement entered into on or after 1 April 2014.
+
+(2) In addition, every occupation agreement that an operator enters into during the period starting on 1 April 2014 and ending on the relevant date must also include a provision that requires the operator, on request, to give the resident, free of charge, a copy of the audited financial statements for that accounting period delivered by the operator under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+
+<a id="DLM6079737"></a>
+
+#### 3 Transitional provision relating to regulation 37 (Documents to be made available)
+
+(1) [Regulation 37](#DLM410551), as amended by [regulation 7](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940531) of the amendment regulations, applies in relation to every disclosure statement made available to an intending resident on or after 1 April 2014.
+
+(2) However, [regulation 37](#DLM410551), as in force before 1 April 2014, continues to apply in relation to every disclosure statement that an operator provides during the period starting on 1 April 2014 and ending on the relevant date.
 
 <a id="DLM410581"></a>
 
@@ -1387,70 +1488,24 @@ The operator may dispute your use of the right, refer the dispute to a disputes 
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM410907"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 May 2007. They provide for—
-
-- forms for applications and information to be given to the Registrar of Retirement Villages; and
-- the period within which the operator of a retirement village is to certify the accuracy of registered documents; and
-- the content of occupation right agreements; and
-- the form of the certificate that the lawyer who witnesses the signature of the intending resident on an occupation right agreement has explained the effect of the agreement to the intending resident; and
-- the content and form of disclosure statements and documents that must be attached to disclosure statements; and
-- rules about advertising relating to rights to occupy residential units in retirement villages; and
-- the rate of interest payable to a resident who avoids an occupation right agreement because it has been entered into in contravention of certain provisions of the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364); and
-- the content of deeds of supervision; and
-- the criteria for exempting the operator of a retirement village from having to appoint a statutory supervisor for the village; and
-- extra duties of statutory supervisors.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 September 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Retirement Villages (General) Regulations 2006. The reprint incorporates all the amendments to the Retirement Villages (General) Regulations 2006 as at 29 September 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Retirement Villages (General) Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Retirement Villages (General) Amendment Regulations 2014](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940519) (LI 2014/61)
