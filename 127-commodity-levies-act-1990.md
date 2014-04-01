@@ -9,15 +9,15 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 7 September 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -422,23 +422,41 @@ it shall be deemed to have been revoked with the close of 31 December in the yea
 
 the Minister on whose recommendation it was made shall, by notice published in the *Gazette* at least 6 months before the day with the close of which the order may (under subsection (1) or subsection (2)) be deemed to have been revoked, indicate the Minister's intentions with regard to its continuing in force.
 
-2015-01-01
+2016-01-01
 
-[Commodity Levies (Blackcurrants) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/391-commodity-levies-blackcurrants-order-2013.md)
+[Commodity Levies (Feijoas) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/261-commodity-levies-feijoas-order-2014.md)
 
-This order will be deemed to be revoked on close of 31 December 2014 unless confirmed prior to that date
+This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
 
-2015-01-01
+2016-01-01
 
-[Commodity Levies (Harvested Wood Material) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/454-commodity-levies-harvested-wood-material-order-2013.md)
+[Commodity Levies (Passionfruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md)
 
-This order deemed revoked on close of 31 December 2014 unless confirmed prior to that date.
+This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
 
-2015-07-01
+2016-01-01
 
-[Commodity Levies (Citrus Fruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/44-commodity-levies-citrus-fruit-order-2014.md)
+[Commodity Levies (Wheat Grain) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md)
 
-This order deemed revoked on close of 30 June 2015, unless confirmed prior to that date.
+This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
+
+2016-01-01
+
+[Commodity Levies (Summerfruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md)
+
+This order deemed revoked on close of 31 December 2015, unless confirmed prior to that date.
+
+2016-01-01
+
+[Commodity Levies (Milksolids) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/363-commodity-levies-milksolids-order-2014.md)
+
+This order will be deemed to be revoked on close of 31 December 2015 unless confirmed prior to that date
+
+2016-01-01
+
+[Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/389-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2014.md)
+
+This order deemed revoked on close of 31 December 2015 unless confirmed prior to that date. (made on 8/12)
 
 <details><summary>Amendment history</summary>
 
@@ -463,11 +481,47 @@ This order deemed revoked on close of 30 June 2015, unless confirmed prior to th
 
 (4) [Section 12](#DLM227337) and, except for subsection (1)(b), [section 5](#DLM227327) apply to the making of an order under subsection (2) of this section.
 
-2020-02-23
+2020-02-24
 
 [Commodity Levies (Citrus Fruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/44-commodity-levies-citrus-fruit-order-2014.md)
 
-If confirmed this order will expire on 24 February 2020.
+If confirmed, it will be deemed to be revoked at end of 23 February 2020 unless revoked or extended before. (Made date=24 Feb 2014). s 13(1)
+
+2020-08-04
+
+[Commodity Levies (Feijoas) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/261-commodity-levies-feijoas-order-2014.md)
+
+If confirmed, it will be deemed to be revoked at end of 3 August 2020 unless revoked or extended before then.
+
+2020-08-11
+
+[Commodity Levies (Passionfruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md)
+
+If confirmed, it will be deemed to be revoked at end of 10 August 2020 unless revoked or extended before then.
+
+2020-08-11
+
+[Commodity Levies (Wheat Grain) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md)
+
+If confirmed, it will be deemed to be revoked at end of 10 August 2020 unless revoked or extended before then.
+
+2020-08-18
+
+[Commodity Levies (Summerfruit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md)
+
+If confirmed, it will be deemed to be revoked at end of 17 August 2020 unless revoked or extended before then.
+
+2020-12-01
+
+[Commodity Levies (Milksolids) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/363-commodity-levies-milksolids-order-2014.md)
+
+If confirmed, it will be deemed to be revoked at end of 30 November 2020 unless revoked or extended before then.
+
+2020-12-08
+
+[Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/389-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2014.md)
+
+If confirmed, it will be deemed to be revoked at end of 7 December 2020 unless revoked or extended before then. (made on 8/12)
 
 <details><summary>Amendment history</summary>
 
@@ -500,7 +554,7 @@ For the purpose of ascertaining whether or not a levy order is being complied wi
 
 (2) While a levy order is in force, the Minister who recommended its making may, if a mediator has been appointed to resolve a dispute, appoint an auditor to conduct an audit of the affairs of all or any of the persons involved in the dispute.
 
-(3) No person is qualified for appointment as an auditor unless the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996), or a member fellow or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) by notice published in the *Gazette*.
+(3) No person is qualified for appointment as an auditor unless the person is a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (4) No officer or employee of any of the following persons or organisations shall be appointed an auditor:
 
@@ -512,9 +566,7 @@ For the purpose of ascertaining whether or not a levy order is being complied wi
 
 <details><summary>Amendment history</summary>
 
-- Section 15(3): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 15(3): amended, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 15(3): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 15(3): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -764,7 +816,7 @@ This is a reprint of the Commodity Levies Act 1990 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -772,22 +824,18 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 211](../2012/24-search-and-surveillance-act-2012.md#DLM2136942)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
-
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
-
 [Commodity Levies Amendment Act 1995](../1995/85-commodity-levies-amendment-act-1995.md#DLM371911) (1995 No 85)
-
-Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
 Commodity Levies Amendment Act 1993 (1993 No 151)
