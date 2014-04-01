@@ -9,11 +9,19 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2013-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
 
 **Assent:** 13 September 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,17 +43,11 @@ This Act is the Financial Markets Conduct Act 2013.
 
 (4) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
 
-OIC LI 2014/51 2014-04-01
+<details><summary>Amendment history</summary>
 
-[Financial Markets Legislation (Phase 1) Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945610)
+- Section 2(2): Part 1, Part 2 (other than sections 23–27 and 34–37), those provisions of Part 6 not already in force (other than sections 388, 389, 422(a), 429(a) and (b), and subpart 6), Part 7, Part 8 (other than sections 470–473, 510 and 511), section 597 (but only for the purpose of the provisions of Schedule 4 that are coming into force under paragraph (h)), clauses 1, 2, 6, 8, 9, 10, 12–14, 15, 19, 21 (other than paragraph (b)), 25–29, 48 and 49 of Schedule 1, clauses 1–3, 13(2) and (3), 14, 51, 58, and 59 of Schedule 4 brought into force, on 1 April 2014, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
 
-refer to clause 2(1) of the above order, as it brings in quite a few Parts etc.
-
-OIC LI 2014/51 2014-06-17
-
-[Financial Markets Legislation (Phase 1) Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945610)
-
-Sections 23 to 27 of this Act come into force on 17 June 2014 by the above Commencement Order. (See clause 2(2) of this order)
+</details>
 
 <a id="DLM4090583"></a>
 
@@ -129,6 +131,8 @@ This Act has the following additional purposes:
 
 (1) In this Act, unless the context otherwise requires,—
 
+**accounting period** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **acquire**—
 
 - (a) includes obtain by buying, subscribing, or taking an assignment or transfer of; and
@@ -146,6 +150,10 @@ This Act has the following additional purposes:
 
 **alternative disclosure obligation** means any provision of regulations made under [section 351](#DLM4091513) that is stated by those regulations to be an alternative disclosure obligation
 
+**applicable auditing and assurance standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**applicable financial reporting standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **application**, in relation to financial products, includes an offer to acquire the financial products whether in writing or otherwise
 
 **associated person** or **associated** has the meaning set out in [section 12(1)](#DLM4090933)
@@ -156,7 +164,7 @@ This Act has the following additional purposes:
 
 **authorised financial adviser** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
-**balance date** has the same meaning as in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**balance date** has the same meaning as in [section 41](101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
 
 **broadcaster** has the same meaning as in [section 2(1)](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989
 
@@ -323,7 +331,13 @@ This Act has the following additional purposes:
 - (b) includes a market service; but
 - (c) does not include, for the purposes of any provision of this Act, any class or classes of services declared by the regulations not to be financial services for the purposes of that provision
 
+**financial statements** has the same meaning as in [section 6](101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
 **FMA** means the Financial Markets Authority established by [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
+**FMC reporting entity** has the meaning set out in [section 451](#DLM4702241)
+
+**generally accepted accounting practice** has the same meaning as in [section 8](101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **generally available to the market** has the meaning set out in [section 232](#DLM4091287)
 
@@ -334,6 +348,10 @@ This Act has the following additional purposes:
 - (a) means (in the case of a debt security) a trust deed:
 - (b) means (in the case of a managed investment scheme constituted as a trust) the 1 or more trust deeds that constitutes the scheme or (in the case of any other managed investment scheme) the 1 or more deeds, agreements, or instruments that constitute or govern the scheme (for example, a partnership agreement):
 - (c) includes (in each case) any amendments to a document referred to in paragraph (a) or (b)
+
+**group**, in [Part 7](#DLM4702238), means a group comprising an FMC reporting entity and its subsidiaries
+
+**group financial statements** has the same meaning as in [section 7](101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013
 
 **in the business of**, in relation to any service or other activity, means carrying on a business of that type (whether or not the business is the person's only business or the person's principal business)
 
@@ -405,6 +423,11 @@ This Act has the following additional purposes:
 **lawyer** has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **licence** means a licence under this Act or, in relation to a supervisor, the [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100), and **licensed** means having a licence, or being authorised under a licence, under this Act or, in relation to a supervisor, having a licence under the [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100)
+
+**licensed insurer**—
+
+- (a) has the same meaning as in [section 6](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010; but
+- (b) in [Part 7](#DLM4702238), does not include a Lloyd's underwriter (within the meaning of that Act) or an insurer that is included in a class of insurers that is the subject of an exemption under [section 238(1)(b)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of that Act
 
 **licensed market** means a financial product market that is licensed under [Part 5](#DLM4091279) (subject to any regulations made under [section 351(1)(d)](#DLM4091513))
 
@@ -500,7 +523,7 @@ This Act has the following additional purposes:
 
 **Part 6 services provision** means any of the provisions specified in [section 449(3) or (4)](#DLM4091661)
 
-**Part 7 financial reporting provision** means any of the provisions specified in [section 461(3) or (4)](#DLM4702255)
+**Part 7 financial reporting provision** means any of the provisions specified in [section 461M(3) or (4)](#DLM6027088)
 
 **participant** means, in relation to a licensed market, a person authorised by the licensed market operator to participate in that market
 
@@ -524,7 +547,7 @@ This Act has the following additional purposes:
 
 **QFE adviser** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
-**qualified auditor** has the meaning set out in [section 458](#DLM4702251)
+**qualified auditor** has the meaning set out in [section 461E](#DLM6027088)
 
 **quoted**, in relation to—
 
@@ -628,7 +651,10 @@ This Act has the following additional purposes:
 
 **stop order** means an order under [section 462](#DLM4091668)
 
-**subsidiary** has the meaning set out in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
+**subsidiary**—
+
+- (a) has the meaning set out in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
+- (b) in [Part 7](#DLM4702238), includes any entity that is classified as a subsidiary in any applicable financial reporting standard
 
 **substantial holding** has the meaning set out in [section 274](#DLM4091394)
 
@@ -703,6 +729,24 @@ This Act has the following additional purposes:
   - (i) specified:
   - (ii) to be calculated by reference to a formula:
   - (iii) required to be fixed by a suitably qualified person who is not associated with or interested in the entity or manager of the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1) **accounting period**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **balance date**: replaced, on 1 April 2014, by [section 46(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **group**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **group financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **licensed insurer**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **Part 7 financial reporting provision**: replaced, on 1 April 2014, by [section 46(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4090909"></a>
 
@@ -6378,11 +6422,12 @@ To avoid doubt, market rules are not—
 
 <a id="DLM4091513"></a>
 
-#### 351 Regulations modifying Part for licensed markets
+#### 351 Regulations modifying this Part or Part 7 for licensed markets
 
 (1) The Governor-General may, on the recommendation of the Minister in accordance with subsection (3), make regulations for any 1 or more of the following purposes:
 
 - (a) providing that any 1 or more of the provisions in [subparts 2 to 8](#DLM4091307) of this Part (including any definitions in this Act as they apply in the relevant provisions, but excluding the obligations in [section 314](#DLM4091463)) do not apply in respect of a licensed market or class of licensed markets (and accordingly do not apply in relation to any issuers listed or financial products quoted on those markets):
+- (ab) providing that [section 451(d](#DLM4702241)) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to accounting records and financial reporting:
 - (b) providing for replacement or modified provisions to apply in respect of the licensed market or class of licensed markets (for example, instead of having continuous disclosure provisions in the listing rules and requiring listed issuers to comply with those provisions, having periodic or event-based disclosure or some other way of dealing with any information asymmetries in the market):
 - (c) stating which provisions of the regulations (if any) are Part 5 market provisions for the purposes of this Act and, if so, whether the provisions give rise to civil liability under [section 385(3) or (4)](#DLM4091560) (*see* [Part 8](#DLM4091662), in which Part 5 market provisions are specified to be civil liability provisions), including which provisions are alternative disclosure obligations for the purposes of [section 314](#DLM4091463):
 - (d) providing that a financial product market must not be treated as a licensed market for the purposes of any provision or provisions of this Act or any other specified enactment.
@@ -6393,6 +6438,13 @@ To avoid doubt, market rules are not—
 
 - (a) have regard to the matters set out in [section 308](#DLM4091454); and
 - (b) be satisfied, in relation to any recommendation relating to subsection (1)(a) or (d), that the extent to which the regulations disapply any enactment to a licensed market is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 351 heading: amended, on 1 April 2014, by [section 47(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 351(1)(ab): inserted, on 1 April 2014, by [section 47(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091514"></a>
 
@@ -7827,166 +7879,585 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 
 ## Part 7 Financial reporting
 
+<details><summary>Amendment history</summary>
+
+- Part 7: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 <a id="DLM4702239"></a>
 
-### Subpart 1 Overview
+### Subpart 1 Overview, application, and interpretation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4702240"></a>
 
 #### 450 Overview
 
-This Part provides for issuers to—
+(1) This Part provides for FMC reporting entities to—
 
 - (a) keep proper accounting records; and
-- (b) have the issuer's financial statements audited.
+- (b) prepare financial statements, to have those financial statements audited, and to lodge those financial statements.
+
+(2) This section is only a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 450: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4702241"></a>
 
-#### 451 Interpretation
+#### 451 Meaning of FMC reporting entity
 
-In this Part, **financial statements** means the financial statements and any group financial statements that are required to be prepared for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), this Act, or the regulations.
+In this Act, **FMC reporting entity** means—
+
+- (a) every person who is an issuer of a regulated product (but *see* [section 452](#DLM4702244)):
+- (b) every person who holds a licence under [Part 6](#DLM4091561) (other than an independent trustee of a restricted scheme):
+- (c) every licensed supervisor:
+- (d) every listed issuer (but *see* [section 351(1)(ab)](#DLM4091513)):
+- (e) every operator of a licensed market (other than a market licensed under [section 317](#DLM4091467) (overseas-regulated markets)):
+- (f) every recipient of money from a conduit issuer (*see* [section 453](#DLM4702245)):
+- (g) every registered bank:
+- (h) every licensed insurer:
+- (i) every credit union:
+- (j) every building society:
+- (k) every person that is an FMC reporting entity under [clause 27A](#DLM6028715) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 451: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM4702244"></a>
+
+#### 452 Company that issues equity securities not FMC reporting entity if fewer than 50 shareholders
+
+(1) A company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993 is not an FMC reporting entity under [section 451(a)](#DLM4702241) if it—
+
+- (a) has fewer than 50 shareholders or fewer than 50 parcels of shares that are voting products; and
+- (b) would, but for this section, be an FMC reporting entity by reason only of being an issuer of equity securities that are both voting products and regulated products.
+
+(2) In this section, **shareholder** means a shareholder holding a voting product.
+
+1993 No 106 [s 6(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); 1993 No 107 [s 2A](../1993/107-takeovers-act-1993.md#DLM4721602)
+
+<details><summary>Amendment history</summary>
+
+- Section 452: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM4702245"></a>
+
+#### 453 Recipients of money from conduit issuers
+
+In [section 451](#DLM4702241), a person (**A**) is a **recipient of money from a conduit issuer** if—
+
+- (a) A is an associated person of another person (the **conduit issuer**); and
+- (b) the conduit issuer raises an amount of money by the issue of financial products under—
+  - (i) a regulated offer; or
+  - (ii) an offer made, in the prescribed circumstances, in reliance upon an exclusion in [Schedule 1](#DLM4092365); and
+- (c) that money is raised as part of an agreement under which 75% or more of that money is provided, directly or indirectly and whether by 1 transaction or a series of transactions, for the use of—
+  - (i) A; or
+  - (ii) A and 1 or more third persons that are associated persons of A; and
+- (d) the money that is provided to A under paragraph (c) is 10% or more of the money that is raised under paragraph (b); and
+- (e) all or part of the money that is provided under paragraph (c) has not yet been repaid or returned to the conduit issuer.
+
+1993 No 106 [s 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 453: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM4702246"></a>
+
+#### 454 Miscellaneous provisions relating to application
+
+(1) If a person ceases to be an FMC reporting entity during an accounting period, that person must be treated as continuing to be an FMC reporting entity in relation to that accounting period for the purposes of this Act and every other enactment.
+
+(2) Nothing in this Part or [clause 20](#DLM4702400) of Schedule 4 requires an FMC reporting entity to ensure the completion of financial statements or group financial statements and the lodgement of those financial statements in relation to an accounting period that ended before the accounting period in which that person became an FMC reporting entity.
+
+1993 No 106 [ss 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 454: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4702243"></a>
 
 ### Subpart 2 Accounting records
 
-<a id="DLM4702244"></a>
+<details><summary>Amendment history</summary>
 
-#### 452 Issuer must keep proper accounting records
+- Subpart 2 heading: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-Every issuer of regulated products must ensure that there are kept at all times accounting records that—
+</details>
 
-- (a) correctly record and explain the transactions,—
-  - (i) in the case of an issuer of equity securities, debt securities, or derivatives, of the issuer; and
-  - (ii) in the case of an issuer of managed investment products, of the issuer and of the registered scheme; and
-- (b) will at any time enable the financial position of the issuer and of any such scheme to be determined with reasonable accuracy; and
-- (c) will enable the issuer to ensure that the financial statements of the issuer and of any such scheme comply with the Financial Reporting Act 1993 and any prescribed requirements; and
-- (d) will enable the financial statements of the issuer and of any such scheme to be readily and properly audited.
+<a id="DLM4702247"></a>
+
+#### 455 FMC reporting entities must keep proper accounting records
+
+(1) Every FMC reporting entity must ensure that there are kept at all times accounting records that—
+
+- (a) correctly record the transactions of the FMC reporting entity; and
+- (b) in the case of a manager of a registered scheme, correctly record the transactions of the scheme; and
+- (c) will enable the FMC reporting entity to ensure that the financial statements of the FMC reporting entity and of any such scheme comply with generally accepted accounting practice and any prescribed requirements; and
+- (d) will enable the financial statements of the FMC reporting entity and of any such scheme to be readily and properly audited.
+
+(2) Every FMC reporting entity must establish and maintain a satisfactory system of control of its accounting records.
+
+(3) In this subpart, **financial statements** means the financial statements or group financial statements that are required to be prepared for the purposes of this Act or the regulations.
 
 1978 No 103 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-<a id="DLM4702245"></a>
+<details><summary>Amendment history</summary>
 
-#### 453 Place where accounting records to be kept
+- Section 455: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM4702248"></a>
+
+#### 456 Place where accounting records to be kept
 
 (1) Accounting records required to be kept by this subpart must be kept—
 
-- (a) at the registered office of the issuer (if any); or
-- (b) at another place that the directors of the issuer think fit.
+- (a) at the registered office of the FMC reporting entity (if any); or
+- (b) at another place that the directors of the FMC reporting entity think fit.
 
-(2) The accounting records may be kept at a place outside New Zealand only if there are sent to, and kept at a place in, New Zealand documents in respect of the business dealt with in those accounting records that—
+(2) The accounting records may be kept at a place outside New Zealand only if there are sent to, and kept at a place in, New Zealand documents in respect of the business dealt with in those accounting records that will enable the preparation in accordance with this Act of—
 
-- (a) disclose with reasonable accuracy the financial position of the business at intervals not exceeding 6 months; and
-- (b) will enable the preparation in accordance with the Financial Reporting Act 1993 of—
-  - (i) the financial statements of the issuer and any registered scheme referred to in [section 452](#DLM4702244); and
-  - (ii) any other document annexed to any of those statements that gives information that is required by any enactment.
+- (a) the financial statements of the FMC reporting entity and any registered scheme referred to in [section 455](#DLM4702247); and
+- (b) any other document annexed to any of those statements that gives information that is required by any enactment.
 
 1978 No 103 [s 53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-<a id="DLM4702246"></a>
+<details><summary>Amendment history</summary>
 
-#### 454 Accounting records to be in English
+- Section 456: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-(1) Accounting records required to be kept by this subpart and the documents in respect of the business dealt with in those accounting records referred to in [section 453](#DLM4702245) must be kept—
+</details>
 
-- (a) in written form in English; or
+<a id="DLM4702250"></a>
+
+#### 457 Accounting records to be in English
+
+(1) Accounting records required to be kept by this subpart and the documents referred to in [section 456(2)](#DLM4702248) must be kept—
+
+- (a) in written form and in English; or
 - (b) in a form or manner in which they are easily accessible and convertible into written form in English.
 
-(2) An issuer that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+(2) An FMC reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 (3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
 1978 No 103 [s 53B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-<a id="DLM4702247"></a>
+<details><summary>Amendment history</summary>
 
-#### 455 Period for which accounting records to be kept
+- Section 457: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-(1) Accounting records kept under this subpart, or copies of them, must be retained by the issuer for a period of at least 7 years after the later of—
+</details>
+
+<a id="DLM4702251"></a>
+
+#### 458 Period for which accounting records to be kept
+
+Accounting records kept under this subpart, or copies of them, must be retained by the FMC reporting entity for a period of at least 7 years after the later of—
 
 - (a) the date the records are made; and
 - (b) the date of completion of the transaction to which the records relate.
 
-(2) Nothing in this section limits any other requirement under an enactment to keep accounting records for a particular time.
-
 1978 No 103 [s 53C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-<a id="DLM4702248"></a>
+<details><summary>Amendment history</summary>
 
-#### 456 Inspection of accounting records
+- Section 458: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-(1) Every issuer must make the accounting records required to be kept under this subpart and the documents in respect of the business dealt with in those accounting records referred to in [section 453](#DLM4702245) available, in written form in English at all reasonable times for inspection without charge, to—
+</details>
 
-- (a) the directors of the issuer; and
-- (b) any supervisor (in the case of an issuer of debt securities or the manager of a registered scheme); and
+<a id="DLM4702252"></a>
+
+#### 459 Inspection of accounting records
+
+(1) Every FMC reporting entity must make the accounting records required to be kept under this subpart and the documents referred to in [section 456(2)](#DLM4702248) available, in written form in English at all reasonable times for inspection without charge, to—
+
+- (a) the directors of the FMC reporting entity; and
+- (b) any supervisor (if the FMC reporting entity is an issuer of debt securities or the manager of a registered scheme); and
 - (c) the FMA; and
-- (d) any other persons authorised or permitted to inspect the accounting records of the issuer or scheme.
+- (d) any other persons authorised or permitted by an enactment to inspect the accounting records of the FMC reporting entity or scheme.
 
-(2) An issuer that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+(2) An FMC reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 (3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
 1978 No 103 [s 53D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 459: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 <a id="DLM4702249"></a>
 
-### Subpart 3 Audit of financial statements
+### Subpart 3 Preparation, audit, and lodgement of financial statements
 
-<a id="DLM4702250"></a>
+<details><summary>Amendment history</summary>
 
-#### 457 Financial statements to be audited
+- Subpart 3 heading: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-(1) Every issuer of regulated products that are equity securities, debt securities, or derivatives must ensure that its financial statements are audited by a qualified auditor.
+</details>
 
-(2) Every issuer of regulated products that are managed investment products must ensure that its financial statements and the financial statements for the scheme to which the products relate are audited by a qualified auditor.
+### Preparation of financial statements
 
-(3) This section applies only to financial statements prepared for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM4702253"></a>
+
+#### 460 Financial statements must be prepared
+
+(1) Every FMC reporting entity must ensure that, within 4 months after the balance date of the entity, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the entity and that balance date; and
+- (b) dated and signed on behalf of the entity by 2 directors of the entity or, if the entity has only 1 director, by that director.
+
+(2) Subsection (1) is subject to [sections 461(2)](#DLM4702255) and [461A(4)](#DLM6027067).
+
+1993 No 106 [ss 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 460: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM4702255"></a>
+
+#### 461 Group financial statements must be prepared
+
+(1) Every FMC reporting entity that has, on the balance date of the entity, 1 or more subsidiaries must ensure that, within 4 months after that balance date, group financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the group and that balance date; and
+- (b) dated and signed on behalf of the entity by 2 directors of the entity or, if the entity has only 1 director, by that director.
+
+(2) [Section 460](#DLM4702253) does not apply to an FMC reporting entity in relation to a balance date if the entity has, on that date, 1 or more subsidiaries (and is, accordingly, required to prepare group financial statements under subsection (1)).
+
+(3) The board of an FMC reporting entity must ensure that the balance date of the FMC reporting entity is the same as the balance date of its subsidiaries.
+
+(4) This section is subject to [section 461A(4)](#DLM6027067).
+
+1993 No 106 [ss 7(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 461: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027067"></a>
+
+#### 461A Financial statements for registered schemes and funds
+
+(1) This section applies to every manager of a registered scheme.
+
+(2) If the liabilities of the manager and the scheme are not limited to a particular group of assets (a **separate fund**), the manager must ensure that, within 4 months after the balance date of the manager, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the scheme and that balance date; and
+- (b) dated and signed on behalf of the manager by 2 directors of the manager or, if the manager has only 1 director, by that director.
+
+(3) If the liabilities of the manager or the scheme are limited to a separate fund, the manager must ensure that, within 4 months after the balance date of the manager, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the scheme and that balance date; and
+- (b) completed in relation to the separate fund and that balance date; and
+- (c) dated and signed on behalf of the manager by 2 directors of the manager or, if the manager has only 1 director, by that director.
+
+(4) If the manager is an FMC reporting entity by reason only of being a manager of a restricted scheme, the manager—
+
+- (a) is required to comply with this section; but
+- (b) is not required to comply with [sections 460](#DLM4702253) and [461](#DLM4702255).
+
+1993 No 106 [s 9A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 461A: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027068"></a>
+
+#### 461B Financial statements for overseas FMC reporting entity to include financial statements for New Zealand business
+
+(1) If an FMC reporting entity that is an overseas company is required to prepare financial statements under [section 460](#DLM4702253), the financial statements that are prepared must include, in addition to the financial statements of the entity, financial statements for its New Zealand business prepared as if that business were conducted by a company formed and registered in New Zealand.
+
+(2) If an FMC reporting entity that is an overseas company is required to prepare group financial statements under [section 461](#DLM4702255), the group financial statements that are prepared must include, in addition to the financial statements of the group, financial statements for the group's New Zealand business prepared as if the members of the group were companies formed and registered in New Zealand.
+
+(3) In this section, **overseas company** means a body corporate that is incorporated outside New Zealand.
+
+1993 No 106 [ss 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 461B: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027070"></a>
+
+#### 461C Failure to comply with authoritative notice does not give rise to pecuniary penalty
+
+(1) This section applies if financial statements or group financial statements referred to in this subpart fail to comply with generally accepted accounting practice as a result of a failure to comply with an authoritative notice.
+
+(2) A pecuniary penalty order may not be made under [section 489](#DLM4091709) in relation to the failure to comply with the authoritative notice.
+
+(3) In this section, **authoritative notice** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 461C: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Audit of financial statements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027073"></a>
+
+#### 461D Financial statements must be audited
+
+Every FMC reporting entity must ensure that the financial statements or group financial statements that are required to be prepared under this subpart are audited by a qualified auditor.
 
 1978 No 103 [s 53E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-<a id="DLM4702251"></a>
+<details><summary>Amendment history</summary>
 
-#### 458 Meaning of qualified auditor
+- Section 461D: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027074"></a>
+
+#### 461E Meaning of qualified auditor
 
 (1) For the purposes of this Act, **qualified auditor** means—
 
 - (a) a licensed auditor; or
 - (b) a registered audit firm; or
-- (c) in the case of an issuer that is a public entity under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540), the Auditor-General or any other person who may act as the auditor under that Act.
+- (c) in the case of an FMC reporting entity that is a public entity under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540), the Auditor-General or any other person who may act as the auditor under that Act.
 
-(2) In this section and [section 459](#DLM4702252), **licensed auditor** and **registered audit firm** have the same meanings as in [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
+(2) In this section, **licensed auditor** and **registered audit firm** have the same meanings as in [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
 
-(3) None of the following persons is qualified for appointment as the qualified auditor of an issuer of regulated products:
+(3) The appointment of a registered audit firm by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
-- (a) the issuer, or a director, an officer, or an employee of the issuer:
+(4) None of the following persons is qualified for appointment as the qualified auditor of an FMC reporting entity:
+
+- (a) the FMC reporting entity, or a director, an officer, or an employee of the FMC reporting entity:
 - (b) a person who is a partner, or in the employment, of a person specified in paragraph (a):
 - (c) a body corporate.
 
-(4) A person is not qualified for appointment as the qualified auditor of an issuer of regulated products if the person is, by virtue of subsection (3), disqualified for appointment as auditor of a person that is the issuer's subsidiary or holding company or a subsidiary of the issuer's holding company, or would be so disqualified if that person were a company.
+(5) A person is not qualified for appointment as the qualified auditor of an FMC reporting entity if the person is, by virtue of subsection (4), disqualified for appointment as auditor of a related body corporate.
 
 1978 No 103 [s 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-<a id="DLM4702252"></a>
+<details><summary>Amendment history</summary>
 
-#### 459 Appointment of registered audit firm
+- Section 461E: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-The appointment of a registered audit firm by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all of the partners in the firm, from time to time, who are licensed auditors.
+</details>
 
-<a id="DLM4702253"></a>
+<a id="DLM6027078"></a>
 
-#### 460 Application of other Acts not affected
+#### 461F Audit must be carried out in accordance with auditing and assurance standards
 
-Nothing in this subpart limits the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), or any other enactment.
+An auditor must, in carrying out an audit for the purposes of [section 461D](#DLM6027073), comply with all applicable auditing and assurance standards.
 
-1978 No 103 [s 53F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+<details><summary>Amendment history</summary>
+
+- Section 461F: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027079"></a>
+
+#### 461G Auditor's report
+
+(1) The auditor's report on the financial statements or group financial statements that are required to be audited under this subpart must comply with the requirements of all applicable auditing and assurance standards.
+
+(2) If the auditor's report indicates that the requirements of this Part have not been complied with, the auditor must, within 7 working days after signing the report, send a copy of the report, and a copy of the financial statements or group financial statements to which it relates, to—
+
+- (a) the FMA; and
+- (b) the External Reporting Board; and
+- (c) in the case of an issuer of debt securities or a manager of a registered scheme, the supervisor.
+
+1993 No 106 [s 16(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 461G: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Lodgement of financial statements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027081"></a>
+
+#### 461H Lodgement of financial statements
+
+(1) Every FMC reporting entity must ensure that, within 4 months after the balance date of the entity, copies of the financial statements or group financial statements that are required to be prepared under this subpart, together with a copy of the auditor's report on those statements, are delivered to the Registrar for lodgement.
+
+(2) An FMC reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
+
+1993 No 106 [s 18(1)–(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 461H: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027083"></a>
+
+#### 461I Offence to knowingly fail to comply with financial reporting standards
+
+(1) An FMC reporting entity and every director of the entity commit an offence if—
+
+- (a) any of the following fail to comply with an applicable financial reporting standard:
+  - (i) the financial statements of the entity prepared under section 460:
+  - (ii) group financial statements in relation to a group comprising the entity and its subsidiaries prepared under [section 461](#DLM4702255):
+  - (iii) in the case of a manager of a registered scheme, financial statements for the scheme or a fund referred to in [section 461A](#DLM6027067):
+  - (iv) the financial statements prepared by the entity under [section 461B](#DLM6027068); and
+- (b) the entity or the director (as the case may be) knows that the financial statements or group financial statements (as the case may be) fail to so comply when those statements are lodged.
+
+(2) A person who commits an offence under subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 5 years, a fine not exceeding $500,000, or both; and
+- (b) in any other case, to a fine not exceeding $2.5 million.
+
+<details><summary>Amendment history</summary>
+
+- Section 461I: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### FMC reporting entities with higher level of public accountability
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027085"></a>
+
+#### 461J External Reporting Board must have regard to indication of level of public accountability
+
+(1) Subsection (2) applies when the External Reporting Board is preparing a proposal to vary or replace the strategy for establishing different tiers of financial reporting (*see* [sections 29 to 33](101-financial-reporting-act-2013.md#DLM4632934) of the Financial Reporting Act 2013).
+
+(2) The External Reporting Board must have regard to which FMC reporting entities are considered to have a higher level of public accountability under [section 461K](#DLM6027086).
+
+(3) Nothing in this section or [section 461K](#DLM6027086) requires any particular class of FMC reporting entity to be included within a particular tier of financial reporting (for example, some entities referred to in section 461K(1) could be included in one tier while other entities referred to in that subsection could be included in another tier).
+
+<details><summary>Amendment history</summary>
+
+- Section 461J: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027086"></a>
+
+#### 461K FMA reporting entities considered to have higher level of public accountability
+
+(1) The following FMC reporting entities are considered to have a higher level of public accountability than other FMC reporting entities:
+
+- (a) issuers of equity securities or debt securities under a regulated offer:
+- (b) managers of registered schemes, but only in respect of financial statements of a scheme or fund prepared under [section 461A](#DLM6027067):
+- (c) listed issuers:
+- (d) registered banks:
+- (e) licensed insurers:
+- (f) credit unions:
+- (g) building societies:
+- (h) an FMC reporting entity, or a class of FMC reporting entities, specified for the purposes of this paragraph by a notice issued under [section 461L(1)(a)](#DLM6027087).
+
+(2) However, an FMC reporting entity, or a class of FMC reporting entities, is not considered to have a higher level of public accountability than other FMC reporting entities if the entity or class is specified for the purposes of this subsection by a notice issued under [section 461L(1)(b)](#DLM6027087).
+
+(3) Subsection (1)(b) does not limit subsection (1)(h).
+
+<details><summary>Amendment history</summary>
+
+- Section 461K: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027087"></a>
+
+#### 461L FMA may issue notice relating to level of public accountability
+
+(1) The FMA may issue a notice that specifies an FMC reporting entity, or a class of FMC reporting entities, for the purposes of—
+
+- (a) [section 461K(1)(h)](#DLM6027086); or
+- (b) [section 461K(2)](#DLM6027086).
+
+(2) The FMA must, before issuing a notice under subsection (1), be satisfied that the notice is necessary or desirable in order to promote the main purposes of this Act as specified in [section 3](#DLM4090585) or any of the additional purposes specified in [section 4](#DLM4090586).
+
+(3) [Subpart 5](#DLM4091835) of Part 9 (general provisions relating to certain FMA instruments) applies to a notice under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 461L: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4702254"></a>
 
 ### Subpart 4 Civil liability for certain contraventions of this Part
 
-<a id="DLM4702255"></a>
+<details><summary>Amendment history</summary>
 
-#### 461 Part 7 financial reporting provisions
+- Subpart 4: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6027088"></a>
+
+#### 461M Part 7 financial reporting provisions
 
 (1) All of the provisions specified in subsections (3) and (4) are [Part 7](#DLM4702238) financial reporting provisions.
 
@@ -7994,13 +8465,18 @@ Nothing in this subpart limits the [Companies Act 1993](../1993/105-companies-ac
 
 (3) The provisions are the following:
 
-- (a) [section 452](#DLM4702244) (issuer must keep proper accounting records):
-- (b) [section 457](#DLM4702250) (financial statements to be audited).
+- (a) [section 455](#DLM4702247) (FMC reporting entities must keep proper accounting records):
+- (b) [sections 460](#DLM4702253), [461](#DLM4702255), [461A](#DLM6027067), and [461B](#DLM6027068) (financial statements and group financial statements must be prepared):
+- (c) [section 461D](#DLM6027073) (financial statements must be audited):
+- (d) section 461H (financial statements must be lodged).
 
-(4) A contravention of any of the following may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case:
+(4) A contravention of [section 456](#DLM4702248) or [458](#DLM4702251) (place where, and period for which, accounting records to be kept) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case.
 
-- (a) [section 453](#DLM4702245) (place where accounting records to be kept):
-- (b) [section 455](#DLM4702247) (period for which accounting records to be kept).
+<details><summary>Amendment history</summary>
+
+- Section 461M: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091662"></a>
 
@@ -8034,12 +8510,19 @@ Nothing in this subpart limits the [Companies Act 1993](../1993/105-companies-ac
 - (g) disclosure relating to financial products under [subpart 4](#DLM4091060) of Part 3, or a disclosure statement relating to market services required under [subpart 4](#DLM4091610) of Part 6,—
   - (i) is false or misleading, or is likely to mislead or confuse, in a material particular; or
   - (ii) does not comply with this Act or the regulations; or
+- (ga) an issuer of financial products, or a person that provides a licensed market service, has contravened any provision of [Part 7](#DLM4702238); or
 - (h) any provision of [section 388](#DLM4091564), [391](#DLM4091568), or [423](#DLM4091612) has been, or is likely to be, contravened in respect of the supply of market services.
 
 (2) If the FMA is satisfied that a provision referred to in subsection (1)(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
 
 - (a) whether or not A has previously contravened the provision; and
 - (b) whether or not there is an imminent danger of substantial damage to any person if the provision is contravened.
+
+<details><summary>Amendment history</summary>
+
+- Section 462(1)(ga): inserted, on 1 April 2014, by [section 49](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740375) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091669"></a>
 
@@ -8453,11 +8936,20 @@ A declaration of contravention must state the following:
 - (b) must make a declaration of contravention if it is satisfied that the person has contravened, or been involved in a contravention of, a civil liability provision; and
 - (c) may order the person to pay to the Crown a pecuniary penalty that the court considers appropriate if it is satisfied that the person has contravened, or been involved in a contravention of, a civil liability provision.
 
-(3) However, a pecuniary penalty order may not be made for a contravention, or involvement in a contravention, of section 19.
+(3) However, a pecuniary penalty order may not be made—
+
+- (a) for a contravention, or involvement in a contravention, of [section 19](#DLM4090948):
+- (b) in the circumstances referred to in [section 461C](#DLM6027070).
 
 (4) The court may make a pecuniary penalty order against a director who is treated as contravening a civil liability provision under [section 534](#DLM4702285) (but only if the FMA has applied for the order against the director).
 
 1988 No 234 [s 42T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 489(3): replaced, on 1 April 2014, by [section 50](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740376) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091711"></a>
 
@@ -8476,7 +8968,7 @@ A declaration of contravention must state the following:
 - (c) a [Part 4](#DLM4091073) governance provision (other than a provision specified in [section 228(4)](#DLM4091278)):
 - (d) a [Part 5](#DLM4091279) market provision (other than a provision specified in [section 385(4)](#DLM4091560)):
 - (e) a [Part 6](#DLM4091561) services provision (other than a provision specified in [section 449(4)](#DLM4091661)):
-- (f) a [Part 7](#DLM4702238) financial reporting provision (other than a provision specified in [section 461(4)](#DLM4702255)):
+- (f) a [Part 7](#DLM4702238) financial reporting provision (other than a provision specified in [section 461M(4)](#DLM6027088)):
 - (g) an unsolicited offer provision:
 - (h) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), or [25](#DLM4702405) of Schedule 4 (transitional requirements).
 
@@ -8486,6 +8978,12 @@ A declaration of contravention must state the following:
 - (b) $600,000 in any other case.
 
 1988 No 234 [s 42W](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 490(2)(f): amended, on 1 April 2014, by [section 51](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740377) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091712"></a>
 
@@ -8659,16 +9157,23 @@ Corporations Act 2001 ss 731, 733(4) (Aust)
 
 <a id="DLM4702265"></a>
 
-#### 501 Additional disclosure defence for directors who are treated as contravening
+#### 501 Additional disclosure or financial reporting defence for directors who are treated as contravening
 
 (1) This section applies if—
 
-- (a) a person (**A**) contravenes [section 82](#DLM4091033), [99](#DLM4091069), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1; and
+- (a) a person (**A**) contravenes any of [sections 82](#DLM4091033), [99](#DLM4091069), [427](#DLM4091616), [460 to 461B](#DLM4702253), [461D](#DLM6027073), and [461H](#DLM6027081) or [clause 27](#DLM4092438) of Schedule 1; and
 - (b) a person (**B**) is a director of A who is treated as being in contravention under [section 534](#DLM4702285).
 
 (2) In any proceeding under this subpart against B, it is a defence if B proves that B took all reasonable and proper steps to ensure that A complied with the provision referred to in subsection (1)(a).
 
 (3) Subsection (2) does not limit any defence that B may have under [section 499(1)(a)](#DLM4702260) or [500](#DLM4702261) (as a person who is treated as contravening a provision referred to in subsection (1)(a)).
+
+<details><summary>Amendment history</summary>
+
+- Section 501 heading: amended, on 1 April 2014, by [section 52(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 501(1)(a): amended, on 1 April 2014, by [section 52(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4702268"></a>
 
@@ -9234,24 +9739,35 @@ Corporations Act 2001 s 79 (Aust)
 
 <a id="DLM4702285"></a>
 
-#### 534 Directors treated as having contravened in case of defective disclosure
+#### 534 Directors treated as having contravened in case of defective disclosure or financial reporting contravention
 
 (1) This section applies if, in a proceeding under subpart 3, the court is satisfied that—
 
 - (a) an offeror has contravened [section 82](#DLM4091033) (defective disclosure in PDS or register entry); or
 - (b) an issuer has contravened [section 99](#DLM4091069) (defective ongoing disclosure); or
 - (c) a licensee or an authorised body has contravened [section 427](#DLM4091616) (defective disclosure statement); or
+- (ca) an FMC reporting entity has contravened any of [sections 460 to 461B](#DLM4702253), [461D](#DLM6027073), and [461H](#DLM6027081) (financial reporting obligations); or
 - (d) an entity that provided a disclosure document under [clause 26](#DLM4092435) of Schedule 1 has contravened [clause 27](#DLM4092438) of that schedule (defective disclosure document).
 
 (2) However, this section does not apply in the prescribed circumstances.
 
-(3) For the purposes of subpart 3, every director of the offeror, issuer, licensee, authorised body, or entity at the time of the contravention must be treated as also having contravened the provision referred to in subsection (1)(a), (b), (c), or (d) (as the case may be).
+(3) For the purposes of subpart 3, every director of the offeror, issuer, licensee, authorised body, FMC reporting entity, or entity at the time of the contravention must be treated as also having contravened the provision referred to in subsection (1)(a), (b), (c), (ca), or (d) (as the case may be).
 
 (4) Every director that is treated as contravening a provision under this section may, under subpart 3, be ordered to pay to the Crown a pecuniary penalty, ordered to pay compensation under [section 495](#DLM4091718), or subject to any other order under subpart 3.
 
-(5) Nothing in this section limits the liability of the offeror, issuer, licensee, authorised body, or entity referred to in subsection (1).
+(5) Nothing in this section limits the liability of the offeror, issuer, licensee, authorised body, FMC reporting entity, or entity referred to in subsection (1).
 
 (6) *See* [sections 499(1)(a)](#DLM4702260), [500](#DLM4702261), and [501](#DLM4702265), which provide defences to a director.
+
+<details><summary>Amendment history</summary>
+
+- Section 534 heading: amended, on 1 April 2014, by [section 53(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(1)(ca): inserted, on 1 April 2014, by [section 53(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(3): amended, on 1 April 2014, by [section 53(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(3): amended, on 1 April 2014, by [section 53(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(5): amended, on 1 April 2014, by [section 53(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4679204"></a>
 
@@ -9395,11 +9911,20 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - (j) prescribing schemes for the purposes of [clause 11(3)(a)](#DLM4092405) of Schedule 1:
 - (k) prescribing markets and persons for the purposes of [clause 20(4)](#DLM4092421) of Schedule 1:
 - (l) prescribing kinds of category 2 products or currency forwards for the purposes of [clause 21(c) or (d)](#DLM4092423) of Schedule 1:
+- (la) prescribing circumstances for the purposes of [section 453(b)(ii)](#DLM4702245):
+- (lb) prescribing circumstances for the purposes of clause 27A of Schedule 1:
 - (m) prescribing circumstances for the purposes of [clause 31(1)(c)(ii) or (2)(d)(ii)](#DLM4092442) or [34(1)(d)(ii)](#DLM4092449) of Schedule 1:
 - (n) prescribing matters for the purposes of the definitions of relevant person, relevant time, and prescribed transaction in [clause 49](#DLM4702334) of Schedule 1:
 - (o) prescribing forms and information for the purposes of [clause 46](#DLM4092491) of Schedule 1.
 
 (2) Subsection (1)(a)(v) and (x) and (f) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those provisions).
+
+<details><summary>Amendment history</summary>
+
+- Section 543(1)(la): inserted, on 1 April 2014, by [section 54](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740380) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 543(1)(lb): inserted, on 1 April 2014, by [section 54](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740380) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091805"></a>
 
@@ -9596,8 +10121,8 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 
 (1) The Governor-General may, by Order in Council, on the recommendation of the Minister in accordance with [section 549](#DLM4702294), make regulations for any of the following purposes:
 
-- (a) providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of the specified enactments (in addition to, or in substitution for, any other transitional provisions in [Schedule 4](#DLM4702346)) apply during the whole or any part of the transitional implementation period ending on the 5-year date:
-- (b) providing that, subject to any conditions stated in the regulations, specified provisions of the specified enactments (including definitions and any transitional provisions in [Schedule 4](#DLM4702346)), or provisions of other enactments amended, revoked, or repealed by the specified enactments, do not apply, or continue to apply or apply with modifications or additions, or both, during the whole or any part of the transitional implementation period ending on the 5-year date:
+- (a) providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of the specified enactments (in addition to, or in substitution for, any other transitional provisions in the specified enactments) apply during the whole or any part of the transitional implementation period ending on the 5-year date:
+- (b) providing that, subject to any conditions stated in the regulations, specified provisions of the specified enactments (including definitions and any transitional provisions in the specified enactments), or provisions of other enactments amended, revoked, or repealed by the specified enactments, do not apply, or continue to apply or apply with modifications or additions, or both, during the whole or any part of the transitional implementation period ending on the 5-year date:
 - (c) prescribing circumstances for the purposes of [clause 7(2)(b)](#DLM4702365) of Schedule 4.
 
 (2) The Minister must not recommend the making of regulations under this section unless the Minister is satisfied that the regulations—
@@ -9618,6 +10143,8 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 **specified enactments** means—
 
 - (a) this Act; and
+- (ab) the [Financial Reporting Act 2013](101-financial-reporting-act-2013.md#DLM4632802); and
+- (ac) the [Financial Reporting (Amendments to Other Enactments) Act 2013](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901); and
 - (b) the [Financial Markets (Repeals and Amendments) Act 2013](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103).
 
 2018-09-15
@@ -9625,6 +10152,15 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
 This section repealed on close of 14 September 2018. See s 547(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 547(1)(a): amended, on 1 April 2014, by [section 55(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547(1)(b): amended, on 1 April 2014, by [section 55(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547(6)(ab): inserted, on 1 April 2014, by [section 55(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547(6)(ac): inserted, on 1 April 2014, by [section 55(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091810"></a>
 
@@ -9795,11 +10331,15 @@ Any provision that is implied into a deed or an agreement by or under this Act�
 
 (3) In this section,—
 
-**auditing and assurance standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**auditing and assurance standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**financial reporting standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**financial reporting standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
 
-**generally accepted accounting practice** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+<details><summary>Amendment history</summary>
+
+- Section 554(3): replaced, on 1 April 2014, by [section 56](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740383) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091819"></a>
 
@@ -9868,6 +10408,24 @@ The breach of a term or condition of an exemption granted under this subpart is 
 (2) An offer of financial products that would, but for this subsection, be a regulated offer is not a regulated offer if the terms of an exemption granted under this subpart state that the offer is not a regulated offer.
 
 (3) A statement under subsection (2) may be in respect of an offer or a class of offers.
+
+<a id="DLM6028707"></a>
+
+#### 561A Financial reporting exemptions
+
+(1) An exemption granted under this subpart in relation to any provision of [Part 7](#DLM4702238) may, if the FMA thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if the exemption is granted before the financial statements or group financial statements for that period are required to be lodged under that Part.
+
+(2) In deciding whether to grant, amend, or revoke an exemption under this subpart in relation to any provision of [Part 7](#DLM4702238), the FMA must consult the Reserve Bank if the exemption concerns any of the following:
+
+- (a) a registered bank:
+- (b) a licensed insurer:
+- (c) an NBDT.
+
+<details><summary>Amendment history</summary>
+
+- Section 561A: inserted, on 1 April 2014, by [section 57](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740388) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091826"></a>
 
@@ -10066,9 +10624,16 @@ A declaration under this subpart—
 This subpart applies to the following instruments:
 
 - (a) notices issued under [section 69](#DLM4091017):
+- (ab) notices issued under [section 461L](#DLM6027087):
 - (b) exemptions granted under [subpart 2](#DLM4091820):
 - (c) declarations made under [subpart 3](#DLM4091826):
 - (d) notices issued under [subpart 4](#DLM4091832).
+
+<details><summary>Amendment history</summary>
+
+- Section 570(ab): inserted, on 1 April 2014, by [section 58](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740390) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091837"></a>
 
@@ -10082,6 +10647,7 @@ This subpart applies to the following instruments:
 (2) The following instruments are legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md):
 
 - (a) a notice issued under [section 69](#DLM4091017):
+- (ab) a notice issued under [section 461L](#DLM6027087) in respect of a class of FMC reporting entities:
 - (b) a class exemption:
 - (c) a class declaration.
 
@@ -10108,6 +10674,12 @@ This subpart applies to the following instruments:
 - (b) does not include an exemption granted under that subpart in relation to—
   - (i) a particular person or transaction; or
   - (ii) persons associated with, or transactions involving, a particular person.
+
+<details><summary>Amendment history</summary>
+
+- Section 571(2)(ab): inserted, on 1 April 2014, by [section 59](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740391) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4091842"></a>
 
@@ -10902,6 +11474,18 @@ The purposes of clauses 26 to 29 are to—
 (4) This clause does not limit [clause 26(2) to (4)](#DLM4092435).
 
 (5) *See* [section 511](#DLM4091741) (offence to knowingly or recklessly contravene this clause) and [section 496](#DLM4091721) (which provides that a person may be treated as suffering loss or damage in the case of a contravention of this clause).
+
+<a id="DLM6028715"></a>
+
+#### 27A Offeror is FMC reporting entity in prescribed circumstances
+
+A person to whom [clause 26](#DLM4092435) applies is an FMC reporting entity in the prescribed circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27A: inserted, on 1 April 2014, by [section 60](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740392) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM5155381"></a>
 
@@ -11871,12 +12455,23 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 (2) The provisions referred to in subclause (1) apply with all necessary modifications as if the security had been offered and allotted under a regulated offer under this Act.
 
+(2A) For the purposes of subclause (1), the security must, on and after the effective date, be treated as being a regulated product under [section 451(a)](#DLM4702241) and, accordingly, the issuer must be treated as being an FMC reporting entity (unless [section 452](#DLM4702244) applies).
+
+(2B) *See* [section 56](101-financial-reporting-act-2013.md#DLM5703112) of the Financial Reporting Act 2013 (which provides for the former law to generally continue to apply to accounting periods that commence before the commencement of that Act).
+
 (3) However, subclause (1) and [clauses 21](#DLM4702401), [22](#DLM4702402), and [30](#DLM4702411) (obligations relating to registration of a scheme under this Act) do not apply to a security if,—
 
 - (a) before the effective date, the security is cancelled, redeemed, or forfeited, or all of the obligations owing under the security have been discharged; or
 - (b) on the effective date, the security is not a financial product within the meaning of [section 7](#DLM4090909) (but *see* [clause 33](#DLM4702415)); or
 - (c) under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the security was a debt security but, as a result of [section 5(2C) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act did not apply to the security; or
 - (d) under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the security was a participatory security but, as a result of [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act did not apply to the security.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 20(2A): inserted, on 1 April 2014, by [section 61(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740394) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 4 clause 20(2B): inserted, on 1 April 2014, by [section 61(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740394) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM4702401"></a>
 
@@ -12398,15 +12993,13 @@ This ground must be treated as including a persistent failure to comply with the
 
 #### 50 Issuers continue to be issuers under Financial Reporting Act 1993
 
-(1) A person who, immediately before the commencement of this clause, was an issuer under [section 4(1)(a) to (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (as in force before the commencement of this clause) in relation to securities continues to be an issuer in respect of those securities for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) until—
+<details><summary>Amendment history</summary>
 
-- (a) all of those securities are cancelled, redeemed, or forfeited; or
-- (b) all of the obligations owing under those securities have been discharged.
+- Schedule 4 clause 50: repealed, on 1 April 2014, by [section 61(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740394) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-(2) Subclause (1) must be treated as applying to a person—
+</details>
 
-- (a) who makes an offer of securities to which the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) continues to apply in accordance with [Part 1](#DLM4702350) of this schedule; and
-- (b) who would, if this Act had not been enacted, have been an issuer under [section 4(1)(a) to (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (as in force before the commencement of this clause).
+*\[Repealed\]*
 
 <a id="DLM5155451"></a>
 
@@ -12550,18 +13143,22 @@ The reference to regulations in [section 471(1)(a)](#DLM5566406) must be treated
 
 Nothing in the amendment made to [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 by [section 150](#DLM5155253) and the [Schedule](#DLM4092365) of the Financial Markets (Repeals and Amendments) Act 2013 affects any proceeding commenced before that amendment comes into force, and any such proceeding must be decided as if the amendment had not been made.
 
-**Legislative history**
+**Reprints notes**
 
-2011-10-12 Introduction
+### 1 General
 
-2012-03-07 First reading and referral to Commerce Committee
+This is a reprint of the Financial Markets Conduct Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-09-07 Reported from Commerce Committee (Bill 342–2)
+### 2 Legal status
 
-2013-02-14 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-08-27 Committee of the whole House (Bill 342–3), third reading
+### 3 Editorial and format changes
 
-2013-09-13 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Business Innovation, and Employment.
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 46 to 61](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295)
