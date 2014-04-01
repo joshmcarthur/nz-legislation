@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2014-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2014
+**Version as at:** 1 April 2014
 
 Jerry Mateparae, Governor-General
 
@@ -1440,7 +1440,7 @@ SR 1986/222 [r 3A(3), (8), (9)](https://github.com/joshmcarthur/nz-legislation/b
 
 (3) Despite subclause (1), a person must not, on any day,—
 
-- (a) take more than 9 snapper (the **daily limit for snapper for the Auckland (East) FMA**) from the Auckland (East) FMA; or
+- (a) take more than 7 snapper (the **daily limit for snapper for the Auckland (East) FMA**) from the Auckland (East) FMA; or
 - (b) possess more than the daily limit for snapper for the Auckland (East) FMA in that area; or
 - (c) possess more than the daily limit for snapper for the Auckland (East) FMA taken from within that area.
 
@@ -1458,6 +1458,12 @@ SR 1986/222 [r 3A(3), (8), (9)](https://github.com/joshmcarthur/nz-legislation/b
 - (b) subclause (5) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1986/222 [r 3A(6A)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59(3)(a): amended, on 1 April 2014, by [regulation 5](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907211) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+
+</details>
 
 <a id="DLM3630236"></a>
 
@@ -1521,12 +1527,23 @@ SR 1986/222 [r 3AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person must not—
 
-- (a) take any snapper that is less than 27 cm in length from the Auckland and Kermadec FMA; or
-- (b) possess any snapper that is less than 27 cm in length taken from within the Auckland and Kermadec FMA.
+- (a) take any snapper that is less than 27 cm in length from the Auckland (West) FMA or the Kermadec FMA; or
+- (b) possess any snapper that is less than 27 cm in length taken from within the Auckland (West) FMA or the Kermadec FMA.
 
-(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(2) A person must not—
+
+- (a) take any snapper that is less than 30 cm in length from the Auckland (East) FMA; or
+- (b) possess any snapper that is less than 30 cm in length taken from within the Auckland (East) FMA.
+
+(3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/222 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62: replaced, on 1 April 2014, by [regulation 6](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907212) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+
+</details>
 
 <a id="DLM5789986"></a>
 
@@ -4994,7 +5011,7 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 60(3)](#DLM3630236) | Taking or possessing more than 2 times the daily limit for a species of shellfish in Auckland Coromandel Area, but not more than 3 times that daily limit | 500 |
 | [r 61(2)](#DLM5789981) | Taking or possessing more than the daily limit for green-lipped mussels in Maketu taiapure, but not more than 2 times that daily limit | 250 |
 | [r 61(2)](#DLM5789981) | Taking or possessing more than 2 times the daily limit for green-lipped mussels in Maketu taiapure, but not more than 3 times that daily limit | 500 |
-| [r 62(1)](#DLM5789985) | Taking or possessing undersize snapper | 250 |
+| [r 62(1), (2)](#DLM5789985) | Taking or possessing undersize snapper | 250 |
 | [r 63(1)](#DLM5789986) | Taking or possessing undersize blue cod | 250 |
 | [r 64(1)](#DLM5789988) | Using or possessing a set net with undersized mesh | 250 |
 | [r 65(1)](#DLM3630255) | Taking or possessing scallops from Auckland (East) FMA or Auckland (West) FMA during closed season | 250 |
@@ -5010,6 +5027,12 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 74(1)](#DLM3630247) | Using or possessing restricted fishing gear for fishing within 1 nautical mile of Mayor Island (Tuhua) | 250 |
 | [r 75(1), (2)](#DLM3630248) | Using restricted fishing gear for fishing in Bay of Islands | 250 |
 | [r 76(1)](#DLM3630249) | Using a set net in Auckland and Kermadec set net prohibition area | 250 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 2: amended, on 1 April 2014, by [regulation 15(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907232) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+
+</details>
 
 <a id="DLM5790273"></a>
 
