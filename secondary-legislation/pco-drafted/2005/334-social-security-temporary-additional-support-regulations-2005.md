@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 1 April 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 12th day of December 2005
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Social Development.
 
@@ -861,26 +861,26 @@ In [clause 1](#DLM363283), **essential expense** means an expense of a kind, and
 
 The kinds of expenses and limits referred to in [clause 2](#DLM363283) are as follows:
 
-- (a) the person’s accommodation costs (as defined in [clause 5](#DLM363283)) less $24.38:
+- (a) the person’s accommodation costs (as defined in [clause 5](#DLM363283)) less $24.89:
 - (b) agreed period payments (as defined in [clause 6](#DLM363283)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
   **Payments for essential household items**
 
   | **Column 1**<br>**Essential household item** | **Column 2**<br>**Maximum number of items** | **Column 3**<br>**Maximum weekly amount** <br>**($)** |
   | --- | --- | --- |
-  | Beds (including mattresses) |  | 29.37 |
-  | Combined refrigerator-freezer | 1 | 23.24 |
+  | Beds (including mattresses) |  | 29.78 |
+  | Combined refrigerator-freezer | 1 | 23.56 |
   | *or* | *or* | *or* |
-  | Separate refrigerator and separate freezer | 1 of each if separate items | 23.24 in total if separate items |
-  | Dining suite | 1 | 29.37 |
-  | Lounge suite | 1 | 29.37 |
-  | Portable heaters |  | 15.90 |
-  | Washing machine | 1 | 23.24 |
-  | Stove | 1 | 23.24 |
-  | Television set | 1 | 22.02 |
+  | Separate refrigerator and separate freezer | 1 of each if separate items | 23.56 in total if separate items |
+  | Dining suite | 1 | 29.78 |
+  | Lounge suite | 1 | 29.78 |
+  | Portable heaters |  | 16.12 |
+  | Washing machine | 1 | 23.56 |
+  | Stove | 1 | 23.56 |
+  | Television set | 1 | 22.32 |
 
 - (c) revolving credit payments (as defined in [clause 7](#DLM363283)) for any of the items in column 1 of the table in paragraph (b) (being items acquired in accordance with [clause 4](#DLM363283) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363283)) and the maximum weekly payment in column 3 of that table:
-- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $23.24 per week:
+- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $23.56 per week:
 - (e) disability costs (as defined in [regulation 4](#DLM362490)),—
   - (i) including any disability costs that are payments to which [clause 9](#DLM363283) or [clause 10](#DLM363283) applies; but
   - (ii) excluding in all cases any costs of residential care services in respect of which temporary additional support must not be granted under [section 61G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
@@ -888,14 +888,14 @@ The kinds of expenses and limits referred to in [clause 2](#DLM363283) are as fo
   - (i) claimed by the person; and
   - (ii) treated by the chief executive as an additional expense under [section 69C(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
 - (g) running costs, at a per kilometre rate set by the chief executive, for a motor vehicle where no suitable public transport is available for the purpose of transporting the applicant and his or her spouse or partner to and from their places of employment and where the vehicle is essential for that purpose:
-- (h) agreed period payments (as defined in [clause 6](#DLM363283)) not exceeding $62.82 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
+- (h) agreed period payments (as defined in [clause 6](#DLM363283)) not exceeding $63.69 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
   - (i) for the applicant and his or her spouse or partner (if any) (whether or not either or both of them are beneficiaries), where no suitable public transport is available for the relevant purpose and the vehicle is essential—
     - (A) for the purpose of transporting the applicant and his or her spouse or partner to and from their places of employment; or
     - (B) for the purpose of transporting the applicant or a member of his or her family who is chronically ill or has a disability; or
   - (ii) for an applicant who is a beneficiary where—
     - (A) there is no public transport reasonably available to the applicant; and
     - (B) the contract or arrangement to acquire the vehicle was entered into before the applicant became a beneficiary:
-- (i) revolving credit payments (as defined in [clause 7](#DLM363238)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with [clause 4](#DLM363283) and where paragraph (h)(i) or paragraph (h)(ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363283)) and $62.82 per week:
+- (i) revolving credit payments (as defined in [clause 7](#DLM363238)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with [clause 4](#DLM363283) and where paragraph (h)(i) or paragraph (h)(ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363283)) and $63.69 per week:
 - (j) the costs of public transport of the applicant and his or her spouse or partner to and from their places of employment:
 - (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in [clause 12](#DLM363283), minus any childcare assistance payable under [section 61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act or by way of special assistance under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
 - (l) essential expenses in respect of a child in the care of the applicant or his or her spouse or partner for whom an orphan’s benefit or an unsupported child’s benefit is paid that are not able to be met from the total of that benefit and any disability allowance payable in respect of the child:
@@ -906,11 +906,11 @@ The kinds of expenses and limits referred to in [clause 2](#DLM363283) are as fo
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3(a): amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2013 (SR 2013/22).
-- Schedule 2 clause 3(b) table: amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2013 (SR 2013/22).
-- Schedule 2 clause 3(d): amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2013 (SR 2013/22).
-- Schedule 2 clause 3(h): amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2013 (SR 2013/22).
-- Schedule 2 clause 3(i): amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2013 (SR 2013/22).
+- Schedule 2 clause 3(a): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2014 (LI 2014/40).
+- Schedule 2 clause 3(b) table: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2014 (LI 2014/40).
+- Schedule 2 clause 3(d): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2014 (LI 2014/40).
+- Schedule 2 clause 3(h): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2014 (LI 2014/40).
+- Schedule 2 clause 3(i): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2014 (LI 2014/40).
 
 </details>
 
@@ -979,11 +979,11 @@ The **maximum monthly payment**, in relation to an item to which [clause 3(c) or
 
 #### 9
 
-The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause applies are agreed period payments (as defined in [clause 6](#DLM363283)) not exceeding $23.24 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
+The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause applies are agreed period payments (as defined in [clause 6](#DLM363283)) not exceeding $23.56 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 9: amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2013 (SR 2013/22).
+- Schedule 2 clause 9: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2014 (LI 2014/40).
 
 </details>
 
@@ -991,11 +991,11 @@ The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause 
 
 #### 10
 
-The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause applies are revolving credit payments (as defined in [clause 7](#DLM363283)) for 1 clothes dryer, acquired in accordance with [clause 4](#DLM363283), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363239)) and $23.24 per week.
+The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause applies are revolving credit payments (as defined in [clause 7](#DLM363283)) for 1 clothes dryer, acquired in accordance with [clause 4](#DLM363283), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363239)) and $23.56 per week.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 10: amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2013 (SR 2013/22).
+- Schedule 2 clause 10: amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2014 (LI 2014/40).
 
 </details>
 
@@ -1056,58 +1056,29 @@ In [clause 3(k)](#DLM363283), **gross costs of essential childcare**, in relatio
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 December 2005.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Social Security (Temporary Additional Support) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/40-social-security-temporary-additional-support-amendment-regulations-2014.md) (LI 2014/40)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 66(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
-
-[Social Security (Temporary Additional Support) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) (SR 2013/22)
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) (SR 2012/45)
 
