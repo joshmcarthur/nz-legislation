@@ -9,15 +9,15 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 19 December 2001
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -72,7 +72,7 @@ In this Act,—
   - (ii) maintenance of networks ([subpart 2](#DLM127417)); and
 - (gaa) provisions about undertakings required to be given by providers of certain telecommunications services involving fibre optic communications networks constructed in whole or in part using Crown investment funding, restrictions on unbundling in respect of such service providers, and the preparation and disclosure of information are set out in [Part 4AA](#DLM3877893); and
 - (ga) enforcement provisions are set out in [Part 4A](#DLM127467); and
-- (gb) provisions facilitating the establishment of 1 or more complaints systems for the purpose of addressing complaints by consumers against service providers are set out in [Part 4B](#DLM127714); and
+- (gb) provisions facilitating the establishment of 1 or more complaints systems for the purpose of addressing complaints by consumers against service providers are set out in Part 4B; and
 - (h) miscellaneous provisions about the repeal of certain provisions of the 1987 Act (including consequential amendments and transitional provisions) are set out in [Part 5](#DLM127737) and [Schedule 4](#DLM128631).
 
 <details><summary>Amendment history</summary>
@@ -3819,8 +3819,8 @@ In this subpart, unless the context otherwise requires,—
 
 **financial statements**,—
 
-- (a) except if [section 79](#DLM126875) applies, has the same meaning as in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
-- (b) if [section 79](#DLM126875) applies, means a consolidated statement of financial performance of the 2 or more bodies corporate required by that section to be treated as 1 person, prepared in accordance with generally accepted accounting practice, as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+- (a) except if [section 79](#DLM126875) applies, has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013; and
+- (b) if [section 79](#DLM126875) applies, means a consolidated statement of financial performance of the 2 or more bodies corporate required by that section to be treated as 1 person, prepared in accordance with generally accepted accounting practice, as defined in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **minimum telecommunications revenue** means $10 million, or such other amount, as may be prescribed by regulations made under [section 101(1)(a)](#DLM127177), of gross revenue (as may be determined in accordance with any specifications set by the Commission) that a liable person receives during a financial year for supplying either or both of the following (excluding any amount paid to a liable person by the Crown as compensation for the cost of complying with a TSO instrument that contains a specified amount):
 
@@ -3830,6 +3830,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 80: substituted, on 1 July 2011, by [section 15](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387368) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 80 **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -6192,7 +6193,7 @@ In this Part, unless the context otherwise requires,—
 
 **access seeker** means a person who seeks access to a relevant service
 
-**arm's-length** has the meaning set out in [section 69D](#DLM126484)
+**arm's-length** has the meaning set out in [section 69D](#DLM4187631)
 
 **Crown** includes Crown Fibre Holdings Limited
 
@@ -8297,7 +8298,7 @@ The Commission must give public notice of—
 
 (2) This clause does not limit [clause 1](#DLM128209).
 
-(3) For the purposes of this clause, the provisions of [Part 1](#DLM128207) of this schedule, so far as they are applicable and with any necessary modifications, apply to a code prepared by the Commission as if it were a code prepared by the Forum under that Part.
+(3) For the purposes of this clause, the provisions of [Part 1](#DLM2049200) of this schedule, so far as they are applicable and with any necessary modifications, apply to a code prepared by the Commission as if it were a code prepared by the Forum under that Part.
 
 <details><summary>Amendment history</summary>
 
@@ -9457,7 +9458,7 @@ This is a reprint of the Telecommunications Act 2001 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -9466,6 +9467,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Telecommunications Amendment Act 2013](../2013/136-telecommunications-amendment-act-2013.md#DLM5628000) (2013 No 136)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
