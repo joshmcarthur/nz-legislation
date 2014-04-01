@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 January 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 24 October 1957
 
@@ -92,7 +92,8 @@ Title
 
 - (a) *\[Repealed\]*
 - (b) [section 14](../1979/41-litter-act-1979.md#DLM33463) of the Litter Act 1979; or
-- (ba) [section 41B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; or
+- (baa) [section 514](../2013/69-financial-markets-conduct-act-2013.md#DLM4091744) of the Financial Markets Conduct Act 2013; or
+- (ba) section 207Z of the Companies Act 1993; or
 - (c) [section 32A](../1987/15-weights-and-measures-act-1987.md#DLM102942) of the Weights and Measures Act 1987; or
 - (ca) [section 57C](../1992/124-gas-act-1992.md#DLM2942857) of the Gas Act 1992; or
 - (d) [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
@@ -133,7 +134,8 @@ Title
 - Section 2(1) **infringement fee**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) **infringement notice**: replaced, on 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) of the Dog Control Act 1996 (1996 No 13).
 - Section 2(1) **infringement notice** paragraph (a): repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **infringement notice** paragraph (ba): inserted, on 18 June 2007 (applying in respect of accounting periods that commence after that date), by [section 22(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) **infringement notice** paragraph (baa): inserted, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **infringement notice** paragraph (ba): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **infringement notice** paragraph (ca): inserted, on 4 May 2010, by [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) **infringement notice** paragraph (e): replaced, on 7 May 1999, by [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) of the Biosecurity Amendment Act 1999 (1999 No 29).
@@ -7567,7 +7569,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [section 60](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088276)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Bail Amendment Act 2013 (2013 No 66): [section 45](../2013/66-bail-amendment-act-2013.md#DLM4869227)
 
@@ -7654,8 +7660,6 @@ Gas Amendment Act 2006 (2006 No 71): [section 18](../2006/71-gas-amendment-act-2
 Electricity Amendment Act 2006 (2006 No 70): [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293)
 
 Evidence Act 2006 (2006 No 69): [section 215](../2006/69-evidence-act-2006.md#DLM394551)
-
-Financial Reporting Amendment Act 2006 (2006 No 64): [section 22](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
