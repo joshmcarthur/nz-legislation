@@ -9,15 +9,15 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 17 December 1986
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -242,16 +242,13 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 
 #### 5A No liability under Act if not liable under Securities Act 1978 or Securities Markets Act 1988
 
-A court hearing a proceeding brought against a person under this Act must not find that person liable for conduct—
-
-- (a) that is regulated by the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) if that person would not be liable for that conduct under that Act:
-- (b) that is regulated by the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) if that person would not be liable for that conduct under that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 5A: inserted, on 29 February 2008, by [section 4](../2006/49-fair-trading-amendment-act-2006.md#DLM384857) of the Fair Trading Amendment Act 2006 (2006 No 49).
+- Section 5A: repealed, on 1 April 2014, by [section 7](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561120) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM96495"></a>
 
@@ -2358,6 +2355,87 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 
 </details>
 
+<a id="DLM6033255"></a>
+
+#### 48P Proceedings relating to financial products or financial services
+
+(1) This section applies if—
+
+- (a) the Commission is considering commencing civil or criminal proceedings in relation to conduct that constitutes, or may constitute, a contravention of any of [sections 9 to 13](#DLM96903); and
+- (b) the Commission considers that that conduct is in relation to a financial product or a financial service.
+
+(2) The Commission must, before commencing those proceedings, obtain the consent of the Financial Markets Authority (the **FMA**).
+
+(3) However, a failure to obtain consent under subsection (2) does not affect any proceedings commenced by the Commission.
+
+(4) The FMA, when considering whether to give its consent, must have regard to the following matters to the extent that the FMA considers that those matters are relevant:
+
+- (a) the purposes of the Financial Markets Conduct Act 2013 specified in [sections 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090585) and [4](../2013/69-financial-markets-conduct-act-2013.md#DLM4090586) of that Act:
+- (b) any warning, report, or guideline issued, or comment or statement made, under [section 9(1)(a)(ii) or (v)](../2011/5-financial-markets-authority-act-2011.md#DLM3231068) of the Financial Markets Authority Act 2011:
+- (c) any undertaking accepted under [section 46](../2011/5-financial-markets-authority-act-2011.md#DLM3231729) of the Financial Markets Authority Act 2011:
+- (d) any exemption granted under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+- (e) any other action that the FMA has taken, or intends to take, in relation to the conduct:
+- (f) any other matters that the FMA considers relevant.
+
+(5) The FMA's consent may relate to particular conduct or a class of conduct (whether or not the conduct has already occurred).
+
+(6) In this section,—
+
+**financial product**—
+
+- (a) has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013; and
+- (b) includes, in relation to any provision of [sections 9 to 13](#DLM96903), any class or classes of financial product declared by regulations made under [section 548(1)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810) of that Act to be a financial product for the purposes of the provision of [Part 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of that Act that corresponds to that provision of this Act
+
+**financial service** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 48P: inserted, on 1 April 2014, by [section 8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6033257"></a>
+
+#### 48Q No pecuniary penalty and fine for same conduct involving financial products or financial services
+
+(1) A person cannot be ordered to pay a pecuniary penalty, or be liable for a fine, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) and be liable for a fine under this Act for the same conduct.
+
+(2) A person that has, in respect of certain conduct, paid an amount in lieu of a pecuniary penalty under section 46A(1)(b) of the Financial Markets Authority Act 2011 is not liable for a fine under this Act for the same conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 48Q: inserted, on 1 April 2014, by [section 8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6033259"></a>
+
+#### 48R Unsubstantiated representations prohibition does not apply to financial markets disclosure
+
+(1) The provision of this Act that corresponds to [section 23](../2013/69-financial-markets-conduct-act-2013.md#DLM5155241) of the Financial Markets Conduct Act 2013 does not apply to a representation made in a disclosure document or a register entry.
+
+(2) In this section, **disclosure document** and **register entry** have the same meanings as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 48R: inserted, on 1 April 2014, by [section 8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6033261"></a>
+
+#### 48S Certain conduct under Financial Markets Conduct Act 2013 does not contravene various provisions of this Act
+
+(1) Conduct that contravenes [section 82](../2013/69-financial-markets-conduct-act-2013.md#DLM4091033), [99](../2013/69-financial-markets-conduct-act-2013.md#DLM4091069), [262](../2013/69-financial-markets-conduct-act-2013.md#DLM4091370), [265](../2013/69-financial-markets-conduct-act-2013.md#DLM4091373), or [427](../2013/69-financial-markets-conduct-act-2013.md#DLM4091616) or [clause 27](../2013/69-financial-markets-conduct-act-2013.md#DLM4092438) of Schedule 1 of the Financial Markets Conduct Act 2013 does not contravene any of [sections 9 to 13](#DLM96903) of this Act.
+
+(2) For the purpose of this section, conduct must be treated as contravening [section 82](../2013/69-financial-markets-conduct-act-2013.md#DLM4091033), [99](../2013/69-financial-markets-conduct-act-2013.md#DLM4091069), [262](../2013/69-financial-markets-conduct-act-2013.md#DLM4091370), [265](../2013/69-financial-markets-conduct-act-2013.md#DLM4091373), or [427](../2013/69-financial-markets-conduct-act-2013.md#DLM4091616) or [clause 27](../2013/69-financial-markets-conduct-act-2013.md#DLM4092438) of Schedule 1 of the Financial Markets Conduct Act 2013 even if the conduct does not constitute an offence, or does not lead to any liability, because of the availability of a defence.
+
+<details><summary>Amendment history</summary>
+
+- Section 48S: inserted, on 1 April 2014, by [section 8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 <a id="DLM97350"></a>
 
 #### 49 Repeals and consequential amendments
@@ -2520,6 +2598,44 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 
 #### Footwear Marking Order 1955 (SR 1955/208)
 
+**Financial Markets (Repeals and Amendments) Act 2013**
+
+2013-09-13
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Financial Markets (Repeals and Amendments) Act 2013](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103).
+
+#### 2 Commencement
+
+(1) Sections 4(2) to (4), 91, 101(3), (6), and (7), 105, and 107 come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
+
+(3) To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 April 2017.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 6 to 9, 10, 11, 13, 35, 37 to 39, 41, 42(1) to (3), 43 to 47, 49, 52, 53, 58, and 61(2) to (10), 42(4) (other than as far as it relates to new subsection (1A)), sections 62, 64, 65, 66(1), 67 to 69, 70(1), (4), and (6), and 71, 150 (but only for the purpose of the items that are coming into force under paragraph (f)), certain items in the Schedule brought into force, on 1 April 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945616) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
+
+</details>
+
+### Amendments to Fair Trading Act 1986
+
+#### 9 Transitional provision for existing offences and contraventions
+
+(1) This section applies to an offence committed under, or a contravention of, the principal Act before the commencement of section 7.
+
+(2) The principal Act continues to have effect as if it had not been amended by sections 7 and 8 for the purpose of—
+
+- (a) investigating an offence or a contravention to which this section applies:
+- (b) commencing or completing proceedings for an offence or a contravention to which this section applies:
+- (c) imposing a penalty or other remedy, or making an order, in relation to an offence or a contravention to which this section applies.
+
 **Reprints notes**
 
 ### 1 General
@@ -2528,7 +2644,7 @@ This is a reprint of the Fair Trading Act 1986 that incorporates all the amendme
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -2539,6 +2655,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Fair Trading Amendment Act 2013](../2013/143-fair-trading-amendment-act-2013.md#DLM3672903) (2013 No 143)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 7](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561120), [8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123)
 
 [Fair Trading (International Co-operation) Amendment Act 2012](../2012/86-fair-trading-international-co-operation-amendment-act-2012.md#DLM4484400) (2012 No 86)
 
