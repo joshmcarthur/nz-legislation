@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2014-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 February 2014
+**Version as at:** 1 April 2014
 
 Catherine A Tizard, Governor-General
 
@@ -239,6 +239,20 @@ Where a candidate applies to sit or undergo a practical test or flight test and 
 
 </details>
 
+<a id="DLM6067600"></a>
+
+#### 10A Airport identity card
+
+(1) The fee for an application to the Director for the issue or approval of an airport identity card under rule 19.357(a), Part 19 of the Civil Aviation Rules is $62.45.
+
+(2) The fee for an application to the Director for the issue of a temporary airport identity card referred to in rule 19.357(h), Part 19 of the Civil Aviation Rules is $7.95.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 April 2014, by [regulation 4](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935808) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
+
+</details>
+
 ### Payment of fees and charges
 
 <a id="DLM148396"></a>
@@ -374,7 +388,12 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20 International passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, an international operator must, upon an invoice, in respect of an air operation departing from New Zealand, pay to the Authority an international passenger security charge of $11.98 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
+(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, an international operator must, upon an invoice, in respect of an air operation departing from New Zealand, pay to the Authority the appropriate international passenger security charge specified in the following table for each international civil air passenger departing from New Zealand on an aircraft operated by that operator:
+
+| **Date of departure** | **International passenger security charge** |
+| --- | --- |
+| On or after 1 April 2014 but before 1 April 2017 | $11.98 |
+| On or after 1 April 2017 | $11.01 |
 
 (2) The charge imposed by subclause (1) shall not be payable in respect of the following:
 
@@ -391,8 +410,7 @@ Every international operator shall pay any charges for which the operator is lia
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20(1): substituted, on 1 October 2005, by [regulation 3](../2005/156-civil-aviation-charges-amendment-regulations-2005.md#DLM333456) of the Civil Aviation Charges Amendment Regulations 2005 (SR 2005/156).
-- Regulation 20(1): amended, on 1 June 2013, by [regulation 4](../2013/103-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2013.md#DLM5139615) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2013 (SR 2013/103).
+- Regulation 20(1): replaced, on 1 April 2014, by [regulation 5](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935810) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
 - Regulation 20(2)(fa): inserted, on 15 February 2014, by [section 21(2)](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 
 </details>
@@ -401,7 +419,13 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20A Domestic passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority a domestic passenger security charge of $4.60 for each passenger carried on each domestic sector of the operation.
+(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority the appropriate domestic passenger security charge specified in the following table for each passenger carried on each domestic sector of the operation:
+
+| **Date of carriage of passenger** | **Domestic passenger security charge** |
+| --- | --- |
+| On or after 1 April 2014 but before 1 April 2015 | $3.82 |
+| On or after 1 April 2015 but before 1 April 2016 | $3.71 |
+| On or after 1 April 2016 | $3.65 |
 
 (1A) The persons are—
 
@@ -420,8 +444,7 @@ Every international operator shall pay any charges for which the operator is lia
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
-- Regulation 20A(1): amended, on 1 June 2013, by [regulation 5](../2013/103-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2013.md#DLM5139616) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2013 (SR 2013/103).
-- Regulation 20A(1): amended, on 10 June 2009, by [regulation 4(1)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
+- Regulation 20A(1): replaced, on 1 April 2014, by [regulation 6](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935812) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
 - Regulation 20A(1A): inserted, on 10 June 2009, by [regulation 4(2)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 
 </details>
@@ -902,9 +925,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(2)](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564)
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935800) (LI 2014/25)
 
-[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2013](../2013/103-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2013.md#DLM5139607) (SR 2013/103)
+Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(2)](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564)
 
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200) (SR 2012/305)
 
@@ -915,8 +938,6 @@ Airports (Cost Recovery for Processing of International Travellers) Act 2014 (20
 [Civil Aviation Charges Amendment Regulations 2008](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249000) (SR 2008/99)
 
 [Civil Aviation Charges Amendment Regulations 2006](../2006/63-civil-aviation-charges-amendment-regulations-2006.md#DLM372674) (SR 2006/63)
-
-[Civil Aviation Charges Amendment Regulations 2005](../2005/156-civil-aviation-charges-amendment-regulations-2005.md#DLM333449) (SR 2005/156)
 
 [Civil Aviation Charges Amendment Regulations 2002](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113123) (SR 2002/43)
 
