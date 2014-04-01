@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 26 July 1989
 
@@ -215,12 +215,7 @@ Title
 - (d) any other forecast financial statement required by generally accepted accounting practice; and
 - (e) any other forecast financial statement required for a reporting entity by any regulations made, or instructions issued, under this or any other Act
 
-**generally accepted accounting practice** means—
-
-- (a) financial reporting standards (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to the Crown or the department or the Office of Parliament or the Crown entity, as the case may be:
-- (b) in relation to matters for which no provision is made in financial reporting standards (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and which are not subject to any applicable rule of law, accounting policies that—
-  - (i) are appropriate in relation to the Crown or the department or the Office of Parliament or the Crown entity, as the case may be; and
-  - (ii) have authoritative support within the accounting profession in New Zealand
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **Government** means the Executive Government of New Zealand
 
@@ -403,8 +398,7 @@ Title
 - Section 2(1) **derivative transaction**: inserted, on 25 January 2005, by [section 5(11)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Estimates**: substituted, on 25 January 2005, by [section 5(12)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **forecast financial statements**: inserted, on 25 January 2005, by [section 5(13)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 2(1) **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 2(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Government reporting entity**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **host department**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **impact**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -4502,7 +4496,7 @@ Except as expressly authorised by any Act, it is not lawful for any person to gi
 
 Any money paid by the Crown under a guarantee or indemnity given under [section 65ZD](#DLM162971) and any expenses incurred by the Crown in relation to the guarantee or indemnity may be incurred without further appropriation, and must be paid without further authority, than this section.
 
-1989 No 44 [ss 18](#DLM161629), [20](#DLM161634), [23](#DLM161640), [33(2), (3)](#DLM162079), [34](#DLM162083), [44A(4)](#DLM162472), [44D](#DLM162483), [46–48](#DLM162731), [50–65](#DLM162740), [70F](#DLM163110)
+1989 No 44 [ss 18](#DLM161629), [20](#DLM161634), [23](#DLM161640), [33(2), (3)](#DLM162079), [34](#DLM162083), 44A(4), 44D, [46–48](#DLM162731), [50–65](#DLM162740), [70F](#DLM163110)
 
 <details><summary>Amendment history</summary>
 
@@ -5630,6 +5624,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
 Game Animal Council Act 2013 (2013 No 98): [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 [Public Finance (Fiscal Responsibility) Amendment Act 2013](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681500) (2013 No 67)
@@ -5659,8 +5655,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50): [section 8](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389770)
 
 [Public Finance (Dispute Resolution Services Limited) Order 2011](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823411) (SR 2011/230)
-
-Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 [Public Finance (Health Benefits Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md#DLM3109710) (SR 2010/212)
 
