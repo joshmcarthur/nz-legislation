@@ -9,17 +9,17 @@ assent: "1972-10-20"
 
 # Pacific Islands Polynesian Education Foundation Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2005-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 April 2005
+**Version as at:** 1 April 2014
 
 **Assent:** 20 October 1972
 
 **Commencement:** 20 October 1972
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Education.
 
@@ -43,9 +43,13 @@ In this Act, unless the context otherwise requires,—
 
 **education** includes pre-school education
 
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
 **financial year** means a period of 12 months ending with the last day of December
 
 **Foundation** means the Pacific Islands Polynesian Education Foundation constituted by this Act
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **Polynesian** means a member of the Polynesian race living in New Zealand who is both—
 
@@ -57,6 +61,13 @@ and includes any descendant of any such member of the Polynesian race
 **Minister** means the Minister of Education
 
 **trustee** means a member of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM409247"></a>
 
@@ -437,42 +448,57 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 <a id="DLM409281"></a>
 
-#### 28 Accounts
+#### 28 Accounting records must be kept
 
-(1) The Board shall cause books to be provided and kept, and true and regular accounts to be entered therein of the income and expenditure of the Foundation, and of all sums received and paid by the Foundation, and of the several purposes for which those sums were received and paid.
+(1) The Board must ensure that there are kept at all times accounting records that—
 
-(2) A separate account shall be kept in respect of every trust fund or trust property under the control of the Board.
+- (a) correctly record the transactions of the Foundation; and
+- (b) will enable the Board to ensure that the financial statements of the Foundation comply with this Act; and
+- (c) will enable the financial statements of the Foundation to be readily and properly audited.
 
-(3) The said books of account shall be open at all reasonable times to the inspection of any trustee.
+(2) The Board must establish and maintain a satisfactory system of control of those accounting records.
 
-<a id="DLM409282"></a>
+(3) The accounting records must be kept—
 
-#### 29 Annual balance
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
 
-(1) The Board shall, before 1 April in every year, cause its accounts for the immediately preceding financial year to be balanced and a true statement of account to be prepared in the form approved by the Controller and Auditor-General showing:
+(4) Separate accounting records must be kept in respect of every trust fund or trust property under the control of the Board.
 
-- (a) the source and application of the Foundation's funds during the financial year; and
-- (b) the income and expenditure of the Foundation for the financial year; and
-- (c) the statement of financial position of the Foundation at the end of the financial year.
-
-(2) *\[Repealed\]*
+(5) The accounting records must be open at all reasonable times to the inspection of any trustee.
 
 <details><summary>Amendment history</summary>
 
-- Section 29(1)(c): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 29(2): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 28: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM409282"></a>
+
+#### 29 Financial statements must be prepared
+
+The Board must ensure that, within 3 months after the end of the financial year, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the Foundation and that financial year; and
+- (b) dated and signed on behalf of the Board by 2 members of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM409286"></a>
 
-#### 29A Auditor-General to be auditor of Board
+#### 29A Financial statements must be audited
 
-The Board is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+(1) The Board must ensure that the financial statements of the Foundation are audited.
+
+(2) The Foundation is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 <details><summary>Amendment history</summary>
 
-- Section 29A: inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 29A: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -480,14 +506,16 @@ The Board is a public entity as defined in [section 4](../2001/10-public-audit-a
 
 #### 30 Annual report
 
-(1) The Board shall, not later than 30 June in each year, furnish to the Minister and to the Minister of Pacific Island Affairs, a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year with the report of the Auditor-General thereon.
+(1) The Board shall, not later than 30 June in each year, furnish to the Minister and to the Minister of Pacific Island Affairs, a report of its proceedings and operations for its preceding financial year, together with a copy of the financial statements of the Foundation for that year with the report of the Auditor-General thereon.
 
-(2) A copy of the report and of the accounts with the report of the Auditor-General thereon shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+(2) A copy of the report and of the financial statements with the report of the Auditor-General thereon shall be laid before Parliament as soon as practicable after their receipt by the Minister.
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 30(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 - Section 30(1): amended, on 30 March 1987, by section 2(1) of the Pacific Islands Polynesian Education Foundation Amendment Act 1987 (1987 No 43).
+- Section 30(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 30(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
@@ -528,50 +556,23 @@ No member of the Board shall be personally liable for any act or default done or
 
 The Governor-General may from time to time, by Order in Council, make all such regulations as he deems to be necessary for the purpose of giving full effect to the provisions of this Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Pacific Islands Polynesian Education Foundation Act 1972. The reprint incorporates all the amendments to the Act as at 26 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Pacific Islands Polynesian Education Foundation Act 1972 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
@@ -582,8 +583,6 @@ Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-a
 Education Standards Act 2001 (2001 No 88): [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
 
 Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
-
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
 Ministry of Maori Development Act 1991 (1991 No 145): [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786)
 
