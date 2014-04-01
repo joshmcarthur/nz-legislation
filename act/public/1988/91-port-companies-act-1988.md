@@ -9,15 +9,15 @@ assent: "1988-04-29"
 
 # Port Companies Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 29 April 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -50,6 +50,13 @@ An Act to promote and improve efficiency, economy, and performance in the manage
 **directorate**, in relation to any port company, means the board of directors of the port company
 
 **equity security** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+**financial statements**, in relation to a port company, means—
+
+- (a) group financial statements within the meaning of [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013 for the group comprising the port company and its subsidiaries; or
+- (b) if the port company does not have any subsidiaries, financial statements within the meaning of [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013 for the port company
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **Harbour Board** means a Harbour Board specified in [Schedule 1](#DLM132512); and, in relation to any port company, means the Harbour Board in respect of whose port related commercial undertakings the port company is established
 
@@ -100,6 +107,8 @@ An Act to promote and improve efficiency, economy, and performance in the manage
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **council-controlled organisation**: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **local authority trading enterprise**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **port company**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -355,7 +364,7 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 
 <a id="DLM132162"></a>
 
-#### 16 Reports and accounts
+#### 16 Reports and financial statements
 
 (1) Within 2 months after the end of the first half of each financial year of a port company, the directorate of the port company shall deliver to the shareholders and the Minister a report of its operations during that half-year.
 
@@ -364,9 +373,7 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 (3) Within 3 months after the end of each financial year of a port company or such longer period as the Minister may allow, the directorate of the port company shall deliver to the shareholders and the Minister—
 
 - (a) a report of the operations of the port company and those of its subsidiaries during that financial year; and
-- (b) audited consolidated financial statements for that financial year consisting of—
-  - (i) statements of financial position, profit and loss, and cash flows; and
-  - (ii) such other statements as may be necessary to show the financial position of the port company and its subsidiaries and the financial results of their operations during that financial year; and
+- (b) audited financial statements for that financial year prepared in accordance with generally accepted accounting practice; and
 - (c) the auditor's report on those financial statements.
 
 (4) Every report under subsection (3)(a) shall—
@@ -375,6 +382,13 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 - (b) state the maximum dividend (if any) recommended to be payable by the port company in respect of its equity securities (other than fixed interest securities) for the financial year to which the report relates.
 
 1986 No 124 [ss 15](../1986/124-state-owned-enterprises-act-1986.md#DLM98052), [16](../1986/124-state-owned-enterprises-act-1986.md#DLM98053)
+
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 16(3)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM132163"></a>
 
@@ -413,11 +427,12 @@ the matter shall be referred to arbitration under the Arbitration Act 1908 with 
 
 #### 19 Auditor-General to be auditor of port companies and subsidiaries
 
-Despite [sections 196 to 203](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993, every port company and every subsidiary of every port company is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+Despite [sections 207P to 207V](../1993/105-companies-act-1993.md#DLM6041591) of the Companies Act 1993, every port company and every subsidiary of every port company is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 19: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1051,7 +1066,7 @@ This is a reprint of the Port Companies Act 1988 that incorporates all the amend
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1060,6 +1075,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
