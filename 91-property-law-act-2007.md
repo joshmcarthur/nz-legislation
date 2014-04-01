@@ -9,15 +9,15 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 4 October 2007
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -608,7 +608,7 @@ A disclaimer of land is not valid unless it is made by deed or by order of a cou
 <details><summary>Amendment history</summary>
 
 - Section 20(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 20(5): added, on 25 September 2008, by [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 20(5): inserted, on 25 September 2008, by [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 
 </details>
 
@@ -2538,8 +2538,8 @@ A term has no effect if it—
 
 <details><summary>Amendment history</summary>
 
-- Section 139(1)(c): substituted, on 7 July 2010, by [section 4(1)](../2010/76-property-law-amendment-act-2010.md#DLM3043305) of the Property Law Amendment Act 2010 (2010 No 76).
-- Section 139(3): added, on 7 July 2010, by [section 4(2)](../2010/76-property-law-amendment-act-2010.md#DLM3043305) of the Property Law Amendment Act 2010 (2010 No 76).
+- Section 139(1)(c): replaced, on 7 July 2010, by [section 4(1)](../2010/76-property-law-amendment-act-2010.md#DLM3043305) of the Property Law Amendment Act 2010 (2010 No 76).
+- Section 139(3): inserted, on 7 July 2010, by [section 4(2)](../2010/76-property-law-amendment-act-2010.md#DLM3043305) of the Property Law Amendment Act 2010 (2010 No 76).
 
 </details>
 
@@ -3025,7 +3025,7 @@ The Registrar may, on the application of a mortgagee or other person who is requ
 A person to whom a report must be sent on request under [section 165](#DLM969342) is entitled to inspect the report during normal business hours at—
 
 - (a) the mortgagee’s registered office, residence, or address notified under [section 156(2)(d)](#DLM969332); or
-- (b) at any other place of business of the person who prepared the report, at any time after the expiration of 5 working days after that person receives a request that the report be made available for inspection at that place.
+- (b) any other place of business of the person who prepared the report, at any time after the expiration of 5 working days after that person receives a request that the report be made available for inspection at that place.
 
 1952 No 51 [s 104MM](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
@@ -3040,7 +3040,7 @@ A person to whom a report must be sent on request under [section 165](#DLM969342
   - (i) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
   - (ii) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
   - (iii) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
-  - (iv) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
+  - (iv) *\[Repealed\]*
   - (v) the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
 
 (2) The mortgagee or other person who is required to prepare a report under [section 162](#DLM969339) or [163](#DLM969340) must report the fact referred to in subsection (1)(b) to the Registrar.
@@ -3053,6 +3053,7 @@ A person to whom a report must be sent on request under [section 165](#DLM969342
 
 <details><summary>Amendment history</summary>
 
+- Section 167(1)(b)(iv): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 167(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3533,7 +3534,7 @@ The Registrar may, at any time before the sale, consent to the correction of any
 
 - (a) the prescribed fee payable on the making of the application; and
 - (b) the reasonable expenses of, and incidental to, the conduct of the sale (whether or not the land is in fact sold); and
-- (c) if the land is sold, a further fee of one-quarter of 1% of the purchase money, but the further fee must not be less than the minimum fee, and not more than the maximum fee, prescribed for the purposes of this paragraph.
+- (c) if the land is sold, a further fee of 0.25% of the purchase money, but the further fee must not be less than the minimum fee, and not more than the maximum fee, prescribed for the purposes of this paragraph.
 
 (2) In subsection (1)(c), **purchase money** includes, in the case of a sale subject to any mortgage or other encumbrance having priority over the vendor mortgagee’s mortgage, the amounts secured by that mortgage or other encumbrance to the extent that the security for those amounts has priority at the time of the sale.
 
@@ -4572,7 +4573,7 @@ Landlord and Tenant Act 1730, 4 Geo 2, c 28 [s 4](https://github.com/joshmcarthu
 - (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
 
-(2) On and after the making of the order—
+(2) On and after the making of the order,—
 
 - (a) the lessee and any sublessee continue to hold the land under the terms of the lease, without any need for a new lease or sublease to be entered into; and
 - (b) any right or interest deriving from any sublease is reinstated.
@@ -6690,18 +6691,18 @@ Until the commencement of [section 13](../2006/57-insolvency-cross-border-act-20
 
 I, \[*full name*\] of \[*place and country of residence*\], \[*occupation*\], certify—
 
-- (\* 1) That by deed dated \[*date of instrument creating the power of attorney*\], \[*full name of donor of power of attorney*\] of \[*place and country of residence of donor*\*\*\] appointed me his/her/its\* attorney.
+- (\*1) That by deed dated \[*date of instrument creating the power of attorney*\], \[*full name of donor of power of attorney*\] of \[*place and country of residence of donor*†\] appointed me his/her/its\* attorney.
 
 (Alternative to be used if attorney is a body corporate)
 
-- (\* 1) That by deed dated \[*date of instrument creating the power of attorney*\], \[*full name of donor of power of attorney*\] of \[*place and country of residence of donor*\*\*\] appointed as attorney \[*full name of body corporate holding power of attorney*\], a body corporate having its registered office \[*or principal place of business*\] at \[*address of registered office or principal place of business*\], and I am authorised to give this certificate on its behalf. The capacity in which I give this certificate for the attorney is as \[*director, officer, or other capacity*\].
-- (2) That I have not received notice of any event revoking the power of attorney \[\*\*\*and to the best of my knowledge and belief no such notice has been received by \[*full name of body corporate holding power of attorney*\] or by any employee or agent of that body corporate\].
+- (\*1) That by deed dated \[*date of instrument creating the power of attorney*\], \[*full name of donor of power of attorney*\] of \[*place and country of residence of donor*†\] appointed as attorney \[*full name of body corporate holding power of attorney*\], a body corporate having its registered office \[*or principal place of business*\] at \[*address of registered office or principal place of business*\], and I am authorised to give this certificate on its behalf. The capacity in which I give this certificate for the attorney is as \[*director, officer, or other capacity*\].
+- (2) That I have not received notice of any event revoking the power of attorney \[‡and to the best of my knowledge and belief no such notice has been received by \[*full name of body corporate holding power of attorney*\] or by any employee or agent of that body corporate\].
 
 Signed at \[*place*\], \[*date*\].
 
 |  |
 | --- |
-| - \* Delete if inapplicable.<br>- \*\* If donor is a body corporate, state place of registered office or principal place of business of donor and, if that is not in New Zealand, state the country in which the principal place of business is situated.<br>- \*\*\* Include if donor is a body corporate. |
+| \*Delete if inapplicable.<br>†If donor is a body corporate, state place of registered office or principal place of business of donor and, if that is not in New Zealand, state the country in which the principal place of business is situated.<br>‡Include if donor is a body corporate. |
 
 <a id="DLM969655"></a>
 
@@ -7266,7 +7267,7 @@ The mortgagee will, on payment by the mortgagor of all amounts and the performan
 
 ## Part 1 Preliminary
 
-### *Interpretation*
+### Interpretation
 
 <a id="DLM969696"></a>
 
@@ -7274,7 +7275,7 @@ The mortgagee will, on payment by the mortgagor of all amounts and the performan
 
 In this schedule, **leased premises** includes all land comprised in the lease.
 
-### *General covenants*
+### General covenants
 
 <a id="DLM969699"></a>
 
@@ -7646,10 +7647,10 @@ A conveyance of land without words of limitation passes the fee simple or other 
 |  |  |
 | --- | --- |
 | **Deed of Conveyance** |  |
-| This deed, made on \[*insert date*\], between \[*name of conveying party*\] of \[*place of residence*\], \[*occupation*\], the **conveying party** and \[*name of assignee*\] of \[*place of residence*\], \[*occupation*\], the **assignee** |  |
+| This deed, made on \[*date*\], between \[*name of conveying party*\] of \[*place of residence*\], \[*occupation*\], the **conveying party** and \[*name of assignee*\] of \[*place of residence*\], \[*occupation*\], the **assignee** |  |
 | \[Recitals, if any,\]: \[Now this deed\] |  |
-| witnesses that, in consideration of the sum of \[*amount*\] paid by the assignee to the conveying party (the receipt of which is acknowledged), the conveying party conveys to the assignee all that piece of land \[*insert description of land*\]: as shown on the plan drawn on this conveyance and coloured \[*insert description of colour used*\]. |  |
-| Signed at \_\_\_\_ , this \_\_\_\_ day of \[*month*\], \[*year*\] |  |
+| witnesses that, in consideration of the sum of \[*amount*\] paid by the assignee to the conveying party (the receipt of which is acknowledged), the conveying party conveys to the assignee all that piece of land \[*description of land*\]: as shown on the plan drawn on this conveyance and coloured \[*description of colour used*\]. |  |
+| Signed at \[*place*, *date*\] |  |
 |  | \[*signature*\] |
 |  | \[*name of conveying party*\] |
 | Signed by \[*name of conveying party*\] in the presence of: |  |
@@ -7750,7 +7751,7 @@ A conveyance of land without words of limitation passes the fee simple or other 
 | (h) | How interest payable: \[*“yearly”, “half-yearly”, “quarterly”, and date or dates for payment, or otherwise, as the case may be*\] |  |
 | (i) | How and when principal sum to be repaid: \[*date and mode of payment agreed upon*\]. |  |
 | And for the better securing to the mortgagee the payment of the principal sum, interest and other money, I \[*or we*\] mortgage to the mortgagee all my \[*or our*\] estate and interest in the land. |  |  |
-| Signed at \_\_\_\_ , this \_\_\_\_ day of \[*month*\], \[*year*\] |  |  |
+| Signed at \[*place*, *date*\] |  |  |
 |  |  | \[*signature or signatures*\] |
 |  |  | Mortgagor \[*or Mortgagors*\] |
 | Signed by \[*name of mortgagor or mortgagors*\] as mortgagor\[*s*\], in the presence of: |  |  |
@@ -8060,7 +8061,7 @@ Heading to [section 67ZC](../1949/19-forests-act-1949.md#DLM257124): omit “**S
 
 > - (d) a disposition of property to which subpart 6 of Part 6 (setting aside of dispositions that prejudice creditors) of the Property Law Act 2007 applies.
 
-Item relating to the Property Law Act 1952 in Part 1 of [Schedule 2](../2006/55-insolvency-act-2006.md#DLM387877): repeal.
+Item relating to the Property Law Act 1952 in Part 1 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md): repeal.
 
 <a id="DLM1435124"></a>
 
@@ -8546,7 +8547,7 @@ This is a reprint of the Property Law Act 2007 that incorporates all the amendme
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -8555,6 +8556,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
@@ -8571,5 +8574,7 @@ Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 N
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
 Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
+
+Property Law Act 2007 (2007 No 91): [section 364(2)](#DLM969644)
 
 Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958)
