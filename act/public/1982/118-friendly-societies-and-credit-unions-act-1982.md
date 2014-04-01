@@ -9,15 +9,15 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 1 December 1982
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -54,6 +54,10 @@ In this Act, unless the context otherwise requires,—
 - (a) in the case of societies registered under [Part 2](#DLM59827), under [section 70](#DLM60225):
 - (b) in the case of credit unions, under [section 127](#DLM60850)
 
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **association** means an association of credit unions registered as such under [Part 3](#DLM60280)
 
 **bank** means a person carrying on in New Zealand the business of banking; and includes the Reserve Bank of New Zealand, the Post Office Bank Limited, any private savings bank company's successor under the [Private Savings Banks (Transfer of Undertakings) Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md), and any trustee bank's successor company constituted under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
@@ -70,15 +74,15 @@ In this Act, unless the context otherwise requires,—
 
 **document** includes all instruments by way of security and title, membership and other registers, and all documents and records; but does not include accounting records
 
-**exempt society** or **exempt branch** or **exempt credit union** means a registered society or branch or credit union exempted from certain audit requirements pursuant to [section 62(4)](#DLM60209) or, as the case may be, [section 122(2) or (6)](#DLM60839); but does not include an association of credit unions
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **financial year** means the financial year of every registered society or branch or credit union, being a period of 12 months ending with 1 December or such other day as may be provided in the rules of the society, branch, or credit union
 
 **friendly society** means a society of the kind specified in [section 11(1)(a)](#DLM59829)
 
-**land** includes any interest in land
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
-**licensed auditor** has the same meaning as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011
+**land** includes any interest in land
 
 **licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
@@ -86,15 +90,17 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown having for the time being charge of the administration of this Act
 
+**non-GAAP standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **officer**, in relation to a registered society or branch or credit union, includes any trustee, treasurer, secretary, or member of the committee of management of the society, branch, or credit union, and any person appointed by the society or branch or credit union to sue and be sued on its behalf
 
 **persons claiming through a member** includes the nominee of the member where nomination is allowed
 
 **property** means all property, whether real or personal (including accounting records and all documents)
 
-**registered** means received by the Registrar and sealed with his seal of office
+**qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013
 
-**registered audit firm** has the same meaning as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011
+**registered** means received by the Registrar and sealed with his seal of office
 
 **registered society or branch** means a society or branch registered or deemed to be registered under [Part 2](#DLM59827)
 
@@ -116,15 +122,22 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **bank**: amended, on 1 July 1997, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993 (1993 No 126).
 - Section 2 **bank**: amended, on 30 June 1995, pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) of the Banking Act Repeal Act 1995 (1995 No 32).
 - Section 2 **bank**: amended, on 10 September 1993, pursuant to [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 **bank**: amended, on 8 April 1992, pursuant to [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 **bank**: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2 **exempt society** or **exempt branch** or **exempt credit union**: repealed, on 1 April 2014, by [section 64(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2 **licensed auditor**: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2 **licensed auditor**: repealed, on 1 April 2014, by [section 64(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 2 **registered audit firm**: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2 **non-GAAP standard**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **qualified auditor**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **registered audit firm**: repealed, on 1 April 2014, by [section 64(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -268,7 +281,7 @@ Friendly Societies Act 1974 s 89 (UK)
 
 The Registrar may from time to time prepare, cause to be circulated, or publish, for the use of registered societies or branches, or credit unions,—
 
-- (a) model forms (including forms of accounts, and statements of financial position) and model rules:
+- (a) model forms and model rules:
 - (b) information on the subject of the statistics of life and sickness and its application to the business of friendly societies:
 - (c) such particulars of annual returns and valuations, and reports, and such other information as the Registrar thinks fit.
 
@@ -276,7 +289,7 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 <details><summary>Amendment history</summary>
 
-- Section 9(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 9(a): amended, on 1 April 2014, by [section 65](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740417) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -701,7 +714,7 @@ in such sum as the Registrar may from time to time recommend or, in the absence 
 - (a) any incorporated company carrying on the business of insurance in New Zealand; or
 - (b) any society registered under this Part as a specially authorised society and duly authorised to guarantee the fidelity of officers of registered societies or branches.
 
-(4) In the case of any registered friendly society which makes provision by its rules in accordance with [clause 8](#DLM61325) of Schedule 1 for guaranteeing the performance of their duties by officers of the society or its branches, it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules.
+(4) In the case of any registered friendly society which makes provision by its rules in accordance with clause 8 of [Schedule 1](#DLM61311) for guaranteeing the performance of their duties by officers of the society or its branches, it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules.
 
 (5) The Registrar may from time to time, either generally or specifically, review any security or bond given pursuant to this section and may require amendments to the sums secured or conditions applying or both.
 
@@ -782,11 +795,13 @@ Friendly Societies Act 1974 s 61 (UK)
 
 #### 41 Inspection of books and accounts of society
 
-(1) Subject to subsection (2), any member or other person having an interest in the funds of a registered society or branch may inspect the books and accounts of the society or branch at all reasonable hours at the registered office of the society or branch or at any place where the books or accounts are kept.
+<details><summary>Amendment history</summary>
 
-(2) Unless he is an officer of the society or branch or is specially authorised by resolution of the society or branch to do so, a member or other person having an interest in the funds of a registered society or branch shall not have the right to inspect any account of any other member without the written consent of that member.
+- Section 41: repealed, on 1 April 2014, by [section 66](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740418) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-1909 No 12 s 38
+</details>
+
+*\[Repealed\]*
 
 ### Benefits
 
@@ -1088,7 +1103,13 @@ Friendly Societies Act 1974 s 55 (UK)
 
 </details>
 
-### Accounts, audit, and auditors
+### Accounting records and financial reporting
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2014, by [section 67](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740419) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM60202"></a>
 
@@ -1098,199 +1119,185 @@ Friendly Societies Act 1974 s 55 (UK)
 
 (2) Where the rules of a registered society or branch are amended to alter its financial year, the amendment may provide that the financial year current at the date of amendment shall be extended for such period not exceeding 6 months as may be specified in its rules or that the financial year next following the financial year that is so current shall be for such period exceeding 12 months but not exceeding 18 months as may be specified in its rules.
 
-(3) Nothing in this section limits or affects the requirements imposed by the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) on a registered society or branch which is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
+(3) *\[Repealed\]*
 
 Friendly Societies Act 1912 s 26A (NSW)
 
 <details><summary>Amendment history</summary>
 
-- Section 59(3): added, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 59(3): repealed, on 1 April 2014, by [section 68](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740421) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60204"></a>
 
-#### 60 Accounting records to be kept
+#### 60 Accounting records must be kept
 
-(1) Every registered society and branch shall—
+(1) Every registered society or branch must ensure that there are kept at all times accounting records that—
 
-- (a) cause proper accounting records to be kept relating to its transactions, and its assets and liabilities; and
-- (b) establish and maintain a satisfactory system of control of its accounting records, its cash holdings, and all its receipts and payments.
+- (a) correctly record the transactions of the society or branch; and
+- (b) will enable the society or branch to ensure that the financial statements of the society or branch comply with the requirements of this Act or any other Act (if those statements are required to be prepared); and
+- (c) will enable the financial statements of the society or branch to be readily and properly audited (if those statements are required to be audited).
 
-(2) For the purposes of subsection (1)(a), the accounting records must—
+(2) Every registered society or branch must establish and maintain a satisfactory system of control of its accounting records.
 
-- (a) correctly record and explain the transactions of the society or branch; and
-- (b) enable the financial position of the society or branch to be determined with reasonable accuracy at any time; and
-- (c) in the case of a society or branch that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, be such as are necessary to give a true and fair view of the state of affairs of the society or branch; and
-- (d) in the case of a society or branch that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, be such as are necessary to ensure that the financial statements of the society or branch within the meaning of that Act comply with that Act; and
-- (e) enable the accounts of the society or branch to be readily and properly audited.
+(3) The accounting records must be kept—
 
-(3) Any accounting records to be kept by a registered society or branch may be kept either by making entries in bound books or by recording the matters in question in any other manner.
-
-(4) Every society or branch shall take adequate precautions for guarding against falsification of any accounting records and for facilitating the discovery of any such falsification.
-
-Friendly Societies Act 1974 s 29 (UK)
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
 
 <details><summary>Amendment history</summary>
 
-- Section 60(2): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 60: replaced, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60206"></a>
 
-#### 61 General provisions relating to accounts and statement of financial position
+#### 61 Non-application of section 63 if alternative financial reporting duties under financial markets legislation
 
-(1) Every registered society or branch shall, in respect of each financial year, cause to be prepared—
-
-- (a) either an income and expenditure account which deals with the affairs of the society or branch as a whole for that year, or 2 or more income and expenditure accounts for that year which deal separately with the particular businesses or activities conducted by the society or branch; and
-- (b) a statement of financial position as at the end of that financial year.
-
-(2) Every income and expenditure account of a registered society or branch shall give a true and fair view—
-
-- (a) if it deals with the affairs of the society or branch as a whole, of the income and expenditure of the society or branch as a whole for the period to which the account relates; and
-- (b) if it deals with any particular business or activity conducted by the society or branch, of the income and expenditure of the society or branch in respect of that business or activity for the period to which the account relates.
-
-(3) Where that part of subsection (1)(a) relating to 2 or more income and expenditure accounts applies, then, without prejudice to the application of subsection (2)(b) to each income and expenditure account dealing with a particular business or activity conducted by a society or branch, the income and expenditure accounts in question, when considered together, shall give a true and fair view of the income and expenditure of the society or branch as a whole for the financial year to which they relate.
-
-(4) Every statement of financial position of a registered society or branch shall give a true and fair view, as at the date of the statement of financial position, of the state of the affairs of the society or branch.
-
-(5) A registered society or branch shall not publish any income and expenditure account or statement of financial position unless—
-
-- (a) it has been previously audited by the auditor or auditors last appointed to audit the accounts and statement of financial position of the society or branch; and
-- (b) it incorporates a report by the auditor or auditors stating whether, in their opinion, it complies with this section; and
-- (c) it has been signed by the secretary of the society or branch and either by 2 members of its committee of management acting on behalf of that committee, or by 1 member of its committee of management acting on behalf of that committee and by one of the trustees of the society or branch.
-
-(6) Nothing in this section applies to a society or branch that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
-
-Friendly Societies Act 1974 s 30(1)–(4), (6) (UK)
+[Section 63](#DLM60211) does not apply to a registered society or branch in relation to a financial year if financial statements in relation to the society or branch and that financial year are required to be prepared under [subpart 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4702249) of Part 7 of the Financial Markets Conduct Act 2013 or [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 61 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 61(1)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 61(4): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 61(5): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 61(5)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 61(6): added, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 61: replaced, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60209"></a>
 
-#### 62 Obligation to appoint auditors
+#### 62 Meaning of specified not-for-profit entity
 
-(1) Subject to this section, every registered society and branch shall, in each financial year, appoint a qualified auditor or qualified auditors to audit its accounts and statement of financial position for that year.
-
-(2) Subsection (1) shall not apply to a society or branch if—
-
-- (a) the receipts and payments of that society or branch in respect of the preceding financial year did not, in the aggregate, exceed $50,000; and
-- (b) the value of its assets at the end of that year did not, in the aggregate, exceed $50,000.
-
-(3) Subsection (1) shall not apply to a registered branch if—
-
-- (a) the conditions specified in subsection (2)(a) are satisfied in respect of that branch; and
-- (b) at the end of the preceding financial year at least 75% of its assets had been transferred to the society of which it is a branch or to another registered branch of that society for the purpose of being invested, in accordance with [section 50](#DLM59886), by that society or other branch, and the value of its assets not so transferred did not, in the aggregate, exceed $50,000; and
-- (c) the society or branch to which the assets were transferred is one to which subsection (1) applies in the financial year in question.
-
-(4) A registered society or branch to which, by virtue of subsection (2) or subsection (3), subsection (1) does not apply in respect of any financial year shall, in this Act, be referred to as an exempt society or, as the case may be, an exempt branch, in respect of that financial year.
-
-(5) For the purposes of subsection (4), where the preceding financial year of a registered society or branch was greater than a period of 12 months, as provided under [section 59](#DLM60202), the amount of $50,000 referred to in subsection (2) and subsection (3) shall be increased proportionately.
-
-(6) The Registrar may give a direction in the case of any particular society or branch which is not an exempt society or branch and which has not complied with subsection (1) requiring it to comply with the said subsection within such period as he may specify in the direction; and any society or branch which fails to so comply within the specified time commits an offence against this Act.
-
-(7) The Governor-General, from time to time by Order in Council, may—
-
-- (a) substitute for any sum or percentage for the time being specified in this section, such sum or percentage as may be specified in the order; and
-- (b) prescribe what receipts and payments of a society shall be taken into account for the purposes of subsection (2) or subsection (3),—
-
-and any such order may make different provision in relation to different cases or different circumstances.
-
-Friendly Societies Act 1974 s 31 (UK)
+In [sections 63 to 64A](#DLM60211), a registered society or branch is, in respect of a financial year, a **specified not-for-profit entity** if it is such an entity in respect of that year under [section 46](../2013/101-financial-reporting-act-2013.md#DLM4632962) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 62(2)(a): amended, on 30 September 2010, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(2)(b): amended, on 30 September 2010, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(3)(b): amended, on 30 September 2010, by [clause 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(5): amended, on 30 September 2010, by [clause 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62: replaced, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60211"></a>
 
-#### 63 Qualifications for appointment as auditor
+#### 63 Financial statements must be prepared
 
-(1) No person is qualified for appointment as auditor of a registered society or branch under this Act unless he or she is,—
+(1) Every registered society or branch must ensure that, within 3 months after the end of the financial year of the society or branch, financial statements are—
 
-- (a) in the case of a registered society or branch that is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993), a licensed auditor:
-- (b) in any other case,—
-  - (i) a chartered accountant (within the meaning of section 19 of the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422)); or
-  - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
+- (a) completed in relation to the society or branch and that financial year; and
+- (b) dated and signed on behalf of the society or branch by the secretary of the society or branch and either by 2 members of its committee of management acting on behalf of that committee, or by 1 member of its committee of management acting on behalf of that committee and by 1 of the trustees of the society or branch.
 
-(2) The appointment of a partnership by the firm name to be the auditors of a registered society or branch shall be taken to be the appointment of all the persons who are partners in the firm from time to time.
+(2) The financial statements must be prepared in accordance with,—
 
-(2A) However, if the registered society or branch is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993),—
+- (a) in the case of a specified not-for-profit entity, generally accepted accounting practice; or
+- (b) in any other case, either generally accepted accounting practice or a non-GAAP standard that applies for the purposes of this section.
 
-- (a) a partnership appointed by its firm name to be the auditors of the registered society or branch must be a registered audit firm; and
-- (b) the appointment of a registered audit firm by its firm name to be the auditors of the registered society or branch is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
+(3) A registered society or branch must not publish any financial statements unless—
 
-(3) Nothing in subsection (1) shall disqualify any person appointed as auditor of a registered society or branch and holding office as such immediately before the commencement of this Act from acting as auditor of that society or branch, or from being at any time and from time to time during a period of 5 years after the commencement of this Act reappointed as auditor of that society or branch.
+- (a) those financial statements have been audited by the auditor or auditors last appointed to audit the financial statements of the society or branch; and
+- (b) those financial statements include, or are accompanied by, a report by the auditor or auditors.
 
-(4) None of the following persons shall be qualified for appointment as auditor of a registered society or branch:
+(4) Subsection (3) does not apply if the financial statements are not required to be audited.
 
-- (a) an officer or employee of the society or branch:
-- (b) a person who is a partner of or in the employment of an officer or employee of the society or branch:
-- (c) a body corporate.
-
-(5) Subsections (1), (2A), and (4) shall have effect notwithstanding anything to the contrary in the rules of any society or branch.
-
-(6) Subject to [section 64](#DLM60214), if a registered society or branch appoints any unqualified person to be an auditor—
-
-- (a) the appointment shall be void, and the Registrar may appoint a qualified person to fill the vacancy:
-- (b) the society or branch, and every officer of the society or branch who is in default, commits an offence against this Act.
-
-(7) Subject to this Act, any unqualified person who acts as auditor of any registered society or branch commits an offence against this Act.
-
-1965 No 22 [s 100](../1965/22-building-societies-act-1965.md#DLM372072)
+(5) This section is subject to [sections 61](#DLM60206) and [64](#DLM60214).
 
 <details><summary>Amendment history</summary>
 
-- Section 63(1): replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 63(2): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 63(2A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 63(5): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 63: replaced, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60214"></a>
 
-#### 64 Audit of exempt societies and branches
+#### 64 Registered society or branch may opt out
 
-(1) Subject to any direction given by the Registrar under subsection (2), every exempt society or exempt branch shall, in each financial year, appoint at its option either—
+(1) This section applies to a registered society or branch that would, but for this section, be required to comply with [section 63](#DLM60211) unless the rules of the society or branch expressly provide that this section does not apply.
 
-- (a) a qualified auditor or qualified auditors; or
-- (b) 2 or more persons who are not qualified auditors,—
+(2) However, this section does not apply to a registered society or branch in respect of a financial year if, in each of the 2 preceding financial years, the total operating expenditure of the society or branch is $30 million or more.
 
-to audit its accounts and statement of financial position for that year.
+(3) The members of a registered society or branch may, at a meeting of the society or branch held within 6 months from the start of a financial year, opt out of compliance with [section 63](#DLM60211) in relation to that financial year by way of a resolution of a majority of the members of the registered society or branch.
 
-(2) The Registrar may give a direction in the case of any particular exempt society or exempt branch in respect of the current financial year requiring it to appoint a qualified auditor or auditors to audit its accounts and statement of financial position for that year.
+(4) If the members opt out of compliance with [section 63](#DLM60211) in relation to a financial year under this section, the section does not apply to the society or branch in relation to that financial year.
 
-(3) The Registrar may also give a direction in the case of any particular exempt society or exempt branch in respect of any financial year before that in which the direction is given and did not appoint a qualified auditor or qualified auditors to audit its accounts and statement of financial position for that year—
-
-- (a) requiring it to appoint a qualified auditor to audit those accounts and that statement of financial position; and
-- (b) in any case where that society or branch has sent to him its annual return for that year before the date of the direction, requiring it (after its accounts and statement of financial position have been audited by a qualified auditor) to send to him within 3 months from receipt of the direction, or within such further period as he may allow in any particular case, a further annual return complying with the requirements of this Act (other than the requirement as to the time at which the annual return must be sent).
-
-Friendly Societies Act 1974 s 32(1)–(3) (UK)
+(5) A financial reporting standard (or a part of a standard) issued by the External Reporting Board that is expressed as applying for the purposes of this section must be applied in determining whether subsection (2) applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 64(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 64(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 64(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 64(3)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 64(3)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 64: replaced, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042833"></a>
+
+#### 64A Obligation to appoint auditors
+
+(1) Every registered society or branch that is a specified not-for-profit entity in respect of a financial year must appoint a qualified auditor to audit its financial statements for that year (whether the financial statements are prepared under this Act or another Act).
+
+(2) Subsection (1) does not apply if financial statements for that year are not required to be prepared under any Act.
+
+(3) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a registered society or branch).
+
+(4) If a registered society or branch is not a specified not-for-profit entity in respect of a financial year, the society or branch must appoint a qualified auditor to audit its financial statements for that year if the rules of the society or branch require an auditor to be appointed.
+
+<details><summary>Amendment history</summary>
+
+- Section 64A: inserted, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042834"></a>
+
+#### 64B Registrar may appoint auditor
+
+The Registrar may appoint an auditor if—
+
+- (a) no auditor is appointed as required by [section 64A](#DLM6042833); or
+- (b) a casual vacancy in the office of auditor is not filled within 1 month of the vacancy occurring.
+
+<details><summary>Amendment history</summary>
+
+- Section 64B: inserted, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042835"></a>
+
+#### 64C Offences relating to accounting records and financial reporting
+
+Every registered society or branch commits an offence and is liable on conviction to a fine not exceeding $50,000 if—
+
+- (a) the society or branch fails to comply with [section 60](#DLM60204), [63(3)](#DLM60211), or [64A](#DLM6042833); or
+- (b) the society or branch is required to comply with [section 63](#DLM60211) and the financial statements of the society or branch—
+  - (i) are not completed and signed within the time specified in that section; or
+  - (ii) fail to comply with an applicable financial reporting standard or a non-GAAP standard (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 64C: inserted, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042836"></a>
+
+#### 64D Audit must be carried out in accordance with auditing and assurance standards
+
+An auditor must, in carrying out an audit of the financial statements of a registered society or branch, comply with all applicable auditing and assurance standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 64D: inserted, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042837"></a>
+
+#### 64E Auditor must report to society or branch
+
+(1) The auditor of a registered society or branch must make a report to the society or branch on the financial statements audited by the auditor.
+
+(2) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 64E: inserted, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1298,9 +1305,11 @@ Friendly Societies Act 1974 s 32(1)–(3) (UK)
 
 #### 65 Reappointment and removal of auditors
 
-(1) Subject to this Act, a qualified auditor appointed to audit the accounts and statement of financial position of a registered society or branch for the preceding financial year shall be deemed to be reappointed as auditor of the society for the current financial year unless—
+(1) Subject to this Act, a qualified auditor appointed to audit the financial statements of a registered society or branch for the preceding financial year shall be deemed to be reappointed as auditor of the society for the current financial year unless—
 
 - (a) a resolution has been passed at a general meeting of the society or branch appointing another auditor or other auditors or providing expressly that the present auditor shall not be reappointed; or
+- (ab) financial statements for the current financial year are not required to be prepared; or
+- (ac) the society or branch is not required under [section 64A](#DLM6042833) or any other enactment to appoint an auditor for the current financial year; or
 - (b) he has given to the society or branch notice in writing of his unwillingness to be reappointed; or
 - (c) he is ineligible for appointment as auditor of the society or branch for the current financial year; or
 - (d) he has ceased to act as auditor of the society or branch by reason of death or incapacity.
@@ -1311,7 +1320,9 @@ Friendly Societies Act 1974 s 33 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 65(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 65(1): amended, on 1 April 2014, by [section 70(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740434) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(1)(ab): inserted, on 1 April 2014, by [section 70(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740434) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(1)(ac): inserted, on 1 April 2014, by [section 70(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740434) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1370,48 +1381,19 @@ Friendly Societies Act 1974 s 35 (UK)
 
 #### 68 Auditors' report
 
-(1) The auditors of a registered society or branch shall make a report to the society or branch on the accounts examined by them and on the income and expenditure account or accounts and the statement of financial position of the society or branch for the financial year in respect of which they are appointed.
-
-(2) The report shall state whether the income and expenditure account or accounts and the statement of financial position for that year comply with the requirements of this Act and whether, in the opinion of the auditors,—
-
-- (a) the income and expenditure account or accounts give a true and fair view, in accordance with [section 61](#DLM60206), of the income and expenditure of the society or branch as a whole for that financial year and, in the case of each such account which deals with a particular business or activity conducted by the society or branch, a true and fair view in accordance with that section of the income and expenditure of the society or branch in respect of that business or activity for that year; and
-- (b) the statement of financial position gives a true and fair view, in accordance with that section, of the state of the affairs of the society or branch as at the end of that financial year.
-
-(3) Where the report of the auditors relates to any accounts other than the income and expenditure account or accounts for the financial year in respect of which they are appointed, that report shall state whether those accounts give a true and fair view of any matter to which they relate.
-
-(4) It shall be the duty of the auditors of a registered society or branch, in preparing their report under this section, to carry out such investigations and make such enquiries as will enable them to form an opinion of the following matters:
-
-- (a) whether the society or branch has kept proper accounting records in accordance with [section 60(1)(a) and (2)](#DLM60204); and
-- (b) whether the society or branch has maintained a satisfactory system of control over its transactions in accordance with [section 60(1)(b)](#DLM60204) and [section 60(4)](#DLM60204); and
-- (c) whether the income and expenditure account or accounts, the other accounts (if any) to which the report relates, and the statement of financial position are in agreement with the accounting records of the society or branch,—
-
-and, if the auditors are of opinion that the society or branch has failed to comply with paragraph (a) or paragraph (b) of [section 60(1)](#DLM60204) or, as the case may be, [section 60(4)](#DLM60204), or if the income and expenditure account or accounts, the other accounts (if any) and the statement of financial position are not in agreement with the accounting records of the society or branch, the auditors shall state that fact in their report.
-
-(5) If the auditors fail to obtain all the information and explanations which, to the best of their knowledge and belief, are necessary for the purposes of their audit, they shall state that fact in their report.
-
-(6) Nothing in this section applies to a society or branch that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
-
-Friendly Societies Act 1974 s 38 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 68(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 68(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 68(2)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 68(4): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 68(4)(c): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 68(6): added, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 68: repealed, on 1 April 2014, by [section 71](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740435) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM60223"></a>
 
-#### 69 Auditors' rights of access
+#### 69 Auditors' rights to attend and be heard at meetings
 
-(1) Every auditor of a registered society or branch—
-
-- (a) shall have a right of access at all times to the accounting records of the society or branch and to all other documents relating to its affairs; and
-- (b) shall be entitled to require from the officers of the society or branch such information and explanations as he thinks necessary for the performance of the duties of the auditors.
+(1) *\[Repealed\]*
 
 (2) The auditors of a registered society or branch shall be entitled—
 
@@ -1419,6 +1401,13 @@ Friendly Societies Act 1974 s 38 (UK)
 - (b) to be heard at any meeting which they attend on any part of the business of the meeting which concerns them as auditors.
 
 Friendly Societies Act 1974 s 39 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 69 heading: amended, on 1 April 2014, by [section 72(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740436) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 69(1): repealed, on 1 April 2014, by [section 72(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740436) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 ### Annual returns and valuations
 
@@ -1433,29 +1422,22 @@ Friendly Societies Act 1974 s 39 (UK)
 (3) Every annual return—
 
 - (a) shall be made up for the financial year to which the return relates; and
-- (b) shall contain—
-  - (i) in the case of a society or branch that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the income and expenditure account or accounts of the society or branch prepared in accordance with [section 61(1)](#DLM60206) for the financial year to which the return relates and a statement of financial position as at the end of that year; or
-  - (ii) in the case of a society or branch that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the financial statements required to be completed in respect of the issuer and the financial year to which the return relates; and
-- (c) shall not contain any other accounts unless they have been audited by the auditors for the society or branch:
+- (b) must contain, if financial statements are required by this Act or any other Act to be prepared in relation to the society or branch for the financial year to which the return relates, a copy of those financial statements; and
+- (c) *\[Repealed\]*
 - (d) shall have attached a list containing the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the society or branch; and
 - (e) shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to [section 40](#DLM59863).
 
 (4) In the case of a branch, the annual return, list, and statement shall be sent to the Registrar under the hand of the secretary of the society of which the branch forms part or, alternatively, may be comprised in the annual return of that society.
 
-(5) The annual return to the Registrar shall be accompanied,—
-
-- (a) in the case of a society or branch that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, by the report of the auditors on the income and expenditure account or accounts and statement of financial position contained in the annual return; or
-- (b) in the case of a society or branch that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, by the report of the auditors on the financial statements contained in the annual return.
+(5) The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)(b) (if any).
 
 1909 No 12 s 36; Friendly Societies Act 1974 s 43(4) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 70(3)(b): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 70(3)(b)(i): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 70(3)(c): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 70(5): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 70(5)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 70(3)(b): replaced, on 1 April 2014, by [section 73(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740437) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(3)(c): repealed, on 1 April 2014, by [section 73(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740437) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(5): replaced, on 1 April 2014, by [section 73(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740437) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1471,44 +1453,25 @@ Friendly Societies Act 1974 s 39 (UK)
 
 #### 72 Annual return to be supplied to members
 
-(1) On the application of a member or person interested in its funds a registered society or branch shall supply to him without charge either—
+(1) A registered society or branch must, on the application of a member or person interested in its funds, supply to the member or person without charge a copy of the last annual return of the society or branch.
 
-- (a) a copy of the last annual return of the society or branch; or
-- (b) a statement of financial position or other document duly audited containing the same particulars relating to the affairs of the society or branch as are contained in the annual return.
-
-(2) Together with every copy of an annual return supplied in accordance with paragraph (a) of subsection (1), a registered society or branch shall provide—
-
-- (a) in the case of a society or branch that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the report of the auditors on the accounts and statement of financial position contained in the return; or
-- (b) in the case of a society or branch that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the report of the auditors on the financial statements contained in the return.
-
-(3) Together with every statement of financial position or other document supplied in accordance with paragraph (b) of subsection (1), a registered society or branch shall provide a copy of the report of the auditors on the statement of financial position or document.
-
-1909 No 12 s 39
+(2) A registered society or branch must provide, together with every copy of an annual return supplied under subsection (1), a copy of the auditor's report on the financial statements contained in the return (if any).
 
 <details><summary>Amendment history</summary>
 
-- Section 72(1)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 72(2): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 72(2)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 72(3): added, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 72(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 72: replaced, on 1 April 2014, by [section 74](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740438) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60232"></a>
 
-#### 73 Accounts and statement of financial position to be available
+#### 73 Financial statements must be available
 
-Every registered society or branch shall keep available for inspection (without charge) by a member or person interested in its funds at its office during ordinary office hours,—
-
-- (a) in the case of a society or branch that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the last statement of financial position for the time being including the income and expenditure account or accounts for the year to which the statement of financial position relates, together with the auditor's report and a copy of the last actuarial report; or
-- (b) in the case of a society or branch that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the last financial statements completed and signed in accordance with that Act, together with the auditor's report and a copy of the last actuarial report.
+Every registered society or branch must keep available for inspection (without charge), by a member or person interested in its funds, at its office during ordinary office hours a copy of the last financial statements completed and signed in accordance with this Act or any other Act (if any), together with the auditor's report (if any) and a copy of the last actuarial report.
 
 <details><summary>Amendment history</summary>
 
-- Section 73: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 73 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 73(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 73: replaced, on 1 April 2014, by [section 75](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740440) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -2494,7 +2457,7 @@ Credit Unions Act 1979 s 12 (UK)
 - (b) any society registered under [Part 2](#DLM59827) as a specially authorised society and duly authorised to guarantee the fidelity of officers of societies or branches registered under the said Part 2 or credit unions; or
 - (c) an association of credit unions authorised under [section 143(4)(e)](#DLM60887) to offer fidelity insurance.
 
-(4) Where any registered friendly society makes provision by its rules in accordance with [clause 8](#DLM61325) of Schedule 1 for guaranteeing the performance of their duties by officers of the society or its branches and membership of that friendly society is the common bond for the membership of a credit union, then the society may resolve to extend the effect of the guarantee to cover officers of the credit union to the same extent as if they were officers of the society, and it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules as extended.
+(4) Where any registered friendly society makes provision by its rules in accordance with clause 8 of [Schedule 1](#DLM61311) for guaranteeing the performance of their duties by officers of the society or its branches and membership of that friendly society is the common bond for the membership of a credit union, then the society may resolve to extend the effect of the guarantee to cover officers of the credit union to the same extent as if they were officers of the society, and it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules as extended.
 
 (5) *\[Repealed\]*
 
@@ -2663,7 +2626,13 @@ For the purposes of this Part, the following provisions shall, as far as they ar
 - (c) [section 80](#DLM60245) (which authorises the statement of a case on a matter of law for the opinion of the High Court); and
 - (d) [section 81](#DLM60247) (which relates to the reference of disputes to court).
 
-### Accounts, audit, and auditors
+### Accounting records and financial reporting
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2014, by [section 76](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740442) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM60828"></a>
 
@@ -2685,143 +2654,68 @@ For the purposes of this Part, the following provisions shall, as far as they ar
 
 (2) Where the rules of a credit union are amended to alter its financial year, the amendment may provide that the financial year current at the date of amendment shall be extended for such period not exceeding 6 months as may be specified in its rules or that the financial year next following the financial year that is so current shall be for such period exceeding 12 months but not exceeding 18 months as may be specified in its rules.
 
-(3) Nothing in this section limits or affects the requirements imposed by the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) on a credit union that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 120(3): added, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 120(3): repealed, on 1 April 2014, by [section 77](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740444) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60836"></a>
 
-#### 121 Accounting records and statement of financial position
+#### 121 Accounting records must be kept
 
-(1) Every credit union that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 shall—
-
-- (a) cause proper accounting records to be kept relating to its transactions and its assets and liabilities; and
-- (b) establish and maintain a satisfactory system of control of its accounting records, its cash holdings, and all its receipts and payments; and
-- (c) in respect of each financial year, cause to be prepared an income and expenditure account which deals with the affairs of the credit union for that year, and a statement of financial position—
-
-and, for these purposes the provisions of [sections 60](#DLM60204) and [61](#DLM60206) shall, as far as they are applicable and with any necessary modification, apply in respect of such credit unions as if they were societies registered under [Part 2](#DLM59827).
-
-(2) Every credit union that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 shall—
-
-- (a) cause proper accounting records to be kept relating to its transactions and its assets and liabilities; and
-- (b) establish and maintain a satisfactory system of control of its accounting records, its cash holdings, and all its receipts and payments; and
-- (c) cause financial statements to be completed in accordance with that Act—
-
-and, for these purposes the provisions of [section 60](#DLM60204) shall, as far as they are applicable and with any necessary modification, apply in respect of such credit unions as if they were societies registered under [Part 2](#DLM59827).
+Every credit union must comply with [subpart 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4702243) of Part 7 of the Financial Markets Conduct Act 2013 (which relates to accounting records).
 
 <details><summary>Amendment history</summary>
 
-- Section 121: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 121 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 121(1)(c): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121: replaced, on 1 April 2014, by [section 78](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740445) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60839"></a>
 
-#### 122 Credit union to be audited
+#### 122 Financial reporting
 
-(1) Subject to this section, every credit union shall, in each financial year, appoint a qualified auditor or qualified auditors to audit its accounts and statement of financial position for that year.
-
-(2) Subsection (1) shall not apply to a credit union if—
-
-- (a) the receipts and payments of that credit union in respect of the preceding financial year did not, in the aggregate, exceed $20,000; and
-- (b) the value of its assets at the end of that year did not, in the aggregate, exceed $20,000.
-
-(3) A credit union to which, by virtue of subsection (2), subsection (1) does not apply in respect of any financial year shall, in this Part, be referred to as an exempt credit union in respect of that financial year.
-
-(4) For the purposes of subsection (3), where the preceding financial year of a credit union was greater than a period of 12 months, as provided under [section 120](#DLM60834), the amount of $20,000 referred to in subsection (2) shall be increased proportionately.
-
-(5) The Governor-General, from time to time by Order in Council, may—
-
-- (a) substitute for any sum for the time being specified in this section, such sum as may be specified in the order; and
-- (b) prescribe what receipts and payments of a credit union shall be taken into account for the purpose of subsection (2),—
-
-and any such order may make different provision in relation to different cases or different circumstances.
-
-(6) Any credit union which is audited under a programme approved by the Registrar (which approval may be reviewed, made subject to conditions, or withdrawn, at any time) and conducted by an association of credit unions of which it is a member, shall be an exempt credit union to which subsection (1) does not apply.
-
-(7) No association of credit unions shall be an exempt credit union under this section.
+Every credit union must comply with [subpart 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4702249) of Part 7 of the Financial Markets Conduct Act 2013 (which relates to the preparation, audit, and lodgement of financial statements).
 
 <details><summary>Amendment history</summary>
 
-- Section 122(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 122: replaced, on 1 April 2014, by [section 78](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740445) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60841"></a>
 
-#### 123 Qualifications for appointment as auditor
+#### 123 Obligation to appoint auditors
 
-(1) For the purposes of [section 122(1)](#DLM60839), no person is qualified for appointment as auditor of a credit union unless he or she is,—
+(1) Every credit union must, in each financial year, appoint a qualified auditor to audit its financial statements for that year.
 
-- (a) in the case of a credit union that is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993), a licensed auditor:
-- (b) in any other case,—
-  - (i) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
-  - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
-
-(2) The appointment of a partnership by the firm name to be auditors shall be taken to be the appointment of all the persons who are partners in the firm from time to time.
-
-(2A) However, if the credit union is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993),—
-
-- (a) a partnership appointed by its firm name to be the auditors of the credit union must be a registered audit firm; and
-- (b) the appointment of a registered audit firm by its firm name to be the auditors of the credit union is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
-
-(3) Nothing in subsection (1) shall disqualify any person appointed as auditor of a credit union and holding office as such immediately before the commencement of this Act from acting as auditor of that credit union, or from being at any time and from time to time during a period of 5 years after the commencement of this Act reappointed as auditor of that credit union.
-
-(4) None of the following persons shall be qualified for appointment as auditor of a credit union:
-
-- (a) an officer or employee of the credit union:
-- (b) a person who is a partner of or in the employment of an officer or employee of the credit union:
-- (c) a body corporate.
-
-(5) Subsections (1), (2A), and (4) shall have effect notwithstanding anything to the contrary in the rules of any credit union.
-
-(6) If a credit union to which [section 122(1)](#DLM60839) applies appoints any unqualified person to be an auditor—
-
-- (a) the appointment shall be void, and the Registrar may appoint a qualified person to fill the vacancy:
-- (b) the credit union, and every officer of the credit union who is in default, commits an offence against this Act.
-
-(7) Subject to this Act, any unqualified person who acts as auditor of any credit union commits an offence against this Act.
+(2) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a credit union).
 
 <details><summary>Amendment history</summary>
 
-- Section 123(1): replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 123(2): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 123(2A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 123(5): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 123: replaced, on 1 April 2014, by [section 78](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740445) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM60844"></a>
 
-#### 124 Audit of certain exempt credit unions
+#### 124 General matters relating to auditors
 
-(1) Subject to any direction given by the Registrar under subsection (2), every credit union exempt under [section 122(3)](#DLM60839) shall, in each financial year, appoint at its option either—
+For the purposes of this Part, the following provisions of this Act, as far as they are applicable and with the necessary modifications, apply in respect of credit unions as if they were societies registered under [Part 2](#DLM59827):
 
-- (a) a qualified auditor or qualified auditors; or
-- (b) 2 or more persons who are not qualified auditors,—
-
-to audit its accounts and statement of financial position for that year.
-
-(2) The Registrar may give a direction in the case of any particular exempt credit union (whether exempt under subsection (3) or subsection (6) of [section 122](#DLM60839)) in respect of the current financial year requiring it to appoint a qualified auditor or auditors to audit its accounts and statement of financial position for that year.
-
-(3) The Registrar may also give a direction in the case of any particular exempt credit union in respect of any financial year before that in which the direction is given and did not appoint a qualified auditor or qualified auditors to audit its accounts and statement of financial position for that year—
-
-- (a) requiring it to appoint a qualified auditor to audit those accounts and that statement of financial position; and
-- (b) in any case where that credit union has sent to him its annual return for that year before the date of the direction, requiring it (after its accounts and statement of financial position have been audited by a qualified auditor) to send to him within 3 months from receipt of the direction or within such further period as he may allow a further annual return complying with the requirements of this Act (other than the requirement as to the time at which the annual return must be sent).
+- (a) [section 64B](#DLM6042834) (which relates to the Registrar appointing an auditor):
+- (b) [sections 64D](#DLM6042836) and [64E](#DLM6042837) (which relate to compliance with auditing and assurance standards):
+- (c) [section 65](#DLM60216) (which relates to the reappointment and removal of auditors):
+- (d) [section 66](#DLM60218) (which relates to notices of resolution affecting the appointment or removal of auditors):
+- (e) [section 67](#DLM60219) (which relates to proceedings subsequent to a notice of intention to move a resolution):
+- (f) [section 69](#DLM60223) (which relates to auditors' rights to attend and be heard at meetings).
 
 <details><summary>Amendment history</summary>
 
-- Section 124(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 124(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 124(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 124(3)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 124(3)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 124: replaced, on 1 April 2014, by [section 78](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740445) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -2829,21 +2723,13 @@ to audit its accounts and statement of financial position for that year.
 
 #### 125 General matters relating to auditors, the auditors' report, and auditors' rights of access
 
-(1) For the purposes of this Part, the following provisions of this Act shall, as far as they are applicable and with the necessary modification, apply in respect of credit unions as if they were societies registered under [Part 2](#DLM59827):
-
-- (a) [section 65](#DLM60216) (which relates to the reappointment and removal of auditors):
-- (b) [section 66](#DLM60218) (which relates to notices of resolution affecting the appointment or removal of auditors):
-- (c) [section 67](#DLM60219) (which relates to proceedings subsequent to a notice of intention to move a resolution):
-- (d) [section 68](#DLM60220) (which imposes an obligation on auditors to report to the credit union):
-- (e) [section 69](#DLM60223) (which relates to auditors' rights of access to the accounting records of the credit union).
-
-(2) Notwithstanding subsection (1), nothing in [section 68](#DLM60220) shall apply to a credit union which is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
-
 <details><summary>Amendment history</summary>
 
-- Section 125(2): added, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 125: repealed, on 1 April 2014, by [section 78](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740445) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60848"></a>
 
@@ -2864,25 +2750,18 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 (3) Every annual return—
 
 - (a) shall be made up for the financial year to which the return relates; and
-- (b) shall contain,—
-  - (i) in the case of a credit union that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the income and expenditure account or accounts of the credit union prepared in accordance with [section 61(1)](#DLM60206) (as applied by [section 121](#DLM60836)) for the financial year to which the return relates and a statement of financial position as at the end of that year; or
-  - (ii) in the case of a credit union which is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the financial statements required to be completed in respect of the issuer under that Act for the financial year to which the return relates; and
-- (c) shall not contain any other accounts unless they have been audited by the auditors for the credit union:
+- (b) must contain a copy of the financial statements that are prepared in relation to the credit union for the financial year; and
+- (c) *\[Repealed\]*
 - (d) shall have attached a list containing the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the credit union; and
 - (e) shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to [section 130](#DLM60858).
 
-(4) The annual return to the Registrar shall be accompanied,—
-
-- (a) in the case of a credit union that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, by the report of the auditors on the income and expenditure account or accounts and statement of financial position contained in the annual return; or
-- (b) in the case of a credit union that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, by the report of the auditors on the financial statements contained in the annual return.
+(4) The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)(b).
 
 <details><summary>Amendment history</summary>
 
-- Section 127(3)(b): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 127(3)(b)(i): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 127(3)(c): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 127(4): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 127(4)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 127(3)(b): replaced, on 1 April 2014, by [section 79(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740452) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 127(3)(c): repealed, on 1 April 2014, by [section 79(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740452) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 127(4): replaced, on 1 April 2014, by [section 79(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740452) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -2898,25 +2777,13 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 
 #### 129 Annual return to be supplied to members
 
-(1) On the application of a member or person interested in its funds a credit union shall supply to him without charge either—
+(1) A credit union must, on the application of a member or person interested in its funds, supply to the member or person without charge a copy of the last annual return of the credit union.
 
-- (a) a copy of the last annual return of the credit union; or
-- (b) a statement of financial position or other document duly audited containing the same particulars relating to the affairs of the credit union as are contained in the annual return.
-
-(2) Together with every copy of an annual return supplied in accordance with paragraph (a) of subsection (1), a credit union shall provide,—
-
-- (a) in the case of a credit union that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the report of the auditors on the accounts and statement of financial position contained in the return; or
-- (b) in the case of a credit union that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the report of the auditors on the financial statements contained in the return.
-
-(3) Together with every statement of financial position or other document supplied in accordance with paragraph (b) of subsection (1), a credit union shall provide a copy of the report of the auditors on the statement of financial position or document.
+(2) A credit union must provide, together with every copy of an annual return supplied under subsection (1), a copy of the auditor's report on the financial statements contained in the return.
 
 <details><summary>Amendment history</summary>
 
-- Section 129(1)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 129(2): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 129(2)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 129(3): added, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 129(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 129: replaced, on 1 April 2014, by [section 80](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740453) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -2945,24 +2812,23 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 
 #### 131 Inspection of books and accounts of credit union
 
-(1) Subject to subsection (2), any member or other person having an interest in the funds of a credit union may inspect the books and accounts of the credit union at all reasonable hours at the registered office of the credit union or at any place where the books or accounts are kept.
+<details><summary>Amendment history</summary>
 
-(2) Unless he is an officer of, or is specially authorised by resolution of, the credit union to do so, a member or other person having an interest in the funds of a credit union shall not have the right to inspect any account of any other member without the written consent of that member.
+- Section 131: repealed, on 1 April 2014, by [section 81](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740455) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM60860"></a>
 
-#### 132 Accounts and statement of financial position to be available
+#### 132 Financial statements must be available
 
-Every credit union shall keep available for inspection (without charge) by a member or person interested in its funds at its office during ordinary office hours,—
-
-- (a) in the case of a credit union that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the last statement of financial position for the time being, including the income and expenditure account for the year to which the statement of financial position relates, together with the report of the auditor or auditors; or
-- (b) in the case of a credit union that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the last financial statements completed and signed in accordance with that Act, together with the auditor's report.
+Every credit union must keep available for inspection (without charge), by a member or person interested in its funds, at its office during ordinary office hours a copy of the last financial statements completed and signed in accordance with the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or any other Act, together with the auditor's report.
 
 <details><summary>Amendment history</summary>
 
-- Section 132: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 132 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 132(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 132: replaced, on 1 April 2014, by [section 82](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740456) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -3292,11 +3158,12 @@ the Registrar shall issue to that association an acknowledgment of registration 
 - (b) so much of [section 104(1)](#DLM60294) as relates to [section 12](#DLM59830) (except subsection (6)), [section 17](#DLM59835), and [section 23(3) and (4)](#DLM59842):
 - (c) [section 104(1)(a), (b), and (c), and (2)](#DLM60294):
 - (d) [section 106](#DLM60298) (except subsection (8)), and [sections 107](#DLM60804) and [108](#DLM60806):
-- (e) [sections 124](#DLM60844) and [142](#DLM60885).
+- (e) [section 142](#DLM60885).
 
 <details><summary>Amendment history</summary>
 
 - Section 146(3)(e): replaced, on 31 August 2012, by [section 17](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444328) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 146(3)(e): amended, on 1 April 2014, by [section 83](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740458) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -3610,7 +3477,7 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 
 - (4) The manner of holding meetings (and of giving notice, when required, of the business to be transacted at any meeting), provision for the calling of an annual general meeting, and the right of voting and the manner of making, altering, or rescinding rules.
 - (5) The appointment and removal of a committee of management (by whatever name), of a treasurer and other officers and of trustees and, in the case of a society with branches, the composition and powers of the central body and the conditions under which a branch may secede or be expelled from the society.
-- (6) The investment of the funds, the keeping of the accounts, and the audit of the accounts at least once a year.
+- (6) The investment of the funds, the keeping of the accounts, and the audit (if any) of the financial statements.
 - (7) Annual returns to the Registrar relating to the affairs and numbers of members of the society.
 - (8) The inspection of the books and accounts of the society by every person having an interest in the funds of the society.
 - (9) The manner in which disputes shall be settled.
@@ -3619,6 +3486,12 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 - (12) The right of members of the society to apply to the Registrar for an investigation of the affairs of the society or for winding it up.
 - (13) In the case of friendly societies, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
 - (14) Such other matters as may be specified by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 6: amended, on 1 April 2014, by [section 84](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740459) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM61341"></a>
 
@@ -3634,22 +3507,22 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 
 - (4) The manner of holding meetings (and of giving notice, when required, of the business to be transacted at any meeting), provision for the calling of an annual general meeting, and the right of voting and the manner of making, altering, or rescinding rules.
 - (5) The appointment and removal of a committee of management (by whatever name), of a treasurer and other officers and of trustees, the contribution to a fund under the control of the central body, the control of the central body over the branch, and the conditions under which the branch may secede from the society.
-- (6) The investment of the funds, the keeping of the accounts, and the audit of the accounts at least once a year.
+- (6) The investment of the funds, the keeping of the accounts, and the audit (if any) of the financial statements.
 - (7) Annual returns to the Registrar through the society relating to the affairs and numbers of members of the branch.
 - (8) The inspection of the books and accounts of the branch by every person having an interest in the funds of the branch.
 - (9) The manner in which disputes of a kind referred to in [section 78(2)](#DLM60240) must be settled.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 clause 9: substituted, on 15 April 2004, by [section 6](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244512) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
-
-</details>
-
 - (10) In the case of dividing societies, a provision for meeting all claims upon the branch existing at the time of division before any such division takes place.
 - (11) The voluntary dissolution of the branch by the consent of the central body and of at least 75% of the number of its members.
 - (12) The right of members of the branch to apply to the Registrar for an investigation of the affairs of the branch or for winding it up.
 - (13) In the case of a branch of a friendly society, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
 - (14) Such other matters as may be specified by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 item 6: amended, on 1 April 2014, by [section 85](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740460) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 3 item 9: replaced, on 15 April 2004, by [section 6](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244512) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+
+</details>
 
 <a id="DLM61357"></a>
 
@@ -3857,6 +3730,52 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 Every application, investigation, proceeding, action, or other matter concerning a common bond that was commenced under section 135(4)(b), 138(c), or 140(1)(c)(ii) before the commencement of this Act may continue as if this Act had not been passed.
 
+**Financial Reporting (Amendments to Other Enactments) Act 2013**
+
+2013-12-03
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
+
+#### 2 Commencement
+
+(1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
+
+(2) To the extent that it is not previously brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
+
+(3) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+
+</details>
+
+### Amendments to Friendly Societies and Credit Unions Act 1982
+
+#### 63 Principal Act
+
+Sections 64 to 85 amend the Friendly Societies and Credit Unions Act 1982 (the principal Act).
+
+#### 86 Transitional provision for registered societies and branches
+
+(1) The Friendly Societies and Credit Unions Act 1982, as amended by sections 64 to 85, applies to a registered society or branch in relation to financial years that commence on or after the commencement of this section.
+
+(2) The Friendly Societies and Credit Unions Act 1982, as in force before the commencement of this section, continues to apply to a registered society or branch in relation to financial years that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
+
+(3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
+
+#### 87 Transitional provision for credit unions
+
+(1) The Friendly Societies and Credit Unions Act 1982, as amended by sections 64 to 85, applies to a credit union in relation to financial years that commence on or after the commencement of this section.
+
+(2) The Friendly Societies and Credit Unions Act 1982, as in force before the commencement of this section, continues to apply to a credit union in relation to financial years that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
+
+(3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
+
 **Reprints notes**
 
 ### 1 General
@@ -3865,7 +3784,7 @@ This is a reprint of the Friendly Societies and Credit Unions Act 1982 that inco
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -3873,19 +3792,17 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 64–85](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399)
+
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Friendly Societies and Credit Unions Amendment Act 2012](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444306) (2012 No 64)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
-
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
-
-[Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) (SR 2010/278)
 
 [Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008](../../../secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md#DLM1611400) (SR 2008/353)
 
@@ -3907,8 +3824,6 @@ Crimes Amendment Act 2003 (2003 No 39): [section 34](../2003/39-crimes-amendment
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
 
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
-
 Arbitration Act 1996 (1996 No 99): [section 17](../1996/99-arbitration-act-1996.md#DLM405707)
 
 Co-operative Companies Act 1996 (1996 No 24): [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310)
@@ -3918,8 +3833,6 @@ Banking Act Repeal Act 1995 (1995 No 32): [section 2(2)](https://github.com/josh
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
 Companies Act Repeal Act 1993 (1993 No 126): [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md)
-
-Financial Reporting Act 1993 (1993 No 106): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
 
 Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21): [sections 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md), [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md)
 
