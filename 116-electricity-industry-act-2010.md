@@ -9,15 +9,15 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 5 October 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -342,7 +342,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Authority except to the extent that this Act expressly provides otherwise.
 
-1992 No 122 s 172M
+1992 No 122 [s 172M](../1992/122-electricity-act-1992.md#DLM284004)
 
 <a id="DLM2634337"></a>
 
@@ -358,7 +358,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) The Minister may not recommend a person for membership of the Authority unless he or she has first publicised an invitation for nominations from interested parties and considered any nominations received.
 
-1992 No 122 s 172R
+1992 No 122 [s 172R](../1992/122-electricity-act-1992.md#DLM284021)
 
 <a id="DLM2634338"></a>
 
@@ -368,7 +368,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) This section does not limit, and is in addition to, the duties of members set out in [Part 2](../2004/115-crown-entities-act-2004.md#DLM329924) of the Crown Entities Act 2004.
 
-1992 No 122 s 172S
+1992 No 122 [s 172S](../1992/122-electricity-act-1992.md#DLM284024)
 
 <a id="DLM2634339"></a>
 
@@ -376,7 +376,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 The objective of the Authority is to promote competition in, reliable supply by, and the efficient operation of, the electricity industry for the long-term benefit of consumers.
 
-1992 No 122 s 172N
+1992 No 122 [s 172N](../1992/122-electricity-act-1992.md#DLM284009)
 
 <a id="DLM2634340"></a>
 
@@ -400,7 +400,7 @@ The objective of the Authority is to promote competition in, reliable supply by,
 - (a) the functions of the market administrator, if the Authority considers it desirable to do so; and
 - (b) any other market operation service, but only on a temporary basis (such as when there is no current contract, or the contractor is unable or unwilling to perform the service).
 
-1992 No 122 s 172O
+1992 No 122 [s 172O](../1992/122-electricity-act-1992.md#DLM284012)
 
 <a id="DLM2634341"></a>
 
@@ -1868,10 +1868,16 @@ Any question under this Part or [Schedule 2](#DLM2510077) or [3](#DLM2634653) is
 
 The trustees of a customer trust and the trustees of a community trust must, within 4 months after the end of each financial year of the trust,—
 
-- (a) prepare financial statements in accordance with generally accepted accounting practice (within the meaning in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, applied as if trusts were reporting entities) with respect to the affairs of the trust for that financial year; and
+- (a) prepare financial statements in accordance with generally accepted accounting practice (within the meaning of [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013) in relation to the trust for that financial year; and
 - (b) submit those financial statements to an auditor for audit.
 
 1992 No 122 [s 158A](../1992/122-electricity-act-1992.md#DLM283318)
+
+<details><summary>Amendment history</summary>
+
+- Section 99(a): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM2634502"></a>
 
@@ -1898,14 +1904,25 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 (4) An auditor of a customer trust or community trust—
 
-- (a) must be a person who is qualified to act as an auditor under [section 199(1)](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993 and, in selecting an auditor, the beneficiaries may seek the advice of the Auditor-General:
-- (b) must not be a trustee, a director, an employee, or an agent of the trust or of any distributor owned by the trust, or be otherwise disqualified from being an auditor under [section 199(2)(b) and (d)](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
+- (a) must be a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013) and, in selecting an auditor, the beneficiaries may seek the advice of the Auditor-General:
+- (b) must not be a trustee, a director, an employee, or an agent of the trust or of any distributor owned by the trust, or be otherwise disqualified from being an auditor under [section 36(4)(b) and (d)](../2013/101-financial-reporting-act-2013.md#DLM4632946) of the Financial Reporting Act 2013.
 
-(5) In addition, [sections 198](../1993/105-companies-act-1993.md#DLM320886), [200](../1993/105-companies-act-1993.md#DLM320893), and [202 to 207](../1993/105-companies-act-1993.md#DLM320895) of the Companies Act 1993 apply in relation to the auditor.
+(5) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a customer trust or community trust).
 
-(6) These sections of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) apply as if references to a company were to a trust, references to a director were to a trustee, references to a board were to the trustees, references to shareholders were to beneficiaries, references to a subsidiary were to a distributor owned by the trust and the distributor's subsidiaries, and all other necessary modifications were made.
+(6) In addition, [sections 207B](../1993/105-companies-act-1993.md#DLM6041568) and [207T to 207W](../1993/105-companies-act-1993.md#DLM6041595) of the Companies Act 1993 apply in relation to the auditor.
+
+(7) Those sections of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) apply as if references to a company were to a trust, references to a director were to a trustee, references to a board were to the trustees, references to shareholders were to beneficiaries, references to a subsidiary were to a distributor owned by the trust and the distributor's subsidiaries, and all other necessary modifications were made.
 
 1992 No 122 [s 158C](../1992/122-electricity-act-1992.md#DLM283322)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(4): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 101(5): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 101(6): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 101(7): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM2634504"></a>
 
@@ -4247,13 +4264,15 @@ This is a reprint of the Electricity Industry Act 2010 that incorporates all the
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
 
