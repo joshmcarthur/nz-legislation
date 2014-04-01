@@ -9,15 +9,15 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2013-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -230,7 +230,7 @@ In this Act, unless the context otherwise requires,—
 In this Act, **financial service** means any of the following financial services:
 
 - (a) a financial adviser service:
-- (ab) a broking service:
+- (ab) a broking service (including a custodial service):
 - (b) acting as a deposit taker as defined in the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
 - (c) being a registered bank:
 - (d) keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons:
@@ -256,6 +256,7 @@ In this Act, **financial service** means any of the following financial services
 <details><summary>Amendment history</summary>
 
 - Section 5(ab): inserted, on 1 July 2010, by [section 8(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(ab): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(i): substituted, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ia): inserted, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ia)(ia): inserted, on 1 October 2011, by [section 61(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
@@ -312,11 +313,14 @@ This Act binds the Crown.
 This Act applies to a person who—
 
 - (a) is ordinarily resident in New Zealand (within the meaning of [section 4](../1961/43-crimes-act-1961.md#DLM328020) of the Crimes Act 1961) or has a place of business in New Zealand, regardless of where the financial service is provided; or
-- (b) is, or is required to be, a licensed provider under a licensing enactment.
+- (b) is, or is required to be, a licensed provider under a licensing enactment; or
+- (c) is required to be registered under this Act by any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 8A: inserted, on 1 July 2010, by [section 10](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053642) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 8A(b): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8A(c): inserted, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1913,9 +1917,11 @@ This schedule identifies—
 | Reserve Bank of New Zealand | Registered banks | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
 | Financial Markets Authority | Licensed trustees in respect of debt securities, licensed statutory supervisors in respect of participatory securities, and licensed unit trustees | [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) |
 | Reserve Bank of New Zealand | Licensed insurers | [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) |
+| Financial Markets Authority | Persons who hold, or are authorised bodies under, a market services licence | [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2: amended, on 7 September 2013, by [section 242](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005143) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Schedule 2: amended, on 1 October 2011, by [section 61(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Schedule 2: amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -1931,13 +1937,15 @@ This is a reprint of the Financial Service Providers (Registration and Dispute R
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
