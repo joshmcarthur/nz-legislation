@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 18 December 1991
 
@@ -2537,11 +2537,14 @@ In this Part, unless the context otherwise requires,—
   - (ii) if that whole period, or that part, is 1 or more full child support years in duration, exceed, in a child support year in that whole period or that part, the relevant minimum annual rate of financial support; and
 - (c) the person applies for the exemption in accordance with [section 89H](#DLM254759).
 
+(1A) For the purposes of subsection (1)(a), a liable person's income during a period of long-term hospitalisation does not include any amounts received by the person during that hospitalisation for, or in respect of, any time up to and including the day on which the period of hospitalisation began.
+
 (2) This section is subject to [sections 89F](#DLM254750) and [89G](#DLM254756).
 
 <details><summary>Amendment history</summary>
 
 - Section 89C: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89C(1A): inserted, on 1 April 2014, by [section 18](../2013/12-child-support-amendment-act-2013.md#DLM4837640) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -2565,11 +2568,14 @@ In this Part, unless the context otherwise requires,—
   - (ii) if that whole period, or that part, is 1 or more full child support years in duration, exceed, in a child support year in that whole period or that part, the relevant minimum annual rate of financial support; and
 - (c) the person applies for the exemption in accordance with [section 89H](#DLM254759).
 
+(1A) For the purposes of subsection (1)(a), a liable person's income during a period of long-term imprisonment does not include any amounts received by the person during that imprisonment for, or in respect of, any time up to and including the day on which the period of imprisonment began.
+
 (2) This section is subject to [sections 89F](#DLM254750) and [89G](#DLM254756).
 
 <details><summary>Amendment history</summary>
 
 - Section 89D: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89D(1A): inserted, on 1 April 2014, by [section 19](../2013/12-child-support-amendment-act-2013.md#DLM4837641) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -2616,8 +2622,8 @@ In this Part, unless the context otherwise requires,—
 (1) An exemption under this subpart does not apply at any time during the whole of a child support year if,—
 
 - (a) at any time during the relevant period,—
-  - (i) in the case of an exemption under [section 89C](#DLM254741), the person receives any income other than from investments or a social security benefit payable at the rate specified in [Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-  - (ii) in the case of an exemption under [section 89D](#DLM254744) or [89E](#DLM254747), the person receives any income other than from investments; or
+  - (i) in the case of an exemption under [section 89C](#DLM254741), the person receives any income (subject to section 89C(1A)) other than from investments or a social security benefit payable at the rate specified in [Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (ii) in the case of an exemption under [section 89D](#DLM254744) or [89E](#DLM254747), the person receives any income (subject to sections 89C(1A) and 89D(1A)) other than from investments; or
 - (b) the person receives income from investments during the relevant period that—
   - (i) exceeds, if the relevant period is less than a full child support year in duration, an average amount per week in the relevant period that is equal to the relevant minimum annual rate of financial support, divided by 52; or
   - (ii) exceeds, if the relevant period is a full child support year in duration, the relevant minimum annual rate of financial support.
@@ -2637,6 +2643,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89F: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89F(1)(a)(i): amended, on 1 April 2014, by [section 19A(1)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89F(1)(a)(ii): amended, on 1 April 2014, by [section 19A(2)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
