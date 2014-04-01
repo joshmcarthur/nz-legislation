@@ -10,7 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Reporting (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/122/en/2012-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/122/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,18 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Financial Reporting (Levies) Regulations 2012: revoked, on 1 April 2014, by [regulation 6](../2014/53-financial-reporting-levies-regulations-2014.md#DLM5940441) of the Financial Reporting (Levies) Regulations 2014 (LI 2014/53).
+
+</details>
 
 Pursuant to [section 42C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, Her Excellency the Administrator of the Government, acting on the recommendation of the Minister of Commerce and on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -68,7 +82,7 @@ In these regulations, unless the context otherwise requires,—
 | **Column 1**<br>**Class** | **Column 2**<br>**Description** | **Column 3**<br>**Leviable event** | **Column 4**<br>**Collector** | **Column 5**<br>**Amount of levy** |
 | --- | --- | --- | --- | --- |
 | 1 | Persons that make an application for registration or incorporation under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the application | The person to whom the application is made | $10 |
-| 2 | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the Limited Partnerships Act 2008 | Making the annual return | The person to whom the annual return is made | $10 |
+| 2 | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the annual return | The person to whom the annual return is made | $10 |
 
 Rebecca Kitteridge, <br> Clerk of the Executive Council.
 
@@ -95,4 +109,20 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 7 June 2012.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Reporting (Levies) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Levies) Regulations 2014 (LI 2014/53): [regulation 6](../2014/53-financial-reporting-levies-regulations-2014.md#DLM5940441)
