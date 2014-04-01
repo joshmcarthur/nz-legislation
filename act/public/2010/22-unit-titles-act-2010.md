@@ -9,15 +9,15 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 19 April 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -250,7 +250,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **proceedings** means proceedings relating to a unit title dispute
 
-**proposed accessory unit**  means a unit that is marked as an accessory unit in a future development unit on a stage unit plan
+**proposed accessory unit** means a unit that is marked as an accessory unit in a future development unit on a stage unit plan
 
 **proposed ownership interest** means the interest assigned to a proposed principal unit or proposed accessory unit in accordance with [section 38](#DLM1160600)
 
@@ -2344,9 +2344,15 @@ The body corporate may distribute money or personal property in its possession a
 
 (6) The body corporate must comply with any reasonable request by a person appointed to undertake any of the functions described in subsection (2), that the body corporate answer questions or provide information within 20 working days after receiving the request.
 
-(7) Any person appointed to undertake any of the functions described in subsection (2) must be a person who is qualified to act as an auditor for a company in accordance with [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
+(7) Any person appointed to undertake any of the functions described in subsection (2) must be a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (8) The body corporate may, at the annual general meeting, decide by special resolution that subsection (2) does not apply for a particular year.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(7): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM1160718"></a>
 
@@ -4435,7 +4441,7 @@ This is a reprint of the Unit Titles Act 2010 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -4444,5 +4450,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Unit Titles Amendment Act 2013](../2013/140-unit-titles-amendment-act-2013.md#DLM5265560) (2013 No 140)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Unit Titles Act 2010 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/121-unit-titles-act-2010-commencement-order-2011.md#DLM3697900) (SR 2011/121)
