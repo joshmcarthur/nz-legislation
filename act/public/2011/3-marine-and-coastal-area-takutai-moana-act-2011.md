@@ -9,15 +9,15 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 31 March 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -878,7 +878,7 @@ Nothing in this Act limits or affects—
 (2) The persons are the following:
 
 - (a) any port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988):
-- (b) any port operator (as defined in Part 3A of the Maritime Transport Act 1994):
+- (b) any port operator (as defined in [Part 3A](../1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994):
 - (c) the company (as defined in [section 2](../1987/195-auckland-airport-act-1987.md#DLM125376) of the Auckland Airport Act 1987) that operates Auckland International Airport (including any entity that operates all or part of the airport and that is a subsidiary of, or successor to, that company):
 - (d) the company (as defined in [section 2](../1990/56-wellington-airport-act-1990.md#DLM211896) of the Wellington Airport Act 1990) that operates Wellington International Airport (including any entity that operates all or part of the airport and that is a subsidiary of, or successor to, that company).
 
@@ -1021,7 +1021,7 @@ Nothing in this Act limits or affects—
 (2) However, the restriction in subsection (1) does not apply to a disposition that—
 
 - (a) is made by a company to another company if both companies are—
-  - (i) members of the same group (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
+  - (i) members of the same group (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); or
   - (ii) related companies (within the meaning of [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993); or
 - (b) affects not solely the freehold interest in the reclaimed land, but also 1 or more other assets.
 
@@ -1035,6 +1035,12 @@ Nothing in this Act limits or affects—
 - (b) must, on being presented for registration under that Act, be accompanied by that certificate.
 
 (6) If the certificate presented under subsection (5)(b) states that the freehold interest in reclaimed land has been disposed of in accordance with [section 45](#DLM3213344), the Registrar must on registration of the transfer instrument remove from the computer register the record made under [section 39(3)(b)](#DLM3597242).
+
+<details><summary>Amendment history</summary>
+
+- Section 44(2)(a)(i): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3213344"></a>
 
@@ -1461,7 +1467,7 @@ In this section and in sections 64 and 65,—
   - (iii) a network utility operator (within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991):
   - (iv) an electricity generator (as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992):
   - (v) a port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988):
-  - (vi) a port operator (as defined in Part 3A of the Maritime Transport Act 1994):
+  - (vi) a port operator (as defined in [Part 3A](../1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994):
 - (c) reasonably necessary to—
   - (i) the national social or economic well-being; or
   - (ii) the social or economic well-being of the region in which the infrastructure is located
@@ -3878,13 +3884,15 @@ This is a reprint of the Marine and Coastal Area (Takutai Moana) Act 2011 that i
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
