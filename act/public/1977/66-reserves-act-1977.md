@@ -9,15 +9,15 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 23 December 1977
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -50,6 +50,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 **administering body**, in relation to any reserve, means the board, trustees, local authority, society, association, voluntary organisation, or person or body of persons, whether incorporated or not, appointed under this Act or any corresponding former Act to control and manage that reserve or in which or in whom that reserve is vested under this Act or under any other Act or any corresponding former Act; and includes any Minister of the Crown (other than the Minister of Conservation) so appointed
 
 **animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
+
+**applicable financial reporting standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
 **Authority** means the New Zealand Conservation Authority established under [section 6A](../1987/65-conservation-act-1987.md#DLM104086) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
@@ -98,9 +100,13 @@ under [section 59A](#DLM444760)
 
 **fauna** means animals of any kind
 
+**financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
 **flora** means plants of any kind
 
 **foreshore** means all land lying between the high-water mark of the sea at ordinary spring tides and its low-water mark at ordinary spring tides
+
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
 **Land Settlement Board** means the Land Settlement Board established by the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
 
@@ -147,6 +153,8 @@ and **licensee** has a corresponding meaning
 
 **Nga Whenua Rahui kawenata** means an agreement entered into under [section 77A](#DLM444916)
 
+**non-GAAP standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
 **owner**, in relation to any land, means the person who is the owner of an estate in fee simple in the land; and, in relation to Crown land that is subject to a lease or licence, means the lessee or licensee
 
 **permit**, in relation to [section 59A](#DLM444760),—
@@ -158,7 +166,7 @@ and **permit holder** has a corresponding meaning
 
 **plant** means any angiosperm, gymnosperm, fern, or fern ally; and includes any moss, liverwort, algae, fungus, or related organism
 
-**private land** means any land which is for the time being held in fee simple by any person other than Her Majesty; and includes any Maori land
+**private land** means any land which is for the time being held in fee simple by any person other than the Sovereign; and includes any Maori land
 
 **protected New Zealand object** has the same meaning as in the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115)
 
@@ -191,6 +199,8 @@ but does not include—
 - (l) any land taken, purchased, or otherwise in any manner acquired, whether before or after the commencement of this Act, by a local authority, unless the land is acquired subject to a trust or a condition that it shall be held by the local authority as a reserve:
 - (m) any Maori reservation
 
+**specified not-for-profit entity** has the same meaning as in section 46 of the Financial Reporting Act 2013
+
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **trustees** includes a body corporate
@@ -212,19 +222,22 @@ but does not include—
 - Section 2(1) **activity**: inserted, on 1 July 1996, by [section 2(1)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **administering body**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **antiquity**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Authority**: inserted, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **certified aerodrome**: inserted, on 1 July 1996, by [section 2(2)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 2(1) **Commissioner**: substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **Commissioner**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **concession** or **concession document**: inserted, on 1 July 1996, by [section 2(3)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **concessionaire**: inserted, on 1 July 1996, by [section 2(3)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **conservation board**: inserted, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **conservation management plan**: inserted, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **conservation management strategy**: inserted, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Department**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 2(1) **Director-General**: substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **Director-General**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **lease**: inserted, on 1 July 1996, by [section 2(4)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **licence**: inserted, on 1 July 1996, by [section 2(4)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **manawhenua**: inserted, on 24 March 1993, by section 2 of the Reserves Amendment Act 1993 (1993 No 8).
 - Section 2(1) **Maori** and **Maori land**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) **Maori reservation**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
@@ -232,16 +245,18 @@ but does not include—
 - Section 2(1) **National Parks and Reserves Authority**: repealed, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Nature Conservation Council**: repealed, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Nga Whenua Rahui kawenata**: inserted, on 24 March 1993, by section 2 of the Reserves Amendment Act 1993 (1993 No 8).
+- Section 2(1) **non-GAAP standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **permit**: inserted, on 1 July 1996, by [section 2(5)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **protected New Zealand object**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 2(1) **ranger**: inserted, on 27 December 1983, by section 2 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 2(1) **regional council**: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **reserve** or **public reserve** paragraph (h): amended, on 1 April 1981, pursuant to [section 80(2)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
-- Section 2(1) **reserve** or **public reserve** paragraph (i): substituted, on 1 January 1980, by section 2(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 2(1) **reserve** or **public reserve** paragraph (i): replaced, on 1 January 1980, by section 2(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 2(1) **reserve** or **public reserve** paragraph (i): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 2(1) **reserve** or **public reserve** paragraph (j): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 2(1) **reserve** or **public reserve** paragraph (j): amended, on 1 January 1980, by section 2(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **specified not-for-profit entity**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -346,7 +361,7 @@ that has been commenced but not completed before the commencement of this Act, s
 
 #### 6 Powers of Minister in cases of doubt
 
-(1) If in the opinion of the Minister there is any doubt or uncertainty as to whether any land was immediately before the commencement of this Act a reserve within the meaning of section 2 of the Reserves and Domains Act 1953, he may, by notice in the *Gazette*, declare either that the land as defined in the notice is a reserve within the meaning of this Act for such purpose or purposes as are stated in the notice, or that it is not a reserve; and every such notice shall have effect according to its tenor.
+(1) If in the opinion of the Minister there is any doubt or uncertainty as to whether any land was immediately before the commencement of this Act a reserve within the meaning of section 2 of the Reserves and Domains Act 1953, he or she may, by notice in the *Gazette*, declare either that the land as defined in the notice is a reserve within the meaning of this Act for such purpose or purposes as are stated in the notice, or that it is not a reserve; and every such notice shall have effect according to its tenor.
 
 (2) The Minister may in like manner define the purpose for which any reserve (whether reserved or set apart before or after the commencement of this Act) shall be classified in any case where doubt exists as to that purpose.
 
@@ -377,7 +392,7 @@ that has been commenced but not completed before the commencement of this Act, s
 
 #### 7 Director of Reserves
 
-There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a suitable person to be the Director of Reserves, who shall carry out such directions and perform such duties for the administration of this Act as may from time to time be given or assigned to him by the Director-General.
+There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a suitable person to be the Director of Reserves, who shall carry out such directions and perform such duties for the administration of this Act as may from time to time be given or assigned to him or her by the Director-General.
 
 1953 No 69 s 4
 
@@ -398,31 +413,31 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 - (a) any suitable person to be a ranger in a part-time capacity for the purposes of this Act:
 - (b) any suitable person to be a ranger in an honorary capacity for the purposes of this Act.
 
-(3) A ranger may be appointed under subsection (1) or subsection (2) for a particular reserve or reserves or area or to exercise his duties generally throughout New Zealand.
+(3) A ranger may be appointed under subsection (1) or subsection (2) for a particular reserve or reserves or area or to exercise his or her duties generally throughout New Zealand.
 
-(4) The Director-General shall supply to every ranger appointed under this section a written warrant signed by the Director-General or on his behalf evidencing the appointment, and the production of that warrant shall be sufficient proof of the appointment.
+(4) The Director-General shall supply to every ranger appointed under this section a written warrant signed by the Director-General or on his or her behalf evidencing the appointment, and the production of that warrant shall be sufficient proof of the appointment.
 
-(5) Any ranger appointed under this section shall, on the expiration of the term of his appointment, or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Director-General his warrant of appointment and any badge of office that may have been issued to him.
+(5) Any ranger appointed under this section shall, on the expiration of the term of his or her appointment, or on the sooner expiry of his or her appointment by removal from office or resignation, surrender to the Director-General his or her warrant of appointment and any badge of office that may have been issued to him or her.
 
 (6) Every ranger appointed under subsection (2) shall be appointed to hold office during the pleasure of the Minister or for such specified term as the Minister thinks fit.
 
-(7) Any ranger appointed under subsection (2) may at any time be removed from office by the Minister for incapacity, neglect of duty, or misconduct, or may at any time resign his office by writing addressed to the Director-General.
+(7) Any ranger appointed under subsection (2) may at any time be removed from office by the Minister for incapacity, neglect of duty, or misconduct, or may at any time resign his or her office by writing addressed to the Director-General.
 
-(8) No person appointed under subsection (2) to be a ranger shall by virtue of that appointment be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(8) No person appointed under subsection (2) to be a ranger shall by virtue of that appointment be deemed to be employed in the service of the Sovereign for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-(9) The administering body of any reserve may from time to time appoint any officer or servant of that body, or, if the administering body is a local authority, then any suitable person, whether an officer or servant of that body or not, to be a ranger for the purposes of this Act to exercise his duties in that reserve, and with respect to every such ranger the following provisions shall apply:
+(9) The administering body of any reserve may from time to time appoint any officer or servant of that body, or, if the administering body is a local authority, then any suitable person, whether an officer or servant of that body or not, to be a ranger for the purposes of this Act to exercise his or her duties in that reserve, and with respect to every such ranger the following provisions shall apply:
 
-- (a) he shall hold office during the pleasure of the administering body and may at any time be removed from office by the administering body, or may at any time resign his office by writing addressed to the principal administrative officer or chief executive of the administering body:
-- (b) the administering body shall supply to him a written warrant signed by the principal administrative officer or chief executive of the administering body evidencing the appointment, and the production of that warrant shall be sufficient proof of the appointment:
-- (c) he shall, on the expiry of his appointment by removal from office or resignation, surrender to the principal administrative officer or chief executive of the administering body his warrant of appointment and any badge of office that may have been issued to him.
+- (a) he shall hold office during the pleasure of the administering body and may at any time be removed from office by the administering body, or may at any time resign his or her office by writing addressed to the principal administrative officer or chief executive of the administering body:
+- (b) the administering body shall supply to him or her a written warrant signed by the principal administrative officer or chief executive of the administering body evidencing the appointment, and the production of that warrant shall be sufficient proof of the appointment:
+- (c) he shall, on the expiry of his or her appointment by removal from office or resignation, surrender to the principal administrative officer or chief executive of the administering body his or her warrant of appointment and any badge of office that may have been issued to him or her.
 
-(10) Every member of an administering body of a reserve (not being an officer of the Department) shall, by virtue of his office, be deemed to be a ranger in an honorary capacity for the purposes of this Act during his period of membership of that body, and with respect to every such member the following provisions shall apply:
+(10) Every member of an administering body of a reserve (not being an officer of the Department) shall, by virtue of his or her office, be deemed to be a ranger in an honorary capacity for the purposes of this Act during his or her period of membership of that body, and with respect to every such member the following provisions shall apply:
 
-- (a) he shall exercise the duties of a ranger only in or with respect to the reserve controlled by the administering body of which he is a member:
-- (b) the administering body shall supply to him a written warrant signed by the principal administrative officer or chief executive of the administering body signifying that he is an honorary ranger, and production of that warrant shall be sufficient proof for all purposes that he is an honorary ranger for the purposes of this Act:
-- (c) on the termination of his membership of the administering body, he shall surrender to the principal administrative officer or chief executive of that body the warrant of office issued to him pursuant to paragraph (b).
+- (a) he shall exercise the duties of a ranger only in or with respect to the reserve controlled by the administering body of which he or she is a member:
+- (b) the administering body shall supply to him or her a written warrant signed by the principal administrative officer or chief executive of the administering body signifying that he or she is an honorary ranger, and production of that warrant shall be sufficient proof for all purposes that he or she is an honorary ranger for the purposes of this Act:
+- (c) on the termination of his or her membership of the administering body, he or she shall surrender to the principal administrative officer or chief executive of that body the warrant of office issued to him or her pursuant to paragraph (b).
 
-(11) Every constable shall by virtue of his office be deemed to be a ranger appointed by the Minister to exercise his duties generally throughout New Zealand.
+(11) Every constable shall by virtue of his or her office be deemed to be a ranger appointed by the Minister to exercise his or her duties generally throughout New Zealand.
 
 (12) Every warranted officer within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) shall by virtue of that person's office be deemed to be a ranger appointed by the Minister to exercise duties generally throughout New Zealand.
 
@@ -437,7 +452,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 - Section 8(9)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 8(10)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 8(10)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 8(12): added, on 10 April 1990, by [section 92](../1990/31-conservation-law-reform-act-1990.md#DLM209151) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(12): inserted, on 10 April 1990, by [section 92](../1990/31-conservation-law-reform-act-1990.md#DLM209151) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -445,7 +460,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 #### 9 Committees
 
-(1) The Minister may from time to time appoint 1 or more committees for the purposes of this Act, each such committee to exercise on his behalf such powers and functions under this Act as may be delegated to it pursuant to [section 10](#DLM444472), or to advise him either as to matters within his jurisdiction generally, or in any particular case or matter or any particular class of cases or matters, or on the administration of any reserves or group of reserves. In the exercise of its powers, every committee shall be under the control of the Minister.
+(1) The Minister may from time to time appoint 1 or more committees for the purposes of this Act, each such committee to exercise on his or her behalf such powers and functions under this Act as may be delegated to it pursuant to [section 10](#DLM444472), or to advise him or her either as to matters within his or her jurisdiction generally, or in any particular case or matter or any particular class of cases or matters, or on the administration of any reserves or group of reserves. In the exercise of its powers, every committee shall be under the control of the Minister.
 
 (2) A committee may consist entirely of officers of the Department or partly of officers of the Department and partly of other persons, or may consist entirely of persons who are not officers of the Department.
 
@@ -457,7 +472,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 9(3): substituted, on 10 April 1990, by [section 93](../1990/31-conservation-law-reform-act-1990.md#DLM209152) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 9(3): replaced, on 10 April 1990, by [section 93](../1990/31-conservation-law-reform-act-1990.md#DLM209152) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -465,7 +480,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 #### 10 Delegation of Minister's powers
 
-(1) The Minister may from time to time delegate any of his powers and functions under this Act (not being the power to approve any bylaw) to any individual, committee, body, local authority, or organisation, or to any officer or officers of the Department specified by the Minister, either as to matters within his jurisdiction generally, or in any particular case or matter, or any particular class of cases or matters, or in respect of any reserve or reserves.
+(1) The Minister may from time to time delegate any of his or her powers and functions under this Act (not being the power to approve any bylaw) to any individual, committee, body, local authority, or organisation, or to any officer or officers of the Department specified by the Minister, either as to matters within his or her jurisdiction generally, or in any particular case or matter, or any particular class of cases or matters, or in respect of any reserve or reserves.
 
 (2) The officer or officers referred to in subsection (1) may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
 
@@ -475,7 +490,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 (5) Any such delegation may at any time be revoked by the Minister in whole or in any part, but that revocation shall not affect in any way anything done under the delegated authority.
 
-(6) No such delegation shall prevent the exercise by the Minister himself of any of the powers and functions conferred on him by this Act.
+(6) No such delegation shall prevent the exercise by the Minister himself or herself of any of the powers and functions conferred on him or her by this Act.
 
 1953 No 69 s 3
 
@@ -485,7 +500,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 (1) With the consent of the Minister, the Department may from time to time on behalf of the Crown enter into any contracts with persons, on such terms and conditions as it thinks fit, to provide such services or perform such work for any purpose of this Act as the Department may require.
 
-(2) No person shall, by reason only of his entering into a contract with the Department under subsection (1), be regarded as being employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(2) No person shall, by reason only of his or her entering into a contract with the Department under subsection (1), be regarded as being employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 <details><summary>Amendment history</summary>
 
@@ -503,14 +518,14 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 (1) Where the Minister considers that any private land or any interest in or over private land or any interest in a Crown lease should be acquired by the Crown for the purposes of a reserve or for the improvement, protection, or extension of or access to an existing reserve, or to establish a public right to wander at will on foot within specified limits in any reserve, or to provide recreational tracks in the countryside,—
 
-- (a) the Minister may, in the name and on behalf of Her Majesty, treat and agree for the purchase or taking on lease of the land or any interest therein or the acceptance of the land or interest therein as a gift, and for any such purpose enter into any contract he thinks fit; or
+- (a) the Minister may, in the name and on behalf of the Sovereign, treat and agree for the purchase or taking on lease of the land or any interest therein or the acceptance of the land or interest therein as a gift, and for any such purpose enter into any contract he or she thinks fit; or
 - (b) the land or interest therein (other than a public right to wander therein) may be taken or otherwise acquired under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426):
 
   provided that no Maori land or interest in Maori land may be taken under this paragraph without the consent of the Minister of Maori Affairs:
 
 provided also that, notwithstanding anything in subsection (2) of [section 23](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981, where any Maori land in multiple ownership is proposed to be taken under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for the purposes of a reserve and the title to the land is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), a copy of the notice and description referred to in subsection (1) of the said [section 23](../1981/35-public-works-act-1981.md#DLM45793) shall be served on the Registrar of the Maori Land Court in accordance with [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993, and the provisions of that Part shall apply accordingly.
 
-(2) All land or interests in land acquired by way of purchase or gift or taken as aforesaid shall vest in Her Majesty for the purposes of this Act as a reserve or as an addition to or for the purposes of an existing reserve, as the case may require, and all land acquired by the Minister by way of lease under this section shall during the term of the lease be subject to this Act.
+(2) All land or interests in land acquired by way of purchase or gift or taken as aforesaid shall vest in the Sovereign for the purposes of this Act as a reserve or as an addition to or for the purposes of an existing reserve, as the case may require, and all land acquired by the Minister by way of lease under this section shall during the term of the lease be subject to this Act.
 
 (3) The Minister may purchase, take on lease, or acquire any such land or interest therein for cash, or by instalments with or without interest, or by gift, or by way of exchange of Crown land, subject in the last-mentioned case to the approval of the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986 being first obtained.
 
@@ -540,7 +555,7 @@ provided also that, notwithstanding anything in subsection (2) of [section 23](.
 - (a) the Minister shall give public notice of the proposal, in accordance with [section 119](#DLM445069), stating that a plan of the proposal is available for inspection at a place and at times specified in the notice, and calling upon persons or organisations interested to lodge with the administering body written objections to or submissions in support of or suggestions on the proposal before a specified date, being not less than 3 months after the date of publication of the notice. The Minister shall give full consideration, in accordance with [section 120](#DLM445072), to all objections and submissions in relation to the proposal received pursuant to the said [section 120](#DLM445072); and
 - (b) the Minister shall give to the Minister of Energy not less than 3 months' notice of the proposal.
 
-(4) In any case where a reserve that the Minister considers should be declared a national reserve is one which another Minister of the Crown or the New Zealand Historic Places Trust has been appointed to control and manage, he shall obtain the consent of that other Minister or, as the case may be, of the Trust before making any recommendation to the Governor-General that an Order in Council be made under subsection (1).
+(4) In any case where a reserve that the Minister considers should be declared a national reserve is one which another Minister of the Crown or the New Zealand Historic Places Trust has been appointed to control and manage, he or she shall obtain the consent of that other Minister or, as the case may be, of the Trust before making any recommendation to the Governor-General that an Order in Council be made under subsection (1).
 
 (5) When a reserve has been declared by Order in Council to be a national reserve the reserve shall—
 
@@ -554,7 +569,7 @@ in order to provide for the application of management policies to protect the va
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 January 1980, by section 3(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 13: replaced, on 1 January 1980, by section 3(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 13(1): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(2): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(5)(a): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
@@ -573,7 +588,7 @@ provided that such a notice of intention shall not be necessary where a district
 
 (3) A copy of the resolution shall be forwarded to the Commissioner for transmission to the Minister, together with all objections (if any) received as aforesaid and the comments of the local authority thereon.
 
-(4) The Minister shall consider the resolution and such objections (if any) as have been received by the local authority and the comments of the local authority thereon, and shall then in his discretion either cause the resolution to be gazetted or refuse to do so.
+(4) The Minister shall consider the resolution and such objections (if any) as have been received by the local authority and the comments of the local authority thereon, and shall then in his or her discretion either cause the resolution to be gazetted or refuse to do so.
 
 (5) No resolution under this section shall have any force or effect until it is gazetted as aforesaid.
 
@@ -581,7 +596,7 @@ provided that such a notice of intention shall not be necessary where a district
 
 <details><summary>Amendment history</summary>
 
-- Section 14(2) proviso: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 14(2) proviso: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -597,7 +612,7 @@ provided that this power shall not be exercised with respect to any reserve vest
 
 provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative district scheme under the Town and Country Planning Act 1977.
 
-(3) The Minister in the name and on behalf of Her Majesty or the administering body, as the case may require, may do all things necessary to effect any exchange authorised as aforesaid, including the payment of or receipt of any money by way of equality of exchange.
+(3) The Minister in the name and on behalf of the Sovereign or the administering body, as the case may require, may do all things necessary to effect any exchange authorised as aforesaid, including the payment of or receipt of any money by way of equality of exchange.
 
 (4) Subject to [sections 78](#DLM444920), [82](#DLM444936), [83](#DLM444939), [84](#DLM444940), [89](#DLM444957), [90](#DLM444958), [95](#DLM444984), [105](#DLM445023), and [110](#DLM445038), any money payable by the Crown by way of equality of exchange shall be paid out of money appropriated by Parliament.
 
@@ -618,7 +633,7 @@ the District Land Registrar shall, on registration of the memorandum of transfer
 
 <details><summary>Amendment history</summary>
 
-- Section 15(8): added, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 15(8): inserted, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).
 
 </details>
 
@@ -683,7 +698,7 @@ provided that, where a reserve is controlled or managed by an administering body
 - (c) created under section 16 of the Land Act 1924; or
 - (d) created under section 13 of the Land Subdivision in Counties Act 1946; or
 - (e) purchased out of money paid out of the Land for Settlements Account in accordance with section 14(2) of the Land Subdivision in Counties Act 1946; or
-- (f) created under [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974:
+- (f) created under [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974; or
 - (g) created under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991—
 
 and is or remains vested in a local authority, that local authority shall, by resolution, classify the reserve according to its principal or primary purpose, as defined in [sections 17 to 23](#DLM444605).
@@ -773,10 +788,10 @@ provided that the Minister shall not change the name of a reserve that is contro
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted (with effect on 1 April 1978), on 1 January 1980, by section 4(1) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 16(2): substituted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 16: replaced (with effect on 1 April 1978), on 1 January 1980, by section 4(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 16(2): replaced, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2A): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 16(2A)(g): added, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 16(2A)(g): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 16(2B): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2C): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2D): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
@@ -784,9 +799,9 @@ provided that the Minister shall not change the name of a reserve that is contro
 - Section 16(2F): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2G): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2H): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 16(5)(b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 16(5)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 16(5)(c): amended, on 13 March 1996, by [section 3(2)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 16(5)(d): added, on 13 March 1996, by [section 3(2)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 16(5)(d): inserted, on 13 March 1996, by [section 3(2)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(8): amended, on 27 December 1983, by section 3(2) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(10): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 16(10A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
@@ -923,7 +938,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 - (a) it shall be preserved as far as possible in its natural state:
 - (b) except where the Minister otherwise determines, the indigenous flora and fauna, ecological associations, and natural environment shall as far as possible be preserved and the exotic flora and fauna as far as possible be exterminated:
-- (c) for the better protection and preservation of the flora and fauna in its natural state, no person shall enter the reserve, except under the authority of a permit granted under [section 48A](#DLM444702) or [section 57](#DLM444740) or in accordance with a notice given under subsection (2) of that section and, for the purposes of this paragraph, the expression **enter the reserve** shall, in the case of a nature reserve or part of a nature reserve that is an island or that comprises most of an island, be deemed to include any physical contact with the land by a boat; and for this purpose any physical contact with the land shall be deemed to include the attaching (by rope or otherwise) of a boat to the reserve or to a wharf constructed on or partly on the reserve:
+- (c) for the better protection and preservation of the flora and fauna in its natural state, no person shall enter the reserve, except under the authority of a permit granted under [section 48A](#DLM444702) or [section 57](#DLM444740) or in accordance with a notice given under section 57(2) and, for the purposes of this paragraph, the expression **enter the reserve** shall, in the case of a nature reserve or part of a nature reserve that is an island or that comprises most of an island, be deemed to include any physical contact with the land by a boat; and for this purpose any physical contact with the land shall be deemed to include the attaching (by rope or otherwise) of a boat to the reserve or to a wharf constructed on or partly on the reserve:
 - (d) where scenic, historic, archaeological, biological, geological, or other scientific features are present on the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
   provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
@@ -976,7 +991,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 (2) For the avoidance of doubt, and without limiting the purposes for which a government purpose reserve may be classified, it is hereby declared that a reserve may be classified as a government purpose reserve for wildlife management or for other specified wildlife purposes.
 
-(3) Where any Minister of the Crown other than the Minister of Conservation is appointed to control and manage any government purpose reserve or any part thereof, the reserve or that part, as the case may be, may by that notice be made subject to the provisions of any other Act or Acts administered by the first-mentioned Minister in addition to being subject to this Act, but shall remain a reserve, and that Minister may expend out of the money appropriated by Parliament in respect of the administration of that other Act such sum or sums as he thinks fit on the maintenance and improvement and development of the reserve.
+(3) Where any Minister of the Crown other than the Minister of Conservation is appointed to control and manage any government purpose reserve or any part thereof, the reserve or that part, as the case may be, may by that notice be made subject to the provisions of any other Act or Acts administered by the first-mentioned Minister in addition to being subject to this Act, but shall remain a reserve, and that Minister may expend out of the money appropriated by Parliament in respect of the administration of that other Act such sum or sums as he or she thinks fit on the maintenance and improvement and development of the reserve.
 
 (4) It is hereby further declared that, having regard to the general purpose specified in subsection (1), every government purpose reserve shall be so administered and maintained under the appropriate provisions of this Act that—
 
@@ -990,7 +1005,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 <details><summary>Amendment history</summary>
 
-- Section 22(1): substituted, on 1 January 1980, by section 5 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 22(1): replaced, on 1 January 1980, by section 5 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 22(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 22(4)(a) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 22(5): amended, on 23 September 1981, by section 3(3) of the Reserves Amendment Act 1981 (1981 No 30).
@@ -1003,7 +1018,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 (1) It is hereby declared that the appropriate provisions of this Act shall have effect, in relation to reserves classified as local purpose reserves for the purpose of providing and retaining areas for such local purpose or purposes as are specified in any classification of the reserve.
 
-(2) It is hereby further declared that, having regard to specific local purpose for which the reserve has been classified, every local purpose reserve shall be so administered and maintained under the appropriate provisions of this Act that—
+(2) It is hereby further declared that, having regard to the specific local purpose for which the reserve has been classified, every local purpose reserve shall be so administered and maintained under the appropriate provisions of this Act that—
 
 - (a) where scenic, historic, archaeological, biological, or natural features are present on the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
@@ -1019,10 +1034,10 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1): substituted, on 1 January 1980, by section 6(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 23(1): replaced, on 1 January 1980, by section 6(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2): amended, on 1 January 1980, by section 6(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2) first proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
-- Section 23(2)(a) second proviso: substituted, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 23(2)(a) second proviso: replaced, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2)(a) second proviso: amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -1036,7 +1051,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 - (a) the Minister considers for any reason that a change of classification or purpose of the whole or part of any reserve is advisable or that the reservation of any land as a reserve should be revoked; or
 - (b) the local authority within whose district a reserve is situated or the administering body of any reserve notifies the Commissioner in writing that, pursuant to a resolution of the local authority or of the administering body, as the case may be, it considers for any reason, to be stated in the resolution, that the classification or purpose of the whole or part of the reserve should be changed to another classification or purpose, or that the reservation of the whole or part of the land as a reserve should be revoked,—
 
-then, subject to the succeeding provisions of this section, the Minister may, in his discretion, by notice in the *Gazette*, change the classification or purpose of the whole or part of the reserve, which thereafter shall be held and administered for that changed classification or purpose, or revoke the reservation of the whole or part of the land as a reserve:
+then, subject to the succeeding provisions of this section, the Minister may, in his or her discretion, by notice in the *Gazette*, change the classification or purpose of the whole or part of the reserve, which thereafter shall be held and administered for that changed classification or purpose, or revoke the reservation of the whole or part of the land as a reserve:
 
 provided that the classification of any government purpose reserve for railway purposes shall not be changed and the reservation of the land or any part thereof as such a reserve shall not be revoked except with the consent of the Minister of Railways.
 
@@ -1044,13 +1059,13 @@ provided that the classification of any government purpose reserve for railway p
 
 - (a) where subsection (1)(a) applies and there is an administering body of the reserve, the Commissioner shall notify the administering body in writing as to the Minister's reasons for considering that a change of classification or purpose is advisable or, as the case may be, that the reservation should be revoked, and shall invite the administering body to comment thereon in writing to the Commissioner:
 - (b) the administering body of the reserve after consulting the Commissioner, or the Commissioner if there is no administering body, shall publicly notify the proposed change of classification or purpose or proposed revocation of reservation, as the case may be, specifying the reason or reasons for the proposal:
-- (c) every person claiming to be affected by the proposed change of classification or purpose or revocation shall have a right of objection to the change or revocation, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his objections to the proposed change or revocation and of the grounds thereof to the Commissioner if there is no administering body, and to the principal administrative officer or chief executive of the administering body in any other case, who shall forward all such objections to the Commissioner with a copy of the resolution of the administering body in relation to those objections, after the administering body has considered those objections:
+- (c) every person claiming to be affected by the proposed change of classification or purpose or revocation shall have a right of objection to the change or revocation, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his or her objections to the proposed change or revocation and of the grounds thereof to the Commissioner if there is no administering body, and to the principal administrative officer or chief executive of the administering body in any other case, who shall forward all such objections to the Commissioner with a copy of the resolution of the administering body in relation to those objections, after the administering body has considered those objections:
 
   provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with 10 December in any year and ending with 10 January in the next succeeding year, notice of objection to the proposed change or revocation may be given at any time before 10 February next following that period:
 
 - (d) where a local authority which is not the administering body initiates action under subsection (1)(b) to change the classification or purpose of or to revoke the reservation of the whole or part of the land as a reserve, the local authority shall notify the administering body in writing of the resolution of the local authority, and the reasons for it, and the administering body shall notify the Commissioner in writing of the attitude of the administering body to the proposed change of classification or purpose or to the proposed revocation:
 - (e) the Minister shall as soon as practicable consider the proposed change of classification or purpose or revocation and all objections received thereto and, in the case of objections made to an administering body, the resolution of the administering body thereon, and, in any case where paragraph (d) applies, the attitude of the administering body to the proposal:
-- (f) the Minister shall have power to receive such submissions and make such inquiries as he thinks fit on the proposal:
+- (f) the Minister shall have power to receive such submissions and make such inquiries as he or she thinks fit on the proposal:
 - (g) the procedure to be followed by the Minister in any matter arising under this section shall be as prescribed in regulations made under this Act or, where there are no such regulations or so far as the regulations do not extend, as the Minister determines:
 - (h) any person who does not lodge an objection in accordance with this subsection shall be deemed to have assented to the change of classification or purpose or the revocation of reservation set forth in the public notification.
 
@@ -1058,13 +1073,13 @@ provided that the classification of any government purpose reserve for railway p
 
 (4) *\[Repealed\]*
 
-(5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from the New Zealand Historic Places Trust before making his decision.
+(5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from the New Zealand Historic Places Trust before making his or her decision.
 
 (6) Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under [section 22](#DLM444621) or [section 36](#DLM444664) to control and manage that reserve.
 
 (7) Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974 (as enacted by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978) or as a condition of any resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 
-provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
+provided that the Minister may, after considering such evidence as may be submitted to him or her, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
 
 (8) The Minister must not change the classification or purpose, or revoke the reservation status, of the whole or a part of a nature reserve or a scientific reserve under subsection (1).
 
@@ -1087,7 +1102,7 @@ provided that the Minister may, after considering such evidence as may be submit
 - Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(2)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 24(2)(c) proviso: added, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(4): repealed, on 24 May 2013, by [section 8(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(7): amended, on 17 December 1997, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
@@ -1107,7 +1122,7 @@ provided that the Minister may, after considering such evidence as may be submit
 (2) Before the specified purpose of any local purpose reserve is changed pursuant to subsection (1),—
 
 - (a) the territorial authority or regional council shall publicly notify the proposed change of purpose, specifying the reason or reasons for the proposal:
-- (b) every person claiming to be affected by the proposed change of purpose shall have a right of objection to the change, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his objections to the proposed change and of the grounds thereof to the chief executive of the territorial authority:
+- (b) every person claiming to be affected by the proposed change of purpose shall have a right of objection to the change, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his or her objections to the proposed change and of the grounds thereof to the chief executive of the territorial authority:
 
   provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with 10 December in any year and ending with 10 January in the next succeeding year, notice of objection to the proposed change may be given at any time before 10 February next following that period:
 
@@ -1127,8 +1142,8 @@ provided that the Minister may, after considering such evidence as may be submit
 - Section 24A(2)(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 24A(3)(a): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 24A(3)(b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)(a): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 24A(3)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -1143,10 +1158,10 @@ provided that the Minister may, after considering such evidence as may be submit
 
 (3) Notwithstanding anything in subsection (1) or subsection (2), where any land the reservation of which is revoked had been transferred to the Crown by way of gift for the purposes of a reserve, the following provisions shall apply:
 
-- (a) in the case of land that immediately before its transfer to the Crown was Maori land, the Minister, unless he considers it would not be in the public interest, shall offer the land, on such terms and conditions as he thinks fit, to the former owner or, if he is deceased, to his descendants, those descendants being as determined by order of the Maori Land Court:
-- (b) in the case of any other land, the Minister, unless he considers it would not be in the public interest, shall offer the land, on such terms and conditions as he thinks fit, to the former owner or, if he is deceased, to his personal representative.
+- (a) in the case of land that immediately before its transfer to the Crown was Maori land, the Minister, unless he or she considers it would not be in the public interest, shall offer the land, on such terms and conditions as he or she thinks fit, to the former owner or, if he or she is deceased, to his or her descendants, those descendants being as determined by order of the Maori Land Court:
+- (b) in the case of any other land, the Minister, unless he or she considers it would not be in the public interest, shall offer the land, on such terms and conditions as he or she thinks fit, to the former owner or, if he or she is deceased, to his or her personal representative.
 
-(4) For the purposes of subsection (1), where any reserve in any county was vested in Her Majesty under section 13 of the Land Subdivision in Counties Act 1946 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or was purchased out of money in the Land for Settlements Account or the Land Settlement Account under section 14(2)(a) of the Land Subdivision in Counties Act 1946 and was later vested in the Corporation of the county as a reserve, the title of the Corporation to that reserve shall be deemed to have been derived by the Corporation otherwise than from the Crown.
+(4) For the purposes of subsection (1), where any reserve in any county was vested in the Sovereign under section 13 of the Land Subdivision in Counties Act 1946 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or was purchased out of money in the Land for Settlements Account or the Land Settlement Account under section 14(2)(a) of the Land Subdivision in Counties Act 1946 and was later vested in the Corporation of the county as a reserve, the title of the Corporation to that reserve shall be deemed to have been derived by the Corporation otherwise than from the Crown.
 
 (5) For the purposes of subsection (1), where any land has been vested in the Corporation of a local authority as a reserve for the purposes of this Act or any former Act on the subdivision under any enactment, for residential, commercial, or industrial purposes, of any land of the Crown, the title of the local authority to that reserve shall be deemed to have been derived by the Corporation otherwise than from the Crown.
 
@@ -1179,8 +1194,8 @@ provided that the Minister may, after considering such evidence as may be submit
 
 <details><summary>Amendment history</summary>
 
-- Section 26(3): added, on 13 March 1996, by [section 4](../1996/3-reserves-amendment-act-1996.md#DLM373380) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 26(4): added, on 13 March 1996, by [section 4](../1996/3-reserves-amendment-act-1996.md#DLM373380) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 26(3): inserted, on 13 March 1996, by [section 4](../1996/3-reserves-amendment-act-1996.md#DLM373380) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 26(4): inserted, on 13 March 1996, by [section 4](../1996/3-reserves-amendment-act-1996.md#DLM373380) of the Reserves Amendment Act 1996 (1996 No 3).
 
 </details>
 
@@ -1192,7 +1207,7 @@ provided that the Minister may, after considering such evidence as may be submit
 
 (2) All land so vested shall be held in trust for the purpose or purposes for which the reserve is classified.
 
-(3) Where any such administering body wishes to have a certificate of title issued to it in respect of any reserve vested in that administering body pursuant to subsection (1), the administering body shall, if the District Land Registrar so requests, provide the District Land Registrar with such evidence as he may require of the classification of that reserve and the appointment of that administering body to control and manage that reserve.
+(3) Where any such administering body wishes to have a certificate of title issued to it in respect of any reserve vested in that administering body pursuant to subsection (1), the administering body shall, if the District Land Registrar so requests, provide the District Land Registrar with such evidence as he or she may require of the classification of that reserve and the appointment of that administering body to control and manage that reserve.
 
 <details><summary>Amendment history</summary>
 
@@ -1206,13 +1221,13 @@ provided that the Minister may, after considering such evidence as may be submit
 
 (1) Any vesting (whether by any Provincial Ordinance, Act, grant, Order in Council, or in any other manner, and whether before or after the commencement of this Act) in an administering body of any reserve which before that vesting was the property of the Crown may, with the consent of the administering body, be cancelled by the Minister, by notice in the *Gazette*, and thereupon the land shall cease to be vested in that administering body and shall revest in the Crown subject to the trusts affecting the land and to any valid leases, rights, or easements subsisting thereover at the date of revesting.
 
-(2) If at any time the Minister is satisfied that a breach of the trusts upon which any such reserve is vested has been committed, or that after the expiration of 5 years from the date of the vesting of the reserve the land is not being used for the purpose for which it is vested, whether that period of 5 years has expired before the commencement of this Act or will thereafter expire, or that the administering body has failed to comply with the provisions of this Act, he may cause to be served on the administering body a notice in writing stating that unless cause to the contrary is shown in writing within 2 months he will cancel the vesting.
+(2) If at any time the Minister is satisfied that a breach of the trusts upon which any such reserve is vested has been committed, or that after the expiration of 5 years from the date of the vesting of the reserve the land is not being used for the purpose for which it is vested, whether that period of 5 years has expired before the commencement of this Act or will thereafter expire, or that the administering body has failed to comply with the provisions of this Act, he or she may cause to be served on the administering body a notice in writing stating that unless cause to the contrary is shown in writing within 2 months he or she will cancel the vesting.
 
-(3) If within that period of 2 months the administering body shows cause as aforesaid, the Minister may in his discretion either decide to take no further action or he may inquire into the question whether or not the vesting should be cancelled.
+(3) If within that period of 2 months the administering body shows cause as aforesaid, the Minister may in his or her discretion either decide to take no further action or he or she may inquire into the question whether or not the vesting should be cancelled.
 
 (4) If the Minister is of the opinion that the vesting should be cancelled, or if within that period of 2 months the administering body does not show cause as aforesaid, the Minister may, by notice in the *Gazette*, cancel the vesting, and thereupon the reserve shall revest in the Crown subject to the trusts affecting the same and to any valid leases, rights, or easements subsisting thereover at the date of revesting.
 
-(5) On the cancellation as aforesaid of any vesting, any certificate or other instrument of title issued in respect of the reserve shall, upon the written request of the Commissioner, be noted accordingly by the District Land Registrar, who may require the copy of any such instrument then in the possession or control of the former administering body to be delivered up to him. Omission so to deliver up any such instrument shall not in any way affect the cancellation.
+(5) On the cancellation as aforesaid of any vesting, any certificate or other instrument of title issued in respect of the reserve shall, upon the written request of the Commissioner, be noted accordingly by the District Land Registrar, who may require the copy of any such instrument then in the possession or control of the former administering body to be delivered up to him or her. Omission so to deliver up any such instrument shall not in any way affect the cancellation.
 
 (6) Subsection (1) shall extend and apply with respect to reserves the control of which has been vested in the Minister of Tourism, but subject to the consent of that Minister, and any notice issued cancelling that vesting of control shall have the effect both of removing the land concerned from the control of that Minister and also of removing the land concerned from the operation and provisions of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060).
 
@@ -1242,15 +1257,15 @@ For the better carrying out of the purposes of any reserve vested in the Crown, 
 
 #### 30 Appointing a board to control and manage a reserve
 
-(1) For the better carrying out of the purposes of any reserve vested in the Crown, the Minister may, by notice in the *Gazette*, appoint such persons as he thinks fit to be a reserves board, trust, trust board, or other special board to control and manage the reserve for the purpose of its classification and in accordance with the appropriate provisions of this Act, and subject to such additional conditions or restrictions as may be specified in the notice. Every such notice shall take effect according to its tenor. Any person so appointed may be appointed by virtue of any office.
+(1) For the better carrying out of the purposes of any reserve vested in the Crown, the Minister may, by notice in the *Gazette*, appoint such persons as he or she thinks fit to be a reserves board, trust, trust board, or other special board to control and manage the reserve for the purpose of its classification and in accordance with the appropriate provisions of this Act, and subject to such additional conditions or restrictions as may be specified in the notice. Every such notice shall take effect according to its tenor. Any person so appointed may be appointed by virtue of any office.
 
-(2) Notwithstanding anything in [section 10](#DLM444472), the Minister may from time to time, by notice in the *Gazette*, authorise the Commissioner to appoint, by instrument under his hand publicly notified once in 1 or more newspapers circulating in the locality in which the reserve is situated, such persons as the Commissioner thinks fit, not exceeding 9 in number, to be a reserves board to control and manage any reserve specified in the *Gazette* notice. A reserves board so appointed shall control and manage the reserve for the purpose of its classification in accordance with the appropriate provisions of this Act, and subject to such additional conditions and restrictions as may be specified in the instrument. Every such notice shall take effect according to its tenor. Any person so appointed may be appointed by virtue of any office.
+(2) Notwithstanding anything in [section 10](#DLM444472), the Minister may from time to time, by notice in the *Gazette*, authorise the Commissioner to appoint, by instrument under his or her hand publicly notified once in 1 or more newspapers circulating in the locality in which the reserve is situated, such persons as the Commissioner thinks fit, not exceeding 9 in number, to be a reserves board to control and manage any reserve specified in the *Gazette* notice. A reserves board so appointed shall control and manage the reserve for the purpose of its classification in accordance with the appropriate provisions of this Act, and subject to such additional conditions and restrictions as may be specified in the instrument. Every such notice shall take effect according to its tenor. Any person so appointed may be appointed by virtue of any office.
 
-(3) The Minister, or the Commissioner, as the case may be, may, by the notice appointing those persons or by a subsequent notice under his hand, appoint one of them to be chairman of the board for the term of his appointment or for such period as the Minister or the Commissioner, as the case may be, thinks fit:
+(3) The Minister, or the Commissioner, as the case may be, may, by the notice appointing those persons or by a subsequent notice under his or her hand, appoint one of them to be chairperson of the board for the term of his or her appointment or for such period as the Minister or the Commissioner, as the case may be, thinks fit:
 
-provided that the Minister or the Commissioner, as the case may be, may from time to time, by notice under his hand, remove any chairman from his office as such and appoint a new chairman in his place.
+provided that the Minister or the Commissioner, as the case may be, may from time to time, by notice under his or her hand, remove any chairperson from his or her office as such and appoint a new chairperson in his or her place.
 
-(4) The Minister may from time to time, by notice in the *Gazette*, or, in any case to which subsection (2) applies, the Commissioner may by instrument under his hand publicly notified once in 1 or more newspapers circulating in the locality in which the reserve is situated, make such additional appointments of members as he thinks necessary, but the appointments made by the Commissioner shall not increase the number of members of the board to more than 9. Those members shall be appointed for the remainder of the term for which the board was originally appointed.
+(4) The Minister may from time to time, by notice in the *Gazette*, or, in any case to which subsection (2) applies, the Commissioner may by instrument under his or her hand publicly notified once in 1 or more newspapers circulating in the locality in which the reserve is situated, make such additional appointments of members as he or she thinks necessary, but the appointments made by the Commissioner shall not increase the number of members of the board to more than 9. Those members shall be appointed for the remainder of the term for which the board was originally appointed.
 
 (5) The Minister or the Commissioner, as the case may be, may from time to time by like notice reduce the number of members of any board, and for that purpose may revoke the appointments of such members as may thereby be rendered necessary.
 
@@ -1268,19 +1283,19 @@ provided that the Minister or the Commissioner, as the case may be, may from tim
 
 The following provisions shall apply with respect to every appointed member of any board, namely:
 
-- (a) subject to the succeeding provisions of this section and to [section 30](#DLM444657), he shall hold office for such term not exceeding 7 years as may be specified in the notice of his appointment, and may from time to time be reappointed:
+- (a) subject to the succeeding provisions of this section and to [section 30](#DLM444657), he or she shall hold office for such term not exceeding 7 years as may be specified in the notice of his or her appointment, and may from time to time be reappointed:
 - (b) he shall vacate office on the happening of any of the following events:
-  - (i) if he becomes bankrupt; or
-  - (ii) if he resigns by writing addressed to the secretary to the board; or
-  - (iii) if he is absent from 3 consecutive meetings of the board without the leave of the board; or
-  - (iv) if he is absent from New Zealand for 3 consecutive months without the leave of the board:
-- (c) the Minister may remove from office any appointed member of the board, whether appointed by the Minister or by the Commissioner, who in his opinion becomes incapable of acting as a member or is guilty of such neglect of duty or misconduct as in the Minister's opinion makes it expedient that he should cease to be a member of the board:
-- (d) if he dies, or vacates his office pursuant to paragraph (b) or paragraph (c), the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made:
+  - (i) if he or she becomes bankrupt; or
+  - (ii) if he or she resigns by writing addressed to the secretary to the board; or
+  - (iii) if he or she is absent from 3 consecutive meetings of the board without the leave of the board; or
+  - (iv) if he or she is absent from New Zealand for 3 consecutive months without the leave of the board:
+- (c) the Minister may remove from office any appointed member of the board, whether appointed by the Minister or by the Commissioner, who in his or her opinion becomes incapable of acting as a member or is guilty of such neglect of duty or misconduct as in the Minister's opinion makes it expedient that he or she should cease to be a member of the board:
+- (d) if he or she dies, or vacates his or her office pursuant to paragraph (b) or paragraph (c), the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made:
 
-  provided that if the board was originally appointed by the Minister and the Minister has authorised the Commissioner to appoint the board under [section 30(2)](#DLM444657), the Commissioner shall make the appointment. Any person so appointed shall be appointed for the residue of the term for which his predecessor was appointed:
+  provided that if the board was originally appointed by the Minister and the Minister has authorised the Commissioner to appoint the board under [section 30(2)](#DLM444657), the Commissioner shall make the appointment. Any person so appointed shall be appointed for the residue of the term for which his or her predecessor was appointed:
 
-- (e) unless he sooner vacates his office as provided in paragraph (d), he shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired:
-- (f) where any member of the board is appointed by virtue of any office, he shall vacate his appointment on ceasing to hold that office, and shall be replaced by his successor in office without any further appointment.
+- (e) unless he or she sooner vacates his or her office as provided in paragraph (d), he or she shall continue in office until his or she successor comes into office, notwithstanding that the term for which he or she was appointed may have expired:
+- (f) where any member of the board is appointed by virtue of any office, he or she shall vacate his or her appointment on ceasing to hold that office, and shall be replaced by his or her successor in office without any further appointment.
 
 1953 No 69 s 8; 1970 No 101 s 2(2)(c); 1972 No 99 s 2
 
@@ -1294,13 +1309,13 @@ The following provisions shall apply with respect to every appointed member of a
 
 (3) Other meetings shall be held as the board determines from time to time.
 
-(4) A special meeting of the board may at any time be convened by the chairman, and the chairman shall call a special meeting whenever requested to do so in writing by 2 members of the board:
+(4) A special meeting of the board may at any time be convened by the chairperson, and the chairperson shall call a special meeting whenever requested to do so in writing by 2 members of the board:
 
 provided that not less than 7 clear days' notice of every special meeting and of the business to be transacted thereat shall be given to each member, and no business other than that specified in the notice shall be transacted at any such meeting.
 
-(5) Where the chairman of the board has not been appointed by the Minister or by the Commissioner, as the case may be, under [section 30(3)](#DLM444657), then, at the first meeting of the board and at every annual meeting and as often as the office of chairman becomes vacant, the members shall elect one of their number to be chairman, who, while he continues to be a member of the board, shall hold office as such until the appointment of his successor.
+(5) Where the chairperson of the board has not been appointed by the Minister or by the Commissioner, as the case may be, under [section 30(3)](#DLM444657), then, at the first meeting of the board and at every annual meeting and as often as the office of chairperson becomes vacant, the members shall elect one of their number to be chairperson, who, while he or she continues to be a member of the board, shall hold office as such until the appointment of his or her successor.
 
-(6) The chairman shall preside at each meeting of the board at which he is present, but in his absence from any meeting the members present shall elect a member to act as chairman at that meeting.
+(6) The chairperson shall preside at each meeting of the board at which he or she is present, but in his or her absence from any meeting the members present shall elect a member to act as chairperson at that meeting.
 
 (7) The member presiding at any meeting shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
 
@@ -1316,7 +1331,7 @@ provided that not less than 7 clear days' notice of every special meeting and of
 
 <details><summary>Amendment history</summary>
 
-- Section 32(2): substituted, on 17 May 2005, by [section 3](../2005/68-reserves-amendment-act-2005.md#DLM348963) of the Reserves Amendment Act 2005 (2005 No 68).
+- Section 32(2): replaced, on 17 May 2005, by [section 3](../2005/68-reserves-amendment-act-2005.md#DLM348963) of the Reserves Amendment Act 2005 (2005 No 68).
 
 </details>
 
@@ -1350,7 +1365,7 @@ For the better carrying out of the purposes of any reserve vested in the Crown, 
 
 (1) For the better carrying out of the purposes of any reserve vested in the Crown, the Minister may, by notice in the *Gazette*, appoint any other Minister of the Crown to control and manage the reserve, or any part of the reserve, for the purpose of its classification and in accordance with the appropriate provisions of this Act, and with such powers and subject to such conditions and restrictions as may be specified in the notice. A notice under this subsection shall take effect according to its tenor, and may at any time be in like manner amended or revoked.
 
-(2) Where any Minister of the Crown other than the Minister of Lands is appointed under this section to control and manage any reserve or part thereof, the reserve may by that notice be made subject to any other Act administered by the first-mentioned Minister in addition to being subject to this Act, but shall remain a reserve, and that Minister may expend out of money appropriated by Parliament in respect of the administration of that other Act such sum or sums as he thinks fit on the maintenance and improvement and development of the reserve.
+(2) Where any Minister of the Crown other than the Minister of Lands is appointed under this section to control and manage any reserve or part thereof, the reserve may by that notice be made subject to any other Act administered by the first-mentioned Minister in addition to being subject to this Act, but shall remain a reserve, and that Minister may expend out of money appropriated by Parliament in respect of the administration of that other Act such sum or sums as he or she thinks fit on the maintenance and improvement and development of the reserve.
 
 1953 No 69 s 21
 
@@ -1372,7 +1387,7 @@ provided that the administering body shall not control and manage any land under
 
 provided further that the Minister shall not control and manage any land under this subsection except with the agreement of the owner, trustee, or controlling authority of the land to the use of the land for that specified purpose.
 
-(2) For the better carrying out of the purposes of this Act, the Minister may, by notice in the *Gazette*, appoint such persons, trustees (including trustees appointed under section 438 of the Maori Affairs Act 1953), trust, voluntary organisation, Maori Trust Board, or Maori incorporation as he thinks fit to be an administering body to control and manage any land which is not a reserve (including any Maori reservation) for any of the purposes specified in [sections 17 to 23](#DLM444605):
+(2) For the better carrying out of the purposes of this Act, the Minister may, by notice in the *Gazette*, appoint such persons, trustees (including trustees appointed under section 438 of the Maori Affairs Act 1953), trust, voluntary organisation, Maori Trust Board, or Maori incorporation as he or she thinks fit to be an administering body to control and manage any land which is not a reserve (including any Maori reservation) for any of the purposes specified in [sections 17 to 23](#DLM444605):
 
 provided that an administering body shall not be appointed under this subsection except with the agreement of the owner, trustee, or controlling authority of the land to the appointment and to the use of the land for that specified purpose, and subject to such terms and conditions as to the use of the land as are approved by the Minister and the owner, trustee, or controlling authority of the land.
 
@@ -1385,7 +1400,7 @@ provided that in their application to any such land [sections 93 to 105](#DLM444
 <details><summary>Amendment history</summary>
 
 - Section 38(1): amended, on 1 January 1980, by section 12(1) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 38(1) second proviso: added, on 1 January 1980, by section 12(2) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 38(1) second proviso: inserted, on 1 January 1980, by section 12(2) of the Reserves Amendment Act 1979 (1979 No 63).
 
 </details>
 
@@ -1417,6 +1432,23 @@ The Minister may provide, with or without charge, advice, guidance, and technica
 
 </details>
 
+<a id="DLM6046716"></a>
+
+#### 39B Financial statements may comply with standards rather than generally accepted accounting practice
+
+(1) If a board is not a specified not-for-profit entity,—
+
+- (a) [section 154(3)(a)](../2004/115-crown-entities-act-2004.md#DLM330556) of the Crown Entities Act 2004 does not apply; and
+- (b) the financial statements of the board (if any) must comply with either generally accepted accounting practice or a non-GAAP standard that applies for the purposes of this section.
+
+(2) This section is subject to [section 39A](#DLM444670).
+
+<details><summary>Amendment history</summary>
+
+- Section 39B: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 ### Functions of administering body
 
 <a id="DLM444673"></a>
@@ -1431,7 +1463,7 @@ The Minister may provide, with or without charge, advice, guidance, and technica
 
 <details><summary>Amendment history</summary>
 
-- Section 40(2): added, on 10 April 1990, by [section 95](../1990/31-conservation-law-reform-act-1990.md#DLM209156) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(2): inserted, on 10 April 1990, by [section 95](../1990/31-conservation-law-reform-act-1990.md#DLM209156) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -1483,7 +1515,7 @@ The Minister may provide, with or without charge, advice, guidance, and technica
 <details><summary>Amendment history</summary>
 
 - Section 40B: inserted, on 10 April 1990, by [section 96](../1990/31-conservation-law-reform-act-1990.md#DLM209157) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40B(8): substituted, on 22 June 1993, by section 2 of the Reserves Amendment Act (No 2) 1993 (1993 No 42).
+- Section 40B(8): replaced, on 22 June 1993, by section 2 of the Reserves Amendment Act (No 2) 1993 (1993 No 42).
 
 </details>
 
@@ -1491,9 +1523,9 @@ The Minister may provide, with or without charge, advice, guidance, and technica
 
 #### 41 Management plans
 
-(1) The administering body shall, within 5 years after the date of its appointment or within 5 years after the commencement of this Act, whichever is the later, prepare and submit to the Minister for his approval a management plan for the reserve under its control, management, or administration.
+(1) The administering body shall, within 5 years after the date of its appointment or within 5 years after the commencement of this Act, whichever is the later, prepare and submit to the Minister for his or her approval a management plan for the reserve under its control, management, or administration.
 
-(2) The Minister may extend the time within which an administering body is required to submit its management plan to him for approval, where he is satisfied with the progress the administering body has made with the preparation of its management plan.
+(2) The Minister may extend the time within which an administering body is required to submit its management plan to him or her for approval, where he or she is satisfied with the progress the administering body has made with the preparation of its management plan.
 
 (3) The management plan shall provide for and ensure the use, enjoyment, maintenance, protection, and preservation, as the case may require, and, to the extent that the administering body's resources permit, the development, as appropriate, of the reserve for the purposes for which it is classified, and shall incorporate and ensure compliance with the principles set out in [section 17](#DLM444605), [section 18](#DLM444607), [section 19](#DLM444610), [section 20](#DLM444612), [section 21](#DLM444617), [section 22](#DLM444621), or [section 23](#DLM444626), as the case may be, for a reserve of that classification.
 
@@ -1513,16 +1545,16 @@ The Minister may provide, with or without charge, advice, guidance, and technica
 - (aa) on giving notice in accordance with paragraph (a), send a copy of the draft plan to the Commissioner; and
 - (b) give notice in writing, as far as practicable, to all persons and organisations who or which made suggestions to the administering body under subsection (5) stating that the draft plan has been prepared and is available for inspection at the place and during the times specified in the notice, and requiring any such person or organisation who or which desires to object to or comment on the draft plan to lodge with the administering body a written objection or written comments before a specified date, being not less than 2 months after the date of giving of the notice; and
 - (c) make the draft management plan available for inspection, free of charge, to all interested persons during ordinary office hours at the office of the administering body; and
-- (d) before approving the management plan, or, as the case may require, recommending the management plan to the Minister for his approval, give every person or organisation who or which, in lodging any objection or making any comments under paragraph (a) or paragraph (b), asked to be heard in support of his or its objection or comments, a reasonable opportunity of appearing before the administering body or a committee thereof or a person nominated by the administering body in support of his or its objection or comments; and
-- (e) where the management plan requires the approval of the Minister, attach to the plan submitted to him for approval a summary of the objections and comments received and a statement as to the extent to which they have been allowed or accepted or disallowed or not accepted.
+- (d) before approving the management plan, or, as the case may require, recommending the management plan to the Minister for his or her approval, give every person or organisation who or which, in lodging any objection or making any comments under paragraph (a) or paragraph (b), asked to be heard in support of his or her or its objection or comments, a reasonable opportunity of appearing before the administering body or a committee thereof or a person nominated by the administering body in support of his or her or its objection or comments; and
+- (e) where the management plan requires the approval of the Minister, attach to the plan submitted to him or her for approval a summary of the objections and comments received and a statement as to the extent to which they have been allowed or accepted or disallowed or not accepted.
 
-(7) Where under subsection (4) the Minister requires an administering body to review its management plan, he may direct that the administering body follow the procedure specified in subsections (5) and (6), and the administering body shall follow that procedure accordingly as if the review were the preparation of a management plan.
+(7) Where under subsection (4) the Minister requires an administering body to review its management plan, he or she may direct that the administering body follow the procedure specified in subsections (5) and (6), and the administering body shall follow that procedure accordingly as if the review were the preparation of a management plan.
 
 (8) Where in terms of its responsibilities under this Act the administering body of any reserve resolves to undertake a comprehensive review of its management plan, the administering body shall follow the procedure specified in subsections (5) and (6) as if the review were the preparation of a management plan.
 
 (9) Where under subsection (4) the administering body considers any change not involving a comprehensive review to its management plan is required, it may, if it thinks fit, follow the procedure specified in subsections (5) and (6).
 
-(10) The administering body or committee or person before which or whom any person appears at any hearing in support of any objection or comments shall determine its or his own procedure at the hearing.
+(10) The administering body or committee or person before which or whom any person appears at any hearing in support of any objection or comments shall determine its or his or her own procedure at the hearing.
 
 (11) The administering body shall in the exercise of its functions comply with the management plan for the reserve and any amendment thereof, being, in the case of a plan or an amendment that requires the approval of the Minister, a plan or an amendment so approved.
 
@@ -1534,7 +1566,7 @@ provided that the local authority shall make its management plan available for i
 
 (14) The Minister may, by notice to them, require the administering bodies of reserves in any locality to consult with each other in the preparation of their management plans so that the management plans are integrated for the benefit of the locality.
 
-(15) Where under this Act the approval or consent of the Minister is required to any action by an administering body, the Minister may, at his discretion, refuse to grant his approval or consent unless and until the administering body has submitted its management plan for approval (whether or not the plan otherwise requires the approval of the Minister under this section) and the plan has been approved by him.
+(15) Where under this Act the approval or consent of the Minister is required to any action by an administering body, the Minister may, at his or her discretion, refuse to grant his or her approval or consent unless and until the administering body has submitted its management plan for approval (whether or not the plan otherwise requires the approval of the Minister under this section) and the plan has been approved by him or her.
 
 (16) This section shall not apply in respect of any government purpose reserve or local purpose reserve unless the reserve is vested in an administering body or an administering body is appointed to control and manage the reserve, and the Minister in the notice of vesting or notice to control and manage directs that this section is to apply in respect of the reserve.
 
@@ -1542,7 +1574,7 @@ provided that the local authority shall make its management plan available for i
 
 - Section 41(5A): inserted, on 1 January 1980, by section 13 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 41(6)(aa): inserted, on 1 January 1980, by section 14 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 41(16): substituted, on 27 December 1983, by section 4(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 41(16): replaced, on 27 December 1983, by section 4(1) of the Reserves Amendment Act 1983 (1983 No 43).
 
 </details>
 
@@ -1571,9 +1603,9 @@ provided that the local authority shall make its management plan available for i
 
 #### 43 Fencing and maintenance of reserves
 
-(1) The Minister may from time to time take such steps as he thinks fit for the fencing and maintenance of any reserve vested in the Crown.
+(1) The Minister may from time to time take such steps as he or she thinks fit for the fencing and maintenance of any reserve vested in the Crown.
 
-(2) Where any fence within the meaning of the [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) is erected by authority of the Minister on the common boundary of any reserve vested in the Crown and the adjoining land, the occupier of the adjoining land shall be liable, notwithstanding anything to the contrary in that Act, for half of the cost of the erection and maintenance of the fence, and that half cost may be recovered from him in any court of competent jurisdiction by the Commissioner.
+(2) Where any fence within the meaning of the [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) is erected by authority of the Minister on the common boundary of any reserve vested in the Crown and the adjoining land, the occupier of the adjoining land shall be liable, notwithstanding anything to the contrary in that Act, for half of the cost of the erection and maintenance of the fence, and that half cost may be recovered from him or her in any court of competent jurisdiction by the Commissioner.
 
 1953 No 69 s 59
 
@@ -1595,7 +1627,7 @@ provided that nothing in this subsection shall be deemed to prohibit the use, fo
 - (b) in camping grounds set apart under the appropriate provisions of this Act; or
 - (c) in shelters, huts, cabins, lodges, or similar resting or sleeping accommodation approved by the Minister under [section 45](#DLM444693); or
 - (d) in a government purpose reserve or local purpose reserve, where living or sleeping accommodation is necessary because of the purposes specified in the classification of the reserve; or
-- (e) in areas defined on management plans prepared under [section 41](#DLM444680) and for the time being in force; or
+- (e) in areas defined on management plans prepared under [section 41](#DLM444680) and for the time being in force.
 - (f) *\[Repealed\]*
 
 (2) Except with the consent of the Minister, the owner of any vehicle, caravan, tent, or removable structure shall not permit it to remain on a reserve for a total period of more than 4 weeks during the period commencing on 1 November in any year and ending with 31 March.
@@ -1617,11 +1649,11 @@ The administering body may, with the prior approval of the Minister, erect, or a
 
 <a id="DLM444694"></a>
 
-#### 46 Grant of rights to Maoris
+#### 46 Grant of rights to Maori
 
-(1) The Minister may from time to time, by notice in the *Gazette*, grant to Maoris the right to take or kill birds within any scenic reserve which immediately before the reservation or taking thereof was Maori land, provided the taking and killing of the birds would not be in contravention of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act.
+(1) The Minister may from time to time, by notice in the *Gazette*, grant to Maori the right to take or kill birds within any scenic reserve which immediately before the reservation or taking thereof was Maori land, provided the taking and killing of the birds would not be in contravention of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act.
 
-(2) Where any scenic or historic reserve includes any ancestral burial grounds of Maoris, the Minister may, by notice in the *Gazette*, grant the right to bury or inter the remains of deceased Maoris in a place to be specified therein.
+(2) Where any scenic or historic reserve includes any ancestral burial grounds of Maori, the Minister may, by notice in the *Gazette*, grant the right to bury or inter the remains of deceased Maori in a place to be specified therein.
 
 (3) Any rights so granted may at any time in like manner be withdrawn or varied by the Minister.
 
@@ -1666,7 +1698,7 @@ the Minister may authorise it.
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 25 November 1994, by section 3 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 47: replaced, on 25 November 1994, by section 3 of the Reserves Amendment Act 1994 (1994 No 110).
 - Section 47(1): replaced, on 24 May 2013, by [section 9(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 47(2)(a): amended, on 24 May 2013, by [section 9(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 47(2)(a)(ii): amended, on 24 May 2013, by [section 9(3)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
@@ -1703,7 +1735,7 @@ by the establishment and lawful exercise of the right of way or other easement.
 
 <details><summary>Amendment history</summary>
 
-- Section 48: substituted, on 1 July 1996, by [section 6(1)](../1996/3-reserves-amendment-act-1996.md#DLM373382) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 48: replaced, on 1 July 1996, by [section 6(1)](../1996/3-reserves-amendment-act-1996.md#DLM373382) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 48(1)(c): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
 </details>
@@ -1739,7 +1771,7 @@ by the granting and lawful exercise of the rights and powers contained in the li
 
 <details><summary>Amendment history</summary>
 
-- Section 48A: substituted, on 1 July 1996, by [section 6(1)](../1996/3-reserves-amendment-act-1996.md#DLM373382) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 48A: replaced, on 1 July 1996, by [section 6(1)](../1996/3-reserves-amendment-act-1996.md#DLM373382) of the Reserves Amendment Act 1996 (1996 No 3).
 
 </details>
 
@@ -1747,7 +1779,7 @@ by the granting and lawful exercise of the rights and powers contained in the li
 
 #### 49 Taking of specimens
 
-The Minister may from time to time, by writing under his hand, and subject to such conditions as he may impose in that behalf, grant any qualified person who in the Minister's opinion has the necessary credentials a right to take specified specimens of flora or fauna or rock mineral or soil from a reserve for scientific or educational purposes, provided the taking of such specimens does not unduly deplete the number of any species, damage ecological associations, or damage the values of the reserve:
+The Minister may from time to time, by writing under his or her hand, and subject to such conditions as he or she may impose in that behalf, grant any qualified person who in the Minister's opinion has the necessary credentials a right to take specified specimens of flora or fauna or rock mineral or soil from a reserve for scientific or educational purposes, provided the taking of such specimens does not unduly deplete the number of any species, damage ecological associations, or damage the values of the reserve:
 
 provided that nothing in this section shall authorise the doing of anything with respect to fauna that would contravene anything in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or in any regulations or Proclamation or notification under that Act.
 
@@ -1781,7 +1813,7 @@ provided that neither the Minister nor the administering body shall authorise th
 - (b) promoting the survival of any indigenous species of flora or fauna in any nature or scientific reserve; or
 - (c) developing a scenic reserve of a type specified in [section 19(1)(b)](#DLM444610),—
 
-the Minister may from time to time, by writing under his hand, authorise the administering body to introduce indigenous flora or fauna into the reserve, and also, in the case of a scientific reserve or of a scenic reserve to which [section 19(1)(b)](#DLM444610) applies, to introduce exotic flora into the reserve. Any such authorisation may be subject to such conditions as the Minister may impose on that behalf.
+the Minister may from time to time, by writing under his or her hand, authorise the administering body to introduce indigenous flora or fauna into the reserve, and also, in the case of a scientific reserve or of a scenic reserve to which [section 19(1)(b)](#DLM444610) applies, to introduce exotic flora into the reserve. Any such authorisation may be subject to such conditions as the Minister may impose on that behalf.
 
 (2) Before granting any authorisation under this section, the Minister shall have due regard to the principles set out in [sections 18](#DLM444607), [19](#DLM444610), [20](#DLM444612), and [21](#DLM444617), as the case may require, and shall also have regard to the possible effects of such introduction on other flora and fauna already within the reserve.
 
@@ -1814,7 +1846,7 @@ the Minister may from time to time, by writing under his hand, authorise the adm
 
 #### 52 Union of reserves
 
-(1) The Minister may, in the case of reserves of the same classification, by notice in the *Gazette*, declare that any 2 or more reserves, or parts of 2 or more reserves, or parts of 1 or more reserves and the whole of 1 or more other reserves, shall, as from a date to be specified in that behalf in the notice, be united to form 1 reserve, with such name as he thinks fit:
+(1) The Minister may, in the case of reserves of the same classification, by notice in the *Gazette*, declare that any 2 or more reserves, or parts of 2 or more reserves, or parts of 1 or more reserves and the whole of 1 or more other reserves, shall, as from a date to be specified in that behalf in the notice, be united to form 1 reserve, with such name as he or she thinks fit:
 
 provided that where there is an administering body or bodies of 1 or more of those reserves, the consent of the administering body or bodies shall first be obtained.
 
@@ -1856,11 +1888,11 @@ provided that where there is an administering body or bodies of 1 or more of tho
 
 - (e) grant the exclusive use of the reserve or any part thereof on any 1 or more of the days provided for in paragraph (d), but not for more than 6 days consecutively at any time, to any person, body, voluntary organisation, or society (whether incorporated or not) for the purpose of particular games, sports, or other activities or for public recreation or enjoyment, with authority for that person, body, organisation, or society to demand a fee or charge for admission on that day or those days to the reserve or part thereof so granted and also to any stand or enclosure, not exceeding the amount or amounts from time to time specified by the Minister:
 
-  provided that the Minister may from time to time approve with respect to any specified reserve the fixing of such other charges as he thinks fit, either generally or with respect to specified occasions:
+  provided that the Minister may from time to time approve with respect to any specified reserve the fixing of such other charges as he or she thinks fit, either generally or with respect to specified occasions:
 
   provided also that the Minister may consent to an increase in the number of consecutive days specified in this paragraph for the purposes of any specified occasion or event:
 
-- (f) enter into an agreement with any such person, body, society, or voluntary organisation for the use by him or it of the reserve or any specified part thereof on a specified number of days in each year during the term of the agreement, which (save as otherwise authorised by the Minister in any particular case) shall not be for a longer period than 10 years at any one time, subject to—
+- (f) enter into an agreement with any such person, body, society, or voluntary organisation for the use by him or her or it of the reserve or any specified part thereof on a specified number of days in each year during the term of the agreement, which (save as otherwise authorised by the Minister in any particular case) shall not be for a longer period than 10 years at any one time, subject to—
   - (i) the limitations imposed by paragraphs (d) and (e); and
   - (ii) no buildings being permitted under the terms of the agreement other than buildings of a temporary nature required during the period of use in any particular year:
 - (g) erect on some portion of the reserve stands, pavilions, gymnasiums, or other buildings and structures associated with and necessary for the use of the reserve for outdoor recreation, and (subject to paragraphs (d) and (e) as to the number of days on which a charge may be made for admission to any such building or structure) may fix reasonable charges for the use of and generally regulate the use and custody of and admission to any such buildings or structures:
@@ -1890,7 +1922,7 @@ provided that the administering body shall not afforest the reserve or any part 
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1)(i) proviso: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 53(1)(i) proviso: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 53(1)(j): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -1899,14 +1931,14 @@ provided that the administering body shall not afforest the reserve or any part 
 
 #### 54 Leasing powers in respect of recreation reserves (except farming, grazing, or afforestation leases)
 
-(1) With the prior consent of the Minister, the administering body, in the case of a recreation reserve that is vested in the administering body, may from time to time, in the exercise of its functions under [section 40](#DLM444673), may from time to time, to the extent necessary to give effect to the principles set out in [section 17](#DLM444605),—
+(1) With the prior consent of the Minister, the administering body, in the case of a recreation reserve that is vested in the administering body, may from time to time, in the exercise of its functions under [section 40](#DLM444673), to the extent necessary to give effect to the principles set out in [section 17](#DLM444605),—
 
 - (a) lease to any person, body, voluntary organisation, or society (whether incorporated or not) any area set apart under [section 53(1)(h)](#DLM444714) for baths, a camping ground, a parking or mooring place, or other facilities for public recreation or enjoyment. The lease—
   - (i) may require the lessee to construct, develop, control, and manage the baths, camping ground, parking or mooring place, or other facilities for public recreation or enjoyment, or may require the lessee to control and manage those provided by the administering body; and
   - (ii) shall be subject to the further provisions set out in [Schedule 1](#DLM445093) relating to leases of recreation reserves issued pursuant to this paragraph:
 - (b) lease to any voluntary organisation part of the reserve for the erection of stands, pavilions, gymnasiums, and, subject to [sections 44](#DLM444690) and [45](#DLM444693), other buildings and structures associated with and necessary for the use of the reserve for outdoor sports, games, or other recreational activities, or lease to any voluntary organisation any such stands, pavilions, gymnasiums, and, subject to section 44, other buildings or structures already on the reserve, which lease shall be subject to the further provisions set out in [Schedule 1](#DLM445093) relating to leases of recreation reserves issued pursuant to this paragraph:
 
-  provided that a lease granted by the administering body may, with the prior consent of the Minister given on the ground that he considers it to be in the public interest, permit the erection of buildings and structures for sports, games, or public recreation not directly associated with outdoor recreation:
+  provided that a lease granted by the administering body may, with the prior consent of the Minister given on the ground that he or she considers it to be in the public interest, permit the erection of buildings and structures for sports, games, or public recreation not directly associated with outdoor recreation:
 
 - (c) lease to any voluntary organisation the whole or part of the reserve for the playing of any outdoor sport, games, or other recreational activity where the preparation and maintenance of the area for such sport, games, or other recreational activity requires the voluntary organisation to spend a sum of money that in the opinion of the administering body is substantial. The lease shall be subject to the further provisions set out in [Schedule 1](#DLM445093) relating to leases of recreation reserves issued pursuant to this paragraph:
 - (d) grant leases or licences for the carrying on of any trade, business, or occupation on any specified site within the reserve, subject to the provisions set out in [Schedule 1](#DLM445093) relating to leases or licences of recreation reserves issued pursuant to this paragraph:
@@ -1941,12 +1973,12 @@ the prior consent of the Minister shall not be required before the administering
 - Section 54(1)(b) proviso: amended, on 1 July 1996, by [section 8(1)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373384) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(1)(c): amended, on 1 July 1996, by [section 8(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373384) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(1A): inserted, on 1 January 1980, by section 17 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 54(1A)(a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 54(1A)(b): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 54(1A)(a): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 54(1A)(b): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 54(2): amended, on 1 July 1996, by [section 8(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373384) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(2A): inserted, on 1 January 1980, by section 18(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 54(2A)(a): amended, on 1 July 1996, by [section 8(1)(d)](../1996/3-reserves-amendment-act-1996.md#DLM373384) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 54(2A)(b): substituted, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
+- Section 54(2A)(b): replaced, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
 - Section 54(2A)(b): amended, on 1 August 2003, by [section 99](../2003/23-resource-management-amendment-act-2003.md#DLM197003) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 54(3): repealed, on 1 January 1980, by section 20(2) of the Reserves Amendment Act 1979 (1979 No 63).
 
@@ -1983,13 +2015,13 @@ the prior consent of the Minister shall not be required before the administering
 - (f) with the prior consent of the Minister, and subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve, or of any lake, river, or stream within the reserve, do all such things as it considers necessary, including the erection of buildings and structures for public use, to enable the public to obtain the benefit and enjoyment of that sea, lake, river, or stream:
 - (g) with the prior consent of the Minister, set apart and use any part of the reserve as sites for residences for officers or servants of the administering body or for rangers, and for other buildings and structures necessary for the proper and beneficial management, administration, and control of the reserve, and for the protection, maintenance, and well-being of the reserve.
 
-(3) The Minister shall not give his consent under any provision of paragraphs (d) to (g) of subsection (2), unless he is satisfied that the facilities or amenities or buildings or structures referred to in that provision are necessary for the purposes specified in the relevant paragraph and cannot readily be provided outside and in close proximity to the reserve.
+(3) The Minister shall not give his or her consent under any provision of paragraphs (d) to (g) of subsection (2), unless he or she is satisfied that the facilities or amenities or buildings or structures referred to in that provision are necessary for the purposes specified in the relevant paragraph and cannot readily be provided outside and in close proximity to the reserve.
 
 1953 No 69 ss 61A, 61B, 61C; 1956 No 35 s 14; 1958 No 90 ss 2, 3; 1968 No 126 s 4
 
 <details><summary>Amendment history</summary>
 
-- Section 55(1)(d) first proviso: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 55(1)(d) first proviso: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 55(2)(f): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -1998,7 +2030,7 @@ the prior consent of the Minister shall not be required before the administering
 
 #### 56 Leasing powers in respect of scenic reserves
 
-(1) With the prior consent of the Minister, the administering body, in the case of a scenic reserve that is vested in the administering body, may from time to time, in the exercise of its functions under [section 40](#DLM444673), may from time to time, to the extent necessary to give effect to the principles set out in [section 19](#DLM444610),—
+(1) With the prior consent of the Minister, the administering body, in the case of a scenic reserve that is vested in the administering body, may from time to time, in the exercise of its functions under [section 40](#DLM444673), to the extent necessary to give effect to the principles set out in [section 19](#DLM444610),—
 
 - (a) lease to any person, body, voluntary organisation, or society (whether incorporated or not) any area set apart under [section 55(2)(d)](#DLM444730) for baths, a picnic ground, a camping ground, a parking or mooring place, or other facilities or amenities for public recreation and enjoyment. The lease shall be subject to the further provisions set out in [Schedule 1](#DLM445093) relating to leases of scenic reserves:
 - (b) grant leases or licences for the carrying on of any trade, business, or occupation on any specified site within the reserve, subject in the case of any such lease or licence to the provisions set out in [Schedule 1](#DLM445093) relating to scenic reserves:
@@ -2022,7 +2054,7 @@ the prior consent of the Minister shall not be required before the administering
 - Section 56(2): amended, on 1 July 1996, by [section 9(1)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373385) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 56(3): inserted, on 1 January 1980, by section 18(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 56(3)(a): amended, on 1 July 1996, by [section 9(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373385) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 56(3)(b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 56(3)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -2034,7 +2066,7 @@ the prior consent of the Minister shall not be required before the administering
 
 (2) The Minister or the administering body of any nature reserve authorised by the Minister may, by notice in the *Gazette*, declare that access to all or part of any nature reserve in the North Island, South Island, Stewart Island, or Chatham Island (but not any other island of the Chatham group) is permitted without a permit during such times or periods as are specified in the notice, and subject to any other conditions that are specified in the notice.
 
-(3) The Minister or the administering body of any nature reserve authorised by the Minister may, where he considers it necessary for the purposes specified in [section 20(1)](#DLM444612), by notice in the *Gazette*, prohibit the anchoring or mooring of boats within a specified area not more than half a nautical mile of the shore of any island that is wholly or principally a nature reserve, otherwise than in accordance with a permit granted under subsection (7).
+(3) The Minister or the administering body of any nature reserve authorised by the Minister may, where he or she considers it necessary for the purposes specified in [section 20(1)](#DLM444612), by notice in the *Gazette*, prohibit the anchoring or mooring of boats within a specified area not more than half a nautical mile of the shore of any island that is wholly or principally a nature reserve, otherwise than in accordance with a permit granted under subsection (7).
 
 (4) No notice given under subsection (3) shall specify any area that is within a marine reserve constituted under the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837).
 
@@ -2056,7 +2088,7 @@ the prior consent of the Minister shall not be required before the administering
 
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 27 December 1983, by section 6(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 57: replaced, on 27 December 1983, by section 6(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 57(5): amended, on 1 October 2002, by [section 5(3)](../2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
 - Section 57(8): amended, on 10 April 1990, by [section 100](../1990/31-conservation-law-reform-act-1990.md#DLM209165) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -2071,7 +2103,7 @@ The administering body of an historic reserve may from time to time, in the exer
 - (a) appoint officers, servants, and rangers, whether paid or unpaid:
 - (b) with the prior consent of the Minister, set apart and use part of the reserve as sites for residences for officers or servants of the administering body or for rangers, and for other buildings necessary for the proper and beneficial management, protection, and maintenance of the reserve, and for the provision of displays and information for visitors to the reserve:
 
-  provided that the Minister shall not give his consent under this paragraph, unless he is satisfied that the residences or buildings are necessary for the purposes specified in this paragraph and cannot readily be provided outside and in close proximity to the reserve:
+  provided that the Minister shall not give his or her consent under this paragraph, unless he or she is satisfied that the residences or buildings are necessary for the purposes specified in this paragraph and cannot readily be provided outside and in close proximity to the reserve:
 
 - (c) charge such fees for admission to the whole or any part of the reserve, and for the use of amenities and facilities thereon, as the Minister approves:
 - (d) do such other things as may be considered necessary or desirable for the proper and beneficial management, administration, and control of the reserve.
@@ -2099,12 +2131,12 @@ The administering body of an historic reserve may from time to time, in the exer
 <details><summary>Amendment history</summary>
 
 - Section 58A: inserted, on 1 January 1980, by section 19(1) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 58A(1): substituted, on 27 December 1983, by section 7(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 58A(1): replaced, on 27 December 1983, by section 7(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 58A(1): amended, on 1 July 1996, by [section 10(1)(a)](../1996/3-reserves-amendment-act-1996.md#DLM373386) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 58A(2): amended, on 1 July 1996, by [section 10(1)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373386) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 58A(2): amended, on 27 December 1983, by section 7(2) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 58A(3)(a): amended, on 1 July 1996, by [section 10(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373386) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 58A(3)(b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 58A(3)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 58A(3)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -2113,7 +2145,7 @@ The administering body of an historic reserve may from time to time, in the exer
 
 #### 59 Powers in respect of scientific reserves
 
-(1) Where the Minister has issued a notice under [section 21(2)(b)](#DLM444617) prohibiting entry to a scientific reserve or to any part of such a reserve, he may from time to time authorise the administering body, or the Commissioner where there is no administering body, to issue to any person who in the opinion of the administering body or the Commissioner, as the case may be, has the necessary credentials or qualifications a permit affording access to the reserve or to that part for scientific study or for control and management purposes, upon such terms and conditions as the administering body or the Commissioner, as the case may be, may determine.
+(1) Where the Minister has issued a notice under [section 21(2)(b)](#DLM444617) prohibiting entry to a scientific reserve or to any part of such a reserve, he or she may from time to time authorise the administering body, or the Commissioner where there is no administering body, to issue to any person who in the opinion of the administering body or the Commissioner, as the case may be, has the necessary credentials or qualifications a permit affording access to the reserve or to that part for scientific study or for control and management purposes, upon such terms and conditions as the administering body or the Commissioner, as the case may be, may determine.
 
 (2) The administering body of a scientific reserve may from time to time, in the exercise of its functions under [section 40](#DLM444673) and to the extent necessary to give effect to the principles set out in [section 21](#DLM444617),—
 
@@ -2122,7 +2154,7 @@ The administering body of an historic reserve may from time to time, in the exer
 
   provided that the administering body shall not erect any building on the reserve unless it cannot readily be provided outside and in close proximity to the reserve.
 
-(3) The Minister or the administering body of any scientific reserve authorised by the Minister may, where he considers it necessary for the purposes specified in [section 21(1)](#DLM444617), by notice in the *Gazette*, prohibit the anchoring or mooring of boats within a specified area not more than half a nautical mile of the shore of any island that is wholly or principally a scientific reserve, otherwise than in accordance with a permit granted under subsection (7).
+(3) The Minister or the administering body of any scientific reserve authorised by the Minister may, where he or she considers it necessary for the purposes specified in [section 21(1)](#DLM444617), by notice in the *Gazette*, prohibit the anchoring or mooring of boats within a specified area not more than half a nautical mile of the shore of any island that is wholly or principally a scientific reserve, otherwise than in accordance with a permit granted under subsection (7).
 
 (4) No notice given under subsection (3) shall specify any area that is within a marine reserve constituted under the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837).
 
@@ -2136,13 +2168,13 @@ The administering body of an historic reserve may from time to time, in the exer
 
 <details><summary>Amendment history</summary>
 
-- Section 59(3): added, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 59(4): added, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 59(5): added, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 59(3): inserted, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 59(4): inserted, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 59(5): inserted, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 59(5): amended, on 1 October 2002, by [section 5(3)](../2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
-- Section 59(6): added, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 59(7): added, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 59(8): added, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 59(6): inserted, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 59(7): inserted, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 59(8): inserted, on 27 December 1983, by section 8 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 59(8): amended, on 10 April 1990, by [section 102](../1990/31-conservation-law-reform-act-1990.md#DLM209168) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -2177,8 +2209,8 @@ may, subject to the relevant conservation management strategy or conservation ma
 
 <details><summary>Amendment history</summary>
 
-- Section 59A: substituted, on 1 July 1996, by [section 11(1)](../1996/3-reserves-amendment-act-1996.md#DLM373387) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 59A(9): added, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 59A: replaced, on 1 July 1996, by [section 11(1)](../1996/3-reserves-amendment-act-1996.md#DLM373387) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 59A(9): inserted, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
 
 </details>
 
@@ -2233,13 +2265,13 @@ Nothing in this Act shall prevent any airport authority (as defined in the [Airp
 
 (1) The powers, functions, and duties conferred and imposed on an administering body by this Act shall, with respect to any reserve which is not under the control and management of an administering body, be exercised and performed by the Commissioner, who shall have and may exercise over the reserve all the powers of an administering body.
 
-(2) The Commissioner for the land district in which is situated any reserve vested in Her Majesty shall, where not inconsistent with the provisions of this Act, have and may exercise and perform over that reserve all rights, powers, duties, and functions which he has over Crown land.
+(2) The Commissioner for the land district in which is situated any reserve vested in the Sovereign shall, where not inconsistent with the provisions of this Act, have and may exercise and perform over that reserve all rights, powers, duties, and functions which he or she has over Crown land.
 
-(3) If the Director-General considers that a reserve which is not under the control and management of an administering body or of a Minister of the Crown other than the Minister of Conservation would be better administered by the Commissioner for an adjoining land district, or that the whole of such a reserve which is partly situated in 2 or more land districts would be better administered by the Commissioner for one of those districts, he may, by notice in writing, direct that that other Commissioner or, as the case may be, a specified Commissioner shall exercise and perform in respect of that reserve the rights, powers, duties, and functions conferred or imposed by subsections (1) and (2); and he may by like notice revoke or from time to time amend that direction.
+(3) If the Director-General considers that a reserve which is not under the control and management of an administering body or of a Minister of the Crown other than the Minister of Conservation would be better administered by the Commissioner for an adjoining land district, or that the whole of such a reserve which is partly situated in 2 or more land districts would be better administered by the Commissioner for one of those districts, he or she may, by notice in writing, direct that that other Commissioner or, as the case may be, a specified Commissioner shall exercise and perform in respect of that reserve the rights, powers, duties, and functions conferred or imposed by subsections (1) and (2); and he or she may by like notice revoke or from time to time amend that direction.
 
-(4) If the Director-General considers that a reserve which is not under the control and management of an administering body or of a Minister of the Crown other than the Minister of Conservation would be better administered by a committee appointed under [section 9](#DLM444468), he may by notice in writing direct that that committee shall exercise and perform the rights, powers, duties, and functions conferred or imposed on the Commissioner by subsections (1) and (2); and he may by like notice revoke or from time to time amend that direction.
+(4) If the Director-General considers that a reserve which is not under the control and management of an administering body or of a Minister of the Crown other than the Minister of Conservation would be better administered by a committee appointed under [section 9](#DLM444468), he or she may by notice in writing direct that that committee shall exercise and perform the rights, powers, duties, and functions conferred or imposed on the Commissioner by subsections (1) and (2); and he or she may by like notice revoke or from time to time amend that direction.
 
-(5) If the Director-General considers that a reserve which is not under the control and management of an administering body or of a Minister of the Crown other than the Minister of Lands would be better administered by himself, he may, by notice in writing to the Commissioner or Commissioners concerned, assume the rights, powers, duties, and functions conferred or imposed on Commissioners by subsections (1) and (2); and he may, by like notice, relinquish those rights, powers, duties, and functions, which shall thereupon be exercised and performed by a Commissioner in accordance with this section.
+(5) If the Director-General considers that a reserve which is not under the control and management of an administering body or of a Minister of the Crown other than the Minister of Lands would be better administered by himself or herself, he or she may, by notice in writing to the Commissioner or Commissioners concerned, assume the rights, powers, duties, and functions conferred or imposed on Commissioners by subsections (1) and (2); and he or she may, by like notice, relinquish those rights, powers, duties, and functions, which shall thereupon be exercised and performed by a Commissioner in accordance with this section.
 
 1953 No 69 ss 25, 52
 
@@ -2325,7 +2357,7 @@ provided that no such club shall be entitled to use the reserve unless it consis
 (1) The administering body may from time to time lease the whole or any part of a recreation reserve set apart for racecourse purposes at such rent and on such conditions, not inconsistent with the purposes of the reserve, as it thinks reasonable—
 
 - (a) to any person for any term or terms of years not exceeding 7 years at any one time:
-- (b) with the prior consent of the Minister and subject to such conditions as he prescribes, to any racing club for a term of years not exceeding 33 years, with or without provision for renewal for 1 or more further similar terms.
+- (b) with the prior consent of the Minister and subject to such conditions as he or she prescribes, to any racing club for a term of years not exceeding 33 years, with or without provision for renewal for 1 or more further similar terms.
 
 (2) The powers of leasing conferred by this section are in addition to and not in substitution for the power of leasing conferred by [sections 54](#DLM444717) and [73](#DLM444792).
 
@@ -2351,12 +2383,13 @@ provided that no such club shall be entitled to use the reserve unless it consis
 
 #### 69 Annual statement of accounts and report
 
-Every administering body of a recreation reserve set apart for racecourse purposes shall, within 1 month after the close of each financial year of that body, prepare and submit to the Auditor-General for audit the statements specified in [section 88](#DLM444949), together with the report referred to in that section.
+Every administering body of a recreation reserve set apart for racecourse purposes shall, within 5 months after the close of each financial year of that body, prepare and submit to the Auditor-General for audit the statements specified in [section 88](#DLM444949), together with the report referred to in that section.
 
 1953 No 69 s 39
 
 <details><summary>Amendment history</summary>
 
+- Section 69: amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 69: amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
@@ -2367,7 +2400,7 @@ Every administering body of a recreation reserve set apart for racecourse purpos
 
 (1) The provisions of any Act of the Parliament of New Zealand or of any Provincial Ordinance or of any Crown grant dealing with or referring to any racecourse reserve, shall, so far as they may be inconsistent with this Act, be read subject to this Act, and the powers conferred by [sections 65 to 69](#DLM444778) on the administering body of a recreation reserve set apart for racecourse purposes are hereby likewise conferred on any bodies or persons having control of any such reserve as aforesaid.
 
-(2) Notwithstanding anything to the contrary in any other Act or Provincial Ordinance, the Minister may from time to time, by notice under his hand, appoint members of the administering body of a recreation reserve set apart for racecourse purposes to fill any vacancies.
+(2) Notwithstanding anything to the contrary in any other Act or Provincial Ordinance, the Minister may from time to time, by notice under his or her hand, appoint members of the administering body of a recreation reserve set apart for racecourse purposes to fill any vacancies.
 
 1953 No 69 s 40
 
@@ -2442,7 +2475,7 @@ provided that where in the case of a recreation reserve or local purpose reserve
 - Section 73(3): amended, on 1 July 1996, by [section 12(1)](../1996/3-reserves-amendment-act-1996.md#DLM373388) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 73(3A): inserted, on 1 July 1996, by [section 12(2)](../1996/3-reserves-amendment-act-1996.md#DLM373388) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 73(4): amended, on 1 July 1996, by [section 12(3)](../1996/3-reserves-amendment-act-1996.md#DLM373388) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 73(6): substituted, on 1 July 1996, by [section 12(4)](../1996/3-reserves-amendment-act-1996.md#DLM373388) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 73(6): replaced, on 1 July 1996, by [section 12(4)](../1996/3-reserves-amendment-act-1996.md#DLM373388) of the Reserves Amendment Act 1996 (1996 No 3).
 
 </details>
 
@@ -2485,7 +2518,7 @@ provided that a licence to occupy any historic, scenic, or scientific reserve, o
 - Section 74(1)(aa): inserted, on 1 July 1996, by [section 13(2)](../1996/3-reserves-amendment-act-1996.md#DLM373389) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 74(3): amended, on 1 July 1996, by [section 13(3)](../1996/3-reserves-amendment-act-1996.md#DLM373389) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 74(3): amended, on 27 December 1983, by section 9(2) of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 74(3A): substituted, on 1 July 1996, by [section 13(4)](../1996/3-reserves-amendment-act-1996.md#DLM373389) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 74(3A): replaced, on 1 July 1996, by [section 13(4)](../1996/3-reserves-amendment-act-1996.md#DLM373389) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 74(3B): inserted, on 1 July 1996, by [section 13(5)](../1996/3-reserves-amendment-act-1996.md#DLM373389) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 74(4): amended, on 20 April 2010, by [section 4](../2010/20-reserves-amendment-act-2010.md#DLM2853507) of the Reserves Amendment Act 2010 (2010 No 20).
 
@@ -2506,7 +2539,7 @@ the administering body may, with the prior consent of the Minister, afforest, or
 
 provided that before commencing to afforest or entering into a contract for the afforestation of the reserve or any part of the reserve, the administering body shall give public notice in accordance with [section 119](#DLM445069) specifying the afforestation intended to be carried out, and shall give full consideration in accordance with [section 120](#DLM445072) to all objections against and submissions in relation to the proposed afforestation received pursuant to the said section 120.
 
-(2) The Minister may decline to give his consent under this section if for any reason he considers it to be in the public interest, and he shall not give his consent unless he is satisfied that the administering body or, as the case may be, the contractor has the financial resources and managerial ability to carry out the afforestation, and has provided or will provide adequate safeguards to prevent the destruction of or damage to any natural, scenic, historic, cultural, archaeological, biological, geological, or other scientific features or indigenous flora and fauna.
+(2) The Minister may decline to give his or her consent under this section if for any reason he or she considers it to be in the public interest, and he or she shall not give his or her consent unless he or she is satisfied that the administering body or, as the case may be, the contractor has the financial resources and managerial ability to carry out the afforestation, and has provided or will provide adequate safeguards to prevent the destruction of or damage to any natural, scenic, historic, cultural, archaeological, biological, geological, or other scientific features or indigenous flora and fauna.
 
 ### Protected private land, and conservation covenants
 
@@ -2514,13 +2547,13 @@ provided that before commencing to afforest or entering into a contract for the 
 
 #### 76 Declaration of protected private land
 
-(1) The owner of any private land or the lessee of any Crown land may at any time apply to the Minister for his land or any part thereof to be declared to be protected private land under and subject to the terms of any agreement entered into between the owner or lessee and the Minister.
+(1) The owner of any private land or the lessee of any Crown land may at any time apply to the Minister for his or her land or any part thereof to be declared to be protected private land under and subject to the terms of any agreement entered into between the owner or lessee and the Minister.
 
 (2) The Minister, if satisfied that the land possesses such qualities of natural, scientific, scenic, historic, cultural, archaeological, geological, or other interest that its protection is desirable in the public interest, or that rare species of indigenous flora or fauna are on the land, and the preservation of such flora and fauna is in the public interest, and that the land is sufficiently fenced or is otherwise protected from damage by stock, may, by notice in the *Gazette*, declare the land to be protected private land for nature, scenic, historic, or scientific purposes, having regard to the provisions of [sections 18 to 21](#DLM444607) relating to the classification of historic, scenic, nature, and scientific reserves, and may in like manner revoke any such declaration.
 
 (3) While that declaration remains in force, [sections 93 to 105](#DLM444968) shall, as far as they are applicable, and with the necessary modifications, apply to the protected private land in all respects as if it were a nature, scenic, historic, or scientific reserve, as the case may be, notwithstanding that the land comprised therein or, as the case may be, the interest of the lessee or licensee may be sold or otherwise disposed of:
 
-provided that in their application to any protected private land [sections 93 to 105](#DLM444968) shall be read subject to any agreement between the owner or lessee of the land and the Minister reserving to the owner or lessee or his successors in title the right to do any act or thing forbidden by this Act.
+provided that in their application to any protected private land [sections 93 to 105](#DLM444968) shall be read subject to any agreement between the owner or lessee of the land and the Minister reserving to the owner or lessee or his or her successors in title the right to do any act or thing forbidden by this Act.
 
 (4) Unless the agreement between the Minister and the owner or lessee or licensee of the land specifically provides otherwise, the agreement shall, when the notice under subsection (2) has been recorded against the title, be binding on the successors in title of that owner or lessee.
 
@@ -2528,7 +2561,7 @@ provided that in their application to any protected private land [sections 93 to
 
 (6) The District Land Registrar, on the application of the Commissioner, shall enter in the appropriate folium of the register relating to the land that is declared to be protected private land a notification thereof.
 
-(7) The Minister may, with the consent of the owner or lessee, as the case may be, from time to time take such steps as he thinks necessary or desirable for the management and preservation of any protected private land, and cause such steps to be taken as in the Minister's opinion are necessary to make it readily accessible, under proper conditions, to the public.
+(7) The Minister may, with the consent of the owner or lessee, as the case may be, from time to time take such steps as he or she thinks necessary or desirable for the management and preservation of any protected private land, and cause such steps to be taken as in the Minister's opinion are necessary to make it readily accessible, under proper conditions, to the public.
 
 1953 No 69 ss 58, 65, 68; 1966 No 26 s 3
 
@@ -2563,8 +2596,8 @@ provided that in their application to any such land or interest [sections 93 to 
 <details><summary>Amendment history</summary>
 
 - Section 77(1): amended, on 1 January 1980, by section 22 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 77(1) proviso: substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 77(5): substituted, on 25 November 1994, by section 5 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 77(1) proviso: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 77(5): replaced, on 25 November 1994, by section 5 of the Reserves Amendment Act 1994 (1994 No 110).
 
 </details>
 
@@ -2601,7 +2634,7 @@ provided that in their application to any such land or interest [sections 93 to 
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 24 March 1993, by section 3 of the Reserves Amendment Act 1993 (1993 No 8).
-- Section 77A(4): substituted, on 25 November 1994, by section 6 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 77A(4): replaced, on 25 November 1994, by section 6 of the Reserves Amendment Act 1994 (1994 No 110).
 
 </details>
 
@@ -2720,8 +2753,8 @@ An administering body (not being a local authority) may in any financial year ex
 <details><summary>Amendment history</summary>
 
 - Section 82(1): amended (with effect on 1 April 1978), on 20 October 1978, by section 3(1) of the Reserves Amendment Act 1978 (1978 No 121).
-- Section 82(2): substituted (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).
-- Section 82(3): added (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).
+- Section 82(2): replaced (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).
+- Section 82(3): inserted (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).
 
 </details>
 
@@ -2740,7 +2773,7 @@ Notwithstanding anything to the contrary in this Part, the Minister may, with th
 - (a) direct that any money received, whether before or after the commencement of this Act, in respect of that reserve be applied in managing, administering, maintaining, protecting, improving, and developing any other specified reserve or for the acquisition or taking on lease of land for the purpose of a reserve, whether as an addition to that reserve or not, or as consideration for a conservation covenant; or
 - (b) direct that any money received after the commencement of this Act in respect of any reserve shall be applied as aforesaid for any specified period for the purposes of any other reserve or for the acquisition or leasing of other land as aforesaid or as consideration for any conservation covenant:
 
-provided that where money is received in respect of a reserve which is not under the control and management of an administering body, the Minister may direct that the money be applied for such purposes specified in the foregoing provisions of this section as the Minister in his sole discretion directs.
+provided that where money is received in respect of a reserve which is not under the control and management of an administering body, the Minister may direct that the money be applied for such purposes specified in the foregoing provisions of this section as the Minister in his or her sole discretion directs.
 
 1953 No 69 s 75; 1964 No 108 s 3
 
@@ -2752,7 +2785,7 @@ provided that where money is received in respect of a reserve which is not under
 
 - (a) consents to the application of that money for those purposes; and
 - (b) agrees either—
-  - (i) to permit the land to be used for any of the purposes defined in the classification of reserves in [section 16](#DLM444492) on such terms and conditions as have been agreed on between himself and the administering body or, as the case may be, the Minister; or
+  - (i) to permit the land to be used for any of the purposes defined in the classification of reserves in [section 16](#DLM444492) on such terms and conditions as have been agreed on between himself or herself and the administering body or, as the case may be, the Minister; or
   - (ii) to co-operate in a scheme for the preservation or restoration of the character or amenity of a district or an environment.
 
 (2) Any agreement under subsection (1) may provide for the payment by the administering body or, as the case may be, the Crown, of all or part of the reasonable legal expenses incurred by the owner, trustee, or controlling authority in connection with the agreement, and for the payment of a reasonable sum, whether by way of annual fee or otherwise, for the use of the land in accordance with the agreement.
@@ -2761,7 +2794,7 @@ provided that where money is received in respect of a reserve which is not under
 
 <details><summary>Amendment history</summary>
 
-- Section 85(2): substituted, on 1 January 1980, by section 23 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 85(2): replaced, on 1 January 1980, by section 23 of the Reserves Amendment Act 1979 (1979 No 63).
 
 </details>
 
@@ -2812,25 +2845,42 @@ the Minister may, by agreement with the owner, contribute towards the payment, o
 
 <a id="DLM444949"></a>
 
-#### 88 Annual statement and audit of accounts
+#### 88 Financial statements and audit
 
-(1) Subject to subsections (4) and (6), within 1 month after the close of each financial year ending with 30 June, every administering body, not being a board, shall cause to be prepared and submitted to the Auditor-General for audit a statement of accounts (including a statement of assets and liabilities, a receipts and payments account, and such other statements as may be required by the Auditor-General), and showing fully the financial position of the administering body at the close of the year.
+(1) Every administering body, not being a board, must ensure that, within 5 months after the end of the financial year ending on 30 June, financial statements are—
 
-(2) The [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) applies with respect to the audit of the accounts of every such administering body, as if it were a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of that Act.
+- (a) completed in relation to the administering body and that financial year; and
+- (b) dated and signed on behalf of the administering body by 2 members or officers of the body; and
+- (c) submitted to the Auditor-General for audit.
+
+(1A) The financial statements must be prepared in accordance with,—
+
+- (a) in the case of a specified not-for-profit entity, generally accepted accounting practice; or
+- (b) in any other case, either generally accepted accounting practice or a non-GAAP standard that applies for the purposes of this section.
+
+(1B) Subsection (1) is subject to subsection (4).
+
+(2) The [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) applies with respect to the audit of the financial statements of every such administering body, as if it were a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of that Act.
 
 (3) A copy of every such statement shall be submitted to the Commissioner for transmission to the Minister, accompanied by a report as to the operations of the administering body for the year.
 
-(4) If a local authority is the administering body of a reserve, it shall not be required to submit that statement and report to the Minister, unless the terms of vesting or control and management so require.
+(4) If a local authority is the administering body of a reserve, it shall not be required to submit those financial statements and report to the Minister, unless the terms of vesting or control and management so require.
 
-(5) Where a local authority is the administering body, the statements required by this section shall be incorporated in the annual accounts of the local authority, and the time for preparation and submission of the accounts required by this section shall be deemed to have been amended accordingly.
+(5) Where a local authority is the administering body, the statements required by this section shall be incorporated in the annual financial statements of the local authority, and the time for preparation and submission of the financial statements required by this section shall be deemed to have been amended accordingly.
 
 (6) For the purposes of this section, the period commencing on 1 April 1992 and ending with 30 June 1993 shall be deemed to be a financial year.
 
 <details><summary>Amendment history</summary>
 
-- Section 88: substituted, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
-- Section 88(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 88(2): substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 88: replaced, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
+- Section 88 heading: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 88(1): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 88(1A): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 88(1B): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 88(2): replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 88(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 88(4): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 88(5): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -2838,7 +2888,7 @@ the Minister may, by agreement with the owner, contribute towards the payment, o
 
 #### 88A Crown entities
 
-(1) Every board is, for the purposes of [subpart 2](../1989/44-public-finance-act-1989.md#DLM162719) of Part 5 of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act.
+(1) Every board is, for the purposes of [subpart 2](../1989/44-public-finance-act-1989.md#DLM162719) of Part 5 of the Public Finance Act 1989, an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act.
 
 (2) Every board is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
@@ -2846,7 +2896,7 @@ the Minister may, by agreement with the owner, contribute towards the payment, o
 
 - Section 88A: inserted, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
 - Section 88A(1): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 88A(2): substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 88A(2): replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -2857,7 +2907,7 @@ the Minister may, by agreement with the owner, contribute towards the payment, o
 (1) Where—
 
 - (a) any local authority is the administering body of any reserve; or
-- (b) any member of a local authority is by virtue of his office a member of the administering body of any reserve; or
+- (b) any member of a local authority is by virtue of his or her office a member of the administering body of any reserve; or
 - (c) any reserve is generally used by the inhabitants of the district of a local authority,—
 
 the local authority may from time to time apply money in its general fund or account, or make advances from that fund or account to the administering body of the reserve upon such terms and conditions as it thinks fit, towards the management, improvement, maintenance, and protection of that reserve or any other reserve, notwithstanding that the reserve may be situate outside the district of the local authority, and neither the local authority nor the administering body shall require further authority to enter into any such arrangement.
@@ -2909,7 +2959,7 @@ provided that every such debit balance shall be cleared within a period of 2 yea
 The administering body, in the case of a reserve vested in that administering body, may in respect of any lease or licence granted under this Act—
 
 - (a) from time to time during the currency of the lease or licence, reduce the rent to be paid thereunder during the remainder or any part of the remainder of the term:
-- (b) from time to time during the currency or after the determination of the lease or licence compromise with the lessee or licensee for any rent due by him.
+- (b) from time to time during the currency or after the determination of the lease or licence compromise with the lessee or licensee for any rent due by him or her.
 
 1953 No 69 s 81
 
@@ -2930,19 +2980,19 @@ The administering body, in the case of a reserve vested in that administering bo
 
 #### 93 Powers of constables, rangers, and other officers
 
-(1) Any officer may summarily interfere to prevent any actual or attempted breach of this Act or of any regulation or bylaw thereunder, and he may require any person found offending to desist from the offence. If any person when so required continues the offence, he commits a further offence against this Act.
+(1) Any officer may summarily interfere to prevent any actual or attempted breach of this Act or of any regulation or bylaw thereunder, and he or she may require any person found offending to desist from the offence. If any person when so required continues the offence, he or she commits a further offence against this Act.
 
-(2) It shall be lawful for an officer to require any person found offending against this Act or any regulation or bylaw made under this Act to disclose his true first name, surname, and place of abode, and if that person, when so required,—
+(2) It shall be lawful for an officer to require any person found offending against this Act or any regulation or bylaw made under this Act to disclose his or her true first name, surname, and place of abode, and if that person, when so required,—
 
-- (a) refuses to disclose his true first name, surname, or place of abode; or
+- (a) refuses to disclose his or her true first name, surname, or place of abode; or
 - (b) gives a false name or address; or
-- (c) gives a description of his place of abode that is illusory for the purpose of discovery,—
+- (c) gives a description of his or her place of abode that is illusory for the purpose of discovery,—
 
 he commits an offence against this Act, and may be arrested without warrant by any constable.
 
 (3) Any person arrested under subsection (2) shall be brought before a court, as soon as possible, to be dealt with according to law.
 
-(4) The production by any officer of his warrant, instrument of appointment, or other written evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by this section.
+(4) The production by any officer of his or her warrant, instrument of appointment, or other written evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by this section.
 
 (5) In this section, **officer** means—
 
@@ -2986,10 +3036,10 @@ provided that nothing in any authorisation by the Minister or the Commissioner o
 - (a) when required by notice from the Minister or the Commissioner or the administering body to remove any animal from a reserve, fails to do so within the period specified in the notice; or
 - (b) being the driver of any vehicle or the pilot of any aircraft or the person in charge of any boat or hovercraft that is illegally on a reserve, fails or refuses to remove it from the reserve when so requested by any officer as defined in [section 93(5)](#DLM444968); or
 - (c) without a concession, lease, licence, permit, or other right or authority, does or causes to be done any act, matter, or thing for which a lease, licence, permit, or other right or authority is required by this Act or by any regulations under this Act; or
-- (d) not being an officer of the Department or a ranger, acting in either case in the course of his official duties, enters any nature reserve in breach of [section 20(2)(c)](#DLM444612), or in breach of any condition imposed in any permit granted or notice given under [section 57](#DLM444740); or
+- (d) not being an officer of the Department or a ranger, acting in either case in the course of his or her official duties, enters any nature reserve in breach of [section 20(2)(c)](#DLM444612), or in breach of any condition imposed in any permit granted or notice given under [section 57](#DLM444740); or
 - (da) being a person in charge of any boat, anchors or moors that boat in breach of a notice given under [section 57(3)](#DLM444740) or [section 59(3)](#DLM444755) or in breach of any permit granted under section 57(7) or section 59(7); or
 - (e) while any scientific reserve or any part of such a reserve is subject to a notice under [section 21(2)(b)](#DLM444617) prohibiting entry—
-  - (i) not being an officer of the Department or a ranger, acting in either case in the course of his official duties, or not being the holder of a permit issued under [section 59](#DLM444755), enters the reserve or that part, as the case may be, in breach of the said section 59; or
+  - (i) not being an officer of the Department or a ranger, acting in either case in the course of his or her official duties, or not being the holder of a permit issued under [section 59](#DLM444755), enters the reserve or that part, as the case may be, in breach of the said section 59; or
   - (ii) being the holder of such a permit, does not comply with any term or condition of the permit; or
 - (f) counterfeits or without due authority issues any concession, lease, licence, permit, or other authority required by this Act or by any regulations under this Act; or
 - (g) unlawfully alters, obliterates, defaces, pulls up, removes, interferes with, or destroys any boundary marks, or any stamp, mark, sign, poster, licence, lease, permit, or other right or authority issued by the Minister or the Commissioner or an administering body.
@@ -3008,7 +3058,7 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 
 (5) Where any person commits an offence against subsection (1)(j), the Minister or the Commissioner or the administering body, as the case may be, may cause the removal of any objects deposited or thrown in breach of that subsection, and the cost of that removal shall be assessed by a District Court Judge and shall be recoverable from that person in like manner as a fine.
 
-(6) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence, pay twice the full market value of any substance removed from the reserve or pay for the damage done to the reserve, or to any forest, wood, timber, flax, or scrub growing or being thereon; and, in the case of an offence against subsection (1)(a), for the cost of extinguishing the fire and the expenses incurred in investigating the origin of the fire. That value or damage or cost shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine. The full market value shall be deemed to be that amount which the Crown would have received by way of purchase price if the Crown had removed the substance from the reserve and offered it for sale on reasonable terms.
+(6) Any person convicted of an offence under this section shall, in addition to any penalty for which he or she may be liable for the offence, pay twice the full market value of any substance removed from the reserve or pay for the damage done to the reserve, or to any forest, wood, timber, flax, or scrub growing or being thereon; and, in the case of an offence against subsection (1)(a), for the cost of extinguishing the fire and the expenses incurred in investigating the origin of the fire. That value or damage or cost shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine. The full market value shall be deemed to be that amount which the Crown would have received by way of purchase price if the Crown had removed the substance from the reserve and offered it for sale on reasonable terms.
 
 1953 No 69 s 84(1)–(5); 1968 No 134 s 17(2)
 
@@ -3017,10 +3067,10 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 - Section 94(1)(f): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 94(1)(h): amended, on 1 July 1996, by [section 15(2)](../1996/3-reserves-amendment-act-1996.md#DLM373391) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(1)(j): amended, on 2 November 1979, by [section 22(3)](../1979/41-litter-act-1979.md#DLM33491) of the Litter Act 1979 (1979 No 41).
-- Section 94(1)(ka): substituted, on 1 July 1996, by [section 15(1)](../1996/3-reserves-amendment-act-1996.md#DLM373391) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 94(1)(ka): replaced, on 1 July 1996, by [section 15(1)](../1996/3-reserves-amendment-act-1996.md#DLM373391) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(1)(kb): inserted, on 1 July 1996, by [section 15(1)](../1996/3-reserves-amendment-act-1996.md#DLM373391) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(2)(c): amended, on 1 July 1996, by [section 15(3)(a)](../1996/3-reserves-amendment-act-1996.md#DLM373391) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 94(2)(d): substituted, on 27 December 1983, by section 11 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 94(2)(d): replaced, on 27 December 1983, by section 11 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 94(2)(da): inserted, on 27 December 1983, by section 11 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 94(2)(f): amended, on 1 July 1996, by [section 15(3)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373391) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(3): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -3035,7 +3085,7 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 
 #### 95 Seizure and forfeiture of property
 
-(1) Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in [section 94(1)(f)](#DLM444971), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in [section 93(5)](#DLM444968), if he has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act.
+(1) Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in [section 94(1)(f)](#DLM444971), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in [section 93(5)](#DLM444968), if he or she has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act.
 
 (2) If no proceedings are taken in respect of that offence within 6 months after that seizure, or if in proceedings taken within that period the charge is dismissed, then, despite [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012,—
 
@@ -3053,12 +3103,12 @@ provided that nothing in any such authorisation shall be deemed to authorise any
   - (ii) in any other case, it shall be delivered to the person who is entitled to its custody pursuant to the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115):
 - (c) in the case of any other property, it shall be deemed to be forfeited to the administering body, or to the Crown if there is no administering body, and shall be disposed of as the administering body or, if there is no administering body, the Commissioner, directs.
 
-(4) Where any person is convicted of an offence against this Act, the court may order that any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, taken by the defendant in the course of committing the offence and still in his possession or in the possession of any other person on his behalf shall—
+(4) Where any person is convicted of an offence against this Act, the court may order that any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, taken by the defendant in the course of committing the offence and still in his or her possession or in the possession of any other person on his or her behalf shall—
 
-- (a) in the case of any protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, be forfeited to the Crown, and the property shall be deemed to be forfeited to the Crown accordingly and shall forthwith be delivered to the Director-General by the defendant or person holding it on his behalf, and shall be dealt with pursuant to the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
-- (b) in the case of any other property, be forfeited to the administering body, or to the Crown if there is no administering body, and the property shall be deemed to be forfeited to the administering body or to the Crown, as the case may be, accordingly, and shall forthwith be delivered to the administering body, or, if there is no administering body, to the Commissioner, by the defendant or person holding it on his behalf, and shall be disposed of as the administering body or the Commissioner directs.
+- (a) in the case of any protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, be forfeited to the Crown, and the property shall be deemed to be forfeited to the Crown accordingly and shall forthwith be delivered to the Director-General by the defendant or person holding it on his or her behalf, and shall be dealt with pursuant to the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
+- (b) in the case of any other property, be forfeited to the administering body, or to the Crown if there is no administering body, and the property shall be deemed to be forfeited to the administering body or to the Crown, as the case may be, accordingly, and shall forthwith be delivered to the administering body, or, if there is no administering body, to the Commissioner, by the defendant or person holding it on his or her behalf, and shall be disposed of as the administering body or the Commissioner directs.
 
-(5) All buildings, signs, hoardings, or apparatus erected on any reserve without the consent in writing of the Minister or the administering body shall be deemed to be forfeited to the Crown or, as the case may be, the administering body, and shall be disposed of by the Commissioner or that body in such manner as he or it thinks fit.
+(5) All buildings, signs, hoardings, or apparatus erected on any reserve without the consent in writing of the Minister or the administering body shall be deemed to be forfeited to the Crown or, as the case may be, the administering body, and shall be disposed of by the Commissioner or that body in such manner as he or she or it thinks fit.
 
 (6) Any firearm, trap, net, or other like object found illegally in the possession of any person in any reserve, and any tool or instrument or other equipment found in the possession of any person in any reserve and used in committing an offence in the reserve may be seized by any officer (within the meaning of [section 93(5)](#DLM444968)).
 
@@ -3098,14 +3148,14 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 (1) All cattle, sheep, horses, or other animals of any kind whatsoever which are unbranded and have no reputed owner and are found trespassing on a reserve—
 
 - (a) may be seized by any person generally or specifically authorised in writing in that behalf by the administering body of the reserve or, if the reserve is not under the control and management of an administering body, by any person similarly authorised by the Commissioner; and
-- (b) shall thereupon be deemed to be forfeited to the administering body or the Crown, as the case may be, and the administering body or the Commissioner may cause them to be destroyed, sold, or otherwise disposed of as it or he thinks fit.
+- (b) shall thereupon be deemed to be forfeited to the administering body or the Crown, as the case may be, and the administering body or the Commissioner may cause them to be destroyed, sold, or otherwise disposed of as it or he or she thinks fit.
 
 (2) Where cattle, sheep, horses, or other animals of any kind whatsoever which are branded or which have a reputed owner are found trespassing on a reserve,—
 
 - (a) the administering body of the reserve or, if the reserve is not under the control and management of an administering body, the Commissioner may issue once a week for 2 consecutive weeks, in some newspaper circulating in the locality, a notice calling on the owner or reputed owner to remove the cattle, sheep, horses, or other animals from the reserve, or from any other place to which they may have been transferred pending their removal by the owner or their disposal pursuant to the provisions of this subsection, and giving warning that if they are not removed within 14 days from the date of the first notice they will be destroyed, sold, or otherwise disposed of; and
 - (b) if any such cattle, sheep, horses, or other animals are not removed within the time mentioned in the notice, the administering body or the Commissioner, as the case may be, may cause them to be destroyed, sold, or otherwise disposed of, and no liability shall attach to the administering body or the Crown or the Commissioner or any other person for any damage occasioned thereby.
 
-(3) Any person convicted of an offence against [section 94(1)(b)](#DLM444971) shall, in addition to any penalty for which he may be liable for that offence, pay any costs incurred by the administering body or the Commissioner in advertising or issuing notices calling on the owner or reputed owner of the cattle, sheep, horses, or other animals to remove them from the reserve, and the expenses of mustering, destroying, selling, or otherwise disposing of the said stock and the value of any damage done to the reserve. The costs incurred or value of damage shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
+(3) Any person convicted of an offence against [section 94(1)(b)](#DLM444971) shall, in addition to any penalty for which he or she may be liable for that offence, pay any costs incurred by the administering body or the Commissioner in advertising or issuing notices calling on the owner or reputed owner of the cattle, sheep, horses, or other animals to remove them from the reserve, and the expenses of mustering, destroying, selling, or otherwise disposing of the said stock and the value of any damage done to the reserve. The costs incurred or value of damage shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
 
 (4) Nothing in this section applies to wild animals (as defined in [section 2](111-wild-animal-control-act-1977.md#DLM16628) of the Wild Animal Control Act 1977).
 
@@ -3115,7 +3165,7 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 
 - Section 96(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 96(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 96(4): added, on 25 November 1994, by section 7 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 96(4): inserted, on 25 November 1994, by section 7 of the Reserves Amendment Act 1994 (1994 No 110).
 
 </details>
 
@@ -3146,7 +3196,7 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 Every person commits an offence against this Act who—
 
 - (a) personates or falsely pretends to be a ranger or an employee of the Crown or of any administering body; or
-- (b) offers violence to, or assaults, obstructs, or threatens, or attempts to intimidate, or uses abusive or threatening language or behaves in a threatening manner to, any ranger or employee of the Crown or of any administering body while that ranger or employee is acting in the exercise of his powers or the discharge of his duties under this Act; or
+- (b) offers violence to, or assaults, obstructs, or threatens, or attempts to intimidate, or uses abusive or threatening language or behaves in a threatening manner to, any ranger or employee of the Crown or of any administering body while that ranger or employee is acting in the exercise of his or her powers or the discharge of his or her duties under this Act; or
 - (c) gives, or agrees to give, or offers to any such ranger or employee of the Crown or of any administering body any gift or consideration as an inducement or reward for any act done or to be done or any forbearance observed or to be observed, or any favour shown or to be shown by that ranger or employee, or who, being a ranger or employee of the Crown or a member, ranger, or employee of any administering body, accepts or agrees to accept or solicits any such gift or consideration as aforesaid.
 
 1953 No 69 s 86
@@ -3167,17 +3217,17 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 
 #### 100 Stopping and searching of boats
 
-(1) Any officer who has good cause to suspect that an offence against this Act or any regulations made under [section 123](#DLM445089) or any bylaw made under [section 106](#DLM445028) has been committed on or from or in respect of any boat or by any person on any boat, he may, while that boat is within the territorial sea of New Zealand (as defined in [section 3](28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977),—
+(1) Any officer who has good cause to suspect that an offence against this Act or any regulations made under [section 123](#DLM445089) or any bylaw made under [section 106](#DLM445028) has been committed on or from or in respect of any boat or by any person on any boat, he or she may, while that boat is within the territorial sea of New Zealand (as defined in [section 3](28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977),—
 
 - (a) stop, board, and search the boat; and
-- (b) inspect, seize, and detain any specimens of flora or fauna or rock mineral or soil or protected New Zealand objects on board which he has good cause to suspect of having been taken from a reserve; and
-- (c) arrest without warrant any person whom he has good cause to suspect of having committed such an offence.
+- (b) inspect, seize, and detain any specimens of flora or fauna or rock mineral or soil or protected New Zealand objects on board which he or she has good cause to suspect of having been taken from a reserve; and
+- (c) arrest without warrant any person whom he or she has good cause to suspect of having committed such an offence.
 
 (2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of any entry, search, or seizure conducted under this section.
 
-(3) The production by any officer referred to in paragraph (b) or paragraph (c) or paragraph (d) of subsection (7) of his warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
+(3) The production by any officer referred to in paragraph (b) or paragraph (c) or paragraph (d) of subsection (7) of his or her warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
 
-(4) Where an officer arrests any person under subsection (1)(c), he shall cause that person to be brought before a court as soon as possible, to be dealt with according to law.
+(4) Where an officer arrests any person under subsection (1)(c), he or she shall cause that person to be brought before a court as soon as possible, to be dealt with according to law.
 
 (5) Without limiting the provisions of [section 98](#DLM445001), any person who in any way prevents or hinders any officer or any assistant of any officer in exercising any power conferred by this section commits an offence against this Act.
 
@@ -3210,9 +3260,9 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 
 (1) Where any boat is found in circumstances such that any person who is an officer within the meaning of [section 100](#DLM445003) (in this section called **the officer**) has good cause to suspect that the person in charge of the boat is committing an offence against paragraph (d) or paragraph (da) of section 94(2) and the officer has good cause to suspect that the person in charge of the vessel is likely to continue to commit the offence or is likely to commit a further offence against those provisions, the officer may, while the boat is within the territorial sea of New Zealand (as defined in [section 3](28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977), seize the boat and remove it to the nearest practicable port or place of safe anchorage, or to a safe position more than half a nautical mile from the shore of the reserve.
 
-(2) Any officer may exercise the powers conferred on him by subsection (1) with the aid of such assistants as he considers to be necessary for the purpose.
+(2) Any officer may exercise the powers conferred on him or her by subsection (1) with the aid of such assistants as he or she considers to be necessary for the purpose.
 
-(3) The production by any officer of his warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
+(3) The production by any officer of his or her warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
 
 (4) Without limiting the provisions of [section 98](#DLM445001), any person who in any way prevents or hinders any officer or any assistant of any officer in exercising any power conferred by this section commits an offence against this Act.
 
@@ -3229,7 +3279,7 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 
 (1) All charging documents in respect of offences against this Act or any regulations or bylaws under it must be filed in the name of—
 
-- (a) the Commissioner, or some person appointed by him or by the Minister, in any case where the reserve is vested in the Crown and an administering body has not been appointed to control and manage the reserve; or
+- (a) the Commissioner, or some person appointed by him or her or by the Minister, in any case where the reserve is vested in the Crown and an administering body has not been appointed to control and manage the reserve; or
 - (b) the principal administrative officer or chief executive of any administering body in which any reserve is vested or which has been appointed to control and manage any reserve, or some other person appointed in writing in that behalf by that administering body; or
 - (c) some person appointed by a Minister of the Crown other than the Minister of Conservation where that other Minister has been appointed to control and manage the reserve under [section 22](#DLM444621) or [section 36](#DLM444664).
 
@@ -3255,7 +3305,7 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 
 (1) In every case where under [section 94](#DLM444971) wilful intent must be shown, that intent shall be presumed until the contrary is shown.
 
-(2) If within a reserve or in its vicinity any person is found in possession of any wood, tree, shrub, fern, plant, stone, mineral, bird, egg, nest, animal, taonga tūturu, relic, or any part of any such thing, and, upon being thereunto required by any constable or ranger or any employee of the Crown or of any administering body employed in the reserve or by any ranger appointed under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), fails or refuses to give a satisfactory account of the manner in which he became possessed of the same, he shall be deemed to have wilfully removed or taken the same in breach of this Act, unless he satisfies the court to the contrary.
+(2) If within a reserve or in its vicinity any person is found in possession of any wood, tree, shrub, fern, plant, stone, mineral, bird, egg, nest, animal, taonga tūturu, relic, or any part of any such thing, and, upon being thereunto required by any constable or ranger or any employee of the Crown or of any administering body employed in the reserve or by any ranger appointed under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), fails or refuses to give a satisfactory account of the manner in which he or she became possessed of the same, he or she shall be deemed to have wilfully removed or taken the same in breach of this Act, unless he or she satisfies the court to the contrary.
 
 (3) In any proceedings for an offence under this Act or any regulations or bylaws under this Act the averment that any lands in question form part of a reserve shall be sufficient without proof of that fact, unless the defendant proves to the contrary, and all maps and plans and copies certified as true under the hand of the Commissioner or the Chief Surveyor of the land district in which the land is situated shall be sufficient evidence of their contents without production of the original records and without the personal attendance of those officers or proof of their signatures.
 
@@ -3420,9 +3470,9 @@ provided that any money awarded by a court in respect of loss or damage or the c
 Where under this Act power to make bylaws is conferred on any administering body, the bylaws shall be made in the following manner:
 
 - (a) if the administering body is a local authority, the bylaws shall be made in the same manner as that in which the local authority is authorised by law to make bylaws:
-- (b) if the administering body is not a local authority, the bylaws shall be made by resolution of the administering body, and shall have the seal of the administering body duly affixed thereto (if the administering body is a corporate body), or (if the administering body is not a corporate body) shall be signed by the chairman and 1 other member of the administering body, and a notice stating the object or purport of the proposed bylaws shall be published in some newspaper circulating in the district in which the reserve is situated once in each of the 2 weeks immediately preceding the day on which the bylaws are made.
+- (b) if the administering body is not a local authority, the bylaws shall be made by resolution of the administering body, and shall have the seal of the administering body duly affixed thereto (if the administering body is a corporate body), or (if the administering body is not a corporate body) shall be signed by the chairperson and 1 other member of the administering body, and a notice stating the object or purport of the proposed bylaws shall be published in some newspaper circulating in the district in which the reserve is situated once in each of the 2 weeks immediately preceding the day on which the bylaws are made.
 
-1953 No 96 s 93
+1953 No 69 s 93
 
 <a id="DLM445032"></a>
 
@@ -3432,7 +3482,7 @@ Where under this Act power to make bylaws is conferred on any administering body
 
 (2) Approval of any bylaw by the Minister shall be conclusive evidence that it has been duly made under this Act.
 
-1953 No 96 s 94
+1953 No 69 s 94
 
 <details><summary>Amendment history</summary>
 
@@ -3450,7 +3500,7 @@ Where under this Act power to make bylaws is conferred on any administering body
 
 (2) Notwithstanding anything to the contrary in this Act or any other Act, the Governor-General may from time to time, by Order in Council, declare to be subject to the Coal Mines Act 1925 or to any specified provisions of that Act, as if it were Crown land as defined by that Act, any reserve within the meaning of this Act consisting of land vested in the Crown or alienated from the Crown as a reserve which contains coal:
 
-provided that every grant of a coal mining right over any such land so declared to be subject to the Coal Mines Act 1925 or to any specified provisions thereof shall be subject to the consent of the Minister, who may refuse his consent or grant it unconditionally or on such conditions as he thinks fit to impose:
+provided that every grant of a coal mining right over any such land so declared to be subject to the Coal Mines Act 1925 or to any specified provisions thereof shall be subject to the consent of the Minister, who may refuse his or her consent or grant it unconditionally or on such conditions as he or she thinks fit to impose:
 
 provided also that in the case of a scenic reserve this subsection shall be read subject to the Coal Mines Act 1925.
 
@@ -3481,13 +3531,13 @@ provided also that in the case of a scenic reserve this subsection shall be read
   - (ii) is a motor vehicle and has no registration plate affixed thereto or is unregistered; or
   - (iii) is a motor vehicle and no licence to use the vehicle issued for the current licensing year is affixed to it,—
 
-  the administering body or the Commissioner, as the case may be, may give not less than 14 days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the reserve is situated, of its or his intention to sell or destroy the vehicle or boat, as the case may be:
+  the administering body or the Commissioner, as the case may be, may give not less than 14 days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the reserve is situated, of its or his or her intention to sell or destroy the vehicle or boat, as the case may be:
 
 - (b) if in the case of any vehicle—
   - (i) the vehicle is a motor vehicle; and
   - (ii) a licence to use the vehicle issued for the current licensing year is attached to it,—
 
-  the administering body or the Commissioner, as the case may be, may give not less than 14 days' written notice to the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle of its or his intention to sell or destroy the vehicle, by delivering the notice to him personally or by posting it to him by registered letter addressed to him at his last-known place of abode or business in New Zealand.
+  the administering body or the Commissioner, as the case may be, may give not less than 14 days' written notice to the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle of its or his or her intention to sell or destroy the vehicle, by delivering the notice to him or her personally or by posting it to him or her by registered letter addressed to him or her at his or her last-known place of abode or business in New Zealand.
 
 (4) Unless before the expiry of the notice given under subsection (3) the owner of the vehicle or boat—
 
@@ -3545,7 +3595,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 
 (4) Any lease or licence may be varied to suit the circumstances of any particular case which may arise.
 
-(5) If any person who has been granted a lease or licence fails to sign his lease or licence within 1 month after being required by written notice so to do, the administering body may declare the right of that person to obtain a lease or licence to be cancelled, and thereupon the amount paid in terms of the grant and the sum paid for the preparation and registration of the lease or licence shall, unless the administering body otherwise determines, be deemed to be forfeited.
+(5) If any person who has been granted a lease or licence fails to sign his or her lease or licence within 1 month after being required by written notice so to do, the administering body may declare the right of that person to obtain a lease or licence to be cancelled, and thereupon the amount paid in terms of the grant and the sum paid for the preparation and registration of the lease or licence shall, unless the administering body otherwise determines, be deemed to be forfeited.
 
 (6) Nothing in the foregoing provisions of this section shall apply with respect to any lease over any government purpose reserve for railway purposes, and the appropriate provisions of the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) shall apply with respect to such leases.
 
@@ -3554,7 +3604,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 <details><summary>Amendment history</summary>
 
 - Section 113(1): amended, on 1 July 1996, by [section 16(1)](../1996/3-reserves-amendment-act-1996.md#DLM373392) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 113(2): substituted, on 1 July 1996, by [section 16(2)](../1996/3-reserves-amendment-act-1996.md#DLM373392) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 113(2): replaced, on 1 July 1996, by [section 16(2)](../1996/3-reserves-amendment-act-1996.md#DLM373392) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 113(5): amended, on 1 July 1996, by [section 16(3)(a)](../1996/3-reserves-amendment-act-1996.md#DLM373392) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 113(5): amended, on 1 July 1996, by [section 16(3)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373392) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 113(6): amended, on 1 April 1982, pursuant to [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
@@ -3571,7 +3621,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 
 provided that, notwithstanding anything to the contrary in [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, a memorial of variation of any lease in respect of which a certificate of title has been issued under that section shall be entered on all relevant instruments and on that certificate of title, which shall have full validity, subject to that variation.
 
-(3) If the interest of the lessee or licensee is at the time of registration of the memorandum of variation subject to a mortgage, the memorandum shall not be binding on the mortgagee unless he has consented in writing thereto in the memorandum.
+(3) If the interest of the lessee or licensee is at the time of registration of the memorandum of variation subject to a mortgage, the memorandum shall not be binding on the mortgagee unless he or she has consented in writing thereto in the memorandum.
 
 (4) Nothing in the foregoing provisions of this section shall apply with respect to any lease over any government purpose reserve for railway purposes, and the appropriate provisions of the New Zealand Railways Corporation Act 1981 shall apply with respect to variations of such leases.
 
@@ -3583,7 +3633,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 - Section 114(1): amended, on 1 July 1996, by [section 17(1)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(2): amended, on 1 July 1996, by [section 17(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(4): amended, on 1 April 1982, pursuant to [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
-- Section 114(5): added, on 1 July 1996, by [section 17(2)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 114(5): inserted, on 1 July 1996, by [section 17(2)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
 
 </details>
 
@@ -3591,7 +3641,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 
 #### 115 Transfers, subleases, and mortgages
 
-(1) Where a lease or licence includes a right to transfer, the lessee or licensee shall not transfer, sublease, mortgage, or otherwise dispose of his interest or any part thereof in the lease or licence without the consent of the administering body.
+(1) Where a lease or licence includes a right to transfer, the lessee or licensee shall not transfer, sublease, mortgage, or otherwise dispose of his or her interest or any part thereof in the lease or licence without the consent of the administering body.
 
 (2) The administering body shall at all times have power in the public interest and in its discretion to refuse any application for consent whatsoever or to grant its consent subject to such conditions as it thinks fit.
 
@@ -3610,7 +3660,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 - Section 115(3): amended, on 1 July 1996, by [section 18(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373394) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 115(4): repealed, on 1 July 1996, by [section 18(1)(d)](../1996/3-reserves-amendment-act-1996.md#DLM373394) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 115(5): amended, on 1 April 1982, pursuant to [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
-- Section 115(6): added, on 1 July 1996, by [section 18(2)](../1996/3-reserves-amendment-act-1996.md#DLM373394) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 115(6): inserted, on 1 July 1996, by [section 18(2)](../1996/3-reserves-amendment-act-1996.md#DLM373394) of the Reserves Amendment Act 1996 (1996 No 3).
 
 </details>
 
@@ -3618,15 +3668,15 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 
 #### 116 Certificate of title in respect of reserves
 
-(1) The District Land Registrar for the land registration district in which is situated any reserve vested in the Crown shall, on the written request of the Commissioner, issue a certificate or certificates of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of Her Majesty the Queen in respect of any land for the time being comprised in that reserve.
+(1) The District Land Registrar for the land registration district in which is situated any reserve vested in the Crown shall, on the written request of the Commissioner, issue a certificate or certificates of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of the Sovereign in respect of any land for the time being comprised in that reserve.
 
 (2) In any case where the survey of the reserve is inadequate for the issue of an ordinary certificate of title, the District Land Registrar may issue a certificate of title limited as to description of parcels, and the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 as to certificates of title limited as to description of parcels shall, as far as they are applicable and with any necessary modifications, apply with respect to that certificate of title.
 
-(3) Where any District Land Registrar issues any certificate of title under this section, he shall not prepare a duplicate thereof, and the copy of the certificate of title embodied in the register shall be noted accordingly.
+(3) Where any District Land Registrar issues any certificate of title under this section, he or she shall not prepare a duplicate thereof, and the copy of the certificate of title embodied in the register shall be noted accordingly.
 
 (4) Where any land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is acquired by or becomes vested in the Crown for the purposes of this Act, the duplicate certificate of title shall be cancelled by the District Land Registrar. The copy of the certificate of title embodied in the register shall be endorsed to the effect that the duplicate thereof has been cancelled.
 
-(5) Where before the commencement of the Reserves and Domains Act 1953 a certificate of title had been issued for any land which at the commencement of this Act is subject to this Act and vested in the Crown, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to him of the duplicate certificate of title, cancel that duplicate certificate. The certificate of title embodied in the register shall be endorsed to the effect that the duplicate thereof has been cancelled.
+(5) Where before the commencement of the Reserves and Domains Act 1953 a certificate of title had been issued for any land which at the commencement of this Act is subject to this Act and vested in the Crown, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to him or her of the duplicate certificate of title, cancel that duplicate certificate. The certificate of title embodied in the register shall be endorsed to the effect that the duplicate thereof has been cancelled.
 
 (6) Every certificate of title referred to in this section shall include a reference to the purpose for which the land is held. Where an existing certificate of title does not include such a reference, the District Land Registrar shall, without fee, upon receipt of a certificate under the hand of the Commissioner stating the purpose for which the land is held, note the register accordingly.
 
@@ -3642,7 +3692,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 
 #### 117 Commissioner may execute documents on behalf of the Crown
 
-All documents which require to be executed for the purpose of this Act by or on behalf of Her Majesty the Queen or by or on behalf of the Minister may, unless otherwise provided by this Act, be executed by the Commissioner, and if so executed shall be as valid and effectual as if executed by or on behalf of Her Majesty or by or on behalf of the Minister, as the case may be.
+All documents which require to be executed for the purpose of this Act by or on behalf of the Sovereign or by or on behalf of the Minister may, unless otherwise provided by this Act, be executed by the Commissioner, and if so executed shall be as valid and effectual as if executed by or on behalf of the Sovereign or by or on behalf of the Minister, as the case may be.
 
 1953 No 69 s 101
 
@@ -3673,7 +3723,7 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
   provided also that where under this subsection a notification is required to be published in a newspaper circulating in the area in which the reserve or proposed reserve is situated and there is no such newspaper, the notification shall be published once in the *Gazette*.
 
-(2) Subject, in relation to Maori land owned in multiple ownership, to [section 181](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of Te Ture Whenua Maori Act 1993, a notice required by this Act to be given to any person may be sent by registered post to the last-known place of abode or business of that person, and shall be deemed to have been delivered when in the ordinary course of post it would be delivered. If any such person is absent from New Zealand, the notice may be sent to his agent, and, if he has no known agent, the notice may be given to him by publishing it in a newspaper circulating in the district in which the land the subject matter of the notice is situated.
+(2) Subject, in relation to Maori land owned in multiple ownership, to [section 181](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of Te Ture Whenua Maori Act 1993, a notice required by this Act to be given to any person may be sent by registered post to the last-known place of abode or business of that person, and shall be deemed to have been delivered when in the ordinary course of post it would be delivered. If any such person is absent from New Zealand, the notice may be sent to his or her agent, and, if he or she has no known agent, the notice may be given to him or her by publishing it in a newspaper circulating in the district in which the land the subject matter of the notice is situated.
 
 (3) Every notice by the Minister under this Act shall come into force on the day of the date thereof or on such later date as may be specified in the notice.
 
@@ -3681,7 +3731,7 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 <details><summary>Amendment history</summary>
 
-- Section 119(1): substituted, on 1 January 1980, by section 27 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 119(1): replaced, on 1 January 1980, by section 27 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 119(2): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
 </details>
@@ -3690,26 +3740,26 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 #### 120 Rights of objection and of making submissions
 
-(1) Subject to [sections 13](#DLM444479) and [47](#DLM444695), where pursuant to any requirement of this Act (except [sections 24](#DLM444632), [24A](#DLM444639), and [41](#DLM444680)) the Minister or any administering body gives public notice of his or its intention to exercise any power conferred by this Act—
+(1) Subject to [sections 13](#DLM444479) and [47](#DLM444695), where pursuant to any requirement of this Act (except [sections 24](#DLM444632), [24A](#DLM444639), and [41](#DLM444680)) the Minister or any administering body gives public notice of his or her or its intention to exercise any power conferred by this Act—
 
 - (a) any person or organisation may object to the Minister or administering body, as the case may be, against, or make submissions with respect to, the proposal; and
 - (b) every such objection or submission shall be made in writing, and shall be sent to the Minister or administering body at the place specified in the notice and before a date specified in the notice, being not less than 1 month after the date of publication of the notice:
 
   provided that, where the date of publication of the notice falls within the period commencing with 10 December in any year and ending with 10 January in the next succeeding year, the date before which objections and submissions shall be made shall be not earlier than 10 February next following that period; and
 
-- (c) where the objector or person or organisation making the submission so requests in his or its objection or submission, the Minister or administering body, as the case may be, shall give the objector or that person or organisation a reasonable opportunity of appearing before the Commissioner (in the case of a notice given by the Minister) or, as the case may be, before the administering body or a committee thereof or a person nominated by the administering body in support of his or its objection or submission; and
+- (c) where the objector or person or organisation making the submission so requests in his or her or its objection or submission, the Minister or administering body, as the case may be, shall give the objector or that person or organisation a reasonable opportunity of appearing before the Commissioner (in the case of a notice given by the Minister) or, as the case may be, before the administering body or a committee thereof or a person nominated by the administering body in support of his or her or its objection or submission; and
 - (d) the Minister or the administering body, as the case may be, shall give full consideration to every objection or submission received before deciding to proceed with the proposal; and
-- (e) where the action proposed by an administering body requires the consent or approval of the Minister and is recommended to the Minister for his consent or approval under any provision of this Act, the administering body shall send to the Minister with its recommendation a summary of all objections and comments received by it and a statement as to the extent to which they have been allowed or accepted or disallowed or not accepted.
+- (e) where the action proposed by an administering body requires the consent or approval of the Minister and is recommended to the Minister for his or her consent or approval under any provision of this Act, the administering body shall send to the Minister with its recommendation a summary of all objections and comments received by it and a statement as to the extent to which they have been allowed or accepted or disallowed or not accepted.
 
 (2) Every public notice to which subsection (1) applies shall specify the right to object or make submissions conferred by this section and the place to which and the date by which any objections or submissions are to be sent.
 
-(3) The person or administering body or committee before whom or which any person appears at any hearing in support of any objection or submission shall determine his or its own procedure at the hearing.
+(3) The person or administering body or committee before whom or which any person appears at any hearing in support of any objection or submission shall determine his or her or its own procedure at the hearing.
 
 <details><summary>Amendment history</summary>
 
 - Section 120(1): amended, on 1 January 1980, by section 28 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 120(1)(b): amended, on 1 January 1980, by section 29(a) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 120(1)(b) proviso: added, on 1 January 1980, by section 29(b) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 120(1)(b) proviso: inserted, on 1 January 1980, by section 29(b) of the Reserves Amendment Act 1979 (1979 No 63).
 
 </details>
 
@@ -3717,7 +3767,7 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 #### 121 Minister may give conditional consent or approval
 
-Where under any provision of this Act the consent or approval of the Minister is required, he may give his consent or approval subject to such conditions as he thinks fit.
+Where under any provision of this Act the consent or approval of the Minister is required, he or she may give his or her consent or approval subject to such conditions as he or she thinks fit.
 
 <a id="DLM445077"></a>
 
@@ -3727,7 +3777,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 
 - (a) confer on the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) the powers conferred by this Act on the Minister of Conservation for leasing a reserve of that classification:
 
-  provided that, notwithstanding anything in [section 59A](#DLM444760), the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) may, where he considers that special circumstances exist, grant leases under that section of the whole or any part of any such reserve for such term not exceeding 30 years including renewals, or in exceptional circumstances for such term not exceeding 60 years including renewals, and upon such terms and conditions, and at such rents, as he thinks fit:
+  provided that, notwithstanding anything in [section 59A](#DLM444760), the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) may, where he or she considers that special circumstances exist, grant leases under that section of the whole or any part of any such reserve for such term not exceeding 30 years including renewals, or in exceptional circumstances for such term not exceeding 60 years including renewals, and upon such terms and conditions, and at such rents, as he or she thinks fit:
 
   provided also that no lease shall be granted for an aggregate term, including renewals, exceeding 30 years without the written consent of the Minister of Conservation:
 
@@ -3740,7 +3790,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 - (c) apply to those reserves, with such modifications as may be necessary, the provisions of [section 59A](#DLM444760) and[sections 93 to 105](#DLM444968); and every reference in those sections to the Commissioner shall be deemed to be a reference to the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060):
 - (d) apply to those reserves, with such modifications as may be necessary, the provisions of [sections 106 to 108](#DLM445028); and every reference in those sections to the Minister shall be deemed to be a reference to the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060).
 
-(2) Nothing in this section shall be construed to affect or modify the provisions of [section 7](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175085) of the Tourist and Health Resorts Control Act 1908 as to money received in respect of reserves administered under that Act, and in particular the provisions of [section 88](#DLM444949) of this Act as to statements of assets and liabilities and accounts shall not apply with respect to those reserves.
+(2) Nothing in this section shall be construed to affect or modify the provisions of [section 7](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175085) of the Tourist and Health Resorts Control Act 1908 as to money received in respect of reserves administered under that Act, and in particular the provisions of [section 88](#DLM444949) of this Act as to financial statements shall not apply with respect to those reserves.
 
 (3) The powers conferred by this section shall be in addition to and not in substitution for any existing powers in respect of reserves administered under the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060).
 
@@ -3761,6 +3811,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 - Section 122(1)(c): amended, on 1 July 1996, by [section 19(e)](../1996/3-reserves-amendment-act-1996.md#DLM373395) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 122(1)(c): amended, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Section 122(1)(d): amended, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -3768,7 +3819,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 
 #### 122A Control of dogs
 
-(1) Nothing in this Act derogates from the provisions of [Part 5C](../1987/65-conservation-act-1987.md#DLM106041) of the Conservation Act 1987, which provides for the control of dogs and which, subject to paragraphs (b) and (c) of section 26ZT of that Act, authorises the declaration as either a controlled dog area or an open dog area of any part or parts of any land managed and administered under this Act by the Minister of Conservation or the Department of Conservation.
+(1) Nothing in this Act derogates from the provisions of [Part 5C](../1987/65-conservation-act-1987.md#DLM106041) of the Conservation Act 1987, which provides for the control of dogs and which, subject to paragraphs (b) and (c) of [section 26ZT](../1987/65-conservation-act-1987.md#DLM106047) of that Act, authorises the declaration as either a controlled dog area or an open dog area of any part or parts of any land managed and administered under this Act by the Minister of Conservation or the Department of Conservation.
 
 (2) Paragraphs (b) and (c) of [section 26ZT](../1987/65-conservation-act-1987.md#DLM106047) of the Conservation Act 1987 provide that an open dog area may not include—
 
@@ -3849,7 +3900,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Termination | The land leased shall be used solely for such baths, camping grounds, parking or mooring places, or other facilities for public recreation as are specified in the lease, and, if at any time the lessor is of the opinion that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, the lessor, after making such enquiries as the lessor thinks fit and giving the lessee an opportunity of explaining the usage of the land leased, and if satisfied that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, may terminate the lease on such terms as the Minister approves in any case where an administering body is the lessor, and as the Minister thinks fit in any other case |
 | Compensation for improvements | On termination of the lease under the termination clause of the lease or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor without compensation payable to the lessee or otherwise |
 | Erection of buildings | The lease shall prohibit the erection of any building without the prior consent in writing of the Minister |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his or her improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
 
 **Lease under section 54(1)(b)—Lease of recreation reserve for stands, pavilions, etc**
 
@@ -3863,7 +3914,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Termination | The land leased shall be used solely for such sports, games, or other recreational activities as are specified in the lease, and, if at any time the lessor is of the opinion that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, the lessor, after making such enquiries as the lessor thinks fit and giving the lessee an opportunity of explaining the usage of the land leased, and if satisfied that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, may terminate the lease on such terms as the Minister approves in any case where an administering body is the lessor, and as the Minister thinks fit in any other case |
 | Compensation for improvements | On termination of the lease under the termination clause of the lease or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor without compensation payable to the lessee or otherwise |
 | Erection of buildings | The lease shall prohibit the erection of any building without the prior consent in writing of the Minister |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may—<br>- (a) include an allocation of the use of a portion of the reserve, to be specified from time to time by the lessor, for the playing of specified sports, games, or other recreational activity. Such allocation may be for a whole year, part of a year, or for certain days in a year:<br>- (b) grant the exclusive use of the land in the lease or allocated in terms of the lease on a specified number of days in each year during the term of the lease, but subject to the limitation imposed by [section 53](#DLM444714) as to the number of days on which a charge for admission to the ground and to any stands, pavilions, gymnasiums, or other buildings or facilities may be made:<br>- (c) include a condition requiring the lessee to allow the use of playing facilities by non-members, on the payment of reasonable fees, on any occasion when playing facilities are open for play and the lessee is not exercising any right of exclusive use of the land:<br>- (d) include a condition requiring the lessee to make the whole or part of any stands, pavilions, gymnasiums, or other buildings or structures available from time to time at reasonable charges to such other voluntary organisation using the reserve or part of it for outdoor sports, games, or recreational activities, or in special circumstances for recreation not directly associated with outdoor recreation:<br>- (e) provide that, notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his improvements; may provide that, where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or may provide that an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may—<br>- (a) include an allocation of the use of a portion of the reserve, to be specified from time to time by the lessor, for the playing of specified sports, games, or other recreational activity. Such allocation may be for a whole year, part of a year, or for certain days in a year:<br>- (b) grant the exclusive use of the land in the lease or allocated in terms of the lease on a specified number of days in each year during the term of the lease, but subject to the limitation imposed by [section 53](#DLM444714) as to the number of days on which a charge for admission to the ground and to any stands, pavilions, gymnasiums, or other buildings or facilities may be made:<br>- (c) include a condition requiring the lessee to allow the use of playing facilities by non-members, on the payment of reasonable fees, on any occasion when playing facilities are open for play and the lessee is not exercising any right of exclusive use of the land:<br>- (d) include a condition requiring the lessee to make the whole or part of any stands, pavilions, gymnasiums, or other buildings or structures available from time to time at reasonable charges to such other voluntary organisation using the reserve or part of it for outdoor sports, games, or recreational activities, or in special circumstances for recreation not directly associated with outdoor recreation:<br>- (e) provide that, notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his or her improvements; may provide that, where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or may provide that an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
 
 **Lease under section 54(1)(c)—Lessee of recreation reserve required to make substantial expenditure**
 
@@ -3877,7 +3928,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Termination | The land leased shall be used solely for such sports, games, or other recreational activities as are specified in the lease, and, if at any time the lessor is of the opinion that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, the lessor, after making such enquiries as the lessor thinks fit and giving the lessee an opportunity of explaining the usage of the land leased, and if satisfied that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, may terminate the lease on such terms as the Minister approves in any case where an administering body is the lessor, and as the Minister thinks fit in any other case |
 | Compensation for improvements | On termination of the lease under the termination clause of the lease or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor without compensation payable to the lessee or otherwise |
 | Erection of buildings | The lease shall prohibit the erection of any building without the prior consent in writing of the Minister |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease shall—<br>- (a) include the right to erect such stands, pavilions, gymnasiums, and other buildings and structures as the lessor determines are associated with and are necessary for the use of that part of the reserve for specified sports, games, or other recreational activity:<br>- (b) grant the exclusive use of the land on a specified number of days in each year during the term of the lease, but subject to the limitation imposed by [section 53](#DLM444714) as to the number of days on which a charge for admission to the ground and to any buildings, stands, or facilities may be made:<br>- (c) include a condition requiring the lessee to allow the use of playing facilities by non-members, on the payment of reasonable fees, on any occasion when playing facilities are open for play and the lessee is not exercising any right of exclusive use of the land:<br>- (d) include a condition requiring the lessee to make the whole or part of any stands, pavilions, gymnasiums, or other buildings or structures available from time to time at reasonable charges to such other voluntary organisation using the reserve or part of it for outdoor sports, games, or recreational activities, or in special circumstances for recreation not directly associated with outdoor recreation:<br>- (e) provide that, notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his improvements; may provide that where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or may provide that an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease shall—<br>- (a) include the right to erect such stands, pavilions, gymnasiums, and other buildings and structures as the lessor determines are associated with and are necessary for the use of that part of the reserve for specified sports, games, or other recreational activity:<br>- (b) grant the exclusive use of the land on a specified number of days in each year during the term of the lease, but subject to the limitation imposed by [section 53](#DLM444714) as to the number of days on which a charge for admission to the ground and to any buildings, stands, or facilities may be made:<br>- (c) include a condition requiring the lessee to allow the use of playing facilities by non-members, on the payment of reasonable fees, on any occasion when playing facilities are open for play and the lessee is not exercising any right of exclusive use of the land:<br>- (d) include a condition requiring the lessee to make the whole or part of any stands, pavilions, gymnasiums, or other buildings or structures available from time to time at reasonable charges to such other voluntary organisation using the reserve or part of it for outdoor sports, games, or recreational activities, or in special circumstances for recreation not directly associated with outdoor recreation:<br>- (e) provide that, notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his or her improvements; may provide that where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or may provide that an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
 
 **Lease or licence under section 54(1)(d)—Lease or licence of recreation reserve for carrying on any trade, business, or occupation**
 
@@ -3891,7 +3942,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Termination | The land leased or licensed shall be used for the carrying on of such trade, business, or occupation as is specified in the lease or licence, and, if at any time the lessor or licensor is of the opinion that the land leased or licensed is not being used or is not being sufficiently used for the purpose specified in the lease or licence, the lessor or licensor, after making such enquiries as the lessor thinks fit and giving the lessee or licensee an opportunity of explaining the usage of the land leased or licensed, and if satisfied that the land leased or licensed is not being used or is not being sufficiently used for the purpose specified in the lease or licence, may terminate the lease or licence on such terms as the Minister approves in any case where an administering body is the lessor or licensor, and as the Minister thinks fit in any other case |
 | Compensation for improvements | On termination of the lease or licence under the termination clause of the lease or licence or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor or licensor without compensation payable to the lessee or licensee or otherwise |
 | Erection of buildings | The lease or licence shall prohibit the erection of any building without the prior consent in writing of the Minister |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease or licence shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease or licence, the lessor or licensor may require the lessee or licensee to remove the whole or some of his improvements; or<br>- (b) where improvements are of value to the lessor or licensor, the lessor or licensor may pay to the lessee or licensee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee or licensee shall pay to the outgoing lessee or licensee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease or licence shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease or licence, the lessor or licensor may require the lessee or licensee to remove the whole or some of his or her improvements; or<br>- (b) where improvements are of value to the lessor or licensor, the lessor or licensor may pay to the lessee or licensee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee or licensee shall pay to the outgoing lessee or licensee the value as determined by the Minister of specified improvements |
 
 **Lease under section 56(1)(a)—Lease of scenic reserve for baths, camping grounds, etc**
 
@@ -3905,7 +3956,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Termination | The land leased shall be used solely for such baths, camping grounds, parking or mooring places, or other facilities as are specified in the lease, and, if at any time the lessor is of the opinion that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, the lessor, after making such enquiries as the lessor thinks fit and giving the lessee an opportunity of explaining the usage of the land leased, and if satisfied that the land leased is not being used or is not being sufficiently used for the purpose specified in the lease, may terminate the lease on such terms as the Minister approves in any case where an administering body is the lessor, and as the Minister thinks fit in any other case |
 | Compensation for improvements | On termination of the lease under the termination clause of the lease or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor without compensation payable to the lessee or otherwise |
 | Erection of buildings | The lease shall prohibit the erection of any building without the prior consent in writing of the Minister |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his or her improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
 
 **Lease or licence under section 56(1)(b)—Lease or licence of scenic reserve for carrying on any trade, business, or occupation**
 
@@ -3919,7 +3970,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Termination | The land leased or licensed shall be used for the carrying on of such trade, business, or occupation as is specified in the lease or licence, and, if at any time the lessor or licensor is of the opinion that the land leased or licensed is not being used or is not being sufficiently used for the purpose specified in the lease or licence, the lessor or licensor, after making such inquiries as the lessor thinks fit and giving the lessee or licensee an opportunity of explaining the usage of the land leased or licensed, and if satisfied that the land leased or licensed is not being used or is not being sufficiently used for the purpose specified in the lease or licence, may terminate the lease or licence on such terms as the Minister approves in any case where an administering body is the lessor or licensor, and as the Minister thinks fit in any other case |
 | Compensation for improvements | On termination of the lease or licence under the termination clause of the lease or licence or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor or licensor without compensation payable to the lessee or licensee or otherwise |
 | Erection of buildings | The lease or licence shall prohibit the erection of any building without the prior consent in writing of the Minister |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease or licence shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease or licence, the lessor or licensor may require the lessee or licensee to remove the whole or some of his improvements; or<br>- (b) where improvements are of value to the lessor or licensor, the lessor or licensor may pay to the lessee or licensee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee or licensee shall pay to the outgoing lessee or licensee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease or licence shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease or licence, the lessor or licensor may require the lessee or licensee to remove the whole or some of his or her improvements; or<br>- (b) where improvements are of value to the lessor or licensor, the lessor or licensor may pay to the lessee or licensee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee or licensee shall pay to the outgoing lessee or licensee the value as determined by the Minister of specified improvements |
 
 **Lease under section 73(1)—Lease of recreation reserve for farming or grazing**
 
@@ -3933,7 +3984,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Compensation for improvements | On termination of the lease under the termination clause of the lease or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor without compensation payable to the lessee or otherwise |
 | Erection of buildings | The lease shall prohibit the erection of any building without the prior consent in writing of the Minister |
 | Protection of natural, etc, features | The lease shall include a condition providing adequate safeguards to prevent the destruction of or damage to any natural, scenic, historic, cultural, archaeological, biological, geological, or other scientific features, or indigenous flora and fauna |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his or her improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
 
 **Lease under section 73(2)—Lease of recreation reserve for afforestation**
 
@@ -3947,7 +3998,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Compensation for improvements | On termination of the lease under the termination clause of the lease or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor without compensation payable to the lessee or otherwise |
 | Erection of buildings | The lease shall prohibit the erection of any building without the prior consent in writing of the Minister |
 | Protection of natural, etc, features | The lease shall include a condition providing adequate safeguards to prevent the destruction of or damage to any natural, scenic, historic, cultural, archaeological, biological, geological, or other scientific features, or indigenous flora or fauna |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his or her improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements |
 
 **Lease under section 73(3)—Where recreation reserve not being used, nor likely to be used, as such, but inadvisable or inexpedient to revoke reservation**
 
@@ -3961,7 +4012,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Compensation for improvements | On termination of the lease under the termination clause of the lease or by effluxion of time, surrender, breach of conditions, or otherwise, the land, together with all improvements thereon, shall revert to the lessor without compensation payable to the lessee or otherwise |
 | Erection of buildings | The lease may authorise the erection of buildings, subject to the prior consent of the Minister being obtained |
 | Protection of natural, etc, features | The lease shall include a condition providing adequate safeguards to prevent the destruction of or damage to any natural, scenic, historic, cultural, archaeological, biological, geological, or other scientific features, or indigenous flora or fauna |
-| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements. |
+| Other terms and conditions | Such other terms and conditions as the Minister approves. Without limiting the powers of the Minister, he or she may require that the lease shall provide that—<br>- (a) notwithstanding anything to the contrary in the compensation for improvements clause of the lease, the lessor may require the lessee to remove the whole or some of his or her improvements; or<br>- (b) where improvements are of value to the lessor, the lessor may pay to the lessee the value of the improvements as determined by the Minister; or<br>- (c) an incoming lessee shall pay to the outgoing lessee the value as determined by the Minister of specified improvements. |
 
 <a id="DLM445203"></a>
 
@@ -4111,8 +4162,8 @@ Where under any provision of this Act the consent or approval of the Minister is
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: added, on 13 March 1996, by [section 20](../1996/3-reserves-amendment-act-1996.md#DLM373396) of the Reserves Amendment Act 1996 (1996 No 3).
-- Schedule 4 heading: substituted, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Schedule 4: inserted, on 13 March 1996, by [section 20](../1996/3-reserves-amendment-act-1996.md#DLM373396) of the Reserves Amendment Act 1996 (1996 No 3).
+- Schedule 4 heading: replaced, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
 
 </details>
 
@@ -4134,13 +4185,15 @@ This is a reprint of the Reserves Act 1977 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 3](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425525)
 
@@ -4170,13 +4223,13 @@ Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-pub
 
 Resource Management Amendment Act 2003 (2003 No 23): [section 99](../2003/23-resource-management-amendment-act-2003.md#DLM197003)
 
-Local Government Act 2002 (2002 No 84): section [262](../2002/84-local-government-act-2002.md#DLM174088)
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
 Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500)
 
 Fishing Industry Board Repeal Act 2001 (2001 No 34): [section 5(3)](../2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784)
 
-Public Audit Act 2001 (2001 No 10): sections [52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
 
 Forests (West Coast Accord) Act 2000 (2000 No 45): [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md)
 
@@ -4188,7 +4241,7 @@ Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): sec
 
 Conservation Amendment Act (No 2) 1996 (1996 No 14): section 9
 
-[Reserves Amendment Act 1996](../1996/3-reserves-amendment-act-1996.md#DLM373372)(1996 No 3)
+[Reserves Amendment Act 1996](../1996/3-reserves-amendment-act-1996.md#DLM373372) (1996 No 3)
 
 Reserves Amendment Act 1994 (1994 No 110)
 
@@ -4206,23 +4259,23 @@ Public Finance Amendment Act 1992 (1992 No 142): section [42](../1992/142-public
 
 New Zealand Tourism Board Act 1991 (1991 No 110): [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395)
 
-Resource Management Act 1991 (1991 No 69): sections [362](../1991/69-resource-management-act-1991.md#DLM239393), [373](../1991/69-resource-management-act-1991.md#DLM239827)
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
-Conservation Law Reform Act 1990 (1990 No 31): [sections 91–96](../1990/31-conservation-law-reform-act-1990.md#DLM209142), [100](../1990/31-conservation-law-reform-act-1990.md#DLM209165), [102](../1990/31-conservation-law-reform-act-1990.md#DLM209168), [104](../1990/31-conservation-law-reform-act-1990.md#DLM209170)
+Conservation Law Reform Act 1990 (1990 No 31): [Part 4](../1990/31-conservation-law-reform-act-1990.md#DLM209140)
 
 Survey Amendment Act (No 3) 1989 (1989 No 139): section 9(2)
 
-Public Finance Act 1989 (1989 No 44): sections [65R(3)](../1989/44-public-finance-act-1989.md#DLM162942), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+Public Finance Act 1989 (1989 No 44): [sections 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
 
 Reserves Amendment Act 1988 (1988 No 137)
 
 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): [section 52(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131677)
 
-State Sector Act 1988 (1988 No 20): section [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
-Conservation Act 1987 (1987 No 65): section [65(1)](../1987/65-conservation-act-1987.md#DLM106995)
+Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
 Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
 
@@ -4250,6 +4303,6 @@ Reserves Amendment Act 1978 (1978 No 121)
 
 Fencing Act 1978 (1978 No 50): section 28(1)
 
-Local Government Amendment Act 1978 (1978 No 43): section [3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
+Local Government Amendment Act 1978 (1978 No 43): [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
 
 Forests Act 1949 (1949 No 19): [section 2(2)(a)](../1949/19-forests-act-1949.md#DLM255632)
