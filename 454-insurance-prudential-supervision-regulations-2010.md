@@ -10,9 +10,9 @@ gazetted: "2010-12-16"
 
 # Insurance (Prudential Supervision) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/454/en/2012-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/454/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2012
+**Version as at:** 1 April 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 13th day of December 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Reserve Bank of New Zealand.
 
@@ -54,29 +54,35 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)
 
-**exempt company** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**generally accepted accounting practice**—
 
-**generally accepted accounting practice** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+- (a) has the same meaning as in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013 (unless paragraph (b) applies); or
+- (b) means generally accepted accounting practice within the meaning of [section 3](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632835) of the Financial Reporting Act 1993 if the insurer is required to prepare financial statements in accordance with that practice
 
 **maintain the solvency margin**, in relation to a statutory fund, means that the life insurer complies with the condition of its licence imposed under [section 21(2)(c)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478286) of the Act
 
 **qualified auditor** means,—
 
-- (a) if the insurer is a company, other than an overseas company, an auditor appointed in accordance with the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or
-- (b) if the insurer is an overseas company, a person who is qualified for appointment as auditor in accordance with [section 199](../../../act/public/1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993; or
-- (c) if the insurer is incorporated or registered under any other Act that provides for the appointment of an auditor, an auditor appointed under that Act; or
-- (d) if the insurer is not incorporated or registered under an Act that provides for the appointment of an auditor, an auditor appointed in accordance with the provisions of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), which, for that purpose, apply with all necessary modifications; or
-- (e) if the insurer is a public entity under the [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md#DLM88540), the Auditor-General
+- (a) if the insurer is incorporated or registered under an Act that provides for the appointment of an auditor and the insurer is not an overseas company, an auditor appointed in accordance with the provisions of that Act; or
+- (b) if the insurer is an overseas company or is an insurer that is not incorporated or registered under an Act that provides for the appointment of an auditor, a qualified auditor within the meaning of [section 35](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013; or
+- (c) if the insurer is a public entity under the [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md#DLM88540), the Auditor-General
 
-**reporting entity** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**relevant financial statements**, in relation to an insurer, means financial statements for the insurer, or for a group of which the insurer is a member, that comply with—
+
+- (a) generally accepted accounting practice; or
+- (b) in the case of an overseas insurer, the financial reporting requirements of the insurer's home jurisdiction
 
 **specified person** has the same meaning as in [section 238(4)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of the Act
 
-**statement of financial performance** includes, in the case of a friendly society, an income and expenditure account or statement.
-
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **exempt company**: revoked, on 1 April 2014, by [regulation 4(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933708) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 3 **generally accepted accounting practice**: replaced, on 1 April 2014, by [regulation 4(2)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933708) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
 - Regulation 3 **maintain the solvency margin**: inserted, on 1 September 2012, by regulation 4 of the Insurance (Prudential Supervision) Amendment Regulations 2012 (SR 2012/196).
+- Regulation 3 **qualified auditor**: replaced, on 1 April 2014, by [regulation 4(2)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933708) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 3 **relevant financial statements**: inserted, on 1 April 2014, by [regulation 4(2)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933708) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 3 **reporting entity**: revoked, on 1 April 2014, by [regulation 4(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933708) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 3 **statement of financial performance**: revoked, on 1 April 2014, by [regulation 4(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933708) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
 
 </details>
 
@@ -176,10 +182,10 @@ For the purposes of [section 34(4)(a)](../../../act/public/2010/111-insurance-pr
 
 (2) The annual gross premium income of an insurer is,—
 
-- (a) in the case of subclause (1)(a), its gross premium income derived from life policies for the immediately preceding accounting period as specified in the insurer's statement of financial performance (before the deduction of any reinsurance premiums):
-- (b) in the case of subclause (1)(b), its gross premium income for the immediately preceding accounting period as specified in the insurer's statement of financial performance (before the deduction of any reinsurance premiums).
+- (a) in the case of subclause (1)(a), its gross premium income derived from life policies for the immediately preceding accounting period (before the deduction of any reinsurance premiums) as disclosed in the financial information that is prepared and provided to the Bank in accordance with [regulation 10(a) to (c)](#DLM3424832):
+- (b) in the case of subclause (1)(b), its gross premium income for the immediately preceding accounting period (before the deduction of any reinsurance premiums) as disclosed in the financial information that is prepared and provided to the Bank in accordance with [regulation 10(a) to (c)](#DLM3424832).
 
-(3) In this regulation and regulation 10, **immediately preceding accounting period** means the accounting period that immediately precedes the accounting period in which the licence will be issued to the insurer under [Part 2](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478275) of the Act.
+(3) In this regulation and [regulation 10](#DLM3424832), **immediately preceding accounting period** means the accounting period that immediately precedes the accounting period in which the licence will be issued to the insurer under [Part 2](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478275) of the Act.
 
 (4) This regulation is subject to [regulation 10](#DLM3424832).
 
@@ -191,9 +197,16 @@ ABC Limited was carrying on insurance business in New Zealand immediately before
 
 ABC Limited applies for a licence under Part 2 of the Act. The Bank is considering granting a licence during ABC Limited's 2011/2012 accounting period.
 
-ABC Limited's gross premium income in its 2010/2011 accounting period is $1 million (as stated in its statement of financial performance).
+ABC Limited's gross premium income in its 2010/2011 accounting period is $1 million.
 
 ABC Limited has an exemption from the relevant licence requirements (subject to regulation 10).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2): replaced, on 1 April 2014, by [regulation 5(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933720) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 9 example: amended, on 1 April 2014, by [regulation 5(2)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933720) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+
+</details>
 
 <a id="DLM3424832"></a>
 
@@ -201,14 +214,24 @@ ABC Limited has an exemption from the relevant licence requirements (subject to 
 
 The exemptions under [regulation 9](#DLM3424830) are subject to the conditions that—
 
-- (a) the statement of financial performance used to determine the annual gross premium income of the insurer under [regulation 9(2)](#DLM3424830) (for the immediately preceding accounting period),—
-  - (i) in the case of a reporting entity, is prepared in accordance with generally accepted accounting practice; or
-  - (ii) in the case of an exempt company, is prepared in accordance with [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; or
-  - (iii) in any other case, gives a true and fair view of the matters to which it relates and complies with any other financial reporting requirements to which the insurer is subject; and
-- (b) that statement of financial performance is audited, or otherwise reviewed to the Bank's satisfaction, by a qualified auditor; and
+- (a) the financial information that discloses the annual gross premium income of the insurer under [regulation 9(2)](#DLM3424830) (for the immediately preceding accounting period) must—
+  - (i) state that information to the best of the insurer's knowledge; and
+  - (ii) be prepared so as to take into account—
+    - (A) information contained in relevant financial statements for that period (if any); and
+    - (B) the insurer's accounting records; and
+  - (iii) give a true and fair view of the matters to which it relates; and
+- (b) that financial information is audited, or otherwise reviewed, to the Bank's satisfaction by a qualified auditor; and
 - (c) before the licence is issued under [Part 2](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478275) of the Act, the insurer must provide to the Bank—
   - (i) a notice that the insurer intends to rely on either or both of the exemptions under [regulation 9](#DLM3424830); and
-  - (ii) a copy of that statement of financial performance together with the qualified auditor's report on that statement.
+  - (ii) a copy of the financial information referred to in paragraph (a) together with the qualified auditor's report on that information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(a): replaced, on 1 April 2014, by [regulation 6(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933721) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 10(b): replaced, on 1 April 2014, by [regulation 6(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933721) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 10(c)(ii): replaced, on 1 April 2014, by [regulation 6(2)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933721) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+
+</details>
 
 <a id="DLM3424833"></a>
 
@@ -220,12 +243,14 @@ The exemptions under [regulation 9](#DLM3424830) are subject to the conditions t
   - (i) [section 60](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM1794839) (financial strength ratings):
   - (ii) [section 81](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478376) (financial statements to be given to the Bank):
   - (iii) [subpart 3 of Part 2](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478377) (statutory funds):
-- (b) from being an issuer for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) by virtue of [section 4(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
+- (b) from being—
+  - (i) an FMC reporting entity for the purposes of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) by virtue of [section 451(h)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of that Act; and
+  - (ii) an issuer for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) by virtue of [section 4(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
 
 (2) The annual gross premium income of an insurer in relation to an accounting period (the **relevant period**) is,—
 
-- (a) in the case of subclause (1)(a)(iii), its gross premium income derived from life policies for the immediately preceding accounting period as specified in the insurer's statement of financial performance (before the deduction of any reinsurance premiums):
-- (b) in any other case, its gross premium income for the immediately preceding accounting period as specified in the insurer's statement of financial performance (before the deduction of any reinsurance premiums).
+- (a) in the case of subclause (1)(a)(iii), its gross premium income derived from life policies for the immediately preceding accounting period (before the deduction of any reinsurance premiums) as disclosed in the financial information that is prepared and provided to the Bank in accordance with [regulation 12(a) to (c)](#DLM3424836):
+- (b) in any other case, its gross premium income for the immediately preceding accounting period (before the deduction of any reinsurance premiums) as disclosed in the financial information that is prepared and provided to the Bank in accordance with [regulation 12(a) to (c)](#DLM3424836).
 
 (3) In this regulation and [regulation 12](#DLM3424836), **immediately preceding accounting period** means, in relation to a relevant period, the accounting period that immediately precedes the relevant period.
 
@@ -235,9 +260,17 @@ The exemptions under [regulation 9](#DLM3424830) are subject to the conditions t
 
 ABC Limited was carrying on insurance business in New Zealand immediately before the commencement of section 238 of the Act (on 8 September 2010). Accordingly, it is a specified person under section 238(4) (friendly societies may also be specified persons).
 
-ABC Limited's gross premium income in its 2010/2011 accounting period is $1 million (as stated in its statement of financial performance).
+ABC Limited's gross premium income in its 2010/2011 accounting period is $1 million.
 
 ABC Limited has an exemption in respect of the 2011/2012 accounting period (subject to regulations 12 and 13).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(b): replaced, on 1 April 2014, by [regulation 7(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933722) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 11(2): replaced, on 1 April 2014, by [regulation 7(2)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933722) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 11 example: amended, on 1 April 2014, by [regulation 7(3)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933722) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+
+</details>
 
 <a id="DLM3424836"></a>
 
@@ -245,16 +278,26 @@ ABC Limited has an exemption in respect of the 2011/2012 accounting period (subj
 
 The exemptions under [regulation 11](#DLM3424833) in respect of an accounting period (the **relevant period**) are subject to the conditions that—
 
-- (a) the statement of financial performance used to determine the annual gross premium income of the insurer under [regulation 11(2)](#DLM3424833) (for the immediately preceding accounting period),—
-  - (i) in the case of a reporting entity, is prepared in accordance with generally accepted accounting practice; or
-  - (ii) in the case of an exempt company, is prepared in accordance with [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; or
-  - (iii) in any other case, gives a true and fair view of the matters to which it relates and complies with any other financial reporting requirements to which the insurer is subject; and
-- (b) that statement of financial performance is audited, or otherwise reviewed to the Bank's satisfaction, by a qualified auditor; and
-- (c) the insurer must provide to the Bank a copy of that statement of financial performance, together with the qualified auditor's report on that statement, within 20 working days after the statement is required, under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or any other applicable enactment, to be signed or otherwise completed; and
+- (a) the financial information that discloses the annual gross premium income of the insurer under [regulation 11(2)](#DLM3424833) (for the immediately preceding accounting period) must—
+  - (i) state that information to the best of the insurer's knowledge; and
+  - (ii) be prepared so as to take into account—
+    - (A) information contained in relevant financial statements for that period (if any); and
+    - (B) the insurer's accounting records; and
+  - (iii) give a true and fair view of the matters to which it relates; and
+- (b) that financial information is audited, or otherwise reviewed, to the Bank's satisfaction by a qualified auditor; and
+- (c) the insurer must provide to the Bank a copy of that financial information, together with the qualified auditor's report on that information, within 4 months after the balance date of the insurer for the immediately preceding accounting period; and
 - (d) within 20 working days of the start of the relevant period, the insurer must provide to the Bank a notice that the insurer intends to rely on 1 or more of the exemptions in [regulation 11](#DLM3424833) in respect of the relevant period; and
 - (e) the notice under paragraph (d) specifies, to the best of the insurer's knowledge,—
   - (i) in the case of [regulation 11(1)(a)(iii)](#DLM3424833), the insurer's gross premium income derived from life policies for the immediately preceding accounting period (before the deduction of any reinsurance premiums):
   - (ii) in any other case, the insurer's gross premium income for the immediately preceding accounting period (before the deduction of any reinsurance premiums).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(a): replaced, on 1 April 2014, by [regulation 8](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933724) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 12(b): replaced, on 1 April 2014, by [regulation 8](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933724) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 12(c): replaced, on 1 April 2014, by [regulation 8](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933724) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+
+</details>
 
 <a id="DLM3424838"></a>
 
@@ -262,8 +305,13 @@ The exemptions under [regulation 11](#DLM3424833) in respect of an accounting pe
 
 (1) An exemption under [regulation 11](#DLM3424833) does not apply to an insurer in respect of an accounting period (the **relevant period**) if,—
 
-- (a) in the case of [regulation 11(1)(a)(iii)](#DLM3424833), the insurer's gross premium income derived from life policies (before the deduction of any reinsurance premiums) for any preceding period as specified in any previous statement of financial performance of the insurer exceeded $1.5 million:
-- (b) in any other case, the insurer's gross premium income (before the deduction of any reinsurance premiums) for any preceding period as specified in any preceding statement of financial performance of the insurer exceeded $1.5 million.
+- (a) in the case of [regulation 11(1)(a)(iii)](#DLM3424833), the insurer's gross premium income derived from life policies (before the deduction of any reinsurance premiums) for any preceding period exceeded $1.5 million:
+- (b) in any other case, the insurer's gross premium income (before the deduction of any reinsurance premiums) for any preceding period exceeded $1.5 million.
+
+(1A) An insurer's gross premium income must be determined by taking into account—
+
+- (a) information contained in relevant financial statements for that period (if any); and
+- (b) the insurer's accounting records.
 
 (2) In this regulation, **preceding period** means, in relation to a relevant period, any accounting period that precedes the relevant period (whether immediately preceding it or not), being an accounting period that commences after the licence is issued under [Part 2](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478275) of the Act.
 
@@ -274,6 +322,14 @@ The exemptions under [regulation 11](#DLM3424833) in respect of an accounting pe
 ABC Limited's gross premium income in its 2013/2014 accounting period has increased to $1.6 million.
 
 ABC Limited will not be entitled to an exemption in respect of the 2014/2015 accounting period or any subsequent accounting period (even if its gross premium income falls below $1.5 million in a future accounting period).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1)(a): amended, on 1 April 2014, by [regulation 9(1)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933725) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 13(1)(b): amended, on 1 April 2014, by [regulation 9(2)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933725) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+- Regulation 13(1A): inserted, on 1 April 2014, by [regulation 9(3)](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933725) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
+
+</details>
 
 ### Class of contracts declared not to be life policies
 
@@ -417,11 +473,12 @@ For the purposes of [section 99(4)](../../../act/public/2010/111-insurance-prude
 
 (3) The amount of the investment and the value of all assets of the statutory fund must be determined in accordance with generally accepted accounting practice.
 
-(4) In subclause (2), **balance date** has the same meaning as in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+(4) In subclause (2), **balance date** has the same meaning as in [section 41](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 19: inserted, on 1 September 2012, by [regulation 7](../2012/196-insurance-prudential-supervision-amendment-regulations-2012.md#DLM4611424) of the Insurance (Prudential Supervision) Amendment Regulations 2012 (SR 2012/196).
+- Regulation 19(4): amended, on 1 April 2014, by [regulation 10](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933726) of the Insurance (Prudential Supervision) Amendment Regulations 2014 (LI 2014/24).
 
 </details>
 
@@ -820,54 +877,27 @@ The sum of the amounts of aggregate retained profits of a category of business t
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) .
 
 Date of notification in *Gazette*: 16 December 2010.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Insurance (Prudential Supervision) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insurance (Prudential Supervision) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Insurance (Prudential Supervision) Amendment Regulations 2014](../2014/24-insurance-prudential-supervision-amendment-regulations-2014.md#DLM5933700) (LI 2014/24)
 
 [Insurance (Prudential Supervision) Amendment Regulations 2012](../2012/196-insurance-prudential-supervision-amendment-regulations-2012.md#DLM4611400) (SR 2012/196)
 
