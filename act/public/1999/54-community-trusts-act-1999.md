@@ -9,17 +9,17 @@ assent: "1999-05-20"
 
 # Community Trusts Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/54-community-trusts-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/54-community-trusts-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/54-community-trusts-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/54/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/54-community-trusts-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/54-community-trusts-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/54-community-trusts-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/54/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 April 2014
 
 **Assent:** 20 May 1999
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -201,37 +201,97 @@ An indemnity given by a community trust to a trustee of that trust in respect of
 
 <a id="DLM25613"></a>
 
-#### 13 Community trusts must comply with Financial Reporting Act 1993
+#### 13 Community trusts must prepare financial statements
 
-(1) A community trust must comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) as if it were a reporting entity within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
+(1) A community trust must ensure that, within 5 months after the balance date of the trust, financial statements that comply with generally accepted accounting practice are—
 
-(2) The trustees of a community trust are deemed to be directors within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+- (a) completed in relation to the trust and that balance date; and
+- (b) dated and signed on behalf of the trust by 2 trustees of the trust.
 
-(3) [Sections 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [38(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), and [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 apply to a community trust as if it were an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
+(2) In addition to complying with subsection (1), the financial statements of a community trust must show separately—
 
-(4) Despite [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the balance date of a community trust is the close of 31 March.
-
-(5) In addition to complying with [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the financial statements of a community trust must show separately—
-
-- (a) the names of persons or organisations to whom distributions of income and capital have been approved or paid by the community trust under [section 12](#DLM25611) in that financial year; and
+- (a) the names of persons or organisations to whom distributions of income and capital have been approved or paid by the community trust under [section 12](#DLM25611) in the relevant accounting period; and
 - (b) the amounts approved or paid.
 
-(6) Despite [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, an auditor appointed by the trustees of a community trust—
+(3) In this section and [sections 13A to 13C](#DLM6045410),—
 
-- (a) must be appointed in accordance with the provisions of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) which, for that purpose, apply with such modifications as may be necessary; and
-- (b) must not be a trustee, employee, or agent of the trust.
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-(7) Unless directed otherwise by the Minister, the trustees of a community trust must, not later than 31 August in each year,—
+**applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-- (a) send the financial statements and the auditor's report to the Minister; and
-- (b) publish copies of the financial statements and the auditor's report—
-  - (i) in the *Gazette*; and either
-  - (ii) in 1 or more principal newspapers circulating in the area or region of the trust; or
-  - (iii) by distribution to every household in that area or region.
+**balance date** means the close of 31 March
 
-(8) Despite subsection (7)(b), the trustees are not required to publish in the *Gazette* the information specified in subsection (5) if the trustees publish in the *Gazette*, with the financial statements and auditor's report, a statement that a list of all distributions of income and capital approved or paid by the community trust in the relevant financial year is available, on request, from the office of the trust.
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
-1988 No 90 s 24(3), (6)
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6045410"></a>
+
+#### 13A Financial statements must be audited
+
+(1) A community trust must ensure that its financial statements are audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
+
+(2) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a community trust).
+
+(3) The auditor must, in carrying out an audit, comply with all applicable auditing and assurance standards.
+
+(4) The auditor's report on the financial statements must comply with the requirements of all applicable auditing and assurance standards.
+
+(5) Subsections (3) and (4) do not apply to a community trust that is a public entity (within the meaning of the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540)).
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6045411"></a>
+
+#### 13B Distribution and publication of financial statements
+
+(1) Unless directed otherwise by the Minister, the trustees of a community trust must, not later than 31 August in each year,—
+
+- (a) send the financial statements of the trust and the auditor's report to the Minister; and
+- (b) publish copies of those financial statements and the auditor's report on an Internet site maintained by or on behalf of the trust.
+
+(2) Despite subsection (1)(b), the trustees are not required to publish on the Internet site the information specified in [section 13(2)](#DLM25613) if the trustees publish on the Internet site, with the financial statements and auditor's report, a statement that a list of all distributions of income and capital approved or paid by the community trust in the relevant accounting period is available, on request, from the office of the trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 13B: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6045412"></a>
+
+#### 13C Financial reporting offences
+
+(1) Subsection (2) applies if—
+
+- (a) the financial statements of a community trust—
+  - (i) are not completed and signed within the time specified in [section 13](#DLM25613); or
+  - (ii) fail to comply with an applicable financial reporting standard; or
+- (b) a community trust fails to comply with [section 13A](#DLM6045410) or [13B](#DLM6045411) (which relates to auditing and distribution and publication of financial statements).
+
+(2) Every trustee commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(3) It is a defence to a trustee charged with an offence under this section in respect of a requirement referred to in subsection (1) if the trustee proves that—
+
+- (a) the community trust took all reasonable and proper steps to ensure that the requirement would be complied with; or
+- (b) the trustee took all reasonable steps to ensure that the requirement would be complied with; or
+- (c) in the circumstances, the trustee could not reasonably have been expected to take steps to ensure that the requirement would be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 13C: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM25614"></a>
 
@@ -435,49 +495,22 @@ The trustees of a community trust may sell or otherwise dispose of any shares he
 
 (5) In this section, **department** means the department of State that, under an enactment or with the authority of the Prime Minister, is for the time being responsible for the relevant function or matter.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Community Trusts Act 1999. The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Community Trusts Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 3](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404028)
