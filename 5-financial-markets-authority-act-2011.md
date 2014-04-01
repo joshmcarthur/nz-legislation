@@ -9,19 +9,19 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 18 April 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM3637800"></a>
 
@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
   - (i) a person who participates in an offer of securities to the public as an issuer or a promoter (within the meaning of those terms in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978):
   - (ii) a person who acts, in respect of securities offered to the public, as a trustee, a unit trustee, a superannuation trustee, a statutory supervisor, a manager, an expert, or a qualified auditor (within the meaning of those terms in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978):
   - (iii) a public issuer (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988):
-  - (iv) an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); and
+  - (iv) an FMC reporting entity (within the meaning of [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the Financial Markets Conduct Act 2013); and
 - (c) also includes any of the following:
   - (i) a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988); or
   - (ii) a director or senior manager of a person referred to in paragraph (a) or (b) (within the meaning of those terms in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if the person referred to in those paragraphs is not a financial service provider); or
@@ -117,6 +117,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **financial markets participant** paragraph (a): amended, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 **financial markets participant** paragraph (b)(iv): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **law enforcement or regulatory agency** paragraph (i): inserted, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 
 </details>
@@ -166,8 +167,9 @@ The FMA's main objective is to promote and facilitate the development of fair, e
   - (ii) issuing warnings, reports, or guidelines, or making comments, about any matter relating to those markets, financial markets participants, or other persons engaged in conduct relating to those markets (including in relation to 1 or more particular persons):
   - (iii) providing information about its functions, powers, and duties under this Act and other enactments (including promoting awareness by investors that all investments involve risks and that it is not the role of the FMA to remove those risks):
   - (iv) providing, or facilitating the provision of, public information and education about any matter relating to those markets:
+  - (v) stating whether or not, or in what circumstances, the FMA intends to take or not take action over a particular state of affairs or particular conduct (for example, to give a person some level of certainty that the FMA will take no further action in relation to a matter):
 - (b) to perform and exercise the functions, powers, and duties conferred or imposed on it by or under the financial markets legislation and any other enactments:
-- (c) to monitor compliance with, investigate conduct that constitutes or may constitute a contravention of, and enforce—
+- (c) to monitor compliance with, investigate conduct that constitutes or may constitute a contravention or an involvement in a contravention of, and enforce—
   - (i) the Acts referred to in [Part 1](#DLM3232236) of Schedule 1 (and the enactments made under those Acts); and
   - (ii) the Acts referred to in [Part 2](#DLM3232237) of Schedule 1 (and the enactments made under those Acts) to the extent that those Acts or other enactments apply, or otherwise relate, to financial markets participants:
 - (d) to monitor, and conduct inquiries and investigations into any matter relating to, financial markets or the activities of financial markets participants or of other persons engaged in conduct relating to those markets:
@@ -186,6 +188,13 @@ The FMA's main objective is to promote and facilitate the development of fair, e
 - (b) any other Act that expressly provides for the functions, powers, or duties of the FMA (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
 
 1978 No 103 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(a)(v): inserted, on 1 April 2014, by [section 64(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561306) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 9(1)(c): amended, on 1 April 2014, by [section 64(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561306) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 ### Membership of board of FMA
 
@@ -472,9 +481,9 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 
 #### 29 Power to enter and search place, vehicle, or other thing
 
-(1) The FMA may authorise a specified person to enter and search a place, vehicle, or other thing for the purpose of ascertaining whether a person has engaged in or is engaging in conduct that constitutes or may constitute a contravention of any provision of the financial markets legislation if the FMA is satisfied that there are reasonable grounds—
+(1) The FMA may authorise a specified person to enter and search a place, vehicle, or other thing for the purpose of ascertaining whether a person has engaged in or is engaging in conduct that constitutes or may constitute a contravention, or being involved in a contravention, of any provision of the financial markets legislation if the FMA is satisfied that there are reasonable grounds—
 
-- (a) to suspect that person has engaged in or is engaging in conduct that constitutes or may constitute such a contravention; and
+- (a) to suspect that person has engaged in or is engaging in conduct that constitutes or may constitute such a contravention or involvement; and
 - (b) to believe that the search will find evidential material in or on or part of the place, vehicle, or thing.
 
 (2) A specified person authorised under subsection (1) may enter and search the place, vehicle, or other thing if—
@@ -484,7 +493,7 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 
 (3) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant in relation to a place, vehicle, or thing, on an application made in the manner provided by [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by a specified person authorised under subsection (1), if the issuing officer is satisfied that there are reasonable grounds to—
 
-- (a) suspect that a person has engaged in or is engaging in conduct that constitutes or may constitute a contravention of any provision of the financial markets legislation; and
+- (a) suspect that a person has engaged in or is engaging in conduct that constitutes or may constitute a contravention, or being involved in a contravention, of any provision of the financial markets legislation; and
 - (b) believe that the search will find evidential material in or on or part of the place, vehicle, or thing.
 
 (4) In this section,—
@@ -498,8 +507,11 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 1 April 2014, by [section 65(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561307) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 29(1)(a): amended, on 1 April 2014, by [section 65(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561307) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(3): amended, on 1 October 2012, by [section 245(3)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM4356305) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29(3): amended, on 1 October 2012, by [section 245(3)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM4356305) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29(3)(a): amended, on 1 April 2014, by [section 65(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561307) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(3)(b): amended, on 1 October 2012, by [section 245(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4356305) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29(4): amended, on 1 October 2012, by [section 245(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4356305) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29(4) **evidential material**: repealed, on 1 October 2012, by [section 245(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4356305) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -609,7 +621,7 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 (2) In this subpart, **specified proceedings** means any of the following kinds of proceedings:
 
 - (a) proceedings under, or in respect of, any financial markets legislation (other than criminal proceedings):
-- (b) proceedings seeking damages or other relief for fraud, negligence, default, breach of duty, or other misconduct, committed in connection with a matter to which the inquiry or investigation referred to in subsection (1) related.
+- (b) proceedings seeking damages or other relief for a contravention, an involvement in a contravention, fraud, negligence, breach of duty, or other misconduct, committed in connection with a matter to which the inquiry or investigation referred to in subsection (1) related.
 
 (3) In exercising a power under this section, the FMA must act in the public interest, but (subject to that duty) may take into account the interests of—
 
@@ -627,6 +639,12 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 - (d) the extent to which the proceedings involve matters of general commercial significance or importance to the financial markets; and
 - (e) the likelihood of person A commencing the proceedings (if those proceedings have not yet been commenced) and diligently continuing the proceedings; and
 - (f) any other matters it considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2)(b): amended, on 1 April 2014, by [section 66(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561308) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3231717"></a>
 
@@ -789,9 +807,43 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 
 (1) The FMA may accept a written undertaking given by, or on behalf of, a person in connection with a matter in relation to which the FMA is performing or exercising any of its functions, powers, or duties for the purposes of this Act or any other enactment.
 
+(1A) An undertaking may be given in connection with the FMA making a statement under [section 9(1)(a)(v)](#DLM3231068) (but this subsection does not limit subsection (1)).
+
 (2) The person may withdraw or vary the undertaking with the consent of the FMA.
 
 1978 No 103 [s 69J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1A): inserted, on 1 April 2014, by [section 67](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561309) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6037724"></a>
+
+#### 46A Undertaking may include requirements as to compensation or penalties
+
+(1) An undertaking under section 46 may include—
+
+- (a) an undertaking to pay compensation to any person or otherwise take action to avoid, remedy, or mitigate any actual or likely adverse effects arising from a contravention, involvement in a contravention, or possible contravention, or involvement in a contravention of any provision of the financial markets legislation:
+- (b) an undertaking to pay to the FMA an amount in lieu of a pecuniary penalty.
+
+(2) The FMA must ensure that each amount paid under subsection (1)(b) is paid into a Crown Bank Account (after deducting the FMA's actual costs incurred in connection with the matter).
+
+(3) If an undertaking referred to in subsection (1)(b) is given, the FMA must give notice of that undertaking on its Internet site (whether or not it gives notification of other undertakings given in relation to the same matter).
+
+(4) The notice under subsection (3) must include—
+
+- (a) a statement of the amount that has been undertaken to be paid; and
+- (b) a brief description of the circumstances and nature of the alleged contravention to which the undertaking relates.
+
+(5) This section does not limit [section 46](#DLM3231729).
+
+<details><summary>Amendment history</summary>
+
+- Section 46A: inserted, on 1 April 2014, by [section 68](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561310) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3231730"></a>
 
@@ -829,6 +881,35 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 
 1978 No 103 [s 69O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
+### Power to appear and be heard and adduce evidence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 69](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561312) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM6037728"></a>
+
+#### 48A FMA may appear and be heard and adduce evidence
+
+(1) The FMA is entitled to appear and be heard in any specified proceedings.
+
+(2) The FMA has the right to adduce evidence and the right to cross-examine witnesses if the FMA appears under this section, unless the specified proceedings are by way of appeal.
+
+(3) The rights referred to in this section apply whether or not the FMA was a party to the specified proceedings at any earlier stage in the proceedings.
+
+(4) In this section, **specified proceedings** means any of the following kinds of proceedings:
+
+- (a) civil or criminal proceedings under, or in respect of, any financial markets legislation:
+- (b) civil proceedings that, in connection with the offer, issue, transfer, supply, or use of financial products or financial services, seek damages or other relief for a contravention, involvement in a contravention, fraud, negligence, breach of duty, or other misconduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 48A: inserted, on 1 April 2014, by [section 69](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561312) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
 ### Power to require warning to be disclosed
 
 <a id="DLM3231734"></a>
@@ -838,9 +919,7 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 (1) If the FMA has issued a warning about any matter relating to a relevant person, the FMA may, by written notice served on the relevant person, order the relevant person, or all or any associated persons of the relevant person, or both to do 1 or more of the following:
 
 - (a) prominently disclose a copy of the warning on 1 or more Internet sites maintained by or on behalf of the relevant person or any of those associated persons:
-- (b) in the case of a relevant person that is an issuer, ensure that—
-  - (i) a registered prospectus specified in the order is promptly amended so that it contains a copy of the warning in a prominent position:
-  - (ii) every investment statement of the kind that is specified in the order and that is distributed by or on behalf of the issuer contains a copy of the warning in a prominent position or is accompanied by a copy of the warning:
+- (b) ensure that every restricted communication of the kind that is specified in the order and that is distributed by or on behalf of the relevant person or any of those associated persons contains a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 - (c) ensure that any offer document of the kind that is specified in the order contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 - (d) ensure that any document of the kind that is specified in the order and that is required by any provision of the financial markets legislation to be given by the relevant person, or any of those associated persons, to another person contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning.
 
@@ -871,14 +950,19 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 - (a) **relevant person** means—
   - (i) a person who is or has been a financial markets participant; or
   - (ii) a person who is or has engaged in conduct that involves dealings in securities:
-- (b) a person (**A**) is an **associated person** of a relevant person if—
-  - (i) A and the relevant person are associated persons within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978; or
-  - (ii) A and the relevant person are acting jointly or in concert; or
-  - (iii) A acts, or is accustomed to act, in accordance with the wishes of the relevant person; or
-  - (iv) the relevant person is a director or senior manager of A (within the meaning of those terms in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if A is not a financial service provider); or
-  - (v) A and the relevant person are related bodies corporate (within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988):
+- (b) **disclosure document**—
+  - (i) has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+  - (ii) includes a register entry (within the meaning of that Act):
 - (c) **offer document** means a document that contains or refers to an offer to acquire or dispose of securities:
-- (d) **issuer**, **registered prospectus**, **investment statement**, **offer**, and **distributed** have the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+- (d) **offer**, **restricted communication**, **associated person**, and **distributed** have the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(b): replaced, on 1 April 2014, by [section 70(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(b): replaced, on 1 April 2014, by [section 70(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(d): replaced, on 1 April 2014, by [section 70(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3565220"></a>
 
@@ -1237,7 +1321,7 @@ Nothing in this Part limits the [Privacy Act 1993](https://github.com/joshmcarth
 (2) In this section and [section 69](#DLM3231764), **specified persons** means—
 
 - (a) financial markets participants; and
-- (b) every other person registered or incorporated, or who makes an application for the registration or incorporation of a person, under an Act referred to in [Part 2](#DLM3231062) of Schedule 1.
+- (b) every other person registered or incorporated, or who makes an application for the registration or incorporation of a person, under an Act referred to in [Part 2](#DLM3232237) of Schedule 1.
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for the levies.
 
@@ -1267,7 +1351,16 @@ Nothing in this Part limits the [Privacy Act 1993](https://github.com/joshmcarth
 
 (9) The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the FMA, or to any other person prescribed for the purposes of this subsection, on behalf of the Crown.
 
-(10) The FMA, or any other person prescribed for the purposes of this subsection, must ensure that each levy payment is paid into a Crown Bank Account and is separately accounted for.
+(10) The FMA, or any other person prescribed for the purposes of this subsection, must ensure that—
+
+- (a) each levy payment is paid into a Crown Bank Account and is separately accounted for; or
+- (b) by the 20th day of the month after the month in which the FMA or other person receives a levy payment, the levy payment is paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(10): replaced, on 1 April 2014, by [section 71](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561325) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3231764"></a>
 
@@ -1615,7 +1708,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Sections 220](../1961/43-crimes-act-1961.md#DLM330201), [228](../1961/43-crimes-act-1961.md#DLM330230), [229](../1961/43-crimes-act-1961.md#DLM330233), [240](../1961/43-crimes-act-1961.md#DLM330275), [242](../1961/43-crimes-act-1961.md#DLM330285), and [256 to 260](../1961/43-crimes-act-1961.md#DLM330444) of the Crimes Act 1961
 
-[Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+[Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802)
 
 [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
 
@@ -1626,6 +1719,12 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989
 
 [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM3232238"></a>
 
@@ -2475,7 +2574,7 @@ Item relating to Securities Commission in [Schedule 4](../1977/110-higher-salari
 
 [Section 81A(1)(a)(i)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200396): omit “Securities Commission” and substitute “FMA”.
 
-[Section 156L](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202004): repeal and substitute:
+[Section 156L](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM3747436): repeal and substitute:
 
 > #### 156L Limit on FMA's powers in relation to Bank
 >
@@ -2537,7 +2636,7 @@ Definition of **Commission** in [section 2(1)](https://github.com/joshmcarthur/n
 
 #### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
 
-Item relating to [section 385(9)](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993 in [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1: insert “or Financial Markets Authority” after “Registrar”.
+Item relating to [section 385(9)](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993 in Part 2 of Schedule 1: insert “or Financial Markets Authority” after “Registrar”.
 
 <a id="DLM3232374"></a>
 
@@ -3712,50 +3811,25 @@ Clause 7 of Part 1 of the [Schedule](https://github.com/joshmcarthur/nz-legislat
 
 Clause 1 of Part 2 of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Financial Markets Authority Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Markets Authority Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 62](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561284), [64](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561306), [65](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561307), [66(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561308), [67–69](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561309), [70(1), (4), and (6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561316), [71](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561325)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
