@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Other title:** Maori Land Act 1993
 
@@ -19,7 +19,7 @@ assent: "1993-03-21"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -110,6 +110,10 @@ In this Act, unless the context otherwise requires,—
   - (vi) the transfer or variation of a lease or licence of a kind described in subparagraph (iv) (other than a variation extending the term of such a lease or licence); or
   - (vii) a disposition by way of sale by a mortgagee pursuant to a power expressed or implied in any instrument of mortgage
 
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **beneficial estate** or **beneficial interest** does not include an estate or interest vested in any person by way of trust, mortgage, or charge
 
 **block**, in relation to any Maori freehold land, means the whole parcel of land comprised and described in an instrument of title
@@ -128,11 +132,15 @@ In this Act, unless the context otherwise requires,—
 
 **District Land Registrar** means the District Land Registrar of the land registration district under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) within which any land to be dealt with or affected is situated
 
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
 **forestry right** has the same meaning as in section 2 of the Forestry Rights Registration Act 1983
 
 **General land** means land that, in terms of [Part 6](#DLM291286), has the status of General land
 
 **General land owned by Maori** means General land that is owned for a beneficial estate in fee simple by a Maori or by a group of persons of whom a majority are Maori
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **Judge** means a Judge of the Maori Land Court; and includes the Chief Judge and the Deputy Chief Judge
 
@@ -170,6 +178,8 @@ In this Act, unless the context otherwise requires,—
 
 **Ministry** means Te Puni Kōkiri
 
+**non-GAAP standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **occupation order** means an order made under [section 328](#DLM292863)
 
 **order**, in relation to the court,—
@@ -206,6 +216,8 @@ In this Act, unless the context otherwise requires,—
 
 **road** has the same meaning as in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974
 
+**specified not-for-profit entity** has the same meaning as in [section 46](../2013/101-financial-reporting-act-2013.md#DLM4632962) of the Financial Reporting Act 2013
+
 **State Loan Department** means—
 
 - (a) Public Trust:
@@ -239,19 +251,25 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **alienation** paragraph (a)(vii): added, on 1 July 2002, by [section 5(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **alienation** paragraph (b): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **alienation** paragraph (c)(iv): amended, on 11 April 2001, by [section 3(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89682) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 4 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 4 **financial statements**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **forestry right**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **General land owned by Maori**: amended, on 1 July 2002, by [section 5(3)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **kaitiaki**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **land**: substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 **land** paragraph (b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 **long-term lease**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **Maori reserve**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **Māori Trustee**: substituted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 **non-GAAP standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **order**: substituted, on 11 April 2001, by [section 3(2)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89682) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 **order** paragraph (a)(iv): added, on 26 September 2004, by [section 5(1)](../2004/79-te-ture-whenua-maori-amendment-act-no-2-2004.md#DLM314832) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
 - Section 4 **order** paragraph (a)(iv): amended, on 1 January 2005, by [section 5(1)](../2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md#DLM324734) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 - Section 4 **Registrar**: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 4 **specified not-for-profit entity**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **State Loan Department** paragraph (a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 **State Loan Department** paragraph (b): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 4 **State Loan Department** paragraph (c): amended, on 1 July 2009, pursuant to [section 30(2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -6672,43 +6690,58 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 <a id="DLM292510"></a>
 
-#### 276 Accounts and statement of financial position
+#### 276 Accounting records to be kept
 
-(1) Every Maori incorporation shall cause to be kept proper books of account in which shall be kept full, true, and complete accounts of the affairs and transactions of the incorporation.
+(1) Every Maori incorporation must ensure that there are kept at all times accounting records that—
 
-(2) The committee of management of every Maori incorporation shall, within 18 months after the making of the order of incorporation, and subsequently at least once in every calendar year, submit to a general meeting of shareholders a statement of financial performance made up to a date not earlier than 6 months before the meeting, together with a statement of financial position as at the date to which the statement of financial performance is made up.
+- (a) correctly record the transactions of the incorporation; and
+- (b) will enable the incorporation to ensure that the financial statements of the incorporation comply with this Act; and
+- (c) will enable the financial statements of the incorporation to be readily and properly audited.
 
-(3) Every statement of financial position of a Maori incorporation shall, when read in conjunction with the statement required by paragraph (c) of subsection (4), give a true and fair view of the state of affairs of the incorporation as at the end of its financial year, and every statement of financial performance of an incorporation shall give a true and fair view of the profit or loss of the incorporation for the financial year.
-
-(4) The statement of financial performance shall be annexed to the statement of financial position, and there shall also be annexed or attached to the statement of financial position—
-
-- (a) the auditor’s report made pursuant to [section 277](#DLM292515); and
-- (b) a report by the committee of management with respect to the state of the incorporation’s affairs and the amount, if any, that it has determined is available for the purposes of [section 259(1)(c)](#DLM292181); and
-- (c) with respect to the assets of the incorporation, a statement setting forth the estimated current market value of the assets, together with a statement of the liabilities, if any, of the body corporate charged on or relating particularly to those assets.
-
-(5) Notwithstanding subsection (4)(c), where the statement of financial position is prepared on a basis that includes the information specified in that paragraph, no separate statement need be attached.
-
-(6) Where the assets of the incorporation include any interest in land, the current market value of that interest for the purposes of subsection (4)(c) shall, if it is separately valued in the district valuation roll, be deemed to be the capital value of the interest as appearing on that roll.
-
-(7) The committee of management of a Maori incorporation must ensure that copies of the statement of financial position, statement of financial performance, and other documents are filed with the Registrar in whose court district the land is situated, for the purpose of public inspection, within 14 days after their submission to a general meeting of shareholders.
-
-(8) Copies filed under subsection (7) must be available for inspection by the public during the office hours of the court on payment of the fee (if any) prescribed for that purpose.
-
-1967 No 124 s 58
+(2) Every Maori incorporation must establish and maintain a satisfactory system of control of its accounting records.
 
 <details><summary>Amendment history</summary>
 
-- Section 276 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 276(1): amended, on 23 May 2008, by [section 5](../2008/35-te-ture-whenua-maori-amendment-act-2008.md#DLM1297560) of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
-- Section 276(2): amended, on 13 December 2006, by [section 14](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398295) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
-- Section 276(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 276(3): amended, on 13 December 2006, by [section 14](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398295) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
-- Section 276(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 276(4): amended, on 13 December 2006, by [section 14](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398295) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
-- Section 276(4): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 276(5): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 276(7): substituted, on 1 July 2002, by [section 39](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144324) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 276(8): added, on 1 July 2002, by [section 39](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144324) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 276: replaced, on 1 April 2014, by [section 120](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740655) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044133"></a>
+
+#### 276A Financial statements must be prepared
+
+(1) The committee of management of every Maori incorporation must, within 18 months after the making of the order of incorporation, and subsequently at least once in every calendar year, submit to a general meeting of shareholders financial statements for a period ending on a date not earlier than 6 months before the meeting.
+
+(2) The financial statements must be prepared in accordance with,—
+
+- (a) in the case of a specified not-for-profit entity, generally accepted accounting practice; or
+- (b) in any other case, either generally accepted accounting practice or a non-GAAP standard that applies for the purposes of this section.
+
+(3) The financial statements must be accompanied by—
+
+- (a) the auditor's report made under [section 277](#DLM292515) (if any); and
+- (b) a report by the committee of management in respect of the state of the incorporation's affairs and the amount, if any, that the committee has determined is available for the purposes of [section 259(1)(c)](#DLM292181); and
+- (c) in respect of the assets of the incorporation, a statement setting out the estimated current market value of the assets, together with a statement of the liabilities, if any, of the body corporate charged on or relating particularly to those assets (unless this information is already included in the financial statements).
+
+(4) If the assets of the incorporation include any interest in land, the current market value of that interest for the purposes of subsection (3)(c) must, if it is separately valued in the district valuation roll, be treated as the capital value of the interest as appearing on that roll.
+
+<details><summary>Amendment history</summary>
+
+- Section 276A: inserted, on 1 April 2014, by [section 120](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740655) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044134"></a>
+
+#### 276B Financial statements must be filed
+
+(1) The committee of management of a Maori incorporation must ensure that copies of the financial statements and other documents referred to in [section 276A](#DLM6044133) are filed with the Registrar in whose court district the land is situated, for the purpose of public inspection, within 14 days after their submission to a general meeting of shareholders.
+
+(2) Copies filed under this section must be available for inspection by the public during the office hours of the court on payment of the fee (if any) prescribed for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 276B: inserted, on 1 April 2014, by [section 120](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740655) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -6718,7 +6751,7 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 (1) The shareholders of a Maori incorporation (except the Maori incorporations referred to in subsection (1A)) shall, at each annual general meeting, appoint an auditor or auditors to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
 
-(1A) This section does not apply to a Maori incorporation that had gross revenue of $25,000 or less for its most recently completed financial year, unless the shareholders of that Maori incorporation resolve by special resolution that the accounts of the Maori incorporation should be audited under this section.
+(1A) This section does not apply to a Maori incorporation that is not a specified not-for-profit entity unless the shareholders of the Maori incorporation resolve by special resolution that the financial statements of the Maori incorporation should be audited or reviewed under this section.
 
 (2) At any annual general meeting a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
 
@@ -6728,22 +6761,26 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 (3) Notwithstanding subsection (2), where notice is given of an intended resolution to appoint some person or persons in place of a retiring auditor, and by reason of the death, incapacity, or disqualification of that person or of all those persons, as the case may be, the resolution cannot be proceeded with, the retiring auditor shall not be automatically reappointed.
 
-(4) No person shall be appointed as auditor of a Maori incorporation unless that person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996), or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand and, by notice in the *Gazette*, for the time being approved for the purpose of the audit of company accounts by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569).
+(4) No person may be appointed as auditor of a Maori incorporation unless that person is a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
-(5) The appointment of a partnership by the firm name to be the auditors of a Maori incorporation shall be deemed to be the appointment of all the persons who are partners in the firm at the time of the appointment.
+(5) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a Maori incorporation).
 
-(6) The auditor shall make a report to the shareholders on the accounts examined by the auditor, and on every statement of financial position and every statement of financial performance submitted to the shareholders in a general meeting during the auditor’s tenure of office, and the report shall state—
+(6) The auditor must—
 
-- (a) whether or not the auditor has obtained all the information and explanations that the auditor has required; and
-- (b) whether or not, in the auditor’s opinion, proper books of account have been kept by the incorporation so far as appears from the auditor’s examination of those books; and
-- (c) whether or not, in the auditor’s opinion, according to the best of the auditor’s information and the explanations given to the auditor, and as shown by the books of the incorporation,—
-  - (i) the statement of financial position and any statement required by [section 276(4)(c)](#DLM292510) are properly drawn up so as to give a true and fair view of the state of the incorporation’s affairs as at the end of its financial year; and
-  - (ii) the statement of financial performance is properly drawn up so as to give a true and fair view of the results of the business of the incorporation for its financial year; and
-- (d) whether or not the share register and index of shareholders required by [section 263](#DLM292186) to be kept by the incorporation have been duly and correctly kept.
+- (a) audit the financial statements that are to be submitted to the shareholders in a general meeting during the auditor's tenure of office; and
+- (b) in carrying out the audit, comply with all applicable auditing and assurance standards.
+
+(6A) If a Maori incorporation referred to in subsection (1A) has resolved that the financial statements should be reviewed, subsection (6) applies as if the references to an audit were references to a review.
+
+(6B) The auditor's report on the financial statements must—
+
+- (a) comply with the requirements of all applicable auditing and assurance standards; and
+- (b) state whether or not, in the auditor's opinion, according to the best of the auditor's information and the explanations given to the auditor, and as shown by the accounting records of the incorporation, any statement required by [section 276A(3)(c)](#DLM6044133) is properly drawn up so as to give a true and fair view of the state of the incorporation's affairs as at the end of its financial year; and
+- (c) state whether or not the share register and index of shareholders required by [section 263](#DLM292186) to be kept by the incorporation have been duly and correctly kept.
 
 (7) The auditor’s report shall be read before the general meeting of the shareholders and shall be open to inspection by any shareholder.
 
-(8) Every auditor of a Maori incorporation shall have a right of access at all times to the books and papers of the incorporation, and shall be entitled to require from the officers of the incorporation such information and explanation as the auditor thinks necessary for the performance of the duties of the auditor.
+(8) *\[Repealed\]*
 
 (9) The auditor of a Maori incorporation shall be entitled to attend any general meeting of the shareholders, and to receive all notices of and other communications relating to any general meeting that any shareholder is entitled to receive, and to be heard at any general meeting that the auditor attends on any part of the business of the meeting that concerns him or her as an auditor.
 
@@ -6752,14 +6789,13 @@ Members of the committee of management of a Maori incorporation shall be entitle
 <details><summary>Amendment history</summary>
 
 - Section 277(1): amended, on 1 July 2002, by [section 40(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144325) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 277(1A): inserted, on 23 May 2008, by [section 6](../2008/35-te-ture-whenua-maori-amendment-act-2008.md#DLM1297561) of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
-- Section 277(4): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 277(4): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 277(4): amended, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 277(6): amended, on 13 December 2006, by [section 14](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398295) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
-- Section 277(6): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 277(6)(c)(i): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 277(6)(c)(ii): amended, on 13 December 2006, by [section 14](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398295) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
+- Section 277(1A): replaced, on 1 April 2014, by [section 121(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740659) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(4): replaced, on 1 April 2014, by [section 121(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740659) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(5): replaced, on 1 April 2014, by [section 121(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740659) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(6): replaced, on 1 April 2014, by [section 121(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740659) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(6A): inserted, on 1 April 2014, by [section 121(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740659) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(6B): inserted, on 1 April 2014, by [section 121(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740659) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(8): repealed, on 1 April 2014, by [section 121(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740659) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -6895,9 +6931,9 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 - (a) failure to compile a list of unclaimed dividends and to transmit it to the Registrar in accordance with [section 267(2)](#DLM292191):
 - (aa) failure to comply with [section 274A(2)](#DLM292507):
-- (b) failure to keep accounts as required by [section 276(1)](#DLM292510):
-- (c) failure to submit to a general meeting of shareholders a statement of financial position and statement of financial performance and such other statements and reports as are required by [section 276](#DLM292510):
-- (d) failure to file in the court the statement of financial position and other documents as required by [section 276(7)](#DLM292510):
+- (b) failure to keep accounting records as required by [section 276](#DLM292510):
+- (c) failure to submit to a general meeting of shareholders financial statements and such other statements and reports as are required by [section 276A](#DLM6044133):
+- (d) failure to file in the court the financial statements and other documents as required by [section 276B](#DLM6044134):
 - (e) failure to appoint an auditor as required by [section 277](#DLM292515):
 - (f) failure to transmit a copy of a special resolution to the Registrar in accordance with [section 279(3)](#DLM292527):
 - (g) failure to keep, in the prescribed manner, a register of shareholders, and an index of shareholders:
@@ -6918,9 +6954,9 @@ the court may exercise any of the powers conferred on it by [section 280(7)](#DL
 <details><summary>Amendment history</summary>
 
 - Section 281(1)(aa): inserted, on 1 July 2002, by [section 42](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144327) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 281(1)(c): amended, on 13 December 2006, by [section 14](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398295) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
-- Section 281(1)(c): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 281(1)(d): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 281(1)(b): replaced, on 1 April 2014, by [section 122](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740660) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 281(1)(c): replaced, on 1 April 2014, by [section 122](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740660) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 281(1)(d): replaced, on 1 April 2014, by [section 122](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740660) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -6932,7 +6968,7 @@ the court may exercise any of the powers conferred on it by [section 280(7)](#DL
 
 - (a) pursuant to [section 280(7)(g)](#DLM292528); or
 - (b) if a general meeting of shareholders has by special resolution resolved that the incorporation be wound up; or
-- (c) if default has been made in the submission to a general meeting of shareholders, or in the filing in the court, of the statement of financial position and other documents required by [section 276](#DLM292510) to be so submitted and filed; or
+- (c) if default has been made in the submission to a general meeting of shareholders, or in the filing in the court, of the financial statements and other documents required by [sections 276A](#DLM6044133) and [276B](#DLM6044134) to be so submitted and filed; or
 - (d) if the number of shareholders is reduced below 2; or
 - (e) if the incorporation is unable to pay its debts; or
 - (f) if the court is of the opinion that it is just and equitable that the incorporation should be wound up.
@@ -6960,7 +6996,7 @@ the court may exercise any of the powers conferred on it by [section 280(7)](#DL
 
 <details><summary>Amendment history</summary>
 
-- Section 282(1)(c): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 282(1)(c): replaced, on 1 April 2014, by [section 123](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740661) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -9000,11 +9036,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -9013,6 +9049,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 119–123](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
@@ -9029,8 +9067,6 @@ Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
@@ -9099,8 +9135,6 @@ Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valua
 Te Ture Whenua Maori Amendment Act (No 2) 1996 (1996 No 153)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
-
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
 
 Te Ture Whenua Maori Amendment Act 1996 (1996 No 35)
 
