@@ -9,19 +9,19 @@ assent: "1969-10-24"
 
 # Taratahi Agricultural Training Centre (Wairarapa) Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 24 October 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 <details><summary>Amendment history</summary>
 
@@ -80,6 +80,10 @@ And whereas it is desirable that for this purpose the committee of trustees be i
 
 In this Act, unless the context otherwise requires,—
 
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
 **Minister** means the responsible Minister
 
 **training centre** means the Taratahi Agricultural Training Centre (Wairarapa) comprising the lands described in the [Schedule](#DLM394325)
@@ -88,6 +92,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **Minister**: amended, on 1 July 1995, pursuant to [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 2 **training centre**: inserted, on 22 October 1981, by section 3(1) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Section 2 **training farm**: repealed, on 22 October 1981, by section 3(1) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
@@ -320,21 +326,53 @@ Except with the prior consent of the Minister, the trust board shall not sell, e
 
 <a id="DLM394316"></a>
 
-#### 14 Accounts
+#### 14 Accounting records must be kept
 
-(1) The trust board shall at all times keep full and correct records and accounts of all its financial transactions, assets, liabilities, and funds.
+(1) The trust board must ensure that there are kept at all times accounting records that—
 
-(2) The accounts shall be audited by the Auditor-General.
+- (a) correctly record the transactions of the trust board; and
+- (b) will enable the trust board to ensure that the financial statements of the trust board comply with this Act; and
+- (c) will enable the financial statements of the trust board to be readily and properly audited.
 
-(3) The trust board shall, not later than 3 months after the end of every financial year ending with 31 December, cause its accounts for that year to be balanced, and full and true accounts of its funds, income, and expenditure for that year, with a statement of financial position at the end of that year, to be prepared and submitted to the Auditor-General.
+(2) The trust board must establish and maintain a satisfactory system of control of those accounting records.
+
+(3) The accounting records must be kept—
+
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
 
 <details><summary>Amendment history</summary>
 
-- Section 14(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 14(3): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 14(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 14(3): amended, on 2 September 1996, by [section 4(a)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407219) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
-- Section 14(3) proviso: repealed, on 2 September 1996, by [section 4(b)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407219) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
+- Section 14: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6047112"></a>
+
+#### 14A Financial statements must be prepared
+
+The trust board must ensure that, within 3 months after the end of the financial year ending on 31 December, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the trust board and that financial year; and
+- (b) dated and signed on behalf of the trust board by 2 members of the trust board.
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6047113"></a>
+
+#### 14B Financial statements must be audited
+
+(1) The trust board must ensure that the financial statements of the trust board are audited.
+
+(2) The trust board is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 14B: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -354,15 +392,11 @@ No member of the trust board shall be personally liable for any act done or omit
 
 #### 17 Annual report
 
-The trust board shall furnish to the Minister a report of its operations during each year ending with 31 December, together with a copy of its statement of financial performance for that year and statement of financial position at the end of that year certified by the Auditor-General, as soon as practicable after the end of that year.
+The trust board must provide to the Minister a report of its operations during each year ending on 31 December, a copy of its financial statements for that year, and a copy of the audit report on those statements, as soon as practicable after the end of that year.
 
 <details><summary>Amendment history</summary>
 
-- Section 17: amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 17: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 17: amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 17: amended, on 2 September 1996, by [section 5(a)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407220) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
-- Section 17 proviso: repealed, on 2 September 1996, by [section 5(b)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407220) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
+- Section 17: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -389,13 +423,15 @@ This is a reprint of the Taratahi Agricultural Training Centre (Wairarapa) Act 1
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -405,13 +441,9 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
-[Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10): [section 52](../2001/10-public-audit-act-2001.md#DLM88956)
-
 [Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2000](../2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md#DLM78377) (2000 No 83)
 
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(a)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
-
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
 [Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407211) (1996 No 148)
 
