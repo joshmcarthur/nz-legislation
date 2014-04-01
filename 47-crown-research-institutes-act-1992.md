@@ -9,15 +9,15 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 15 June 1992
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -47,6 +47,13 @@ In this Act, unless the context otherwise requires,—
 
 **Crown Research Institute** means a company established as a Crown Research Institute under [section 11](#DLM265167)
 
+**financial statements**, in relation to a Crown Research Institute, means—
+
+- (a) group financial statements within the meaning of [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013 for the group comprising the Crown Research Institute and its Crown entity subsidiaries; or
+- (b) if the Crown Research Institute does not have any Crown entity subsidiaries, financial statements within the meaning of [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013 for the Crown Research Institute
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
 **multi-parent subsidiary** has the same meaning as in [section 10](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004
 
 **parent Crown Research Institute** has the same meaning as in [section 8](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004, with any necessary modifications
@@ -71,6 +78,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **Crown Research Institute**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **multi-parent subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **parent Crown Research Institute**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **parent Crown Research Institute**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -411,12 +420,12 @@ and any board to whom such a notice is given shall comply with the notice.
 
 <a id="DLM265189"></a>
 
-#### 17 Annual report, accounts, and dividend
+#### 17 Annual report, financial statements, and dividend
 
 (1) Within 3 months after the end of each financial year of a Crown Research Institute, the board of the Crown Research Institute shall deliver to the shareholding Ministers—
 
 - (a) a report of the operations of the Crown Research Institute and those of its Crown entity subsidiaries (if any) during that financial year; and
-- (b) audited consolidated financial statements for that financial year consisting of statements of financial position, profit and loss, changes in financial position, and such other statements as may be necessary to show the financial position of the Crown Research Institute and its Crown entity subsidiaries and the financial results of their operations during the financial year; and
+- (b) audited financial statements for that financial year prepared in accordance with generally accepted accounting practice; and
 - (c) the auditor's report on those financial statements; and
 - (d) a statement of responsibility for the financial statements that, with any necessary modifications, complies with [section 155](../2004/115-crown-entities-act-2004.md#DLM330557) of the Crown Entities Act 2004.
 
@@ -438,8 +447,9 @@ and any board to whom such a notice is given shall comply with the notice.
 
 <details><summary>Amendment history</summary>
 
+- Section 17 heading: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 17(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(1)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 17(1)(c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 17(1)(d): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 17(2)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -524,13 +534,14 @@ and any board to whom such a notice is given shall comply with the notice.
 
 #### 21 Auditor-General to be auditor of Crown Research Institutes and subsidiaries
 
-(1) Despite [sections 196 to 203](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993, every Crown Research Institute and every Crown entity subsidiary of every Crown Research Institute is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+(1) Despite [sections 207P to 207V](../1993/105-companies-act-1993.md#DLM6041591) of the Companies Act 1993, every Crown Research Institute and every Crown entity subsidiary of every Crown Research Institute is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 (2) Without limiting subsection (1), the board of a Crown Research Institute may, after consultation with the Auditor-General and with the approval of the Minister, appoint a person or firm that is qualified for appointment as an auditor of a company to be an additional auditor of the Crown Research Institute or any Crown entity subsidiary of the Crown Research Institute.
 
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 21(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 21(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 21(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -713,7 +724,7 @@ made between the owner for the time being of the land and the holder for the tim
 
 (7) Nothing in this Act or in any transfer of land to a Crown Research Institute pursuant to this Act shall derogate from the provisions of [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
-1986 No 124 [s 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075); 1987 No 117 s 7(1), (2); 1990 No 31 [s 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750); 1991 No 70 [s 121](../1991/70-crown-minerals-act-1991.md#DLM247364); 1992 No 27 [s 5](27-state-owned-enterprises-amendment-act-1992.md#DLM261069)
+1986 No 124 [s 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075); 1987 No 117 s 7(1), (2); 1990 No 31 [s 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750); 1991 No 70 s 121; 1992 No 27 [s 5](27-state-owned-enterprises-amendment-act-1992.md#DLM261069)
 
 <a id="DLM265636"></a>
 
@@ -1067,7 +1078,7 @@ A failure by a Crown Research Institute to comply with any provision contained i
 
 #### Crown Minerals Act 1991 (1991 No 70)
 
-*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM246773).*
+*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM5227207).*
 
 <a id="DLM3549314"></a>
 
@@ -1217,7 +1228,7 @@ This is a reprint of the Crown Research Institutes Act 1992 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1226,6 +1237,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
