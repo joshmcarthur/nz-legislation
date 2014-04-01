@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 20 December 1994
 
@@ -397,7 +397,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **late payment penalty** means—
 
 - (a) a civil penalty imposed under [section 139B](#DLM356138) for not paying a tax calculated or assessed as payable under a tax law on time; and
-- (b) for [sections 157](#DLM358330), [183A](#DLM358729),  and [183D](#DLM358762) includes:
+- (b) for [sections 157](#DLM356984), [183A](#DLM358729),  and [183D](#DLM358762) includes:
   - (i) additional tax imposed on unpaid tax under [section 139](#DLM356112):
   - (ii) additional tax imposed on any tax remaining unpaid under [section 41](../1985/141-goods-and-services-tax-act-1985.md#DLM84517) of the Goods and Services Tax Act 1985 for supplies made in taxable periods:
   - (iii) interest on gift duty imposed under [section 84](../1968/35-estate-and-gift-duties-act-1968.md#DLM387380) of the Estate and Gift Duties Act 1968 for gifts made:
@@ -5301,7 +5301,10 @@ An employer that is not required to furnish an employer monthly schedule electro
 - (a) *\[Repealed\]*
 - (b) the amount of a charitable or other public benefit gift to which [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act apply.
 
-(6) A taxpayer with a standard balance date or an early balance date may apply for a refund for a tax year after 1 April that follows the end of the taxpayer’s income year. A taxpayer with a late balance date may apply for a refund for a tax year on or after the first day of the taxpayer’s next accounting year.
+(6) A taxpayer may apply for a refund for the tax year in which the gift is made in the 4-year period beginning with—
+
+- (a) the 1 April following the end of the taxpayer's income year corresponding to the tax year, if the taxpayer has a standard balance date or an earlier balance date; or
+- (b) the day after the end of the taxpayer's income year corresponding to the tax year, if the taxpayer has a late balance date.
 
 (7) Despite subsection (6), the Commissioner may, in special circumstances, accept an application for a refund before the end of the tax year to which the application relates.
 
@@ -5338,6 +5341,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(c)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)(a): repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(6): replaced, on 1 April 2014 (applying to applications made in the 2014–15 and later tax years), by [section 112(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256416) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 41A(10): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 623(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
@@ -8652,8 +8656,8 @@ the Commissioner may take action under subsection (6).
 - (b) the tax file number of each person in receipt of that credit of tax; and
 - (c) the number of children to which that credit of tax relates; and
 - (d) whether that credit of tax is a full credit or a partial credit; and
-- (e) the expected net income of the qualifying person, or the combined expected net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
-- (f) the net income of the qualifying person, or the combined net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
+- (e) the expected family scheme income of the qualifying person, or the combined expected family scheme income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
+- (f) the family scheme income of the qualifying person, or the combined family scheme income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
 - (g) the amounts of all credits of tax by instalments payable to the qualifying person, or the combined amounts of all credits of tax by instalments payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
 - (h) the amounts of the credits of tax for the income year that are payable to the qualifying person, or the combined amounts of the credits of tax for the income year that are payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
 - (i) the birth date of each child to which that credit of tax relates.
@@ -8688,9 +8692,11 @@ the Commissioner may take action under subsection (6).
 - Section 83(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 83(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(2)(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)(e): amended, on 1 April 2014, by [section 137(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747977) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)(e): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)(e): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)(f): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)(f): amended, on 1 April 2014, by [section 137(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747977) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)(f): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)(f): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)(g): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
@@ -13636,7 +13642,7 @@ Nothing in this Part applies to—
   - (v) for a provisional taxpayer to whom [section 120KE(6)](#DLM355315) applies, the later of—
     - (A) the day after the date set out in [section RC 18(3)](../2007/97-income-tax-act-2007.md#DLM1519850) of the Income Tax Act 2007:
     - (B) the day after their last ratio instalment date; and
-- (c) for a GST refund, means the latest of the following days:
+- (c) for a GST refund, other than a refund for a non-resident person who is registered under [section 54B](../1985/141-goods-and-services-tax-act-1985.md#DLM6032729) of the Goods and Services Tax Act 1985, means the latest of the following days:
   - (i) the day after the earlier of—
     - (A) the 15th working day after the taxpayer provides a tax return for the return period to which the GST refund relates; and
     - (B) the original due date for payment of output GST in respect of that return period; and
@@ -13689,6 +13695,7 @@ Nothing in this Part applies to—
 - Section 120C(1) **date interest starts** paragraph (b)(iv): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) **date interest starts** paragraph (b)(v): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) **date interest starts** paragraph (b)(v)(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) **date interest starts** paragraph (c): amended, on 1 April 2014, by [section 114](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166107) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 120C(1) **date interest starts** paragraph (c)(iii): amended, on 25 September 2000 (applying on and after 1 April 2000), by [section 37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) **date interest starts** paragraph (d): added, on 25 September 2000 (applying on and after 1 April 2000), by [section 37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) **date interest starts** paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -20712,7 +20719,7 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 
 [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
-[Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)
+Income Tax Act 1994
 
 [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -21588,7 +21595,7 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sect
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
-Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101), [108](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102), [109](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166103), [110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104), [111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415), [113](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417), [115–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109)
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101)
 
 State Sector Amendment Act 2013 (2013 No 49): [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
