@@ -9,15 +9,15 @@ assent: "2005-04-20"
 
 # Registered Architects Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 20 April 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -633,7 +633,7 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 #### 45 Orders as to publication of names
 
-(1) On any appeal under this subpart, the District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a registered architect or any other person.
+(1) On any appeal under this Part, the District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a registered architect or any other person.
 
 (2) In deciding whether to make an order under subsection (1), the court must have regard to—
 
@@ -784,7 +784,7 @@ The Board must prepare an annual report on its operations for each financial yea
 (1) An annual report must contain the following information and reports in respect of the financial year to which it relates:
 
 - (a) a report on operations, including the information that is necessary to enable an informed assessment to be made of the Board’s performance during the financial year; and
-- (b) annual financial statements and a statement of responsibility prepared in accordance with [section 60](#DLM344063); and
+- (b) financial statements and a statement of responsibility prepared in accordance with [section 60](#DLM344063); and
 - (c) the auditor’s report in accordance with [section 61](#DLM344064); and
 - (d) the number of registered architects at the end of the financial year; and
 - (e) the number of persons whom the Board registered and the number of persons whom the Board declined to register during the financial year; and
@@ -794,36 +794,56 @@ The Board must prepare an annual report on its operations for each financial yea
 
 (2) An annual report must be in writing, be dated, and be signed on behalf of the Board by 2 members.
 
+<details><summary>Amendment history</summary>
+
+- Section 59(1)(b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 <a id="DLM344063"></a>
 
 #### 60 Annual financial statements and statement of responsibility
 
-(1) The Board must prepare its annual financial statements with respect to its affairs for each financial year in accordance with generally accepted accounting practice (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, applied as if the Board were a reporting entity).
+(1) The Board must ensure that, within 3 months after the end of the financial year, financial statements that comply with generally accepted accounting practice are—
 
-(2) The annual financial statements must contain—
+- (a) completed in relation to the Board and that financial year; and
+- (b) dated and signed on behalf of the Board by 2 members of the Board.
 
-- (a) a statement of the financial position as at the balance date; and
-- (b) a statement of financial performance for the financial year; and
-- (c) a statement of cash flows reflecting cash flows for the financial year; and
-- (d) a statement of the commitments as at the balance date; and
-- (e) a statement of the contingent liabilities as at the balance date; and
-- (f) a statement of accounting policies; and
-- (g) any other statements that are necessary to fairly reflect its financial operations for the financial year and its financial position at the end of the financial year; and
-- (h) in relation to each statement required by paragraphs (a) to (c) and, if appropriate, paragraph (g), budgeted figures for the financial year; and
-- (i) in relation to each statement required by this subsection (other than by paragraph (f)), comparative actual figures for the previous financial year.
+(2) The financial statements must contain, in relation to each financial statement, budgeted figures for the financial year.
+
+(2A) In this section,—
+
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013.
 
 (3) The statement of responsibility for the financial statements must—
 
-- (a) contain a statement of the Board’s responsibility for the preparation of the annual financial statements and the judgments in them; and
+- (a) contain a statement of the Board’s responsibility for the preparation of the financial statements and the judgments in them; and
 - (b) contain a statement of the Board’s responsibility for establishing and maintaining a system of internal control that is designed to provide reasonable assurance as to the integrity and reliability of financial reporting.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 60(2): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 60(2A): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 60(3)(a): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM344064"></a>
 
 #### 61 Audit
 
-(1) The Board must, within 90 days after the end of each financial year, submit the report on operations, the annual financial statements, and the statement of responsibility required under [section 59(1)(a) and (b)](#DLM344062) to the Auditor-General for audit.
+(1) The Board must, within 3 months after the end of each financial year, submit the report on operations, the financial statements, and the statement of responsibility required under [section 59(1)(a) and (b)](#DLM344062) to the Auditor-General for audit.
 
 (2) The Auditor-General must audit those documents, and provide an audit report on them to the Board, within 30 days after receiving them.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM344065"></a>
 
@@ -1579,7 +1599,7 @@ A meeting of the Board may be held—
 - (a) operate a personnel policy that complies with the principle of being a good employer; and
 - (b) report on its compliance with that policy (including its equal employment opportunities programme) in its annual report.
 
-(2) For the purposes of this section, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+(2) For the purposes of this clause, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
 - (a) good and safe working conditions; and
 - (b) an equal employment opportunities programme; and
@@ -1593,7 +1613,7 @@ A meeting of the Board may be held—
 - (g) recognition of the employment requirements of women; and
 - (h) recognition of the employment requirements of persons with disabilities.
 
-(3) For the purposes of this section, an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+(3) For the purposes of this clause, an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
 
 <a id="DLM344356"></a>
 
@@ -1656,13 +1676,15 @@ This is a reprint of the Registered Architects Act 2005 that incorporates all th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
