@@ -9,19 +9,19 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 13 March 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM1184300"></a>
 
@@ -175,10 +175,16 @@ Without limiting what may be contained in a partnership agreement, a partnership
 - (c) the entitlement of partners to distributions:
 - (d) whether a general partner may compete with the limited partnership and in what circumstances:
 - (e) when a meeting of partners must be held, and the procedure for conducting a meeting of partners:
-- (f) whether the financial statements of the limited partnership must be audited:
+- (f) *\[Repealed\]*
 - (g) how a partner may leave the limited partnership, including whether a partner may be expelled from the limited partnership, and how a new partner may be admitted to the limited partnership:
 - (h) when and how the limited partnership terminates:
 - (i) whether the limited partnership has a conflict of interest policy, and the nature of that policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(f): repealed, on 1 April 2014, by [section 105](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740551) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM1139143"></a>
 
@@ -1002,7 +1008,7 @@ Any document may be served on a limited partnership by—
 - (e) accounting records that—
   - (i) correctly record and explain the limited partnership’s transactions; and
   - (ii) at any time enable the financial position of the limited partnership to be determined with reasonable accuracy:
-- (f) the limited partnership’s financial statements prepared in accordance with [section 75](#DLM1139233) for—
+- (f) the limited partnership’s financial statements prepared in accordance with [section 75](#DLM1139233) (if any) for—
   - (i) the last 7 completed accounting periods of the limited partnership; or
   - (ii) if 7 completed accounting periods have not elapsed since the limited partnership was first registered, the completed accounting periods since registration.
 
@@ -1017,41 +1023,177 @@ Any document may be served on a limited partnership by—
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1)(f): amended, on 1 April 2014, by [section 106](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740552) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 74(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
+### Financial reporting
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 <a id="DLM1139233"></a>
 
-#### 75 Obligation to prepare financial statements
+#### 75 Financial statements must be prepared
 
-(1) The general partners of a limited partnership must ensure that, within 5 months after the balance date of the limited partnership, financial statements are—
+(1) The general partners of a large limited partnership, or of a limited partnership that has opted into compliance with this section under [section 75F](#DLM6043645), must ensure that, within 5 months after the balance date of the limited partnership, financial statements that comply with generally accepted accounting practice are—
 
 - (a) completed in relation to the limited partnership and that balance date; and
 - (b) dated and signed on behalf of the general partners by 2 general partners of the limited partnership, or, if the limited partnership has only 1 general partner, by that general partner.
 
-(2) In subsection (1), **financial statements** has the same meaning as in [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+(2) In [sections 75A to 75G](#DLM6043640), **accounting period**, **applicable auditing and assurance standard**, and **applicable financial reporting standard** have the same meanings as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
 
-(3) For the purposes of this section, [sections 7(1) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 apply as if a reference to—
+(3) In this section and [sections 75A to 75G](#DLM6043640),—
 
-- (a) an entity or a reporting entity were a reference to a limited partnership:
-- (b) the directors were a reference to the general partners.
+**balance date** has the same meaning as in [section 41](../2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
 
-(4) Where financial statements in relation to a limited partnership are not completed and signed within the time specified in subsection (1), every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
-(5) It is a defence to a general partner of a limited partnership charged with an offence under subsection (4) if the general partner proves that—
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
-- (a) the general partners of the limited partnership took all reasonable and proper steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1); or
-- (b) the general partner took all reasonable and proper steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1); or
-- (c) in the circumstances the general partner could not reasonably have been expected to take steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1).
+**large limited partnership**—
 
-(6) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under subsection (4) ends on the date that is 3 years after the date on which the offence was committed.
+- (a) means a limited partnership that is large under [section 45](../2013/101-financial-reporting-act-2013.md#DLM5206501) of the Financial Reporting Act 2013; and
+- (b) includes a limited partnership that is a public entity
+
+**public entity** has the same meaning as in [section 5](../2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001
+
+**qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 75(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 75(6): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 75: replaced, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043640"></a>
+
+#### 75A Financial statements must be audited
+
+(1) The general partners of a large limited partnership, or of a limited partnership that has opted into compliance with this section under [section 75F](#DLM6043645), must ensure that the financial statements of the limited partnership are audited by a qualified auditor.
+
+(2) This section does not apply to a large limited partnership if the limited partnership opts out of this section under [section 75G](#DLM6043646).
+
+(3) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a limited partnership).
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043641"></a>
+
+#### 75B Audit must be carried out in accordance with auditing and assurance standards
+
+(1) An auditor must, in carrying out an audit for the purposes of [section 75A](#DLM6043640), comply with all applicable auditing and assurance standards.
+
+(2) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+(3) This section does not apply to a limited partnership that is a public entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 75B: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043642"></a>
+
+#### 75C Distribution of financial statements
+
+The general partners of a large limited partnership, or of a limited partnership that has opted into compliance with this section under [section 75F](#DLM6043645), must ensure that, within 5 months after the balance date of the limited partnership, copies of the financial statements of the limited partnership completed in relation to that balance date and a copy of the auditor's report on those statements (if any) are delivered to each general partner and each limited partner.
+
+<details><summary>Amendment history</summary>
+
+- Section 75C: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043643"></a>
+
+#### 75D Financial reporting offences
+
+(1) Subsection (2) applies if—
+
+- (a) financial statements in relation to a large limited partnership, or a limited partnership that has opted into compliance with [section 75](#DLM1139233), are not completed and signed within the time specified in section 75(1); or
+- (b) the financial statements of a limited partnership referred to in paragraph (a) fail to comply with an applicable financial reporting standard; or
+- (c) the financial statements of a large limited partnership, or of a limited partnership that has opted into compliance with [section 75A](#DLM6043640), are not audited in accordance with section 75A; or
+- (d) a copy of the financial statements of a large limited partnership, or of a limited partnership that has opted into compliance with [section 75C](#DLM6043642), and a copy of the auditor's report on those statements are not delivered to each partner in accordance with section 75C.
+
+(2) Every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(3) It is a defence to a general partner of a partnership charged with an offence under this section in respect of a requirement referred to in subsection (1) if the partner proves that—
+
+- (a) the general partners took all reasonable and proper steps to ensure that the requirement would be complied with; or
+- (b) the general partner took all reasonable steps to ensure that the requirement would be complied with; or
+- (c) in the circumstances, the general partner could not reasonably have been expected to take steps to ensure that the requirement would be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 75D: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043644"></a>
+
+#### 75E Non-application of provisions if alternative financial reporting duties under financial markets legislation
+
+[Sections 75 to 75D](#DLM1139233) do not apply to a limited partnership in relation to an accounting period if financial statements of the partnership are required to be prepared for that period under [subpart 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4702249) of Part 7 of the Financial Markets Conduct Act 2013 or [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 75E: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043645"></a>
+
+#### 75F Limited partnership may opt in
+
+(1) A partner of a limited partnership who has, or the partners of a limited partnership who together have, contributed at least 5% of the capital contributions of all the partners may, by written notice given to the limited partnership within 6 months after the start of an accounting period, require the limited partnership to comply with 1 or more of the following provisions in relation to the accounting period:
+
+- (a) [section 75](#DLM1139233) (preparation of financial statements):
+- (b) [section 75A](#DLM6043640) (audit requirement):
+- (c) [section 75C](#DLM6043642) (distribution of financial statements).
+
+(2) If a notice is given under subsection (1) in relation to a provision and an accounting period, the provision applies to the limited partnership in relation to that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 75F: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043646"></a>
+
+#### 75G Large limited partnerships may opt out of audit requirement
+
+(1) This section applies to a large limited partnership unless—
+
+- (a) the partnership agreement for the limited partnership expressly provides that this section does not apply; or
+- (b) the limited partnership is a public entity.
+
+(2) The limited partnership may, within 6 months from the start of an accounting period, opt out of compliance with [section 75A](#DLM6043640) (audit requirement) in relation to that accounting period by way of a resolution passed or signed by partners who together have contributed at least 95% of the capital contributions of all the partners.
+
+(3) If the limited partnership opts out of compliance with [section 75A](#DLM6043640) in relation to an accounting period under this section, the section does not apply to the limited partnership in relation to that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 75G: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Annual return
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740553) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1879,50 +2021,23 @@ The following is the list of activities that do not constitute taking part in th
 - (p) acting as a director or employee of, or contractor to, any person in which the limited partnership has an interest:
 - (q) bringing a derivative action on behalf of the limited partnership in accordance with this Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Limited Partnerships Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 105–107](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740551)
 
 [Limited Partnerships Amendment Act 2012](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014400) (2012 No 12)
 
