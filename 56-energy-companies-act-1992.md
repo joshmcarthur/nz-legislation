@@ -9,15 +9,15 @@ assent: "1992-06-25"
 
 # Energy Companies Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 25 June 1992
 
 **Commencement:** see section 1(2)–(4)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -113,6 +113,11 @@ An Act—
 
 **establishment plan**, in relation to an establishing authority, means the plan prepared by that establishing authority pursuant to [section 18](#DLM267730); and includes a revised establishment plan prepared pursuant to [section 27](#DLM267740)
 
+**financial statements**, in relation to an energy company, means—
+
+- (a) group financial statements within the meaning of [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013 for the group comprising the energy company and its subsidiaries; or
+- (b) if the energy company does not have any subsidiaries, financial statements within the meaning of [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013 for the energy company
+
 **gas** has the same meaning as it has in [section 2](124-gas-act-1992.md#DLM285420) of the Gas Act 1992
 
 **gas undertaking**, in relation to a local authority, means the undertaking of that local authority as it relates to the manufacture, extraction, storage, processing, treatment, distribution, or supply of gas; and includes—
@@ -120,6 +125,8 @@ An Act—
 - (a) the sale or supply of equipment or appliances that consume gas; and
 - (b) the sale or supply of services in relation to equipment or appliances that consume gas; and
 - (c) all the assets of the local authority used for or in connection with the gas undertaking of that local authority, including all land, buildings, works, machinery, mains, apparatus, fittings, appliances, stocks, by-products, contracts, and every other property, right, or interest, whether real or personal and whether legal or equitable, that is an asset of that gas undertaking
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **Inland Revenue Acts** means the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994
 
@@ -186,7 +193,9 @@ and includes a security that, in accordance with the terms of the security, is c
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **gas**: amended, on 1 April 1993, by [section 58(2)](124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
+- Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Inland Revenue Acts**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **rules**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -811,7 +820,7 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 
 <a id="DLM267769"></a>
 
-#### 44 Reports and accounts
+#### 44 Reports and financial statements
 
 (1) Within 3 months after the end of the first half of each financial year of an energy company, the directorate of the energy company shall deliver to the shareholders a report of the company's operations during that half-year.
 
@@ -820,7 +829,7 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 (3) Within 3 months after the end of each financial year of an energy company, the directorate shall deliver to the shareholders—
 
 - (a) a report of the operations of the energy company and those of its subsidiaries (if any) during the financial year; and
-- (b) audited consolidated financial statements for that financial year in respect of the energy company and its subsidiaries (if any); and
+- (b) audited financial statements for that financial year prepared in accordance with generally accepted accounting practice; and
 - (c) the auditor's report on—
   - (i) those financial statements; and
   - (ii) the performance targets and other measures by which performance has been judged in relation to the objectives.
@@ -830,19 +839,7 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 - (a) contain such information as is necessary to enable an informed assessment of the operations of the energy company and its subsidiaries (if any), including a comparison of the performance of the energy company and its subsidiaries (if any) with any relevant statement of corporate intent; and
 - (b) state the maximum dividend (if any) recommended to be payable by the energy company in respect of its equity securities (other than fixed interest securities) for the financial year to which the report relates.
 
-(5) The audited consolidated financial statements under subsection (3)(b) shall consist of—
-
-- (a) a statement of financial position; and
-- (b) a statement of financial performance; and
-- (c) an overall operating statement; and
-- (d) 1 operating statement in respect of each significant activity; and
-- (e) a statement of cash flows; and
-- (f) the details of all transactions that, during the financial year, were entered into between the energy company or any of its subsidiaries and—
-  - (i) any local authority that is a shareholder in the energy company or any of its subsidiaries:
-  - (ii) every company that, in relation to the energy company or any of its subsidiaries, is a **related company** (as defined in subsections (5) and (6) of section 2 of the Companies Act 1955 or subsections (3) and (4) of [section 2](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, as the case may be):
-  - (iii) every company in relation to which the energy company, or any of its subsidiaries, is a related company (as so defined):
-  - (iv) every company that, in relation to any local authority that is a shareholder in the energy company or any of its subsidiaries, would be a related company (as so defined) if that local authority were a company; and
-- (g) such other statements as may be necessary to fairly reflect the financial position of the energy company and its subsidiaries (if any), the resources available to them, and the financial results of their operations.
+(5) *\[Repealed\]*
 
 (6) If, at any time, [section 39](#DLM267763) does not apply or ceases to apply in respect of any energy company, the company shall not be required or, as the case may be, shall no longer be required to comply with this section, and, notwithstanding any subsequent change in the shareholding of the energy company, this section shall have no or, as the case may be, no further application to that company at any time.
 
@@ -850,8 +847,9 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 
 <details><summary>Amendment history</summary>
 
-- Section 44(5)(b): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 44(5)(f)(ii): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 44 heading: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 44(3)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 44(5): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -859,7 +857,7 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 
 #### 45 Auditor-General to be auditor of energy companies and subsidiaries
 
-(1) Despite [sections 196 to 203](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993 and subject to subsection (3), every energy company and every subsidiary of every energy company is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+(1) Despite [sections 207P to 207V](../1993/105-companies-act-1993.md#DLM6041591) of the Companies Act 1993 and subject to subsection (3), every energy company and every subsidiary of every energy company is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 (2) Without limiting the provisions of this section, the directors of an energy company may, after consultation with the Auditor-General, appoint a person or firm that is qualified for appointment as an auditor of a company to be an additional auditor of the energy company or any subsidiary of it.
 
@@ -867,15 +865,18 @@ shall not affect the validity or enforceability of any deed, agreement, right, o
 
 - (a) the company is not a public entity under subsection (1); and
 - (b) the Auditor-General is not the auditor of the company; and
-- (c) the directors of the company and of every subsidiary of the company must appoint an auditor or auditors of the company and of every subsidiary of the company and, where such appointment is made consequent on the Auditor-General ceasing to be the auditor of the energy company, every such appointment must be treated as having been made by the directors to fill a casual vacancy in the office of auditor under [section 196(4)](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993.
+- (c) the directors of the company and of every subsidiary of the company must appoint an auditor or auditors of the company and of every subsidiary of the company and, where such appointment is made consequent on the Auditor-General ceasing to be the auditor of the energy company, every such appointment must be treated as having been made by the directors to fill a casual vacancy in the office of auditor under [section 207R(3)](../1993/105-companies-act-1993.md#DLM6041593) of the Companies Act 1993.
 
-(4) Despite subsection (3), if, in respect of any energy company that has ceased to be a public energy company, and its subsidiaries (if any), consolidated financial statements have been submitted to the Auditor-General for audit, the Auditor-General is to continue to be the auditor of the company and every subsidiary of the company until that audit has been completed.
+(4) Despite subsection (3), if, in respect of any energy company that has ceased to be a public energy company, and its subsidiaries (if any), financial statements have been submitted to the Auditor-General for audit, the Auditor-General is to continue to be the auditor of the company and every subsidiary of the company until that audit has been completed.
 
 (5) In this section, **public energy company** means an energy company in which a controlling interest is held by any local authority or local authorities, or any approved person or approved persons, or any combination of 1 or more local authorities and 1 or more approved persons.
 
 <details><summary>Amendment history</summary>
 
 - Section 45: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 45(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 45(3)(c): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 45(4): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -910,7 +911,7 @@ Nothing in this Act shall be construed as requiring the inclusion, in any statem
 
   and [section 85](#DLM268374) shall apply accordingly with all necessary modifications.
 
-(2) In this section, the term **auditor** means a person who is qualified for appointment as auditor of a company under the Companies Act 1955.
+(2) In this section, **auditor** means a qualified auditor within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
 
 (3) Nothing in this section limits any other enactment or rule of law relating to the maintenance and auditing of the accounts of an approved person.
 
@@ -922,6 +923,7 @@ Nothing in this Act shall be construed as requiring the inclusion, in any statem
 - Section 46A(1)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 46A(1)(c): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 46A(1)(d)(ii): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 46A(2): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 46A(4): added, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 
 </details>
@@ -2062,7 +2064,7 @@ This is a reprint of the Energy Companies Act 1992 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -2071,6 +2073,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
