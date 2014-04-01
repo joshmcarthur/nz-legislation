@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 1 November 2007
 
@@ -1399,7 +1399,7 @@ amount , dispose , income , standing timber
 
 (2) The entity is treated as deriving an amount of income calculated using the formula—
 
-(shares at declaration – shares on distribution) × dividend.
+(shares at declaration − shares on distribution) × dividend.
 
 **Definition of items in formula**
 
@@ -3492,6 +3492,23 @@ amount , attributing interest , company , comparative value method , cost method
 
 </details>
 
+<a id="DLM6032497"></a>
+
+#### CD 36B Foreign superannuation withdrawals and pensions from foreign superannuation scheme
+
+An amount paid to a person by a company that is a foreign superannuation scheme is not a dividend if the person derives the amount as a—
+
+- (a) foreign superannuation withdrawal:
+- (b) pension.
+
+company , dividend , foreign superannuation withdrawal
+
+<details><summary>Amendment history</summary>
+
+- Section CD 36B: inserted, on 1 April 2014, by [section 6](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198116) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM1512658"></a>
 
 #### CD 37 Maori authority distributions
@@ -3751,7 +3768,7 @@ amount , company , dividend , pay
 
 (1) For a share (the **share**) in a company at any relevant time (the **calculation time**), the amount of **available subscribed capital** is calculated using the formula—
 
-1 July 1994 balance + subscriptions – returns <br>– look-through company returns.
+1 July 1994 balance + subscriptions − returns <br>− look-through company returns.
 
 **Definition of items in formula**
 
@@ -4646,7 +4663,13 @@ amount , corresponding income year , income , income year , personal service reh
 
 <a id="DLM1512818"></a>
 
-### Subpart CF Income from living allowances, compensation, and government grants
+### Subpart CF Income from living allowances, foreign superannuation, compensation, and government grants
+
+<details><summary>Amendment history</summary>
+
+- Subpart CF heading: amended, on 1 April 2014, by [section 7](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198119) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1512819"></a>
 
@@ -4738,6 +4761,215 @@ accident compensation payment , amount , chief executive of the administering de
 amount , business , income , income year , public authority
 
 2004 No 35 s [CF 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM6033105"></a>
+
+#### CF 3 Withdrawals from foreign superannuation scheme
+
+**When this section applies**
+
+(1) This section applies when a New Zealand resident derives a benefit (a **foreign superannuation withdrawal**) that—
+
+- (a) is not a pension or annuity; and
+- (b) arises from an interest other than a FIF superannuation interest, in a foreign superannuation scheme (the **scheme**), that the person acquires—
+  - (i) when the person is a non-resident:
+  - (ii) in a transaction referred to in subsection (21)(b) or (d) from a person who acquired the interest in the scheme as a non-resident.
+
+**Income**
+
+(2) The foreign superannuation withdrawal is income of the person if the benefit is in the form of—
+
+- (a) an amount derived by the person as a member or beneficiary of the scheme:
+- (b) an interest of the person in the scheme, withdrawn for reinvestment as an interest of the person in a superannuation scheme in New Zealand:
+- (c) an interest of the person in the scheme, outside Australia, withdrawn for reinvestment as an interest of the person in a superannuation scheme in Australia:
+- (d) an interest of the person in the scheme withdrawn for reinvestment as an interest of another person in a superannuation scheme.
+
+**Exception**
+
+(3) A foreign superannuation withdrawal is not income of the person under subsection (2)(d) if the benefit is an interest of the person in the scheme withdrawn—
+
+- (a) on the death of the person or under a relationship agreement arising from an event (the **relationship cessation**) that occurs when,—
+  - (i) for a marriage or civil union of the person, the marriage or civil union is dissolved or the person and the person's spouse or civil union partner separate or begin to live apart (whether or not they continue to live in the same residence):
+  - (ii) for a de facto relationship of the person, the de facto relationship ends; and
+- (b) for immediate reinvestment as an interest, in a foreign superannuation scheme outside Australia, of another person who is—
+  - (i) a spouse, civil union partner, or de facto partner of the person immediately before the death or the relationship cessation; and
+  - (ii) a New Zealand resident.
+
+**Amounts within other provisions**
+
+(4) A foreign superannuation withdrawal derived by a resident is subject to—
+
+- (a) [section CW 28B](#DLM6034709) (Foreign superannuation withdrawal in initial period of residency), if the person—
+  - (i) is a resident under [section YD 1](#DLM1523134); and
+  - (ii) derives the foreign superannuation withdrawal in the exemption period referred to in subsection (6):
+- (b) [section CW 28C](#DLM6034711) (Foreign superannuation withdrawal exceeding given amount), if the foreign superannuation withdrawal is derived in the person's assessable period referred to in subsection (8), to the extent to which the foreign superannuation withdrawal exceeds—
+  - (i) the amount referred to in subsection (10) as the assessable withdrawal amount, if the person uses the schedule method; or
+  - (ii) the amount referred to in subsection (16) as the assessable withdrawal amount, if the person uses the formula method.
+
+**Eligibility for exemption period**
+
+(5) A person has an exemption period referred to in subsection (6) for an interest in the scheme if the person—
+
+- (a) does not have, before acquiring the interest, an exemption period for an interest in a foreign superannuation scheme; and
+- (b) acquires the interest as a non-resident; and
+- (c) owns the interest as a non-resident until a date (the **exemption commencement**), whether before or after the commencement of this Act, when the person becomes a New Zealand resident.
+
+**Exemption period**
+
+(6) The period (the **exemption period**) in which a foreign superannuation withdrawal may be exempt income of the person under [section CW 28B](#DLM6034709) is the period from the exemption commencement to the earlier of—
+
+- (a) the end of the period of 48 months beginning after the month in which the person meets the requirements of [section YD 1(2) or (3)](#DLM1523134) ignoring the rule in section YD 1(4):
+- (b) the date on which the person becomes a non-resident again.
+
+**Assessable withdrawal amount**
+
+(7) The part (the **assessable withdrawal amount**) of a foreign superannuation withdrawal that is treated as not being exempt income of the person depends on the total period (the **assessable period**) referred to in subsection (8) for the person and the interest in the scheme.
+
+**Assessable period**
+
+(8) The assessable period for the person and a foreign superannuation withdrawal arising from an interest in the foreign superannuation scheme—
+
+- (a) begins on the later of—
+  - (i) the date when the person becomes, for the first time after acquiring the interest in the scheme, a New Zealand resident who owns the interest in the scheme:
+  - (ii) the end of the person's exemption period:
+- (b) ends on the date when the person derives the foreign superannuation withdrawal (the **distribution time**):
+- (c) does not include a period in which the person is a non-resident.
+
+**Methods for determining assessable withdrawal amount**
+
+(9) The assessable withdrawal amount for a foreign superannuation withdrawal derived by the person is calculated for—
+
+- (a) the schedule method under subsection (10), if paragraph (b) does not apply; or
+- (b) the formula method under subsection (16), if—
+  - (i) the scheme is a foreign defined contribution scheme; and
+  - (ii) the person has the information required for the application of the formula method; and
+  - (iii) the person derives no withdrawal, other than a pension or annuity, from the scheme before 1 April 2014; and
+  - (iv) the person has not used the schedule method for the interest in the scheme; and
+  - (v) for a person who acquires the interest in the scheme of a spouse, civil union partner, or de facto partner by a transfer referred to in subsection (21)(d), the other person did not use the schedule method for the interest in the scheme; and
+  - (vi) the person chooses to use the formula method for the interest in the scheme.
+
+**Schedule method: assessable withdrawal amount**
+
+(10) The assessable withdrawal amount under the schedule method is calculated using the formula—
+
+|  |
+| --- |
+| (super withdrawal − contributions left) × schedule year fraction. |
+
+**Definition of items in formula in subsection (10)**
+
+(11) In the formula in subsection (10),—
+
+- (a) **super withdrawal** is the amount of the foreign superannuation withdrawal:
+- (b) **contributions left** is the lesser of the amount of the item super withdrawal and the total amount of recognised contributions under subsection (19) made in the assessable period before the distribution time, reduced, for each withdrawal (the **earlier withdrawal**), other than a pension or annuity, made in the assessable period before the distribution time, by an amount equal to the lesser of—
+  - (i) the amount of the earlier withdrawal:
+  - (ii) the value of the item contributions left, immediately before the time of the earlier withdrawal:
+- (c) **schedule year fraction** is the fraction given in [schedule 33](#DLM6038804) (Default fractions of foreign superannuation withdrawals), column 2 of the row for which the entry in column 1 corresponds to the greater of 1 and the number of income years beginning—
+  - (i) in the assessable period under subsection (8); and
+  - (ii) before the distribution time.
+
+**Formula method: distributed gain**
+
+(12) Under the formula method, the part (the **distributed gain**) of a foreign superannuation withdrawal that is treated as consisting of gains made by the scheme during the assessable period is calculated using the formula—
+
+|  |
+| --- |
+| (super withdrawal × calculated gains fraction) − other gains. |
+
+**Definition of items in formula in subsection (12)**
+
+(13) In the formula in subsection (12),—
+
+- (a) **super withdrawal** is the amount of the foreign superannuation withdrawal:
+- (b) **other gains** is the total amount of distributed gains referred to in subsection (12) for foreign superannuation withdrawals in the assessable period before the distribution time.
+
+**Formula method: calculated gains fraction**
+
+(14) In the formula in subsection (12), **calculated gains fraction** is the greater of zero and the amount calculated using the formula—
+
+|  |
+| --- |
+| predistribution + withdrawals − value − contributions |
+| predistribution. |
+
+**Definition of items in formula in subsection (14)**
+
+(15) In the formula in subsection (14),—
+
+- (a) **predistribution** is the value of the interest in the scheme immediately before the distribution time:
+- (b) **withdrawals** is the total amount of foreign superannuation withdrawals from the interest in the scheme in the assessable period before the distribution time:
+- (c) **value** is the value of the interest in the scheme at the beginning of the assessable period:
+- (d) **contributions** is the amount of recognised contributions under subsection (19) made to the interest in the scheme in the assessable period before the distribution time.
+
+**Formula method: assessable withdrawal amount**
+
+(16) The assessable withdrawal amount under the formula method is the amount calculated using the formula—
+
+|  |
+| --- |
+| gain × (grow rate − 1) × tax rate × (assessable years − 1) + gain. |
+
+**Formula method: grow rate**
+
+(17) In the formula in subsection (16), **grow rate** is the amount calculated using the formula—
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | ( |  | ) | 1 |
+|  | accrued total | assessable years. |  |  |
+| value |  |  |  |  |
+
+**Definition of other items in formulas in subsections (16) and (17)**
+
+(18) In the formulas in subsections (16) and (17),—
+
+- (a) **gain** is the amount of the distributed gain referred to in subsection (12) for the foreign superannuation withdrawal:
+- (b) **tax rate** is the tax rate referred to in [schedule 6](#DLM2918738), table 1, row 1 (Prescribed rates: PIE investments and retirement scheme contributions):
+- (c) **assessable years** is the greater of 1 and the number of tax years beginning in the assessable period and before the distribution time:
+- (d) **accrued total** is the value of the interest in the scheme immediately before the distribution time, increased by the value of foreign superannuation withdrawals from the interest in the scheme in the assessable period before the distribution time, and reduced by the value of recognised contributions under subsection (19) made to the interest in the scheme in the assessable period before the distribution time:
+- (e) **value** is the value of the interest in the scheme at the beginning of the assessable period.
+
+**Recognised contributions**
+
+(19) The value of a payment to the scheme is taken into account in the formulas in subsections (10), (14), and (17) as a contribution (a **recognised contribution**) if the payment—
+
+- (a) is made when the person is a New Zealand resident who is treated as a New Zealand resident under all applicable double tax agreements; and
+- (b) is made by the person, by the person's employer, or for the benefit of the person; and
+- (c) is required by the rules of the scheme; and
+- (d) is subject to employer superannuation contribution tax or fringe benefit tax if made by the person's employer.
+
+**Interests in superannuation scheme**
+
+(20) For the purposes of this section, an interest of a person in a foreign superannuation scheme consists of rights of the person to benefit as a member or beneficiary from distributions by the superannuation scheme.
+
+**Calculating assessable period**
+
+(21) In calculating under subsection (8) the assessable period for a person who acquires an interest in a foreign superannuation scheme,—
+
+- (a) if none of paragraphs (b) to (d) apply, the person is treated as acquiring the interest when the first contribution is made to the superannuation scheme, in relation to the rights, by or for the person; or
+- (b) if the person is converting existing rights of the person in another foreign superannuation scheme (the **former scheme**) to corresponding rights of the person in the superannuation scheme, the person is treated as acquiring the interest when the person acquired the rights in the former scheme; or
+- (c) if the person is acquiring existing rights in the superannuation scheme from another person, other than by a transaction to which paragraph (d) applies, the person is treated as acquiring the interest when the person acquires the rights; or
+- (d) if the person is acquiring existing rights in the superannuation scheme of a New Zealand resident (the **former owner**) as a surviving spouse, civil union partner, or de facto partner of the deceased former owner, or as a former spouse, civil union partner, or de facto partner of the former owner under a relationship agreement arising from the end of the marriage, civil union, or de facto relationship, the person is treated as—
+  - (i) having owned the interest from the time the former owner acquired the interest; and
+  - (ii) having made all payments to the scheme that were made by or for the former owner; and
+  - (iii) having derived all distributions from the scheme that the former owner derived; and
+  - (iv) having been a New Zealand resident owning the interest during the assessable period of the former owner, at the time of the transfer, for the interest; and
+  - (v) continuing to own the interest from the time of the transfer.
+
+**Relationship with rest of Act**
+
+(22) If the assessable period for a person and an interest begins before 1 April 2014, this section overrides any provision of this Act that would otherwise quantify and allocate income of the person, from the part of the interest unaffected by withdrawals derived before 1 April 2014,—
+
+- (a) for the period of ownership before 1 April 2014; and
+- (b) not assessed for tax before 1 April 2014.
+
+amount , de facto partner , double tax agreement , FIF superannuation interest , foreign defined contribution scheme , foreign superannuation scheme , foreign superannuation withdrawal , income , income year , New Zealand resident , non-resident , relationship agreement , superannuation scheme , transitional resident
+
+<details><summary>Amendment history</summary>
+
+- Section CF 3: inserted, on 1 April 2014, by [section 8](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1512829"></a>
 
@@ -5370,7 +5602,7 @@ FIF income , income
 - (c) at that time, the rights are not exempt from being an attributing interest in a FIF under any of—
   - (i) the exemption for ASX-listed Australian companies in [section EX 31](#DLM1515516) (Exemption for ASX-listed Australian companies):
   - (ii) the exemption for Australian unit trusts with 25% turnover in [section EX 32](#DLM1515518) (Exemption for Australian unit trusts with 25% turnover):
-  - (iii) the exemption for Australian regulated superannuation savings in [section EX 33](#DLM1515526) (Exemption for Australian regulated superannuation savings):
+  - (iii) *\[Repealed\]*
   - (iv) the CFC rules exemption in [section EX 34](#DLM1515528) (CFC rules exemption):
   - (v) the exemption in [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia):
   - (vi) the 10-year exemption for a venture capital company emigrating to a grey list country in [section EX 36](#DLM1515532) (Venture capital company emigrating to grey list country: 10-year exemption):
@@ -5380,7 +5612,7 @@ FIF income , income
   - (x) the terminating exemption for a grey list company investing in Australasian equities in [section EZ 32](#DLM1516104) (Terminating exemption for grey list FIF investing in Australasian listed equities):
   - (xi) the foreign exchange control exemption in [section EX 40](#DLM1515542) (Foreign exchange control exemption):
   - (xii) the exemption for a non-resident or transitional resident in [section EX 41](#DLM1515544) (Income interest of non-resident or transitional resident):
-  - (xiii) the immigrant’s accrued superannuation entitlement exemption in [section EX 42](#DLM1515546) (New resident’s accrued superannuation entitlement exemption):
+  - (xiii) *\[Repealed\]*
   - (xiv) the non-resident’s annuity or pension exemption in [section EX 43](#DLM1515551) (Non-resident’s pension or annuity exception):
   - (xv) an exemption given by [sections EX 50](#DLM1515572), [EX 18A(2)(b)(i)](#DLM2543371), and [EX 21B](#DLM2550747) (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 - (d) if the person is a natural person and not acting as a trustee,—
@@ -5432,7 +5664,9 @@ accounting period , amount , associated person , attributable FIF income method 
 
 <details><summary>Amendment history</summary>
 
+- Subpart CQ 5(1)(c)(iii): repealed, on 1 April 2014, by [section 9](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198132) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CQ 5(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Subpart CQ 5(1)(c)(xiii): repealed, on 1 April 2014, by [section 9](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198132) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CQ 5(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -5590,9 +5824,10 @@ opening outstanding claims reserve <br>− closing outstanding claims reserve.
 
 (3) In the formula,—
 
-- (a) **opening outstanding claims reserve** is—
-  - (i) the amount of the insurer’s closing outstanding claims reserve for the income year before the current year (the **prior year**); or
-  - (ii) the amount of the insurer's reserve for outstanding claims liability, calculated at the end of the prior year, using the basis the insurer used for tax purposes in that prior year, if the current year is the first year that this section applies to the insurer:
+- (a) **opening outstanding claims reserve** is the total for the general insurance contracts of—
+  - (i) the amount of the insurer's closing outstanding claims reserve for the income year before the current year (the **prior year**), for general insurance contracts to which neither of subparagraphs (ii) and (iii) apply:
+  - (ii) if the current year is the first year that this section applies to the insurer and general insurance contracts, the amount of the insurer's reserve for outstanding claims liability, calculated at the end of the prior year using the basis the insurer used for tax purposes in that prior year, for general insurance contracts to which subparagraph (iii) does not apply:
+  - (iii) the amount calculated using the formula in [section DW 4(4B)](#DLM2535889) (Deductions for general insurance outstanding claims reserve), for general insurance contracts transferred to the insurer in the current year by a transfer to which [section ED 3(1B)](#DLM4884503) (Part-year tax calculations for transfers: general insurance OCR) applies:
 - (b) **closing outstanding claims reserve** is the amount of the insurer’s outstanding claims reserve, calculated at the end of the current year.
 
 amount , IFRS 4 , income , income year , insurer , life insurer , outstanding claims reserve , premium
@@ -5602,6 +5837,7 @@ amount , IFRS 4 , income , income year , insurer , life insurer , outstanding cl
 - Section CR 4: added (with effect on 1 April 2008), on 6 October 2009, by [section 34(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CR 4(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by [section 11(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165814) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CR 4(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by [section 11(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165814) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CR 4(3)(a): replaced, on 1 April 2014, by [section 10](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747902) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CR 4 list of defined terms **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 11(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955104) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CR 4 list of defined terms **premium**: added (with effect on 1 April 2008), on 7 September 2010, by [section 11(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955104) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -5911,11 +6147,17 @@ amount , IFRS 4 , income , income year , insurer , life insurer , outstanding cl
 
 **Relationship with section CX 43**
 
-(3) This section is overridden by [section CX 43](#DLM1513434) (Farm-out arrangements for petroleum mining).
+(3) This section is overridden by [section CX 43](#DLM1513434) (Farm-out arrangements for mining operations).
 
 consideration , dispose , exploratory material , income , petroleum miner , petroleum mining asset
 
 2004 No 35 s [CT 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CT 1(3): amended, on 1 April 2014, by [section 11](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198133) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1512958"></a>
 
@@ -5963,7 +6205,7 @@ amount , commercial production , deduction , exploratory well , exploratory well
 
 #### CT 4 Partnership interests and disposal of part of asset
 
-In this subpart, and in [sections CX 42](#DLM1513432) (Disposal of ownership interests in controlled petroleum mining entities) and [CX 43](#DLM1513434) (Farm-out arrangements for petroleum mining), unless the context requires otherwise,—
+In this subpart, and in [sections CX 42](#DLM1513432) (Disposal of ownership interests in controlled petroleum mining entities) and [CX 43](#DLM1513434) (Farm-out arrangements for mining operations), unless the context requires otherwise,—
 
 - (a) a partner is treated as having a share or interest in a petroleum permit or other property of a partnership to the extent of their interest in the income of the partnership:
 - (b) references to the disposal of an asset apply equally to the disposal of part of an asset.
@@ -5972,11 +6214,17 @@ income , petroleum permit
 
 2004 No 35 s [CT 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section CT 4: amended, on 1 April 2014, by [section 12](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198134) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM1512964"></a>
 
 #### CT 5 Petroleum mining operations outside New Zealand
 
-This subpart, and [sections CX 42](#DLM1513432) (Disposal of ownership interests in controlled petroleum mining entities) and [CX 43](#DLM1513434) (Farm-out arrangements for petroleum mining), apply, with any necessary modifications, to a petroleum miner who undertakes petroleum mining operations that are—
+This subpart, and [sections CX 42](#DLM1513432) (Disposal of ownership interests in controlled petroleum mining entities) and [CX 43](#DLM1513434) (Farm-out arrangements for mining operations), apply, with any necessary modifications, to a petroleum miner who undertakes petroleum mining operations that are—
 
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
 - (b) substantially the same as the petroleum mining activities governed by this subpart and sections [CX 42](#DLM1513432) and [CX 43](#DLM1513434).
@@ -5984,6 +6232,12 @@ This subpart, and [sections CX 42](#DLM1513432) (Disposal of ownership interests
 controlled foreign company , New Zealand , petroleum miner , petroleum mining operations
 
 2004 No 35 s [CT 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CT 5: amended, on 1 April 2014, by [section 13](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198135) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Definitions
 
@@ -6113,828 +6367,221 @@ land , permit area , petroleum , petroleum miner , petroleum mining asset , petr
 
 ### Subpart CU Income from mineral mining
 
-### Introductory provision
+<details><summary>Amendment history</summary>
+
+- Subpart CU: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1512977"></a>
 
-#### CU 1 Mining company’s 2 kinds of income
+#### CU 1 Mineral miner's income
 
-Income derived by a mining company is either income from mining or income other than income from mining.
+An amount that a mineral miner derives from their mining operations or associated mining operations is income of the mineral miner.
 
-income , income from mining , mining company
+amount , associated mining operations , income , mineral miner , mining operations
 
-2004 No 35 s [CU 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
 
-### Income from mining
+- Section CU 1: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1512980"></a>
 
-#### CU 2 Mining company that processes or manufactures
+#### CU 2 Treatment of mining land
 
 **When this section applies**
 
 (1) This section applies when—
 
-- (a) a mining company—
-  - (i) obtains specified minerals from its mining operations; or
-  - (ii) through a combination of its mining operations and its associated mining operations, brings specified minerals to the stage at which they are ready to be processed or used in a manufacturing operation; and
-- (b) the company produces products by processing the specified minerals or using them in a manufacturing operation; and
-- (c) the company disposes of the products.
+- (a) a mineral miner acquires land or an interest in land for the purposes of current or intended mining operations or associated mining operations; and
+- (b) the land—
+  - (i) constitutes a mining permit area or is land adjacent to it:
+  - (ii) forms, or is intended to form, part of a mining permit area or land adjacent to it.
 
-**Income classified**
+**Income**
 
-(2) For the income year in which the mining company disposes of the products, the Commissioner must classify the mining company’s income from the disposal as income from mining or income other than income from mining. The Commissioner must classify the income by apportioning it under subsection (3) or by making a decision under subsection (4).
+(2) An amount that the mineral miner derives from disposing of the land or interest in land is income of the mineral miner for the income year of disposal.
 
-**Apportionment**
+amount , associated mining operations , income , income year , interest , land , mineral miner , mining operations , permit area
 
-(3) In apportioning the income, the Commissioner must make an appropriate apportionment of the value of the stock of products on hand at the start and end of the income year and must take into account the matters the Commissioner considers relevant and appropriate, including—
+<details><summary>Amendment history</summary>
 
-- (a) the capital employed, or the expenditure or losses incurred, in the mining operations, associated mining operations, and processing of the specified minerals or the use of the specified minerals in a manufacturing operation:
-- (b) the extent of the steps involved in the mining operations, associated mining operations, and processing of the specified minerals or the use of the specified minerals in a manufacturing operation.
+- Section CU 2: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**Decision**
-
-(4) In making a decision, the Commissioner must take into account the amount that would have been—
-
-- (a) the value received or receivable for the specified minerals if they had been disposed of in the income year to a wholly independent person in the state in which they resulted from the mining operations or the combination of mining operations and associated mining operations; and
-- (b) the value of the products on hand at the end of the income year if the specified minerals from which they came had been valued for the purposes of [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) in the state in which they resulted from the mining operations or the combination of mining operations and associated mining operations.
-
-amount , associated mining operations , Commissioner , income , income from mining , income year , mining company , mining operations , specified mineral
-
-2004 No 35 s [CU 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1512982"></a>
 
-#### CU 3 Disposal of assets
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a mining company acquires an asset, including mining prospecting information or a mining or prospecting right, by incurring mining exploration expenditure or mining development expenditure; and
-- (b) the company, whether or not still a mining company, disposes of the asset.
-
-**Exclusion**
-
-(2) This section does not apply when—
-
-- (a) a mining company acquires an asset, including mining prospecting information or a mining or prospecting right, by incurring mining exploration expenditure or mining development expenditure; and
-- (b) the company, whether or not still a mining company, passes the ownership of the asset to another person; and
-- (c) the passing of ownership is not because the asset is sold to the other person; and
-- (d) the company does not receive, and is not entitled to receive, consideration for the passing of ownership; and
-- (e) the company and the other person deal with each other over the passing of ownership at arm’s length, even if they are associated persons at a time relevant to the passing of ownership.
+#### CU 3 Disposal of mineral mining assets
 
 **Income**
 
-(3) The following are income from mining of the mining company:
+(1) The consideration that a mineral miner derives from disposing of a mineral mining asset is income of the mineral miner.
 
-- (a) the consideration that the company derives from the disposal of the asset, unless paragraph (b) applies:
-- (b) in the cases described in subsections (4) to (7), the consideration specified in subsection (4) or (5) or (7).
+**Relationship with section CX 43**
 
-**Consideration other than in cash**
+(2) This section is overridden by [section CX 43](#DLM1513434) (Farm-out arrangements for mining operations).
 
-(4) If some or all of the consideration for the disposal is other than in cash, and the disposal is not to an associated person, the consideration that is not in cash has the value agreed between the company and the person to whom the asset is disposed of. If the company and the person do not agree, or if the Commissioner considers that the value agreed is unreasonable, the consideration that is not in cash has the value that the Commissioner decides.
+income , mineral miner , mineral mining asset
 
-**Disposal to associated person**
+<details><summary>Amendment history</summary>
 
-(5) If the disposal is to an associated person, the consideration for the disposal is the market value that the asset has on the date of the disposal.
+- Section CU 3: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**When subsection (7) applies**
-
-(6) Subsection (7) applies when—
-
-- (a) the company disposes of the asset to a person acquiring it for use in carrying on their mining operations or associated mining operations or a mining venture; and
-- (b) the company and the person give notice to the Commissioner that they have agreed to apply subsection (7); and
-- (c) the notice is given to the Commissioner within 1 of the following times:
-  - (i) the time in which the company is required to file a return of income for the income year in which it disposes of the asset:
-  - (ii) a further time allowed by the Commissioner; and
-- (d) the notice specifies an amount that—
-  - (i) is no more than the market value that the asset has at the date of the disposal; and
-  - (ii) is not less than the amount of any part of the consideration that is in cash.
-
-**Amount specified by parties to disposal**
-
-(7) The consideration for the disposal is the amount that the company and the person specify in the notice.
-
-amount , asset , associated mining operations , associated person , Commissioner , company , income year , mining company , mining development expenditure , mining exploration expenditure , mining operations , mining or prospecting right , mining prospecting information , mining venture , notice , return of income
-
-2004 No 35 s [CU 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1512984"></a>
 
-#### CU 4 Compensation for lost, destroyed, or damaged assets
+#### CU 4 Recovery of certain expenditure
 
-**When sections CU 5 to CU 8 apply**
+**When this section applies**
 
-(1) [Sections CU 5 to CU 8](#DLM1512988) apply when—
+(1) This section applies when—
 
-- (a) a mining company acquires an asset by incurring mining exploration expenditure or mining development expenditure; and
-- (b) the company is allowed a deduction for the expenditure under—
-  - (i) [section DU 1](#DLM1514092) (Mining exploration expenditure and mining development expenditure); or
-  - (ii) [section DZ 12(1)(a)](#DLM1514241) (Mineral mining: 1954–2005); and
-- (c) the asset is lost, destroyed, or damaged; and
-- (d) the company, whether or not still a mining company,—
-  - (i) is paid insurance, indemnity, or compensation for the loss, destruction, or damage; or
-  - (ii) is entitled to receive payment for any scrap of the asset that it disposes of.
+- (a) a mineral miner incurs an amount of mining exploration expenditure in relation to their mining operations or associated mining operations; and
+- (b) the mineral miner is allowed a deduction for the expenditure for an income year under [section DU 1(1)(b)](#DLM1514092) (Mining expenditure: prospecting and exploration expenditure); and
+- (c) the income year is later than the 2013–14 income year; and
+- (d) the expenditure is incurred in an income year for which the mineral miner is required under [section 22](../1994/166-tax-administration-act-1994.md#DLM350462) of the Tax Administration Act 1994 to keep records; and
+- (e) the expenditure results in, produces, or generates an asset for the mineral miner; and
+- (f) the mineral miner uses the asset for, or in relation to, the commercial production of a listed industrial mineral.
 
-**What sections CU 5 to CU 8 apply to**
+**Income**
 
-(2) [Sections CU 5 to CU 8](#DLM1512988) apply to any asset (**asset A**) that a mining company acquires by incurring mining exploration expenditure or mining development expenditure, except for an asset (**asset B**) used to derive income other than income from mining to which [section CU 10](#DLM1512998) is applied. [Sections CU 5 to CU 8](#DLM1512988) apply to asset B only if it is later used to derive income from mining and [section DU 5](#DLM1514104) (Non-mining asset used to derive income from mining) is applied to it.
+(2) The mineral miner is treated as deriving income to the extent of the amount of expenditure that resulted in, produced, or generated the asset. However, the amount must not be more than the amount of the deduction referred to in subsection (1)(b).
 
-asset , company , deduction , income , income from mining , mining company , mining development expenditure , mining exploration expenditure , pay
+**Timing**
 
-2004 No 35 s [CU 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(3) The income is allocated to the income year in which the mineral miner uses the asset for, or in relation to, the commercial production of the mineral.
+
+amount , associated mining operations , commercial production , deduction , income , income year , interest , land , listed industrial mineral , mineral , mineral miner , mining exploration expenditure , mining operations
+
+<details><summary>Amendment history</summary>
+
+- Section CU 4: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1512988"></a>
 
-#### CU 5 Compensation and scrap payment: income from mining
+#### CU 5 Partnership interests and disposal of part of asset
 
-**Income**
+In this subpart and [subpart DU](#DLM1514091) (Mineral mining expenditure), and in [sections CX 43](#DLM1513434) (Farm-out arrangements for mining operations), and [GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining) unless the context otherwise requires,—
 
-(1) When, under [section CU 4](#DLM1512984), this section applies, the total of the following amounts is income from mining of the mining company:
+- (a) a partner is treated as having a share or interest in a mineral mining asset or other property of a partnership to the extent of their interest in the income of the partnership:
+- (b) references to the disposal of an asset apply equally to the disposal of part of an asset.
 
-- (a) the amount of insurance, indemnity, or compensation paid; and
-- (b) the amount, if any, payable to the company for the disposal of any scrap of the asset.
-
-**Timing of income**
-
-(2) The income from mining is allocated to the income year in which the insurance, indemnity, or compensation is paid.
-
-**Relationship with sections CU 6 to CU 8**
-
-(3) This section is overridden by [sections CU 6 to CU 8](#DLM1512990).
-
-amount , asset , income from mining , income year , mining company , pay
-
-2004 No 35 s [CU 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1512990"></a>
-
-#### CU 6 Compensation and scrap payment: use to replace or repair asset
-
-**Choosing between section CU 5 and sections CU 7 and CU 8**
-
-(1) If the mining company wants [sections CU 7](#DLM1512992) and [CU 8](#DLM1512994) to apply instead of [section CU 5](#DLM1512988), it must comply with subsection (2).
-
-**Choosing sections CU 7 and CU 8**
-
-(2) The company must—
-
-- (a) give notice to the Commissioner that the insurance, indemnity, or compensation will be used to replace or repair the asset; and
-- (b) give the notice within the time in which the company must file a return of income for the income year in which the loss, destruction, or damage occurred; and
-- (c) start the replacement or repair by the end of the second income year after the income year in which the loss, destruction, or damage occurred.
-
-asset , Commissioner , income year , mining company , notice , return of income
-
-2004 No 35 s [CU 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1512992"></a>
-
-#### CU 7 Compensation and scrap payment: not income from mining
-
-When, under [sections CU 4](#DLM1512984) and [CU 6](#DLM1512990), this section applies, neither of the following amounts is income from mining of the mining company:
-
-- (a) the amount of insurance, indemnity, or compensation paid; or
-- (b) the amount, if any, payable to the company for the disposal of any scrap of the asset.
-
-amount , asset , income from mining , mining company , pay
-
-2004 No 35 s [CU 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1512994"></a>
-
-#### CU 8 Compensation and scrap payment: more than expenditure
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) the mining company complies with [section CU 6(2)](#DLM1512990); and
-- (b) the company incurs expenditure in replacing or repairing the asset; and
-- (c) the company has an excess amount because the expenditure is less than the total of the following:
-  - (i) the amount of insurance, indemnity, or compensation paid; and
-  - (ii) the amount, if any, payable to the company for the disposal of any scrap of the asset.
-
-**Income**
-
-(2) The excess amount is income from mining of the company, whether or not the company is still a mining company when the excess amount is determined.
-
-**Timing of income**
-
-(3) The income from mining is allocated to the income year in which the replacement or repair of the asset is completed or is treated as completed.
-
-**When replacement or repair treated as completed**
-
-(4) The replacement or repair, even if not completed, is treated as completed—
-
-- (a) on the last day of the period, if any, considered by the Commissioner to be a reasonable period in which to complete the replacement or repair; or
-- (b) on the day on which work on the replacement or repair stops; or
-- (c) on the day on which the asset is transferred from the company’s mining operations and used, wholly or mainly, to derive income other than income from mining; or
-- (d) on the day on which the company disposes of the asset other than for scrap; or
-- (e) on the day on which the company stops being a mining company.
-
-**Limitation on calculation of excess amount**
-
-(5) Expenditure incurred after the day on which the work is treated as completed is not taken into account to determine the existence or amount of an excess amount for the purposes of subsection (1)(c).
-
-amount , asset , Commissioner , company , income , income from mining , income year , mining company , mining operations , pay
-
-2004 No 35 s [CU 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1512996"></a>
-
-#### CU 9 Previous deduction for income appropriated
-
-**Income**
-
-(1) An amount equal to the amount for which a mining company is allowed a deduction under [section DU 4](#DLM1514101) (Income appropriated to expenditure) is income from mining of the mining company.
-
-**Timing of income**
-
-(2) The income is allocated to the income year following the income year in which the mining company is allowed the deduction.
-
-**Company stops mining**
-
-(3) A mining company that stops being a mining company before the end of the income year to which the income is allocated is treated as if it were still a mining company in the income year.
-
-amount , deduction , income from mining , income year , mining company
-
-2004 No 35 s [CU 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1512998"></a>
-
-#### CU 10 Mining asset used to derive income other than income from mining
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a mining company acquires an asset by incurring mining exploration expenditure or mining development expenditure; and
-- (b) the company uses the asset, wholly or mainly, to derive income other than income from mining.
-
-**Income**
-
-(2) An amount equal to the market value that the asset has on the first day of each period in which it is used, wholly or mainly, to derive income other than income from mining is income from mining of the mining company.
-
-**Timing of income**
-
-(3) The income is allocated to the income year in which each first day falls.
-
-**Company stops mining**
-
-(4) A mining company that stops being a mining company before the end of the income year to which the income is allocated is treated as if it were still a mining company in the income year.
-
-asset , income , income from mining , income year , mining company , mining development expenditure , mining exploration expenditure
-
-2004 No 35 s [CU 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513000"></a>
-
-#### CU 11 Meaning of asset for sections CU 3 to CU 10
-
-**Mining company’s share or interest in asset**
-
-(1) [Sections CU 3 to CU 10](#DLM1512982) apply to a share or interest that a mining company has in an asset—
-
-- (a) to the extent to which the mining company acquired the share or interest by incurring—
-  - (i) mining exploration expenditure or mining development expenditure; or
-  - (ii) the exploration expenditure or development expenditure referred to in [section DZ 12(2)(a)](#DLM1514241) (Mineral mining: 1954–2005); and
-- (b) to the extent to which the mining company uses the share or interest for the purpose of deriving income from mining.
-
-**Partner’s share or interest in asset**
-
-(2) *\[Repealed\]*
-
-**Replaced or repaired asset**
-
-(3) For the purposes of [sections CU 3 to CU 10](#DLM1512982),—
-
-- (a) an asset that a mining company acquires by incurring expenditure in replacing or repairing the asset is the same asset as the one that was lost, destroyed, or damaged:
-- (b) part of an asset that a mining company acquires by incurring expenditure in repairing the asset is part of the asset that was damaged.
-
-asset , income from mining , mining company , mining development expenditure , mining exploration expenditure
-
-2004 No 35 s [CU 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+income , mineral mining asset , partner , partnership
 
 <details><summary>Amendment history</summary>
 
-- Section CU 11(2) heading: repealed, on 1 April 2008, by [section 6(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185018) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section CU 11(2): repealed, on 1 April 2008, by [section 6(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185018) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section CU 5: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
-
-<a id="DLM1513002"></a>
-
-#### CU 12 Application of sections to resident mining operators
-
-**Sections in this subpart applying to resident mining operators**
-
-(1) [Sections CU 1 to CU 8](#DLM1512977), [CU 10](#DLM1512998), and [CU 11](#DLM1513000) apply, with any necessary modifications, to resident mining operators as if resident mining operators were mining companies.
-
-**Additional modification of sections CU 4 and CU 11**
-
-(2) For the purposes of subsection (1),—
-
-- (a) [section CU 4(1)(b)(ii)](#DLM1512984) applies as described in [section DZ 12(1)(b)](#DLM1514241) (Mineral mining: 1954–2005); and
-- (b) [section CU 11(1)(a)(ii)](#DLM1513000) applies as described in [section DZ 12(2)(b)](#DLM1514241).
-
-mining company , resident mining operator
-
-2004 No 35 s [CU 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513004"></a>
-
-#### CU 13 Application of sections to non-resident mining operators
-
-**Sections in this subpart applying to non-resident mining operators**
-
-(1) [Sections CU 3 to CU 11](#DLM1512982) apply, with any necessary modifications, to non-resident mining operators as if non-resident mining operators were mining companies, income from mining were income from a mining venture, mining operations were mining ventures, and associated mining operations were mining ventures.
-
-**Additional modification of sections CU 4 and CU 11**
-
-(2) For the purposes of subsection (1),—
-
-- (a) [section CU 4(1)(b)(ii)](#DLM1512984) applies as described in [section DZ 12(1)(b)](#DLM1514241) (Mineral mining: 1954–2005); and
-- (b) [section CU 11(1)(a)(ii)](#DLM1513000) applies as described in [section DZ 12(2)(b)](#DLM1514241).
-
-associated mining operations , income from mining , mining company , mining operations , mining venture , non-resident mining operator
-
-2004 No 35 s [CU 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513006"></a>
-
-#### CU 14 Recovery of reinvestment profit on disposal of mining shares
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a company derives an amount from disposing of a mining share, including a disposal described in [section CU 20](#DLM1513025); and
-- (b) an amount of the company’s reinvestment profit is used in calculating the deduction for the cost of the mining share under [section DU 11(2)(b)](#DLM1514127) (Disposal of mining shares by company).
-
-**Income**
-
-(2) The lesser of the following amounts is income of the company:
-
-- (a) the amount derived from the disposal of the mining share minus the deduction for the cost of the mining share; and
-- (b) the amount of reinvestment profit used in calculating the deduction for the cost of the mining share.
-
-**Timing of income**
-
-(3) The income is allocated to the income year in which the mining share is disposed of.
-
-**Relationship with sections CX 44 and CX 45**
-
-(4) This section is overridden by [sections CX 44](#DLM1513437) (Disposal of mining shares) and [CX 45](#DLM1513441) (Disposal of mining shares acquired with reinvestment profit).
-
-amount , company , deduction , income , income year , mining share , reinvestment profit
-
-2004 No 35 s [CU 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513008"></a>
-
-#### CU 15 Recovery of reinvestment profit not used for mining purposes
-
-**When subsections (2) and (3) apply**
-
-(1) Subsections (2) and (3) apply when some or all of a company’s reinvestment profit—
-
-- (a) is used for purposes other than mining purposes in the prescribed period; and
-- (b) will not be used for mining purposes in the prescribed period.
-
-**Income**
-
-(2) The amount of reinvestment profit described by subsection (1) is income of the company.
-
-**Timing of income**
-
-(3) The income is allocated to the income year in which the amount is used for purposes other than mining purposes.
-
-**When subsections (5) and (6) apply**
-
-(4) Subsections (5) and (6) apply when some or all of a company’s reinvestment profit is not used for mining purposes in the prescribed period.
-
-**Income**
-
-(5) The reinvestment profit is income of the company.
-
-**Timing of income**
-
-(6) The income is allocated to the last income year of the prescribed period.
-
-**No longer reinvestment profit**
-
-(7) The amount referred to in subsection (2) and the reinvestment profit referred to in subsection (5) cease to be reinvestment profit.
-
-amount , company , income , income year , mining purposes , prescribed period , reinvestment profit
-
-2004 No 35 s [CU 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513010"></a>
-
-#### CU 16 Recovery of reinvestment profit on repayment of loans
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a company (the **lender company**) makes a loan to a mining company or a mining holding company; and
-- (b) the loan is made wholly or partly out of the lender company’s reinvestment profit; and
-- (c) the loan is wholly or partly repaid.
-
-**Income**
-
-(2) The amount calculated using the formula in subsection (3) is income of the lender company.
-
-**Formula**
-
-(3) The formula is—
-
-|  |  |  |
-| --- | --- | --- |
-| reinvestment profit amount | × | repayment. |
-| loan amount |  |  |
-
-**Definition of items in formula**
-
-(4) In the formula,—
-
-- (a) **reinvestment profit amount** is the amount of the loan made out of the lender company’s reinvestment profit:
-- (b) **loan amount** is the amount of the loan:
-- (c) **repayment** is the amount repaid.
-
-**Timing of income**
-
-(5) The income is allocated to the income year in which the repayment is made.
-
-**Relationship with section CX 46**
-
-(6) This section is overridden by [section CX 46](#DLM1513445) (Repayment of loans made from reinvestment profit).
-
-amount , company , income , income year , mining company , mining holding company , pay , reinvestment profit
-
-2004 No 35 s [CU 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513018"></a>
-
-#### CU 17 Repayment by mining company of amount written off
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a holding company of a mining company is allowed, under [section DU 12](#DLM1514129) (Amount written off by holding company) or an earlier Act, a deduction for an amount it has written off a loan it made to the mining company; and
-- (b) the mining company—
-  - (i) repays, to the holding company or any other person, some or all of the amount written off; or
-  - (ii) is treated, under [section CU 18](#DLM1513020) or [CU 19](#DLM1513022), as having repaid to the holding company some or all of the amount written off.
-
-**Income**
-
-(2) The amount repaid, to the extent of the deduction, is income of the holding company.
-
-**Timing of income**
-
-(3) The income is allocated to the income year in which the mining company repays the amount or is treated as repaying the amount.
-
-amount , deduction , holding company , income , income year , loan , mining company , pay
-
-2004 No 35 s [CU 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513020"></a>
-
-#### CU 18 Amount treated as repayment for purposes of section CU 17: excess
-
-**When this section applies**
-
-(1) This section applies when,—
-
-- (a) in an income year, a holding company of a mining company is allowed, under [section DU 12](#DLM1514129) (Amount written off by holding company) or an earlier Act, a deduction for an amount it has written off a loan it made to the mining company; and
-- (b) in a later income year, the holding company disposes of shares in the mining company or an interest in shares in the mining company; and
-- (c) the holding company has an excess amount because the amount it derives from the disposal is more than the amount paid up in cash on the shares.
-
-**Repayment amount**
-
-(2) For the purposes of [section CU 17](#DLM1513018), the excess amount is treated as repayment by the mining company of the amount written off.
-
-amount , deduction , holding company , income year , loan , mining company , pay , share
-
-2004 No 35 s [CU 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513022"></a>
-
-#### CU 19 Amount treated as repayment for purposes of section CU 17: net income
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a holding company of a mining company is allowed, under [section DU 12](#DLM1514129) (Amount written off by holding company) or an earlier Act, a deduction for an amount it has written off a loan it made to the mining company; and
-- (b) the deduction is allocated to an income year; and
-- (c) the mining company would have had net income in a tax year after the tax year that corresponds to the income year referred to in paragraph (b) (the **later tax year**) if—
-  - (i) the situation described in subsection (2) had existed; and
-  - (ii) the situation described in subsection (3) had existed.
-
-**First situation**
-
-(2) The first situation is that in the later tax year no person is allowed a deduction for the mining company’s mining exploration expenditure or mining development expenditure.
-
-**Second situation**
-
-(3) The second situation is that in the later tax year the mining company disposes of an asset in circumstances to which [section CU 3](#DLM1512982) or [CZ 2(1)(b)](#DLM1513496) (Mining company’s 1970–71 tax year) applies and the amount received or receivable for the asset is the amount determined under subsection (4) or (5).
-
-**Amount for which asset disposed of: most cases**
-
-(4) If any of [section CU 3(3)(a), (4), or (5)](#DLM1512982) applies to the disposal of the asset, the amount is the consideration determined under whichever one of the provisions applies.
-
-**Amount for which asset disposed of: election of section CU 3(7)**
-
-(5) If [section CU 3(7)](#DLM1512982) applies to the disposal of the asset, the amount is the greater of the following up to the limit of the market value that the asset has on the date of disposal:
-
-- (a) the part of the amount specified in the notice under [section CU 3(7)](#DLM1512982) that is in cash, which may be zero; and
-- (b) the total amount of loans made on or before the date of disposal by all holding companies of the mining company to the mining company to the extent to which the loans—
-  - (i) relate to the asset, including a part not disposed of; and
-  - (ii) have been written off and allowed as a deduction under [section DU 12](#DLM1514129) (Amount written off by holding company) or an earlier Act; and
-  - (iii) have not been repaid, and have not been treated as repaid under this section or [section CU 18](#DLM1513020) or an earlier Act, on or before the date of disposal.
-
-**Asset**
-
-(6) For the purposes of subsections (3) to (5),—
-
-- (a) a reference to an asset means the part of the asset that is disposed of, which may be some of it or all of it, and a reference to an amount received or receivable for an asset means the amount for the part that is disposed of:
-- (b) a reference to an asset includes a reference to a share or interest in the asset:
-- (c) *\[Repealed\]*
-- (d) every member of any other association of persons who receive income jointly or carry on activities jointly has a share or interest in each asset of the association that is the same as the member’s interest in the totality of the assets of the association.
-
-**Amount of net income**
-
-(7) For the purposes of [section CU 17](#DLM1513018), the prescribed proportion of the amount that would have been the net income of the mining company is treated as repayment by the mining company of the amount written off. The repayment is treated as having been made on the day following the end of the income year in which the mining company would have had net income.
-
-amount , deduction , holding company , income , income year , loan , mining company , mining development expenditure , mining exploration expenditure , net income , notice , pay , prescribed proportion , tax year
-
-2004 No 35 s [CU 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section CU 19(6)(c): repealed, on 1 April 2008, by [section 7(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185019) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-
-</details>
-
-<a id="DLM1513025"></a>
-
-#### CU 20 Mining company or mining holding company liquidated
-
-**Treatment of shares**
-
-(1) If a mining company or a mining holding company is liquidated,—
-
-- (a) a mining share held in the company is treated as disposed of to the company; and
-- (b) a distribution received for the share on the liquidation is treated as an amount received for the disposal.
-
-**Relationship with section CU 14**
-
-(2) [Section CU 14](#DLM1513006) deals with the recovery of reinvestment profit on the disposal of mining shares.
-
-amount , liquidation , mining company , mining holding company , mining share , reinvestment profit
-
-2004 No 35 s [CU 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 ### Definitions
 
-<a id="DLM1513028"></a>
+<details><summary>Amendment history</summary>
 
-#### CU 21 Meaning of income from mining
+- Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**Meaning**
+</details>
 
-(1) **Income from mining** means the part of the income of a mining company that is derived in an income year from the company’s mining operations or associated mining operations in the tax year.
+<a id="DLM1512990"></a>
 
-**Resident mining operators and non-resident mining operators**
-
-(2) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
-
-associated mining operations , income , income from mining , income year , mining company , mining operations , mining venture , non-resident mining operator , resident mining operator
-
-2004 No 35 s [CU 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513031"></a>
-
-#### CU 22 Meaning of mining company
+#### CU 6 Meaning of mineral miner
 
 **Meaning**
 
-(1) **Mining company** means a company incorporated in New Zealand to which 1 of the following applies:
+(1) **Mineral miner** means a person to which 1 of the following applies:
 
-- (a) the company’s only source of income is the business described in subsection (2); or
-- (b) the company’s main source of income is the business described in subsection (2); or
-- (c) the company’s only activity is 1 of the activities described in subsection (3); or
-- (d) the company’s main activity is 1 of the activities described in subsection (3); or
-- (e) the company proposes that its only activity or its main activity be 1 of the activities described in subsection (3).
+- (a) the person's only source of income is the business described in subsection (2); or
+- (b) the person's main source of income is the business described in subsection (2); or
+- (c) the person's only activity is 1 of the activities described in subsection (3); or
+- (d) the person's main activity is 1 of the activities described in subsection (3); or
+- (e) the person proposes that their only activity or their main activity be 1 of the activities described in subsection (3).
 
 **Business**
 
-(2) The business referred to in subsection (1)(a) and (b) is the business of mining a specified mineral in New Zealand.
+(2) The business referred to in subsection (1)(a) and (b) is the business of mining a listed industrial mineral in New Zealand.
 
 **Activities**
 
 (3) The activities referred to in subsection (1)(c), (d), and (e) are—
 
-- (a) exploring, searching, or mining for a specified mineral in New Zealand; or
-- (b) performing development work for exploring, searching, or mining for a specified mineral in New Zealand.
+- (a) exploring, searching, or mining for a listed industrial mineral in New Zealand; or
+- (b) performing development work for exploring, searching, or mining for a listed industrial mineral in New Zealand.
 
 **Service for reward**
 
 (4) An activity described in subsection (3) does not include an activity done or to be done as a service to another person for reward unless the reward—
 
-- (a) is wholly or mainly related to and dependent on the production of the specified mineral; or
-- (b) arises wholly or mainly through participation in profits from the production of the specified mineral.
+- (a) is wholly or mainly related to and dependent on the production of the listed industrial mineral; or
+- (b) arises wholly or mainly through participation in profits from the production of the listed industrial mineral.
 
-business , company , income , mining company , New Zealand , specified mineral
+business , income , listed industrial mineral , New Zealand
 
-2004 No 35 s [CU 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
 
-<a id="DLM1513034"></a>
+- Section CU 6: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-#### CU 23 Meaning of mining development expenditure
+</details>
 
-**Meaning**
+<a id="DLM1512992"></a>
 
-(1) **Mining development expenditure** means development expenditure that a mining company incurs in its mining operations or associated mining operations.
+#### CU 7 Some definitions
 
-**Inclusions**
-
-(2) **Mining development expenditure** includes expenditure that the company incurs—
-
-- (a) on acquiring land as a site for its mining operations or associated mining operations:
-- (b) on preparing the site for its mining operations or associated mining operations:
-- (c) on restoring the site during or after its mining operations or associated mining operations:
-- (d) on any of the following for its mining operations or associated mining operations:
-  - (i) buildings, mineshafts, platforms, tunnels, wells, or other improvements:
-  - (ii) plant or machinery, including vehicles:
-  - (iii) production equipment or facilities:
-  - (iv) storage facilities:
-- (e) on vessels or aircraft for use wholly or mainly in its mining operations or associated mining operations:
-- (f) on providing, or contributing to the cost of providing, communication equipment, fuel, light, power, or water for the site of its mining operations or associated mining operations:
-- (g) on buildings or facilities that—
-  - (i) are situated at, or adjacent to, the site of any of its mining operations or associated mining operations; and
-  - (ii) are for use in the education, housing, or welfare of, or the supply of meals to, its employees in or connected with its mining operations or associated mining operations or in the education, housing, or welfare of, or the supply of meals to, the employees’ dependants:
-- (h) on providing, or contributing to the cost of providing, communication equipment, fuel, light, power, or water for the buildings or facilities described in paragraph (g).
-
-**Exclusions**
-
-(3) **Mining development expenditure** does not include expenditure that the company incurs—
-
-- (a) on a building or facility provided for the purpose of deriving income; or
-- (b) on or in relation to an office building that is not situated at, or adjacent to, the site of any of its mining operations or associated mining operations.
-
-**Resident mining operators and non-resident mining operators**
-
-(4) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
-
-associated mining operations , employee , income , mining company , mining development expenditure , mining operations , mining venture , non-resident mining operator , resident mining operator
-
-2004 No 35 s [CU 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513039"></a>
-
-#### CU 24 Meaning of mining exploration expenditure
-
-**Meaning**
-
-(1) **Mining exploration expenditure** means expenditure that a mining company incurs in exploring or searching in New Zealand for a specified mineral.
-
-**Inclusions**
-
-(2) **Mining exploration expenditure** includes expenditure that the company incurs—
-
-- (a) on acquiring mining prospecting information:
-- (b) on acquiring a mining or prospecting right:
-- (c) on geological mapping and geophysical surveys:
-- (d) on systematic searches for areas containing specified minerals:
-- (e) on searching by drilling in areas containing specified minerals:
-- (f) on searching for ore containing a specified mineral within or in the vicinity of an ore body by crosscuts, drilling, drives, rises, shafts, or winzes.
-
-**Exclusions**
-
-(3) **Mining exploration expenditure** does not include—
-
-- (a) mining development expenditure:
-- (b) expenditure on operations in the course of working a mining property.
-
-**Resident mining operators and non-resident mining operators**
-
-(4) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
-
-associated mining operations , mining company , mining development expenditure , mining exploration expenditure , mining operations , mining or prospecting right , mining prospecting information , mining venture , New Zealand , non-resident mining operator , resident mining operator , specified mineral
-
-2004 No 35 s [CU 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1513044"></a>
-
-#### CU 25 Meaning of mining operations
-
-**Meaning**
+**Meaning of mining operations**
 
 (1) **Mining operations** means operations that—
 
-- (a) are carried on by a mining company on a mining property in New Zealand for the purpose of deriving income; and
+- (a) are carried on by a mineral miner in a permit area in New Zealand for the purpose of deriving income; and
 - (b) consist of—
-  - (i) exploring, searching, or mining for 1 or more specified minerals; or
-  - (ii) performing development work for exploring, searching, or mining for 1 or more specified minerals.
+  - (i) exploring, or searching for 1 or more listed industrial minerals; or
+  - (ii) performing development work for exploring, searching, or mining for 1 or more listed industrial minerals; or
+  - (iii) extracting 1 or more listed industrial minerals; or
+  - (iv) mining or performing work directly related to mining for 1 or more listed industrial minerals.
 
-**Resident mining operators and non-resident mining operators**
+**Meaning of associated mining operations**
 
-(2) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
+(2) **Associated mining operations** means operations that—
 
-associated mining operations , income , mining company , mining operations , mining venture , New Zealand , non-resident mining operator , resident mining operator , specified mineral
+- (a) are carried on in New Zealand in association with mining operations; and
+- (b) consist of the accumulation, initial treatment, and transport of listed industrial minerals up to the stage at which the minerals—
+  - (i) are in a saleable form and in a location suitable for a person to acquire them; or
+  - (ii) are ready to be processed beyond the initial treatment or to be used in a manufacturing operation.
 
-2004 No 35 s [CU 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Meaning of initial treatment**
 
-<a id="DLM1513047"></a>
+(3) For the purposes of subsection (2)(b)(ii), **initial treatment**—
 
-#### CU 26 Meaning of mining venture
+- (a) means—
+  - (i) breaking, cleaning, crushing, grading, grinding, leaching, screening, or sizing; or
+  - (ii) a treatment that is applied before concentration or, for a listed industrial mineral not requiring concentration, a treatment that would have been applied before concentration if the mineral had required concentration; or
+  - (iii) concentration; and
+- (b) does not include—
+  - (i) calcining or sintering; or
+  - (ii) the production of, or processes carried on in connection with the production of, alumina, or pellets, or other agglomerated forms of iron.
 
-**Meaning**
-
-(1) **Mining venture** means a venture that—
-
-- (a) is carried on, or is proposed to be carried on,—
-  - (i) in New Zealand; and
-  - (ii) as a business; and
-  - (iii) under an exploration permit, prospecting permit, or mining permit granted under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or under an existing privilege as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act; and
-- (b) consists, or is proposed to consist, wholly or mainly of—
-  - (i) exploring, searching, or mining for a specified mineral in New Zealand; or
-  - (ii) performing development work for exploring, searching, or mining for a specified mineral in New Zealand.
-
-**Service for reward**
-
-(2) An activity described in subsection (1)(b) does not include an activity done or to be done as a service to another person for reward unless the reward—
-
-- (a) is wholly or mainly related to and dependent on the production of the specified mineral; or
-- (b) arises wholly or mainly through participation in profits from the production of the specified mineral.
-
-**Activities not carried on jointly**
-
-(3) If 2 or more persons carry on, or propose to carry on, a joint mining venture, but 1 or more of them carries on an activity of the kind described in subsection (1)(b) outside the joint mining venture, the carrying on of the activity is not part of the joint mining venture.
-
-business , mining venture , New Zealand , specified mineral
-
-2004 No 35 s [CU 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+associated mining operations , income , initial treatment , listed industrial mineral , mineral , mineral miner , mining operations , New Zealand , permit area
 
 <details><summary>Amendment history</summary>
 
-- Section CU 26(1)(a)(iii): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section CU 7: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
-<a id="DLM1513050"></a>
+<a id="DLM1512994"></a>
 
-#### CU 27 Meaning of resident mining operator
-
-**Meaning**
-
-(1) **Resident mining operator** means a person who—
-
-- (a) is resident in New Zealand; and
-- (b) is not a mining company or a petroleum mining company; and
-- (c) carries on, or proposes to carry on, the activities of—
-  - (i) exploring, searching, or mining for a specified mineral in New Zealand; or
-  - (ii) performing development work for exploring, searching, or mining for a specified mineral in New Zealand.
-
-**How activities carried on**
-
-(2) The person must carry on the activities described in subsection (1)(c), or propose to carry them on,—
-
-- (a) personally and actively in the field; and
-- (b) as a business; and
-- (c) under an exploration permit, prospecting permit, or mining permit granted under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or under an existing privilege as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act.
-
-**Service for reward**
-
-(3) An activity described in subsection (1)(c) does not include an activity done or to be done as a service to another person for reward unless the reward—
-
-- (a) is wholly or mainly related to and dependent on the production of the specified mineral; or
-- (b) arises wholly or mainly through participation in profits from the production of the specified mineral.
-
-business , mining company , New Zealand , petroleum mining company , resident in New Zealand , specified mineral
-
-2004 No 35 s [CU 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section CU 27(2)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-
-</details>
-
-<a id="DLM1513053"></a>
-
-#### CU 28 Meaning of specified mineral
+#### CU 8 Meaning of listed industrial mineral
 
 **Meaning**
 
-(1) **Specified mineral**—
+(1) **Listed industrial mineral**—
 
 - (a) means alumina minerals (for example, bauxite, corundum, diaspore, and gibbsite), aluminous refractory clays containing over 30% alumina in the fired state, aluminous refractory fireclays containing over 30% alumina in the fired state, andalusite, antimony, asbestos, barite, bentonite (except bentonite mined in the area formerly known as Malvern County), bituminous shale, chromite, copper, diatomite, dolomite, feldspar, fluorite, gold, halloysite, kaolin, kyanite, lead, magnesite, manganese, mercury, mica, molybdenite, nickel, perlite, phosphate, platinum group, pyrite, silica in lump form used only in producing silicon carbide or silicon metal or ferro silicon, silica in sand form used only in producing silicon carbide, sillimanite, silver, sodium chloride, sulphur, talc, tin, titanium, titanomagnetite, tungsten, uranium, wollastonite, zeolite, zinc, and zircon:
-- (b) includes a mineral that is declared to be a specified mineral in a *Gazette* notice given by the Minister.
+- (b) includes a mineral that is declared to be an industrial mineral in a *Gazette* notice given by the Minister.
 
 **Minister to consider**
 
@@ -6944,89 +6591,48 @@ business , mining company , New Zealand , petroleum mining company , resident in
 - (b) as a means of reducing the quantity of industrial minerals or industrial rock required to be imported into New Zealand:
 - (c) as an item of export from New Zealand.
 
-mineral , Minister , New Zealand
+listed industrial mineral , mineral , Minister , New Zealand
 
-2004 No 35 s [CU 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
 
-<a id="DLM1513056"></a>
+- Section CU 8: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-#### CU 29 Other definitions
+</details>
 
-In this Act,—
+<a id="DLM1512996"></a>
 
-**associated mining operations** means operations that—
+#### CU 9 Some definitions
 
-- (a) are carried on in New Zealand in association with mining operations; and
-- (b) consist of the accumulation, initial treatment, and transport of specified minerals, up to the stage at which the minerals—
-  - (i) are in a saleable form and in a location suitable for a person to acquire them; or
-  - (ii) are ready to be processed beyond the initial treatment or to be used in a manufacturing operation
+**Meaning of mineral mining asset**
 
-**holding company**, for a mining company, means a company incorporated in New Zealand that holds shares, or for which shares are held, in the mining company
+(1) **Mineral mining asset** means—
 
-**initial treatment**, for a specified mineral,—
+- (a) a mining or prospecting right:
+- (b) an exploration permit, a prospecting permit, or a mining permit:
+- (c) a share or partial interest in an asset described in paragraph (a) or (b).
 
-- (a) means—
-  - (i) breaking, cleaning, crushing, grading, grinding, leaching, screening, or sizing; or
-  - (ii) a treatment that is applied before concentration or, for a specified mineral not requiring concentration, that would have been applied before concentration if the specified mineral had required concentration; or
-  - (iii) concentration; and
-- (b) does not include—
-  - (i) calcining or sintering; or
-  - (ii) the production of, or processes carried on in connection with the production of, alumina, or pellets or other agglomerated forms of iron
+**Inclusion for particular purpose**
 
-**loan**, for a holding company and a mining company, means a loan by the holding company to the mining company made when the holding company is a holding company of the mining company
+(2) For the purposes of [section GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining), a mineral mining asset also includes an asset that is acquired by a mineral miner for the purposes of their mining operations or associated mining operations.
 
-**mining holding company** means a company incorporated in New Zealand that is engaged wholly or mainly in—
+**Exclusion**
 
-- (a) holding shares in a mining company or a petroleum mining company; or
-- (b) investing money in a mining company or a petroleum mining company; or
-- (c) making loans to a mining company or a petroleum mining company
+(3) A mineral mining asset does not include land.
 
-**mining or prospecting right**—
+**Meaning of mining or prospecting right**
 
-- (a) means an authority, concession, easement, lease, licence, option, permit, privilege, right, or title relating to exploring, searching, or mining for, or carrying on an operation to recover, a specified mineral; and
-- (b) includes a share or interest in any such authority, concession, easement, lease, licence, option, permit, privilege, right, or title
+(4) For the purposes of this section, **mining or prospecting right**—
 
-**mining prospecting information** means geological, geophysical, or technical information—
+- (a) means an authority, concession, easement, lease, licence, option, permit, privilege, right, or title relating to exploring, searching, or mining for, or carrying on an operation to recover, a listed industrial mineral; and
+- (b) includes a share or interest in any such authority, concession, easement, lease, licence, option, permit, privilege, right, or title.
 
-- (a) that is about the presence, absence, extent, or volume of specified minerals in an area; or
-- (b) that is likely to assist in determining the presence, absence, extent, or volume of specified minerals in an area
+associated mining operations , exploration permit , land , lease , listed industrial mineral , mineral miner , mineral mining asset , mining operations , mining or prospecting right , mining permit , permit , prospecting permit
 
-**mining purposes** means—
+<details><summary>Amendment history</summary>
 
-- (a) subscribing for shares in a mining company or in a mining holding company; or
-- (b) paying calls on shares in a mining company or in a mining holding company; or
-- (c) making loans to a mining company to enable it—
-  - (i) to finance its mining exploration expenditure or mining development expenditure; or
-  - (ii) to carry on its mining operations or associated mining operations; or
-- (d) making, to a mining holding company, loans that are to be used—
-  - (i) to finance a mining company’s mining exploration expenditure or mining development expenditure; or
-  - (ii) to finance a mining company’s mining operations or associated mining operations
+- Section CU 9: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 14(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198136) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**mining share** means a share in a mining company or a mining holding company
-
-**non-resident mining operator** means a person who—
-
-- (a) is not resident in New Zealand; and
-- (b) carries on, personally and actively in the field, a mining venture
-
-**prescribed period** means,—
-
-- (a) for an amount derived from a disposal of a mining share, the income year in which the disposal occurs and the next 6 income years; or
-- (b) for an amount repaid for a loan made to a mining company or a mining holding company, the income year in which the amount is repaid and the next 6 income years
-
-**prescribed proportion** means the proportion that an amount (**amount A**) bears to another amount (**amount B**), when—
-
-- (a) amount A is the amount owing on all loans made by a holding company to a mining company; and
-- (b) amount B is the amount owing on all loans by all holding companies to the mining company
-
-**reinvestment profit** means an amount that—
-
-- (a) is excluded income of a company under any of [sections CX 44 to CX 46](#DLM1513437) (which relate to mineral mining) or under a corresponding provision of an earlier Act; and
-- (b) has not ceased to be reinvestment profit under [section CU 15(7)](#DLM1513008).
-
-amount , associated mining operations , company , excluded income , holding company , income year , initial treatment , lease , loan , mining company , mining development expenditure , mining exploration expenditure , mining holding company , mining operations , mining share , mining venture , New Zealand , pay , petroleum mining company , resident in New Zealand , share , specified mineral
-
-2004 No 35 s [CU 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1513086"></a>
 
@@ -7249,7 +6855,7 @@ An amount derived by a person is income of the person if it is—
 
 amount , beneficiary income , foreign trust , income , settlement , settlor , taxable distribution , trustee income
 
-2004 No 35 ss [HH 1(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), HH 3(1)
+2004 No 35 ss [HH 1(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <a id="DLM1513117"></a>
 
@@ -7293,7 +6899,7 @@ amount , beneficiary income , income , resident in New Zealand , taxable distrib
 
 amount , Commissioner , exempt income , foreign-sourced amount , income , income tax , New Zealand , non-resident , pay , resident in New Zealand
 
-2004 No 35 ss [FC 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), FC 19
+2004 No 35 ss [FC 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FC 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <a id="DLM1513123"></a>
 
@@ -7318,6 +6924,26 @@ amount, income
 <details><summary>Amendment history</summary>
 
 - Section CV 18: inserted, on 17 July 2013, by [section 12](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165815) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM6034606"></a>
+
+#### CV 19 Additional income for certain imputation credits
+
+**When this section applies**
+
+(1) This section applies when a person has assessable income for the purposes of [section LE 1](#DLM1518026) (Tax credits for imputation credits) because section LE 1(4B) applies (the **LE 1(4B) income**), and the LE 1(4B) income includes an imputation credit.
+
+**Income**
+
+(2) For the income year to which the LE 1(4B) income relates, the person derives an amount of income equal to the amount of the tax credit for the imputation credit under [section LE 8B](#DLM6037608) (Dividends from certain FIF interests).
+
+assessable income , imputation credit , income , income year , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section CV 19: inserted, on 1 April 2014, by [section 16](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198165) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -8356,7 +7982,13 @@ employment income , exempt income , foreign-sourced amount , income , transition
 
 2004 No 35 s [CW 22B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-### Income from living allowances, compensation, and government grants
+### Income from living allowances, foreign superannuation, compensation, and government grants
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 April 2014, by [section 18](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198171) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1513229"></a>
 
@@ -8391,6 +8023,40 @@ amount , exempt income , New Zealand superannuation , overseas pension , pay , p
 - Section CW 28(2)(a)(ii): amended, on 5 December 2013, by [section 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section CW 28(2)(b): amended, on 17 July 2013, by [section 15(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 28 list of defined terms **income-tested benefit**: repealed, on 17 July 2013, by [section 15(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM6034709"></a>
+
+#### CW 28B Foreign superannuation withdrawal in initial period of residency
+
+A foreign superannuation withdrawal is exempt income of a person if the person—
+
+- (a) meets the requirements of [section CF 3(4)(a)](#DLM6033105) (Withdrawals from foreign superannuation scheme); and
+- (b) derives the foreign superannuation withdrawal in the exemption period referred to in [section CF 3(6)](#DLM6033105) for the person.
+
+exempt income , foreign superannuation withdrawal , transitional resident
+
+<details><summary>Amendment history</summary>
+
+- Section CW 28B: inserted, on 1 April 2014, by [section 19](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198172) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6034711"></a>
+
+#### CW 28C Foreign superannuation withdrawal exceeding given amount
+
+A foreign superannuation withdrawal derived by a person in the assessable period referred to in [section CF 3(8)](#DLM6033105) (Withdrawals from foreign superannuation scheme) for the person is exempt income of the person to the extent to which the foreign superannuation withdrawal exceeds the amount—
+
+- (a) calculated using the formula in [section CF 3(10)](#DLM6033105) as the assessable withdrawal amount, if the person uses the schedule method under that section; or
+- (b) calculated using the formula in [section CF 3(16)](#DLM6033105) as the assessable withdrawal amount, if the person uses the formula method under that section.
+
+exempt income , foreign superannuation withdrawal
+
+<details><summary>Amendment history</summary>
+
+- Section CW 28C: inserted, on 1 April 2014, by [section 19](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198172) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -10089,19 +9755,36 @@ employee , employer , employment , fringe benefit
 
 **When employer provides charge facilities**
 
-(2) Subsection (1) does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year is more than 5% of the employee’s salary or wages for the tax year.
+(2) Subsection (1) does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year is more than the lesser for the tax year of—
+
+- (a) 5% of the employee's salary or wages:
+- (b) $1,200.
 
 **Meaning of short-term charge facilities**
 
 (3) For the purposes of the FBT rules, a **short-term charge facility** means an arrangement that—
 
-- (a) enables an employee of a charitable organisation to obtain goods or services that have no connection with the organisation or its operations by buying or hiring the goods or services or charging the cost of the goods or services to an account; and
-- (b) places the liability for some or all of the payment for the goods or services on the organisation; and
+- (a) enables an employee to obtain goods or services that have no connection with the employer or its operations by—
+  - (i) buying or hiring the goods or services:
+  - (ii) charging the cost of the goods or services to an account:
+  - (iii) providing consideration other than money for the goods or services; and
+- (b) requires the employer to provide some or all of the payment or other consideration for the goods or services; and
 - (c) is not a fringe benefit under [section CX 10](#DLM1513350).
 
-business , charitable organisation , employee , employment , fringe benefit , pay , short-term charge facility
+business , charitable organisation , employee , employer , employment , fringe benefit , pay , salary or wages , short-term charge facility , tax year
 
 2004 No 35 s [CX 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 25(2): replaced, on 1 April 2014, by [section 21(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165828) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 25(3)(a): replaced, on 1 April 2014, by [section 21(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165828) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 25(3)(b): replaced, on 1 April 2014, by [section 21(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165828) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 25 list of defined terms **employer**: inserted, on 1 April 2014, by [section 21(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165828) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 25 list of defined terms **salary or wages**: inserted, on 1 April 2014, by [section 21(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165828) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 25 list of defined terms **tax year**: inserted, on 1 April 2014, by [section 21(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165828) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513387"></a>
 
@@ -10411,111 +10094,61 @@ consideration , controlled petroleum mining entity , dispose , excluded income ,
 
 <a id="DLM1513434"></a>
 
-#### CX 43 Farm-out arrangements for petroleum mining
+#### CX 43 Farm-out arrangements for mining operations
 
-Farm-in expenditure under a farm-out arrangement is excluded income of a petroleum miner who is the farm-out party in the farm-out arrangement.
+Farm-in expenditure under a farm-out arrangement is excluded income of a petroleum miner or a mineral miner, as applicable, who is the farm-out party in the farm-out arrangement.
 
-excluded income , farm-in expenditure , farm-out arrangement , farm-out party , petroleum miner
+excluded income , farm-in expenditure , farm-out arrangement , mineral miner , petroleum miner
 
-2004 No 35 s [CX 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section CX 43: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 21(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198177) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Mineral mining
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2014, by [section 22](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5685101) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1513437"></a>
 
 #### CX 44 Disposal of mining shares
 
-**When subsection (2) applies**
+<details><summary>Amendment history</summary>
 
-(1) Subsection (2) applies when—
+- Section CX 44: repealed, on 1 April 2014, by [section 22](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5685101) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-- (a) a mining company derives an amount from disposing of a mining share; and
-- (b) the disposal is to a person other than a mining company or a mining holding company; and
-- (c) the company has an excess amount because the amount derived from disposing of the share is more than the cost of the share calculated under [section DU 11(2)](#DLM1514127) (Disposal of mining shares by company); and
-- (d) the excess amount would, in the absence of this section, be income of the company under any of [sections CB 1 to CB 5](#DLM1512399) (which relate to income from business or trade-like activities).
+</details>
 
-**Excluded income**
-
-(2) The excess amount is excluded income of the company to the extent to which it is, or is to be, used for mining purposes in the prescribed period.
-
-**When subsection (4) applies**
-
-(3) Subsection (4) applies when—
-
-- (a) a mining company (the **seller**) derives an amount from disposing of a mining share; and
-- (b) the disposal is to a mining company or to a mining holding company (the **buyer**); and
-- (c) the seller has an excess amount because the amount derived from disposing of the share is more than the cost of the share calculated under [section DU 11(2)](#DLM1514127); and
-- (d) the excess amount would, in the absence of this section, be income of the seller under any of [sections CB 1 to CB 5](#DLM1512399).
-
-**Excluded income**
-
-(4) The excess amount is excluded income of the seller to the extent to which it consists of mining shares issued to it in the buyer.
-
-amount , excluded income , income , mining company , mining holding company , mining purposes , mining share , prescribed period
-
-2004 No 35 s [CX 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1513441"></a>
 
 #### CX 45 Disposal of mining shares acquired with reinvestment profit
 
-**When subsection (2) applies**
+<details><summary>Amendment history</summary>
 
-(1) Subsection (2) applies when—
+- Section CX 45: repealed, on 1 April 2014, by [section 23](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198181) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-- (a) a company derives an amount from disposing of a mining share; and
-- (b) an amount of the reinvestment profit of the company is used in calculating the deduction for the cost of the mining share under [section DU 11(2)](#DLM1514127) (Disposal of mining shares by company); and
-- (c) some or all of the amount derived from the disposal would, in the absence of this section, be income of the company under [section CU 14](#DLM1513006) (Recovery of reinvestment profit on disposal of mining shares).
+</details>
 
-**Excluded income**
-
-(2) The amount that would be income is excluded income of the company to the extent to which it is, or is to be, used for mining purposes in the prescribed period.
-
-**When subsection (4) applies**
-
-(3) Subsection (4) applies when—
-
-- (a) a company (the **seller**) derives an amount from disposing of a mining share; and
-- (b) the disposal is to a mining company or to a mining holding company (the **buyer**); and
-- (c) an amount of the reinvestment profit of the seller is used in calculating the deduction for the cost of the mining share under [section DU 11(2)](#DLM1514127); and
-- (d) some or all of the amount derived from the disposal would, in the absence of this section, be income of the seller under [section CU 14](#DLM1513006).
-
-**Excluded income**
-
-(4) The amount that would be income is excluded income of the seller to the extent to which it consists of mining shares issued to it in the buyer.
-
-**When subsection (6) applies**
-
-(5) Subsection (6) applies when—
-
-- (a) a company derives an amount from disposing of a mining share; and
-- (b) the disposal is of the kind described in [section CU 20](#DLM1513025) (Mining company or mining holding company liquidated); and
-- (c) an amount of the reinvestment profit of the company is used in calculating the deduction for the cost of the mining share under [section DU 11(2)](#DLM1514127); and
-- (d) some or all of the amount derived from the disposal would, in the absence of this section, be income of the company under [section CU 14](#DLM1513006).
-
-**Excluded income**
-
-(6) The amount that would be income is excluded income of the company to the extent to which it consists of mining shares.
-
-amount , company , deduction , excluded income , income , mining company , mining holding company , mining purposes , mining share , prescribed period , reinvestment profit
-
-2004 No 35 s [CX 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1513445"></a>
 
 #### CX 46 Repayment of loans made from reinvestment profit
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when an amount would, in the absence of this section, be income of a company under [section CU 16](#DLM1513010) (Recovery of reinvestment profit on repayment of loans).
+- Section CX 46: repealed, on 1 April 2014, by [section 24](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198182) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**Excluded income**
+</details>
 
-(2) The amount is excluded income of the company to the extent to which it is, or is to be, used for mining purposes in the prescribed period.
-
-amount , company , excluded income , income , mining purposes , prescribed period
-
-2004 No 35 s [CX 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Government grants
 
@@ -11153,7 +10786,7 @@ amount , excluded income , partner , partnership
 
 (2) For the purposes of subsection (1), the amount is calculated using the following formula:
 
-exit dividends – dividends after look-through.
+exit dividends − dividends after look-through.
 
 **Definition of items in formula**
 
@@ -11197,28 +10830,13 @@ share purchase agreement
 
 #### CZ 2 Mining company’s 1970–71 tax year
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when—
+- Section CZ 2: repealed, on 1 April 2014, by [section 25](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198183) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-- (a) section 152 or 153 of the Land and Income Tax Act 1954 (as in force before the commencement of section 153F of the Act) applied to a mining company for the 1970–71 tax year; and
-- (b) the company acquires an asset by incurring the exploration expenditure or development expenditure referred to in section 27(3)(a) of the Land and Income Tax Amendment Act 1971.
+</details>
 
-**Application of subpart CU**
-
-(2) The provisions of [subpart CU](#DLM1512975) (Income from mineral mining) apply, with any necessary modifications, as follows:
-
-- (a) [section CU 3](#DLM1512982) (Disposal of assets) applies to the company as if every reference in the section to an asset included a reference to an asset of the kind described in subsection (1)(b) that the company disposes of in the 1971–72 tax year or a later tax year:
-- (b) [section CU 3](#DLM1512982) applies to a person who acquires an asset of the kind described in subsection (1)(b) from the company as if every reference in the section to an asset included a reference to such an asset that the person acquires in the 1971–72 tax year or a later tax year:
-- (c) [section CU 10](#DLM1512998) (Mining asset used to derive income other than income from mining) applies to the company as if every reference in the section to an asset included a reference to an asset of the kind described in subsection (1)(b) that the company uses, wholly or mainly, to derive income other than income from mining in the 1971–72 tax year or a later tax year.
-
-**Resident and non-resident mining operators**
-
-(3) This section applies, with any necessary modifications, to an asset of the kind referred to in paragraph (i) of item “a” of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972 that a resident mining operator acquires or that a non-resident mining operator acquires.
-
-income , income from mining , mining company , non-resident mining operator , resident mining operator , tax year
-
-2004 No 35 s [CZ 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1513498"></a>
 
@@ -11280,17 +10898,13 @@ amount , business , deduction , exchange variation , financial arrangement , fin
 
 #### CZ 4 Mineral mining: company making loan before 1 April 1979
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when [sections CU 17 to CU 19](#DLM1513018) (which relate to the repayment by a mining company of an amount written off) would have applied to a loan by a company to another company made on or before 31 March 1979 if the Income Tax Amendment Act 1979 had not been enacted.
+- Section CZ 4: repealed, on 1 April 2014, by [section 26](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198184) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**Application of sections CU 17 to CU 19**
+</details>
 
-(2) The sections apply, as far as applicable, to such a loan as if section 45 of the Income Tax Amendment Act 1979 were the only provision of it that had been enacted.
-
-company , mineral
-
-2004 No 35 s [CZ 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1513506"></a>
 
@@ -11718,6 +11332,43 @@ interest , member , non-concessionary rate of interest , pay , prescribed rate o
 
 2004 No 35 s [GD 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM6035203"></a>
+
+#### CZ 21B Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014
+
+**When this section applies**
+
+(1) This section applies when a person—
+
+- (a) derives an amount from a foreign superannuation scheme as a withdrawal other than a pension or annuity, or applies for the withdrawal of such an amount, in the period beginning on 1 January 2000 and ending with 31 March 2014; and
+- (b) does not include the withdrawal (the **omitted withdrawal**) in a return of income for the income year in which the amount was derived; and
+- (c) is not assessed before 1 April 2014 for income included in the omitted withdrawal; and
+- (d) chooses to include in a return of income for an income year (the **return year**) that is the 2013–14 or 2014–15 income year an amount of assessable income as relating to all omitted withdrawals from the foreign superannuation scheme.
+
+**Amount of income**
+
+(2) The person is treated as deriving, in the return year, from the omitted withdrawals an amount of assessable income (the **withdrawal income**) equal to 15% of the total amount of the omitted withdrawals.
+
+**Tax on omitted withdrawal**
+
+(3) The amount of the liability of the person for income tax (the **withdrawal tax liability**) arising from the omitted withdrawals is the difference between the person's income tax liability for the return year, with the withdrawal income included in the person's assessable income for that year, and the income tax liability that the person would have for the return year if the withdrawal income were not included in the person's assessable income for that year.
+
+**Relationship with law otherwise applicable to withdrawal and interest in scheme**
+
+(4) This section overrides—
+
+- (a) [section CF 3](#DLM6033105) (Withdrawals from foreign superannuation scheme):
+- (b) for omitted withdrawals derived on or before 31 March 2014, the law that would apply in the absence of this section to the withdrawal at the time of the derivation of the withdrawal:
+- (c) the law that would apply in the absence of this section to the person's interest in the foreign superannuation scheme for the period ending by 31 March 2014.
+
+assessable income , foreign superannuation scheme , income tax , income tax liability , income year , return of income , terminal tax
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 21B: inserted, on 1 April 2014, by [section 27](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198185) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM1513551"></a>
 
 #### CZ 22 Geothermal wells between 31 March 2003 and 17 May 2006
@@ -11952,6 +11603,31 @@ Commissioner , deduction , income , income year , return of income
 <details><summary>Amendment history</summary>
 
 - Section CZ 27: inserted (with effect on 20 May 2013), on 27 February 2014, by [section 30](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198188) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6035215"></a>
+
+#### CZ 28 Transitional provision for mineral mining: previously appropriated mining expenditure
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a mineral miner appropriates an amount of income for an income year to mining exploration expenditure or mining development expenditure; and
+- (b) the income year precedes the 2014–15 income year; and
+- (c) the mineral miner has a deduction under [section DU 4](#DLM1514101) (Income appropriated to expenditure) and a corresponding amount of income under [section CU 9](#DLM1512996) (Previous deduction for income appropriated) as those sections were immediately before the enactment of the [Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198101); and
+- (d) as a result of the application of those sections, the mineral miner has an income tax liability for the 2014–15 income year.
+
+**Timing**
+
+(2) The mineral miner may allocate the corresponding amount of income equally to the 2014–15 and 2015–16 income years.
+
+amount , deduction , income , income tax liability , income year , mineral miner , mining development expenditure , mining exploration expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 28: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 31(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198191) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -12913,11 +12589,15 @@ amount , assessable income , deduction , general limitation , general permission
 - (a) *\[Repealed\]*
 - (b) [section CX 55](#DLM1513475), [CX 56B](#DLM2891825), or [CX 56C](#DLM2891827) (which relate to portfolio investment income) applies to income derived by the person from the disposal of the revenue account property.
 
+**Relationship with sections CU 2 and DU 3**
+
+(2B) [Sections CU 2](#DLM1512980) (Treatment of mining land) and [DU 3](#DLM1514097) (Acquisition of land for mining operations) override this section in relation to land or an interest in land as described in section CU 2(1)(b) that a mineral miner acquires for the purposes of their mining operations or associated mining operations.
+
 **Link with subpart DA**
 
 (3) Subsection (1) overrides the capital limitation but the general permission must still be satisfied. Subsection (2) overrides the general permission. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , revenue account property
+associated mining operations , capital limitation , deduction , general limitation , general permission , land , mineral miner , mining operations , revenue account property
 
 2004 No 35 s [DB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -12926,6 +12606,12 @@ capital limitation , deduction , general limitation , general permission , reven
 - Section DB 23(2) heading: substituted, on 29 August 2011, by [section 15(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819608) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DB 23(2)(a): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 73(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 23(2)(b): amended, on 29 August 2011, by [section 15(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819608) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DB 23(2B) heading: inserted, on 1 April 2014, by [section 32(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 23(2B): inserted, on 1 April 2014, by [section 32(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 23 list of defined terms **associated mining operations**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 23 list of defined terms **land**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 23 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 23 list of defined terms **mining operations**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms **portfolio investment entity**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 73(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -13102,14 +12788,14 @@ income , land , property
 
 <a id="DLM1513647"></a>
 
-#### DB 30 Cost of non-specified mineral
+#### DB 30 Cost of certain minerals
 
 **When this section applies**
 
 (1) This section applies when—
 
 - (a) an amount of cost of a mineral is treated by a person under generally accepted accounting practice as a cost of the mineral for the person and reported accordingly for financial reporting purposes; and
-- (b) the mineral is not a specified mineral; and
+- (b) the mineral is not a listed industrial mineral; and
 - (c) no other provision of this Act allows the person a deduction for the amount; and
 - (d) an amount derived by the person from disposing of the mineral would be income of the person under [section CB 29](#DLM1512489) (Disposal of minerals).
 
@@ -13132,6 +12818,13 @@ income , land , property
 amount , capital limitation , deduction , dispose , general limitation , general permission , generally accepted accounting practice , income , income year , mineral , specified mineral , trading stock
 
 2004 No 35 s [DB 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 30 heading: replaced, on 1 April 2014, by [section 33(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198194) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 30(1)(b): amended, on 1 April 2014, by [section 33(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198194) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Bad debts
 
@@ -13190,7 +12883,7 @@ amount , capital limitation , deduction , dispose , general limitation , general
 
 |  |
 | --- |
-| consideration paid to person – consideration paid by person. |
+| consideration paid to person − consideration paid by person. |
 
 **Definition of items in formula**
 
@@ -13229,7 +12922,7 @@ amount , capital limitation , deduction , dispose , general limitation , general
   - (ii) they override the general permission, to the extent to which they deny a deduction that is allowed under the general permission; and
   - (iii) the other general limitations still apply.
 
-agreement for the sale and purchase of property or services , amount arrangement assessable income , associated person , business , company , deduction , financial arrangement , financial arrangements rules , general limitation , general permission , group of companies , income year limited-recourse arrangement supplement , tax loss , tax year
+agreement for the sale and purchase of property or services , amount arrangement assessable income , associated person , business , company , deduction , financial arrangement , financial arrangements rules , general limitation , general permission , group of companies , income year , limited-recourse arrangement , supplement , tax loss , tax year
 
 2004 No 35 s [DB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -13409,7 +13102,7 @@ amount , capital limitation , deduction , depreciable intangible property , depr
 
 **development** is defined in paragraph 8 of the reporting standard
 
-**new reporting standard** means the New Zealand Equivalent to International Accounting Standard 38, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), and as amended from time to time or an equivalent standard issued in its place
+**new reporting standard** means the New Zealand Equivalent to International Accounting Standard 38, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and as amended from time to time or an equivalent standard issued in its place
 
 **old reporting standard** means Financial Reporting Standard No 13 1995 (Accounting for Research and Development Activities) being the standard approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), or an equivalent standard issued in its place, that applies in the tax year in which the expenditure is incurred
 
@@ -13431,7 +13124,7 @@ development , income year , new reporting standard , old reporting standard , re
 
 - Section DB 35(1): substituted, on 1 April 2008, by [section 339](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172413) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 35(1) **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section DB 35(1) **new reporting standard**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section DB 35(1) **new reporting standard**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section DB 35(1) **old reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) **reporting standard**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) list of defined terms **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -14500,7 +14193,7 @@ adjusted tax value , amount , capital contribution , capital contribution proper
 
 (4) For the purposes of subsection (3)(a), the amount is calculated using the formula—
 
-(0.15 × building atv) – fitout atv.
+(0.15 × building atv) − fitout atv.
 
 **Definition of items in formula**
 
@@ -17196,7 +16889,7 @@ attributable FIF income method , calculation method , capital limitation , deduc
 - (c) at that time, the rights are not exempt from being an attributing interest in a FIF under any of—
   - (i) the exemption for ASX-listed Australian companies in [section EX 31](#DLM1515516) (Exemption for ASX-listed Australian companies):
   - (ii) the exemption for Australian unit trusts with 25% turnover in [section EX 32](#DLM1515518) (Exemption for Australian unit trusts with 25% turnover):
-  - (iii) the exemption for Australian regulated superannuation savings in [section EX 33](#DLM1515526) (Exemption for Australian regulated superannuation savings):
+  - (iii) *\[Repealed\]*
   - (iv) the CFC regime exemption in [section EX 34](#DLM1515528) (CFC rules exemption):
   - (v) the exemption in [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia):
   - (vi) the 10-year exemption for a venture capital company emigrating to a grey list country in [section EX 36](#DLM1515532) (Venture capital company emigrating to grey list country: 10-year exemption):
@@ -17206,7 +16899,7 @@ attributable FIF income method , calculation method , capital limitation , deduc
   - (x) the terminating exemption for a grey list company investing in Australasian equities in [section EZ 32](#DLM1516104) (Terminating exemption for grey list FIF investing in Australasian listed equities):
   - (xi) the foreign exchange control exemption in [section EX 40](#DLM1515542) (Foreign exchange control exemption):
   - (xii) the exemption for a non-resident or transitional resident, in [section EX 41](#DLM1515544) (Income interest of non-resident or transitional resident):
-  - (xiii) the immigrant’s accrued superannuation entitlement exemption in [section EX 42](#DLM1515546) (New resident’s accrued superannuation entitlement exemption):
+  - (xiii) *\[Repealed\]*
   - (xiv) the annuity or pension exemption in [section EX 43](#DLM1515551) (Non-resident’s pension or annuity exception):
   - (xv) an exemption given by [sections EX 50](#DLM1515572), [EX 18A(2)(b)(i)](#DLM2543371), and [EX 21B](#DLM2550747) (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 - (d) if the person is a natural person and not acting as a trustee,—
@@ -17254,7 +16947,9 @@ accounting period , amount , attributable FIF income method , attributing intere
 
 <details><summary>Amendment history</summary>
 
+- Section DN 6(1)(c)(iii): repealed, on 1 April 2014, by [section 36](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198197) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DN 6(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(c)(xiii): repealed, on 1 April 2014, by [section 36](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198197) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DN 6(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -17404,7 +17099,7 @@ business , capital limitation , deduction , general limitation , general permiss
 <details><summary>Amendment history</summary>
 
 - Section DO 2 heading: replaced (with effect on 1 April 2011), on 17 July 2013, by [section 32(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165931) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DO 2(2): replaced (with effect on 1 April 2011 and applying to a person for expenditure incurred in the 2011–12 or a later income year or in an income year corresponding to a tax year beginning on or after 1 April 2008 and before 1 April 2011 if the person includes the expenditure as a deduction in a tax return made on or before the due date for a tax return for the income year), on 17 July 2013, by [section 32(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165931) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 2(2): replaced (with effect on 1 April 2011 and applying to a person for expenditure incurred: (a) in the 2011–12 or a later income year; (b) in an income year corresponding to a tax year beginning on or after 1 April 2008 and before 1 April 2011 if the person includes the expenditure as a deduction in a tax return made on or before the due date for a tax return for the income year), on 17 July 2013, by [section 32(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165931) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -19261,11 +18956,17 @@ capital limitation , deduction , general limitation , general permission , incom
 
 **Relationship with this subpart and sections GB 20 and IS 5**
 
-(3) This section applies for the purposes of this subpart, [sections GB 20](#DLM1516950) (Arrangements involving petroleum mining) and [IS 5](#DLM1517832) (Petroleum miners’ tax losses), and [section 91](../1994/166-tax-administration-act-1994.md#DLM353604) of the Tax Administration Act 1994.
+(3) This section applies for the purposes of this subpart, [sections GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining) and [IS 5](#DLM1517832) (Petroleum miners’ tax losses), and [section 91](../1994/166-tax-administration-act-1994.md#DLM353604) of the Tax Administration Act 1994.
 
 permit area , petroleum permit
 
 2004 No 35 s [DT 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DT 17(3): amended, on 1 April 2014, by [section 40](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198201) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1514085"></a>
 
@@ -19307,449 +19008,381 @@ controlled foreign company , New Zealand , petroleum miner , petroleum mining op
 
 ### Subpart DU Mineral mining expenditure
 
+<details><summary>Amendment history</summary>
+
+- Subpart DU: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM1514092"></a>
 
-#### DU 1 Mining exploration expenditure and mining development expenditure
+#### DU 1 Mining expenditure: prospecting and exploration expenditure
 
 **Deduction**
 
-(1) A mining company is allowed a deduction for mining exploration expenditure and mining development expenditure that it incurs.
+(1) A mineral miner is allowed a deduction for the following expenditure:
 
-**Amount of deduction**
+- (a) mining prospecting expenditure:
+- (b) mining exploration expenditure, subject to [sections DU 6](#DLM1514106) and [DU 7](#DLM1514108).
 
-(2) The amount of the deduction is the amount determined under [section DU 2](#DLM1514095).
+**Link with subpart DA**
 
-**Mining expenditure**
+(2) This section supplements the general permission. The general limitations still apply.
 
-(3) The amount of the expenditure for which the company is allowed a deduction must be taken into account in the **mining expenditure** item of the formula in [section DU 7(5)](#DLM1514108).
+deduction , general limitation , general permission , mineral miner , mining exploration expenditure , mining prospecting expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DU 1: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514095"></a>
+
+#### DU 2 Mining expenditure: rehabilitation expenditure
+
+**Deduction**
+
+(1) A mineral miner is allowed a deduction for mining rehabilitation expenditure.
+
+**Timing of deduction**
+
+(2) The deduction is allocated to the income year in which the mineral miner incurs the amount of mining rehabilitation expenditure.
+
+**Tax credit**
+
+(3) If a mineral miner has a net mining loss for a tax year after taking into account an amount of mining rehabilitation expenditure incurred in relation to a permit area, they may have a tax credit for the amount under [section LU 1](#DLM6037628) (Tax credits for mineral miners) for the corresponding income year.
 
 **Link with subpart DA**
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , general limitation , general permission , mining company , mining development expenditure , mining exploration expenditure , supplement
-
-2004 No 35 s [DU 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514095"></a>
-
-#### DU 2 Mining exploration expenditure or mining development expenditure on acquisition of asset
-
-**What this section does**
-
-(1) This section applies when a mining company acquires an asset by incurring mining exploration expenditure or mining development expenditure. It describes the consideration that the mining company is treated as giving for the asset and the consideration that the person who disposes of the asset to the mining company is treated as receiving for it.
-
-**Consideration in various cases**
-
-(2) The consideration is,—
-
-- (a) in a case other than a case described in any of subsections (3) to (6), the consideration that the company incurs for the acquisition of the asset:
-- (b) in the case described in subsection (3), the consideration specified in the subsection for the acquisition of the asset:
-- (c) in the case described in subsection (4), the consideration specified in the subsection for the acquisition of the asset:
-- (d) in the case described in subsection (5), the consideration specified in subsection (6) for the acquisition of the asset.
-
-**Consideration other than in cash**
-
-(3) If some or all of the consideration for the acquisition is other than in cash, and the acquisition is not from an associated person, the consideration that is not in cash has the value agreed between the mining company and the person from whom the asset is acquired. If the mining company and the person do not agree, or if the Commissioner considers that the value agreed is unreasonable, the consideration that is not in cash has the value that the Commissioner decides.
-
-**Acquisition from associated person**
-
-(4) If the acquisition is from an associated person, the consideration for the acquisition is the market value that the asset has on the date of the acquisition.
-
-**Amount specified by parties to acquisition**
-
-(5) Subsection (6) applies when—
-
-- (a) the mining company acquires the asset for use in carrying on their mining operations or associated mining operations; and
-- (b) the mining company and the person from whom the asset is acquired give notice to the Commissioner that they have agreed to apply subsection (6); and
-- (c) the notice is given to the Commissioner within 1 of the following times:
-  - (i) the time in which the mining company is required to file a return of income for the income year in which it acquires the asset; or
-  - (ii) a longer time allowed by the Commissioner; and
-- (d) the notice specifies an amount that—
-  - (i) is no more than the market value that the asset has at the date of the acquisition; and
-  - (ii) is no less than the amount of any part of the consideration that is in cash.
-
-**Amount specified in notice**
-
-(6) The consideration for the acquisition is the amount that the mining company and the person specify in the notice.
-
-amount , associated mining operations , associated person , Commissioner , income year , mining company , mining development expenditure , mining exploration expenditure , mining operations , notice , return of income
-
-2004 No 35 s [DU 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount , capital limitation , corresponding income year , deduction , general limitation , general permission , income year , mineral miner , mining rehabilitation expenditure , net mining loss , permit area , tax credit , tax year
 
 <details><summary>Amendment history</summary>
 
-- Section DU 2(2)(a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 17(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516220) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DU 2: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
 <a id="DLM1514097"></a>
 
-#### DU 3 Replacing or repairing asset
-
-**When subsections (2) to (4) apply**
-
-(1) Subsections (2) to (4) apply when—
-
-- (a) a mining company complies with [section CU 6(2)](#DLM1512990) (Compensation and scrap payment: use to replace or repair asset); and
-- (b) the company incurs expenditure in replacing or repairing the asset; and
-- (c) the company has an excess amount because the expenditure is more than the total of—
-  - (i) the amount of insurance, indemnity, or compensation paid; and
-  - (ii) the amount, if any, payable to the company for the disposal of any scrap of the asset.
+#### DU 3 Acquisition of land for mining operations
 
 **Deduction**
 
-(2) The company is allowed a deduction for the excess.
+(1) A mineral miner is allowed a deduction for expenditure incurred in acquiring land or an interest in land for the purposes of their mining operations or associated mining operations.
 
-**Mining expenditure**
+**Exclusions**
 
-(3) The excess amount must be taken into account in the **mining expenditure** item of the formula in [section DU 7(5)](#DLM1514108).
+(2) Subsection (1) does not apply to the following expenditure:
 
-**No other deduction**
-
-(4) No other deduction for expenditure incurred in the circumstances described in subsection (1) is allowed under any other provision of this Act.
-
-**When subsections (7) and (8) apply**
-
-(5) Subsections (7) and (8) apply when—
-
-- (a) a mining company complies with [section CU 6(2)](#DLM1512990); and
-- (b) the Commissioner considers a period to be a reasonable period within which to complete the replacement or repair; and
-- (c) the company incurs expenditure in replacing or repairing the asset after the last day of the period; and
-- (d) the company has an excess amount because the expenditure is more than the total of the following:
-  - (i) the amount of compensation paid; and
-  - (ii) the amount, if any, payable to the company for the disposal of any scrap of the asset.
-
-**Deduction**
-
-(6) The company is allowed a deduction for the excess.
-
-**Limitation on calculation of excess amount**
-
-(7) The expenditure incurred after the last day of the period must not be taken into account to determine the existence or amount of an excess amount for the purposes of subsection (1)(c).
-
-**Mining expenditure**
-
-(8) The expenditure incurred after the last day of the period must be taken into account in the **mining expenditure** item of the formula in [section DU 7(5)](#DLM1514108).
-
-**Link with subpart DA**
-
-(9) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
-
-amount , capital limitation , Commissioner , deduction , general limitation , general permission , mining company , pay , supplement
-
-2004 No 35 s [DU 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514101"></a>
-
-#### DU 4 Income appropriated to expenditure
-
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a mining company appropriates an amount of income to mining exploration expenditure or mining development expenditure; and
-- (b) the company makes the appropriation within 2 months after the end of an income year or in a longer time allowed by the Commissioner; and
-- (c) the amount that the company appropriates is no more than its net income in the income year, calculated as if this section did not exist.
-
-**Deduction**
-
-(2) The company is allowed a deduction for the part of the amount to which both the following apply:
-
-- (a) it is not spent in the income year to which the appropriation relates; and
-- (b) it will be, or is likely to be, used as mining exploration expenditure or mining development expenditure before the end of the second income year following the income year to which the appropriation relates.
+- (a) expenditure incurred on or in relation to land that—
+  - (i) does not constitute a mining permit area or land adjacent to it:
+  - (ii) does not form, or is not intended to form, part of a mining permit area or land adjacent to it:
+- (b) expenditure referred to in [section DU 8(1)](#DLM1514118):
+- (c) expenditure for which the mineral miner has a deduction before disposing of the land or interest in land:
+- (d) residual expenditure.
 
 **Timing of deduction**
 
-(3) The deduction for the part of the amount is allocated to the income year to which the appropriation relates.
+(3) The deduction is allocated to the income year in which the mineral miner disposes of the land or interest in land.
 
-**Mining expenditure**
+**Treatment of losses on disposal of land**
 
-(4) The part of the amount to which subsection (2)(a) and (b) apply must be taken into account in the **mining expenditure** item of the formula in [section DU 7(5)](#DLM1514108).
+(4) If the mineral miner has a net mining loss for a tax year after taking into account the amount derived from the disposal of the land or interest in land, they may have a tax credit for the amount of the loss on disposal under [section LU 1](#DLM6037628) (Tax credits for mineral miners) for the corresponding income year.
 
 **Link with subpart DA**
 
-(5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
+(5) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , capital limitation , Commissioner , deduction , general limitation , general permission , income , income year , mining company , mining development expenditure , mining exploration expenditure , net income , supplement
+amount , associated mining operations , capital limitation , deduction , general limitation , general permission , interest , income year , land , mineral miner , mining operations , net mining loss , permit area , residual expenditure , tax credit , tax year
 
-2004 No 35 s [DU 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section DU 3: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514101"></a>
+
+#### DU 4 Acquisition of mineral mining assets
+
+**Deduction for assets acquired before mining permits**
+
+(1) If a person acquires a mineral mining asset before the date on which a mining permit for the permit area to which the asset relates is obtained, they are allowed a deduction for expenditure incurred in acquiring the asset.
+
+**Mining development expenditure for later assets**
+
+(2) If a person acquires a mineral mining asset after the date on which a mining permit for the permit area to which the asset relates is obtained, the expenditure incurred in acquiring the asset is treated as mining development expenditure.
+
+**No application costs**
+
+(3) For the purposes of this section, expenditure incurred does not include the cost of an application for a mining right or mining permit.
+
+**Link with subpart DA**
+
+(4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+capital limitation , deduction , general limitation , general permission , mineral mining asset , mining development expenditure , mining permit , permit area
+
+<details><summary>Amendment history</summary>
+
+- Section DU 4: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1514104"></a>
 
-#### DU 5 Non-mining asset used to derive income from mining
+#### DU 5 Farm-out arrangements
+
+**When this section applies**
+
+(1) This section applies when a farm-in party under a farm-out arrangement incurs farm-in expenditure that, if it were incurred by the farm-out party, would fall into 1 of the classes of mining expenditure referred to in [section DU 8(1)](#DLM1514118).
+
+**Treatment of farm-in expenditure**
+
+(2) The farm-in expenditure is treated as if it were the applicable class of mining expenditure.
+
+**Link with subpart DA**
+
+(3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
+
+capital limitation , farm-in expenditure , farm-out arrangement , general limitation , general permission
+
+<details><summary>Amendment history</summary>
+
+- Section DU 5: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514106"></a>
+
+#### DU 6 Deduction for certain mining expenditure spread over assumed life of mine
 
 **When this section applies**
 
 (1) This section applies when—
 
-- (a) a mining company starts to use, or starts again to use, an asset to derive income from mining; and
-- (b) immediately before that, the company used the asset to derive income other than income from mining.
-
-**Adjustment**
-
-(2) The Commissioner may make an adjustment to any deduction of the mining company for the asset for the income year, as between the part of the income year in which the company used the asset to derive income from mining and the part of the income year in which the company did not use the asset to derive income from mining.
-
-**Commissioner to consider**
-
-(3) The adjustment must be of a kind that the Commissioner considers equitable, having regard to—
-
-- (a) any deduction for an amount of depreciation loss that the company has been allowed; and
-- (b) any other deduction that the company has been allowed for the cost of the asset; and
-- (c) any other matters that the Commissioner considers relevant.
-
-amount , Commissioner , deduction , depreciation loss , income , income from mining , income year , mining company
-
-2004 No 35 s [DU 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514106"></a>
-
-#### DU 6 Depreciation
-
-**When this section applies: first case**
-
-(1) This section applies when—
-
-- (a) a mining company acquires an asset by incurring—
-  - (i) mining exploration expenditure or mining development expenditure; or
-  - (ii) the exploration expenditure or development expenditure referred to in [section DZ 12(2)(a)](#DLM1514241) (Mineral mining: 1954–2005); and
-- (b) the company is allowed a deduction for the expenditure; and
-- (c) the company uses the asset, wholly or mainly, to derive income from mining.
-
-**When this section applies: second case**
-
-(2) This section also applies when—
-
-- (a) a mining company complies with [section CU 6(2)](#DLM1512990) (Compensation and scrap payment: use to replace or repair asset); and
-- (b) the company incurs expenditure in replacing or repairing the asset; and
-- (c) the company is allowed a deduction for the expenditure; and
-- (d) the company uses the asset, wholly or mainly, to derive income from mining.
+- (a) a mineral miner—
+  - (i) incurs an amount of mining development expenditure for an income year on or in relation to their mining operations or associated mining operations in a mining permit area:
+  - (ii) has incurred an amount of mining exploration expenditure in relation to a mining permit area on acquiring or creating property for which the mineral miner has been allowed a deduction in an earlier income year, and the amount is recovered as income under [section CU 4](#DLM1512984) (Recovery of certain expenditure); and
+- (b) the mineral miner starts to use the mining permit area to derive income; and
+- (c) the mineral miner either does not meet the requirements to allow allocation of the expenditure under [section EJ 20E](#DLM6036019) (Certain mining expenditure spread on basis of units of production) or, if they do, they do not choose to allocate the expenditure under that section.
 
 **No deduction (with exception)**
 
-(3) The company is denied a deduction for an amount of depreciation loss for the asset from the time when it uses the asset wholly or mainly to derive income from mining until the time, if any, when it uses the asset wholly or mainly to derive income other than income from mining.
-
-**Amount of depreciation loss**
-
-(4) The asset has the value described in [section CU 10(2)](#DLM1512998) (Mining asset used to derive income other than income from mining) for the purpose of calculating the amount of depreciation loss that the company has for its use of the asset wholly or mainly to derive income other than income from mining.
-
-**Link with subpart DA**
-
-(5) Subsections (1) to (3) override the general permission.
-
-acquire , amount , deduction , depreciation loss , general permission , income , income from mining , mining company , mining development expenditure , mining exploration expenditure , pay
-
-2004 No 35 s [DU 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514108"></a>
-
-#### DU 7 Limit on deduction
-
-**Limit**
-
-(1) When a mining company has a mining outgoing excess, there is a limit on the deduction that it is allowed in the income year for the amount taken into account in the **mining expenditure** item of the formula in subsection (5).
-
-**Amount of deduction**
-
-(2) The limit is the lesser of—
-
-- (a) two-thirds of the mining outgoing excess; and
-- (b) the greater of zero and the amount calculated using the formula—
-
-  non-mining income − non-mining expenditure.
-
-**Definition of items in formula**
-
-(3) In the formula in subsection (2),—
-
-- (a) **non-mining income** is the income other than income from mining of the mining company allocated to the income year:
-- (b) **non-mining expenditure** is all the expenditure or loss that the mining company incurs in the income year relating to deriving non-mining income and for which it is allowed a deduction that is allocated to the income year.
-
-**Meaning of mining outgoing excess**
-
-(4) **Mining outgoing excess** means the greater of zero and the amount that a mining company calculates for an income year using the formula—
-
-mining expenditure − income from mining.
-
-**Definition of items in formula**
-
-(5) In the formula in subsection (4),—
-
-- (a) **mining expenditure** is an amount consisting of—
-  - (i) all the expenditure or loss that the mining company incurs in the income year relating to deriving income from mining and for which it would be allowed a deduction that would be allocated to the income year; and
-  - (ii) any part of an amount described in [section DU 4(4)](#DLM1514101):
-- (b) **income from mining** is the income from mining of the mining company allocated to the income year.
-
-amount , deduction , income , income from mining , income year , mining company , mining outgoing excess
-
-2004 No 35 s [DU 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514118"></a>
-
-#### DU 8 Meaning of asset for sections DU 1 to DU 7
-
-**Mining company’s share or interest in asset**
-
-(1) [Sections DU 1 to DU 7](#DLM1514092) apply to a share or interest that a mining company has in an asset—
-
-- (a) to the extent to which the mining company acquired the share or interest by incurring—
-  - (i) mining exploration expenditure or mining development expenditure:
-  - (ii) the exploration expenditure or development expenditure referred to in [section DZ 12(2)(a)](#DLM1514241) (Mineral mining: 1954–2005); and
-- (b) to the extent to which the mining company uses the share or interest for the purpose of deriving income from mining.
-
-**Partner’s share or interest in asset**
-
-(2) *\[Repealed\]*
-
-**Replaced or repaired asset**
-
-(3) For the purposes of [sections DU 1 to DU 7](#DLM1514092),—
-
-- (a) an asset that a mining company acquires by incurring expenditure in replacing or repairing the asset is the same asset as the one that was lost, destroyed, or damaged; and
-- (b) part of an asset that a mining company acquires by incurring expenditure in repairing the asset is part of the asset that was damaged.
-
-asset , income from mining , mining company , mining development expenditure , mining exploration expenditure
-
-2004 No 35 s [DU 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section DU 8(2) heading: repealed, on 1 April 2008, pursuant to [section 12(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185038) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section DU 8(2): repealed, on 1 April 2008, by [section 12(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185038) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-
-</details>
-
-<a id="DLM1514120"></a>
-
-#### DU 9 Application of sections to resident mining operators
-
-**Sections of this subpart applying to resident mining operators**
-
-(1) [Sections DU 1 to DU 3](#DLM1514092), and [DU 5 to DU 7](#DLM1514104) apply, with any necessary modifications, to resident mining operators as if resident mining operators were mining companies.
-
-**Additional modification of section DU 6**
-
-(2) For the purposes of subsection (1), [section DU 6(1)(a)(ii)](#DLM1514106) applies as described in [section DZ 12(2)(b)](#DLM1514241) (Mineral mining: 1954–2005).
-
-**Application of section DU 7**
-
-(3) When a resident mining operator has a mining outgoing excess, the total of deductions that it is allowed in the income year for expenditure or loss taken into account in the **mining expenditure** item of the formula in [section DU 7(5)](#DLM1514108) is no more than the lesser of—
-
-- (a) the total amount of the expenditure and loss; and
-- (b) the prescribed amount for the income year.
-
-**Meaning of prescribed amount**
-
-(4) **Prescribed amount** means 50% of the amount by which the income that the resident mining operator derives in an income year, other than from its mining operations or associated mining operations, is more than the total of the expenditure and losses, for which it is allowed deductions, that it incurs in the income year in deriving the income.
-
-**Relationship with sections IA 2 to IA 5 and IS 2**
-
-(5) Expenditure or loss of a resident mining operator for which it would be allowed a deduction in an income year in the absence of subsection (3) is a tax loss component of the operator in the income year for the purposes of [sections IA 2 to IA 5](#DLM1517687) and [IS 2](#DLM1517826) (which relate to the use of tax losses).
-
-amount , associated mining operations , deduction , income , income year , loss , mining company , mining operations , mining outgoing excess , prescribed amount , resident mining operator , tax loss component
-
-2004 No 35 s [DU 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514125"></a>
-
-#### DU 10 Application of sections to non-resident mining operators
-
-**Sections of this subpart and subpart IS applying to non-resident mining operators**
-
-(1) [Sections DU 1 to DU 6](#DLM1514092) and [IS 1](#DLM1517824), [IS 3](#DLM1517828), and [IS 4](#DLM1517830) (which relate to the use of tax losses by mining companies) apply, with any necessary modifications, to non-resident mining operators as if non-resident mining operators were mining companies, income from mining were income from a mining venture, mining operations were mining ventures, and associated mining operations were mining ventures.
-
-**Application of section DU 1**
-
-(2) [Section DU 1](#DLM1514092) applies with the additional modification that subsection (2) is omitted.
-
-**Application of section DU 3**
-
-(3) [Section DU 3](#DLM1514097) applies with the additional modification that subsections (3) and (6) are omitted.
-
-**Application of section DU 4**
-
-(4) [Section DU 4](#DLM1514101) applies with the additional modification that subsection (4) is omitted.
-
-**Additional modification of section DU 6**
-
-(5) For the purposes of subsection (1), [section DU 6(1)(a)(ii)](#DLM1514106) applies as described in [section DZ 12(2)(b)](#DLM1514241) (Mineral mining: 1954–2005).
-
-associated mining operations , income , income from mining , mining company , mining operations , mining venture , non-resident mining operator
-
-2004 No 35 s [DU 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514127"></a>
-
-#### DU 11 Disposal of mining shares by company
-
-**Deduction**
-
-(1) When a company disposes of a mining share, the company is allowed a deduction for the cost of the share to it.
-
-**Amount of deduction**
-
-(2) The cost of the share to the company is the difference between the following 2 sums:
-
-- (a) the total of—
-  - (i) the consideration that the company gave to acquire the share; and
-  - (ii) any capital the company contributed later for the share:
-- (b) the total of—
-  - (i) any reinvestment profit of the company included in the consideration that the company gave; and
-  - (ii) any reinvestment profit of the company included in the capital that the company contributed.
+(2) The mineral miner is denied a deduction for the expenditure except to the extent quantified and allocated under [section EJ 20B](#DLM6036007) (Certain mining expenditure spread over assumed life of mine).
 
 **Link with subpart DA**
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , company , deduction , general limitation , general permission , mining share , reinvestment profit
-
-2004 No 35 s [DU 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1514129"></a>
-
-#### DU 12 Amount written off by holding company
-
-**Deduction**
-
-(1) A holding company of a mining company is allowed a deduction for an amount written off a loan it made to the mining company.
-
-**Exclusions**
-
-(2) The following are not included within the words “an amount written off a loan it made to the mining company” in subsection (1):
-
-- (a) an amount of interest that the holding company writes off; or
-- (b) an amount of a loan to the extent to which a mining holding company makes the loan from its reinvestment profit; or
-- (c) an amount of a loan made on or after 1 October 1978 to the extent to which the loan—
-  - (i) is made to obtain an unfair advantage for tax purposes; and
-  - (ii) is excessive, having regard to previous loans made by the holding company and any other circumstances.
-
-**Amount of deduction**
-
-(3) The deduction is no more than the lesser of—
-
-- (a) 50% of the amount that, in the absence of this section, would be the net income of the holding company in the income year in which the amount is written off; and
-- (b) the prescribed proportion of the total amount of mining exploration expenditure and mining development expenditure incurred by the mining company before the end of the income year in which the amount referred to in subsection (1) is written off, reduced by the total amount of deductions the holding company is allowed under this section in all income years before the income year in which that amount is written off.
-
-**Timing of deduction**
-
-(4) The deduction for the amount written off is allocated to the income year in which the amount is written off.
-
-**Reduction of amount**
-
-(5) The amount calculated under subsection (3) is reduced in the circumstances described in [section DZ 12(4)](#DLM1514241) (Mineral mining: 1954–2005).
-
-**Link with subpart DA**
-
-(6) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
-
-amount , capital limitation , deduction , general limitation , general permission , holding company , income year , interest , loan , mining company , mining development expenditure , mining exploration expenditure , net income , prescribed proportion , reinvestment profit , supplement , tax
-
-2004 No 35 s [DU 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount , associated mining operations , capital limitation , deduction , general limitation , general permission , income , income year , mineral miner , mining development expenditure , mining exploration expenditure , mining operations , permit area
 
 <details><summary>Amendment history</summary>
 
-- Section DU 12(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 101(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400272) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DU 12(3)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 101(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400272) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DU 6: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514108"></a>
+
+#### DU 7 Deduction for certain mining expenditure spread on basis of units of production
+
+**When this section applies**
+
+(1) This section applies when a mineral miner—
+
+- (a) incurs expenditure described in [section DU 6(1)(a)](#DLM1514106) on or in relation to their mining operations or associated mining operations in a mining permit area; and
+- (b) starts to use the permit area to derive income; and
+- (c) either—
+  - (i) uses IFRS rules to prepare their financial statements; or
+  - (ii) keeps appropriate records that are sufficient to enable the Commissioner to verify the calculations used by the mineral miner; and
+- (d) chooses to apply this section in the way described in [section EJ 20E(2)](#DLM6036019) (Certain mining expenditure spread on basis of units of production).
+
+**No deduction (with exception)**
+
+(2) The mineral miner is denied a deduction for the expenditure except to the extent quantified and allocated under [section EJ 20E](#DLM6036019).
+
+**Link with subpart DA**
+
+(3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+associated mining operations , capital limitation , Commissioner , deduction , financial statement , general limitation , general permission , IFRS , income , mineral miner , mining operations , permit area
+
+<details><summary>Amendment history</summary>
+
+- Section DU 7: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+### Classes of mining expenditure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514118"></a>
+
+#### DU 8 Classes of mineral mining expenditure
+
+**Classes**
+
+(1) [Sections DU 9 to DU 12](#DLM1514120) set out the classes of mineral mining expenditure. They are—
+
+- (a) mining prospecting expenditure, *see* [section DU 9](#DLM1514120):
+- (b) mining exploration expenditure, *see* [section DU 10](#DLM1514125):
+- (c) mining development expenditure, *see* [section DU 11](#DLM1514127):
+- (d) mining rehabilitation expenditure, *see* [section DU 12](#DLM1514129).
+
+**No recharacterisation as mining prospecting expenditure**
+
+(2) For the purposes of this subpart, [subpart CU](#DLM1512975) (Income from mineral mining), [sections EJ 20B to EJ 20E](#DLM6036007) (which relate to spreading rules for certain mining expenditure), [GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining), [IA 7(7)](#DLM1517705), [IS 1](#DLM1517824), and [IS 2](#DLM1517826) (which relate to tax losses), and [LU 1](#DLM6037628) (Tax credits for mineral miners), no amount of expenditure that properly falls into a class of expenditure referred to in subsection (1)(b) to (d) may be characterised as mining prospecting expenditure because of the timing of the expenditure or for any other reason.
+
+amount , mining development expenditure , mining exploration expenditure , mining prospecting expenditure , mining rehabilitation expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DU 8: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514120"></a>
+
+#### DU 9 Some definitions
+
+**Meaning of mining prospecting expenditure**
+
+(1) **Mining prospecting expenditure**—
+
+- (a) means expenditure that a mineral miner incurs directly in relation to the acquisition of—
+  - (i) a prospecting right under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535):
+  - (ii) mining prospecting information, including labour, materials, services, and administrative expenses directly incurred in acquiring the information; and
+- (b) includes prospecting for minerals by electrical, geochemical, gravimetric, magnetic, radioactive, seismic, or other geological methods; and
+- (c) does not include—
+  - (i) the cost of land, plant, or machinery:
+  - (ii) expenditure referred to in [section DU 8(1)(b) to (d)](#DLM1514118):
+  - (iii) residual expenditure.
+
+**Meaning of mining prospecting information**
+
+(2) **Mining prospecting information** means geological, geophysical, or technical information—
+
+- (a) that is about the presence, absence, extent, or volume of listed industrial minerals in an area; or
+- (b) that is likely to assist in determining the presence, absence, extent, or volume of listed industrial minerals in an area.
+
+land , listed industrial mineral , mineral miner , mining prospecting expenditure , mining prospecting information , residual expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DU 9: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514125"></a>
+
+#### DU 10 Meaning of mining exploration expenditure
+
+**Mining exploration expenditure**—
+
+- (a) means expenditure that a mineral miner incurs in exploring or searching in New Zealand for a listed industrial mineral; and
+- (b) includes expenditure that the mineral miner incurs directly in relation to—
+  - (i) acquiring an exploration right or permit under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535):
+  - (ii) geological mapping and geophysical surveys:
+  - (iii) systematic searches for areas containing listed industrial minerals:
+  - (iv) searching by drilling in areas containing listed industrial minerals:
+  - (v) searching for ore containing a listed industrial mineral within or in the vicinity of an ore body by crosscuts, drilling, drives, rises, shafts, or winzes; and
+- (c) does not include—
+  - (i) the cost of land, plant, or machinery:
+  - (ii) expenditure referred to in [section DU 8(1)(a), (c), and (d)](#DLM1514118):
+  - (iii) residual expenditure.
+
+land , listed industrial mineral , mineral miner , mining exploration expenditure , residual expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DU 10: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514127"></a>
+
+#### DU 11 Meaning of mining development expenditure: exclusion of operational expenditure
+
+**Meaning of mining development expenditure**
+
+(1) **Mining development expenditure** means—
+
+- (a) expenditure that a mineral miner incurs in preparing a permit area for their mining operations or associated mining operations:
+- (b) expenditure on operations that are carried on by a mineral miner on a permit area in New Zealand for the purpose of deriving income and consist of—
+  - (i) mining for 1 or more listed industrial mineral; or
+  - (ii) performing work directly related to mining for 1 or more listed industrial mineral; or
+  - (iii) undertaking earthworks, including tailing dams, that are necessary for the working of the mine.
+
+**Inclusions**
+
+(2) **Mining development expenditure** includes expenditure that the mineral miner incurs directly in relation to the permit area in—
+
+- (a) acquiring a mining right or permit under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) for their mining operations or associated mining operations:
+- (b) obtaining required resource consents for their mining operations or associated mining operations:
+- (c) establishing mine infrastructure on any of the following:
+  - (i) plant or machinery, including vehicles or vessels:
+  - (ii) production equipment or facilities:
+  - (iii) storage facilities:
+- (d) providing, or contributing to the cost of providing, communication equipment, fuel, light, power, or water in relation to their mining operations or associated mining operations in the permit area.
+
+**Exclusions**
+
+(3) **Mining development expenditure** does not include—
+
+- (a) the cost of land:
+- (b) operational expenditure:
+- (c) expenditure on property acquired after the start of commercial production from the permit area that has an estimated useful life that does not depend on the remaining assumed life of the mine:
+- (d) expenditure referred to in [section DU 8(1)(a), (b), and (d)](#DLM1514118):
+- (e) residual expenditure.
+
+**Meaning of operational expenditure**
+
+(4) For the purposes of this section and [section IS 2(1)](#DLM1517826) (Treatment of net losses resulting from certain expenditure), **operational expenditure** means expenditure that—
+
+- (a) is incurred in operations carried on by a mineral miner in a mining permit area; and
+- (b) is incurred after the start of commercial production from the mining permit area; and
+- (c) does not create an asset that has an estimated useful life of more than 1 year.
+
+associated mining operations , commercial production , estimated useful life , income , land , listed industrial mineral , mineral miner , mining development expenditure , mining operations , New Zealand , operational expenditure , permit area , residual expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DU 11: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM1514129"></a>
+
+#### DU 12 Meaning of mining rehabilitation expenditure
+
+**Mining rehabilitation expenditure**—
+
+- (a) means expenditure that a mineral miner incurs in New Zealand directly in relation to rehabilitation of land that is the permit area of their mining operations or associated mining operations carried out as a result of—
+  - (i) the mineral miner's permit requirements:
+  - (ii) the requirements of an access arrangement issued under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or regulations made under that Act:
+  - (iii) an obligation of the mineral miner under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or regulations made under that Act:
+  - (iv) a concession under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+  - (v) an authority under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md); and
+- (b) includes an amount that the mineral miner pays to restore, or towards restoring, the area of their operations either during or after those operations; and
+- (c) does not include—
+  - (i) the cost of land:
+  - (ii) expenditure referred to in [section DU 8(1)(a) to (c)](#DLM1514118):
+  - (iii) residual expenditure.
+
+amount , associated mining operations , land , mineral miner , mining operations , New Zealand , pay , permit area , residual expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DU 12: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -20870,6 +20503,29 @@ opening outstanding claims reserve <br>− closing outstanding claims reserve.
   - (ii) the amount of the insurer's reserve for outstanding claims liability, calculated at the end of the prior year, using the basis the insurer used for tax purposes in that prior year, if the current year is the first year that this section applies to the insurer:
 - (b) **closing outstanding claims reserve** is the amount of the insurer’s outstanding claims reserve, calculated at the end of the current year.
 
+**Contracts transferred to insurer**
+
+(4B) If a person (the **transferor**) transfers a general insurance contract (the **contract**) to the insurer by a transfer to which [section ED 3(1B)](#DLM4884503) (Part-year tax calculations for transfers: general insurance OCR) applies, the amount of the item opening outstanding claims reserve for the contract under subsection (4) for the insurer is the amount calculated using the formula—
+
+|  |
+| --- |
+| unreported claim events + reported claims unpaid + risk margin. |
+
+**Definition of items in formula in subsection (4B)**
+
+(4C) In the formula in subsection (4B),—
+
+- (a) **unreported claim events** is the actuarially determined estimate of the present value of claims, not reported to the transferor before the transfer, for events occurring before the transfer,—
+  - (i) taking into account the probability of the claims being paid and the future expenses for administering the claims; and
+  - (ii) after subtracting the present value of relevant reinsurance claims of the insurer:
+- (b) **reported claims unpaid** is the actuarially determined estimate of the present value of the claims reported to the transferor before the transfer and not paid before the transfer,—
+  - (i) taking into account the probability of the claims being paid and the future expenses for administering the claims; and
+  - (ii) after subtracting the present value of relevant reinsurance claims of the insurer:
+- (c) **risk margin** is the appropriate margin for claims described in paragraph (a) or (b), to the extent to which the margin—
+  - (i) is actuarially determined; and
+  - (ii) reflects the uncertainty of the estimates arising from the use of the relevant best estimate assumptions; and
+  - (iii) is not already included in the risk components of the claims.
+
 **Deduction for payments of current claims**
 
 (5) The insurer is allowed a deduction for the amount of expenditure or loss of a claim paid to an insured under a general insurance contract for the income year.
@@ -20878,16 +20534,25 @@ opening outstanding claims reserve <br>− closing outstanding claims reserve.
 
 (6) This section supplements the general permission. The general limitations still apply, except that the capital limitation does not apply for general insurance contracts after they are transferred to an insurer.
 
-amount , capital limitation , deduction , general limitation , general permission , IFRS 4 , income year , insurer , life insurer , outstanding claims reserve , pay
+actuarially determined , amount , best estimate assumptions , capital limitation , deduction , general insurance , general limitation , general permission , IFRS 4 , income year , insurer , life insurer , New Zealand resident , non-resident , outstanding claims reserve , pay
 
 <details><summary>Amendment history</summary>
 
 - Section DW 4: added (with effect on 1 April 2008), on 6 October 2009, by [section 109(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DW 4(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 36(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165938) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DW 4(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 36(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165938) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DW 4(4B) heading: inserted, on 1 April 2014, by [section 42(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4(4B): inserted, on 1 April 2014, by [section 42(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4(4C) heading: inserted, on 1 April 2014, by [section 42(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4(4C): inserted, on 1 April 2014, by [section 42(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4(6): amended (with effect on 7 September 2010), on 2 November 2012, by [section 27(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505105) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 4 list of defined terms **actuarially determined**: inserted, on 1 April 2014, by [section 42(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4 list of defined terms **best estimate assumptions**: inserted, on 1 April 2014, by [section 42(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4 list of defined terms **capital limitation**: inserted (with effect on 7 September 2010), on 2 November 2012, by [section 27(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505105) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 4 list of defined terms **general insurance**: inserted, on 1 April 2014, by [section 42(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4 list of defined terms **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 26(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955116) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DW 4 list of defined terms **New Zealand resident**: inserted, on 1 April 2014, by [section 42(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4 list of defined terms **non-resident**: inserted, on 1 April 2014, by [section 42(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198245) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4 list of defined terms **pay**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 26(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955116) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -21287,43 +20952,13 @@ amount , Commissioner , completed , deduction , depreciable intangible property 
 
 #### DZ 12 Mineral mining: 1954–2005
 
-**Section CU 4(1)(b)(ii)**
+<details><summary>Amendment history</summary>
 
-(1) For the purposes of [section CU 4(1)(b)(ii)](#DLM1512984) (Compensation for lost, destroyed, or damaged assets),—
+- Section DZ 12: repealed, on 1 April 2014, by [section 43](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198246) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-- (a) for a mining company, the deduction is under—
-  - (i) section 153F of the Land and Income Tax Act 1954; or
-  - (ii) section 27 of the Land and Income Tax Amendment Act 1971; or
-  - (iii) section 216 of the Income Tax Act 1976; or
-  - (iv) section DN 1(5) of the Income Tax Act 1994; or
-  - (v) [section DU 1(1) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; and
-- (b) for a resident mining operator or a non-resident mining operator, the deduction is under—
-  - (i) section 153J of the Land and Income Tax Act 1954; or
-  - (ii) section 31 of the Land and Income Tax Amendment Act (No 2) 1972; or
-  - (iii) section 216 of the Income Tax Act 1976; or
-  - (iv) section DN 1(5) of the Income Tax Act 1994; or
-  - (v) [section DU 1(1) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+</details>
 
-**Sections CU 11(1)(a)(ii) and DU 6(1)(a)(ii)**
-
-(2) For the purposes of [sections CU 11(1)(a)(ii)](#DLM1513000) (Meaning of asset for [sections CU 3 to CU 10](#DLM1512982)) and [DU 6(1)(a)(ii)](#DLM1514106) (Depreciation),—
-
-- (a) for a mining company, the expenditure is that referred to in section 27(3)(a) of the Land and Income Tax Amendment Act 1971; and
-- (b) for a resident mining operator or a non-resident mining operator,—
-  - (i) the expenditure, for [section CU 11(1)(a)(ii)](#DLM1513000), is that referred to in paragraph (i) of item “a” of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972; and
-  - (ii) the asset, for [section DU 6(1)(a)(ii)](#DLM1514106), is that referred to in paragraph (i) of item “a” of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972.
-
-**Section DU 12**
-
-(3) This subsection applies if [section DU 12](#DLM1514129) (Amount written off by holding company) would have applied to a loan by a company to another company made on or before 31 March 1979 if the Income Tax Amendment Act 1979 had not been enacted. The section applies, as far as applicable, to such a loan as if section 45 of the Income Tax Amendment Act 1979 were the only provision of it that had been enacted.
-
-**Section DU 12(5)**
-
-(4) For the purposes of [section DU 12(5)](#DLM1514129), if the holding company that made the loan was a mining holding company and made the loan wholly or partly out of payments that it received and for which any person was allowed a deduction under section 159 of the Income Tax Act 1976, the part of the amount calculated under section DU 12(3) that arises from those payments is reduced by one-third.
-
-company , deduction , holding company , mining company , mining holding company , non-resident mining operator , pay , resident mining operator
-
-2004 No 35 s [DZ 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1514243"></a>
 
@@ -21635,6 +21270,7 @@ deduction , excepted financial arrangement , income , income year , original sha
 - (d) a film or a film right to which [sections EJ 4 to EJ 8](#DLM1515097) (which relate to films) apply:
 - (e) a specified lease or a lease to which [section EJ 10](#DLM1515118) (Personal property lease payments) applies:
 - (f) property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which [sections EJ 12 to EJ 20](#DLM1515128) (which relate to petroleum mining) apply:
+- (fb) property that arises as a result of mining development expenditure or mining exploration expenditure to which [sections EJ 20B to EJ 20E](#DLM6036007) (which relate to mineral mining) apply:
 - (g) a financial arrangement valued under [subpart EW](#DLM1515229) (Financial arrangements rules).
 
 **Timing of deduction**
@@ -21647,6 +21283,12 @@ deduction , excepted financial arrangement , income , income year , original sha
 deduction , excepted financial arrangement , film , film right , financial arrangement , income year , lease , pay , petroleum development expenditure , petroleum exploration expenditure , revenue account property , specified lease , trading stock
 
 2004 No 35 s [EA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EA 2(1)(fb): inserted, on 1 April 2014, by [section 45](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747918) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1514272"></a>
 
@@ -21672,6 +21314,7 @@ deduction , excepted financial arrangement , film , film right , financial arran
 - (e) a film or a film right to which [sections EJ 4 to EJ 8](#DLM1515097) (which relate to films) apply:
 - (f) a specified lease or a lease to which [section EJ 10](#DLM1515118) (Personal property lease payments) applies:
 - (g) property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which [sections EJ 12 to EJ 20](#DLM1515128) (which relate to petroleum mining) apply:
+- (gb) property that arises as a result of mining development expenditure or mining exploration expenditure to which [sections EJ 20B to EJ 20E](#DLM6036007) (which relate to mineral mining) apply:
 - (h) a financial arrangement valued under [subpart EW](#DLM1515229) (Financial arrangements rules).
 
 **Unexpired portion**
@@ -21711,6 +21354,7 @@ amount , Commissioner , deduction , employee , film , film right , goods , incom
 <details><summary>Amendment history</summary>
 
 - Section EA 3(2)(db): inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EA 3(2)(gb): inserted, on 1 April 2014, by [section 46](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747919) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 111](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178468) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EA 3 list of defined terms **land**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3 list of defined terms **leasehold estate**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -21946,7 +21590,7 @@ business , closing stock , Commissioner , company , cost , income year , market 
 
 **Definition**
 
-(3) In this section, **NZIAS 41** means New Zealand Equivalent to International Accounting Standard 41, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) as amended from time to time, or an equivalent standard issued in its place.
+(3) In this section, **NZIAS 41** means New Zealand Equivalent to International Accounting Standard 41, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) as amended from time to time, or an equivalent standard issued in its place.
 
 closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 41
 
@@ -21960,7 +21604,7 @@ closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 
 - Section EB 6(2): amended, on 1 April 2008, by [section 349(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 6(3) heading: inserted, on 1 April 2008, by [section 349(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 6(3): inserted, on 1 April 2008, by [section 349(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 6(3): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section EB 6(3): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EB 6 list of defined terms **NZIAS 2**: inserted, on 1 April 2008, by [section 349(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 6 list of defined terms **NZIAS 41**: inserted, on 1 April 2008, by [section 349(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172440) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -24167,11 +23811,18 @@ company , dividend , excepted financial arrangement , resident in New Zealand , 
 
 **When this section applies**
 
-(1) This section applies when an insurer to whom [sections CR 4](#DLM2538262) and [DW 4](#DLM2535889) (which relate to outstanding claims reserves) apply (the **transferor**) transfers general insurance contracts to another person (the **transferee**) in an income year.
+(1) This section applies when a person (the **transferor**) transfers general insurance contracts to another person (the **transferee**) in an income year and [sections CR 4](#DLM2538262) and [DW 4](#DLM2535889) (which relate to outstanding claims reserves) apply to either or both of the transferor and transferee.
+
+**Transfer from non-resident**
+
+(1B) If [sections CR 4](#DLM2538262) and [DW 4](#DLM2535889) apply to the transferee and not to the transferor, the transferee—
+
+- (a) does the calculations that the transferor would be required to perform under this section if [sections CR 4](#DLM2538262) and [DW 4](#DLM2535889) applied to the transferor; and
+- (b) uses the results of the calculations in the way required under this section for a transferee.
 
 **Part-year calculations for transfers**
 
-(2) The transferor does a part-year calculation immediately before the transfer, as described in subsection (3), for the transferred general insurance contracts, but only for their part-year ending on the day the transfer occurs. The transferee also does a part-year calculation for the transferred contracts, as described in subsection (3), but only for their part-year starting on the day the transfer occurs. The transferee's relevant opening outstanding claims reserve amounts equal the transferor's relevant closing outstanding claims reserve amounts immediately before the transfer, but if the reinsurance associated with transferred policies is not assigned by the transferor to the transferee, the transferee's reserve amounts are calculated without subtracting relevant reinsurance amounts.
+(2) A transferor to whom [sections CR 4](#DLM2538262) and [DW 4](#DLM2535889) apply does a part-year calculation immediately before the transfer, as described in subsection (3), for the transferred general insurance contracts, but only for their part-year ending on the day the transfer occurs. A transferee to whom sections CR 4 and DW 4 apply also does a part-year calculation for the transferred contracts, as described in subsection (3), but only for their part-year starting on the day the transfer occurs. The transferee's relevant opening outstanding claims reserve amounts equal the transferor's relevant closing outstanding claims reserve amounts immediately before the transfer, but if the reinsurance associated with transferred policies is not assigned by the transferor to the transferee, the transferee's reserve amounts are calculated without subtracting relevant reinsurance amounts.
 
 **Part-year calculations for transfers: description**
 
@@ -24186,6 +23837,11 @@ amount , deduction , general insurance , IFRS 4 , income , income tax liability 
 <details><summary>Amendment history</summary>
 
 - Section ED 3: inserted (with effect on 7 September 2010), on 2 November 2012, by [section 33(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505107) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 3(1): replaced, on 1 April 2014, by [section 47(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(1B) heading: inserted, on 1 April 2014, by [section 47(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(1B): inserted, on 1 April 2014, by [section 47(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(2): amended, on 1 April 2014, by [section 47(3)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(2): amended, on 1 April 2014, by [section 47(3)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747920) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -30193,6 +29849,192 @@ permit area , petroleum , removal or restoration operations
 
 </details>
 
+### Mineral mining
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 50](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747922) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6036007"></a>
+
+#### EJ 20B Certain mining expenditure spread over assumed life of mine
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section DU 6](#DLM1514106) (Deduction for certain mining expenditure spread over assumed life of mine) when a mineral miner—
+
+- (a) incurs an amount of mining development expenditure or mining exploration expenditure as described in that section; and
+- (b) starts to use the mining permit area to derive income; and
+- (c) either does not meet the requirements to allow allocation of the expenditure under [section EJ 20E](#DLM6036019) or, if they do, they do not choose to allocate the expenditure under that section.
+
+**Spreading rule**
+
+(2) The mineral miner is allowed a deduction for an income year that falls within the spreading period referred to in [section EJ 20C](#DLM6036012) calculated using the formula—
+
+|  |
+| --- |
+| rate × value. |
+
+**Definition of items in formula**
+
+(3) The items in the formula are defined in subsections (4) and (5).
+
+**Rate**
+
+(4) **Rate** is—
+
+- (a) the straight-line rate set out in [schedule 12](#DLM1523344), column 2 (Old banded rates of depreciation) that is nearest to the rate calculated for the expenditure using the formula in [section EJ 20D(2)](#DLM6036014), if the mineral miner chooses to use the straight-line method:
+- (b) the diminishing value rate set out in [schedule 12](#DLM1523344), column 1 that corresponds to the straight-line rate under paragraph (a), if the mineral miner chooses to use the diminishing value method.
+
+**Value**
+
+(5) **Value** is—
+
+- (a) the adjusted tax value of the expenditure, if the mineral miner chooses to use the straight-line method:
+- (b) the diminished value of the expenditure for the income year, if the mineral miner chooses to use the diminishing value method.
+
+**Allocation to mines**
+
+(6) For the purposes of this section, a mineral miner may allocate expenditure for an income year under this section in relation to a mine rather than in relation to a mining permit area, but only if—
+
+- (a) the mineral miner uses IFRS rules to prepare their financial statements; and
+- (b) the allocation is permitted for the purposes of their statements.
+
+adjusted tax value , amount , deduction , diminishing value method , diminishing value rate , financial statements , IFRS , mineral miner , mining development expenditure , mining exploration expenditure , permit area , straight-line method , straight-line rate
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 20B: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 50](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747922) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6036012"></a>
+
+#### EJ 20C Length of spreading period
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section EJ 20B(3)](#DLM6036007) to determine the length of the spreading period for certain mining expenditure of a mineral miner related to a mining permit area.
+
+**Start and end dates**
+
+(2) The spreading period is the number of income years that represents the assumed life of the mine referred to in [section EJ 20D](#DLM6036014) that comprises the mining permit area,—
+
+- (a) starting from the later of—
+  - (i) the first day of the income year in which the mineral miner's commercial production of a listed industrial mineral from the mining permit area starts; or
+  - (ii) the first day of the income year in which the expenditure is incurred; and
+- (b) ending on the last day of the income year in which the expiry of the assumed life of the mine occurs.
+
+commercial production , income year , listed industrial mineral , mineral miner , permit area
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 20C: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 50](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747922) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6036014"></a>
+
+#### EJ 20D Measurement of assumed life of mine and application to rate
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section EJ 20B(4)(a)](#DLM6036007) for the item **rate** in the formula that determines the amount of the deduction a mineral miner is allowed for an income year that falls in the spreading period described in [section EJ 20C](#DLM6036012).
+
+**Formula for straight-line rate**
+
+(2) The formula for the straight-line rate is—
+
+|  |
+| --- |
+| 100% |
+| assumed life. |
+
+**Definition of item in formula**
+
+(3) In the formula, **assumed life**, for an amount of expenditure and an income year, is the period that the mineral miner chooses that—
+
+- (a) is not less than the period that—
+  - (i) the mineral miner uses for accounting purposes as the amortisation period for the mining permit area; or
+  - (ii) for a mineral miner that is not required to use an amortisation period for their accounts, the mineral miner estimates is a reasonable period for the commercial production of a listed industrial mineral from the mining permit area; and
+- (b) is not more than 25 years from the later of—
+  - (i) the date on which commercial production from the mining permit area starts; and
+  - (ii) the date on which the mineral miner incurs the expenditure relating to the mining permit area.
+
+**Reassessment of life of mine**
+
+(4) A mineral miner must reassess the assumed life of the mine for the purposes of this section and [sections DU 11](#DLM1514127) (Meaning of mining development expenditure) and [EJ 20C](#DLM6036012). A reassessment must be made at the end of an income year that falls within the period, and applies from the start of the next income year for all remaining income years in the period in relation to all outstanding expenditure for which no deduction has yet been allowed.
+
+commercial production , deduction , income year , listed industrial mineral , mineral miner , permit area , straight-line rate
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 20D: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 50](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747922) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6036019"></a>
+
+#### EJ 20E Certain mining expenditure spread on basis of units of production
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section DU 7](#DLM1514108) (Deduction for certain mining expenditure spread on basis of units of production) when a mineral miner—
+
+- (a) incurs expenditure described in [section DU 6(1)(a)](#DLM1514106) (Deduction for certain mining expenditure spread over assumed life of mine) on or in relation to their mining operations or associated mining operations in a mining permit area; and
+- (b) starts to use the permit area to derive income; and
+- (c) either—
+  - (i) uses IFRS rules to prepare their financial statements; or
+  - (ii) keeps appropriate records that are sufficient to enable the Commissioner to verify the calculations used by the mineral miner; and
+- (d) chooses to apply this section in the way described in subsection (2).
+
+**Election**
+
+(2) The mineral miner may make an election to apply this section in relation to the permit area in a return of income for an income year that is the first year in which the miner's commercial production of a listed industrial mineral from the mining permit area starts. The election is irrevocable and applies only to expenditure referred to in subsection (1)(a).
+
+**Reserve depletion method**
+
+(3) The deduction for the expenditure incurred by the mineral miner and allocated to an income year is calculated using the formula—
+
+|  |  |  |
+| --- | --- | --- |
+| (reserve expenditure − previous expenditure) | × | reserve depletion for the year |
+| proven and probable reserves. |  |  |
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **reserve expenditure** is the total mining development expenditure for the permit area for the income year and earlier income years to which this section applies:
+- (b) **previous expenditure** is the total expenditure for the permit area that has been allocated to an earlier income year to which this section applied:
+- (c) **reserve depletion for the year** is the amount of a listed industrial mineral produced from the permit area for the income year:
+- (d) **proven and probable reserves** is the amount of the proven ore reserves and probable ore reserves of the listed industrial mineral for the permit area as set out in the reserve statement for the area, provided the reserve statement is prepared in accordance with a classification code recognised for the purposes of estimating reserves and resources under the [Crown Minerals (Minerals other than Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120012).
+
+**Appropriate units of measure**
+
+(5) In subsection (4)(c) and (d), the amount must be expressed in an appropriate unit of measure as set out in the mineral miner's reserve statement, and must be the same measure used in the formula for the items defined in those paragraphs.
+
+**Mines and mining permit areas**
+
+(6) For the purposes of this section, a mineral miner may allocate expenditure for an income year under this section in relation to a mine rather than in relation to a mining permit area, but only if—
+
+- (a) the mineral miner uses IFRS rules to prepare their financial statements; and
+- (b) the allocation in relation to the mine is permitted for the purposes of those statements.
+
+**Transitional provision for existing mines**
+
+(7) Despite subsection (2), a mineral miner may make an election to apply this section in relation to an existing permit area for the 2014–15 income year. The election is irrevocable and applies to expenditure incurred by the mineral miner in the permit area for the income year and later income years.
+
+amount , associated mining operations , commercial production , Commissioner , deduction , financial statements , general permission , IFRS , income , income year , listed industrial mineral , mineral miner , mining development expenditure , mining operations , permit area , return of income
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 20E: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 50](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747922) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 ### Superannuation contributions
 
 <a id="DLM1515150"></a>
@@ -31930,6 +31772,8 @@ fair value method , financial arrangement , financial statements , IFRS
 
 - (a) if the financial arrangement is a financial asset, an amount arising from an impaired credit adjustment under IFRSs is not allocated to an income year. However, when the fair value method is used, adjustments for financial arrangements held by the person are excluded from this paragraph, if the financial arrangements are not derivative instruments and the person's business includes dealing in those financial arrangements:
 - (ab) borrowing costs are not capitalised under NZIAS 23:
+- (ac) if the financial arrangement is an interest-free loan, no amount is allocated to equity or to profit or loss when the loan is initially entered into, and no interest is allocated subsequent to the initial entry:
+- (ad) if the financial arrangement is a loan with a fair value (the **loan initial value**) when the loan is initially entered into that, because of the loan's interest rate, is less than the face value (the **consideration initial value**) at that time, then no amount is allocated to equity or to profit or loss, to the extent to which the amount relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value. Also, no interest is allocated subsequent to the initial entry on account of a movement in the fair value of the loan, to the extent to which the movement relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value:
 - (b) even though an amount arising from the use of the fair value method may be allocated to equity reserves under IFRSs, the amount must be allocated to an income year for tax purposes.
 
 **Fair value method not used for certain financial arrangements**
@@ -31957,6 +31801,8 @@ amount , derivative instrument , fair value method , IFRS , impaired credit adju
 - Section EW 15D: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15D(2)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 135(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(2)(ac): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 51(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198247) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EW 15D(2)(ad): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 51(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198247) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EW 15D(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B)(b): substituted (with effect on 1 April 2008), on 29 August 2011, by [section 32](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388821) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -35039,8 +34885,8 @@ accounting period , agreement for the sale or purchase of property or services ,
 
 |  |
 | --- |
-| attributable CFC's assets – group funding |
-| total CFC's assets – group funding. |
+| attributable CFC's assets − group funding |
+| total CFC's assets − group funding. |
 
 **Definition of items in formula**
 
@@ -35151,8 +34997,8 @@ accounting period , attributable CFC amount , CFC , deductible foreign equity di
 
 |  |
 | --- |
-| total CFC's debts – group funding |
-| total CFC's assets – group funding. |
+| total CFC's debts − group funding |
+| total CFC's assets − group funding. |
 
 **Definition of items in formula**
 
@@ -35505,7 +35351,7 @@ accounting period , attributable FIF income method , CFC , deductible foreign eq
 
 **Mineral mining activities**
 
-(28) [Sections BC 7](#DLM1512351), [CU 1 to CU 29](#DLM1512977), [CX 44 to CX 46](#DLM1513437), [CZ 2](#DLM1513496), [CZ 4](#DLM1513504), [DU 1 to DU 12](#DLM1514092), [DZ 12](#DLM1514241), [IS 1 to IS 4](#DLM1517824) (which relate to mineral mining) apply, with any necessary modifications, if the CFC carries on activities outside New Zealand that are substantially the same as the mineral mining activities to which those sections apply.
+(28) [Sections CU 1 to CU 9](#DLM1512977), [DU 1 to DU 12](#DLM1514092), [IS 1](#DLM1517824), and [IS 2](#DLM1517826) (which relate to mineral mining) apply, with any necessary modifications, if the CFC carries on activities outside New Zealand that are substantially the same as the mineral mining activities to which those sections apply.
 
 **Petroleum mining activities**
 
@@ -35571,6 +35417,7 @@ absolute value , accounting period , adjusted tax value , amount , annual gross 
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(11)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by [section 26(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226532) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21(28): amended, on 1 April 2014, by [section 52](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198248) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EX 21(31): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 23(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708508) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21(32)(b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(33)(b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -35652,7 +35499,7 @@ accounting period , CFC , group of companies , non-attributing active CFC
 
 **Applicable accounting standards**
 
-(1) In applying [EX 21E](#DLM2550756) to determine whether a CFC is a non-attributing active CFC for a person (the **interest holder**) with an interest in the CFC, the interest holder may use as an accounting standard (the **applicable accounting standard**) 1 of the standards given by subsections (2) to (7) if [section GB 15C](#DLM2566602) (Arrangements related to accounting test for non-attributing active CFC) does not apply.
+(1) In applying [EX 21E](#DLM2550756) to determine whether a CFC is a non-attributing active CFC for a person (the **interest holder**) with an interest in the CFC, the interest holder may use as an accounting standard (the **applicable accounting standard**) 1 of the standards given by subsections (2) to (5) and [section EZ 32F](#DLM6031269) if [section GB 15C](#DLM2566602) (Arrangements related to accounting test for non-attributing active CFC) does not apply.
 
 **Generally accepted accounting practice with IFRS for CFC**
 
@@ -35688,37 +35535,11 @@ accounting period , CFC , group of companies , non-attributing active CFC
 
 **Generally accepted accounting practice without IFRS for CFC**
 
-(6) The interest holder may use generally accepted accounting practice in New Zealand for persons not required to use IFRS but required to comply with standards, other than IFRSs, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (the **generally accepted accounting practice without IFRS**) for the CFC, if the interest holder or another person is a company resident in New Zealand that—
-
-- (a) has no revenue under Financial Reporting Standard 34 and Financial Reporting Standard 35; and
-- (b) is an issuer under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 in neither of the current and preceding accounting periods; and
-- (c) is not required by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 to file its accounts with the Registrar of Companies; and
-- (d) is not a large company under [section 19A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
-- (e) does not have accounts that are prepared and audited under generally accepted accounting practice with IFRS; and
-- (f) is not a subsidiary of a company having accounts that—
-  - (i) include the accounts of the subsidiary; and
-  - (ii) are prepared and audited, or required to be prepared, under generally accepted accounting practice with IFRS; and
-- (g) has accounts that—
-  - (i) include the accounts of the CFC; and
-  - (ii) comply with generally accepted accounting practice without IFRS; and
-  - (iii) meet the audit requirements of subsection (8).
+(6) *\[Repealed\]*
 
 **Generally accepted accounting practice without IFRS for CFC's test group**
 
-(7) The interest holder may use generally accepted accounting practice without IFRS for the CFC's test group under [section EX 21D(1)](#DLM2550753), if the interest holder or another person is a company resident in New Zealand that—
-
-- (a) has no revenue under Financial Reporting Standard 34 and Financial Reporting Standard 35; and
-- (b) is an issuer under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 in neither of the current and preceding accounting periods; and
-- (c) is not required by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 to file its accounts with the Registrar of Companies; and
-- (d) is not a large company under [section 19A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
-- (e) does not have accounts that are prepared and audited under generally accepted accounting practice with IFRS; and
-- (f) is not a subsidiary of a company having accounts that—
-  - (i) include the accounts of the subsidiary; and
-  - (ii) are prepared and audited, or required to be prepared, under generally accepted accounting practice with IFRS; and
-- (g) has accounts that—
-  - (i) include the accounts of the members of the CFC's test group; and
-  - (ii) comply with generally accepted accounting practice without IFRS; and
-  - (iii) meet the audit requirements of subsection (8).
+(7) *\[Repealed\]*
 
 **Audit requirements**
 
@@ -35731,7 +35552,7 @@ accounting period , CFC , group of companies , non-attributing active CFC
 
 **Compliance with accounting standards**
 
-(9) For the purposes of subsections (2) to (7), accounts are treated as complying with the accounting standard relevant to the subsection if—
+(9) For the purposes of subsections (2) to (5) and [section EZ 32F](#DLM6031269), accounts are treated as complying with the accounting standard relevant to the subsection if—
 
 - (a) the accounts state that they comply with the accounting standard; and
 - (b) the accounts meet the audit requirements of subsection (8); and
@@ -35745,7 +35566,12 @@ accounting period , annual gross income , associated , attributable CFC amount ,
 <details><summary>Amendment history</summary>
 
 - Section EX 21C: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 162(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21C(6): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section EX 21C(1): amended, on 1 April 2014, by [section 93(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740482) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21C(6) heading: repealed, on 1 April 2014, pursuant to [section 93(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740482) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21C(6): repealed, on 1 April 2014, by [section 93(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740482) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21C(7) heading: repealed, on 1 April 2014, pursuant to [section 93(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740482) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21C(7): repealed, on 1 April 2014, by [section 93(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740482) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21C(9): amended, on 1 April 2014, by [section 93(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740482) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21C(9)(c)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 25(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708509) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21C list of defined terms **company**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 25(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708509) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
@@ -35797,7 +35623,7 @@ accounting period , annual gross income , associated , attributable CFC amount ,
 |  |
 | --- |
 | attributable − attributable adjustments |
-| gross – gross adjustments. |
+| gross − gross adjustments. |
 
 **Definition of items in formula**
 
@@ -35901,8 +35727,8 @@ accounting period , annual gross income , associated non-attributing active CFC 
 
 |  |
 | --- |
-| reported passive + added passive – removed passive |
-| reported revenue + added revenue – removed revenue. |
+| reported passive + added passive − removed passive |
+| reported revenue + added revenue − removed revenue. |
 
 **Definition of items in formula**
 
@@ -35956,7 +35782,7 @@ accounting period , annual gross income , associated non-attributing active CFC 
 (10) **Reported revenue** is the total amount that is—
 
 - (a) included under the applicable accounting standard in—
-  - (i) operating revenue, if the applicable accounting standard is generally accepted accounting practice without IFRS; or
+  - (i) operating revenue, if the applicable accounting standard is former generally accepted accounting practice without IFRS; or
   - (ii) revenue, if subparagraph (i) does not apply:
 - (ab) income from rent:
 - (b) income, other than rent, from a finance lease or operating lease:
@@ -35968,7 +35794,7 @@ accounting period , annual gross income , associated non-attributing active CFC 
   - (i) if the derivative instrument is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
   - (ii) if the derivative instrument is not entered in the ordinary course of a business of the CFC:
   - (iii) to the extent to which the gain or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
-- (e) income or a gain from a business of insurance, including from property used to back insurance assets, if the applicable accounting standard is not generally accepted accounting practice without IFRS.
+- (e) income or a gain from a business of insurance, including from property used to back insurance assets, if the applicable accounting standard is not former generally accepted accounting practice without IFRS.
 
 **Added revenue**
 
@@ -35994,11 +35820,11 @@ accounting period , annual gross income , associated non-attributing active CFC 
   - (i) is subject to the laws of the country or territory under which the CFC is liable to income tax on the CFC's income because of the CFC's domicile, residence, place of incorporation, or centre of management; and
   - (ii) is liable to tax on its income in that country or territory because of its domicile, residence, place of incorporation, or centre of management; and
   - (iii) could be consolidated with the CFC for the purposes of this section if appropriate audited accounts were prepared:
-- (f) if the applicable standard is generally accepted accounting practice without IFRS, income from a liability, other than income derived in the normal course of business from a sale or supply of services, in the form of—
+- (f) if the applicable standard is former generally accepted accounting practice without IFRS, income from a liability, other than income derived in the normal course of business from a sale or supply of services, in the form of—
   - (i) a reduction in the liability:
   - (ii) a gain on the disposal or other derecognition of the liability:
   - (iii) a foreign exchange gain on the liability:
-- (g) if the applicable standard is generally accepted accounting practice without IFRS, income from an asset that is not a financial asset under NZIAS 32 and not revenue account property as defined in [section YA 1](#DLM1520575) (Definitions) in the form of—
+- (g) if the applicable standard is former generally accepted accounting practice without IFRS, income from an asset that is not a financial asset under NZIAS 32 and not revenue account property as defined in [section YA 1](#DLM1520575) (Definitions) in the form of—
   - (i) an increase in the fair value of the asset:
   - (ii) a gain on the disposal of the asset:
   - (iii) a foreign exchange gain on the asset.
@@ -36013,7 +35839,7 @@ accounting period , annual gross income , associated non-attributing active CFC 
   - (ii) preparation of the accounts with an intent to mislead:
   - (iii) incompetence of the auditor.
 
-accounting period , associated non-attributing active CFC , attributable CFC amount , CFC , company , dividend , financial arrangement , finance lease , group of companies , IFRS , income , life insurance policy , non-attributing active CFC , operating lease , premium , revenue account property , royalty , taxed CFC connection
+accounting period , associated non-attributing active CFC , attributable CFC amount , CFC , company , dividend , financial arrangement , finance lease , former generally accepted accounting practice without IFRS , group of companies , IFRS , income , life insurance policy , non-attributing active CFC , operating lease , premium , revenue account property , royalty , taxed CFC connection
 
 <details><summary>Amendment history</summary>
 
@@ -36023,8 +35849,13 @@ accounting period , associated non-attributing active CFC , attributable CFC amo
 - Section EX 21E(8)(e): added, on 29 August 2011, by [section 38](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819624) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 21E(9)(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 27(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)(a)(i): amended, on 1 April 2014, by [section 94(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(10)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 27(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)(e): amended, on 1 April 2014, by [section 94(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)(f): amended, on 1 April 2014, by [section 94(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)(g): amended, on 1 April 2014, by [section 94(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E list of defined terms **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 94(5)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E list of defined terms **taxed CFC connection**: inserted (with effect on 1 July 2009), on 7 May 2012, by [section 27(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
@@ -36245,9 +36076,9 @@ FIF , foreign company , foreign investment fund , foreign superannuation scheme 
 
 (2) The first category is a direct income interest, as defined in [section EX 30](#DLM1515512), in a foreign company or in an entity described in schedule 25, [part A](#DLM1523381) (Foreign investment funds).
 
-**Category 2: foreign superannuation scheme entitlement**
+**Category 2: FIF superannuation interest**
 
-(3) The second category is rights to benefit from a foreign superannuation scheme, as a beneficiary or a member.
+(3) The second category is a FIF superannuation interest, held as a beneficiary or a member.
 
 **Category 3: foreign life policy entitlement**
 
@@ -36257,13 +36088,17 @@ FIF , foreign company , foreign investment fund , foreign superannuation scheme 
 
 (5) The second and third categories include rights that are contingent or discretionary.
 
-attributing interest , direct income interest , FIF , foreign company , foreign superannuation scheme , life insurance policy
+attributing interest , direct income interest , FIF , FIF superannuation interest , foreign company , life insurance policy
 
 2004 No 35 s [EX 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EX 29(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 166](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400381) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 29(3) heading: replaced, on 1 April 2014, by [section 53(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198249) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EX 29(3): replaced, on 1 April 2014, by [section 53(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198249) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EX 29 list of defined terms **FIF superannuation interest**: inserted, on 1 April 2014, by [section 53(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198249) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EX 29 list of defined terms **foreign superannuation scheme**: repealed, on 1 April 2014, by [section 53(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198249) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -36462,18 +36297,13 @@ accounting year , attributing interest , company , direct income interest , FIF 
 
 #### EX 33 Exemption for Australian regulated superannuation savings
 
-A person’s rights in a FIF are not an attributing interest if—
+<details><summary>Amendment history</summary>
 
-- (a) the person is a natural person; and
-- (b) the FIF is a foreign superannuation scheme that is—
-  - (i) an Australian approved deposit fund:
-  - (ii) an Australian exempt public sector superannuation scheme:
-  - (iii) an Australian regulated superannuation fund:
-  - (iv) an Australian retirement savings account.
+- Section EX 33: repealed, on 1 April 2014, by [section 54](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198250) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-attributing interest , Australian approved deposit fund , Australian exempt public sector superannuation scheme , Australian regulated superannuation fund , Australian retirement savings account , FIF , foreign superannuation scheme
+</details>
 
-2004 No 35 s [EX 33E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515528"></a>
 
@@ -36701,82 +36531,25 @@ attributing interest , FIF , income year , New Zealand resident , non-resident ,
 
 #### EX 42 New resident’s accrued superannuation entitlement exemption
 
-**Exemption**
+<details><summary>Amendment history</summary>
 
-(1) The rights of a natural person to benefit, as a beneficiary or a member, from a foreign superannuation scheme at any time are not an attributing interest in a FIF—
+- Section EX 42: repealed, on 1 April 2014, by [section 55](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198251) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-- (a) to the extent to which the requirements of subsection (2) are met at the time; and
-- (b) if the requirements of subsections (5) to (9) are met at the time.
+</details>
 
-**Requirements for accrual of rights**
+*\[Repealed\]*
 
-(2) The rights must have accrued—
+<a id="DLM6036663"></a>
 
-- (a) when the person is not a New Zealand resident:
-- (b) during a period for which the person is a New Zealand resident that—
-  - (i) begins when the person becomes a New Zealand resident; and
-  - (ii) ends before the first day of the fifth income year following the income year in which the person becomes a New Zealand resident:
-- (c) as a result of rights that satisfy paragraph (a) or (b).
+#### EX 42B Interests in foreign superannuation scheme other than FIF superannuation interests
 
-**Calculation of rights accruing**
+A person's right to benefit from a foreign superannuation scheme as a beneficiary or a member is not an attributing interest in the foreign superannuation scheme if the right is not a FIF superannuation interest for the person.
 
-(3) *\[Repealed\]*
-
-**Definition of items in formula**
-
-(4) *\[Repealed\]*
-
-**Employee scheme or self-employed**
-
-(5) Either—
-
-- (a) the scheme must be one where the person’s rights can be acquired only through the person’s employment; or
-- (b) the person must be wholly or mainly self-employed, either when the person first acquired the rights or at the relevant time for applying this section.
-
-**Contributions or benefits: link to income**
-
-(6) The amount contributed to the scheme by or for the person must be calculated—
-
-- (a) by some fixed relationship to the person’s income from employment or self-employment; or
-- (b) to provide benefits that bear a fixed relationship to the person’s income from employment or self-employment, except to the extent to which the benefits are adjusted by reference to an objective measure of inflation.
-
-**Contributions by person, employer, or other scheme**
-
-(7) Contributions to the scheme for the person’s benefit must be made only by or for—
-
-- (a) the person; or
-- (b) the person’s employer, or a person associated with the employer; or
-- (c) the representatives of another superannuation scheme—
-  - (i) as a transfer of the person’s benefit rights in the other scheme; and
-  - (ii) if those benefit rights would have qualified for the exemption in this section.
-
-**Restricted rights to assign or cash in**
-
-(8) The person’s future benefits under the scheme must not be able to be assigned, or exchanged for a current receipt of cash, or other property, except—
-
-- (a) if the person becomes physically incapacitated; or
-- (b) if the person is transferring the benefit rights into another, similar, scheme; or
-- (c) when or after the person retires at normal retiring age; or
-- (d) if the person is assigning the benefit rights to a spouse under a relationship agreement; or
-- (e) at the cost of a substantial decrease in the present value of the benefits.
-
-**Relationship property assignment**
-
-(9) When the person has obtained the rights by their being assigned under a relationship agreement, the exemption in this section applies if the assignor spouse would have been entitled to it.
-
-amount , associated person , attributing interest , employer , FIF , foreign superannuation scheme , income , income from employment , market value , New Zealand resident , relationship agreement , superannuation scheme
-
-2004 No 35 s [EX 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+attributing interest , FIF superannuation interest , foreign superannuation scheme
 
 <details><summary>Amendment history</summary>
 
-- Section EX 42(1)(a): amended, on 7 May 2012, by [section 30(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708510) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 42(2) heading: replaced, on 7 May 2012, by [section 30(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708510) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 42(2): replaced, on 7 May 2012, by [section 30(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708510) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 42(3) heading: repealed, on 7 May 2012, pursuant to [section 30(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708510) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 42(3): repealed, on 7 May 2012, by [section 30(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708510) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 42(4) heading: repealed, on 7 May 2012, pursuant to [section 30(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708510) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 42(4): repealed, on 7 May 2012, by [section 30(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708510) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 42B: inserted, on 1 April 2014, by [section 56](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198252) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -39231,9 +39004,24 @@ actuarially determined , amount , class of policies , income , life insurer , po
 
 (3) The part-year calculations may give rise to income and deductions for the income year, but they do not create any part-year tax return obligations. The 2 part-year calculations compose 1 income tax liability for 1 income year.
 
+**Part-year calculations for transfers: application**
+
+(3B) Subsections (3C) to (5) apply where a life insurer (the **transferor**) transfers life insurance business to another life insurer (the **transferee**) and [sections EY 23 to EY 27](#DLM1515849) apply to either or both of the transferor and transferee.
+
+**Part-year calculations for transfers: when non-resident transferor**
+
+(3C) If [sections EY 23 to EY 27](#DLM1515849) apply to the transferee but not to the transferor, the transferee—
+
+- (a) does the calculations that would be required under this section for the transferor if [sections EY 23 to EY 27](#DLM1515849) applied to the transferor; and
+- (b) uses the results of the calculations in the way required under this section for a transferee.
+
 **Part-year calculations for transfers**
 
-(4) Where a life insurer (the **transferor**) transfers life insurance business to another life insurer (the **transferee**), the transferor does a part-year calculation immediately before the transfer, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs. The transferee also does a part-year calculation for the transferred policies, as described in subsection (2), but only for their part-year starting on the day the transfer occurs. The transferee's relevant opening part-year reserve amounts under [sections EY 23 to EY 27](#DLM1515849) equal the transferor's relevant closing part-year reserve amounts immediately before the transfer, and if the life reinsurance associated with a class of policies is not assigned by the transferor to the transferee, those reserve amounts are calculated without subtracting relevant life reinsurance amounts.
+(4) A transferor to whom [sections EY 23 to EY 27](#DLM1515849) apply does a part-year calculation immediately before the transfer, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs. A transferee to whom sections EY 23 to EY 27 apply also does a part-year calculation for the transferred policies, as described in subsection (2), but only for their part-year starting on the day the transfer occurs. The transferee's relevant opening part-year reserve amounts under sections EY 23 to EY 27 equal the transferor's relevant closing part-year reserve amounts immediately before the transfer, and if the life reinsurance associated with a class of policies is not assigned by the transferor to the transferee, those reserve amounts are calculated without subtracting relevant life reinsurance amounts.
+
+**Class of policies transferred to insurer**
+
+(4B) If a class of policies (the **class**) is transferred by a transferor to whom [sections EY 23 to EY 27](#DLM1515849) do not apply to a life insurer (the **insurer**) to whom sections EY 23 to EY 27 apply, the opening value of the reserve amounts for the class under sections EY 23 to EY 27 for the insurer is the closing value that the reserve amounts would have for the transferor if sections EY 23 to EY 27 applied to the transferor.
 
 **Part-year calculations for transfers: effect**
 
@@ -39253,9 +39041,16 @@ amount , class of policies , deduction , early life regime application day , inc
 
 - Section EY 5: substituted, on 1 July 2010, by [section 185(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400398) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 5(3) heading: amended (with effect on 1 July 2010), on 7 September 2010, by [section 45(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 5(4): amended (with effect on 1 July 2010), on 2 November 2012, by [section 53(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505113) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 5(3B) heading: inserted, on 1 April 2014, by [section 57(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(3B): inserted, on 1 April 2014, by [section 57(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(3C) heading: inserted, on 1 April 2014, by [section 57(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(3C): inserted, on 1 April 2014, by [section 57(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(4): amended, on 1 April 2014, by [section 57(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(4): amended, on 1 April 2014, by [section 57(2)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(4): amended (with effect on 1 July 2010), on 2 November 2012, by [section 53(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505113) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 45(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(4B) heading: amended, on 1 April 2014, by [section 57(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 5(4B): amended, on 1 April 2014, by [section 57(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198255) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(6) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(6): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(7) heading: repealed (with effect on 1 July 2010), on 7 September 2010, by [section 45(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955125) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -42526,6 +42321,81 @@ Commissioner , income year , return of income , tax position , terminal tax
 
 </details>
 
+<a id="DLM6031269"></a>
+
+#### EZ 32F Applicable accounting standard for section EX 21E: former generally accepted accounting practice without IFRS
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person (the **interest holder**) with an interest in a CFC is applying [section EX 21E](#DLM2550756) (Non-attributing active CFC: Test based on accounting standard) for an accounting period to determine whether the CFC is a non-attributing active CFC for the person; and
+- (b) [section GB 15C](#DLM2566602) (Arrangements related to accounting test for non-attributing active CFC) does not apply.
+
+**Former generally accepted accounting practice without IFRS for CFC**
+
+(2) The interest holder may use former generally accepted accounting practice without IFRS for the CFC and the accounting period if the interest holder or another person is a company resident in New Zealand that—
+
+- (a) has no revenue under former Financial Reporting Standard 34 and former Financial Reporting Standard 35; and
+- (b) is an issuer under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the former Financial Reporting Act in neither of the current and preceding accounting periods; and
+- (c) is not required by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the former Financial Reporting Act to file its accounts with the Registrar of Companies; and
+- (d) is not a large company under [section 19A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the former Financial Reporting Act; and
+- (e) does not have accounts that are prepared and audited under generally accepted accounting practice with IFRS; and
+- (f) is not a subsidiary of a company having accounts that—
+  - (i) include the accounts of the subsidiary; and
+  - (ii) are prepared and audited, or required to be prepared, under generally accepted accounting practice with IFRS; and
+- (g) has accounts that—
+  - (i) include the accounts of the CFC; and
+  - (ii) comply with former generally accepted accounting practice without IFRS; and
+  - (iii) meet the audit requirements of [section EX 21C(8)](#DLM2550751).
+
+**Former generally accepted accounting practice without IFRS for CFC's test group**
+
+(3) The interest holder may use former generally accepted accounting practice without IFRS for the CFC's test group under section EX 21D(1) (Non-attributing active CFC: default test) if the interest holder or another person is a company resident in New Zealand that—
+
+- (a) has no revenue under former Financial Reporting Standard 34 and former Financial Reporting Standard 35; and
+- (b) is an issuer under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the former Financial Reporting Act in neither of the current and preceding accounting periods; and
+- (c) is not required by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the former Financial Reporting Act to file its accounts with the Registrar of Companies; and
+- (d) is not a large company under [section 19A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the former Financial Reporting Act; and
+- (e) does not have accounts that are prepared and audited under generally accepted accounting practice with IFRS; and
+- (f) is not a subsidiary of a company having accounts that—
+  - (i) include the accounts of the subsidiary; and
+  - (ii) are prepared and audited, or required to be prepared, under generally accepted accounting practice with IFRS; and
+- (g) has accounts that—
+  - (i) include the accounts of the members of the CFC's test group; and
+  - (ii) comply with former generally accepted accounting practice without IFRS; and
+  - (iii) meet the audit requirements of [section EX 21C(8)](#DLM2550751).
+
+**Terms relating to generally accepted accounting practice before repeal of Financial Reporting Act 1993**
+
+(4) In this section and [section EX 21E](#DLM2550756),—
+
+**former Financial Reporting Act** means the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)—
+
+- (a) as it was before being repealed under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802); and
+- (b) treated as if it applied to resident companies for the purposes of this section and [section EX 21E](#DLM2550756)
+
+**former Financial Reporting Standard 34** means the Financial Reporting Standard 34 issued under the former Financial Reporting Act as the standard was before the repeal of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802)
+
+**former Financial Reporting Standard 35** means the Financial Reporting Standard 35 issued under the former Financial Reporting Act as the standard was before the repeal of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802)
+
+**former financial reporting standards without IFRS** means the financial reporting standards, other than IFRSs, approved or issued under the former Financial Reporting Act 1993 as the standards were before the repeal of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802)
+
+**former generally accepted accounting practice without IFRS** means the generally accepted accounting practice in New Zealand,—
+
+- (a) as the practice was before the repeal of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802); and
+- (b) for persons who under the former Financial Reporting Act are not required to use IFRS but are required to comply with the former financial reporting standards without IFRS
+
+**generally accepted accounting practice with IFRS** means the generally accepted accounting practice in New Zealand including IFRSs and the framework for differential reporting for entities applying the New Zealand equivalents to the international financial standards reporting regime.
+
+accounting period , CFC , company , former Financial Reporting Act , former Financial Reporting Standard 34 , former Financial Reporting Standard 35 , former financial reporting standards without IFRS , former generally accepted accounting practice without IFRS , generally accepted accounting practice , generally accepted accounting practice with IFRS , IFRS , non-attributing active CFC , resident in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 32F: inserted, on 1 April 2014, by [section 95](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740484) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 ### Old financial arrangements rules
 
 <a id="DLM1516108"></a>
@@ -44026,6 +43896,37 @@ asset , land , legal and equitable rights , liabilities , New Zealand , Railways
 
 </details>
 
+### IFRS financial reporting method
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 67](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198266) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6036670"></a>
+
+#### EZ 69 IFRS financial reporting method: interest-free and low-interest loans
+
+**When this section applies**
+
+(1) This section applies when––
+
+- (a) [section EW 15D(2)(ac) or (ad)](#DLM1629852) (IFRS financial reporting method) modifies an IFRS rule so that the person does not allocate interest for a financial arrangement for the 2014–15 income year; and
+- (b) the person has allocated, for the financial arrangement for the 2013–14 income year, an amount that the person would not be allowed to allocate if [section EW 15D(2)(ac) and (ad)](#DLM1629852) applied for the 2013–14 income year.
+
+**Change of spreading method**
+
+(2) The change from the allocation treatment described in subsection (1)(b) (the **old method**) to the non-allocation treatment described in subsection (1)(a) (the **new method**) is treated as a change for the 2014–15 income year under [section EW 26(2)](#DLM1515288). Sections EW 26(3), (4) and [EW 27](#DLM1515290) apply accordingly, but section EW 26(6) does not apply.
+
+financial arrangement , IFRS , income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 69: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 67(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198266) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM1516252"></a>
 
 ## Part F Recharacterisation of certain transactions
@@ -45196,44 +45097,13 @@ adjusted tax value , amount , associated person , deduction , income , income ye
 
 #### FB 20 Mining assets
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a resident mining operator transfers on a settlement of relationship property an asset that they used immediately before the transfer in deriving assessable income from mining.
+- Section FB 20: repealed, on 1 April 2014, by [section 69](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198269) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**Transfer at cost, reduced value, or reduced expenditure**
+</details>
 
-(2) The transfer is treated as a disposal and acquisition for an amount equal to the least of—
-
-- (a) the amount of expenditure incurred by the transferor in acquiring the asset:
-- (b) when the transferor has been allowed a deduction for an amount of depreciation loss in relation to the asset, the adjusted tax value at the start of the year of transfer:
-- (c) when the asset has been acquired as a result of mining exploration expenditure or mining development expenditure incurred by the transferor for which they have been allowed a deduction under [sections DU 1](#DLM1514092) and [DU 9(1)](#DLM1514120) (which relate to mineral mining expenditure), the amount of expenditure not allowed as a deduction under those provisions.
-
-**Transferee’s expenditure**
-
-(3) The transferee is treated as having incurred expenditure in acquiring the asset equal to the amount determined under subsection (2).
-
-**When transferee not a resident mining operator**
-
-(4) Subsections (5) and (6) apply when—
-
-- (a) the transferor is treated as having disposed of the asset for an amount determined under subsection (2)(c); and
-- (b) the transferee is not a resident mining operator at and after the date of transfer.
-
-**Treatment of disposal and transferee**
-
-(5) If the transferee disposes of the asset, they are treated as a resident mining operator in relation to the disposal, and the disposal is treated as a sale to which [sections CU 3](#DLM1512982), [CU 12(1)](#DLM1513002), [DU 2](#DLM1514095), and [DU 9(1)](#DLM1514120) (which relate to mining) apply.
-
-**Consideration for disposal**
-
-(6) For the purposes of subsection (5), and [sections CU 1 to CU 11](#DLM1512977), [DU 1 to DU 8](#DLM1514092), [IA 7(7)](#DLM1517705), [IS 1 to IS 4](#DLM1517824), and [IS 6](#DLM1517834) (which relate to mining and mining companies’ tax losses), the consideration for the disposal is the amount by which the amount derived on the disposal under subsection (5) is more than the amount determined under subsection (2)(c).
-
-**When transferee is resident mining operator**
-
-(7) If the transferee is, at and after the date of transfer, a resident mining operator, and the transferor is treated as having disposed of the asset for an amount determined under subsection (2)(c), then for the purposes of [sections CU 3](#DLM1512982), [CU 10](#DLM1512998), [DU 2](#DLM1514095), and [DU 6](#DLM1514106), the transferee is treated as having acquired the asset as a result of mining exploration expenditure or mining development expenditure incurred by the transferee.
-
-adjusted tax value , amount , assessable income , date of transfer , deduction , depreciation loss , income from mining , mining development expenditure , mining exploration expenditure , resident mining operator , settlement of relationship property , year of transfer
-
-2004 No 35 s [FF 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1516370"></a>
 
@@ -45245,7 +45115,7 @@ adjusted tax value , amount , assessable income , date of transfer , deduction ,
 
 **Persons to whom section does not apply**
 
-(2) This section does not apply if the person is a resident mining operator to whom [section FB 20](#DLM1516368) applies.
+(2) *\[Repealed\]*
 
 **Transfer at cost or adjusted tax value**
 
@@ -45277,9 +45147,17 @@ adjusted tax value , amount , assessable income , date of transfer , deduction ,
 - (a) the item had not previously been used by a person, or acquired or held by a person for their use; and
 - (b) if the item is a building or part of a building, it had not previously been occupied.
 
-acquire , adjusted tax value , amount , date of transfer , deduction , depreciable property , depreciation loss , dispose , income year , resident mining operator , settlement of relationship property , year of transfer
+acquire , adjusted tax value , amount , date of transfer , deduction , depreciable property , depreciation loss , dispose , income year , settlement of relationship property , year of transfer
 
 2004 No 35 ss [FF 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FF 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FB 21(2) heading: repealed, on 1 April 2014, pursuant to [section 70(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198270) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FB 21(2): repealed, on 1 April 2014, by [section 70(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198270) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FB 21 list of defined terms **resident mining operator**: repealed, on 1 April 2014, by [section 70(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198270) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1516372"></a>
 
@@ -45858,7 +45736,7 @@ attributable FIF income method , CFC , company , excess debt entity , excess deb
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| (total deduction <br>+ FRD – adjust) | × | total debt – concession |  | × | group debt percentage <br>– threshold amount |
+| (total deduction <br>+ FRD − adjust) | × | total debt − concession |  | × | group debt percentage <br>− threshold amount |
 |  | total debt |  | group debt percentage. |  |  |
 
 **Items in formula**
@@ -47387,18 +47265,21 @@ fixed establishment , generally accepted accounting practice , group of companie
 - (a) the registered bank:
 - (b) a person with a direct voting interest of 100% in the registered bank.
 
-**Resident member of financial reporting group under Financial Reporting Act 1993**
+**Resident member of financial reporting group under Financial Reporting Act 2013**
 
 (3) A resident person is included in the banking group if the person,—
 
-- (a) under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), is a member of the financial reporting group for which the registered bank is the reporting member:
-- (b) would be a member of the financial reporting group referred to in paragraph (a) but for the relevant materiality thresholds.
+- (a) under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), or under [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of that Act and the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), is a member of the group for which the registered bank is the reporting entity:
+- (b) would be a member of the group referred to in paragraph (a) but for the relevant materiality thresholds.
 
 direct voting interest , New Zealand , New Zealand banking group , registered bank , resident
 
 <details><summary>Amendment history</summary>
 
 - Section FE 36B: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 65(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324078) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 36B(3) heading: amended, on 1 April 2014, by [section 96(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740499) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section FE 36B(3)(a): replaced, on 1 April 2014, by [section 96(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740499) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section FE 36B(3)(b): replaced, on 1 April 2014, by [section 96(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740499) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -48577,7 +48458,7 @@ amalgamated company , amalgamation , company , consolidated group , FDP account 
 (2) Despite subsection (1), if a company that is part of a consolidated group is 1 of the following types of company, all companies in the consolidated group at the time must be the same type as that company:
 
 - (a) a qualifying company:
-- (b) a mining company.
+- (b) a mineral miner that is a company.
 
 **Grandparented consolidated companies**
 
@@ -48601,7 +48482,7 @@ amalgamated company , amalgamation , company , consolidated group , FDP account 
 - (a) are subject to an arrangement, or to a series of related or connected arrangements; or
 - (b) have rights attaching to them extinguished or altered directly or indirectly by any means.
 
-arrangement , business , company , consolidated group , consolidation rules , exempt income , fixed establishment , foreign company , grandparented consolidated company , income , income tax , mining company , New Zealand , non-standard balance date , qualifying company , resident in New Zealand , share wholly-owned group of companies
+arrangement , business , company , consolidated group , consolidation rules , exempt income , fixed establishment , foreign company , grandparented consolidated company , income , income tax , mineral miner , New Zealand , non-standard balance date , qualifying company , resident in New Zealand , share , wholly-owned group of companies
 
 2004 No 35 ss [FD 3(b)–(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “eligible company”
 
@@ -48611,11 +48492,14 @@ arrangement , business , company , consolidated group , consolidation rules , ex
 - Section FM 31(1)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 67(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324082) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FM 31(1)(eb): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 72(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198271) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FM 31(1)(g): amended, on 17 July 2013, by [section 56](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256362) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FM 31(2)(b): replaced, on 1 April 2014, by [section 72(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198271) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FM 31(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 232(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 31(5) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FM 31(5): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FM 31 list of defined terms **income tax**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 232(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 31 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FM 31 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 72(3)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198271) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FM 31 list of defined terms **mining company**: repealed, on 1 April 2014, by [section 72(3)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198271) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FM 31 list of defined terms **wholly-owned group of companies**: inserted (with effect on 1 April 2008), on 27 February 2014, by [section 72(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198271) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
@@ -48956,7 +48840,7 @@ company , further income tax , imputation credit account , imputation group
 (3) Despite subsections (1) and (2), if a company that is part of an imputation group is 1 of the following types of company, all companies in the imputation group at the time must be the same type as that company:
 
 - (a) a qualifying company; or
-- (b) a mining company.
+- (b) a mineral miner that is a company.
 
 **LAQCs**
 
@@ -48969,7 +48853,7 @@ company , further income tax , imputation credit account , imputation group
 - (a) are subject to an arrangement or to a series of related or connected arrangements; or
 - (b) have rights attaching to them extinguished or altered, either directly or indirectly, by any means.
 
-arrangement , company , consolidated group , double tax agreement , imputation credit account , imputation group , imputation rules , mining company , New Zealand , qualifying company , resident in Australia , resident in New Zealand , wholly-owned group
+arrangement , company , consolidated group , double tax agreement , imputation credit account , imputation group , imputation rules , mineral miner , New Zealand , qualifying company , resident in Australia , resident in New Zealand , wholly-owned group
 
 2004 No 35 s [FDA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -48977,9 +48861,12 @@ arrangement , company , consolidated group , double tax agreement , imputation c
 
 - Section FN 4(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 73(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198272) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FN 4(1)(g): amended, on 17 July 2013, by [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4(3)(b): replaced, on 1 April 2014, by [section 73(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198272) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FN 4(4) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FN 4(4): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FN 4 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 73(3)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198272) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FN 4 list of defined terms **mining company**: repealed, on 1 April 2014, by [section 73(3)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198272) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -50630,25 +50517,31 @@ film , film production expenditure
 
 2004 No 35 s [GD 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-### Arrangements involving petroleum mining
+### Arrangements involving petroleum and mineral mining
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2014, by [section 77](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198273) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1516950"></a>
 
-#### GB 20 Arrangements involving petroleum mining
+#### GB 20 Arrangements involving petroleum and mineral mining
 
 **When this section applies**
 
-(1) This section applies if the requirements of both of the following paragraphs are met:
+(1) This section applies when—
 
 - (a) an arrangement includes—
-  - (i) a disposal of a petroleum mining asset; or
-  - (ii) the incurring of petroleum exploration expenditure; or
-  - (iii) a farm-out arrangement:
+  - (i) the disposal of a petroleum mining asset or a mineral mining asset (the **mining asset**); or
+  - (ii) the incurring of petroleum exploration expenditure or 1 or more of the classes of mineral mining expenditure referred to in [section DU 8](#DLM1514118) (Classes of mineral mining expenditure) (the **mining expenditure**):
+  - (iii) a farm-out arrangement; and
 - (b) the arrangement has a purpose or effect of tax avoidance.
 
 **Applying section GA 1**
 
-(2) The Commissioner may apply [section GA 1](#DLM1516864) (Commissioner’s power to adjust) to adjust the taxable income of a person affected by the arrangement so as to counteract a tax advantage obtained by the person.
+(2) The Commissioner may apply [section GA 1](#DLM1516864) (Commissioner's power to adjust) to adjust the taxable income of a person affected by the arrangement so as to counteract a tax advantage obtained by the person.
 
 **Examples**
 
@@ -50656,17 +50549,17 @@ film , film production expenditure
 
 **Person acquiring asset relieved or compensated**
 
-(4) An arrangement has the effect of tax avoidance if it involves the disposal of a petroleum mining asset and it is probable that, at the time the arrangement is entered into, the person acquiring the petroleum mining asset—
+(4) An arrangement has the effect of tax avoidance if it involves the disposal of a mining asset and it is probable that, at the time the arrangement is entered into, the person acquiring the mining asset—
 
-- (a) will, through a related arrangement, not have to suffer some or all of the expenditure of acquiring the petroleum mining asset; or
+- (a) will, through a related arrangement, not have to suffer some or all of the expenditure of acquiring the mining asset; or
 - (b) will be effectively compensated in some way for some or all of the expenditure.
 
 **Person incurring expenditure relieved or compensated**
 
-(5) An arrangement has the effect of tax avoidance if it involves the incurring of petroleum exploration expenditure and it is probable that, at the time the arrangement is entered into, the person who is to incur the petroleum exploration expenditure—
+(5) An arrangement has the effect of tax avoidance if it involves the incurring of mining expenditure and it is probable that, at the time the arrangement is entered into, the person who is to incur the mining expenditure—
 
-- (a) will, through a related arrangement, not have to suffer some or all of the petroleum exploration expenditure; or
-- (b) will be effectively compensated in some way for some or all of the petroleum exploration expenditure.
+- (a) will, through a related arrangement, not have to suffer some or all of the mining expenditure; or
+- (b) will be effectively compensated in some way for some or all of the mining expenditure.
 
 **Farm-in party relieved or compensated**
 
@@ -50677,30 +50570,34 @@ film , film production expenditure
 
 **Disposal of asset to associated person for over-value**
 
-(7) An arrangement has the effect of tax avoidance if it involves a petroleum miner disposing of a petroleum mining asset to an associated person for a purpose of ensuring that the associated person has a greater deduction than would have been allowed if the asset had been disposed of for its market value.
+(7) An arrangement has the effect of tax avoidance if it involves a petroleum miner or mineral miner disposing of a mining asset to an associated person for a purpose of ensuring that the associated person has a greater deduction than would have been allowed if the asset had been disposed of for its market value.
 
-**Farm-out arrangement with associated person for overvalue**
+**Farm-out arrangement with associate person for over-value**
 
-(8) An arrangement has the effect of tax avoidance if it involves a petroleum miner entering into a farm-out arrangement with an associated person for a purpose of ensuring that the associated person has a greater deduction than would have been allowed if the farm-out arrangement had been entered into on substantially the same terms as those on which it would have been entered into with a person who is not associated.
+(8) An arrangement has the effect of tax avoidance if it involves a petroleum miner or a mineral miner entering into a farm-out arrangement with an associated person for the purpose of ensuring that the associated person has a greater deduction than would have been allowed if the farm-out arrangement had been entered into on substantially the same terms as those on which it would have been entered into with a person who is not associated.
 
 **Miners operating offshore**
 
-(9) This section applies, with the necessary modifications, to a petroleum miner who undertakes petroleum mining operations that are—
+(9) This section applies, with the necessary modifications, to a petroleum miner or a mineral miner who undertakes mining operations or that are—
 
 - (a) outside New Zealand and undertaken through a branch or CFC; and
-- (b) substantially the same as the petroleum mining activities governed by this Act.
+- (b) substantially the same as the mining activities governed by this Act.
 
 **Treatment of partners**
 
-(10) For the purposes of this section, a partner is treated as having a share or interest in a petroleum permit or other property of a partnership to the extent of their income interest in the partnership.
+(10) For the purposes of this section, a partner is treated as having a share or interest in a petroleum permit, exploration permit, prospecting permit, or mining permit, as applicable, or other property of a partnership to the extent of their income interest in the partnership.
 
 **Disposal of part of asset**
 
 (11) For the purposes of this section, references to the disposal of an asset apply equally to the disposal of part of an asset.
 
-arrangement , associated person , CFC , deduction , dispose , farm-in expenditure , farm-out arrangement , New Zealand , petroleum exploration expenditure , petroleum miner , petroleum mining asset , petroleum permit , tax avoidance , taxable income
+arrangement , associated person , CFC , deduction , dispose , farm-in expenditure , farm-out arrangement , mineral miner , mineral mining asset , mining permit , New Zealand , petroleum exploration expenditure , petroleum mining asset , petroleum permit , tax avoidance , taxable income
 
-2004 No 35 s [GC 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section GB 20: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 78(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198274) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Arrangements involving financial arrangements
 
@@ -52384,9 +52281,9 @@ acquisition , amount , company , fixed-rate share , share , supply
 
 <a id="DLM1517123"></a>
 
-#### GZ 1 Limitation on section GB 20: petroleum mining arrangements
+#### GZ 1 Limitation on section GB 20: petroleum and mineral mining arrangements
 
-[Section GB 20](#DLM1516950) (Arrangements involving petroleum mining) does not apply to an arrangement if—
+[Section GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining) does not apply to an arrangement if—
 
 - (a) the petroleum mining asset was disposed of before 1 July 1992:
 - (b) the petroleum exploration expenditure was incurred before 1 July 1992:
@@ -52395,6 +52292,13 @@ acquisition , amount , company , fixed-rate share , share , supply
 arrangement , dispose , farm-out arrangement , petroleum mining asset , petroleum mining expenditure
 
 2004 No 35 s [GD 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GZ 1 heading: amended, on 1 April 2014, by [section 81(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198281) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GZ 1: amended, on 1 April 2014, by [section 81(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198281) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM2566692"></a>
 
@@ -54624,6 +54528,8 @@ amount , beneficiary income , distribution , pay , resident in New Zealand , set
 - (a) beneficiary income; or
 - (b) a part of the corpus of the trust; or
 - (c) a profit from the realisation of a capital asset or another capital gain; or
+- (cb) a foreign superannuation withdrawal; or
+- (cc) a pension; or
 - (d) a payment or a transaction that represents a distribution of either the corpus of the trust referred to in paragraph (b) or a capital gain referred to in paragraph (c).
 
 **Determining amount of gain**
@@ -54643,16 +54549,19 @@ amount , beneficiary income , distribution , pay , resident in New Zealand , set
 
 (7) If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under [section HC 16](#DLM1517294), the distribution is a taxable distribution.
 
-amount , associated person , beneficiary income , complying trust , corpus , distribution , foreign trust , income tax liability , income year , non-complying trust , pay , superannuation fund , taxable distribution , trustee
+amount , associated person , beneficiary income , complying trust , corpus , distribution , foreign superannuation withdrawal , foreign trust , income tax liability , income year , non-complying trust , pay , superannuation fund , taxable distribution , trustee
 
 2004 No 35 ss [HH 6(2)(c), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “taxable distribution”
 
 <details><summary>Amendment history</summary>
 
+- Section HC 15(4)(cb): inserted, on 1 April 2014, by [section 83(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198283) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 15(4)(cc): inserted, on 1 April 2014, by [section 83(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198283) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 15(5)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 262(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400608) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms **foreign superannuation withdrawal**: inserted, on 1 April 2014, by [section 83(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198283) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -55059,6 +54968,10 @@ Commissioner , exempt income , foreign-sourced amount , foreign trust , income y
 - (a) some or all of the payment is used by the trustee to acquire shares under the terms of the employee share purchase agreement; and
 - (b) an amount that is less than or equal to the payment used by the trustee would be income of an employee under [section CE 1(d)](#DLM1512779).
 
+**Contributions to foreign superannuation scheme**
+
+(3C) Despite subsection (2), a person who makes a contribution to a trust that is a foreign superannuation scheme is not a settlor of the trust.
+
 **Indirect settlement**
 
 (4) A person may make the transfer or provision in subsection (2) directly or indirectly, or by 1 transaction or a number of transactions, whether connected or otherwise.
@@ -55078,6 +54991,8 @@ amount , assessable income , Commissioner , consolidation rules , employee , emp
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 264(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27(3C) heading: inserted, on 1 April 2014, by [section 84](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198284) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 27(3C): inserted, on 1 April 2014, by [section 84](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198284) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **assessable income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -58943,7 +58858,7 @@ amount , attribution period , Commissioner , income year , investor , investor c
 
 (2) The net amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
 
-assessable income – deductions.
+assessable income − deductions.
 
 **Definition of items in formula**
 
@@ -58962,7 +58877,7 @@ assessable income – deductions.
 
 (5) The taxable amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
 
-net income – net loss – other loss used.
+net income − net loss − other loss used.
 
 **Definition of items in formula**
 
@@ -61278,7 +61193,7 @@ airport , airport operator , airport operator’s activities
 
 (1) When a foreign-sourced amount is derived by a transitional resident, the following provisions apply to produce a result for income tax purposes that is the same as if the transitional resident were non-resident:
 
-- (a) [sections CD 45](#DLM1512725), [CE 2](#DLM1512781), [CQ 2](#DLM1512878), [CQ 5](#DLM1512887), and [CW 27](#DLM1513226) (which relate to income):
+- (a) [sections CD 45](#DLM1512725), [CE 2](#DLM1512781), [CF 3,](#DLM6033105) [CQ 2](#DLM1512878), [CQ 5](#DLM1512887), and [CW 27](#DLM1513226) (which relate to income):
 - (b) [sections DN 2](#DLM1513896) and [DN 6](#DLM1513906) (which relate to deductions):
 - (c) [sections EW 5](#DLM1515242), [EW 37](#DLM1515324), [EW 41](#DLM1515333), [EX 16](#DLM1515452), [EX 41](#DLM1515544), and [EX 64](#DLM1515708) (which relate to the financial arrangements rules and to the CFC and FIF rules):
 - (d) [sections HC 25](#DLM1517322), [HC 26](#DLM1517324), and [HC 30](#DLM1517338) (which relate to the trust rules):
@@ -61340,6 +61255,7 @@ foreign-sourced amount , New Zealand resident , non-resident , notice , resident
 
 - Section HR 8(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 293(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 293(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(1)(a): amended, on 1 April 2014, by [section 93](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198292) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HR 8(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 293(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(2)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 75(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186419) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 8(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 293(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -62095,7 +62011,7 @@ company , consolidated group , group of companies , tax loss
 
 **Mining net losses**
 
-(7) The general rules do not apply to a net loss of a mining company, a resident mining operator, or a non-resident mining operator to the extent to which the net loss relates to a mining permit area. The provisions that deal with these net losses are [sections IS 1 to IS 4](#DLM1517824) and [IS 6](#DLM1517834) (which relate to mining companies’ tax losses).
+(7) The general rules do not apply to a net loss of a mineral miner to the extent to which the net loss relates to a permit area. The provisions that deal with these net losses are [sections IS 1 to IS 4](#DLM1517824) and [IS 6](#DLM1517834) (which relate to mineral miner's tax losses).
 
 **Petroleum net losses**
 
@@ -62109,7 +62025,7 @@ company , consolidated group , group of companies , tax loss
 
 (10) The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
-amount , associated person , attributed CFC net loss , FIF net loss , loss balance , mining company , mining permit area , multi-rate PIE , net loss , new start grant , non-resident mining operator , pay , permit area , petroleum mining company , PIE , provisional tax , ring-fenced tax loss , resident mining operator , tax , tax loss component
+amount , associated person , attributed CFC net loss , FIF net loss , loss balance , mineral miner , multi-rate PIE , net loss , new start grant , pay , permit area , petroleum mining company , PIE , provisional tax , ring-fenced tax loss , tax , tax loss component
 
 2004 No 35 ss [DV 5(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [DV 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EY 42(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 1(2BB), (2C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 7(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 3–IH 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [II 1(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -62124,17 +62040,25 @@ amount , associated person , attributed CFC net loss , FIF net loss , loss balan
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by [section 59(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(7): amended, on 1 April 2014, by [section 94(1)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7(7): amended, on 1 April 2014, by [section 94(1)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7(7): amended, on 1 April 2014, by [section 94(1)(c)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms **life insurer**: repealed, on 1 July 2010, by [section 296(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **loss-attributing qualifying company**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms **loss balance**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 94(2)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7 list of defined terms **mining company**: repealed, on 1 April 2014, by [section 94(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7 list of defined terms **mining permit area**: repealed, on 1 April 2014, by [section 94(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **non-resident mining operator**: repealed, on 1 April 2014, by [section 94(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **policyholder net loss**: repealed, on 1 July 2010, by [section 296(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 296(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **provisional tax**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **resident mining operator**: repealed, on 1 April 2014, by [section 94(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms **ring-fenced tax loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -62670,11 +62594,18 @@ business , commonality period , company , group of companies , income
 
 **Ring-fenced tax losses**
 
-(2) Nothing in this subpart applies to a consolidated group whose companies are mining companies.
+(2) Nothing in this subpart applies to a consolidated group whose companies are mining companies or mineral miners.
 
-company , consolidated group , mining company , tax loss
+company , consolidated group , mineral miner , mining company , tax loss
 
 2004 No 35 s [IG 6(1A)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section ID 1(2): amended, on 1 April 2014, by [section 95(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198294) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ID 1 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 95(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198294) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1517751"></a>
 
@@ -63719,34 +63650,44 @@ amount , attributed CFC net loss , attributable FIF income method , CFC , FIF , 
 
 <a id="DLM1517823"></a>
 
-### Subpart IS Mining companies’ and petroleum miners’ tax losses
+### Subpart IS Mineral miners' and petroleum miners' tax losses
+
+<details><summary>Amendment history</summary>
+
+- Subpart IS heading: replaced, on 1 April 2014, by [section 96](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198295) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1517824"></a>
 
-#### IS 1 General treatment of mining companies' net losses
+#### IS 1 General treatment of mineral miners' net losses
 
 **Groups of companies**
 
-(1) In a tax year in which a company is a mining company, [section IC 5](#DLM1517730) (Company B using company A’s tax loss) does not apply, and the company is not included in a group of companies for the purposes of the section.
+(1) In a tax year in which a company is a mineral miner, [section IC 5](#DLM1517730) (Company B using company A’s tax loss) does not apply, and the company is not included in a group of companies for the purposes of the section.
 
 **Consolidated groups**
 
-(2) A net mining loss of a mining company that is part of a consolidated group is dealt with under this subpart and not [subpart ID](#DLM1517748) (Use of tax losses by consolidated groups).
+(2) A net mining loss of a mineral miner that is part of a consolidated group is dealt with under this subpart and not [subpart ID](#DLM1517748) (Use of tax losses by consolidated groups).
 
 **Meaning of net mining loss**
 
-(3) For the purposes of this subpart, a **net mining loss** means that part of a net loss of a mining company, a resident mining operator, or a non-resident mining operator that is described in [section IA 7(7)](#DLM1517705) (Restrictions relating to ring-fenced tax losses).
+(3) For the purposes of this subpart, a **net mining loss** means that part of a net loss of a mineral miner that is described in [section IA 7(7)](#DLM1517705) (Restrictions relating to ring-fenced tax losses).
 
-company , consolidated group , group of companies , mining company , net mining loss , tax year
+company , consolidated group , group of companies , mineral miner , net mining loss , tax year
 
 2004 No 35 ss [IG 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section IS 1 heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 68(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226564) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 1 heading: replaced, on 1 April 2014, by [section 97(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198296) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 1(1): amended, on 1 April 2014, by [section 97(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198296) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 1(2): amended, on 1 April 2014, by [section 97(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198296) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 1(2): amended (with effect on 1 April 2008), on 7 December 2009, by [section 68(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226564) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 1(3) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 68(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226564) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 1(3): added (with effect on 1 April 2008), on 7 December 2009, by [section 68(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226564) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 1(3): replaced, on 1 April 2014, by [section 97(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198296) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 1 list of defined terms **mining company**: repealed, on 1 April 2014, by [section 97(5)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198296) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 1 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 97(5)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198296) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 1 list of defined terms **net mining loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 1 list of defined terms **tax loss**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -63758,10 +63699,14 @@ company , consolidated group , group of companies , mining company , net mining 
 
 **When this section applies**
 
-(1) This section applies if a company that is a mining company, or a resident mining operator, or a non-resident mining operator—
+(1) This section applies if a company that is a mineral miner that is a company—
 
-- (a) has a net mining loss for a tax year as a result of incurring mining exploration expenditure or mining development expenditure in a mining permit area; and
+- (a) has a net mining loss for a tax year as a result of incurring mining prospecting expenditure, mining exploration expenditure, mining development expenditure, or operational expenditure in a mining permit area; and
 - (b) has an amount of net mining loss carried forward to a later tax year.
+
+**What this section does not apply to**
+
+(1B) This section does not apply to an amount of net mining loss to the extent to which it gives rise to a tax credit under [section LU 1](#DLM6037628) (Tax credits for mineral miners).
 
 **Using loss balances**
 
@@ -63769,7 +63714,7 @@ company , consolidated group , group of companies , mining company , net mining 
 
 **Limit on amount**
 
-(3) The amount subtracted under subsection (2) must be no more than the amount that would be the mining company’s net income if its only assessable income for the later tax year were from the mining permit area.
+(3) The amount subtracted under subsection (2) must be no more than the amount that would be the mineral miner's net income if its only assessable income for the later tax year were from the mining permit area.
 
 **Amounts carried forward**
 
@@ -63779,21 +63724,31 @@ company , consolidated group , group of companies , mining company , net mining 
 
 (5) The company may subtract the amount of the net mining loss from its net income that is not attributable to the mining permit area but only after meeting for the whole of the continuity period the requirements set out in [sections GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies) and [IA 5](#DLM1517695) (Restrictions on companies' loss balances carried forward). For the purposes of applying section IA 5, the net mining loss is treated as if it were a tax loss component.
 
-amount , assessable income , company , mining company , mining development expenditure , mining exploration expenditure , mining permit area , net income , net mining loss , non-resident mining operator , resident mining operator , tax loss component , tax year
+amount , assessable income , company , mineral miner , mining development expenditure , mining exploration expenditure , mining permit area , net income , net mining loss , operational expenditure , tax loss component , tax year
 
 2004 No 35 ss [IH 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section IS 2 heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 69(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2(1): amended, on 1 April 2014, by [section 98(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2(1)(a): amended, on 1 April 2014, by [section 98(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2(1)(a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 69(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 69(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2(1B) heading: inserted, on 1 April 2014, by [section 98(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2(1B): inserted, on 1 April 2014, by [section 98(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by [section 69(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2(3): amended, on 1 April 2014, by [section 98(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2(4): amended (with effect on 1 April 2008), on 7 December 2009, by [section 69(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 69(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(5): added (with effect on 1 April 2008), on 7 December 2009, by [section 69(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2 list of defined terms **loss balance**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 98(5)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms **mining company**: repealed, on 1 April 2014, by [section 98(5)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2 list of defined terms **net mining loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2 list of defined terms **non-resident mining operator**: repealed, on 1 April 2014, by [section 98(5)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms **operational expenditure**: inserted, on 1 April 2014, by [section 98(5)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms **resident mining operator**: repealed, on 1 April 2014, by [section 98(5)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198298) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2 list of defined terms **tax loss**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2 list of defined terms **tax loss component**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -63803,57 +63758,25 @@ amount , assessable income , company , mining company , mining development expen
 
 #### IS 3 Holding companies’ tax losses
 
-**When this section applies**
-
-(1) This section applies in a tax year if—
-
-- (a) a mining company has net income for the tax year after having subtracted an amount of any net mining loss that is carried forward; and
-- (b) the company and a holding company, which is not a mining company, would be included in a wholly-owned group of companies in the absence of [section IS 1(1)](#DLM1517824); and
-- (c) the holding company has a tax loss for the tax year that it cannot make available under [section IC 5](#DLM1517730) (Company B using company A’s tax loss) to another company that is part of the wholly-owned group.
-
-**Using tax losses**
-
-(2) The mining company may subtract some or all of the amount of the holding company’s tax loss from its net income, so far as it extends, for the tax year.
-
-**Determining amounts**
-
-(3) The amount of the holding company’s tax loss is found without taking into account a deduction that the holding company may have under [section DU 12](#DLM1514129) (Amount written off by holding company) for an amount written off a loan from the holding company to the mining company.
-
-**Relationship with section IS 1**
-
-(4) This section overrides [section IS 1(1)](#DLM1517824).
-
-amount , deduction , holding company , loan , mining company , net income , net mining loss , tax loss , tax year , wholly-owned group of companies
-
-2004 No 35 s [IH 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section IS 3(1)(a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 70(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226567) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 3 list of defined terms **loss balance**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 3 list of defined terms **net mining loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 3: repealed, on 1 April 2014, by [section 99](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198299) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517830"></a>
 
 #### IS 4 Adjustments in certain circumstances
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies if, under [section IS 3](#DLM1517828), the amount of a holding company’s tax loss for a tax year is subtracted from a mining company’s net income for the tax year instead of being carried forward to a later tax year.
+- Section IS 4: repealed, on 1 April 2014, by [section 100](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198300) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**Adjustments by Commissioner**
+</details>
 
-(2) If the holding company applies for an adjustment and the Commissioner agrees, the Commissioner may adjust the returns of income of the mining company and the holding company to reflect what is fair in the circumstances. This subsection applies in the tax year in which the holding company has the tax loss referred to in subsection (1), and to any of the 8 tax years following that tax year.
-
-**Time for applying to Commissioner**
-
-(3) The holding company must apply within 8 tax years after the end of the tax year in which the holding company has the tax loss referred to in subsection (1) or, despite the time bar, by a later date if the Commissioner allows.
-
-amount , Commissioner , holding company , mining company , net income , return of income , tax loss , tax year , time bar
-
-2004 No 35 s [IH 4(3) proviso](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1517832"></a>
 
@@ -63893,13 +63816,24 @@ amount , CFC , deduction , New Zealand , petroleum miner , petroleum permit , re
 
 <a id="DLM1517834"></a>
 
-#### IS 6 When company stops being mining company
+#### IS 6 When company stops being mineral miner
 
-For the purposes of [sections IS 1 to IS 5](#DLM1517824), if a mining company whose loss balance is carried forward to a tax year stops being a mining company at or before the end of the tax year, the company is nevertheless treated for the tax year as if it had continued as a mining company.
+For the purposes of [sections IS 1](#DLM1517824) and [IS 2](#DLM1517826), if a mineral miner whose loss balance is carried forward to a tax year stops being a mineral miner at or before the end of the tax year, the mineral miner is nevertheless treated for the tax year as if it had continued as a mineral miner.
 
-loss balance , mining company , tax year
+loss balance , mineral miner , tax year
 
 2004 No 35 ss [IH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 4(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IS 6 heading: amended, on 1 April 2014, by [section 101(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198301) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6: amended, on 1 April 2014, by [section 101(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198301) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6: amended, on 1 April 2014, by [section 101(2)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198301) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6: amended, on 1 April 2014, by [section 101(2)(c)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198301) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6 list of defined terms **mineral miner**: inserted, on 1 April 2014, by [section 101(3)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198301) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6 list of defined terms **mining company**: repealed, on 1 April 2014, by [section 101(3)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198301) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM1517836"></a>
 
@@ -64438,7 +64372,8 @@ Commissioner , foreign attributed income , foreign income tax , imputation credi
 - (f) [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs):
 - (g) [section LS 2](#DLM1518354) (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 - (h) [section LS 3](#DLM1518356) (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
-- (i) [section LS 4](#DLM1518358) (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust.
+- (i) [section LS 4](#DLM1518358) (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+- (j) [section LU 1](#DLM6037628) (Tax credits for mineral miners).
 
 **Use of credits**
 
@@ -64469,6 +64404,7 @@ assessment , Commissioner , income tax liability , PAYE , provisional tax , RWT 
 - Section LA 6(1)(g): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)(h): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)(i): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 102(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198303) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by [section 68(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6 compare note: amended, on 1 April 2008, by [section 433(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -65712,6 +65648,35 @@ amount , dividend , imputation credit , imputation ratio , maximum permitted rat
 <details><summary>Amendment history</summary>
 
 - Section LE 8(1): amended, on 1 April 2008, by [section 443](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172660) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM6037608"></a>
+
+#### LE 8B Dividends from certain FIF interests
+
+**When this section applies**
+
+(1) This section applies when a person has assessable income for the purposes of [section LE 1](#DLM1518026) because section LE 1(4B) applies (the **LE 1(4B) income**), and the LE 1(4B) income includes an imputation credit.
+
+**Tax credit limited**
+
+(2) The person's tax credit for the imputation credit is limited to the lesser of the imputation credit and the following amount:
+
+imputation ratio × FIF income.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **imputation ratio** is the imputation ratio referred to in [section OB 60](#DLM1518852) (Imputation credits attached to dividends) if the relevant amount of LE 1(4B) income is treated as a dividend, and the imputation credit is attached to it.
+- (b) **FIF income** is the person's FIF income for the income year in which the imputation credit is received, to the extent to which the FIF income is for the attributing interest for which the imputation credit is received.
+
+assessable income , attributing interest , dividend , FIF income , imputation credit , imputation ratio , income year , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section LE 8B: inserted, on 1 April 2014, by [section 104](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198304) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -67829,21 +67794,23 @@ beneficiary income , company , distribution , dividend , pay , share , supplemen
 
 ### Subpart LR Tax credits for policyholder income
 
+<details><summary>Amendment history</summary>
+
+- Subpart LR: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 105](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198310) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM1518349"></a>
 
 #### LR 1 Tax credits for policyholder income
 
-**Amount of credit**
+<details><summary>Amendment history</summary>
 
-(1) A person who has a credit in their policyholder credit account for a tax year has a tax credit equal to the amount, as limited under subsection (2), of the balance of the account determined under [sections OJ 8](#DLM1519304), [OJ 9](#DLM1519306), [OJ 16](#DLM1519324), [OP 115](#DLM1519704), and [OP 116](#DLM1519706) (which relate to the use of credit balances against policyholder base income tax liability).
+- Section LR 1: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 105](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198310) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-**Limitation**
+</details>
 
-(2) The person’s use, under [section LA 2](#DLM1517895) (Satisfaction of income tax liability), of a credit referred to in subsection (1) is limited to the amount that would be their income tax liability for the tax year if their only assessable income were policyholder income in the accounting period in which the amount of tax giving rise to the credit was paid or payable.
-
-accounting period , amount , assessable income , income tax liability , pay , policyholder base income tax liability , policyholder credit account , policyholder income , tax credit , tax year
-
-2004 No 35 ss [ME 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518351"></a>
 
@@ -68005,6 +67972,88 @@ attributed PIE income , exit period , foreign income tax , income tax liability 
 
 - Section LS 4: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 4(2): amended (with effect on 1 April 2010), on 21 December 2010, by [section 110](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123531) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
+<a id="DLM6037627"></a>
+
+### Subpart LU Tax credits for mineral miners
+
+<details><summary>Amendment history</summary>
+
+- Subpart LU: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 106(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198311) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6037628"></a>
+
+#### LU 1 Tax credits for mineral miners
+
+**When this section applies**
+
+(1) This section applies for an income year when—
+
+- (a) either—
+  - (i) a mineral miner incurs an amount of mining rehabilitation expenditure in relation to a mining permit area; or
+  - (ii) a mineral miner derives an amount under [section CU 2](#DLM1512980) (Treatment of mining land) from the disposal of land or an interest in land in a mining permit area, and the amount the mineral miner derives from the disposal is less than the consideration that the mineral miner paid to acquire the land or interest in land; or
+  - (iii) a mineral miner incurs an amount of mining development expenditure in relation to a mining permit area for which the mining permit has been relinquished, has expired, has been revoked or surrendered, as those terms are used in the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), and the miner has no existing privilege for the permit area; and
+- (b) the mineral miner has a net mining loss for the mining permit area for the income year that is greater than the net income of the mineral miner for the income year from all other sources (the difference being the excess amount), calculated as follows:
+  - (i) the mineral miner’s net mining loss is treated as if their only income were income derived from the mining permit area:
+  - (ii) the net income of the mineral miner from other sources is treated as if there were no income from the mining permit area.
+
+**Tax credit**
+
+(2) The mineral miner has a tax credit for the tax year corresponding to the income year for an amount calculated using the formula—
+
+expenditure or loss × tax rate.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **expenditure or loss** is the excess amount referred to in subsection (1)(b) to the extent to which it consists of the amounts referred to in subsection (1)(a)(i) to (iii):
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, [part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+
+**Maximum**
+
+(4) Despite subsection (2), the maximum amount of the credit must not be more than the lesser of—
+
+- (a) the result of the formula; and
+- (b) the amount of income tax paid by the mineral miner on net mining income derived for all earlier tax years to the extent to which it relates to the mining permit area, calculated on a year-by-year basis and aggregated.
+
+**Treatment of trustees**
+
+(5) For the purposes of subsection (4), if the mineral miner is a trustee of a trust, the amount of tax paid for each earlier tax year is determined—
+
+- (a) first, by reference to the amount of income tax paid under the obligations of a trustee under [section HC 32](#DLM1517354) (Liability of trustee as agent); and
+- (b) secondly, by reference to the amount of tax paid on trustee income; and
+- (c) calculated on a year-by-year basis and aggregated.
+
+**Treatment of individuals**
+
+(6) For the purposes of subsection (4), if the mineral miner is an individual, the amount of tax paid for earlier tax years is calculated on a year-by-year basis and aggregated, as if their only income were income derived from the mining permit area.
+
+**Calculated on a year-by-year basis**
+
+(7) In subsections (4)(b), (5)(c) and (6), a reference to a calculation on a year-by-year basis refers to a calculation starting with the immediately preceding tax year and working backwards to earlier tax years until the amount of tax paid is equal to or more than the amount referred to in subsection (4)(a).
+
+**Treatment of tax loss**
+
+(8) To the extent to which the mineral miner has a tax credit under this section, the amount of the net mining loss giving rise to the credit does not form part of either a tax loss component or a net mining loss for the mineral miner.
+
+**Nature of tax credit**
+
+(9) The tax credit is available for use under [section LA 6(2)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items).
+
+**Relationship with other sections**
+
+(10) Subsection (8) overrides [sections IA 2](#DLM1517687) and [IA 7](#DLM1517705) (which relate to losses generally) and [IS 1](#DLM1517824), [IS 2](#DLM1517826), and [IS 6](#DLM1517834) (which relate to tax losses for mineral mining).
+
+amount , income , income year , interest , land , mineral miner , mining development expenditure , mining rehabilitation expenditure , net mining income , net mining loss , pay , permit area , tax credit , tax loss , tax loss component , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LU 1: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 106(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198311) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -68364,7 +68413,7 @@ In [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621),—
 
 **family scheme** means all the entitlements and tax credits arising under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621)
 
-**family scheme income** means an amount calculated under [subpart MB](#DLM1518453) (Adjustment of net income for family scheme) on which an entitlement and a tax credit under the family scheme is based
+**family scheme income** means the amount, described in [section MB 1](#DLM1518454) (Adjustments for calculation of family scheme income), based on a person's net income and adjusted as provided by [subpart MB](#DLM1518453) (Adjustment of net income for family scheme), on which an entitlement and a tax credit under the family scheme is based
 
 **family support**
 
@@ -68409,6 +68458,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 - Section MA 8 **family assistance credit**: repealed, on 1 April 2008, by [section 455(1)(c)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family credit abatement**: amended, on 1 April 2008, by [section 455(1)(d)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family plus**: repealed, on 1 April 2008, by [section 455(1)(e)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 **family scheme income**: amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 107(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198318) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MA 8 **family support**: repealed, on 1 April 2008, by [section 455(1)(f)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family tax credit**: substituted, on 1 April 2008, by [section 455(1)(g)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **in-work payment**: repealed, on 1 April 2008, by [section 455(1)(h)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -68434,9 +68484,9 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 #### MB 1 Adjustments for calculation of family scheme income
 
-**Assessable income derived at uniform daily rate**
+**Family scheme income: derivation**
 
-(1) To determine the net income (the **family scheme income**) on which the calculation of an entitlement and tax credit under the family scheme is based, the following paragraphs apply in relation to the assessable income derived by the person in a relationship period in an income year:
+(1) The calculation of an entitlement and tax credit under the family scheme is based on a person's family scheme income. A person's family scheme income is an amount based on their net income, and is adjusted as provided by this subpart. The following paragraphs apply in relation to assessable income derived by the person in a relationship period in an income year:
 
 - (a) to the extent to which the income is derived from employment during all or part of the income year, it is treated as derived at a uniform daily rate during the period of the employment; and
 - (b) to the extent to which the income is derived as an income-tested benefit, it is treated as derived at a uniform daily rate during the period in the income year for which the benefit is paid to the person; and
@@ -68497,6 +68547,8 @@ amount , assessable income , business , Commissioner , deduction , depreciation 
 
 <details><summary>Amendment history</summary>
 
+- Section MB 1(1) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 108(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198320) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 1(1): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 108(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198320) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 1(2): substituted, on 1 April 2011, by [section 111(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(2)(a): amended, on 17 July 2013, by [section 75](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166025) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(4) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -68589,32 +68641,55 @@ business , deduction , family scheme income , income , income year , investment 
 
 **When this section applies**
 
-(1) This section applies for the purposes of determining the amount that represents the family scheme income of a person for an income year when the person is a major shareholder in a close company on the last day of the company's balance date for financial purposes. If the company has paid the major shareholder a dividend in the income year, the amount of family scheme income calculated under subsection (2) is reduced by the total dividends paid for the income year.
+(1) This section applies for the purposes of determining the amount that is included in the family scheme income of a person for an income year when the person is a major shareholder in a close company (the **company**) on the last day of the company's income year.
 
-**What is included in family scheme income**
+**Income amount**
 
-(2) The person’s family scheme income includes an amount calculated using the formula—
+(2) The amount included in the person's family scheme income is the greater of zero and the amount calculated using the formula in subsection (3).
 
-|  |  |  |
-| --- | --- | --- |
-| person's shares | × | company's income. |
-| company's shares |  |  |
+**First formula: family scheme income**
 
-**Definition of items in formula**
+(3) For the purposes of subsection (2), the relevant amount is calculated using the formula—
 
-(3) In the formula,—
+|  |
+| --- |
+| (person's interest + attributed interest) × (income − dividends). |
 
-- (a) **person’s shares** is the number of shares issued by the company and held by the person, excluding fixed-rate shares, on the last day of the company’s accounting year:
-- (b) **company’s shares** is the number of shares issued by the company, excluding fixed-rate shares, on the last day of the company’s accounting year:
-- (c) **company’s income** is the net income of the company for the company’s accounting year.
+**Definition of items in formula in subsection (3)**
 
-accounting year , amount , close company , dividend , family scheme income , income year , major shareholder , net income , share
+(4) In the formula in subsection (3),—
 
-2004 No 35 s [KD 1(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+- (a) **person's interest** is the percentage voting interests for the company held, on the last day of the company's income year, by the person:
+- (b) **attributed interest** is the amount calculated using the formula in subsection (5):
+- (c) **income** is the net income of the company for the company's income year:
+- (d) **dividends** is the total dividends paid by the company for the company's income year.
+
+**Second formula: attributed interest**
+
+(5) For the purposes of the item attributed interest in subsection (4)(b), the relevant amount is calculated using the formula—
+
+|  |
+| --- |
+| dependent child interest |
+| relevant major shareholders. |
+
+**Definition of items in formula in subsection (5)**
+
+(6) In the formula in subsection (5),—
+
+- (a) **dependent child interest** is the total percentage voting interests for the company held, on the last day of the company's income year, by––
+  - (i) the person's dependent children:
+  - (ii) dependent children of the person's spouse, civil union partner, or de facto partner:
+- (b) **relevant major shareholders** is the total number of the following people who are major shareholders of the company on the last day of the company's income year:
+  - (i) the person:
+  - (ii) the person's spouse, civil union partner, or de facto partner:
+  - (iii) principal caregivers of the dependent children described in paragraph (a)(i) and (ii), but ignoring principal caregivers already counted under subparagraphs (i) and (ii) of this paragraph.
+
+amount , civil union partner , close company , de facto partner , dependent child , dividend , family scheme income , income year , major shareholder , net income , principal caregiver , share , spouse , voting interest
 
 <details><summary>Amendment history</summary>
 
-- Section MB 4(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 352(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MB 4: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 109(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198321) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -68701,43 +68776,95 @@ assessable income , family scheme income , income year , New Zealand superannuat
 - (d) the person's trust is a superannuation fund:
 - (e) the person and the members of the person's family are not permitted to benefit from the person's trust except under an order of a court.
 
-**What is included in family scheme income**
+**First formula: family scheme income**
 
-(3) The person's family scheme income for the income year includes an amount calculated using the formula—
+(3) The person's family scheme income for the income year includes the amount calculated using the formula—
 
 |  |
 | --- |
-| trustee + company – dividends |
+| trustee income + companies income |
 | settlor number. |
 
-**Definition of items in formula**
+**Definition of items in formula in subsection (3)**
 
-(4) In the formula—
+(4) In the formula in subsection (3),—
 
-- (a) **trustee** is the net income of the trustee of the person's trust for the income year reduced, to not less than zero, by the amount of the trustee's income that vests or is paid by the trustee as beneficiary income for the income year:
-- (b) **company** is the total of amounts calculated for companies in which, at the end of the company's income year, the trustee of the person's trust and associated persons hold voting interests of 50% or more, or market value interests of 50% or more if there is a market value circumstance, with the amount for each company being calculated by multiplying the company's net income for the income year by the trustee's voting interest or market value interest in the company at the end of the income year:
-- (c) **dividends** is the total amount, not exceeding the item company, of dividends that are derived by the trustee of the person's trust in the income year from companies referred to in paragraph (b):
-- (d) **settlor number** is the number of settlors of the person's trust, including the person, for which this section applies.
+- (a) **trustee income** is the net income of the trustee of the person's trust for the income year reduced, to not less than zero, by the amount of the trustee's income that vests or is paid by the trustee as beneficiary income for the income year:
+- (b) **companies income** is the greater of zero and the amount given by totalling the amounts calculated by applying the formula in subsection (5) to each company in which the trustee of the person's trust and associated persons hold, on the last day of the income year, voting interests of 50% or more:
+- (c) **settlor number** is the number of settlors of the person's trust who are alive at any time in the income year, including the person, for which this section applies.
 
-amount , beneficiary income , company , dividend , exempt income , family scheme income , income , income year , interest , local authority , market value , market value circumstance , market value interest , net income , settlor , superannuation fund , trustee , trustee income , voting interest
+**Second formula: companies income**
+
+(5) For the purposes of the item **companies income** in subsection (4)(b), an amount to be totalled is, for each relevant company, calculated using the formula—
+
+|  |
+| --- |
+| trustee's interest × (income − dividends). |
+
+**Definition of items in formula in subsection (5)**
+
+(6) In the formula in subsection (5),—
+
+- (a) **trustee's interest** is the percentage voting interests for the relevant company held, on the last day of the company's income year, by the trustee:
+- (b) **income** is the net income of the relevant company for the company's income year:
+- (c) **dividends** is the total dividends paid by the relevant company for the company's income year.
+
+amount , beneficiary income , company , dividend , exempt income , family scheme income , income , income year , interest , local authority , net income , settlor , superannuation fund , trustee , trustee income , voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section MB 7: added, on 1 April 2011, by [section 112](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425629) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 7(3) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(3): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(4) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(4): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(5) heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(5): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(6) heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(6): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 110(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7 list of defined terms **market value**: repealed, on 1 April 2014, by [section 110(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7 list of defined terms **market value circumstance**: repealed, on 1 April 2014, by [section 110(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7 list of defined terms **market value interest**: repealed, on 1 April 2014, by [section 110(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198333) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6031214"></a>
+
+#### MB 7B Family scheme income from employment benefits: employees not controlling shareholders
+
+**When this section applies**
+
+(1) This section applies for the purpose of determining the amount that represents the family scheme income of a person to whom [section MB 8](#DLM3661989) does not apply for an income year when the person has an employer who makes available—
+
+- (a) a motor vehicle for the person's private use when, under the terms of the person's employment, the person would be entitled to a greater amount of employment income should the person choose, or have chosen, not to receive the benefit of the motor vehicle:
+- (b) a short-term charge facility as defined in [section CX 25(3)](#DLM1513384) (Benefits provided by charitable organisations).
+
+**What is included in family scheme income**
+
+(2) The person's family scheme income for the income year includes an amount equal to the total for the person and the income year of amounts, each of which is—
+
+- (a) the amount by which the employment income of the person would be greater in the absence of a benefit referred to in subsection (1)(a):
+- (b) the value, including fringe benefit tax, of a fringe benefit provided to the person under a short-term charge facility referred to in subsection (1)(b), if the total value of such fringe benefits, not including fringe benefit tax, provided in the income year is more than the lesser for the income year of—
+  - (i) 5% of the employee's salary or wages:
+  - (ii) $1,200.
+
+amount , employee , employer , employment , employment income , family scheme income , fringe benefit , fringe benefit tax , income year , motor vehicle , private use , salary or wages , short-term charge facility
+
+<details><summary>Amendment history</summary>
+
+- Section MB 7B: inserted, on 1 April 2014, by [section 76](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256381) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
 <a id="DLM3661989"></a>
 
-#### MB 8 Family scheme income from fringe benefits
+#### MB 8 Family scheme income from fringe benefits: controlling shareholders
 
 **When this section applies**
 
 (1) This section applies for the purpose of determining the amount that represents the family scheme income of a person for an income year when—
 
-- (a) the person is an employee of a company in which the person and associated persons hold—
-  - (i) voting interests of 50% or more:
-  - (ii) market value interests of 50% or more, if a market value circumstance exists; and
+- (a) the person is an employee of a company in which the person and associated person hold, on the last day of the income year, voting interests of 50% or more; and
 - (b) the company provides a fringe benefit that must be attributed to the person under [section RD 47](#DLM1520080) (Attribution of certain fringe benefits).
 
 **What is included in family scheme income**
@@ -68747,11 +68874,15 @@ amount , beneficiary income , company , dividend , exempt income , family scheme
 - (a) the taxable value of the fringe benefits that the company must attribute to the person under [sections RD 47 to RD 49](#DLM1520080) for the income year; and
 - (b) the company's FBT liability in relation to the person under [section RD 50](#DLM1520086) (Employer's liability for attributed benefits) for the income year.
 
-associated person , company , employee , family scheme income , FBT , fringe benefit , income year , market value circumstance , market value interest , voting interest
+associated person , company , employee , family scheme income , FBT , fringe benefit , income year , voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section MB 8: added, on 1 April 2011, by [section 112](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425629) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 8 heading: replaced, on 1 April 2014, by [section 77](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256384) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section MB 8(1)(a): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 111(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747960) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 8 list of defined terms **market value circumstance**: repealed, on 1 April 2014, by [section 111(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747960) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 8 list of defined terms **market value interest**: repealed, on 1 April 2014, by [section 111(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747960) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -68764,13 +68895,16 @@ The family scheme income of a person for an income year includes the amount of a
 - (a) the person:
 - (b) a company that meets the requirements of [section MB 4](#DLM1518465) for the person's family scheme income to be affected by net income of the company for the accounting year:
 - (c) a trustee of a trust that meets the requirements of [section MB 7](#DLM3661986) for the person's family scheme income to be affected by net income of the trustee for the accounting year:
-- (d) a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more, or a market value interest of 50% or more if a market value circumstance exists.
+- (d) a company in which a trustee referred to in paragraph (c) and associated persons hold, on the last day of the income year, voting interests of 50% or more.
 
-accounting year , business , close company , Commissioner , company , family scheme income , income year , market value circumstance , market value interest , net income , pay , voting interest
+accounting year , business , close company , Commissioner , company , family scheme income , income year , net income , pay , voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section MB 9: added, on 1 April 2011, by [section 112](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425629) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 9(d): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 112(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747961) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 9 list of defined terms **market value circumstance**: repealed, on 1 April 2014, by [section 112(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747961) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 9 list of defined terms **market value interest**: repealed, on 1 April 2014, by [section 112(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747961) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -69278,7 +69412,7 @@ Commissioner , entitlement period , relationship period , tax year
 
 (2) The formula is—
 
-family tax credit + (in-work tax credit or child tax credit) <br>+ parental tax credit – credit abatement.
+family tax credit + (in-work tax credit or child tax credit) <br>+ parental tax credit − credit abatement.
 
 **Definition of items in formula**
 
@@ -69290,7 +69424,7 @@ family tax credit + (in-work tax credit or child tax credit) <br>+ parental tax 
   - (ii) the amount of child tax credit for the entitlement period calculated using the formula in [section MZ 2](#DLM1518624) (Calculation of child tax credit), if the person is not entitled to the in-work tax credit for the entitlement period, and is entitled to the child tax credit for the entitlement period under [section MZ 1](#DLM1518622) (Entitlement to child tax credit):
 - (c) **parental tax credit** is the amount of parental tax credit for the entitlement period calculated using the formula in [section MD 12](#DLM1518546):
 - (d) **credit abatement** is the total amount, for the entitlement period, of—
-  - (i) a family credit abatement calculated using the formula in [section MD 13(2)](#DLM1518553) other than an amount used as described in [section MD 16(3)(b)](#DLM1641670); and
+  - (i) a family credit abatement calculated using the formula in [section MD 13(2)](#DLM1518553); and
   - (ii) a parental tax credit abatement calculated using the formula in [section MD 16(2)](#DLM1641670).
 
 **Extra instalment**
@@ -69313,6 +69447,7 @@ abating WFF tax credit , amount , child tax credit , entitlement period , family
 - Section MD 1(3)(b)(i): amended, on 1 April 2008, by [section 466(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172776) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1(3)(b)(ii): amended, on 1 April 2008, by [section 466(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172776) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1(3)(d): substituted, on 1 April 2008, by [section 466(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172776) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(3)(d)(i): replaced, on 1 April 2014, by [section 114](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198335) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 1 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 466(7)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172776) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1 list of defined terms **family support**: repealed, on 1 April 2008, by [section 466(7)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172776) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1 list of defined terms **family tax credit**: inserted, on 1 April 2008, by [section 466(7)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172776) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -69342,7 +69477,7 @@ abating WFF tax credit , amount , child tax credit , entitlement period , family
 
 **Credit abatements**
 
-(3) [Section MD 16](#DLM1641670) overrides this section in relation to the amount of the family credit abatement and the parental tax credit abatement.
+(3) *\[Repealed\]*
 
 amount , child tax credit , Commissioner , family credit abatement , family tax credit , in-work tax credit , parental tax credit , tax credit
 
@@ -69354,8 +69489,8 @@ amount , child tax credit , Commissioner , family credit abatement , family tax 
 - Section MD 2(2)(a): amended, on 1 April 2008, by [section 467(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2(2)(c)(i): amended, on 1 April 2008, by [section 467(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2(2)(c)(ii): amended, on 1 April 2008, by [section 467(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(3) heading: added, on 1 April 2008, by [section 467(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(3): added, on 1 April 2008, by [section 467(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(3) heading: repealed, on 1 April 2014, pursuant to [section 115](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198336) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 2(3): repealed, on 1 April 2014, by [section 115](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198336) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 2 list of defined terms **family support**: repealed, on 1 April 2008, by [section 467(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2 list of defined terms **family tax credit**: inserted, on 1 April 2008, by [section 467(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 467(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172780) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -69793,15 +69928,26 @@ assessment , civil union partner , de facto partner , dependent child , income-t
 (3) In the formula,—
 
 - (a) **prescribed amount** is $1,200 for each dependent child born on or after 1 October 1999:
-- (b) **days** is the number of days in the parental entitlement period, up to a maximum of 56 days, for which the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
+- (b) **days** is the number of days in the parental entitlement period for which the person meets the requirements of [section MD 11](#DLM1518543).
 
 **Order in Council increasing amount**
 
 (4) In subsection (3)(a), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under [section MF 7](#DLM1518597) (Orders in Council).
 
-amount , civil union partner , de facto partner , dependent child , income-tested benefit , parental entitlement period , parental tax credit , social assistance payment , spouse
+amount , dependent child , parental entitlement period , parental tax credit
 
 2004 No 35 s [KD 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section MD 12(3)(b): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 116(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198337) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms **civil union partner**: repealed, on 1 April 2014, by [section 116(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198337) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms **de facto partner**: repealed, on 1 April 2014, by [section 116(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198337) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms **income-tested benefit**: repealed, on 1 April 2014, by [section 116(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198337) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms **social assistance payment**: repealed, on 1 April 2014, by [section 116(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198337) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms **spouse**: repealed, on 1 April 2014, by [section 116(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198337) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 ### Credit abatement
 
@@ -69918,24 +70064,28 @@ assessable income , business , deduction , family scheme income , income , incom
 (1) This section applies when—
 
 - (a) a person is entitled under [section MD 11](#DLM1518543) to a parental tax credit for a parental entitlement period; and
-- (b) they choose to have the credit paid in a lump sum; and
-- (c) the birth occurs within 56 days of the end of the tax year.
+- (b) the credit is paid in a lump sum for the tax year of the birth; and
+- (c) the birth occurs less than 56 days before the end of the tax year; and
+- (d) a day in an entitlement period is in the parental entitlement period.
 
-**Amount of abatement**
+**Amount of additional abatement**
 
-(2) Despite [section MD 2](#DLM1518512), the amount of the person's parental tax credit abatement for the parental entitlement period is calculated using the formula—
+(2) An additional amount of abatement for the parental tax credit is calculated for the tax year of the birth using the formula:
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| full-year abatement | × | 56 | − | amount used. |
-|  | 365 |  |  |  |
+|  |
+| --- |
+| daily parental tax credit abatement × extra entitlement days. |
 
 **Definition of items in formula**
 
 (3) In the formula,—
 
-- (a) **full-year abatement** has the same meaning as the item **full-year abatement** in [section MD 13(3)(a)](#DLM1518553):
-- (b) **amount used** means an amount of family credit abatement under [section MD 13](#DLM1518553) for an entitlement period that ends on the last day of the tax year to the extent to which the abatement would be applied under [section MD 2(2)(c)(i) and (ii)](#DLM1518512) in calculating a net contribution.
+- (a) **daily parental tax credit abatement** is the amount by which the person's parental tax credit would be reduced by a family credit abatement calculated as if for the person and an entitlement period consisting of—
+  - (i) the last day of the last entitlement period in the part of the parental entitlement period in the tax year of the birth, if there is an entitlement period in that part of the parental entitlement period:
+  - (ii) the first day of the first entitlement period in the part of the parental entitlement period in the tax year after the tax year of the birth, if subparagraph (i) does not apply:
+- (b) **extra entitlement days** is the number of days, each of which is—
+  - (i) in the parental entitlement period; and
+  - (ii) in an entitlement period in the tax year following the tax year of the birth.
 
 amount , entitlement period , family credit abatement , parental entitlement period , parental tax credit , pay , tax year
 
@@ -69944,6 +70094,13 @@ s KD 2B does not exist in ITA 04 (SH)
 <details><summary>Amendment history</summary>
 
 - Section MD 16: added, on 1 April 2008, by [section 478](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172791) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 16(1)(b): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 118(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198339) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(1)(c): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 118(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198339) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(1)(d): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 118(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198339) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(2) heading: replaced, on 1 April 2014, by [section 118(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198339) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(2): replaced, on 1 April 2014, by [section 118(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198339) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(3) heading: replaced, on 1 April 2014, by [section 118(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198339) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(3): replaced, on 1 April 2014, by [section 118(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198339) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 16 compare note: repealed (with effect on 1 April 2008), on 17 July 2013, by [section 78](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256385) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -69979,7 +70136,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $22,724:
+- (a) **prescribed amount** is $22,776:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -70003,7 +70160,7 @@ amount , civil union partner , de facto partner , entitlement period , full-time
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 April 2013 (applying in respect of the 2013–14 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) of the Income Tax (Minimum Family Tax Credit) Order 2012 (SR 2012/325).
+- Section ME 1(3)(a): amended (applying in respect of the 2014–15 tax year and later tax years), on 1 April 2014, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/438-income-tax-minimum-family-tax-credit-order-2013.md) of the Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -70072,7 +70229,7 @@ business , civil union partner , close company , Commissioner , contract activit
 
 (2) **Net family scheme income**, for a person and a relationship period, means the amount calculated using the formula—
 
-adjusted income – adjusted liability <br>+ amount received – amount paid.
+adjusted income − adjusted liability <br>+ amount received − amount paid.
 
 **Definition of items in formula**
 
@@ -73224,7 +73381,7 @@ no s 562 history note as was extra irrelevant seeing as paragraph already substi
 
 (1) An ICA company has an imputation debit for a breach of the benchmark dividend rules in [section OB 61(5)](#DLM1518861) for an amount calculated using the formula—
 
-(net dividends × imputation ratio) – attached credits.
+(net dividends × imputation ratio) − attached credits.
 
 **Definition of items in formula**
 
@@ -73299,7 +73456,7 @@ amount , company , ICA company , imputation credit account , imputation debit , 
 
 (4) The first amount is calculated using the formula—
 
-credits attached – imputation debits.
+credits attached − imputation debits.
 
 **Definition of items in formula**
 
@@ -73983,7 +74140,7 @@ debit balance at end of second year − first year adjustment.
 
 (4) The liability of the qualifying company for further income tax at the end of the tax year referred to in subsection (3) is reduced by an amount calculated using the formula—
 
-refunds – credits.
+refunds − credits.
 
 **Definition of items in formula**
 
@@ -74284,7 +74441,7 @@ amount , Commissioner , company , excess tax payment , ICA company , imputation 
 
 (2) Subsections (3) to (8) apply to an amount (the **restricted refund amount**) for the ICA company and the new group that is greater than zero and calculated using the formula—
 
-refund amount – ICA credit balance.
+refund amount − ICA credit balance.
 
 **Definition of items in formula**
 
@@ -75395,7 +75552,7 @@ amount , consolidated group , FDP account , FDP credit , FDP debit , FDPA compan
 
 (1) An FDPA company has an FDP debit for a breach of the benchmark dividend rules in [section OC 28(4)](#DLM1519031) for an amount calculated using the formula—
 
-net dividends × FDP ratio – credits attached.
+net dividends × FDP ratio − credits attached.
 
 **Definition of items in formula**
 
@@ -75644,7 +75801,7 @@ amount , arrangement , benchmark dividend , Commissioner , company , consolidate
 
 (5) A breach of the maximum ratio referred to in subsection (4) gives rise to an excess credit amount that is calculated using the formula—
 
-net dividends × (combined ratio – maximum ratio).
+net dividends × (combined ratio − maximum ratio).
 
 **Definition of items in formula**
 
@@ -76927,7 +77084,7 @@ ASC account company , category A income , Commissioner , company , group investm
 
 (1) An ASC account company has an ASC credit when the company redeems a share in the company for an amount calculated using the formula—
 
-ASC amount – redemption proceeds.
+ASC amount − redemption proceeds.
 
 **Definition of items in formula**
 
@@ -77850,7 +78007,7 @@ amount , company , Maori authority , Maori authority credit , Maori authority cr
 
 (1) A Maori authority has a Maori authority debit for a breach in a tax year of the Maori authority credit ratio under [section OK 20(3)](#DLM1519393) for an amount calculated using the formula—
 
-(net distributions × Maori authority credit ratio) <br>– credits attached.
+(net distributions × Maori authority credit ratio) <br>− credits attached.
 
 **Definition of items in formula**
 
@@ -79443,7 +79600,7 @@ consolidated imputation group , imputation credit , imputation debit , life insu
 
 (4) The first amount is calculated using the formula—
 
-credits attached – imputation debits.
+credits attached − imputation debits.
 
 **Definition of items in formula**
 
@@ -85229,7 +85386,8 @@ amount , contribution , employee , employer , friendly society , sickness , acci
 (1) The value of a benefit under [section CX 25(2)](#DLM1513384) (Benefits provided by charitable organisations) that a charitable organisation provides in a short-term charge facility is the sum of—
 
 - (a) the amount that the organisation pays for or towards buying or hiring the goods and services obtained by the employee under the short-term charge facility:
-- (b) any interest incurred in relation to buying or hiring the goods and services:
+- (ab) the amount that the organisation pays for or towards consideration, other than money or money's worth, for goods and services obtained by the employee under the short-term charge facility:
+- (b) any interest incurred in relation to buying or hiring the goods and services or obtaining other consideration for the goods and services:
 - (c) when the short-term charge facility is a credit card or charge card provided for an employee’s use solely for purposes unconnected with the organisation or its operations, the associated account or service fee.
 
 **When subsections (3) and (4) apply**
@@ -85238,11 +85396,11 @@ amount , contribution , employee , employer , friendly society , sickness , acci
 
 - (a) the employer provides a benefit to their employee in a short-term charge facility that is a fringe benefit under [section CX 25(1)](#DLM1513384); and
 - (b) the employer is required to pay FBT for the tax year on a quarterly basis; and
-- (c) the value of the benefit in the short-term charge facility in the first quarter of the tax year is no more than 5% of the employee’s salary or wages for the tax year.
+- (c) the value of the benefit in the short-term charge facility in the first quarter of the tax year is no more than the lesser of $1,200 and 5% of the employee’s salary or wages for the tax year.
 
 **Employer’s liability**
 
-(3) The employer’s liability to pay FBT on a benefit provided in a quarter of the tax year depends on whether the taxable value of all the benefits (the **accumulated value**) that the employer provides to the employee in the period from the start of the tax year to the end of the quarter is more than 5% of the employee’s salary or wages for the tax year (the **threshold value**).
+(3) The employer’s liability to pay FBT on a benefit provided in a quarter of the tax year depends on whether the taxable value of all the benefits (the **accumulated value**) that the employer provides to the employee in the period from the start of the tax year to the end of the quarter is more than the lesser of $1,200 and 5% of the employee’s salary or wages for the tax year (the **threshold value**).
 
 **Calculation of liability**
 
@@ -85250,11 +85408,21 @@ amount , contribution , employee , employer , friendly society , sickness , acci
 
 - (a) zero, if the accumulated value for the quarter is no more than the threshold value:
 - (b) the accumulated value if the quarter is the first in the tax year for which the accumulated value is more than the threshold value:
-- (c) the taxable value of all the benefits provided in the quarter, if neither paragraph (a) or (b) applies.
+- (c) the taxable value of all the benefits provided in the quarter, if neither of paragraph (a) and (b) applies.
 
 amount , charitable organisation , employee , employer , FBT , fringe benefit , interest , quarter , salary or wages , short-term charge facility , tax year
 
 2004 No 35 ss [ND 1IB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 8B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 39(1)(ab): inserted, on 1 April 2014, by [section 84(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256386) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(1)(b): amended, on 1 April 2014, by [section 84(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256386) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(2)(c): amended, on 1 April 2014, by [section 84(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256386) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(3): amended, on 1 April 2014, by [section 84(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256386) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(4)(c): amended, on 1 April 2014, by [section 84(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256386) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1520045"></a>
 
@@ -85573,7 +85741,7 @@ amount , employee , employer , fringe benefit , subsidised transport , tax year
 
 (2) The employer’s FBT liability in relation to the employee is the amount calculated using the formula—
 
-tax on all-inclusive pay – tax on cash pay.
+tax on all-inclusive pay − tax on cash pay.
 
 **Definition of items in formula**
 
@@ -85617,7 +85785,7 @@ amount , employee , employer , FBT , fringe benefit , pay , tax year
 
 (2) The amount of an employee’s all-inclusive pay is calculated using the formula—
 
-cash pay – tax on cash pay <br>+ taxable value of all fringe benefits.
+cash pay − tax on cash pay <br>+ taxable value of all fringe benefits.
 
 **Definition of items in formula for major shareholder**
 
@@ -85770,7 +85938,7 @@ associated person , employee , employer , employment-related loan , FBT , fringe
 
 **Reduction for payment by employee**
 
-(2) If an employee pays an amount for receiving a fringe benefit, the value of the benefit is reduced by the amount paid.
+(2) If an employee pays an amount for receiving a fringe benefit, the value of the benefit is reduced by the lesser of the value of the benefit and the amount paid.
 
 **When associate pays amount**
 
@@ -85789,6 +85957,7 @@ amount , associated person , employee , employment-related loan , fringe benefit
 
 <details><summary>Amendment history</summary>
 
+- Section RD 54(2): amended, on 1 April 2014, by [section 85](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256387) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 54 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by [section 516](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178700) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -86899,7 +87068,7 @@ company , Maori authority , notify , pay , replacement payment , resident passiv
 
 (2) The amount of tax for the payment that the person must withhold and pay to the Commissioner is calculated using the formula—
 
-(tax rate × (interest paid + foreign withholding tax)) <br>– foreign withholding tax.
+(tax rate × (interest paid + foreign withholding tax)) <br>− foreign withholding tax.
 
 **Definition of items in formula**
 
@@ -86960,7 +87129,7 @@ amount of tax , Commissioner , company , foreign withholding tax , income year ,
 
 (2) The amount of tax for the payment that the person must withhold and pay to the Commissioner is calculated using the formula—
 
-(tax rate × (dividend paid + tax paid or credit attached)) <br>– tax paid or credit attached.
+(tax rate × (dividend paid + tax paid or credit attached)) <br>− tax paid or credit attached.
 
 **Definition of items in formula**
 
@@ -87047,7 +87216,7 @@ amount , amount of tax , bonus issue in lieu , Commissioner , company , FDP cred
 
 (2) The amount of tax for the payment is calculated using the formula—
 
-(tax rate × (alternative amount + tax paid or credit attached)) <br>– tax paid or credit attached.
+(tax rate × (alternative amount + tax paid or credit attached)) <br>− tax paid or credit attached.
 
 **Definition of items in formula**
 
@@ -87090,7 +87259,7 @@ amount , amount of tax , bonus issue in lieu , Commissioner , company , dividend
 
 (2) The amount of tax for the payment that the Maori authority must withhold and pay to the Commissioner is calculated using the formula—
 
-(tax rate × (distribution amount + credit attached)) <br>– credit attached.
+(tax rate × (distribution amount + credit attached)) <br>− credit attached.
 
 **Non-cash amounts**
 
@@ -88477,7 +88646,7 @@ amount of tax , retirement scheme contribution
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| tax rate | × | contribution to scheme | – | tax already paid. |
+| tax rate | × | contribution to scheme | − | tax already paid. |
 | 1 − tax rate |  |  |  |  |
 
 **Definition of items in formula**
@@ -90694,10 +90863,8 @@ In this Act, unless the context requires otherwise,—
 
 **asset**—
 
-- (a) is defined in [section CU 11](#DLM1513000) (Meaning of asset for [sections CU 3 to CU 10](#DLM1512982)) for the purposes of sections CU 3 to CU 10 (which relate to income from mining):
-- (ab) is defined in [section DG 3](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) and [sections CC 1(2B)](#DLM1512507) and [CW 8B](#DLM2536615) (which relate to the treatment of certain income):
-- (b) is defined in [section DU 8](#DLM1514118) (Meaning of asset for [sections DU 1 to DU 7](#DLM1514092)) for the purposes of sections DU 1 to DU 7 (which relate to deductions for mining):
-- (c) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
+- (a) is defined in [section DG 3](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) and [sections CC 1(2B)](#DLM1512507) and [CW 8B](#DLM1513142) (which relate to the treatment of certain income):
+- (b) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
 
 **asset base** means a segregated or identifiable group of assets or proportion of a group of assets attributable to profit participation policies
 
@@ -90707,7 +90874,7 @@ In this Act, unless the context requires otherwise,—
 
 **associated internal software developer** is defined in [section LH 17](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) (Some definitions) for the purposes of [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
 
-**associated mining operations** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**associated mining operations** is defined in [section CU 7(2)](#DLM1512992) (Some definitions)
 
 **associated non-attributing active CFC**, for a CFC, means a person who is associated with the CFC under [section YB 2](#DLM1523001) (Two companies) if the person and the CFC meet the following requirements:
 
@@ -91060,11 +91227,10 @@ In this Act, unless the context requires otherwise,—
   - (i) is not used in relation to, and is not part of, a dwelling within the building; or
   - (ii) is used in relation to, but is not part of, a dwelling within the building, and the building is a commercial building
 
-**commercial production** means the production of petroleum—
+**commercial production**—
 
-- (a) in a state suitable for delivery to a buyer, consumer, processor, refinery, or user; and
-- (b) in commercial quantities; and
-- (c) on a continuing basis
+- (a) for petroleum mining, means the production in commercial quantities on a continuing basis of petroleum in a state suitable for delivery to a buyer, consumer, processor, refinery, or user:
+- (b) for mineral mining, means the extraction of a listed industrial mineral from a permit area and the production of the mineral in commercial quantities on a continuing basis to a stage at which it is in a saleable form and suitable location for delivery to a buyer, consumer, processor, or user
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in [section 3](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -91531,11 +91697,11 @@ In this Act, unless the context requires otherwise,—
   - (ii) to grant a right to take timber:
   - (iii) to create a right to take timber:
   - (iv) to create a forestry right, as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448), other than a right in favour of the proprietor:
-- (c) in [sections CB 29](#DLM1512489) (Disposal of minerals) and [DB 30](#DLM1513647) (Cost of non-specified mineral), includes—
+- (c) in [sections CB 29](#DLM1512489) (Disposal of minerals) and [DB 30](#DLM1513647) (Cost of certain minerals), includes—
   - (i) to grant a licence or easement:
   - (ii) to grant a right to take minerals from land:
 - (d) is defined in [section CE 2](#DLM1512781) (Value and timing of benefits under share purchase agreements) for the purposes of that section:
-- (e) in [sections CT 1](#DLM1512956), [DT 2 to DT 4](#DLM1514041), [DT 8 to DT 11](#DLM1514060), [DT 13](#DLM1514074), [DT 19](#DLM1514087), [DZ 6](#DLM1514223), [EJ 15](#DLM1515134), [EJ 16](#DLM1515136), [EJ 17](#DLM1515138), [EZ 3](#DLM1515984), and [GB 20](#DLM1516950) (which relate to petroleum mining),—
+- (e) in [sections CT 1](#DLM1512956), [DT 2 to DT 4](#DLM1514041), [DT 8 to DT 11](#DLM1514060), [DT 13](#DLM1514074), [DT 19](#DLM1514087), [DZ 6](#DLM1514223), [EJ 15](#DLM1515134), [EJ 16](#DLM1515136), [EJ 17](#DLM1515138), [EZ 3](#DLM1515984), and [GB 20](#DLM1516950) (which relate to mining),—
   - (i) means to sell or transfer an asset, voluntarily or involuntarily; and
   - (ii) includes to lose or destroy an asset:
 - (f) for depreciable property, includes destroy, withdraw, or let lapse, but does not include the following:
@@ -91941,16 +92107,16 @@ In this Act, unless the context requires otherwise,—
 
 **farm-out arrangement**—
 
-- (a) means an arrangement between a petroleum miner (the **farm-out party**) and a person (the **farm-in party**) under which the farm-in party agrees that they will incur expenditure in doing work or paying for work done in or for the permit area of the farm-out party’s petroleum permit, after the arrangement is made, and, in return, they—
-  - (i) acquire an interest in the farm-out party’s petroleum permit; or
-  - (ii) receive a right or option to acquire an interest in the farm-out party’s petroleum permit; or
-  - (iii) become entitled in another way to acquire an interest in the farm-out party’s petroleum permit; or
-  - (iv) become entitled to a direct or indirect interest in petroleum from the permit area of the farm-out party’s petroleum permit; or
-  - (v) become entitled to a direct or indirect interest in the profits, however measured, from petroleum from the permit area of the farm-out party’s petroleum permit; or
-  - (vi) become entitled to a direct or indirect right to reimbursement from petroleum from the permit area of the farm-out party’s petroleum permit; or
-  - (vii) become entitled to a direct or indirect right to reimbursement from the profits, however measured, from petroleum from the permit area of the farm-out party’s petroleum permit; or
-  - (viii) become entitled to a rental, royalty, or other consideration of whatever nature calculated by reference to petroleum from the permit area of the farm-out party’s petroleum permit; or
-  - (ix) become entitled to a rental, royalty, or other consideration of whatever nature calculated by reference to the profits, however measured, from petroleum from the permit area of the farm-out party’s petroleum permit:
+- (a) means an arrangement between a petroleum miner or a mineral miner (the **farm-out party**) and a person (the **farm-in party**) under which the farm-in party agrees that they will incur expenditure in doing work or paying for work done in or for the permit area of the farm-out party's petroleum permit, exploration permit, prospecting permit, or mining permit, as applicable, (the **permit**), after the arrangement is made and, in return, they—
+  - (i) acquire an interest in the farm-out party's permit:
+  - (ii) receive a right or option to acquire an interest in the farm-out party's permit:
+  - (iii) become entitled in another way to acquire an interest in the farm-out party's permit:
+  - (iv) become entitled to a direct or indirect interest in petroleum or a listed industrial mineral, as applicable, from the permit area of the farm-out party's permit:
+  - (v) become entitled to a direct or indirect interest in the profits, however measured, from petroleum or a listed industrial mineral, as applicable, from the permit area of the farm-out party's permit:
+  - (vi) become entitled to a direct or indirect right to reimbursement from petroleum or a listed industrial mineral, as applicable, from the permit area of the farm-out party's permit:
+  - (vii) become entitled to a direct or indirect right to reimbursement from the profits, however, measured from petroleum or a listed industrial mineral, as applicable, from the permit area of the farm-out party's permit:
+  - (viii) become entitled to a rental, royalty, or other consideration of whatever nature calculated by reference to petroleum or a listed industrial mineral, as applicable, from the permit area of the farm-out party's permit:
+  - (ix) become entitled to a rental, royalty, or other consideration of whatever nature calculated by reference to the profits, however, measured, from petroleum or a listed industrial mineral, as applicable, from the permit area of the farm-out party's permit:
 - (b) is defined in [section CZ 8(2)](#DLM1513516) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section:
 - (c) is defined in [section DZ 5(6)](#DLM1514215) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
 
@@ -92000,6 +92166,17 @@ In this Act, unless the context requires otherwise,—
 **FIF net loss**, for a person and for an income year in which the person has a FIF loss, means the part of the FIF loss for which the person is denied a deduction because of [section DN 8](#DLM1513911) (Ring-fencing cap on deduction: attributable FIF income method), but must instead deal with under [Part I](#DLM1517683) (Treatment of tax losses)
 
 **FIF rules** means [sections EX 28 to EX 72](#DLM1515503) (which relate to foreign investment funds)
+
+**FIF superannuation interest** means, for a person and an income year (the **current year**), an interest held by the person, in a foreign superannuation scheme as a beneficiary or member, that—
+
+- (a) the person acquires, or is treated as acquiring, when a resident of New Zealand other than—
+  - (i) from a person who acquired the interest when a non-resident; and
+  - (ii) by a transaction described in [section CF 3(21)(d)](#DLM6033105):
+- (b) the person acquires, or is treated as acquiring, when a non-resident and that—
+  - (i) is an attributing interest for an income year (the **qualifying year**) ending before 1 April 2014; and
+  - (ii) is treated by the person as an attributing interest in a return of income for the qualifying year filed before 20 May 2013; and
+  - (iii) is held by the person for the period (the **qualifying period**) from the end of the qualifying year to the beginning of the current year; and
+  - (iv) is treated by the person as an attributing interest in returns of income for the income years in the qualifying period
 
 **fifteen percent capital reduction** is defined in [section CD 22(9)](#DLM1512596) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -92069,7 +92246,7 @@ In this Act, unless the context requires otherwise,—
 
 **financial assistance** is defined in [section HC 36(5)](#DLM1517363) (Trusts and minor beneficiary rule) for the purposes of that section
 
-**financial institution** means a registered bank or an entity subject to the [Deposit Takers (Credit Ratings) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) that must use IFRSs to prepare financial statements and to which [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applies
+**financial institution** means a registered bank or an entity subject to the [Deposit Takers (Credit Ratings) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) that must use IFRSs to prepare financial statements
 
 **financial institution special purpose vehicle** means a company or a trustee of a trust that, ignoring [section HR 9](#DLM2575743),—
 
@@ -92086,7 +92263,7 @@ In this Act, unless the context requires otherwise,—
 
 **financial risk** is defined in [section EY 12](#DLM1515800) (Meaning of life reinsurance)
 
-**financial statements** is defined in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, but the references in the definition to an entity and to a reporting entity are to be read as references to a person
+**financial statements** is defined in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013, but the references in that definition to an entity and to a reporting entity are to be read as references to a person
 
 **financial value** is defined in [section FE 20(1)](#DLM1516469) (Financial value and regulatory value) for the purposes of [sections FE 7](#DLM1516424), [FE 19](#DLM1516464), and [FE 21 to FE 23](#DLM1516473) (which relate to a New Zealand banking group’s equity threshold)
 
@@ -92206,6 +92383,8 @@ In this Act, unless the context requires otherwise,—
 
 **foreign country** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
 
+**foreign defined contribution scheme** means a foreign superannuation scheme that operates on the principle of allocating contributions to the scheme on a defined basis to individual members
+
 **foreign dividend**
 
 **foreign dividend company**
@@ -92262,6 +92441,8 @@ In this Act, unless the context requires otherwise,—
 
 **foreign superannuation scheme** means a superannuation scheme constituted outside New Zealand
 
+**foreign superannuation withdrawal** means a benefit for a person from a foreign superannuation scheme to which [section CF 3](#DLM6033105) (Withdrawals from foreign superannuation scheme) applies
+
 **foreign tax**, in [subpart LJ](#DLM1518099) (Tax credits for foreign income tax), means tax, other than New Zealand tax, that is the subject of a double tax agreement
 
 **foreign trust** is defined in [section HC 11](#DLM1517277) (Foreign trusts)
@@ -92289,6 +92470,16 @@ In this Act, unless the context requires otherwise,—
 - (b) carrying on a forestry business on the land
 
 **formation loss**, for a PIE, means an amount of tax loss or a loss balance arising from a period before the entity became a PIE as described in [sections HM 66 to HM 70](#DLM2888861) (which relate to the treatment of formation losses)
+
+**former Financial Reporting Act** is defined in [section EZ 32F(4)](#DLM6031269) (Applicable accounting standard for [section EX 21E](#DLM2550756): former generally accepted accounting practice without IFRS) for the purposes of that section and section EX 21E
+
+**former Financial Reporting Standard 34** is defined in [section EZ 32F(4)](#DLM6031269) (Applicable accounting standard for [section EX 21E](#DLM2550756): former generally accepted accounting practice without IFRS) for the purposes of that section and section EX 21E
+
+**former Financial Reporting Standard 35** is defined in [section EZ 32F(4)](#DLM6031269) (Applicable accounting standard for [section EX 21E](#DLM2550756): former generally accepted accounting practice without IFRS) for the purposes of that section and section EX 21E
+
+**former financial reporting standards without IFRS** is defined in [section EZ 32F(4)](#DLM6031269) (Applicable accounting standard for [section EX 21E](#DLM2550756): former generally accepted accounting practice without IFRS) for the purposes of that section and section EX 21E
+
+**former generally accepted accounting practice without IFRS** is defined in [section EZ 32F(4)](#DLM6031269) (Applicable accounting standard for [section EX 21E](#DLM2550756): former generally accepted accounting practice without IFRS) for the purposes of that section and section EX 21E
 
 **forward contract**,—
 
@@ -92358,7 +92549,9 @@ In this Act, unless the context requires otherwise,—
   - (i) exercisable by a person in a fiduciary capacity under a disposition not made by them; or
   - (ii) exercisable as a mortgagee
 
-**generally accepted accounting practice** is defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**generally accepted accounting practice** is defined in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice with IFRS** is defined in [section EZ 32F(4)](#DLM6031269) (Applicable accounting standard for [section EX 21E](#DLM2550756): former generally accepted accounting practice without IFRS) for the purposes of that section and section EX 21E
 
 **geothermal energy proving period** means, for a person’s geothermal well that is not used to exploit geothermal energy, a period—
 
@@ -92522,7 +92715,7 @@ In this Act, unless the context requires otherwise,—
 **holding company**,—
 
 - (a) for a forestry company, means a company associated with the forestry company:
-- (b) for a mining company, is defined in [section CU 29](#DLM1513056) (Other definitions)
+- (b) *\[Repealed\]*
 
 **home**
 
@@ -92549,7 +92742,7 @@ In this Act, unless the context requires otherwise,—
 
 **identical share** means a share that confers the same rights and imposes the same obligations on a holder as an original share
 
-**IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, approved or issued under the Financial Reporting Act 1993, and as amended from time to time or an equivalent standard issued in its place
+**IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and as amended from time to time or an equivalent standard issued in its place
 
 **IFRS 4** means the IFRS, numbered NZ IFRS 4, that relates to insurance contracts
 
@@ -92599,13 +92792,13 @@ In this Act, unless the context requires otherwise,—
   - (i) a self-employed person, as defined in section 2 of that Act, under the Accident Compensation Act 1982; or
   - (ii) an earner in relation to compensation for loss of earnings other than as an employee, as defined under regulations made under section 167 of that Act, under the Accident Rehabilitation and Compensation Insurance Act 1992; or
   - (iii) a self-employed person, as defined in section 13 of that Act, under the Accident Insurance Act 1998, for compensation paid under schedule 1, part 2, clause 7 of that Act; or
-  - (iv) a self-employed person, as defined in section 6 of the Act, under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), for compensation paid under schedule 1, part 2, clause 32 of that Act:
+  - (iv) a self-employed person, as defined in [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Act, under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), for compensation paid under schedule 1, part 2, [clause 32](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104829) of that Act:
 - (c) in [sections DA 2(4)](#DLM1513558) and [DE 1](#DLM1513841), includes salary, wages, or other income to which [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies:
 - (d) in [section DA 2(4)](#DLM1513558), includes excluded income derived by a person from employment
 
 **income from forestry** is defined in [section EH 34](#DLM1514895) (Meaning of income from forestry)
 
-**income from mining** is defined in [section CU 21](#DLM1513028) (Meaning of income from mining)
+**income from mining**
 
 **income from personal exertion** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
 
@@ -92663,7 +92856,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) they have residual income tax of $50,000 or more in the tax year; and
   - (iii) in the tax year, they stopped deriving income from employment and then started to derive income from a taxable activity
 
-**initial treatment** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**initial treatment** is defined in [section CU 7(3)](#DLM1512992) (Some definitions)
 
 **Inland Revenue Acts** means the Acts listed in the schedule of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
@@ -93020,6 +93213,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) a tree or other similar plant planted mainly for the purposes of ornamentation:
   - (iii) a vine planted mainly for the purposes of producing grapes for wine production
 
+**listed industrial mineral** is defined in [section CU 8](#DLM1512994) (Meaning of listed industrial mineral)
+
 **listed limited partnership** means an entity or group of persons that is listed on a recognised exchange, and that entity or group of persons—
 
 - (a) is a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100); or
@@ -93046,7 +93241,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) has the same meaning as **money lent**:
 - (b) in [sections CD 27](#DLM1512632) (Property made available intra-group) and [CD 39](#DLM1512666) (Calculation of amount of dividend when property made available) and in the FBT rules, includes any amount that a person advances or gives as principal under a financial arrangement, but not an excepted financial arrangement:
-- (c) for a holding company and a mining company, is defined in [section CU 29](#DLM1513056) (Other definitions):
+- (c) *\[Repealed\]*
 - (d) is defined in [section CZ 3(5)](#DLM1513498) (Exchange variations on 8 August 1975) for the purposes of that section
 
 **local authority**—
@@ -93137,8 +93332,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) owns, or has the right to acquire, at least 10% of the ordinary shares of the company:
 - (b) has the power to control, directly or indirectly, at least 10% of the ordinary shares of the company:
-- (c) owns, or has the right to acquire, at least 10% of the voting and market value interests in the company:
-- (d) has the power to control, directly or indirectly, at least 10% of the voting and market value interests in the company:
+- (c) owns, or has the right to acquire, at least 10% of the voting interests in the company:
+- (d) has the power to control, directly or indirectly, at least 10% of the voting interests in the company:
 - (e) has, in any other way, 10% or more of the control of the company
 
 **Maori authority** means a person who has made an election under [section HF 11](#DLM1517497) (Choosing to become Maori authority)
@@ -93277,6 +93472,8 @@ In this Act, unless the context requires otherwise,—
 - (a) means all minerals and metals; and
 - (b) includes clay, coal, gravel, kauri gum, precious stones, sand, and stone
 
+**mineral mining asset** is defined in [section CU 9](#DLM1512996) (Some definitions)
+
 **minibus** means a motor vehicle, designed wholly or mainly for the carriage of persons, the interior of which contains—
 
 - (a) 3 seats, each of which—
@@ -93300,34 +93497,35 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
 - (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section
 
-**mining company** is defined in [section CU 22](#DLM1513031) (Meaning of mining company)
+**mining company**
 
-**mining development expenditure** is defined in [section CU 23](#DLM1513034) (Meaning of mining development expenditure)
+**mining development expenditure** is defined in [section DU 11](#DLM1514127) (Meaning of mining development expenditure)
 
-**mining exploration expenditure** is defined in [section CU 24](#DLM1513039) (Meaning of mining exploration expenditure)
+**mining exploration expenditure** is defined in [section DU 10](#DLM1514125) (Meaning of mining exploration expenditure)
 
-**mining holding company** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**mining holding company**
 
-**mining operations** is defined in [section CU 25](#DLM1513044) (Meaning of mining operations)
+**mining operations** is defined in [section CU 7(1)](#DLM1512992) (Some definitions)
 
-**mining or prospecting right** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**mining or prospecting right** is defined in [section CU 9(4)](#DLM1512996) (Some definitions)
 
-**mining outgoing excess** is defined in [section DU 7(4)](#DLM1514108) (Limit on deduction)
+**mining outgoing excess**
 
-**mining permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991 and includes an existing privilege under paragraphs (a) and (b) of the definition of **existing privilege** in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act
+**mining permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM5239332) of the Crown Minerals Act 1991
 
-**mining permit area** means an area, and may include more than 1 area, of—
+**mining permit area**
 
-- (a) a mining permit; or
-- (b) an existing privilege referred to in paragraphs (a) and (b) of the definition of **existing privilege** in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
+**mining prospecting expenditure** is defined in [section DU 9](#DLM1514120) (Some definitions)
 
-**mining prospecting information** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**mining prospecting information** is defined in [section DU 9(2)](#DLM1514120) (Some definitions)
 
-**mining purposes** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**mining purposes**
 
-**mining share** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**mining rehabilitation expenditure** is defined in [section DU 12](#DLM1514129) (Meaning of mining rehabilitation expenditure)
 
-**mining venture** is defined in [section CU 26](#DLM1513047) (Meaning of mining venture)
+**mining share**
+
+**mining venture**
 
 **Minister** means the Minister of Finance
 
@@ -93418,7 +93616,7 @@ In this Act, unless the context requires otherwise,—
 
 **net loss** means a net loss for a tax year calculated under [section BC 4](#DLM1512339) (Net income and net loss) and reduced by the amount extinguished by the Commissioner under [section 177C(5)](../1994/166-tax-administration-act-1994.md#DLM358357) of the Tax Administration Act 1994
 
-**net mining loss** is defined in [section IS 1(3)](#DLM1517824) (General treatment of mining companies' net losses) for the purposes of [subpart IS](#DLM1517823) (Mining companies' and petroleum miners' tax losses)
+**net mining loss** is defined in [section IS 1(3)](#DLM1517824) (General treatment of mineral miners' net losses) for the purposes of [subpart IS](#DLM1517823) (Mineral miners' and petroleum miners' tax losses)
 
 **new asset** is defined in [section EZ 24](#DLM1516069) (Meaning of new asset)
 
@@ -93589,7 +93787,7 @@ In this Act, unless the context requires otherwise,—
 
 **non-resident investment company**
 
-**non-resident mining operator** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**non-resident mining operator**
 
 **non-resident passive income** is defined in [section RF 2](#DLM1520312) (Non-resident passive income)
 
@@ -93645,21 +93843,21 @@ In this Act, unless the context requires otherwise,—
 
 **NRWT rules** means the provisions listed in [section RF 1](#DLM1520309) (NRWT rules and their application)
 
-**NZIAS 2** means New Zealand Equivalent to International Accounting Standard 2, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 2** means New Zealand Equivalent to International Accounting Standard 2, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 8** means New Zealand Equivalent to International Accounting Standard 8, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 8** means New Zealand Equivalent to International Accounting Standard 8, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 17** means New Zealand Equivalent to International Accounting Standard 17, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 17** means New Zealand Equivalent to International Accounting Standard 17, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 23** means New Zealand Equivalent to International Accounting Standard 23, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 23** means New Zealand Equivalent to International Accounting Standard 23, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 28** means New Zealand Equivalent to International Accounting Standard 28 approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 28** means New Zealand Equivalent to International Accounting Standard 28 in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 31** means New Zealand Equivalent to International Accounting Standard 31 approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 31** means New Zealand Equivalent to International Accounting Standard 31 in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 32** means New Zealand Equivalent to International Accounting Standard 32, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 32** means New Zealand Equivalent to International Accounting Standard 32, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, approved or issued under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
 **NZIAS 41** is defined in [section EB 6(3)](#DLM1514298) (Cost) for the purposes of that section
 
@@ -93846,7 +94044,10 @@ In this Act, unless the context requires otherwise,—
 
 **permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**permit area** means the area of land covered by a petroleum permit
+**permit area** means an area of land, and may include more than 1 area, of, as applicable,—
+
+- (a) a petroleum permit:
+- (b) a mining permit or an existing privilege referred to in paragraphs (a) and (b) of the definition of existing privilege in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the Crown Minerals Act 1991
 
 **permit-specific asset** is defined in [section DZ 5(6)](#DLM1514215) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
 
@@ -94129,15 +94330,15 @@ In this Act, unless the context requires otherwise,—
 - (a) prescribed by regulations under this Act; or
 - (b) prescribed by the Commissioner
 
-**prescribed amount** is defined in [section DU 9(4)](#DLM1514120) (Application of sections to resident mining operators)
+**prescribed amount**
 
 **prescribed interest** is defined in [section RD 34(3)](#DLM1520028) (Employment-related loans: value using prescribed interest rates) for the purposes of that section
 
 **prescribed investor rate**, for a multi-rate PIE and an investor, means an applicable tax rate set out in [schedule 6](#DLM2918738), table 1 (Prescribed rates: PIE investments and retirement scheme contributions), modified as necessary by [section HM 56(2)](#DLM4385302) (Prescribed investor rates: schedular rates) or [HM 57B](#DLM4385302) (Prescribed investor rates for new residents)
 
-**prescribed period** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**prescribed period**
 
-**prescribed proportion** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**prescribed proportion**
 
 **prescribed rate of interest** means the rate of interest declared by regulations made under [section RA 21(3)](#DLM1519779) (Regulations) to be the rate applying to employment-related loans
 
@@ -94407,7 +94608,7 @@ In this Act, unless the context requires otherwise,—
 
 **reinsurance grandparenting start day** is defined in [section EZ 62](#DLM3112435) (Reinsurance transition: life financial reinsurance may be life reinsurance)
 
-**reinvestment profit** is defined in [section CU 29](#DLM1513056) (Other definitions)
+**reinvestment profit**
 
 **related activity** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
 
@@ -94509,7 +94710,7 @@ In this Act, unless the context requires otherwise,—
 
 **resident in New Zealand** and **resident of New Zealand** have the same meaning as **New Zealand resident**
 
-**resident mining operator** is defined in [section CU 27](#DLM1513050) (Meaning of resident mining operator)
+**resident mining operator**
 
 **resident passive income**—
 
@@ -94526,7 +94727,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) expenditure for which a person is allowed a deduction under [section DB 33](#DLM1513658) (Scientific research):
 - (b) expenditure incurred for—
-  - (i) an application fee payable to the Crown for a petroleum permit; or
+  - (i) an application fee payable to the Crown for a petroleum permit, exploration permit, mining permit, or prospecting permit; or
   - (ii) insurance premiums, royalties paid under the Petroleum Act 1937 or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), land tax under the Land Tax Act 1976, or rates; or
   - (iii) a lease of land or buildings; or
   - (iv) a financial arrangement to which the old financial arrangements rules apply:
@@ -94646,13 +94847,13 @@ In this Act, unless the context requires otherwise,—
 **schedular income** means income of any of the following types:
 
 - (a) schedular policyholder base income:
-- (b) income derived from a mining venture by a non-resident mining operator:
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) category A income derived by a trustee of a group investment fund:
 - (db) income derived by a multi-rate PIE:
 - (e) income derived by a portfolio tax rate entity:
 - (f) non-resident passive income of the kind referred to in [section RF 2(3)](#DLM1520312) (Non-resident passive income):
-- (g) *\[Blank\]*
+- (g) income to which [section YD 6](#DLM1523147) (Apportionment of income from sea transport) applies:
 - (h) *\[Repealed\]*
 - (i) income to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies
 
@@ -94955,7 +95156,7 @@ In this Act, unless the context requires otherwise,—
   - (i) the day having the same date as the first day of the continuous period of eligibility for compensation and occurring in the third calendar month after that first day; and
   - (ii) the last day of the third calendar month after the first day of the continuous period of eligibility for compensation
 
-**specified mineral** is defined in [section CU 28](#DLM1513053) (Meaning of specified mineral)
+**specified mineral**
 
 **specified option**,—
 
@@ -95062,7 +95263,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) *\[Repealed\]*
   - (iii) a company that is not a unit trust, is not resident in New Zealand, and is established mainly for the purpose of providing retirement benefits to members or relatives of members who are natural persons; or
   - (iv) an arrangement constituted under an Act of the Parliament of New Zealand, other than the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), mainly for the purpose of providing retirement benefits to natural persons; or
-  - (v) an arrangement constituted under the legislation of a country, territory, state, or local authority outside New Zealand mainly for the purpose of providing retirement benefits to natural persons; and
+  - (v) an arrangement constituted under the legislation of a country, territory, state, or local authority outside New Zealand mainly for the purpose of providing retirement benefits to natural persons other than retirement benefits resembling New Zealand superannuation; and
 - (b) for a superannuation scheme that is a trust, means the trustees of the scheme
 
 **supplement**, for a provision in [Part D](#DLM1513553) (Deductions) means to allow a person a deduction without requiring them to satisfy the general permission
@@ -95553,13 +95754,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **asset** paragraph (ab): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 **asset** paragraph (b): amended (with effect on 31 December 2012), on 17 July 2013, by [section 98(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 **asset** paragraph (c): inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **asset**: replaced, on 1 April 2014, by [section 127(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **asset base**: inserted, on 1 July 2010, by [section 557(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **asset value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **associated, associated person, person associated**: substituted, on 1 April 2010, by [section 557(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **associated internal software developer**: inserted, on 1 April 2008, by [section 550(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **associated mining operations**: amended, on 1 April 2014, by [section 127(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **associated non-attributing active CFC**: replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **attributable CFC amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(16)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **attributable FIF income method**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -95611,6 +95811,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **combined tax and earner-related payment** paragraph (b)(iii): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **commercial building**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **commercial fit-out**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **commercial production**: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **company** paragraph (ab): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -95666,6 +95867,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **development investments**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(15)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **direct income interest**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(42)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **dispose** paragraph (c): amended, on 1 April 2014, by [section 127(7)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **dispose** paragraph (e): amended, on 1 April 2014, by [section 127(7)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **dispose** paragraph (g): amended, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **dispose** paragraph (h): added, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **district health board**: repealed, on 1 October 2009, by [section 20(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -95736,18 +95939,21 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **family member**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by [section 550(17)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family support**: repealed, on 1 April 2008, by [section 550(18)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **farm-out arrangement**: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **FDP rules**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(70)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **FDP rules** paragraph (d): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 98(18)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **FIF net loss**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(18)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **FIF superannuation interest**: inserted, on 1 April 2014, by [section 127(9)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **finance lease** paragraph (b): amended, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **finance lease** paragraph (c): added, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **financial asset**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(71)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **financial institution**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 117(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **financial institution**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **financial institution special purpose vehicle**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 117(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **financial institution special purpose vehicle** paragraph (c): substituted, on 21 December 2010, by [section 132(17)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **financial institution special purpose vehicle** paragraph (d)(ii): amended, on 21 December 2010, by [section 132(17)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **financial risk**: inserted, on 1 July 2010, by [section 557(72)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **financial statements**: substituted, on 1 April 2010, by [section 557(73)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **financially independent** paragraph (c): amended, on 15 July 2013, by [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section YA 1 **financially independent** paragraph (d): amended, on 20 August 2012, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section YA 1 **first tracking date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(74)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95765,6 +95971,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign attributed income** paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(19)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign attributed loss offsets**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(20)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign corporate limited partnership**: inserted, on 1 April 2008, by [section 23(6)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **foreign defined contribution scheme**: inserted, on 1 April 2014, by [section 127(10)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **foreign dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(77)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign dividend company**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(78)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign dividend company net earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(79)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95776,16 +95983,24 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign investment zero-rate PIE** paragraph (a): amended, on 2 November 2012, by [section 154(16)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **foreign non-dividend income**: substituted, on 21 December 2010, by [section 132(18)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 557(81)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **foreign superannuation withdrawal**: inserted, on 1 April 2014, by [section 127(11)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **forest land emissions unit**: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(82)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **forest sink emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 117(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **forestry business**: replaced (with effect on 1 April 2008), on 2 November 2012, by [section 154(17)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **formation loss**: inserted, on 1 April 2010, by [section 557(83)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **former Financial Reporting Act**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **former Financial Reporting Standard 34**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **former Financial Reporting Standard 35**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **former financial reporting standards without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(21)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2013, by [section 154(18)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 117(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by [section 23(7)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **generally accepted accounting practice with IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 117(11)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -95799,6 +96014,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **guarantor**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(19)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **hedge** and **hedging**: inserted, on 17 July 2013, by [section 98(19)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **holding company** paragraph (b): repealed, on 1 April 2014, by [section 127(12)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **home**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **honorarium**: amended (with effect on 1 April 2009), on 7 September 2010, by [section 117(12)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -95807,13 +96023,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **housekeeping payments**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(8)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **ICA company**: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 127(13)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **IFRS**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section YA 1 **IFRS**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **IFRSE**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(94)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **income derived from New Zealand**: repealed, on 21 December 2010, by [section 132(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **income from employment** paragraph (b)(iv): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **income from employment** paragraph (d): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(95)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **income from mining**: repealed, on 1 April 2014, by [section 127(14)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income tax liability** paragraph (a)(ii): substituted, on 1 April 2010, by [section 557(97)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income-tested benefit** paragraph (a): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -95827,6 +96044,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **independent living**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(21)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **interest expenditure**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(20)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **internal software development**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -95884,11 +96102,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **limited partnership net deduction**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(114)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **limited-recourse arrangement**: inserted (with effect on 20 May 2013), on 27 February 2014, by [section 127(16)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **lines trust**: inserted, on 1 April 2010, by [section 557(115)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **listed industrial mineral**: inserted, on 1 April 2014, by [section 127(17)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **listed limited partnership**: inserted, on 1 April 2008, by [section 23(9)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **listed PIE**: inserted, on 1 April 2010, by [section 557(116)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **listed research provider**: repealed, on 1 October 2009, by [section 20(4)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 **loan** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(117)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **loan** paragraph (c): repealed, on 1 April 2014, by [section 127(18)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **local authority** paragraph (b)(x): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 154(22)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -95899,7 +96119,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **loss** paragraph (c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(24)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **loss-attributing qualifying company**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(28)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **major shareholder** paragraph (c): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(19)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **major shareholder** paragraph (c): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 130(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **major shareholder** paragraph (d): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(19)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **major shareholder** paragraph (d): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 130(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **market value** paragraph (bb): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(25)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **market value circumstance** paragraph (a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(118)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95912,9 +96134,23 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **member credit contribution** paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **member credit contribution** paragraph (a)(iv): inserted, on 1 July 2013, by [section 117(17)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **member credit contribution** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **mineral mining asset**: inserted, on 1 April 2014, by [section 127(20)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **mining permit**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section YA 1 **mining permit area** paragraph (b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section YA 1 **mining company**: repealed, on 1 April 2014, by [section 127(21)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining development expenditure**: amended, on 1 April 2014, by [section 127(22)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining exploration expenditure**: amended, on 1 April 2014, by [section 127(23)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining holding company**: repealed, on 1 April 2014, by [section 127(24)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining operations**: amended, on 1 April 2014, by [section 127(25)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining or prospecting right**: amended, on 1 April 2014, by [section 127(26)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining outgoing excess**: repealed, on 1 April 2014, by [section 127(27)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining permit**: replaced, on 1 April 2014, by [section 127(28)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining permit area**: repealed, on 1 April 2014, by [section 127(29)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining prospecting expenditure**: inserted, on 1 April 2014, by [section 127(30)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining prospecting information**: amended, on 1 April 2014, by [section 127(31)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining purposes**: repealed, on 1 April 2014, by [section 127(32)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining rehabilitation expenditure**: inserted, on 1 April 2014, by [section 127(33)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining share**: repealed, on 1 April 2014, by [section 127(34)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **mining venture**: repealed, on 1 April 2014, by [section 127(35)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **monthly instalment plan**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **mortality profit**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95928,6 +96164,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **net attributable FIF loss**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(26)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **net family scheme income**: amended, on 1 April 2008, by [section 550(30)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **net mining loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(14)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **net mining loss**: amended, on 1 April 2014, by [section 127(36)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **new business**: inserted, on 1 July 2010, by [section 557(124)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **new company tax rate person**: inserted, on 1 October 2010, by [section 30(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **new personal tax rate person**: substituted, on 1 October 2010, by [section 30(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -95961,27 +96198,28 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident investment company**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(31)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **non-resident mining operator**: amended, on 1 April 2014, by [section 127(37)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **non-resident seasonal worker**: repealed (with effect on 6 October 2009), on 21 December 2010, by [section 132(31)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **notified foreign investor**: inserted, on 29 August 2011, by [section 130(11)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **notified investor rate**: inserted, on 1 April 2010, by [section 557(136)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **notified investor rate**: amended, on 1 October 2010, by [section 30(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **novelty**: inserted, on 1 April 2008, by [section 550(34)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 2**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **NZIAS 2**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section YA 1 **NZIAS 2**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 8**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **NZIAS 8**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section YA 1 **NZIAS 8**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 17**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **NZIAS 17**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section YA 1 **NZIAS 17**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 23**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(137)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **NZIAS 23**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section YA 1 **NZIAS 23**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 28**: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(29)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section YA 1 **NZIAS 28**: amended (with effect on 1 July 2011), on 27 February 2014, by [section 127(38)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **NZIAS 28**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 31**: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(29)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section YA 1 **NZIAS 31**: amended (with effect on 1 July 2011), on 27 February 2014, by [section 127(39)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **NZIAS 31**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 32**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **NZIAS 32**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section YA 1 **NZIAS 32**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 39**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **NZIAS 39**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section YA 1 **NZIAS 39**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 41**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **offshore development**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(138)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **old company tax rate**: inserted, on 1 April 2008, by [section 550(36)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -96017,6 +96255,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **PAYE income payment form** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PAYE income payment form** paragraph (i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **payroll donation**: inserted, on 6 January 2010, by [section 557(147)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **permit area**: replaced, on 1 April 2014, by [section 127(42)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **personal injury by accident**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(12)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **personal service rehabilitation payment**: inserted, on 1 April 2008, by [section 550(38)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -96090,9 +96329,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **premium loading**: repealed, on 1 July 2010, by [section 557(162)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **premium loading formula**: repealed, on 1 July 2010, by [section 557(162)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **premium payback amount**: inserted, on 1 July 2010, by [section 557(163)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **prescribed amount**: repealed, on 1 April 2014, by [section 127(43)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **prescribed investor rate**: inserted, on 1 April 2010, by [section 557(167)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **prescribed investor rate**: amended, on 1 April 2012 (applying for the 2012–13 and later income years), by [section 130(13)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **prescribed investor rate**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(22)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **prescribed period**: repealed, on 1 April 2014, by [section 127(44)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **prescribed proportion**: repealed, on 1 April 2014, by [section 127(45)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **present value (gross)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **present value (net)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -96132,6 +96374,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **refundable tax credit** paragraph (e): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **reinsurance grandparenting start day**: inserted, on 1 July 2010, by [section 557(178)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **reinvestment profit**: repealed, on 1 April 2014, by [section 127(46)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **related person**: substituted, on 1 April 2010, by [section 557(179)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **relative**: substituted, on 1 April 2010, by [section 557(180)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **relative** paragraph (a): amended, on 2 November 2012 (applying for income years beginning on or after the date on which the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802) receives the Royal assent), by [section 154(34)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -96151,7 +96394,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **resident group member**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(183)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **resident group member**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident in Australia**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **resident mining operator**: repealed, on 1 April 2014, by [section 127(47)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **residential mortgage backed security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(184)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **residual expenditure** paragraph (b)(i): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(48)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **residual income tax** paragraph (b)(iiib): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **residual income tax** paragraph (b)(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by [section 132(39)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **residual income tax** paragraph (b)(vb): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -96175,6 +96420,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **savings product policy**: substituted, on 1 July 2010, by [section 118(28)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **savings product policy** paragraph (b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 117(26)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **schedular income** paragraph (a): substituted, on 1 July 2010, by [section 557(190)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **schedular income** paragraph (b): repealed, on 1 April 2014, by [section 127(49)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **schedular income** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(191)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (db): inserted, on 1 April 2010, by [section 557(192)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(193)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -96206,6 +96452,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **source in New Zealand**: amended, on 21 December 2010, by [section 132(43)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **special excluded depreciable property**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(7)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **specified mineral**: repealed, on 1 April 2014, by [section 127(52)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **stapled debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -96214,8 +96461,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **subsidy claim form** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **subsidy claim form** paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **substituting debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(204)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **superannuation scheme** paragraph (ii): repealed, on 1 April 2008, by [section 135(7)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 **superannuation scheme** paragraph (a)(ii): repealed, on 1 April 2008, by [section 135(7)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **superannuation scheme** paragraph (a)(iv): amended, on 2 November 2012, by [section 154(38)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **superannuation scheme** paragraph (a)(v): amended, on 1 April 2014, by [section 127(53)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **supplementary dividend holding company**: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 118(30)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **supporting asset base**: inserted, on 1 July 2010, by [section 557(205)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(206)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -100893,6 +101141,8 @@ International Christian Aid (ICA)
 
 Jasmine Charitable Trust No 2
 
+Kailakuri Health Care Project – New Zealand Link
+
 Karunai Illam Trust
 
 Kyrgyzstan New Zealand Rural Trust
@@ -100900,6 +101150,10 @@ Kyrgyzstan New Zealand Rural Trust
 L Women of Africa Fund
 
 Limbs 4 All Charitable Trust
+
+Marama Global – Education
+
+Marama Global – Health
 
 Medicine Mondiale
 
@@ -100936,8 +101190,6 @@ Orphans of Nepal
 Partners Relief and Development NZ
 
 Plan New Zealand
-
-Queen Elizabeth II Diamond Jubilee Trust
 
 “Raphael” (The Ryder-Cheshire Foundations of New Zealand)
 
@@ -101049,9 +101301,12 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Hope International Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Ingwavuma Orphan Trust Fund of New Zealand**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Jasmine Charitable Trust No 2**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Schedule 32 **Kailakuri Health Care Project – New Zealand Link**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 32 **Kyrgyzstan New Zealand Rural Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **L Women of Africa Fund**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Limbs 4 All Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 32 **Marama Global – Education**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 32 **Marama Global – Health**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 32 **New Zealand Disaster Assistance Response Team Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **New Zealand Good Samaritan Heart Mission to Samoa Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **NZ-Iraqi Relief Charitable Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -101059,7 +101314,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Operation Restore Hope Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Orphans of Nepal**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(c)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Partners Relief and Development NZ**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Schedule 32 **Queen Elizabeth II Diamond Jubilee Trust**: inserted (with effect on 31 May 2012), on 2 November 2012, by [section 168(1)(d)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Schedule 32 **Queen Elizabeth II Diamond Jubilee Trust**: repealed, on 1 April 2014, by [section 168(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **RNZWCS Limited**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(d)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Ruel Foundation**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(e)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **School Aid: Global Partnerships Through Schools**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -101080,6 +101335,47 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **UNHCR (United Nations High Commissioner for Refugees)**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+<a id="DLM6038804"></a>
+
+## Schedule 33 Default fractions of foreign superannuation withdrawals
+
+[s CF 3](#DLM6033105)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 33: inserted, on 1 April 2014, by [section 130](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198425) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+| *Column 1*<br>schedule year | *Column 2*<br>schedule year fraction<br>(%) |
+| --- | --- |
+| 1 | 4.76 |
+| 2 | 9.45 |
+| 3 | 14.06 |
+| 4 | 18.60 |
+| 5 | 23.07 |
+| 6 | 27.47 |
+| 7 | 31.80 |
+| 8 | 36.06 |
+| 9 | 40.26 |
+| 10 | 44.39 |
+| 11 | 48.45 |
+| 12 | 52.45 |
+| 13 | 56.39 |
+| 14 | 60.27 |
+| 15 | 64.08 |
+| 16 | 67.84 |
+| 17 | 71.53 |
+| 18 | 75.17 |
+| 19 | 78.75 |
+| 20 | 82.28 |
+| 21 | 85.74 |
+| 22 | 89.16 |
+| 23 | 92.58 |
+| 24 | 95.83 |
+| 25 | 99.08 |
+| 26 or more | 100.00 |
 
 <a id="DLM1523394"></a>
 
@@ -120071,7 +120367,11 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sect
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 92–97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740480), [126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+
+Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/438-income-tax-minimum-family-tax-credit-order-2013.md)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [Part 1](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165806), [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435)
 
@@ -120090,8 +120390,6 @@ Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [sect
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [Part 2](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985816)
-
-Income Tax (Minimum Family Tax Credit) Order 2012 (SR 2012/325): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md)
 
 Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80): [section 3](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307)
 
@@ -120116,8 +120414,6 @@ Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [Part 1](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691711)
 
 Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [sections 6–14](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012)
-
-Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
