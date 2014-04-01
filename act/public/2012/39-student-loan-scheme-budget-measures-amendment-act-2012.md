@@ -9,11 +9,19 @@ assent: "2012-05-29"
 
 # Student Loan Scheme (Budget Measures) Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/39/en/2012-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/39/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
 
 **Assent:** 29 May 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,7 +37,13 @@ This Act is the Student Loan Scheme (Budget Measures) Amendment Act 2012.
 
 (1) This Act comes into force on 1 April 2013, except as provided in this section.
 
-(2) [Sections 8](#DLM4489613), [9](#DLM4489614) and [10(2)](#DLM4489616) come into force on 1 April 2014.
+(2) Sections [8](#DLM4489613) and [10(2)](#DLM4489616) come into force on 1 April 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): amended, on 1 April 2014, by [section 76(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004245) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM4489602"></a>
 
@@ -101,11 +115,13 @@ This Act amends the [Student Loan Scheme Act 2011](../2011/62-student-loan-schem
 
 #### 9 Section 111 amended (Exceptions to repayment obligations of overseas-based borrowers)
 
-(1) In [section 111(5)(b)(ii)](../2011/62-student-loan-scheme-act-2011.md#DLM3180255), delete “; and”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 111(5)(b)](../2011/62-student-loan-scheme-act-2011.md#DLM3180255), repeal subparagraph (iii).
+- Section 9: repealed, on 1 April 2014, by [section 76(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004245) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-(3) Subsections (1) and (2) apply for the 2014–15 and later tax years.
+</details>
+
+*\[Repealed\]*
 
 ### Consequential repeals of spent amending provisions
 
@@ -131,10 +147,20 @@ section 10(3) only
 
 section 10(2) only
 
-**Legislative history**
+**Reprints notes**
 
-2012-05-24 Divided from Taxation (Budget Measures) Bill (Bill 23–1) by committee of the whole House, third reading
+### 1 General
 
-2012-05-29 Royal assent
+This is a reprint of the Student Loan Scheme (Budget Measures) Amendment Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Inland Revenue Department.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 76](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004245)
