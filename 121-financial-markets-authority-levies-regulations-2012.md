@@ -10,7 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Markets Authority (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2012-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 68](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011, Her Excellency the Administrator of the Government, acting on the recommendation of the Minister of Commerce and on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -52,18 +60,21 @@ In these regulations, unless the context otherwise requires,—
 
 **FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-**GAAP** has the same meaning as the meaning of generally accepted accounting practice in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**generally accepted accounting practice**—
+
+- (a) has the same meaning as in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013 (unless paragraph (b) applies); or
+- (b) means generally accepted accounting practice within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 if the person is required to prepare financial statements in accordance with that practice
 
 **leviable event**, in relation to a person included in a class, means—
 
 - (a) the event specified for the class in column 3 of the levies table; or
 - (b) if [regulation 9](#DLM4491357) applies to the person, the event specified in regulation 9(4)
 
-**levies table** means the table in the [Schedule](#DLM4491364)
+**levies table** means the table in [Schedule 2](#DLM4491364)
 
 **manager** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
-**overseas company** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**overseas company** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **registered FSP** means a person registered under [Part 2](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109503) of the FSP Act
 
@@ -85,6 +96,14 @@ In these regulations, unless the context otherwise requires,—
 **total managed assets** has the meaning given in [regulation 7](#DLM4491353)
 
 **total supervised interests** has the meaning given in [regulation 6](#DLM4491350).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **generally accepted accounting practice**: replaced, on 1 April 2014, by [regulation 4(1)](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942608) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+- Regulation 3 **levies table**: amended, on 1 April 2014, by [regulation 4(2)](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942608) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+- Regulation 3 **overseas company**: replaced, on 1 April 2014, by [regulation 4(3)](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942608) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+
+</details>
 
 <a id="DLM4491344"></a>
 
@@ -112,7 +131,13 @@ In these regulations, unless the context otherwise requires,—
 
 (2) If the person is an overseas company, the financial statements referred to in subclause (1) must be financial statements for the person's New Zealand business prepared, in accordance with GAAP, as if the person and its subsidiaries (if any) were companies formed and registered in New Zealand.
 
-(3) In this regulation, **subsidiary** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+(3) In this regulation, **subsidiary** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): replaced, on 1 April 2014, by [regulation 5](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942614) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+
+</details>
 
 <a id="DLM4491350"></a>
 
@@ -213,7 +238,13 @@ A person that is included in 2 or more classes must, under [section 68(7](../../
   - (ii) for class 3, the amount that would be payable by a person in class 3 if the person's annual gross premium revenue equalled the consolidated annual gross premium revenue of all the persons in the group that are included in class 3; and
 - (c) the levy must be paid at the time of the leviable event for whichever person in the class is to pay the levy on behalf of the group (as notified to the Registrar of Financial Service Providers under the [Financial Service Providers (Registration) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md)).
 
-(3) In this regulation, **group** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+(3) In this regulation, **group** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(3): replaced, on 1 April 2014, by [regulation 6](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942616) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+
+</details>
 
 <a id="DLM4491362"></a>
 
@@ -244,9 +275,57 @@ A person that is included in 2 or more classes must, under [section 68(7](../../
 
 (5) A notification in the *Gazette* for the purposes of subclause (4)(a) need not include the reasons for the decision.
 
+### Application, savings, and transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [regulation 7](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942618) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+
+</details>
+
+<a id="DLM6077622"></a>
+
+#### 15 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
+
+The application, savings, and transitional provisions set out in [Schedule 1](#DLM6077627) (which relate to amendments made to these regulations after 1 January 2014) apply for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: inserted, on 1 April 2014, by [regulation 7](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942618) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+
+</details>
+
+<a id="DLM6077627"></a>
+
+## Schedule 1 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
+
+[r 15](#DLM6077622)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 April 2014, by [regulation 8](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942621) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+
+</details>
+
+### Provisions relating to Financial Markets Authority (Levies) Amendment Regulations 2014
+
+<a id="DLM6077629"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Markets Authority (Levies) Amendment Regulations 2014](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942600).
+
+<a id="DLM6077631"></a>
+
+#### 2 Transitional provision
+
+(1) These regulations, as amended by [regulations 4 to 6](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942608) of the amendment regulations, apply in relation to accounting periods that commence on or after 1 April 2014.
+
+(2) These regulations, as in force before 1 April 2014, continue to apply in relation to accounting periods that commence before that date as if the amendment regulations had not been made.
+
 <a id="DLM4491364"></a>
 
-## Schedule Levies
+## Schedule 2 Levies
 
 [r 8](#DLM4491356)
 
@@ -310,42 +389,24 @@ A person that is included in 2 or more classes must, under [section 68(7](../../
 
 Rebecca Kitteridge, <br>Clerk of the Executive Council.
 
-<a id="DLM4491367"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2012,—
-
-- prescribe the classes of specified persons that are required to pay a levy under [section 68](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011:
-- provide different levies for different classes of specified person:
-- provide for the payment and collection of the levies.
-
-The regulations create 15 classes of specified persons as follows:
-
-- class 1 comprises persons that, on or after 1 August 2012, apply to be registered financial service providers (**FSPs**):
-- classes 2 to 5 comprise registered FSPs that are registered banks and deposit takers (class 2), licensed insurers (class 3), trustees and statutory supervisors (class 4), and certain managers and superannuation trustees (class 5). Trustees and statutory supervisors that are not registered FSPs are deemed to be included in class 4 and certain managers and superannuation trustees that are not registered FSPs are deemed to be included in class 5. The amount of the levy payable by persons in classes 2 to 5 is determined by the scale of the person levied: the greater the value of the person's total assets, or of schemes supervised or managed by the person, the greater the levy payable. If a person in class 2 or 3 is in a group that includes other persons in the same class, only 1 person in the group will pay a levy, which will be set with regard to the scale of the group as a whole. Deposit takers in class 2 are not required to pay a levy if they are exempted from the prudential requirements of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) under certain exemption notices:
-- class 6 comprises registered FSPs that are exchange participants, contributory mortgage brokers, other brokers, providers of the financial service described in [section 5(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008, authorised futures dealers, or authorised financial advisers. The amount of the levy is determined by the financial service the person provides:
-- class 7 comprises registered FSPs not covered by any of classes 2 to 6:
-- class 8 comprises public issuers, which will be invoiced for the levy each year following the end of the financial year of the registered exchange with which they have a listing agreement:
-- class 9 comprises persons required to deliver a prospectus to the Registrar of Companies for registration under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978. These persons are required to pay a levy for each prospectus delivered:
-- classes 10 and 11 comprise, respectively, registered exchanges and authorised futures exchanges. Class 11 excludes authorised futures exchanges that are also registered exchanges, so that a person that is both an authorised futures exchange and a registered futures exchange is not required to pay a levy in both classes:
-- class 12 comprises accredited bodies (under the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554)), which are required to pay a levy for each auditor licence, issued by an accredited body, that is confirmed in the accredited body's annual confirmation to the Registrar of Companies:
-- class 13 comprises overseas auditors, which are required to pay a levy each time their licence is confirmed in the FMA's annual confirmation to the Registrar of Companies under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011:
-- classes 14 and 15 apply to registered and incorporated bodies under the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767), the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), and the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100), which must each pay a levy when applying for registration or incorporation and then with every annual return that they make.
-
-A person that is included in 2 or more classes must, under [section 68(7)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011, pay the levy prescribed for each of those classes.
-
-The FMA may waive all or part of a levy if it is satisfied that the exceptional circumstances or characteristics of the person liable to pay the levy, when compared with the circumstances or characteristics of other persons in the class of specified persons for which the levy is payable, would make it inequitable for the person to pay the levy.
-
-The purpose of the levy is to fund—
-
-- a portion of the costs of the FMA in performing or exercising its functions, duties, and powers under the [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231004) and any other enactment; and
-- the costs of collecting the levy money.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 June 2012.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Authority (Levies) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Markets Authority (Levies) Amendment Regulations 2014](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942600) (LI 2014/49)
