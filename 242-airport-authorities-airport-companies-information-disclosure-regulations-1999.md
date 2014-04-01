@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Airport Authorities (Airport Companies Information Disclosure) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 April 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 26th day of July 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -57,7 +57,9 @@ Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-196
 
 **Act** means the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823)
 
-**applicable financial reporting standard** in relation to an airport company and to an accounting period of an airport company, means a financial reporting standard (within the meaning of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) that applies to the airport company and the accounting period in accordance with the financial reporting standard, a determination of the External Reporting Board for the time being in force, or any election made under [section 28(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**applicable financial reporting standard** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **balance date**, in relation to an airport company, means—
 
@@ -69,25 +71,46 @@ Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-196
 - (a) means a charge imposed in respect of an identified airport activity; but
 - (b) does not include rent or any other amount payable under a lease
 
+**financial statements** has the same meaning as in [section 6](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
 **identified airport activities** means all of the following activities
 
 - (a) airfield activities:
 - (b) aircraft and freight activities:
 - (c) specified passenger terminal activities
 
+**NZ IFRS 8** means New Zealand Equivalent to International Financial Reporting Standard 8: Operating Segments, which is in effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
+
 **passenger charge** means a charge payable by aircraft passengers in relation to their departure from or arrival at an airport
 
-**qualified auditor**, in relation to an airport company, means a person who is qualified to be appointed as the auditor of the company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) or, where the company is a public entity (as defined in [section 4](../../../act/public/2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001), the Auditor-General
-
-**SSAP 23** means the Statement of Standard Accounting Practice No 23 *Financial Reporting for Segments* issued by the Council of the New Zealand Institute of Chartered Accountants in July 1989.
+**qualified auditor**, in relation to an airport company, means a person who is qualified to be appointed as the auditor of the company under [section 36](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632946) of the Financial Reporting Act 2013 or, where the company is a public entity (as defined in [section 4](../../../act/public/2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001), the Auditor-General.
 
 (2) Any term or expression that is not defined in these regulations, but that is defined in the Act, has the meaning given to it by the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(1) **applicable financial reporting standard**: substituted, on 1 July 2011, by [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Regulation 2(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [regulation 4(4)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 2(1) **applicable financial reporting standard**: replaced, on 1 April 2014, by [regulation 4(1)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 2(1) **financial statements**: inserted, on 1 April 2014, by [regulation 4(4)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [regulation 4(4)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 2(1) **NZ IFRS 8**: inserted, on 1 April 2014, by [regulation 4(4)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 2(1) **qualified auditor**: amended, on 1 April 2014, by [regulation 4(2)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
 - Regulation 2(1) **qualified auditor**: amended, on 1 July 2001, by [section 53](../../../act/public/2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Regulation 2(1) **SSAP 23**: amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Regulation 2(1) **SSAP 23**: revoked, on 1 April 2014, by [regulation 4(3)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
+
+<a id="DLM6066928"></a>
+
+#### 2A Provisions affecting application of amendments to these regulations
+
+[Schedule 1](#DLM6067418) contains application, transitional, and savings provisions (relating to amendments to these regulations) that affect other provisions of these regulations (*see* [regulation 20](#DLM6067413)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 April 2014, by [regulation 5](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944048) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
 
 </details>
 
@@ -95,12 +118,13 @@ Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-196
 
 #### 3 Meaning of generally accepted accounting practice
 
-For the purposes of these regulations, disclosure financial statements comply with generally accepted accounting practice only if those statements comply with—
+<details><summary>Amendment history</summary>
 
-- (a) applicable financial reporting standards; and
-- (b) in relation to matters for which no provision is made in applicable financial reporting standards and that are not subject to any applicable rule of law, accounting policies that—
-  - (i) are appropriate to the circumstances of the airport company concerned; and
-  - (ii) have authoritative support within the accounting profession in New Zealand.
+- Regulation 3: revoked, on 1 April 2014, by [regulation 6](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944050) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM290167"></a>
 
@@ -118,10 +142,14 @@ A specified airport company must complete disclosure financial statements in acc
 
 The disclosure financial statements of a specified airport company must comprise—
 
-- (a) a statement of financial position for the company as at the company's balance date; and
-- (b) a statement of financial performance for the company in relation to the accounting period ending at the company's balance date; and
-- (c) if the company is a reporting entity under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and an applicable financial reporting standard requires a statement of cash flows for the company as a reporting entity, a statement of cash flows for the company in relation to the accounting period ending at the company's balance date; and
-- (d) notes or documents containing information required by these regulations that is not contained in the statements specified in paragraphs (a) to (c).
+- (a) financial statements prepared in accordance with generally accepted accounting practice; and
+- (b) the additional information specified in [regulation 9](#DLM290173).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 April 2014, by [regulation 7](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944051) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
 
 <a id="DLM290170"></a>
 
@@ -141,11 +169,11 @@ The disclosure financial statements of a specified airport company must be compl
 
 <a id="DLM290172"></a>
 
-#### 8 Compliance with SSAP 23
+#### 8 Compliance with NZ IFRS 8
 
-(1) The disclosure financial statements of a specified airport company must be completed in accordance with SSAP 23.
+(1) The disclosure financial statements of a specified airport company must be completed in accordance with NZ IFRS 8.
 
-(2) However, the disclosure financial statements completed in respect of the balance date in 2000 are not required to disclose comparative amounts for the prior period under paragraph 5.11 of SSAP 23.
+(2) *\[Revoked\]*
 
 (3) For the purposes of subclause (1), the following identified airport activities must be treated as separate industry segments:
 
@@ -153,15 +181,30 @@ The disclosure financial statements of a specified airport company must be compl
 - (b) aircraft and freight activities:
 - (c) specified passenger terminal activities.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8 heading: amended, on 1 April 2014, by [regulation 8(1)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944053) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 8(1): amended, on 1 April 2014, by [regulation 8(1)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944053) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 8(2): revoked, on 1 April 2014, by [regulation 8(2)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944053) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
+
 <a id="DLM290173"></a>
 
 #### 9 Additional information to be included in disclosure financial statements
 
-(1) The disclosure financial statements of a specified airport company must include the information specified in the [Schedule](#DLM290188).
+(1) The disclosure financial statements of a specified airport company must include the information specified in [Schedule 2](#DLM290188).
 
 (2) The information included in disclosure financial statements under subclause (1) must relate to the accounting period ending on the balance date that the disclosure financial statements relate to.
 
-(3) If methodologies provided in guidelines issued under [regulation 17](#DLM290185) have been used to complete the disclosure financial statements of a specified airport company, it is sufficient compliance with the Schedule in relation to those methodologies to disclose that those methodologies have been used.
+(3) If methodologies provided in guidelines issued under [regulation 17](#DLM290185) have been used to complete the disclosure financial statements of a specified airport company, it is sufficient compliance with [Schedule 2](#DLM290188) in relation to those methodologies to disclose that those methodologies have been used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 1 April 2014, by [regulation 9](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944054) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 9(3): amended, on 1 April 2014, by [regulation 9](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944054) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
 
 <a id="DLM290174"></a>
 
@@ -180,12 +223,13 @@ An airport company that is not a specified airport company must complete disclos
 
 #### 11 What disclosure financial statements must comprise
 
-(1) The disclosure financial statements of an airport company that is not a specified airport company must comprise—
+The disclosure financial statements of an airport company that is not a specified airport company must comprise financial statements prepared in accordance with generally accepted accounting practice.
 
-- (a) a statement of financial position for the company as at the company's balance date; and
-- (b) a statement of financial performance for the company in relation to the accounting period ending on the company's balance date.
+<details><summary>Amendment history</summary>
 
-(2) Financial statements of an airport company that is not a specified airport company that are completed in accordance with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [Part 34A](../../../act/public/1974/66-local-government-act-1974.md#DLM422509) of the Local Government Act 1974 are to be treated as complying with subclause (1).
+- Regulation 11: replaced, on 1 April 2014, by [regulation 10](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944055) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
 
 <a id="DLM290177"></a>
 
@@ -205,9 +249,13 @@ An airport company that is not a specified airport company must complete disclos
 
 #### 13 Compliance with generally accepted accounting practice
 
-(1) Disclosure financial statements of an airport company completed under these regulations must comply with generally accepted accounting practice.
+<details><summary>Amendment history</summary>
 
-(2) If, in complying with generally accepted accounting practice, the disclosure financial statements of an airport company do not give a true and fair view of the matters to which they relate, those statements must include such information and explanations as will give a true and fair view of those matters.
+- Regulation 13: revoked, on 1 April 2014, by [regulation 11](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944057) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM290180"></a>
 
@@ -216,7 +264,9 @@ An airport company that is not a specified airport company must complete disclos
 (1) The disclosure financial statements of an airport company must have endorsed on or attached to them—
 
 - (a) a directors' certificate that complies with subclause (2); and
-- (b) an auditor's certificate that complies with subclause (3).
+- (b) an auditor's report that—
+  - (i) complies with all applicable auditing and assurance standards; and
+  - (ii) states whether, in the auditor's opinion, the disclosure financial statements comply with any guidelines issued under [regulation 17](#DLM290185) and, if they do not, the respects in which they fail to comply.
 
 (2) A directors' certificate complies with this subclause if it—
 
@@ -224,18 +274,14 @@ An airport company that is not a specified airport company must complete disclos
 - (b) is dated; and
 - (c) states that the disclosure financial statements have been prepared for the purposes of, and in accordance with, these regulations.
 
-(3) An auditor's certificate complies with this subclause if it—
+(3) *\[Revoked\]*
 
-- (a) is signed by the auditor in the auditor's name or the name of the auditor's firm; and
-- (b) states—
-  - (i) the work done by the auditor; and
-  - (ii) the scope and limitations of the audit; and
-  - (iii) the existence of any relationship (other than that of auditor) which the auditor has with, or any interests which the auditor has in, the airport company; and
-  - (iv) whether the auditor has obtained all information and explanations that he or she has required; and
-  - (v) whether, in the auditor's opinion, as far as appears from an examination of them, proper accounting records have been kept by the airport company; and
-  - (vi) whether, in the auditor's opinion, the disclosure financial statements comply with generally accepted accounting practice and, if they do not, the respects in which the fail to comply; and
-  - (vii) whether, in the auditor's opinion and having regard to any information added under [regulation 13(2)](#DLM290179), the disclosure financial statements give a true and fair view of the matters to which they relate and, if they do not, the respects in which they fail to give such a view; and
-  - (viii) whether, in the auditor's opinion, the disclosure financial statements comply with any guidelines issued under [regulation 17](#DLM290185) and, if they do not, the respects in which they fail to comply
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1)(b): replaced, on 1 April 2014, by [regulation 12(1)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944058) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+- Regulation 14(3): revoked, on 1 April 2014, by [regulation 12(2)](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944058) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
 
 <a id="DLM290181"></a>
 
@@ -285,11 +331,11 @@ An airport company that is not a specified airport company must complete disclos
 
 (3) The Secretary for Transport may, by notice in the *Gazette*, amend or revoke a guideline.
 
-(4) Before issuing or amending a guideline, the Secretary for Transport must consult the External Reporting Board (established under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)), if the Secretary considers that the guideline or amendment may limit or affect the application, under these regulations, of generally accepted accounting practice to airport companies.
+(4) Before issuing or amending a guideline, the Secretary for Transport must consult the External Reporting Board (continued under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)), if the Secretary considers that the guideline or amendment may limit or affect the application, under these regulations, of generally accepted accounting practice to airport companies.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(4): amended, on 1 July 2011, by [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Regulation 17(4): amended, on 1 April 2014, by [regulation 13](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944059) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
 
 </details>
 
@@ -313,9 +359,59 @@ An airport company that complies with a guideline issued under [regulation 17](#
 
 (3) The Secretary for Transport may, by notice in the *Gazette*, amend or revoke an exemption.
 
+<a id="DLM6067412"></a>
+
+## Part 7 Application, savings, and transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 7: inserted, on 1 April 2014, by [regulation 14](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944060) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
+
+<a id="DLM6067413"></a>
+
+#### 20 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
+
+The application, savings, and transitional provisions set out in [Schedule 1](#DLM6067418) (which relate to amendments made to these regulations after 1 January 2014) have effect for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 1 April 2014, by [regulation 14](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944060) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
+
+<a id="DLM6067418"></a>
+
+## Schedule 1 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
+
+[rr 2A](#DLM6066928), [20](#DLM6067413)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 April 2014, by [regulation 15](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944024) of the Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014 (LI 2014/27).
+
+</details>
+
+### Provisions relating to Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014
+
+<a id="DLM6067420"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#DLM6067422), **amendment regulations** means the [Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944026).
+
+<a id="DLM6067422"></a>
+
+#### 2 Transitional provision
+
+(1) These regulations, as amended by [regulations 4](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944034) and [6 to 13](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944050) of the amendment regulations, apply in relation to financial years that commence on or after 1 April 2014.
+
+(2) These regulations, as in force before 1 April 2014, continue to apply in relation to financial years that commence before that date as if the amendment regulations had not been made.
+
 <a id="DLM290188"></a>
 
-## Schedule Additional information to be included in disclosure financial statements of specified airport companies
+## Schedule 2 Additional information to be included in disclosure financial statements of specified airport companies
 
 [r 9](#DLM290173)
 
@@ -323,7 +419,7 @@ An airport company that complies with a guideline issued under [regulation 17](#
 
 #### 1 Interpretation
 
-In this Schedule, unless the context otherwise requires,—
+In this schedule, unless the context otherwise requires,—
 
 **interruption**, in relation to a service provided by a specified airport company,—
 
@@ -432,57 +528,26 @@ If an asset used in the specified airport company's identified airport activitie
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 July 1999.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
+[Airport Authorities (Airport Companies Information Disclosure) Amendment Regulations 2014](../2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md#DLM5944026) (LI 2014/27)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../../../act/public/2001/10-public-audit-act-2001.md#DLM88957)
