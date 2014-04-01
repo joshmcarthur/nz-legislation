@@ -9,15 +9,13 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 7 May 2004
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 <details><summary>Amendment history</summary>
 
@@ -4520,6 +4518,31 @@ accident compensation payment , amount , chief executive of the department curre
 amount , business , income , income year , public authority
 
 1994 No 164 s DC 2
+
+<a id="DLM6075000"></a>
+
+#### CF 3 Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014
+
+**When this section applies**
+
+(1) This section applies when a person—
+
+- (a) derives an amount, other than a pension or annuity, as a withdrawal from a foreign superannuation scheme in the period beginning with the beginning of the 2005–06 income year and ending with the end of the 2007–08 income year; and
+- (b) does not include all or part of the withdrawal (the **omitted withdrawal**) in a return of income for the income year in which the amount was derived; and
+- (c) is not assessed before 1 April 2014 for income included in the omitted withdrawal; and
+- (d) chooses to include in a return of income for an income year (the **return year**) that is the 2013–14 or 2014–15 income year an amount of assessable income as relating to all omitted withdrawals from the foreign superannuation scheme.
+
+**Law applying at time of withdrawal overridden**
+
+(2) In the circumstances described in subsection (1), the provisions of this Act applying to the taxation of the omitted withdrawal when the person derived the omitted withdrawal, and of the person’s interest in the foreign superannuation scheme for the period ending by 31 March 2014 in which the person had the interest, are overridden by section CZ 21B (Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014) of the Income Tax Act 2007.
+
+amount , assessable income , income , income year , return of income , superannuation fund
+
+<details><summary>Amendment history</summary>
+
+- Section CF 3: inserted, on 1 April 2014, by [section 141](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198442) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
 
 <a id="DLM247618"></a>
 
@@ -82350,21 +82373,19 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 - (b) applies for the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) does not apply if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. The eprint incorporates all the amendments to the Act as at 27 February 2014. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
 
-Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [section 142](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747979)
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 141](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198442), [142](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747979)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 152–160](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166159)
 
