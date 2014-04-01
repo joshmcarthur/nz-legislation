@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Building Societies Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/33/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/33/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 April 2014
 
 Paul Reeves, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 20th day of February 1989
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 106(2)](../../../act/public/1965/22-building-societies-act-1965.md#DLM372090), [113Q](../../../act/public/1965/22-building-societies-act-1965.md#DLM372350), and [137](../../../act/public/1965/22-building-societies-act-1965.md#DLM372506) of the Building Societies Act 1965 (as amended by the [Building Societies Amendment Act 1987](../../../act/public/1987/175-building-societies-amendment-act-1987.md#DLM123660)), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -222,200 +222,131 @@ Subject to the provisions of [Part 7A](../../../act/public/1965/22-building-soci
 
 <a id="DLM128339"></a>
 
-## Part 2 Financial statements and annual returns
+## Part 2 Annual returns
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 1 April 2014, by [section 16(2)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 ### General provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM128341"></a>
 
 #### 17 Interpretation of terms used in this Part
 
-(1) In this Part, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**current assets**—
+- Regulation 17: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-- (a) means—
-  - (i) cash; and
-  - (ii) assets—
-    - (A) which are held for the purpose of being available for conversion into cash or for consumption in the course of production of other current assets; and
-    - (B) which are expected to be converted into cash, or consumed, within a period not exceeding 1 year; and
-- (b) includes—
-  - (i) amounts paid in respect of services expected to be supplied within a period not exceeding 1 year; and
-  - (ii) any other asset regarded as a current asset according to generally accepted accounting principles
+</details>
 
-**consolidated financial statements** means the financial statements of the group that present, without regard to the legal boundaries of the separate entities comprising the group, the assets, liabilities, revenues, and expenses of the group
-
-**current liabilities** means liabilities payable, or expected to be payable within 1 year, and includes—
-
-- (a) provisions for taxation and dividends, so payable or expected to be so payable; and
-- (b) amounts received in respect of services to be supplied; and
-- (c) any other liability regarded as a current liability according to generally accepted accounting principles
-
-**deferred taxation** means income tax attributable to the differences between—
-
-- (a) the aggregate of operating profit, other income, and extraordinary items, for any period (but before charging or crediting any amounts in respect of either current or deferred income tax); and
-- (b) the amount upon which current income tax will be assessed; being differences which result from the inclusion of items of income and expenditure in computations of the amount upon which current income tax will be assessed in periods different from those in which they are dealt with in the revenue and appropriation account
-
-**deposit** means any money deposited with a society, and includes any sum paid to a society in consideration of the issue of any debenture, deposit note, or other document acknowledging the indebtedness of the society to the holder
-
-**equity capital**, in relation to any entity, means its issued share capital excluding any part which, neither as respects dividends nor as respects capital, carries any right to participate in the assets of the entity beyond a specified amount in a distribution
-
-**equity method of accounting** means a method of accounting relating to the holding by a body corporate of equity capital in another body corporate whereby, in addition to any dividends declared by the other body, a proportion of the retained profits or losses of the other body is taken to be profits or losses of the first-mentioned body
-
-**equity security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
-**financial statements** means the financial statements required in respect of a society by [regulations 18](#DLM128384) and [19](#DLM128385)
-
-**fixed assets** includes land, buildings, machinery, and equipment, but does not include a current asset, an intangible asset, a loan, or an investment
-
-**fixed capital share**, in relation to any society,—
-
-- (a) means any security that—
-  - (i) carries the right to payment of a dividend, or on which interest is payable from the annual surplus of the society; and
-  - (ii) is irredeemable, or redeemable at the option of the society; and
-  - (iii) participates in the assets of the society on its winding up after all other liabilities and obligations have been met; and
-- (b) includes—
-  - (i) any renewal or variation of the terms or conditions of any existing fixed capital share; and
-  - (ii) any security that is declared by the Governor-General, by Order in Council, to be a fixed capital share for the purposes of these regulations
-
-**group**, in relation to a society, means the society and its subsidiaries and the subsidiaries of those subsidiaries
-
-**holding company** has the same meaning as in section 158 of the Companies Act 1955
-
-**intangible assets**—
-
-- (a) includes goodwill, patents, trade marks, or any asset of a similar nature to the extent that they have not been amortised or written down; but
-- (b) does not include items of deferred expenditure arising from the costs incurred in offering and issuing securities or discharging the obligations due to holders of securities
-
-**investment** means any security owned that is not a current asset
-
-**monetary assets** means cash, bank balances, amounts receivable at any time (less provisions, if appropriate, for income yet to mature and for doubtful debts), and any securities that are current assets
-
-**reserves** includes all amounts (whether realised or unrealised) that are not set aside for the specific purpose of meeting liabilities owing or to become owing to identified classes of persons or arising or to arise from particular events
-
-**security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
-**subsidiary** has the same meaning as in section 158 of the Companies Act 1955
-
-**term liability** means any liability other than a current liability, a contingent liability, or deferred taxation.
-
-(2) In this Part, a body corporate is associated with another body corporate if that other body corporate—
-
-- (a) has adopted the equity method of accounting in relation to its holding of equity capital of the first-mentioned body corporate; or
-- (b) holds not less than one-fifth, but not more than one-half, of the equity capital of the first-mentioned body corporate,—
-
-and **associated body corporate** has a corresponding meaning.
-
-(3) In this Part, a body corporate is related to another body corporate if—
-
-- (a) the other body is its holding company or subsidiary; or
-- (b) there is another body corporate to which both bodies are related by virtue of paragraph (a),—
-
-and **related body corporate** has a corresponding meaning.
+*\[Revoked\]*
 
 <a id="DLM128384"></a>
 
 #### 18 Financial statements required
 
-(1) Every society shall, not later than 4 months after the end of each financial year, prepare the following financial statements:
-
-- (a) a revenue and appropriation account for the financial year that—
-  - (i) gives a true and fair view of the society's income and expenditure for the financial year; and
-  - (ii) contains the particulars prescribed by [regulations 23](#DLM128390) and [24](#DLM128391); and
-- (b) a statement of financial position as at the end of that financial year that—
-  - (i) gives a true and fair view of the state of the society's affairs as at the end of its financial year; and
-  - (ii) contains the particulars prescribed by [regulations 25 to 37](#DLM128393); and
-- (c) a statement of cash flows for the financial year giving a true and fair view of those cash flows; and
-- (d) such other financial statements in respect of the financial year as are required to ensure that a true and fair view is given of—
-  - (i) the financial position of the society as at the end of its financial year; and
-  - (ii) the activities of the society during that financial year.
-
-(2) Nothing in this regulation limits the information that may be included in the financial statements or in the notes to those financial statements.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 18(1)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 18: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128385"></a>
 
 #### 19 Requirement for consolidated financial statements
 
-If any society conducts any of its business through a subsidiary, the society shall not be required to produce the statements referred to in paragraph (c) or paragraph (d) of [regulation 18](#DLM128384), but shall instead prepare, in addition to its own revenue and appropriation account and statement of financial position, consolidated financial statements comprising the statements required by paragraphs (a) to (d) of regulation 18.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 19: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 19: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128386"></a>
 
 #### 20 Amounts for preceding financial year to be shown
 
-There shall be shown for every item in each financial statement the comparative figures for the preceding financial year.
+<details><summary>Amendment history</summary>
+
+- Regulation 20: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM128387"></a>
 
 #### 21 Statement of accounting policies
 
-The financial statements shall include a statement of all accounting policies (stating the basis of accounting used) and of any changes in those accounting policies from the preceding financial year.
+<details><summary>Amendment history</summary>
+
+- Regulation 21: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM128388"></a>
 
 #### 22 Notes to financial statements
 
-Any item that is required to be contained in the financial statements may instead be shown by way of a note to the accounts if to do so would more appropriately ensure that a true and fair view of the society's activities and financial position is given.
+<details><summary>Amendment history</summary>
+
+- Regulation 22: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+*\[Revoked\]*
 
 ### Revenue and appropriation account
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM128390"></a>
 
 #### 23 Matters to be contained in revenue and appropriation account
 
-Each revenue and appropriation account shall state the following matters:
+<details><summary>Amendment history</summary>
 
-- (a) gross income received during the year from—
-  - (i) loans (both secured and unsecured):
-  - (ii) investments:
-  - (iii) other sources (separately shown if material):
-- (b) cost of funds incurred during the year in respect of—
-  - (i) dividends paid or accrued on shares other than fixed capital shares:
-  - (ii) interest on deposits and other borrowed funds:
-- (c) the amount of audit fees and expenses:
-- (d) the aggregate of fees and other remuneration paid to directors:
-- (e) total leasing and renting expense:
-- (f) the amount of any foreign exchange gains or losses, distinguishing between realised and unrealised gains or losses:
-- (g) the amount of any intangible assets written off during the year:
-- (h) the amount of depreciation charged during the year:
-- (i) the amortisation charge in respect of any other assets (if material):
-- (j) other expenses:
-- (k) the amount and a description of each category of abnormal items:
-- (l) the net profit or loss before taxation:
-- (m) the amount provided for, or credited by way of, taxation; and a brief explanation of any difference between this amount and the amount that would need to be provided for, or would be credited by way of, taxation if the whole of the profit or loss referred to in paragraph (l) were taxed at the standard rate applicable to building societies:
-- (n) the amount and a description of each category of extraordinary items (net of taxation):
-- (o) the net profit and loss after taking account of taxation and extraordinary items:
-- (p) if the equity method of accounting has been used, profits and losses that have resulted from using that method:
-- (q) such part of the total required by paragraph (o) as is attributable to persons who are not members of the group and who hold equity securities issued by subsidiaries of the society.
+- Regulation 23: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM128391"></a>
 
 #### 24 Matters to be shown relating to appropriations of earnings
 
-Each revenue and appropriation account dealing with appropriations of earnings shall state the following matters:
+<details><summary>Amendment history</summary>
 
-- (a) the opening balance of retained earnings:
-- (b) any adjustment of retained earnings relating to any preceding financial year:
-- (c) transfers to and from any reserve account:
-- (d) distributions of earnings by way of dividends in respect of fixed capital shares, showing separately the amount of dividends in respect of each class of shares:
-- (e) the closing balance of retained earnings, identifying separately, if the equity method of accounting has been used, that portion of the closing balance of retained earnings that relates to associated bodies corporate.
+- Regulation 24: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+*\[Revoked\]*
 
 ### Statement of financial position
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Heading: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -423,270 +354,177 @@ Each revenue and appropriation account dealing with appropriations of earnings s
 
 #### 25 Fixed capital and reserves
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of fixed capital and reserves:
-- (b) in respect of each class of fixed capital share—
-  - (i) a brief description of the shares, together with a statement of any voting rights, predetermined dividend rate, and the conversion rights relating to the shares:
-  - (ii) the number of fixed capital shares allotted and still outstanding, the amounts credited as paid up in respect of the shares, and details of any changes in that number or those amounts that occurred during the financial year:
-  - (iii) the total nominal value of fixed capital shares in each class that have not been allotted, and, if there are any restrictions upon allotment, particulars of those restrictions:
-- (c) the nature and amount of each capital and revenue reserve (showing separately the amount of reserves or other surpluses arising from any revaluation of assets, and the amount of such reserves relating to associated bodies corporate); and details of changes in each reserve during the financial year:
-- (d) the amount of any cumulative dividends in respect of fixed capital shares that are in arrears.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 25: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 25: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128394"></a>
 
 #### 26 Minority interests
 
-Each statement of financial position shall state the amount of capital and reserves attributable to equity securities that—
-
-- (a) have been issued by subsidiaries of the society; and
-- (b) are not held by members of the group.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 26: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 26: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128395"></a>
 
 #### 27 Deferred taxation
 
-Each statement of financial position shall state the amount of any provision for deferred taxation.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 27: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 27: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128396"></a>
 
 #### 28 Term liabilities
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of term liabilities:
-- (b) the amounts of term liabilities owing to each of the following classes of persons (where material):
-  - (i) associated bodies corporate:
-  - (ii) related bodies corporate:
-  - (iii) directors:
-- (c) the total of securities that are redeemable at the end of a contractual period that is to expire at any time after the first anniversary of the statement of financial position date:
-- (d) an analysis of the term liabilities by annual maturity, showing in respect of each financial year in which term liabilities are repayable, the amounts payable in that year together with a summary of the interest rates on those amounts (where practicable, in the form of a weighted average interest rate) for that year:
-- (e) the amount of the term liabilities that are secured and a brief description of the nature of the security.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Regulation 28(c): amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 28: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128397"></a>
 
 #### 29 Current liabilities
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of current liabilities:
-- (b) in addition (as separate items), such of the following amounts included within that aggregate amount as are material:
-  - (i) the total of trade accounts payable:
-  - (ii) the total of bank loans and overdraft:
-  - (iii) the total of securities that are redeemable during a contractual period that is to expire during the financial year that begins on the day after the statement of financial position date:
-  - (iv) the total of provisions for taxation:
-  - (v) the total of provisions for dividends on fixed capital shares:
-  - (vi) the total of interest accrued on borrowed funds and dividends on shares other than fixed capital shares (except where such amounts are included elsewhere in the financial statements):
-  - (vii) the amount of deferred income (by category) not yet charged to the revenue and appropriation account:
-  - (viii) the amount of each other category of current liability (and a description of those amounts and categories):
-  - (ix) that portion of term liabilities which falls due for repayment during the financial year that begins on the day after the statement of financial position date:
-- (c) the amount (where material) of current liabilities owing to—
-  - (i) associated bodies corporate:
-  - (ii) related bodies corporate:
-  - (iii) directors:
-- (d) the amount of the current liabilities that are secured, and a brief description of the nature of the security.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 29: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Regulation 29(b)(iii): amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Regulation 29(b)(ix): amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 29: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128398"></a>
 
 #### 30 Fixed assets
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of fixed assets:
-- (b) a classification of the fixed assets into the following categories and, in respect of each category, the basis or bases of valuation, the aggregate amount on each basis, and accumulated depreciation shown as a deduction from each aggregate amount:
-  - (i) freehold land and buildings:
-  - (ii) leasehold land and buildings:
-  - (iii) other fixed assets:
-- (c) a brief description of the assets to which paragraph (b)(iii) relates:
-- (d) the aggregate of the latest government valuations of land and buildings; and the cost of any additions to land and buildings subsequent to the relevant valuation.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 30: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 30: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128399"></a>
 
 #### 31 Investments
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of investments:
-- (b) in addition (as separate items), the following amounts included within the aggregate amount in respect of—
-  - (i) the total of investments in subsidiaries (other than in subsidiaries that are incorporated in consolidated financial statements) at cost (less amounts written off) or market values (if ascertainable), whichever is the lesser:
-  - (ii) the total of investments in associated bodies corporate at cost (less amounts written off) or market value (if ascertainable), whichever is the lesser; and, if the equity method of accounting has been adopted, shown separately, the amounts attributed to the total of investments in associated bodies corporate through the use of that method of accounting:
-  - (iii) the total of investments in related bodies corporate at cost (less amounts written off) or market value (if ascertainable), whichever is the lesser:
-  - (iv) where material, the total of securities issued by the Crown or a local authority; and, where this amount is not market value, the total market value:
-  - (v) where material, the total of investments in other bodies corporate that are parties to listing agreements with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988) and, where this amount is not market value, the total market value:
-  - (vi) the aggregate amount of investments in bank balances and deposits with money market dealers (except where included as current assets):
-  - (vii) the total of other investments (separately disclosed and described where material).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 31: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Regulation 31(b)(v): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Regulation 31: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128801"></a>
 
 #### 32 Loans
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of secured loans:
-- (b) the aggregate amount of unsecured loans:
-- (c) such parts of the amounts required by paragraphs (a) and (b) as are attributable to loans made to—
-  - (i) associated bodies corporate:
-  - (ii) related bodies corporate:
-  - (iii) directors.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 32: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 32: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128802"></a>
 
 #### 33 Current assets
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of current assets:
-- (b) in addition (as separate items), such of the amounts included within that aggregate amount as are material and are in respect of—
-  - (i) the aggregate amount of cash, bank balances, and deposits with money market dealers:
-  - (ii) the amount of securities held, and, where this amount is not market value, the total market value:
-  - (iii) the amount of accounts receivable (showing as separate deductions any provisions for income yet to mature and doubtful debts):
-  - (iv) the amount of deferred expenditure, showing a brief description of its nature:
-  - (v) each other category of current assets (and a description of those categories):
-- (c) in respect of the accounts receivable referred to in paragraph (b)(iii), the amounts owing from—
-  - (i) associated bodies corporate:
-  - (ii) related bodies corporate:
-  - (iii) directors.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 33: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 33: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128803"></a>
 
 #### 34 Intangible assets
 
-Each statement of financial position shall state the following matters:
-
-- (a) the aggregate amount of intangible assets:
-- (b) in addition (as separate items), such of the amounts included within that aggregate amount as are material and are in respect of—
-  - (i) goodwill:
-  - (ii) patents and trade marks:
-  - (iii) each other category of intangible assets (with a description of those categories).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 34: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 34: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128804"></a>
 
 #### 35 Other information
 
-Each statement of financial position, by way of a note unless otherwise shown, shall contain—
-
-- (a) a statement showing separately but on a matching basis the amounts of monetary assets receivable, and the amounts of liabilities payable,—
-  - (i) at call or not later than 6 months after the date of the statement of financial position:
-  - (ii) later than 6 months, but not later than 12 months, after that date:
-  - (iii) later than 12 months, but not later than 24 months, after that date:
-  - (iv) later than 24 months, but not later than 60 months, after that date:
-  - (v) later than 60 months after that date:
-- (b) in respect of such of those monetary assets as are amounts receivable—
-  - (i) a statement of the proportion of those assets with repayments in arrears in excess of 3 months:
-  - (ii) a statement of the proportion of those assets owed, in aggregate, by the debtors who owe the 6 largest amounts:
-- (c) a statement of the conditions affecting the use of any disclosed but unused credit facilities available to the society.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 35: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Regulation 35(a)(i): amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 35: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM128805"></a>
 
 #### 36 Commitments and contingent liabilities
 
-Unless otherwise included in the financial statements, the following matters shall be stated by way of a note to those financial statements:
+<details><summary>Amendment history</summary>
 
-- (a) particulars (including the estimated amount and the period of commitment) of any material commitments for capital expenditure:
-- (b) particulars (including the estimated amount and the period of commitment) of any material commitments in respect of leases and hire purchase agreements:
-- (c) a brief description of each material contingent liability and the estimated amount.
+- Regulation 36: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM128806"></a>
 
 #### 37 Currency conventions
 
-Where any amounts have been converted to New Zealand currency for inclusion in a statement of financial position, the following matters shall be stated by way of a note to the financial statements, in respect of each material amount:
-
-- (a) a description of the amount:
-- (b) a statement as to the currency from which it was converted, and the exchange rate used to convert the amount; and the rate (if known) at which the amount will be settled.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 37: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 37: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
+*\[Revoked\]*
+
 ### Statement attached to terminating group account
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM128808"></a>
 
 #### 38 Statement attached to terminating group account
 
-(1) In this regulation, **terminating group account** means the revenue and appropriation account and statement of financial position prepared in respect of each group in a terminating society for the purposes of [section 102](../../../act/public/1965/22-building-societies-act-1965.md#DLM372078) of the Act.
-
-(2) Every terminating society shall, in respect of each terminating group account, complete and attach to the terminating group account a statement in the form specified in [Schedule 4](#DLM128823).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 38(1): amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Regulation 38: revoked, on 1 April 2014, by [section 16(3)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Revoked\]*
 
 ### Annual return
 
@@ -877,24 +715,9 @@ Date:
 
 [r 38(2)](#DLM128808)
 
-- (1) In respect of each share in the group—
-  - (a) the subscription payments are $\[*amount*\] per \[*period*\]:
-  - (b) the ballot benefit is an interest-free loan of $\[*amount*\] for a maximum period of \[*years*\]:
-  - (c) the current cash payment instead of an interest-free loan is $\[*amount*\].
-- (2) At the date of the statement of financial position—
-  - (a) the number of shares eligible to win ballots, including those shares which would be eligible if subscriptions were brought up-to-date but excluding non-contributing and lapsed shares, was \[*number*\]:
-  - (b) the number of clusters remaining in the ballot was \[*number*\].
-- (3) In the last financial year—
-  - (a) the number of ballots held was \[*number*\] and the total amount of interest-free loan money put up for ballot was $\[*amount*\]:
-  - (b) the average number of shares contained in each balloting cluster was \[*number*\]:
-  - (c) the amount of interest-free loan money that was won and could be claimed by ballot winners was $\[*amount*\], and the total number of successful shares was \[*number*\].
-- (4) In respect of groups commenced after 1 January 1961—
-  - (a) of the group's nominal shareholding of \[*number*\] shares, \[*number*\] shares have been issued as ballot participating shares since the group's inception:
-  - (b) the number of shares that have won ballots and been entitled to ballot proceeds total \[*number*\].
-
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form: amended, on 1 October 1997, pursuant to [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Schedule 4: revoked, on 1 April 2014, by [section 16(4)](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -1023,54 +846,27 @@ Date:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 February 1989.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Building Societies Regulations 1989. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Societies Regulations 1989 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 16](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739943)
 
 [Building Societies Amendment Regulations 2012](../2012/118-building-societies-amendment-regulations-2012.md#DLM4481104) (SR 2012/118)
 
