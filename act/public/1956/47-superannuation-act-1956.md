@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 April 2014
 
 **Former title:** Superannuation Act 1956
 
@@ -19,7 +19,7 @@ assent: "1956-10-25"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -113,7 +113,7 @@ An Act to consolidate and amend the law relating to superannuation
 
 **Fund** means the Government Superannuation Fund established under this Act
 
-**Government service** means the service of Her Majesty in respect of the Government of New Zealand, not being honorary service, or service as a member of the House of Representatives within the meaning of [Part 6](#DLM447560); and includes the education service, the health service, and the Cook Islands Public Service and the Niue Public Service; and, subject to [section 2C(3)](#DLM446189), also includes the Tokelau Public Service (in respect of service before or after the commencement of [section 3](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of the Tokelau Amendment Act 1999); and also includes the Western Samoan Public Service in respect of service before the termination on 1 January 1962 of the Trusteeship Agreement for the Territory of Western Samoa; and also includes the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation in those cases where under [section 4](../1961/111-superannuation-amendment-act-1961.md#DLM337542) of the Government Superannuation Fund Amendment Act 1961 it is deemed to be Government service; and also includes service under the State Advances Corporation of New Zealand before as well as after 15 June 1936 (being the date of the commencement of the State Advances Corporation Act 1936); but, subject to subsection (2), does not include service in any of Her Majesty's forces except as a permanent member of the regular forces or a regular serviceman within the meaning of [Part 3](#DLM446995)
+**Government service** means the service of Her Majesty in respect of the Government of New Zealand, not being honorary service, or service as a member of the House of Representatives within the meaning of [Part 6](#DLM447560); and includes the education service, the health service, and the Cook Islands Public Service and the Niue Public Service; and, subject to [section 2C(3)](#DLM446192), also includes the Tokelau Public Service (in respect of service before or after the commencement of [section 3](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of the Tokelau Amendment Act 1999); and also includes the Western Samoan Public Service in respect of service before the termination on 1 January 1962 of the Trusteeship Agreement for the Territory of Western Samoa; and also includes the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation in those cases where under [section 4](../1961/111-superannuation-amendment-act-1961.md#DLM337542) of the Government Superannuation Fund Amendment Act 1961 it is deemed to be Government service; and also includes service under the State Advances Corporation of New Zealand before as well as after 15 June 1936 (being the date of the commencement of the State Advances Corporation Act 1936); but, subject to subsection (2), does not include service in any of Her Majesty's forces except as a permanent member of the regular forces or a regular serviceman within the meaning of [Part 3](#DLM446995)
 
 **Government Superannuation Fund Authority** or **Authority** means the entity established under [section 15A](#DLM446282)
 
@@ -158,7 +158,7 @@ An Act to consolidate and amend the law relating to superannuation
 
 **subsidiary** has the same meaning as in [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
-**Superintendent** means the Superintendent as referred to in [section 2C](#DLM446189) before the date on which the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) receives the Royal assent.
+**Superintendent** means the Superintendent as referred to in [section 2C](#DLM446192) before the date on which the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) receives the Royal assent.
 
 (2) Subject to the consent of the Authority in each case or class of cases, the term **Government service** shall be deemed to include—
 
@@ -759,7 +759,7 @@ The following must from time to time be paid out of the Fund:
 
 (3) *\[Repealed\]*
 
-(4) There are no restrictions on the Authority's investment powers, other than as provided by [sections 15J](#DLM446319), [15K](#DLM446325), and [15O](#DLM446335).
+(4) There are no restrictions on the Authority's investment powers, other than as provided by [sections 15J](#DLM446323), [15K](#DLM446325), and [15O](#DLM446335).
 
 (5) The Authority may not subscribe for, acquire, or hold any shares or other securities issued by a company unless—
 
@@ -961,7 +961,7 @@ The following must from time to time be paid out of the Fund:
 (3) For the purposes of this Act, an entity is controlled by the Fund if—
 
 - (a) the entity is a subsidiary of the Fund; or
-- (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
+- (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); or
 - (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
 (4) This section limits [section 15B(5)(b)](#DLM446287), but does not limit [section 15B(5)(a)](#DLM446287) or [(c)](#DLM446287).
@@ -971,6 +971,7 @@ The following must from time to time be paid out of the Fund:
 <details><summary>Amendment history</summary>
 
 - Section 15K: inserted, on 2 October 2001, by [section 7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 15K(3)(b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 15K(3)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
@@ -8451,7 +8452,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 
 (1) The Authority shall ensure that financial statements for the Fund are prepared in respect of each financial year.
 
-(2) The annual financial statements shall be prepared in accordance with generally accepted accounting practice (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and shall include—
+(2) The annual financial statements shall be prepared in accordance with generally accepted accounting practice (as defined in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013) and shall include—
 
 - (a) a statement of the financial position of the Fund at its balance date:
 - (b) an operating statement reflecting the revenues and expenses of the Fund for the financial year:
@@ -8463,6 +8464,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 
 - Section 93: replaced, on 1 October 1995, by [section 16](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366245) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 93(1): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 93(2): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -8517,7 +8519,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 
 (3) *\[Repealed\]*
 
-1956 No 47 [s 93](#DLM447974); 1989 No 10 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 1989 No 44 [s 44A](../1989/44-public-finance-act-1989.md#DLM162472); 1994 No 18 s 40
+1956 No 47 [s 93](#DLM447974); 1989 No 10 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 1989 No 44 s 44A; 1994 No 18 s 40
 
 <details><summary>Amendment history</summary>
 
@@ -8556,7 +8558,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 - (a) cause the report to be published not later than 3 weeks after receiving it; and
 - (b) arrange for the publication in the *Gazette* of a notice indicating that the report has been so published.
 
-1956 No 47 [s 94](#DLM447989); 1989 No 10 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 1989 No 44 [s 44A](../1989/44-public-finance-act-1989.md#DLM162472); 1994 No 18 s 40
+1956 No 47 [s 94](#DLM447989); 1989 No 10 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 1989 No 44 s 44A; 1994 No 18 s 40
 
 <details><summary>Amendment history</summary>
 
@@ -11945,7 +11947,7 @@ This is a reprint of the Government Superannuation Fund Act 1956 that incorporat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -11954,6 +11956,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
