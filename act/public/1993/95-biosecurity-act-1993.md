@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 February 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 26 August 1993
 
@@ -392,15 +392,15 @@ and includes an acting chief executive
 - Section 2(1) **arrive in New Zealand** paragraph (d): inserted, on 18 September 2012, by [section 4(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **arrive in the EEZ**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **auditor**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) **Authority**: substituted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 2(1) **Authority**: replaced, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) **automated electronic system**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) **biosecurity control area**: substituted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **biosecurity control area**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **biosecurity database**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **biosecurity law**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **border infringement offence**: inserted, on 22 April 2010, by [section 4](../2009/66-biosecurity-amendment-act-2009.md#DLM2307008) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 2(1) **compliance order**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **confine**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) **containment facility**: substituted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **containment facility**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **craft**: replaced, on 18 September 2012, by [section 4(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **craft risk management plan**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **craft risk management standard**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -427,21 +427,21 @@ and includes an acting chief executive
 - Section 2(1) **New Zealand territory**: amended, on 26 November 1997, by [section 2(3)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **official**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **organic material**: replaced, on 18 September 2012, by [section 4(10)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) **organism** paragraph (f): added, on 26 November 1997, by [section 2(3)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **organism** paragraph (f): inserted, on 26 November 1997, by [section 2(3)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **pathway**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **pathway management plan**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **pest**: amended, on 18 September 2012, by [section 4(11)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **pest management plan**: inserted, on 18 September 2012, by [section 4(12)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **pest management strategy and strategy**: repealed, on 18 September 2012, by [section 4(12)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **post-clearance requirements**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) **principal officer**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **principal officer**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **quarantine**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **quarantine facility**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **readiness or response activity**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **regional council**: amended, on 1 November 1995, by [section 36](../1995/41-chatham-islands-council-act-1995.md#DLM368053) of the Chatham Islands Council Act 1995 (1995 No 41).
-- Section 2(1) **restricted organism**: substituted, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **restricted organism**: replaced, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **restricted place**: amended, on 26 November 1997, by [section 2(5)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) **risk goods**: substituted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **risk goods**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **road**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **rule**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **rule**: amended, on 18 September 2012, by [section 4(13)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -449,20 +449,20 @@ and includes an acting chief executive
 - Section 2(1) **small-scale management programme**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **small-scale management programme**: amended, on 18 September 2012, by [section 4(14)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **SPS Agreement**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **territorial sea**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **threatened species**: inserted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) **transitional facility**: substituted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **transitional facility**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **treatment**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) **unauthorised goods**: substituted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unauthorised goods**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **unauthorised goods** paragraph (ca): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **unauthorised goods** paragraph (cb): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **unauthorised goods** paragraph (cc): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **unauthorised goods** paragraph (cd): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **unauthorised goods** paragraph (ce): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **unauthorised goods** paragraph (cf): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) **unitary authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **unwanted organism**: substituted, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unitary authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **unwanted organism**: replaced, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **working day** paragraph (ab): inserted, on 26 November 1997, by [section 2(6)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **working day** paragraph (ac): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **written** or **in writing**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -578,7 +578,7 @@ A provision in this Act that applies in the territorial sea must be interpreted 
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 26 November 1997, by [section 3](../1997/89-biosecurity-amendment-act-1997.md#DLM415919) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 6: replaced, on 26 November 1997, by [section 3](../1997/89-biosecurity-amendment-act-1997.md#DLM415919) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 6(1): amended, on 18 September 2012, by [section 9(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388191) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 6(2): amended, on 18 September 2012, by [section 9(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388191) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -615,14 +615,14 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 <details><summary>Amendment history</summary>
 
-- Section 7: substituted, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7: replaced, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 7(2): amended, on 28 June 2013, by [section 169(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 7(2)(a): amended, on 28 June 2013, by [section 169(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2)(a): amended, on 8 July 2003, by [section 4(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(5): amended, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 7(5): amended, on 8 July 2003, by [section 4(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 7(6): added, on 8 July 2003, by [section 4(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(6): inserted, on 8 July 2003, by [section 4(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -774,7 +774,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 26 November 1997, by [section 5](../1997/89-biosecurity-amendment-act-1997.md#DLM415926) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 9: replaced, on 26 November 1997, by [section 5](../1997/89-biosecurity-amendment-act-1997.md#DLM415926) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 9(1)(b): repealed, on 18 September 2012, by [section 10(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388192) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 9(1)(ca): inserted, on 18 September 2012, by [section 10(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388192) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 9(1)(cb): inserted, on 18 September 2012, by [section 10(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388192) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -829,7 +829,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 26 November 1997, by [section 7](../1997/89-biosecurity-amendment-act-1997.md#DLM415930) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 11: replaced, on 26 November 1997, by [section 7](../1997/89-biosecurity-amendment-act-1997.md#DLM415930) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 11(2): amended, on 7 May 1999, by [section 2](../1999/29-biosecurity-amendment-act-1999.md#DLM23929) of the Biosecurity Amendment Act 1999 (1999 No 29).
 
 </details>
@@ -932,7 +932,7 @@ that the responsible Minister reasonably requires.
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 26 November 1997, by [section 8](../1997/89-biosecurity-amendment-act-1997.md#DLM415932) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 13: replaced, on 26 November 1997, by [section 8](../1997/89-biosecurity-amendment-act-1997.md#DLM415932) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 13(1)(a): replaced, on 18 September 2012, by [section 14(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388203) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 13(1)(b): replaced, on 18 September 2012, by [section 14(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388203) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 13(1)(c): replaced, on 18 September 2012, by [section 14(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388203) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -948,11 +948,11 @@ that the responsible Minister reasonably requires.
 
 #### 14 Powers of territorial authorities
 
-Every territorial authority has power to—
+Every territorial authority has power—
 
-- (a) take any action any natural person could take under [Part 5](#DLM315367):
-- (b) act as a management agency under a pest management plan or a pathway management plan:
-- (c) take any action provided for or required by a pest management plan or a pathway management plan:
+- (a) to take any action any natural person could take under [Part 5](#DLM315367):
+- (b) to act as a management agency under a pest management plan or a pathway management plan:
+- (c) to take any action provided for or required by a pest management plan or a pathway management plan:
 - (d) if, and only if,—
   - (i) a pest management plan or a pathway management plan provides for certain actions to be taken; but does not expressly provide for them to be taken by territorial authorities, territorial authorities of a class or description to which the authority belongs, or the authority; and
   - (ii) the management agency for the plan agrees with the authority that the authority will take those actions and the agency will meet the authority's costs in doing so,—
@@ -967,21 +967,21 @@ Every territorial authority has power to—
   to make contributions towards the costs of the implementation of the plan, to make such contributions (from the authority's general funds or from any fund dedicated for the purpose):
 
 - (db) to set and assess rates under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) for the purpose of making any contributions that the authority is empowered by paragraph (da) to make:
-- (e) gather information, keep records, undertake research, or do any other similar thing, if doing so is necessary or desirable to enable it to act effectively under this Act:
-- (f) perform or exercise any function, power, or duty whose performance or exercise is for the time being transferred to it under [section 15](#DLM315259):
-- (g) perform or exercise any other function, power, or duty conferred on it by this Act.
+- (e) to gather information, keep records, undertake research, or do any other similar thing, if doing so is necessary or desirable to enable it to act effectively under this Act:
+- (f) to perform or exercise any function, power, or duty whose performance or exercise is for the time being transferred to it under [section 15](#DLM315259):
+- (g) to perform or exercise any other function, power, or duty conferred on it by this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(b): amended, on 18 September 2012, by [section 15(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388204) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(c): amended, on 18 September 2012, by [section 15(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388204) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 14(d): substituted, on 1 July 1994, by [section 3](../1994/24-biosecurity-amendment-act-1994.md#DLM331026) of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(d): replaced, on 1 July 1994, by [section 3](../1994/24-biosecurity-amendment-act-1994.md#DLM331026) of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 14(d)(i): amended, on 18 September 2012, by [section 15(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388204) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(d)(ii): amended, on 18 September 2012, by [section 15(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388204) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(da): inserted, on 1 July 1994, by [section 3](../1994/24-biosecurity-amendment-act-1994.md#DLM331026) of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 14(da): amended, on 18 September 2012, by [section 15(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388204) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(da): amended, on 18 September 2012, by [section 15(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388204) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 14(db): substituted, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(db): replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -1028,7 +1028,7 @@ accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 26 November 1997, by [section 9(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415934) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 15(1)(a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 15(1)(a): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 15(1)(b): amended, on 18 September 2012, by [section 16(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388205) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 15(1)(c): amended, on 18 September 2012, by [section 16(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388205) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 15(2)(a): amended, on 18 September 2012, by [section 16(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388205) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -1234,7 +1234,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 26 November 1997, by [section 12(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Heading: replaced, on 26 November 1997, by [section 12(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM415939) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -1753,7 +1753,7 @@ An operator, or the person in charge, of a craft to which a craft risk managemen
 
 <details><summary>Amendment history</summary>
 
-- Section 25: substituted, on 26 November 1997, by [section 14](../1997/89-biosecurity-amendment-act-1997.md#DLM415942) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 25: replaced, on 26 November 1997, by [section 14](../1997/89-biosecurity-amendment-act-1997.md#DLM415942) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 25(2): replaced, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 25(3): replaced, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 25(4): inserted, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -1865,7 +1865,7 @@ any inspector may authorise that organism to go to that containment facility.
 
 <details><summary>Amendment history</summary>
 
-- Section 28: substituted, on 29 July 1998, by [section 130](../1997/89-biosecurity-amendment-act-1997.md#DLM417047) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 28: replaced, on 29 July 1998, by [section 130](../1997/89-biosecurity-amendment-act-1997.md#DLM417047) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 28(1A): inserted, on 9 April 2008, by [section 7](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147719) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 
 </details>
@@ -1926,7 +1926,7 @@ any inspector may authorise that organism to go to that containment facility.
 
 <details><summary>Amendment history</summary>
 
-- Section 29: substituted, on 26 November 1997, by [section 16](../1997/89-biosecurity-amendment-act-1997.md#DLM415945) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 29: replaced, on 26 November 1997, by [section 16](../1997/89-biosecurity-amendment-act-1997.md#DLM415945) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2045,7 +2045,7 @@ to—
 
 <details><summary>Amendment history</summary>
 
-- Section 31(1): substituted, on 1 August 1996, by section 2 of the Biosecurity Amendment Act (No 2) 1996 (1996 No 78).
+- Section 31(1): replaced, on 1 August 1996, by section 2 of the Biosecurity Amendment Act (No 2) 1996 (1996 No 78).
 - Section 31(1)(d): replaced, on 18 September 2012, by [section 27](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388235) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 31(1)(e): inserted, on 18 September 2012, by [section 27](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388235) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -2064,12 +2064,11 @@ to—
 (2) Before exercising a power conferred by subsection (1), the person who proposes to exercise the power shall consult the chief executives of—
 
 - (a) the New Zealand Customs Service; and
-- (b) the Ministry of Agriculture and Forestry.
+- (b) the Ministry for Primary Industries.
 
 <details><summary>Amendment history</summary>
 
 - Section 32(2)(a): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 32(2)(b): amended, on 1 March 1998, pursuant to [section 5(1)(d)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
 </details>
 
@@ -2251,7 +2250,7 @@ Any person who moves risk goods within a biosecurity control area shall comply w
 
 <details><summary>Amendment history</summary>
 
-- Section 37: substituted, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 37: replaced, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -2407,7 +2406,7 @@ the Director-General may approve the place as a transitional facility for the pu
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 26 November 1997, by [section 20](../1997/89-biosecurity-amendment-act-1997.md#DLM415956) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39: replaced, on 26 November 1997, by [section 20](../1997/89-biosecurity-amendment-act-1997.md#DLM415956) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39 heading: replaced, on 18 September 2012, by [section 33(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(1): replaced, on 18 September 2012, by [section 33(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(1A): inserted, on 18 September 2012, by [section 33(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -2475,7 +2474,7 @@ the Director-General may approve the place as a transitional facility for the pu
 
 <details><summary>Amendment history</summary>
 
-- Section 40: substituted, on 26 November 1997, by [section 21](../1997/89-biosecurity-amendment-act-1997.md#DLM415958) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 40: replaced, on 26 November 1997, by [section 21](../1997/89-biosecurity-amendment-act-1997.md#DLM415958) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 40 heading: replaced, on 18 September 2012, by [section 34(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(1): amended, on 18 September 2012, by [section 34(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3): replaced, on 18 September 2012, by [section 34(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -2975,7 +2974,7 @@ The purpose of this Part is to provide for the continuous monitoring of New Zeal
 
 <details><summary>Amendment history</summary>
 
-- Section 44: substituted, on 8 July 2003, by [section 6](../2003/38-biosecurity-amendment-act-2003.md#DLM199737) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 44: replaced, on 8 July 2003, by [section 6](../2003/38-biosecurity-amendment-act-2003.md#DLM199737) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -3000,7 +2999,7 @@ The purpose of this Part is to provide for the continuous monitoring of New Zeal
 
 - Section 45(1): repealed, on 26 November 1997, by [section 35(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM415979) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 45(3): amended, on 18 September 2012, by [section 37](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388248) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 45(5): added, on 29 July 1998, by [section 132](../1997/89-biosecurity-amendment-act-1997.md#DLM417049) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 45(5): inserted, on 29 July 1998, by [section 132](../1997/89-biosecurity-amendment-act-1997.md#DLM417049) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3059,7 +3058,7 @@ shall without unreasonable delay report to the chief technical officer its prese
 
 <details><summary>Amendment history</summary>
 
-- Section 48(1): substituted, on 26 November 1997, by [section 25](../1997/89-biosecurity-amendment-act-1997.md#DLM415964) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 48(1): replaced, on 26 November 1997, by [section 25](../1997/89-biosecurity-amendment-act-1997.md#DLM415964) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 48(1A): inserted, on 26 November 1997, by [section 25](../1997/89-biosecurity-amendment-act-1997.md#DLM415964) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
@@ -3093,9 +3092,9 @@ Any information acquired by a chief technical officer under this Part may be pub
 
 <details><summary>Amendment history</summary>
 
-- Section 50(1): substituted, on 26 November 1997, by [section 26(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 50(4): substituted, on 26 November 1997, by [section 26(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 50(5): added, on 26 November 1997, by [section 26(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(1): replaced, on 26 November 1997, by [section 26(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(4): replaced, on 26 November 1997, by [section 26(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(5): inserted, on 26 November 1997, by [section 26(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415965) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3137,7 +3136,7 @@ No person shall knowingly communicate, cause to be communicated, release, or cau
 - Section 52: amended, on 26 November 1997, by [section 27(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 52(a): amended, on 18 September 2012, by [section 38(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388249) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 52(c): amended, on 18 September 2012, by [section 38(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388249) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 52(d): added, on 26 November 1997, by [section 27(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 52(d): inserted, on 26 November 1997, by [section 27(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -3159,9 +3158,9 @@ No person shall knowingly communicate, cause to be communicated, release, or cau
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1): substituted, on 26 November 1997, by [section 28(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 53(2): substituted, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 53(3): added, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(1): replaced, on 26 November 1997, by [section 28(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(2): replaced, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(3): inserted, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -5458,13 +5457,7 @@ A management agency must not spend funds to meet the costs of implementing a pla
 
 (5) The purpose of the audit is to ascertain the matters of fact that are in dispute, to the extent to which it is practicable to ascertain them, and report them to the arbitrator, the persons involved, and the Minister.
 
-(6) A person is qualified for appointment as an auditor only if the person is—
-
-- (a) a chartered accountant within the meaning of the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363); or
-- (b) a member, fellow, or associate of an association of accountants that is—
-  - (i) constituted in a Commonwealth country outside New Zealand; and
-  - (ii) approved to audit company financial statements by the Minister of the Crown responsible under a warrant or as authorised by the Prime Minister for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569); and
-  - (iii) named as approved under subparagraph (ii) in a notice published in the *Gazette* and current at the time of the appointment.
+(6) No person is qualified for appointment as an auditor unless the person is a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (7) No officer or employee of any of the following may be appointed an auditor:
 
@@ -5477,6 +5470,7 @@ A management agency must not spend funds to meet the costs of implementing a pla
 <details><summary>Amendment history</summary>
 
 - Section 100P: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100P(6): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -6041,13 +6035,7 @@ The purpose of this Part is to provide a framework that enables the government a
 
 (5) The purpose of the audit is to ascertain the matters of fact that are in dispute, to the extent to which it is practicable to ascertain them, and report them to the arbitrator, the persons involved, and the Minister.
 
-(6) A person is qualified for appointment as an auditor only if the person is—
-
-- (a) a chartered accountant within the meaning of the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363); or
-- (b) a member, fellow, or associate of an association of accountants that is—
-  - (i) constituted in a Commonwealth country outside New Zealand; and
-  - (ii) approved to audit company financial statements by the Minister of the Crown responsible under a warrant or as authorised by the Prime Minister for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569); and
-  - (iii) named as approved under subparagraph (ii) in a notice published in the *Gazette* and current at the time of the appointment.
+(6) No person is qualified for appointment as an auditor unless the person is a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (7) No officer or employee of any of the following may be appointed an auditor:
 
@@ -6060,6 +6048,7 @@ The purpose of this Part is to provide a framework that enables the government a
 <details><summary>Amendment history</summary>
 
 - Section 100ZF: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100ZF(6): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -6157,10 +6146,10 @@ The purpose of this Part is to provide a framework that enables the government a
 
 <details><summary>Amendment history</summary>
 
-- Section 101(2): substituted, on 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 101(2): replaced, on 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 101(2A): inserted, on 8 July 2003, by [section 11](../2003/38-biosecurity-amendment-act-2003.md#DLM199743) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 101(3): added, on 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 101(4): added, on 15 December 2005, by [section 3](../2005/91-biosecurity-amendment-act-2005.md#DLM361113) of the Biosecurity Amendment Act 2005 (2005 No 91).
+- Section 101(3): inserted, on 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 101(4): inserted, on 15 December 2005, by [section 3](../2005/91-biosecurity-amendment-act-2005.md#DLM361113) of the Biosecurity Amendment Act 2005 (2005 No 91).
 
 </details>
 
@@ -6178,10 +6167,10 @@ The purpose of this Part is to provide a framework that enables the government a
 
 <details><summary>Amendment history</summary>
 
-- Section 102(1): substituted, on 26 November 1997, by [section 67](../1997/89-biosecurity-amendment-act-1997.md#DLM416549) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 102(1): replaced, on 26 November 1997, by [section 67](../1997/89-biosecurity-amendment-act-1997.md#DLM416549) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 102(1A): inserted, on 8 July 2003, by [section 12](../2003/38-biosecurity-amendment-act-2003.md#DLM199744) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 102(2): amended, on 27 March 2008, by [section 4](../2008/6-biosecurity-amendment-act-2008.md#DLM1207823) of the Biosecurity Amendment Act 2008 (2008 No 6).
-- Section 102(3): added, on 15 December 2005, by [section 4](../2005/91-biosecurity-amendment-act-2005.md#DLM361114) of the Biosecurity Amendment Act 2005 (2005 No 91).
+- Section 102(3): inserted, on 15 December 2005, by [section 4](../2005/91-biosecurity-amendment-act-2005.md#DLM361114) of the Biosecurity Amendment Act 2005 (2005 No 91).
 
 </details>
 
@@ -6220,16 +6209,16 @@ but may not accredit a person for a particular function unless satisfied that th
 
 <details><summary>Amendment history</summary>
 
-- Section 103(1): substituted, on 26 November 1997, by [section 68(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(1): replaced, on 26 November 1997, by [section 68(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(1)(b): amended, on 18 September 2012, by [section 40(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388401) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 103(2): substituted, on 26 November 1997, by [section 68(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(2): replaced, on 26 November 1997, by [section 68(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(2)(b): amended, on 18 September 2012, by [section 40(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388401) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 103(3): amended, on 18 September 2012, by [section 40(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388401) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 103(3): amended, on 26 November 1997, by [section 68(2)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(4): amended, on 8 July 2003, by [section 13(1)(a)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(5): amended, on 8 July 2003, by [section 13(1)(b)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(6): amended, on 26 November 1997, by [section 68(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 103(7): substituted, on 8 July 2003, by [section 13(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 103(7): replaced, on 8 July 2003, by [section 13(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(7): amended, on 18 September 2012, by [section 40(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388401) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -6246,7 +6235,7 @@ but may not accredit a person for a particular function unless satisfied that th
 
 <details><summary>Amendment history</summary>
 
-- Section 104: substituted, on 26 November 1997, by [section 69](../1997/89-biosecurity-amendment-act-1997.md#DLM416551) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 104: replaced, on 26 November 1997, by [section 69](../1997/89-biosecurity-amendment-act-1997.md#DLM416551) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 104(1): amended, on 8 July 2003, by [section 14(a)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 104(1): amended, on 8 July 2003, by [section 14(b)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 104(3): amended, on 8 July 2003, by [section 14(c)](../2003/38-biosecurity-amendment-act-2003.md#DLM199746) of the Biosecurity Amendment Act 2003 (2003 No 38).
@@ -6272,7 +6261,7 @@ but may not accredit a person for a particular function unless satisfied that th
 
 <details><summary>Amendment history</summary>
 
-- Section 105(1): substituted, on 15 December 2005, by [section 5](../2005/91-biosecurity-amendment-act-2005.md#DLM361115) of the Biosecurity Amendment Act 2005 (2005 No 91).
+- Section 105(1): replaced, on 15 December 2005, by [section 5](../2005/91-biosecurity-amendment-act-2005.md#DLM361115) of the Biosecurity Amendment Act 2005 (2005 No 91).
 
 </details>
 
@@ -6467,7 +6456,7 @@ but may not accredit a person for a particular function unless satisfied that th
 
 <details><summary>Amendment history</summary>
 
-- Section 106(2): added, on 26 November 1997, by [section 71](../1997/89-biosecurity-amendment-act-1997.md#DLM416555) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 106(2): inserted, on 26 November 1997, by [section 71](../1997/89-biosecurity-amendment-act-1997.md#DLM416555) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -6629,12 +6618,12 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 - Section 109(1)(a): amended, on 26 November 1997, by [section 73(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(a): amended, on 26 November 1997, by [section 73(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 109(1)(a)(iii): substituted, on 26 November 1997, by [section 73(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 109(1)(a)(iii): replaced, on 26 November 1997, by [section 73(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(a)(iv): repealed, on 26 November 1997, by [section 73(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(b): amended, on 26 November 1997, by [section 73(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(b): amended, on 26 November 1997, by [section 73(d)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(b)(ii): amended, on 18 September 2012, by [section 44(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388413) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 109(1)(c): added, on 8 July 2003, by [section 16(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199748) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 109(1)(c): inserted, on 8 July 2003, by [section 16(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199748) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 109(1)(c): amended, on 18 September 2012, by [section 44(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388413) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 109(2): amended, on 26 November 1997, by [section 73(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(2)(b): amended, on 26 November 1997, by [section 73(e)](../1997/89-biosecurity-amendment-act-1997.md#DLM416557) of the Biosecurity Amendment Act 1997 (1997 No 89).
@@ -6664,7 +6653,7 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 <details><summary>Amendment history</summary>
 
-- Section 110: substituted, on 8 July 2003, by [section 17](../2003/38-biosecurity-amendment-act-2003.md#DLM199749) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 110: replaced, on 8 July 2003, by [section 17](../2003/38-biosecurity-amendment-act-2003.md#DLM199749) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 110(1): replaced, on 1 October 2012, by [section 203(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 110(2): amended, on 1 October 2012, by [section 203(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 110(4): inserted, on 1 October 2012, by [section 203(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -6744,7 +6733,7 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 
 <details><summary>Amendment history</summary>
 
-- Section 112: substituted, on 26 November 1997, by [section 76](../1997/89-biosecurity-amendment-act-1997.md#DLM416560) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 112: replaced, on 26 November 1997, by [section 76](../1997/89-biosecurity-amendment-act-1997.md#DLM416560) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 112(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 112(1)(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 112(1)(a)(ii): amended, on 1 October 2012, by [section 203(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -6815,8 +6804,8 @@ An inspector or authorised person who has lawfully entered a place under [sectio
 
 - Section 114A: inserted, on 26 November 1997, by [section 78](../1997/89-biosecurity-amendment-act-1997.md#DLM416564) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 114A(5): amended, on 8 July 2003, by [section 18(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 114A(6): added, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 114A(7): added, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(6): inserted, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(7): inserted, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -6860,7 +6849,7 @@ to assist in the exercise of the power.
 
 <details><summary>Amendment history</summary>
 
-- Section 116: substituted, on 26 November 1997, by [section 80](../1997/89-biosecurity-amendment-act-1997.md#DLM416567) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 116: replaced, on 26 November 1997, by [section 80](../1997/89-biosecurity-amendment-act-1997.md#DLM416567) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 116(1): amended, on 20 September 2007, by [section 5](../2007/41-biosecurity-amendment-act-2007.md#DLM968027) of the Biosecurity Amendment Act 2007 (2007 No 41).
 
 </details>
@@ -7033,7 +7022,7 @@ to assist in the exercise of the power.
 - Section 121(4)(a): replaced, on 18 September 2012, by [section 49(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(4)(b)(i): amended, on 18 September 2012, by [section 49(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(4)(b)(ii): amended, on 8 July 2003, by [section 19(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 121(5): added, on 8 July 2003, by [section 19(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 121(5): inserted, on 8 July 2003, by [section 19(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -7100,7 +7089,7 @@ to assist in the exercise of the power.
 
 <details><summary>Amendment history</summary>
 
-- Section 122: substituted, on 26 November 1997, by [section 83](../1997/89-biosecurity-amendment-act-1997.md#DLM416574) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 122: replaced, on 26 November 1997, by [section 83](../1997/89-biosecurity-amendment-act-1997.md#DLM416574) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 122(3): inserted, on 18 September 2012, by [section 52](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388424) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -7161,7 +7150,7 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 <details><summary>Amendment history</summary>
 
-- Section 126: substituted, on 26 November 1997, by [section 85](../1997/89-biosecurity-amendment-act-1997.md#DLM416577) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 126: replaced, on 26 November 1997, by [section 85](../1997/89-biosecurity-amendment-act-1997.md#DLM416577) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 126(1): amended, on 18 September 2012, by [section 53(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 126(1): amended, on 18 September 2012, by [section 53(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 126(2)(a): amended, on 18 September 2012, by [section 53(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -7285,10 +7274,10 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 <details><summary>Amendment history</summary>
 
-- Section 130(1): substituted, on 26 November 1997, by [section 89(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 130(1): replaced, on 26 November 1997, by [section 89(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(2): amended, on 26 November 1997, by [section 89(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(4A): inserted, on 26 November 1997, by [section 89(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 130(5): substituted, on 8 July 2003, by [section 22](../2003/38-biosecurity-amendment-act-2003.md#DLM199755) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 130(5): replaced, on 8 July 2003, by [section 22](../2003/38-biosecurity-amendment-act-2003.md#DLM199755) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
 
@@ -7318,7 +7307,7 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 <details><summary>Amendment history</summary>
 
 - Section 131(2): amended, on 8 July 2003, by [section 23](../2003/38-biosecurity-amendment-act-2003.md#DLM199756) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 131(3)(b): substituted, on 26 November 1997, by [section 90](../1997/89-biosecurity-amendment-act-1997.md#DLM416583) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 131(3)(b): replaced, on 26 November 1997, by [section 90](../1997/89-biosecurity-amendment-act-1997.md#DLM416583) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -7381,14 +7370,14 @@ for the purpose of exercising the powers conferred by subsection (8).
 
 <details><summary>Amendment history</summary>
 
-- Section 132(2): substituted, on 26 November 1997, by [section 91(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 132(2): replaced, on 26 November 1997, by [section 91(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 132(2)(a): amended, on 18 September 2012, by [section 55(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388426) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 132(2)(d)(i): amended, on 18 September 2012, by [section 55(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388426) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 132(2)(d)(ii): amended, on 18 September 2012, by [section 55(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388426) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 132(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 132(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 132(7): amended, on 26 November 1997, by [section 91(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 132(8): substituted, on 26 November 1997, by [section 91(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 132(8): replaced, on 26 November 1997, by [section 91(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 132(8): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 132(8A): inserted, on 26 November 1997, by [section 91(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 132(8B): inserted, on 26 November 1997, by [section 91(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416584) of the Biosecurity Amendment Act 1997 (1997 No 89).
@@ -7426,7 +7415,7 @@ A declaration of a restricted place or a controlled area shall remain in force u
 <details><summary>Amendment history</summary>
 
 - Section 134(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 134(1)(b): substituted, on 8 July 2003, by [section 24](../2003/38-biosecurity-amendment-act-2003.md#DLM199757) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 134(1)(b): replaced, on 8 July 2003, by [section 24](../2003/38-biosecurity-amendment-act-2003.md#DLM199757) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 134(1A): inserted, on 26 November 1997, by [section 92(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 134(2): amended, on 26 November 1997, by [section 92(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 134(3): amended, on 26 November 1997, by [section 92(3)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of the Biosecurity Amendment Act 1997 (1997 No 89).
@@ -7524,6 +7513,12 @@ it shall be deemed to have been revoked with the close of 30 June in that next y
 
 it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
 
+2015-07-01
+
+[Biosecurity (System Entry Levy) (Border Processing––Trade Single Window) Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md)
+
+This Order deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 138(1)(b): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -7569,7 +7564,7 @@ The Minister shall not recommend the making of an order under [section 137](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Section 140(2)(d): added, on 26 November 1997, by [section 93](../1997/89-biosecurity-amendment-act-1997.md#DLM416586) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140(2)(d): inserted, on 26 November 1997, by [section 93](../1997/89-biosecurity-amendment-act-1997.md#DLM416586) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -7648,7 +7643,7 @@ For the purpose of ascertaining whether or not an order under [section 137](#DLM
 
 (2) While an order under [section 137](#DLM316373) is in force, the Minister may, if an arbitrator has been appointed to resolve a dispute, appoint an auditor to conduct an audit of all or any of the persons involved in the dispute.
 
-(3) No person is qualified for appointment as an auditor unless the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Companies Act 1993](105-companies-act-1993.md#DLM319569), by notice published in the *Gazette*.
+(3) No person is qualified for appointment as an auditor unless the person is a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (4) No officer or employee of any of the following persons or organisations may be appointed an auditor:
 
@@ -7663,7 +7658,7 @@ For the purpose of ascertaining whether or not an order under [section 137](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 141B: inserted, on 26 November 1997, by [section 95](../1997/89-biosecurity-amendment-act-1997.md#DLM416589) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 141B(3): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 141B(3): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -8598,7 +8593,7 @@ they shall be deemed to have been revoked with the close of 31 December in the y
 
 <details><summary>Amendment history</summary>
 
-- Section 152: substituted, on 26 November 1997, by [section 100](../1997/89-biosecurity-amendment-act-1997.md#DLM417000) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 152: replaced, on 26 November 1997, by [section 100](../1997/89-biosecurity-amendment-act-1997.md#DLM417000) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
 
@@ -8833,7 +8828,7 @@ An appeal under [section 154E or 154F](#DLM4759446) has the following effects:
 
 (1) The Director-General may apply to the High Court for an order that a person pay the Crown a pecuniary penalty under this Act.
 
-(2) The Court may make the order if it is satisfied that the person failed to comply with—
+(2) The court may make the order if it is satisfied that the person failed to comply with—
 
 - (a) [section 16A](#DLM4757512):
 - (b) [section 16B](#DLM4757513):
@@ -8856,7 +8851,7 @@ An appeal under [section 154E or 154F](#DLM4759446) has the following effects:
   - (i) a requirement in regulations:
   - (ii) a requirement in a rule.
 
-(3) The Court must not make the order if the person satisfies the Court—
+(3) The court must not make the order if the person satisfies the Court—
 
 - (a) that the failure was necessary for the purpose of—
   - (i) saving or protecting life or health, preventing serious damage to property, or avoiding an actual or likely adverse effect on human health or a natural and physical resource; and
@@ -8871,7 +8866,7 @@ An appeal under [section 154E or 154F](#DLM4759446) has the following effects:
 
 (4) The standard of proof in proceedings under this section is the standard of proof that applies in civil proceedings.
 
-(5) The Director-General may apply for an order of the Court to obtain discovery and administer interrogatories.
+(5) The Director-General may apply for an order of the court to obtain discovery and administer interrogatories.
 
 <details><summary>Amendment history</summary>
 
@@ -8907,7 +8902,7 @@ An appeal under [section 154E or 154F](#DLM4759446) has the following effects:
 
 #### 154J Amount
 
-(1) In determining the appropriate amount of a pecuniary penalty under [section 154H](#DLM4759450), the Court must have regard to all relevant matters, including—
+(1) In determining the appropriate amount of a pecuniary penalty under [section 154H](#DLM4759450), the court must have regard to all relevant matters, including—
 
 - (a) the nature and extent of the contravention:
 - (b) the nature and extent of loss or damage caused to a person, human health, or a natural and physical resource as a result of the contravention:
@@ -8916,19 +8911,19 @@ An appeal under [section 154E or 154F](#DLM4759446) has the following effects:
 - (e) the steps taken by the person to bring the contravention to the attention of the appropriate authority:
 - (f) the steps taken by the person to avoid, remedy, or mitigate the effects of the contravention.
 
-(2) Subsections (3) to (7) state the limits on the amounts of pecuniary penalty that the Court may order.
+(2) Subsections (3) to (7) state the limits on the amounts of pecuniary penalty that the court may order.
 
 (3) For an individual, the limit is $500,000.
 
 (4) For a body corporate,—
 
 - (a) subsection (5) states the limit that applies if—
-  - (i) the Court is satisfied that the contravention occurred in the course of producing a commercial gain; and
+  - (i) the court is satisfied that the contravention occurred in the course of producing a commercial gain; and
   - (ii) the commercial gain can be readily ascertained:
 - (b) subsection (6) states the limit that applies if—
-  - (i) the Court is satisfied that the contravention occurred in the course of producing a commercial gain; and
+  - (i) the court is satisfied that the contravention occurred in the course of producing a commercial gain; and
   - (ii) the commercial gain cannot be readily ascertained:
-- (c) subsection (7) states the limit that applies if the Court is not satisfied that the contravention occurred in the course of producing a commercial gain.
+- (c) subsection (7) states the limit that applies if the court is not satisfied that the contravention occurred in the course of producing a commercial gain.
 
 (5) For the purposes of subsection (4)(a), the limit is the greater of—
 
@@ -8952,7 +8947,7 @@ An appeal under [section 154E or 154F](#DLM4759446) has the following effects:
 
 #### 154K Other orders instead of or in addition to pecuniary penalty order
 
-In proceedings under [section 154H](#DLM4759450), the Court may, instead of or in addition to making a pecuniary penalty order, make—
+In proceedings under [section 154H](#DLM4759450), the court may, instead of or in addition to making a pecuniary penalty order, make—
 
 - (a) an order that the person mitigate or remedy any adverse effects, on persons or a natural and physical resource, that are caused by or on behalf of the person:
 - (b) an order that the person mitigate or remedy any adverse effects, on persons or a natural and physical resource, that relate to land owned or occupied by the person:
@@ -9314,7 +9309,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 <details><summary>Amendment history</summary>
 
-- Section 157: substituted, on 26 November 1997, by [section 103](../1997/89-biosecurity-amendment-act-1997.md#DLM417005) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 157: replaced, on 26 November 1997, by [section 103](../1997/89-biosecurity-amendment-act-1997.md#DLM417005) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 157(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(1): amended, on 18 September 2012, by [section 67(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(2): amended, on 18 September 2012, by [section 67(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -9328,7 +9323,6 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 157(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(7): amended, on 18 September 2012, by [section 67(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(7): amended, on 22 April 2010, by [section 5](../2009/66-biosecurity-amendment-act-2009.md#DLM2307015) of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 157(7): amended, on 7 May 1999, by [section 3](../1999/29-biosecurity-amendment-act-1999.md#DLM23930) of the Biosecurity Amendment Act 1999 (1999 No 29).
 
 </details>
 
@@ -9380,7 +9374,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 <details><summary>Amendment history</summary>
 
-- Section 159 heading: substituted, on 22 April 2010, by [section 6(1)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159 heading: replaced, on 22 April 2010, by [section 6(1)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159 heading: amended, on 18 September 2012, by [section 69(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1): replaced, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1A): inserted, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -9389,7 +9383,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 159(1C): inserted, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2): amended, on 18 September 2012, by [section 69(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 159(3)(b): substituted, on 22 April 2010, by [section 6(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159(3)(b): replaced, on 22 April 2010, by [section 6(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
 
 </details>
 
@@ -9453,14 +9447,14 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 <details><summary>Amendment history</summary>
 
 - Section 159A: inserted, on 7 May 1999, by [section 4](../1999/29-biosecurity-amendment-act-1999.md#DLM23931) of the Biosecurity Amendment Act 1999 (1999 No 29).
-- Section 159A heading: substituted, on 22 April 2010, by [section 7(1)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159A heading: replaced, on 22 April 2010, by [section 7(1)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(1): replaced, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): inserted, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159A(1B): inserted, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 159A(4)(b): substituted, on 22 April 2010, by [section 7(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 159A(6): substituted, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 159A(7): substituted, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(4)(b): replaced, on 22 April 2010, by [section 7(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159A(6): replaced, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(7): replaced, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 159A(8): repealed, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
@@ -9593,7 +9587,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 <details><summary>Amendment history</summary>
 
-- Section 161: substituted, on 26 November 1997, by [section 105](../1997/89-biosecurity-amendment-act-1997.md#DLM417009) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 161: replaced, on 26 November 1997, by [section 105](../1997/89-biosecurity-amendment-act-1997.md#DLM417009) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 161(2)(a)(i): amended, on 18 September 2012, by [section 72(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(a)(ii): amended, on 18 September 2012, by [section 72(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(d)(ii): amended, on 18 September 2012, by [section 72(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -10406,7 +10400,7 @@ from any requirement of those regulations, or any other regulations made under t
 
 #### 170 Savings of Plants Act 1970 for limited administrative purposes
 
-Notwithstanding [section 167(1)](#DLM316768) of this Act, the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) shall continue in full effect to the extent necessary for the proper administration of [sections 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of that Act in relation to the export of plants.
+Notwithstanding [section 167(1)](#DLM316768) of this Act, the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) shall continue in full effect to the extent necessary for the proper administration of [sections 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of that Act in relation to the export of plants.
 
 <details><summary>Amendment history</summary>
 
@@ -10455,7 +10449,7 @@ Every regulation specified in [Schedule 7](#DLM317147) made under an enactment r
 - Section 174(1): amended, on 1 October 1993, by section 2(1)(a) of the Biosecurity Amendment Act 1993 (1993 No 129).
 - Section 174(1): amended, on 1 October 1993, by section 2(1)(b) of the Biosecurity Amendment Act 1993 (1993 No 129).
 - Section 174(2): amended, on 1 October 1993, by section 2(2) of the Biosecurity Amendment Act 1993 (1993 No 129).
-- Section 174(3): added, on 28 September 1993, by section 2(3) of the Biosecurity Amendment Act 1993 (1993 No 129).
+- Section 174(3): inserted, on 28 September 1993, by section 2(3) of the Biosecurity Amendment Act 1993 (1993 No 129).
 
 </details>
 
@@ -10643,7 +10637,7 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 <details><summary>Amendment history</summary>
 
-- Section 185: substituted, on 27 June 1996, pursuant to regulation 5(3) of the Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123).
+- Section 185: replaced, on 27 June 1996, pursuant to regulation 5(3) of the Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123).
 
 </details>
 
@@ -10661,8 +10655,8 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 <details><summary>Amendment history</summary>
 
-- Section 185A: added, on 29 July 1998, by [section 129](../1997/89-biosecurity-amendment-act-1997.md#DLM417046) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 185A(4): added, on 29 July 1998, by [section 4](../1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md#DLM424999) of the Biosecurity (Rabbit Calicivirus) Amendment Act 1998 (1998 No 12).
+- Section 185A: inserted, on 29 July 1998, by [section 129](../1997/89-biosecurity-amendment-act-1997.md#DLM417046) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 185A(4): inserted, on 29 July 1998, by [section 4](../1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md#DLM424999) of the Biosecurity (Rabbit Calicivirus) Amendment Act 1998 (1998 No 12).
 
 </details>
 
@@ -11062,11 +11056,11 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 <a id="DLM2482469"></a>
 
-#### Revocation of the Nursery Registration Regulations (SR 1981/101)
+#### Revocation of the Nursery Registration Regulations 1981 (SR 1981/101)
 
 <a id="DLM2482470"></a>
 
-#### Revocation of the Potato Cyst Nematode Regulations (SR 1989/153)
+#### Revocation of the Potato Cyst Nematode Regulations 1974 (SR 1989/153)
 
 <a id="DLM2482471"></a>
 
@@ -11150,7 +11144,7 @@ Bluff
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9: added, on 13 December 2005, by [section 5](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363802) of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
+- Schedule 9: inserted, on 13 December 2005, by [section 5](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363802) of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
 
 </details>
 
@@ -11250,7 +11244,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 8 Validation of import health standards
 
-(1) Every import health standard issued before the commencement of this Act (including, but not limited to, the *Import Health Standard for the Importation into New Zealand of Specified Bee Products from Australia,* dated 2 August 2006) is, and has always been, as valid and effectual as if this Act had come into force on 29 July 1998.
+(1) Every import health standard issued before the commencement of this Act (including, but not limited to, the *Import Health Standard for the Importation into New Zealand of Specified Bee Products from Australia*, dated 2 August 2006) is, and has always been, as valid and effectual as if this Act had come into force on 29 July 1998.
 
 (2) However, a validation of an import health standard under subsection (1) only applies if, and to the extent that, the import health standard is invalid because it applies to goods the importation of which involves, or might involve, an incidentally imported new organism.
 
@@ -11308,14 +11302,6 @@ This Part amends the Biosecurity Act 1993.
 (2) Subsection (3) applies when the process of making an import health standard under section 22 and section 22A is underway on the day on which this section commences.
 
 (3) If the process is to continue, it must continue from the provision in sections 23 to 24A that most accurately describes the stage that the process reached under section 22 or section 22A.
-
-#### 82 Saving of independent review panel *Gazette* notice
-
-(1) This section applies to the Biosecurity (Process for Establishing Independent Review Panel) Notice 2008 (*Gazette* 2008, p 2765).
-
-(2) The notice is unaffected by the repeal of section 22A of the principal Act by section 20 of this Act.
-
-(3) The notice may be amended, revoked and replaced, or revoked as if section 22A of the principal Act had not been repealed by section 20 of this Act.
 
 #### 83 Transitional provision on pest management
 
@@ -11439,6 +11425,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(1)](../../../secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
@@ -11461,8 +11449,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
-
 [Biosecurity Amendment Act 2009](../2009/66-biosecurity-amendment-act-2009.md#DLM2307000) (2009 No 66)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
@@ -11481,8 +11467,6 @@ Summary Proceedings Amendment Act 2006 (2006 No 13): [section 31](../2006/13-sum
 
 [Biosecurity Amendment Act 2004](../2004/106-biosecurity-amendment-act-2004.md#DLM324338) (2004 No 106)
 
-[Biosecurity Amendment Act (No 2) 2003](../2003/57-biosecurity-amendment-act-no-2-2003.md#DLM215877) (2003 No 57)
-
 [Biosecurity Amendment Act 2003](../2003/38-biosecurity-amendment-act-2003.md#DLM199727) (2003 No 38)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
@@ -11495,21 +11479,13 @@ Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [
 
 [Biosecurity Amendment Act 1999](../1999/29-biosecurity-amendment-act-1999.md#DLM23923) (1999 No 29)
 
-District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
-
 [Biosecurity (Rabbit Calicivirus) Amendment Act 1998](../1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md#DLM424991) (1998 No 12)
-
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(d)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
 
 [Biosecurity Amendment Act 1997](../1997/89-biosecurity-amendment-act-1997.md#DLM415483) (1997 No 89)
 
 Biosecurity Amendment Act (No 2) 1996 (1996 No 78)
 
-Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
-
 Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
-
-[Biosecurity Amendment Act 1996](../1996/23-biosecurity-amendment-act-1996.md#DLM375898) (1996 No 23)
 
 Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123): regulation 5
 
@@ -11518,5 +11494,3 @@ Chatham Islands Council Act 1995 (1995 No 41): [section 36](../1995/41-chatham-i
 [Biosecurity Amendment Act 1994](../1994/24-biosecurity-amendment-act-1994.md#DLM331019) (1994 No 24)
 
 Biosecurity Amendment Act 1993 (1993 No 129)
-
-Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
