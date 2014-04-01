@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 17 August 1993
 
@@ -9379,7 +9379,7 @@ A person is eligible to be appointed as an auditor under [section 206J](#DLM1867
 - (c) an employee or partner of a person referred to in paragraph (a) or (b); or
 - (d) an officer or employee of a party; or
 - (e) a body corporate; or
-- (f) a person who, by virtue of [section 199(1)](105-companies-act-1993.md#DLM320887) of the Companies Act 1993, may not be appointed or act as an auditor of a company; or
+- (f) a person who, by virtue of [section 36(1)](../2013/101-financial-reporting-act-2013.md#DLM4632946) of the Financial Reporting Act 2013, may not be appointed or act as an auditor of an entity; or
 - (g) a Returning Officer.
 
 1993 No 87 s 214D(2) (pre-20 December 2007); 2007 No 111 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
@@ -9387,6 +9387,7 @@ A person is eligible to be appointed as an auditor under [section 206J](#DLM1867
 <details><summary>Amendment history</summary>
 
 - Section 206K: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206K(f): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -14001,6 +14002,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Electoral Amendment Act 2014](../2014/8-electoral-amendment-act-2014.md#DLM5559701) (2014 No 8)
 
 [Electoral Amendment Act 2013](../2013/115-electoral-amendment-act-2013.md#DLM5621800) (2013 No 115)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
