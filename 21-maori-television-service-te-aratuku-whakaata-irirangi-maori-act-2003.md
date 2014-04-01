@@ -9,15 +9,15 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2013-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 7 May 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -180,7 +180,7 @@ In this Act, unless the context otherwise requires,—
 
 **statement of intent** means the accountability document, the purpose of which is stated in [section 27](#DLM194396)
 
-**subsidiary** means a subsidiary of the Service within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**subsidiary** means a subsidiary of the Service within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **Te Pūtahi Paoho** means the Māori Television Electoral College established by [section 12](#DLM194350)
 
@@ -197,6 +197,7 @@ In this Act, unless the context otherwise requires,—
 - Section 6 **delivery platform**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 6 **digital terrestrial television network**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 6 **ōna tikanga**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 **subsidiary**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -748,7 +749,7 @@ In this subpart, unless the context otherwise requires,—
 
 **financial report** means the report referred to in [section 43](#DLM194518)
 
-**generally accepted accounting practice** has the same meaning it has in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **group** means a group comprising the Service and its subsidiaries
 
@@ -764,6 +765,12 @@ In this subpart, unless the context otherwise requires,—
 **statement of responsibility** means the accountability document described in [section 42](#DLM194517)
 
 **statement of service performance** means part of the annual report referred to in [section 41(1)(c)](#DLM194515).
+
+<details><summary>Amendment history</summary>
+
+- Section 25 **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 ### Key provisions on accountability of Service
 
@@ -2371,13 +2378,15 @@ This is a reprint of the Māori Television Service (Te Aratuku Whakaata Irirangi
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662100) (2013 No 99)
 
