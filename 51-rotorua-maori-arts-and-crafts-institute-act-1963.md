@@ -9,9 +9,9 @@ assent: "1963-10-22"
 
 # New Zealand Maori Arts and Crafts Institute Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 1 April 2014
 
 **Former title:** Rotorua Maori Arts and Crafts Institute Act 1963
 
@@ -19,11 +19,11 @@ assent: "1963-10-22"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
@@ -59,7 +59,11 @@ An Act to establish the New Zealand Maori Arts and Crafts Institute and to presc
 
 In this Act, unless the context otherwise requires,—
 
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
 **financial year** means a period of 12 months ending with the last day of March
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **Institute** means the New Zealand Maori Arts and Crafts Institute
 
@@ -70,6 +74,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **appointed member**: repealed, on 15 December 1994, by section 2(2)(a) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **Institute**: amended, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
 - Section 2 **Minister**: replaced, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Section 2 **Secretary**: inserted, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
@@ -393,18 +399,48 @@ Subject to the terms of any trust or endowment, any money belonging to the Insti
 
 <a id="DLM349448"></a>
 
-#### 24 Accounts
+#### 24 Accounting records must be kept
 
-(1) The Institute must keep full and correct accounts of all money received and expended by it.
+(1) The Institute must ensure that there are kept at all times accounting records that—
 
-(2) The Institute shall, as soon as possible after the end of every financial year, cause the accounts of the Institute for that financial year to be balanced and prepare a statement of the assets and liabilities of the Institute as at the end of that financial year, together with an account of income and expenditure showing the financial transactions for that year.
+- (a) correctly record the transactions of the Institute; and
+- (b) will enable the Institute to ensure that the financial statements of the Institute comply with this Act; and
+- (c) will enable the financial statements of the Institute to be readily and properly audited.
 
-(3) The Institute is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+(2) The Institute must establish and maintain a satisfactory system of control of those accounting records.
 
 <details><summary>Amendment history</summary>
 
-- Section 24(1): replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Section 24(3): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 24: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6046318"></a>
+
+#### 24A Financial statements must be prepared
+
+The Institute must ensure that, within 5 months after the end of the financial year, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the Institute and that financial year; and
+- (b) dated and signed on behalf of the Institute by 2 members of the Institute.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6046320"></a>
+
+#### 24B Financial statements must be audited
+
+(1) The Institute must ensure that the financial statements of the Institute are audited.
+
+(2) The Institute is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 24B: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -412,13 +448,15 @@ Subject to the terms of any trust or endowment, any money belonging to the Insti
 
 #### 25 Annual report
 
-(1) The Institute shall, not later than 1 June in every year, furnish to the Minister a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year certified by the Auditor-General.
+(1) The Institute shall, not later than 1 June in every year, furnish to the Minister a report of its proceedings and operations for its preceding financial year, together with a copy of its financial statements for that year certified by the Auditor-General.
 
-(2) A copy of the report and of the accounts so certified shall be laid before Parliament if then sitting, and, if not, within 28 days after the commencement of the next ensuing session.
+(2) A copy of the report and of the financial statements so certified shall be laid before Parliament if then sitting, and, if not, within 28 days after the commencement of the next ensuing session.
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 25(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 25(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -436,50 +474,23 @@ Subject to the terms of any trust or endowment, any money belonging to the Insti
 
 No member of the Institute shall be personally liable for any act or default done or made by the Institute or by any member thereof in good faith in the course of operations of the Institute.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Maori Arts and Crafts Institute Act 1963. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Maori Arts and Crafts Institute Act 1963 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
