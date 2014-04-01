@@ -9,15 +9,15 @@ assent: "1987-06-18"
 
 # New Zealand Horticulture Export Authority Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 18 June 1987
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -48,6 +48,10 @@ In this Act, unless the context otherwise requires,—
 - (a) product samples:
 - (b) gifts of product:
 - (c) product which forms part of the personal baggage of a passenger
+
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **grade** means an indication of the degree of refinement of a product
 
@@ -89,6 +93,8 @@ and, in relation to a prescribed product, means the product group recognised for
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **Minister**: substituted, on 19 December 2002, by [section 3(1)](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169059) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 2 **processed** paragraph (b)(i): amended, on 29 June 1990, by section 2 of the New Zealand Horticulture Export Authority Amendment Act (No 2) 1990 (1990 No 47).
 - Section 2 **product**: substituted, on 27 October 1992, by [section 2](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280620) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
@@ -1347,32 +1353,48 @@ The Authority may, in any financial year, expend out of the funds of the Authori
 
 <a id="DLM118165"></a>
 
-#### 57 Audit of accounts
+#### 57 Financial statements must be prepared
 
-(1) Within 6 months after the end of each financial year or within such further period as the Minister may allow, the Authority shall prepare a statement of financial position and such other statements of accounts as are necessary to show fully the financial position of the Authority, and the financial results of its operations during the year.
+The Authority must ensure that, within 5 months after the end of the financial year, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the Authority and that financial year; and
+- (b) dated and signed on behalf of the Authority by 2 members of the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6046118"></a>
+
+#### 57A Financial statements must be audited
+
+(1) The Authority must ensure that the financial statements of the Authority are audited.
 
 (2) The Authority is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 <details><summary>Amendment history</summary>
 
-- Section 57(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 57(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 57(2): substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 57A: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM118168"></a>
 
-#### 58 Annual report and statement of accounts
+#### 58 Annual report and financial statements
 
-(1) As soon as reasonably practicable after the end of each financial year the Authority shall deliver to the Minister a general report of its operations during the year together with a copy of its duly audited accounts for that year and the report of the Auditor-General on those accounts.
+(1) As soon as reasonably practicable after the end of each financial year the Authority shall deliver to the Minister a general report of its operations during the year together with a copy of its duly audited financial statements for that year and the report of the Auditor-General on those financial statements.
 
-(2) A copy of the general report and of the accounts of the Authority, together with a copy of the report of the Auditor-General on the accounts, shall be laid before the House of Representatives as soon as practicable after their receipt by the Minister.
+(2) A copy of the general report and of the financial statements of the Authority, together with a copy of the report of the Auditor-General on the financial statements, shall be laid before the House of Representatives as soon as practicable after their receipt by the Minister.
 
 <details><summary>Amendment history</summary>
 
+- Section 58 heading: amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 58(1): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 58(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 58(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 58(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 58(2): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 58(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
@@ -1475,13 +1497,15 @@ This is a reprint of the New Zealand Horticulture Export Authority Act 1987 that
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -1498,8 +1522,6 @@ Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-r
 Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
 
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
-
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
 [New Zealand Horticulture Export Authority Amendment Act 1992](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280613) (1992 No 100)
 
