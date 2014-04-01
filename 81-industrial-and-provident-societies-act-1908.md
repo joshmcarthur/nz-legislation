@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 4 August 1908
 
@@ -261,16 +261,16 @@ With respect to the cancelling or suspension of registry the following provision
 
 #### 8 Duties and obligations of societies
 
-With respect to the duties and obligations of registered societies the following provisions shall have effect:
+(1) With respect to the duties and obligations of registered societies the following provisions shall have effect:
 
 - (a) every society shall—
   - (i) have a registered office, to which all communications and notices may be addressed, and shall send to the Registrar notice of the situation of such office, and of every change therein:
   - (ii) paint or affix, and keep painted or affixed, its name on the outside of every office or place in which the business of the society is carried on, in a conspicuous position in letters easily legible, and have its name engraved in legible characters on its seal, and have its name mentioned in legible characters in all notices, advertisements, and other official publications of the society, and in all bills of exchange, promissory notes, endorsements, cheques, and orders for money or goods purporting to be signed by or on behalf of the society, and in all bills of parcels, invoices, receipts, and letters of credit of the society:
-  - (iii) if the society is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, once at least in every year submit its accounts for audit, either to an auditor or auditors appointed under [section 19](#DLM144646) of this Act or to 2 or more persons appointed as the rules of the society provide, who shall have access to all the books and accounts of the society, and shall examine the general statement of the receipts and expenditure, funds, and effects of the society, and verify the same with the accounts and vouchers relating thereto, and shall either sign the same as found by them to be correct, duly vouched, and in accordance with law, or specially report to the society in what respects they find it incorrect, unvouched, or not in accordance with law:
-  - (iv) if the society is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, within 3 months after the date of the annual balance of the society's accounts send to the Registrar a general statement (to be called the **annual return**) of the receipts and expenditure, funds, and effects of the society as audited, which shall show separately the expenditure in respect of the several objects of the society, and shall be made out to the date of the annual balance, and shall state whether the audit has been conducted by an auditor or auditors appointed under [section 19](#DLM144646) of this Act, and by whom, and, if by any person other than an auditor so appointed, shall state the name, address, and calling or profession of each such person, and the manner in which and the authority under which he is appointed, and together therewith shall send a copy of the auditor's report:
+  - (iii) *\[Repealed\]*
+  - (iv) within 3 months of each balance date of the society, send to the Registrar an annual return that is in the form and contains all of the particulars that the Registrar may from time to time require together with a prescribed fee (if any):
   - (v) allow any member or person having an interest in the funds of the society to inspect the books and names of the members at all reasonable hours at the registered office of the society, or at any place where the same are kept, subject to such regulations as to the time and manner of such inspection as may be made from time to time by the general meetings of the society, except that no such member or person, unless he is an officer of the society, or is specially authorised by a resolution thereof, shall have the right to inspect a loan or deposit account of any other member without the written consent of such member:
-  - (vi) supply gratuitously to every member or person interested in the funds of the society, on application, a copy of the last annual return of the society for the time being or, in the case of a society that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the last financial statements of the society prepared under that Act and a copy of the auditor's report on those statements:
-  - (vii) keep a copy of the last statement of financial position for the time being, together with the report of the auditors or, in the case of a society that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, a copy of the last financial statements of the society prepared under that Act and a copy of the auditor's report on those statements, always hung up in a conspicuous place at the registered office of the society:
+  - (vi) supply without charge to every member or person interested in the funds of the society, on application, a copy of the last annual return of the society:
+  - (vii) *\[Repealed\]*
 - (b) it shall be an offence against this Act if any registered society—
   - (i) fails to give any notice, send any return or document, or do or allow to be done any act or thing which the society is by this Act required to give, send, do, or allow to be done:
   - (ii) wilfully neglects or refuses to do any act or to furnish any information required for the purposes of this Act by the Registrar or other person authorised under this Act, or does any act or thing forbidden by this Act:
@@ -279,18 +279,245 @@ With respect to the duties and obligations of registered societies the following
 - (d) every return and other document required for the purposes of this Act shall be made in such form and shall contain such particulars as the Registrar prescribes:
 - (e) all documents required by this section to be sent to the Registrar shall be deposited with the rules of the society to which the same respectively relate, and shall be registered, or recorded by the Registrar, with such observations thereon (if any) as the Registrar directs.
 
+(2) In subsection (1)(a)(iv), **balance date** has the same meaning as in [section 41](../2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013.
+
+(3) Subsection (1)(b) to (e) do not apply in relation to [sections 8A to 8M](#DLM6044809).
+
 1877 No 11 s 9
 
 <details><summary>Amendment history</summary>
 
-- The original paragraph (a)(iii) was amended, as from 3 December 1948, by [section 20(2)(a)](../1948/77-statutes-amendment-act-1948.md#DLM255069) Statutes Amendment Act 1948 (1948 No 77) by substituting the words “to an auditor or auditors appointed under section 19 of this Act” for the words “to one of the public auditors appointed as hereinafter mentioned”.
-- Paragraph (a)(iii) was further amended, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106) by substituting the words “If the society is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, once” for the word “Once”.
-- Paragraph (a)(iv) was amended, as from 22 August 1923, by section 3(a) Industrial and Provident Societies Amendment Act 1923 (1923 No 20) by substituting the words “Within 3 months after the date of the annual balance of the society's accounts” for the words “Once in every year, before the first day of June,”.
-- Paragraph (a)(iv) was further amended, as from 22 August 1923, by section 3(b) Industrial and Provident Societies Amendment Act 1923 (1923 No 20) by substituting the words “date of the annual balance” for the words “31st of December then last inclusively”.
-- Paragraph (a)(iv) was further amended, as from 3 December 1948, by [section 20(2)(b)](../1948/77-statutes-amendment-act-1948.md#DLM255069) Statutes Amendment Act 1948 (1948 No 77) by substituting the words “by an auditor or auditors appointed under section 19 of this Act, and by whom, and, if by any person other than an auditor so appointed” for the words “by a public auditor appointed as by this Act is provided, and by whom, and, if by any person other than a public auditor”.
-- Paragraph (a)(iv) was further amended, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106) by substituting the words “If the society is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, within” for the word “Within”.
+- Section 8(1)(a)(iii): repealed, on 1 April 2014, by [section 99(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740516) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(1)(a)(iv): replaced, on 1 April 2014, by [section 99(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740516) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Paragraphs (a)(vi) and (vii) were substituted, as from 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106). *See* [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act for the transitional provisions.
-- Para (a)(vii): The words statement of financial position were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 8(1)(a)(vi): replaced, on 1 April 2014, by [section 99(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740516) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(1)(a)(vii): repealed, on 1 April 2014, by [section 99(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740516) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(2): inserted, on 1 April 2014, by [section 99(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740516) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(3): inserted, on 1 April 2014, by [section 99(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740516) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044809"></a>
+
+#### 8A Accounting records must be kept
+
+(1) Every registered society must ensure that there are kept at all times accounting records that—
+
+- (a) correctly record the transactions of the society; and
+- (b) will enable the society to ensure that the financial statements of the society comply with generally accepted accounting practice (if the society is required to prepare those statements); and
+- (c) will enable the financial statements of the society to be readily and properly audited (if those statements are required to be audited).
+
+(2) Every registered society must establish and maintain a satisfactory system of control of its accounting records.
+
+(3) The accounting records must be kept—
+
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044810"></a>
+
+#### 8B Non-application of provisions if alternative financial reporting duties under financial markets legislation
+
+[Sections 8D](#DLM6044825) and [8E](#DLM6044826) do not apply to a registered society in relation to an accounting period if financial statements of the society are required to be prepared for that period under [subpart 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4702249)of Part 7 of the Financial Markets Conduct Act 2013 or [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044811"></a>
+
+#### 8C Interpretation for financial reporting provisions
+
+(1) In [sections 8A to 8M](#DLM6044809), **accounting period**, **applicable auditing and assurance standard**, and **applicable financial reporting standard** have the same meanings as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+(2) In [sections 8A to 8M](#DLM6044809) and [19](#DLM144646),—
+
+**balance date** has the same meaning as in [section 41](../2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
+
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
+**large registered society** means a registered society that is large under [section 45](../2013/101-financial-reporting-act-2013.md#DLM5206501) of the Financial Reporting Act 2013
+
+**qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 8C: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044825"></a>
+
+#### 8D Financial statements must be prepared
+
+(1) This section applies to—
+
+- (a) every large registered society; and
+- (b) every other registered society unless the society has opted out of compliance with this section in accordance with [section 8K](#DLM6044832).
+
+(2) Every registered society to which this section applies must ensure that, within 4 months after the balance date of the society, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the society and that balance date; and
+- (b) dated and signed on behalf of the society by 2 members of the committee of the society.
+
+<details><summary>Amendment history</summary>
+
+- Section 8D: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044826"></a>
+
+#### 8E Financial statements must be audited
+
+(1) This section applies to every registered society unless the society has opted out of compliance with this section in accordance with [section 8K](#DLM6044832) or [8L](#DLM6044833).
+
+(2) Every registered society to which this section applies must ensure that the financial statements of the society prepared under [section 8D](#DLM6044825) (if any) are audited by a qualified auditor.
+
+(3) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a registered society).
+
+<details><summary>Amendment history</summary>
+
+- Section 8E: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044827"></a>
+
+#### 8F Audit must be carried out in accordance with auditing and assurance standards
+
+(1) An auditor must, in carrying out an audit for the purposes of [section 8E](#DLM6044826), comply with all applicable auditing and assurance standards.
+
+(2) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 8F: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044828"></a>
+
+#### 8G Financial statements must be sent to members
+
+(1) Every registered society that is required to prepare financial statements under [section 8D](#DLM6044825) must ensure that, within 4 months after the balance date of the society, copies of those statements are sent to every member of the society.
+
+(2) If the financial statements are required to be audited, the statements sent under subsection (1) must be accompanied by a copy of the auditor's report on those statements.
+
+<details><summary>Amendment history</summary>
+
+- Section 8G: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044829"></a>
+
+#### 8H Registration of financial statements
+
+(1) A large registered society that is required to prepare financial statements under [section 8D](#DLM6044825) must ensure that, within 4 months after the balance date of the society, copies of those statements and a copy of any auditor's report on those statements are delivered to the Registrar for registration.
+
+(2) The registered society must, when the financial statements are registered, pay to the Registrar the prescribed registration fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 8H: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044830"></a>
+
+#### 8I Inspection of registered financial statements
+
+Any person may, on payment of the prescribed fee (if any), inspect the copies of any financial statements and auditor's report on those statements delivered to the Registrar under [section 8H](#DLM6044829).
+
+<details><summary>Amendment history</summary>
+
+- Section 8I: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044831"></a>
+
+#### 8J Financial reporting offences
+
+(1) Subsection (2) applies if—
+
+- (a) a registered society fails to comply with [section 8A](#DLM6044809), [8E](#DLM6044826), [8G](#DLM6044828), or [8H](#DLM6044829); or
+- (b) a registered society is required to comply with [section 8D](#DLM6044825) and financial statements of the society—
+  - (i) are not completed and signed within the time specified in that section; or
+  - (ii) fail to comply with an applicable financial reporting standard.
+
+(2) The registered society and every member of the committee of the society commit an offence and are liable on conviction to a fine not exceeding $50,000.
+
+(3) It is a defence to a member of the committee of a society charged with an offence under this section in respect of a requirement referred to in subsection (1) if the member proves that—
+
+- (a) the society took all reasonable and proper steps to ensure that the requirement would be complied with; or
+- (b) the member took all reasonable steps to ensure that the requirement would be complied with; or
+- (c) in the circumstances, the member could not reasonably have been expected to take steps to ensure that the requirement would be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 8J: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044832"></a>
+
+#### 8K Societies (other than large societies) may opt out of preparation and audit requirements
+
+(1) This section applies to a registered society other than—
+
+- (a) a large registered society; or
+- (b) a society whose rules expressly provide that this section does not apply.
+
+(2) The members of a registered society may, at a meeting held within 6 months from the start of an accounting period, opt out of compliance with either or both of the following provisions in relation to that accounting period by way of a resolution passed under [section 8M](#DLM6044834):
+
+- (a) [section 8D](#DLM6044825) (preparation of financial statements):
+- (b) [section 8E](#DLM6044826) (audit requirement).
+
+<details><summary>Amendment history</summary>
+
+- Section 8K: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044833"></a>
+
+#### 8L Large societies may opt out of audit requirements
+
+(1) This section applies to a large registered society other than a society whose rules expressly provide that this section does not apply.
+
+(2) The members of a registered society may, at a meeting held within 6 months from the start of an accounting period, opt out of compliance with [section 8E](#DLM6044826) (audit requirement) in relation to that accounting period by way of a resolution passed under [section 8M](#DLM6044834).
+
+<details><summary>Amendment history</summary>
+
+- Section 8L: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044834"></a>
+
+#### 8M Resolution to opt out
+
+(1) For the purposes of [sections 8K](#DLM6044832) and [8L](#DLM6044833), the resolution must be passed at a meeting by not less than 95% of the members of the society for the time being entitled under the rules to vote that are present in person or by proxy (where the rules allow proxies) at the meeting.
+
+(2) Notice of the meeting, specifying the intention to propose the resolution, must be duly given in accordance with the rules of the society.
+
+(3) If the members opt out of compliance with a provision in relation to an accounting period under [section 8K](#DLM6044832) or [8L](#DLM6044833), the provision does not apply to the registered society in relation to that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 8M: inserted, on 1 April 2014, by [section 100](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740518) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -735,21 +962,25 @@ Where a society is registered as a company, or amalgamates with, or transfers al
 
 #### 16 Penalties
 
-With respect to penalties under this Act the following provisions shall have effect:
+(1) With respect to penalties under this Act the following provisions shall have effect:
 
-- (a) if any person wilfully makes, orders, or allows to be made any entry or erasure in or omission from any statement of financial position of a registered society, or any contribution or collecting book, or any return or document required to be sent, produced, or delivered for the purposes of this Act, with intent to falsify the same or to evade any of the provisions of this Act, he shall be liable to a fine not exceeding $100, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
+- (a) if any person wilfully makes, orders, or allows to be made any entry or erasure in or omission from any contribution or collecting book, or any return or document required to be sent, produced, or delivered for the purposes of this Act, with intent to falsify the same or to evade any of the provisions of this Act, he shall be liable to a fine not exceeding $100, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
 - (b) if any officer of the society, or any person on its behalf, uses any seal purporting to be a seal of the society whereon its name is not so engraved as aforesaid, or issues or authorises the issue of any notice, advertisement, or other official publication of the society, or signs or authorises to be signed on behalf of the society any bill of exchange, promissory note, endorsement, cheque, order for money or goods, or issues or authorises to be issued any bills of parcels, invoice, receipt, or letters of credit of the society, wherein its name is not mentioned in manner aforesaid, he shall be liable to a fine of $100, and shall further be personally liable to the holder of any such bill of exchange, promissory note, cheque, or order for money or goods for the amount thereof, unless the same is duly paid by the society:
 - (c) every society, officer, or member of a society, or other person guilty of an offence under this Act, for which no penalty is expressly provided herein, is liable to a fine of not less than $2 and not more than $10, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
 - (d) *\[Repealed\]*
+
+(2) Subsection (1) does not apply in relation to [sections 8A to 8M](#DLM6044809).
 
 1877 No 11 s 17
 
 <details><summary>Amendment history</summary>
 
-- Section 16(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 16(1)(a): amended, on 1 April 2014, by [section 101(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740545) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 16(1)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - The words “statement of financial position” in paragraph (a) were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 16(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 16(d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(1)(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 16(1)(d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(2): inserted, on 1 April 2014, by [section 101(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740545) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -793,30 +1024,28 @@ With respect to penalties under this Act the following provisions shall have eff
 
 #### 19 Appointment of auditors
 
-(1) Any registered society may from time to time appoint an auditor or auditors of the society.
+(1) Any registered society may from time to time appoint a qualified auditor of the society.
 
-(1A) Whenever any registered society has no auditor the Registrar may, on the application of any member of the society, appoint an auditor of the society. The remuneration of an auditor appointed by the Registrar may be fixed by the Registrar.
+(1A) Whenever any registered society has no auditor the Registrar may, on the application of any member of the society, appoint a qualified auditor of the society. The remuneration of an auditor appointed by the Registrar may be fixed by the Registrar.
 
-(2) No person shall be qualified for appointment under this section as auditor of a registered society unless he is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996).
+(2) *\[Repealed\]*
 
-(2A) However, if the registered society is an issuer, the registered society must appoint—
+(2A) *\[Repealed\]*
 
-- (a) a licensed auditor as the auditor of the society; or
-- (b) a registered audit firm by its firm name to be the auditors of the society (in which case, all the partners in the firm, from time to time, who are licensed auditors are deemed to be appointed as the auditors).
+(2B) *\[Repealed\]*
 
-(2B) In subsection (2A), **issuer**, **registered audit firm**, and **licensed auditor** have the same meanings as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
-
-(3) Nothing in this section (except subsection (2A)) shall be construed to limit or affect in any way any provision in the rules of a registered society for the appointment, in accordance with those rules, of 2 or more persons as auditors of the society, and nothing in subsection (2) shall apply to any person so appointed.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - This section was substituted, as from 3 December 1948, by [section 20(1)](../1948/77-statutes-amendment-act-1948.md#DLM255069) Statutes Amendment Act 1948 (1948 No 77).
+- Section 19(1): amended, on 1 April 2014, by [section 102(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Subsection (1A) was inserted, as from 22 October 1952, by [section 6](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266530) Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
-- Section 19(2): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Subsection (2) was amended, as from 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Amendment Act 1996 (1996 No 39) by substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)” for the words “member of the New Zealand Society of Accountants”.
-- Section 19(2A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 19(2B): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 19(3): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 19(1A): amended, on 1 April 2014, by [section 102(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 19(2): repealed, on 1 April 2014, by [section 102(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 19(2A): repealed, on 1 April 2014, by [section 102(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 19(2B): repealed, on 1 April 2014, by [section 102(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 19(3): repealed, on 1 April 2014, by [section 102(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -961,6 +1190,12 @@ The appointment and removal of a committee of management, by whatever name, a se
 
 Determination of the amount of interest in the shares of the society which any member other than a registered society may hold.
 
+<details><summary>Amendment history</summary>
+
+- Clause 5 was amended, as from 23 November 1967, by section 3(1) Industrial and Provident Societies Amendment Act 1967 (1967 No 82) by substituting the words “two thousand dollars” for the words “six hundred dollars”. This clause was further amended, as from 23 December 1977, by section 2(4) Industrial and Provident Societies Amendment Act 1977 (1977 No 155), by omitting the expression “not exceeding $2,000”.
+
+</details>
+
 <a id="DLM144675"></a>
 
 #### 6
@@ -996,12 +1231,6 @@ Provision for the custody, use, and device of the seal of the society, which sha
 #### 11
 
 Determination whether and by what authority, and in what manner, any part of the capital may be invested.
-
-<details><summary>Amendment history</summary>
-
-- Clause 5 was amended, as from 23 November 1967, by section 3(1) Industrial and Provident Societies Amendment Act 1967 (1967 No 82) by substituting the words “two thousand dollars” for the words “six hundred dollars”. This clause was further amended, as from 23 December 1977, by section 2(4) Industrial and Provident Societies Amendment Act 1977 (1977 No 155), by omitting the expression “not exceeding $2,000”.
-
-</details>
 
 <a id="DLM144682"></a>
 
@@ -1065,6 +1294,52 @@ E F, Registrar.
 
 \[*Seal or stamp of Registrar.*\]
 
+**Financial Reporting (Amendments to Other Enactments) Act 2013**
+
+2013-12-03
+
+see section 2
+
+<a id="DLM6046054"></a>
+
+#### 1 Title
+
+This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
+
+<a id="DLM6046055"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
+
+(2) To the extent that it is not previously brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
+
+(3) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+
+</details>
+
+### Amendments to Industrial and Provident Societies Act 1908
+
+<a id="DLM6046068"></a>
+
+#### 98 Principal Act
+
+Sections 99 to 102 amend the Industrial and Provident Societies Act 1908 (the **principal Act**).
+
+<a id="DLM6046060"></a>
+
+#### 103 Transitional provision
+
+(1) The Industrial and Provident Societies Act 1908, as amended by sections 99 to 102, applies to a registered society in relation to accounting periods that commence on or after the commencement of this section.
+
+(2) The Industrial and Provident Societies Act 1908, as in force before the commencement of this section, continues to apply to a registered society in relation to accounting periods that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
+
+(3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
+
 **Eprint notes**
 
 ### 1 General
@@ -1078,6 +1353,8 @@ This eprint is not an official version of the legislation under [section 18](htt
 ### 3 Amendments incorporated in this eprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 99–102](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740516)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
