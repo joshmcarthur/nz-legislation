@@ -10,7 +10,9 @@ gazetted: "2012-04-26"
 
 # Auditor Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2012-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 23rd day of April 2012
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 84](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231527) of the Auditor Regulation Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -281,38 +289,36 @@ This regulation, regulations 16 to 18, and the cross-heading above regulation 16
 Where [Part 1](#DLM4413427) specifies an amount on an hourly basis, that amount must be calculated as follows for each hour spent on assessing the matter concerned:
 
 - (a) $230 for each hour of work on the matter by a member of the FMA; and
-- (b) $166.62 for each hour of work on the matter by an employee of the FMA who is—
-  - (i) qualified in accountancy, auditing, business, commerce, economics, or law; or
-  - (ii) qualified (in the opinion of the FMA) to work on the matter by reason of skills, training, and experience.
+- (b) $178.25 for each hour of work on the matter by an employee of the FMA who—
+  - (i) is qualified in accountancy, auditing, business, commerce, economics, or law; or
+  - (ii) the FMA is satisfied has a professional level of skills, training, or experience in matters of the kind to which the application relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 paragraph (b): replaced, on 1 April 2014, by [regulation 4](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999747) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
+
+</details>
 
 Rebecca Kitteridge, <br>Clerk of the Executive Council.
 
-<a id="DLM4413431"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are made under the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554) (the **Act**) and come into force on 1 May 2012. They prescribe—
-
-- countries, states, and territories that a person must be entitled to act in in order to be an overseas auditor for the purposes of the Act:
-- changes to information included on the register of licensed auditors and registered audit firms (the **register**), kept under [subpart 4](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231471) of Part 2 of the Act, that an overseas auditor must notify to the FMA under [section 13](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231444) of the Act:
-- reasons for refusing access to, or suspending operation of, the register:
-- additional information about licensed auditors and registered audit firms that must be contained on the register:
-- changes to information included on the register in respect of licensed auditors and registered audit firms that accredited bodies must notify to the FMA under [section 42](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616764) of the Act:
-- additional conditions that the FMA may attach to a person's accreditation as an accredited body under [section 49](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231485) of the Act:
-- additional information that must be included in an accredited body's annual report under [section 51](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231487) of the Act:
-- registration and application fees for various matters under the Act.
-
-In addition, the regulations—
-
-- allow the Registrar to refuse to accept documents under the [Act](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554) unless they are submitted electronically:
-- allow the FMA to charge assessment fees in connection with various matters under the [Act](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554):
-- allow the FMA to recover costs incurred in relation to assessing various matters under the [Act](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554):
-- provide for transitional matters.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 April 2012.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Auditor Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111): [Part 1](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999745)
