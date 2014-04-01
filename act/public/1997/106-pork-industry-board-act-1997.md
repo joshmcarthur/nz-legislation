@@ -9,15 +9,15 @@ assent: "1997-12-17"
 
 # Pork Industry Board Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/106-pork-industry-board-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/106/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/106-pork-industry-board-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/106/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 17 December 1997
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -558,15 +558,12 @@ call and hold a special meeting of pig farmers.
 - (a) financial statements for the Board for that year; and
 - (b) financial statements for the Board and every subsidiary (within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993) of the Board for that year.
 
-(2) The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) applies to the Board and all the financial statements referred to in subsection (1) as if—
-
-- (a) the Board's subsidiaries were companies within the meaning of that Act; and
-- (b) the Board and the Board's subsidiaries were a group within the meaning of that Act; and
-- (c) the Board were both a company and an issuer within the meaning of that Act (and a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)).
+(2) The financial statements must be prepared in accordance with generally accepted accounting practice (within the meaning of [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013).
 
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(b): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 24(2): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -581,12 +578,15 @@ call and hold a special meeting of pig farmers.
 
 (2) Where, at the end of the period to which any statements referred to in [section 24](#DLM422408) relate, there is no person appointed auditor under subsection (1), the statements must be audited by an auditor appointed by the Minister.
 
+(2A) The person appointed as the auditor must be the Auditor-General or a person who is a qualified auditor within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
+
 (3) For the purposes of the audit of any statement referred to in [section 24](#DLM422408), an auditor appointed under this section has, and may exercise and perform, all the functions, duties, and powers of an auditor under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (4) Where the Board or the Minister appoints the Auditor-General to audit any statements, the Auditor-General may audit them.
 
 <details><summary>Amendment history</summary>
 
+- Section 25(2A): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 25(4): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
@@ -1626,7 +1626,7 @@ This is a reprint of the Pork Industry Board Act 1997 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1635,6 +1635,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 292](../2012/24-search-and-surveillance-act-2012.md#DLM2137055)
 
