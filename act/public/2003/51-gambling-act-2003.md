@@ -9,15 +9,15 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 18 September 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -2612,36 +2612,90 @@ On request from a territorial authority, the Secretary must provide—
 
 (5) This section does not limit the Secretary’s power to require other financial information in accordance with this Act.
 
-(6) In this section, **auditor** means,—
+(6) In this section and [section 108A](#DLM6043511), **auditor** means,—
 
 - (a) in the case of a public entity under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540), the Auditor-General; or
-- (b) in any other case, a person who is eligible to be appointed as an auditor under [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
+- (b) in any other case, a person who is a qualified auditor within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(6): replaced, on 1 April 2014, by [section 89](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740466) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM208671"></a>
 
 #### 108 Contents of annual report
 
-(1) An annual report must include an itemised statement of the application or distribution of net proceeds from class 4 gambling for authorised purposes, and,—
+(1) An annual report must include—
 
-- (a) in the case of a reporting entity under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), financial statements required by that Act; or
-- (b) in any other case, financial statements prepared in accordance with generally accepted accounting practice.
+- (a) an itemised statement of the application or distribution of net proceeds from class 4 gambling for authorised purposes; and
+- (b) financial statements prepared in accordance with generally accepted accounting practice.
 
 (2) In this section,—
 
-**financial reporting standard** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
-**generally accepted accounting practice** means—
-
-- (a) relevant financial reporting standards; and
-- (b) in relation to matters for which no provision is made in financial reporting standards and that are not subject to any applicable rule of law, accounting policies that—
-  - (i) are appropriate to the corporate society; and
-  - (ii) have authoritative support within the accounting profession in New Zealand.
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 108(2) **financial reporting standard**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 108(2) **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 108(2) **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 108: replaced, on 1 April 2014, by [section 90](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740468) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043511"></a>
+
+#### 108A Audit must be carried out in accordance with auditing and assurance standards
+
+(1) An auditor must, in carrying out an audit on the information contained in an annual report under [section 107](#DLM208669), comply with all applicable auditing and assurance standards.
+
+(2) The auditor's report on the information contained in the annual report must comply with the requirements of all applicable auditing and assurance standards.
+
+(3) This section does not apply to a corporate society that is a public entity under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540).
+
+(4) In this section, **applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted, on 1 April 2014, by [section 90](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740468) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043513"></a>
+
+#### 108B Clubs that operate gambling equipment at non-commercial class 4 venues must make financial statements available to members
+
+(1) This section applies to a corporate society that is a club that operates gambling equipment at a non-commercial class 4 venue that—
+
+- (a) it owns or leases; and
+- (b) is mainly for the use of club members.
+
+(2) A corporate society to which this section applies must ensure that a copy of any financial statements referred to in [section 108(1)(b)](#DLM208671) and a copy of the auditor's report on those statements are sent to the members or shareholders of the society (if any) within 20 working days after the annual report is required to be provided to the Secretary under [section 107](#DLM208669).
+
+(3) A corporate society that contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 108B: inserted, on 1 April 2014, by [section 90](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740468) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043514"></a>
+
+#### 108C Other corporate societies must make financial statements available on Internet
+
+(1) This section applies to a corporate society other than a corporate society to which [section 108B](#DLM6043513) applies.
+
+(2) A corporate society to which this section applies must, not later than 4 months after the end of its financial year, ensure that a copy of any financial statements referred to in [section 108(1)(b)](#DLM208671) for that financial year and a copy of the auditor's report on those statements are available at all reasonable times on an Internet site maintained by or on behalf of the society.
+
+(3) This section does not limit any other duty under this Act or regulations made under this Act to make available the annual report, the financial statements, or the auditor's report.
+
+(4) A corporate society that contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 108C: inserted, on 1 April 2014, by [section 90](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740468) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -8874,7 +8928,7 @@ This is a reprint of the Gambling Act 2003 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -8883,6 +8937,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Gambling Amendment Act 2013](../2013/118-gambling-amendment-act-2013.md#DLM5622300) (2013 No 118)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 89](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740466), [90](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740468)
 
 [Gambling (Gambling Harm Reduction) Amendment Act 2013](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM3224800) (2013 No 71)
 
