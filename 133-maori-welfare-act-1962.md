@@ -9,9 +9,9 @@ assent: "1962-12-14"
 
 # Maori Community Development Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 April 2014
 
 **Former title:** Maori Welfare Act 1962
 
@@ -19,7 +19,7 @@ assent: "1962-12-14"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -500,12 +500,6 @@ With respect to meetings of Maori Associations, the following provisions shall a
 
 Any local authority or other public body, corporation sole, company, or other corporate body, trustee (including the Māori Trustee) or any other person may, unless expressly prohibited by any Act or by any instrument of trust, make to any Maori Association donations or gifts of money for the purpose of augmenting the funds of that Association.
 
-<details><summary>Amendment history</summary>
-
-- Section 24: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-
-</details>
-
 <a id="DLM341134"></a>
 
 #### 25 Subsidies
@@ -545,24 +539,48 @@ With respect to all money received by a Maori Association, the following provisi
 
 <a id="DLM341138"></a>
 
-#### 28 Books of account
+#### 28 Accounting records and financial reporting
 
-With respect to the books of account of Maori Associations, the following provisions shall apply:
+(1) With respect to the accounting records and financial reporting of Maori Associations, the following provisions shall apply:
 
-- (a) every Maori Association shall cause books to be provided and kept, and true and regular accounts to be entered therein of all money received and paid, and of the several purposes for which any such money has been received and paid:
-- (b) any member of any Maori Association may at any reasonable time inspect the books of the Association free of charge and take copies of or extracts from them:
-- (c) the books and accounts shall be kept in such manner as may be prescribed by regulations under this Act or, in the absence of any such regulations, as may be determined by the chief executive:
-- (d) as soon as reasonably practicable after the end of each financial year every Maori Association shall prepare a statement showing its financial operations for that year and its assets and liabilities at the end of that year:
-- (e) every such statement shall be audited by a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) appointed by the Maori Association concerned or by some other person approved in that behalf by the chief executive:
-- (f) the New Zealand Maori Council and each District Maori Council shall submit a copy of its audited statement to the chief executive and each Maori Committee and Maori Executive Committee shall submit a copy of its audited statement to the District Maori Council in whose district it operates.
+- (a) every Maori Association shall cause accounting records to be kept, and true and regular accounts to be entered therein of all money received and paid, and of the several purposes for which any such money has been received and paid:
+- (b) any member of any Maori Association may at any reasonable time inspect the accounting records of the Association free of charge and take copies of or extracts from them:
+- (c) the accounting records shall be kept in such manner as may be prescribed by regulations under this Act or, in the absence of any such regulations, as may be determined by the chief executive:
+- (d) within 5 months after the end of each financial year, every Maori Association must ensure that financial statements that comply with generally accepted accounting practice are completed in relation to the Maori Association and that financial year:
+- (e) every such financial statement must be audited by a qualified auditor appointed by the Maori Association concerned or by some other person approved in that behalf by the chief executive:
+- (f) the New Zealand Maori Council and each District Maori Council must submit a copy of its audited financial statements to the chief executive and each Maori Committee and Maori Executive Committee must submit a copy of its audited financial statements to the District Maori Council in whose district it operates.
+
+(2) The auditor must, in carrying out an audit for the purposes of subsection (1)(e), comply with all applicable auditing and assurance standards.
+
+(3) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+(4) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632950) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to the audit under subsection (1)(e)).
+
+(5) In this section,—
+
+**applicable auditing and assurance standards** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
+**qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 28(c): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 28(e): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 28(e): amended, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39).
-- Section 28(e): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 28(f): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 28 heading: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)(a): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)(b): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)(c): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)(c): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 128(1)(d): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 128(1)(e): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 128(1)(f): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 128(2): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 128(3): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 128(4): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 128(5): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -882,7 +900,7 @@ The enactments specified in the [Schedule](#DLM341175) are hereby repealed.
 
 #### Tohunga Suppression Act 1908 (1908 No 193) (1957 Reprint, Vol 15, p 651)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
@@ -890,7 +908,7 @@ This is a reprint of the Maori Community Development Act 1962 that incorporates 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -898,21 +916,17 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
+
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
-
-Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
-
-New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
 
 Maori Community Development Amendment Act 1996 (1996 No 33)
 
