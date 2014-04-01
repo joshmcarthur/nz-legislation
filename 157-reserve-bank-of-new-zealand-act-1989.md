@@ -9,15 +9,15 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2013-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 20 December 1989
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -2372,7 +2372,7 @@ the Bank shall confine its consideration to the following matters:
 
 (2) An Order in Council made under [section 81](#DLM200387) may also—
 
-- (a) prescribe the information that is required to be contained in accordance with generally accepted accounting practice (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) in financial statements:
+- (a) prescribe information that is required to be contained in financial statements:
 - (b) require the publication of financial statements and notes to those statements for any period or periods specified in the order:
 - (c) require the information to be published in consolidated form:
 - (d) require financial information that is required to be published to be taken from audited financial statements:
@@ -2389,6 +2389,7 @@ the Bank shall confine its consideration to the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 81AA: inserted, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81AA(2)(a): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81AA(2)(g): inserted, on 10 September 2008, by [section 16(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 81AA(3): inserted, on 10 September 2008, by [section 16(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
@@ -3713,7 +3714,7 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
   - (i) is provided under the rules of the designated settlement system; and
   - (ii) has been granted to secure, or to assist in securing, the due performance, by that registered bank, of obligations entered into by that registered bank under those rules.
 
-(9) For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in [section 156L](#DLM202004).
+(9) For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in [section 156L](#DLM3747436).
 
 (10) Subsection (1) is subject to [section 139J(1) to (3)](#DLM5828740).
 
@@ -4757,7 +4758,7 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 (3) *\[Repealed\]*
 
-(4) Nothing in [sections 120](../1993/105-companies-act-1993.md#DLM320614), [196 to 209B](../1993/105-companies-act-1993.md#DLM320877), and [214](../1993/105-companies-act-1993.md#DLM321131) of the Companies Act 1993 shall apply to a registered bank that is subject to statutory management.
+(4) Nothing in [sections 120](../1993/105-companies-act-1993.md#DLM320614), [207P to 209B](../1993/105-companies-act-1993.md#DLM6041591), and [214](../1993/105-companies-act-1993.md#DLM321131) of the Companies Act 1993 shall apply to a registered bank that is subject to statutory management.
 
 (5) Nothing in the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) shall apply to a company that is subject to statutory management.
 
@@ -4775,6 +4776,7 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 - Section 153(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(2): repealed, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(3): repealed, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(4): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 153(4): amended, on 18 June 2007, by [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 153(8): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(9): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -4785,7 +4787,12 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 #### 154 Appointment of auditors
 
-(1) The statutory manager of a registered bank must appoint 1 or more persons (whether as individuals or as the members from time to time of any firm or firms) who are qualified for appointment as auditors of a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and who have been approved by the Bank to be the auditor of that registered bank.
+(1) The statutory manager of a registered bank must appoint 1 or more persons (whether as individuals or as the members from time to time of any firm or firms) to be the auditor of that registered bank.
+
+(1A) The person or persons appointed to be the auditor under subsection (1) must be—
+
+- (a) licensed auditors (within the meaning of [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011); and
+- (b) approved by the Bank.
 
 (2) Every such appointment shall be for a term not exceeding 2 years, but any person appointed as auditor shall continue in office until a successor comes into office.
 
@@ -4804,6 +4811,8 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 <details><summary>Amendment history</summary>
 
 - Section 154(1): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 154(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 154(1A): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 154(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 154(4): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 154(8): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -5451,7 +5460,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 - (c) all references to the joint regulators in [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057) must be read as if they were references to the Bank; and
 - (d) anything in [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057) that may or must be done by both of the joint regulators may or must be done by the Bank alone; and
 - (e) except as set out in subsection (2), in performing its functions and duties and exercising its powers under [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057), the Bank does not have to consult with, advise, or give notice to, the FMA; and
-- (f) [section 156L](#DLM202004) does not apply; and
+- (f) [section 156L](#DLM3747436) does not apply; and
 - (g) the advice of the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is not required under [section 156ZD](#DLM202062) or [156ZE](#DLM202064); and
 - (h) this Part must be interpreted with all necessary modifications in order to give effect to this section.
 
@@ -8556,7 +8565,7 @@ This is a reprint of the Reserve Bank of New Zealand Act 1989 that incorporates 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -8565,6 +8574,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456802) (2013 No 103)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
