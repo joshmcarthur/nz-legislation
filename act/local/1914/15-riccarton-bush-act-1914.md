@@ -9,15 +9,13 @@ assent: "1914-11-02"
 
 # Riccarton Bush Act 1914
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/15-riccarton-bush-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/15/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/15-riccarton-bush-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/15/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 2 November 1914
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 An Act to incorporate the Trustees of the Riccarton Bush
 
@@ -448,13 +446,14 @@ In [sections 22 to 27](#DLM4888408),—
 
 (2) A financial plan must—
 
-- (a) be prepared in accordance with generally accepted accounting practice, as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
+- (a) be prepared in accordance with generally accepted accounting practice, as defined in [section 8](../../public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013; and
 - (b) contain information that the council reasonably considers to be appropriate; and
 - (c) be in the form that the council reasonably considers to be appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 22: inserted, on 14 November 2012, by [section 10](../2012/4-riccarton-bush-amendment-act-2012.md#DLM4501323) of the Riccarton Bush Amendment Act 2012 (2012 No 4 (L)).
+- Section 22(2)(a): amended, on 1 April 2014, by [section 126](../../public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -618,19 +617,19 @@ All that area in the Canterbury Land District, containing 15 acres 2 roods and 3
 
 3339 m² being Lot 1 on Deposited Plan 13668 and being the land comprised in computer freehold register CB511/172
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Riccarton Bush Act 1914. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Riccarton Bush Act 1914 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../../public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Riccarton Bush Amendment Act 2012](../2012/4-riccarton-bush-amendment-act-2012.md#DLM4501300) (2012 No 4 (L))
 
