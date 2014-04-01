@@ -10,9 +10,9 @@ gazetted: "2002-02-07"
 
 # Energy Efficiency (Energy Using Products) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 April 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 5th day of February 2002
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -88,6 +88,13 @@ In these regulations, unless the context otherwise requires,—
 
 **test report** means a report of the test results of a sample that is presented in the prescribed form
 
+**VRF system testing standard**, in [Schedule 1](#DLM108798), means any of the following standards:
+
+- (a) ANSI/AHRI 1230-2010 with Addendum 1: Performance Rating of Variable Refrigerant Flow (VRF) Multi-Split Air-Conditioning and Heat Pump Equipment:
+- (b) BS EN 14511-3:2011 Air conditioners, liquid chilling packages and heat pumps with electrically driven compressors for space heating and cooling—Part 3: Test methods:
+- (c) ISO 15042:2011 Multiple split-system air-conditioners and air-to-air heat pumps—Testing and rating for performance:
+- (d) ISO 5151:2010 Non-ducted air conditioners and heat pumps—Testing and rating for performance
+
 **working day** means any day of the week other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
@@ -99,6 +106,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **AS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **AS/NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
+- Regulation 3 **VRF system testing standard**: inserted, on 1 April 2014, by [regulation 4](../2013/394-energy-efficiency-energy-using-products-amendment-regulations-no-2-2013.md#DLM5313708) of the Energy Efficiency (Energy Using Products) Amendment Regulations (No 2) 2013 (SR 2013/394).
 - Regulation 3 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -388,18 +396,21 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 | Household refrigerating appliances | AS/NZS 4474.2:2009: Performance of household electrical appliances—Refrigerating appliances—Energy labelling and minimum energy performance standard requirements |  | AS/NZS 4474.1:2007: Performance of household electrical appliances—Refrigerating appliances—Energy consumption and performance |
 | Low-pressure copper thermal storage electric water heaters | AS/NZS 4692.2:2005: Electric water heaters—Minimum Energy Performance Standard (MEPS) requirements and energy labelling |  | AS/NZS 4692.1:2005: Electric water heaters—Energy consumption, performance and general requirements; or |
 |  | NZS 4602:1988: Low pressure copper thermal storage electric water heaters |  |  |
+| Multiple split-system air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2013 Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements |  | AS/NZS 3823.1.4:2012 Performance of electrical appliances—Airconditioners and heat pumps—Part 1.4: Multiple split-system airconditioners and air-to-air heat pumps—Testing and rating for performance; or<br>AS/NZS 3823.3:2002 Performance of electrical appliances—Airconditioners and heat pumps—Part 3: Calculation of performance for minimum energy performance standard (MEPS) requirements, applied—<br>- (a) in accordance with clause 3.4(c) or (d) of AS/NZS 3823.2:2013; and<br>- (b) despite clause 1.1(ii) of AS/NZS 3823.3:2002; and<br>- (c) as if clauses 1.5, 1.6.1, 2.1, 2.2, 2.5.2, 2.7.2, and 2.7.3 of AS/NZS 3823.3:2002 included a reference to AS/NZS 3823.1.4:2012; or<br>For variable refrigerant flow (VRF) systems, any VRF system testing standard (as defined in regulation 3) applied in accordance with clause 3.11 of AS/NZS 3823.2:2013 |
 | Refrigerated display cabinets | AS 1731.14–2003: Refrigerated display cabinets—Part 14: Minimum energy performance standard (MEPS) requirements |  | AS 1731 Parts 1 to 13–2003: Refrigerated display cabinets |
 | Set-top boxes | AS/NZS 62087.2.1:2008: Power consumption of audio, video and related equipment—Minimum energy performance standards (MEPS) requirements for digital television set-top boxes |  | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
-| Single-phase ducted air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2011: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements |  | AS/NZS 3823.1.2:2012: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or<br>AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |
-| Single-phase non-ducted air conditioners and heat pumps | AS/NZS 3823.2:2011: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements |  | AS/NZS 3823.1.1:2012: Performance of electrical appliances—Airconditioners and heat pumps—Non-ducted airconditioners and heat pumps—Testing and rating for performance; or<br>AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |
+| Single-phase ducted air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2013: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements |  | AS/NZS 3823.1.2:2012: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or<br>AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |
+| Single-phase non-ducted air conditioners and heat pumps | AS/NZS 3823.2:2013: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements |  | AS/NZS 3823.1.1:2012: Performance of electrical appliances—Airconditioners and heat pumps—Non-ducted airconditioners and heat pumps—Testing and rating for performance; or<br>AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |
 | Storage water heaters (electrically heated) | AS/NZS 4692.2:2005: Electric water heaters—Minimum Energy Performance Standard (MEPS) requirements and energy labelling |  | AS/NZS 4692.1:2005: Electric water heaters—Energy consumption, performance and general requirements; or<br>NZS 4606.1:1989: Storage water heaters—General requirements |
 | Television sets | AS/NZS 62087.2.2:2011: Power consumption of audio, video and related equipment—Part 2.2: Minimum energy level performance standards (MEPS) and energy rating label requirements for television sets |  | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
-| Three-phase air conditioners and heat pumps | AS/NZS 3823.2:2011: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements |  | AS/NZS 3823.1.2:2012: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or<br>AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |
+| Three-phase air conditioners and heat pumps | AS/NZS 3823.2:2013: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements |  | AS/NZS 3823.1.2:2012: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or<br>AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |
 | Three-phase cage induction motors | AS/NZS 1359.5:2004: Rotating electrical machines—General requirements—Three-phase cage induction motors—High efficiency and minimum energy performance standards requirements |  | Test method A or test method B in AS/NZS 1359.5:2004: Rotating electrical machines—General requirements—Part 5: Three-phase cage induction motors—High efficiency and minimum energy performance standards requirements |
 | Tubular fluorescent lamps | AS/NZS 4782.2:2004: Double-capped fluorescent lamps—Performance specifications—Minimum Energy Performance Standard (MEPS) |  | AS/NZS 4782.1:2004: Double-capped fluorescent lamps—Performance specifications—General |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 April 2014, by [regulation 5(1)](../2013/394-energy-efficiency-energy-using-products-amendment-regulations-no-2-2013.md#DLM5313711) of the Energy Efficiency (Energy Using Products) Amendment Regulations (No 2) 2013 (SR 2013/394).
+- Schedule 1: amended, on 1 April 2014, by [regulation 5(2)](../2013/394-energy-efficiency-energy-using-products-amendment-regulations-no-2-2013.md#DLM5313711) of the Energy Efficiency (Energy Using Products) Amendment Regulations (No 2) 2013 (SR 2013/394).
 - Schedule 1: amended, on 1 October 2013, by [regulation 6](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029101) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 1: amended, on 1 April 2013, by [regulation 4(1)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029122) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 1: amended, on 1 April 2013, by [regulation 4(2)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029122) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
@@ -427,11 +438,12 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 | Dishwashers | AS/NZS 2007.2:2005: Performance of household electrical appliances—Dishwashers—Part 2: Energy efficiency labelling requirements | AS/NZS 2007.1:2005: Performance of household electrical appliances—Dishwashers—Part 1: Methods for measuring performance, energy and water consumption |
 | Household refrigerating appliances | AS/NZS 4474.2:2009: Performance of household electrical appliances—Refrigerating appliances—Energy labelling and minimum energy performance standard requirements | AS/NZS 4474.1:2007: Performance of household electrical appliances—Refrigerating appliances—Energy consumption and performance |
 | Rotary clothes dryers | AS/NZS 2442.2:2000: Performance of household electrical appliances—Rotary clothes dryers—Energy labelling requirements | AS/NZS 2442.1:1996: Performance of household electrical appliances—Rotary clothes dryers—Energy consumption and performance |
-| Single-phase non-ducted air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2011: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements | AS/NZS 3823.1.1:2012: Performance of electrical appliances—Airconditioners and heat pumps—Part 1.1: Non-ducted airconditioners and heat pumps—Testing and rating for performance |
+| Single-phase non-ducted air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2013: Performance of electrical appliances—Air conditioners and heat pumps—Part 2: Energy labelling and minimum energy performance standards (MEPS) requirements | AS/NZS 3823.1.1:2012: Performance of electrical appliances—Airconditioners and heat pumps—Part 1.1: Non-ducted airconditioners and heat pumps—Testing and rating for performance |
 | Television sets | AS/NZS 62087.2.2:2011: Power consumption of audio, video and related equipment—Part 2.2: Minimum energy performance standards (MEPS) and energy rating label requirements for television sets | AS/NZS 62087.1:2010: Power consumption of audio, video, and related equipment—Methods of measurement |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 April 2014, by regulation 6 of the Energy Efficiency (Energy Using Products) Amendment Regulations (No 2) 2013 (SR 2013/394).
 - Schedule 2: amended, on 1 October 2013, by [regulation 7](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029103) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 2: amended, on 1 April 2013, by [regulation 5(1)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029125) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 2: amended, on 1 April 2013, by [regulation 5(2)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029125) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
@@ -501,13 +513,15 @@ This is a reprint of the Energy Efficiency (Energy Using Products) Regulations 2
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Energy Efficiency (Energy Using Products) Amendment Regulations (No 2) 2013](../2013/394-energy-efficiency-energy-using-products-amendment-regulations-no-2-2013.md#DLM5313700) (SR 2013/394)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
