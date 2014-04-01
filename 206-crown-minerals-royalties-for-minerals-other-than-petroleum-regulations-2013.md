@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [sections 105](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) and 105A of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+Pursuant to [sections 105](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227240) and [105A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5237833) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
 
 **Regulations**
 
@@ -58,7 +66,19 @@ These regulations come into force on 24 May 2013.
 (3) Despite subclause (2), [Part 3](#DLM5211508) of these regulations applies to permits for minerals to which subclause (2)(b) or (c) applies, except that any terms used in that Part and defined in these regulations must be read—
 
 - (a) as those terms are defined in the relevant minerals programme for the permit concerned; or
-- (b) if the terms are not defined in that minerals programme, as those terms are defined in the Crown Minerals (Minerals Other than Petroleum) Regulations 2007 before the commencement of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013.
+- (b) if the terms are not defined in that minerals programme, as those terms are defined in the [Crown Minerals (Minerals Other than Petroleum) Regulations 2007](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120012) before the commencement of the [Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013](205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212459).
+
+<a id="DLM6078404"></a>
+
+#### 3A Provisions affecting application of amendments to these regulations
+
+[Schedule 1](#DLM6078440) contains application, transitional, and savings provisions (relating to amendments to these regulations) that affect other provisions of these regulations (*see* [regulation 47](#DLM6078437)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 April 2014, by [regulation 4](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939029) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
 
 <a id="DLM5211605"></a>
 
@@ -80,10 +100,7 @@ These regulations come into force on 24 May 2013.
 
 **arm’s length value**, in relation to costs, prices, and revenues, means the value that a willing buyer and a willing seller, who are not related parties, would agree is fair in the circumstances
 
-**auditor** means—
-
-- (a) a chartered accountant (within the meaning of [section 19](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
-- (b) a member, a fellow, or an associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of [section 199](../../../act/public/1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993 by the Registrar of Companies by notice in the *Gazette*
+**auditor** means a person who is a qualified auditor within the meaning of [section 35](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013
 
 **calendar year** means a period of 12 months ending with 31 December
 
@@ -115,7 +132,7 @@ These regulations come into force on 24 May 2013.
 
 **form prescribed by the chief executive** includes, where applicable, also in the manner prescribed by the chief executive
 
-**GAAP** means generally accepted accounting practice as that term is defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**GAAP** means generally accepted accounting practice as that term is defined in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **gross sales revenues** has the meaning given in [regulation 17](#DLM5211633)
 
@@ -215,7 +232,7 @@ These regulations come into force on 24 May 2013.
 
 **specific rate royalty** means a royalty that is—
 
-- (a) payable by the holder of a Tier 2 exploration or mining permit for minerals specified in the Schedule; and
+- (a) payable by the holder of a Tier 2 exploration or mining permit for minerals specified in [Schedule 2](#DLM5211521); and
 - (b) calculated in accordance with [regulation 15(1)](#DLM5211519)
 
 **tangible assets**  includes fixed assets
@@ -231,6 +248,14 @@ These regulations come into force on 24 May 2013.
 **unclaimed restoration costs** means costs described in [regulation 28](#DLM5211536).
 
 (2) A term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **auditor**: replaced, on 1 April 2014, by [regulation 5(1)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 4(1) **GAAP**: amended, on 1 April 2014, by [regulation 5(2)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 4(1) **specific rate royalty** paragraph (a): amended, on 1 April 2014, by [regulation 5(3)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
 
 <a id="DLM5211628"></a>
 
@@ -378,21 +403,30 @@ These regulations come into force on 24 May 2013.
 
 (1) The holder of a Tier 2 exploration or mining permit for coal must pay royalties in accordance with regulation 13(1).
 
-(2) The holder of a Tier 2 exploration or mining permit for a mineral specified in the [Schedule](#DLM5211521) must pay a royalty for the minerals obtained under the permit,—
+(2) The holder of a Tier 2 exploration or mining permit for a mineral specified in [Schedule 2](#DLM5211521) must pay a royalty for the minerals obtained under the permit,—
 
-- (a) for the reporting period ending 31 December 2013, at the rate specified in the [Schedule](#DLM5211521); and
-- (b) for the reporting period ending 31 December 2014, at the rate specified in the [Schedule](#DLM5211521); and
-- (c) for each subsequent reporting period, at the rate specified in the [Schedule](#DLM5211521) as adjusted in accordance with [regulation 15](#DLM5211519).
+- (a) for the reporting period ending 31 December 2013, at the rate specified in [Schedule 2](#DLM5211521); and
+- (b) for the reporting period ending 31 December 2014, at the rate specified in [Schedule 2](#DLM5211521); and
+- (c) for each subsequent reporting period, at the rate specified in [Schedule 2](#DLM5211521) as adjusted in accordance with [regulation 15](#DLM5211519).
 
 (3) In any other case, the holder of a Tier 2 exploration or mining permit must pay an *ad valorem* royalty of 1% of the net sales revenues of the minerals obtained under the permit.
 
 (4) A royalty payable under this regulation is payable for each reporting period.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(2): amended, on 1 April 2014, by [regulation 6](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939037) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 14(2)(a): amended, on 1 April 2014, by [regulation 6](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939037) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 14(2)(b): amended, on 1 April 2014, by [regulation 6](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939037) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 14(2)(c): amended, on 1 April 2014, by [regulation 6](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939037) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
+
 <a id="DLM5211519"></a>
 
-#### 15 Royalty rate for minerals specified in Schedule
+#### 15 Royalty rate for minerals specified in Schedule 2
 
-(1) For the purposes of [regulation 14(2)(c)](#DLM5211527), the chief executive must calculate the rate of royalty for each mineral specified in the [Schedule](#DLM5211521) in accordance with this regulation and using the following formula:
+(1) For the purposes of [regulation 14(2)(c)](#DLM5211527), the chief executive must calculate the rate of royalty for each mineral specified in [Schedule 2](#DLM5211521) in accordance with this regulation and using the following formula:
 
 r = s × (1 + (PPI<sub>x</sub> ÷ PPI<sub>13</sub>− 1))
 
@@ -400,7 +434,7 @@ where—
 
 *r* is the rate of royalty
 
-*s* is the rate specified in the second column of the [Schedule](#DLM5211521)
+*s* is the rate specified in the second column of [Schedule 2](#DLM5211521)
 
 *PPI<sub>x</sub>* is the PPI for the final quarter of the reporting period immediately preceding the reporting period for which the rate is being calculated
 
@@ -418,6 +452,14 @@ where—
 - (b) the difference between that rate and the corresponding rate in the immediately preceding reporting period.
 
 (6) The first calculation must be made at the close of the 2014 reporting period to take effect for the 2015 reporting period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15 heading: amended, on 1 April 2014, by [regulation 7(1)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939038) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 15(1): amended, on 1 April 2014, by [regulation 7(2)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939038) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 15(1) formula item s: amended, on 1 April 2014, by [regulation 7(2)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939038) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
 
 <a id="DLM5211613"></a>
 
@@ -1033,7 +1075,7 @@ A final royalty return must include,—
   - (i) are less than or equal to $1 million in a reporting period or, if an interim reporting period, average less than or equal to $83,333 per month; and
   - (ii) an accountant or auditor has prepared the royalty return.
 
-(3) The statement may be made by an accountant or an auditor. However, if subclause (2)(a) applies and an auditor has reviewed the permit holder's statements of financial information for the purposes of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the statement must be made by an auditor.
+(3) The statement may be made by an accountant or an auditor. However, if subclause (2)(a) applies and an auditor has reviewed the permit holder's statements of financial information, the statement must be made by an auditor.
 
 (4) Each statement provided under this regulation must confirm that—
 
@@ -1041,6 +1083,12 @@ A final royalty return must include,—
 - (b) the calculations set out in the return have been checked by the auditor or accountant and are in accordance with the permit; and
 - (c) the return has been checked by the auditor or accountant for arithmetical accuracy; and
 - (d) the return has been compared with the permit holder's trial balance and the amounts in the return have been correctly extracted.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(3): amended, on 1 April 2014, by [regulation 8](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939039) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
 
 <a id="DLM5211549"></a>
 
@@ -1066,13 +1114,13 @@ A final royalty return must include,—
 
 - (a) 1% of the *ad valorem* royalty, if the permit is subject to the royalty regime set out in the 1996 Minerals Programme:
 - (b) the specific rate royalty calculated as payable under the 2008 Minerals Programme, if the permit relates to a mineral other than gold or silver, or the permit holder is not a PGE permit holder, and the permit is subject to the royalty regime set out in that programme:
-- (c) the specific rate royalty calculated as payable for the half-year under these regulations, if the permit is subject to the royalty regime set out in these regulations and the permit is for a mineral specified in the [Schedule](#DLM5211521):
-- (d) 1% of the *ad valorem* royalty, if the permit is subject to the royalty regime set out in these regulations and the permit is for a mineral not specified in the [Schedule](#DLM5211521).
+- (c) the specific rate royalty calculated as payable for the half-year under these regulations, if the permit is subject to the royalty regime set out in these regulations and the permit is for a mineral specified in [Schedule 2](#DLM5211521):
+- (d) 1% of the *ad valorem* royalty, if the permit is subject to the royalty regime set out in these regulations and the permit is for a mineral not specified in [Schedule 2](#DLM5211521).
 
 (5) An interim royalty payment must be paid within 30 days after the end of the half-year of a reporting period if—
 
 - (a) the permit is subject to the royalty regime set out in these regulations; and
-- (b) the permit is for a mineral specified in the [Schedule](#DLM5211600); and
+- (b) the permit is for a mineral specified in [Schedule 2](#DLM5211521); and
 - (c) the specific rate royalty calculated as payable is equal to or greater than $1,000 but less than $5,000 for the half-year.
 
 (6) If a royalty return has been provided with separate statements from permit participants,—
@@ -1101,6 +1149,14 @@ A final royalty return must include,—
 
 **PGE permit holder** means the holder of a platinum group element permit.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 44(4)(c): amended, on 1 April 2014, by [regulation 9](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939040) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 44(4)(d): amended, on 1 April 2014, by [regulation 9](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939040) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 44(5)(b): amended, on 1 April 2014, by [regulation 9](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939040) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
+
 <a id="DLM5211819"></a>
 
 #### 45 Accounts and records
@@ -1123,7 +1179,7 @@ A final royalty return must include,—
 - (a) details of the minerals produced from the permit for which royalties are payable, including details of the date, destination, value, and basis of valuation of each shipment, transfer, or other disposal; and
 - (b) the amount and particulars of each transaction included in gross sales revenues.
 
-(4) Accounts and records must be held for the period set out in [section 33(1)(d)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246344) of the Act.
+(4) Accounts and records must be held for the period set out in [section 33(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act.
 
 <a id="DLM5211820"></a>
 
@@ -1145,9 +1201,49 @@ A final royalty return must include,—
 
 (5) This regulation overrides [regulation 37](#DLM5211603).
 
+<a id="DLM6078437"></a>
+
+#### 47 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
+
+The application, savings, and transitional provisions set out in [Schedule 1](#DLM6078440) (which relate to amendments made to these regulations after 1 January 2014) have effect for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47: inserted, on 1 April 2014, by [regulation 10](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939041) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
+
+<a id="DLM6078440"></a>
+
+## Schedule 1 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
+
+[rr 3A](#DLM6078404), [47](#DLM6078437)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 April 2014, by [regulation 11](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939015) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
+
+### Provisions relating to Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014
+
+<a id="DLM6078442"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#DLM6078444), **amendment regulations** means the [Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939021).
+
+<a id="DLM6078444"></a>
+
+#### 2 Transitional provision
+
+(1) These regulations, as amended by [regulations 5](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) and [8](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939039) of the amendment regulations, apply in relation to reporting periods that commence on or after 1 April 2014.
+
+(2) These regulations, as in force before 1 April 2014, continue to apply in relation to reporting periods that commence before that date as if the amendment regulations had not been made.
+
 <a id="DLM5211521"></a>
 
-## Schedule Royalty payable for certain Tier 2 permits
+## Schedule 2 Royalty payable for certain Tier 2 permits
 
 [rr 4(1)](#DLM5211605), [14(2)](#DLM5211527), [15(1)](#DLM5211519), [44](#DLM5211549)
 
@@ -1176,28 +1272,24 @@ A final royalty return must include,—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5211824"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 24 May 2013, provide for the calculation and payment of, and reporting requirements relating to, mineral royalties (other than for petroleum).
-
-*[Regulations 1](#DLM5211621) and [2](#DLM5211623)* relate to the Title and commencement.
-
-*[Part 1](#DLM5211619)* concerns preliminary matters. It specifies which of these regulations apply to various exploration and mining permits. None of these regulations applies to prospecting permits. Among other things, *Part 1* also defines terms that are used in these regulations.
-
-*[Part 2](#DLM5211617)* concerns royalties for minerals and contains 2 subparts.
-
-*[Subpart 1](#DLM5211615)* specifies when royalties are payable and the rates of royalties. Royalties are payable on the sale, use, exchange, and removal of minerals and in relation to any unsold stocks on the surrender, expiry, or revocation of the permit concerned. The rates of royalties payable differ depending on various specified circumstances.
-
-*[Subpart 2](#DLM5211613)* sets out how to calculate the various revenues, profits, and deductions that are used to determine royalties under these regulations.
-
-*[Part 3](#DLM5211508)* sets out the reporting periods for royalties, the timing of returns and payments that must be made, circumstances in which a refund may be paid, and reports and records that must be kept to verify royalty calculations. It also provides a transitional arrangement for permits that exist on the commencement of the [Crown Minerals Amendment Act 2013](../../../act/public/2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) that have a reporting period other than a calendar year.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939021) (LI 2014/56)
