@@ -9,15 +9,15 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -51,6 +51,10 @@ An Act to reform the law relating to companies, and, in particular,—
 
 **accounting period**, in relation to a company, means a year ending on a balance date of the company and, if as a result of the date of the registration of the company or a change of the balance date of the company, the period ending on that date is longer or shorter than a year, that longer or shorter period is an accounting period
 
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **address for service** in relation to a company, means the company's address for service adopted in accordance with [section 192](#DLM320868)
 
 **annual meeting** means a meeting required to be held by [section 120](#DLM320614)
@@ -60,7 +64,7 @@ An Act to reform the law relating to companies, and, in particular,—
 - (a) means a report prepared under [section 208](#DLM321105); and
 - (b) does not include a concise annual report
 
-**balance date** has the meaning set out in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**balance date**, in relation to a company or an overseas company, has the same meaning as in [section 41](../2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
 
 **board** and **board of directors** have the meanings set out in [section 127](#DLM320639)
 
@@ -104,25 +108,17 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 - (a) a shareholder; and
 - (b) a person upon whom the constitution confers any of the rights and powers of a shareholder
 
-**exempt company** has the meaning set out in [section 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
-<details><summary>Amendment history</summary>
-
--
-
-</details>
-
 **existing company** means a body corporate registered or deemed to be registered under Part 2 or Part 10 of the Companies Act 1955, or under the Companies Act 1933, the Companies Act 1908, the Companies Act 1903, the Companies Act 1882, or the Joint Stock Companies Act 1860
 
 **financial markets participant** has the same meaning as in [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011
 
-**financial statements** has the meaning set out in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
-**group financial statements** has the meaning set out in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
-**group of companies** has the meaning set out in section 2 of the Financial Reporting Act 1993
+**group financial statements** has the same meaning as in [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013
 
 **holding company** has the meaning set out in [section 5](#DLM319999)
 
@@ -227,14 +223,25 @@ and **related company** has a corresponding meaning.
 - (a) in relation to an individual, the full address of the place where that person usually lives:
 - (b) in relation to a body corporate, its registered office or, if it does not have a registered office, its principal place of business.
 
+(6) An example used in this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
+
+(7) If an example and a provision to which it relates are inconsistent, the provision prevails.
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 2(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **balance date**: replaced, on 1 April 2014, by [section 24(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) **exempt company**: replaced, on 22 November 2006, by [section 4(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 2(1) **exempt company**: repealed, on 1 April 2014, by [section 24(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **financial markets participant**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **financial statements**: replaced, on 1 April 2014, by [section 24(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **group financial statements**: replaced, on 1 April 2014, by [section 24(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **group of companies**: repealed, on 1 April 2014, by [section 24(5)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **relative** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -244,6 +251,8 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(3)(b): amended, on 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 2(4): repealed, on 5 December 2013, by [section 4](../2013/111-companies-amendment-act-2013.md#DLM5620807) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(6): inserted, on 1 April 2014, by [section 24(7)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(7): inserted, on 1 April 2014, by [section 24(7)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -292,14 +301,16 @@ and **related company** has a corresponding meaning.
 (2) Without limiting [sections 52](#DLM320170) and [55(3)](#DLM320175), in determining for the purposes of this Act (other than [sections 221](#DLM321145) and [222](#DLM321146) which relate to amalgamations) whether the value of a company's assets is greater than the value of its liabilities, including contingent liabilities, the directors—
 
 - (a) must have regard to—
-  - (i) the most recent financial statements of the company that comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
+  - (i) the most recent financial statements of the company that are prepared under this Act or any other enactment (if any); and
+  - (ia) the accounting records of the company; and
   - (ii) all other circumstances that the directors know or ought to know affect, or may affect, the value of the company's assets and the value of the company's liabilities, including its contingent liabilities:
 - (b) may rely on valuations of assets or estimates of liabilities that are reasonable in the circumstances.
 
 (3) Without limiting [sections 221](#DLM321145) and [222](#DLM321146), in determining for the purposes of those sections whether the value of the amalgamated company's assets will be greater than the value of its liabilities, including contingent liabilities, the directors of each amalgamating company—
 
 - (a) must have regard to—
-  - (i) financial statements that comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and that are prepared as if the amalgamation had become effective; and
+  - (i) the most recent financial statements of each amalgamating company that are prepared under this Act or any other enactment (if any); and
+  - (ia) the accounting records of the amalgamating company; and
   - (ii) all other circumstances that the directors know or ought to know would affect, or may affect, the value of the amalgamated company's assets and the value of its liabilities, including contingent liabilities:
 - (b) may rely on valuations of assets or estimates of liabilities that are reasonable in the circumstances.
 
@@ -307,6 +318,15 @@ and **related company** has a corresponding meaning.
 
 - (a) the likelihood of the contingency occurring; and
 - (b) any claim the company is entitled to make and can reasonably expect to be met to reduce or extinguish the contingent liability.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2)(a)(i): replaced, on 1 April 2014, by [section 25(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739981) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(2)(a)(ia): inserted, on 1 April 2014, by [section 25(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739981) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(3)(a)(i): replaced, on 1 April 2014, by [section 25(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739981) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(3)(a)(ia): inserted, on 1 April 2014, by [section 25(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739981) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM319999"></a>
 
@@ -655,7 +675,7 @@ The constitution of a company, if it has one, is,—
 - (b) in the case of an existing company that is reregistered pursuant to the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), a document certified by the applicant for reregistration as the company's constitution; or
 - (c) a document that is adopted by the company as its constitution under [section 32](#DLM320138); or
 - (d) a document described in [section 33](#DLM320139); or
-- (e) a document described in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) as altered by the company under [section 32](#DLM320138)  or varied by the court under [section 34](#DLM320140).
+- (e) a document described in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) as altered by the company under [section 32](#DLM320138) or varied by the court under [section 34](#DLM320140).
 
 <details><summary>Amendment history</summary>
 
@@ -1751,17 +1771,29 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 
 (1) Financial assistance may be given under [section 76(1)(c)](#DLM320421), only if—
 
-- (a) the amount of the financial assistance, together with any other financial assistance given by the company pursuant to this paragraph, repayment of which remains outstanding, would not exceed 5% of the aggregate of amounts received by the company in respect of the issue of shares and reserves as disclosed in the most recent financial statements of the company that comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, and the company receives fair value in connection with the assistance; and
+- (a) the amount of the financial assistance, together with any other financial assistance given by the company pursuant to this paragraph, repayment of which remains outstanding, would not exceed 5% of the aggregate of amounts received by the company in respect of the issue of shares and reserves as disclosed in the relevant statements or records, and the company receives fair value in connection with the assistance; and
 - (b) within 10 working days of providing the financial assistance, the company sends to each shareholder a notice containing the following particulars:
   - (i) the class and number of shares in respect of which the financial assistance has been provided:
   - (ii) the consideration paid or payable for the shares in respect of which the financial assistance has been provided:
   - (iii) the identity of the person receiving the financial assistance and, if that person is not the beneficial owner of the shares in respect of which the financial assistance has been provided, the identity of that beneficial owner:
   - (iv) the nature and, if quantifiable, the amount of the financial assistance.
 
+(1A) In subsection (1), **relevant statements or records** means—
+
+- (a) financial statements of the company prepared for the most recently completed accounting period in accordance with generally accepted accounting practice; or
+- (b) if those financial statements have not been prepared, the accounting records of the company.
+
 (2) If a company fails to comply with subsection (1)(b),—
 
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1)(a): amended, on 1 April 2014, by [section 26(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739982) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 80(1A): inserted, on 1 April 2014, by [section 26(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739982) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM320435"></a>
 
@@ -2682,24 +2714,23 @@ The taking of action by a company affecting the rights attached to shares is not
 
 #### 120 Annual meeting of shareholders
 
-(1) Subject to subsections (2) and (3), the board of a company must call an annual meeting of shareholders to be held—
+(1) The board of a company must call an annual meeting of shareholders to be held—
 
-- (a) *\[Repealed\]*
-- (b) either—
-  - (i) in the case of an exempt company, if all the shareholders of the company agree, not later than 10 months after the balance date of the company; or
-  - (ii) in the case of a company, not being a company to which subparagraph (i) applies, not later than 6 months after the balance date of the company; and
-- (c) not later than 15 months after the previous annual meeting.
+- (a) not later than 6 months after the balance date of the company; and
+- (b) not later than 15 months after the previous annual meeting.
 
-(2) A company, not being a company that is reregistered under this Act, does not have to hold its first annual meeting in the calendar year of its registration but must hold that meeting within 18 months of its registration.
+(2) However, a company does not have to hold its first annual meeting in the calendar year of its registration but must hold that meeting within 18 months after its registration.
 
-(3) A company that is reregistered under this Act does not have to hold its first annual meeting in the calendar year of its reregistration but must hold that meeting within 18 months of its registration under the Companies Act 1955.
+(3) *\[Repealed\]*
 
 (4) The company must hold the meeting on the date on which it is called to be held.
 
 <details><summary>Amendment history</summary>
 
 - Section 120: replaced, on 2 September 1996, by section 3(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
-- Section 120(1)(a): repealed, on 3 June 1998, by [section 4](../1998/31-companies-amendment-act-1998.md#DLM426273) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 120(1): replaced, on 1 April 2014, by [section 27](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739984) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 120(2): replaced, on 1 April 2014, by [section 27](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739984) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 120(3): repealed, on 1 April 2014, by [section 27](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739984) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -2734,7 +2765,7 @@ is made in accordance with this Act or the constitution of the company.
 
 (3) For the purposes of subsection (2)(b), the shareholders are,—
 
-- (a) in the case of a resolution under [section 196(2)](#DLM320877), all the shareholders who are entitled to vote on the resolution:
+- (a) in the case of a resolution under [section 207I](#DLM6041583) or [207J](#DLM6041584), the shareholders who together hold not less than 95% of the votes entitled to be cast on the resolution:
 - (b) in any other case, the shareholders referred to in subsection (1).
 
 (3A) Any resolution in writing under this section may consist of 1 or more documents in similar form (including letters, telegrams, cables, facsimiles, telex messages, electronic mail, or other similar means of communication) each signed or assented to by or on behalf of 1 or more of the shareholders specified in subsection (3).
@@ -2756,6 +2787,7 @@ is made in accordance with this Act or the constitution of the company.
 <details><summary>Amendment history</summary>
 
 - Section 122(1): replaced, on 30 June 1997, by [section 8(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 122(3)(a): replaced, on 1 April 2014, by [section 28](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739985) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 122(3A): inserted, on 30 June 1997, by [section 8(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 122(3A): amended, on 3 May 2001, by [section 8](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90183) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 122(5): replaced, on 17 September 2008, by [section 9](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1582200) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
@@ -3529,7 +3561,7 @@ In this Part, unless the context otherwise requires, the terms **entitled person
 
 #### 164 Injunctions
 
-(1) The court may, on an application under this section, make an order restraining a company that, or a director of a company who, proposes to engage in conduct that would contravene the constitution of the company or this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) from engaging in that conduct.
+(1) The court may, on an application under this section, make an order restraining a company that, or a director of a company who, proposes to engage in conduct that would contravene the constitution of the company or this Act from engaging in that conduct.
 
 (2) An application may be made by—
 
@@ -3542,6 +3574,12 @@ In this Part, unless the context otherwise requires, the terms **entitled person
 (4) An order may not be made under this section in relation to conduct or a course of conduct that has been completed.
 
 (5) The court may, at any time before the final determination of an application under subsection (1), make, as an interim order, any order that it is empowered to make under that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 164(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 ### Derivative actions
 
@@ -3629,7 +3667,13 @@ are duties owed to the company and not to shareholders.
 
 #### 170 Actions by shareholders to require directors to act
 
-Notwithstanding [section 169](#DLM320830), the court may, on the application of a shareholder of a company, if it is satisfied it is just and equitable to do so, make an order requiring a director of the company to take any action that is required to be taken by the directors under the constitution of the company or this Act or the Financial Reporting Act 1993 and, on making the order, the court may grant such other consequential relief as it thinks fit.
+Notwithstanding [section 169](#DLM320830), the court may, on the application of a shareholder of a company, if it is satisfied it is just and equitable to do so, make an order requiring a director of the company to take any action that is required to be taken by the directors under the constitution of the company or this Act and, on making the order, the court may grant such other consequential relief as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 170: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM320832"></a>
 
@@ -3641,7 +3685,13 @@ A shareholder of a company may bring an action against the company for breach of
 
 #### 172 Actions by shareholders to require company to act
 
-Notwithstanding [section 171](#DLM320832), the court may, on the application of a shareholder of a company, if it is satisfied that it is just and equitable to do so, make an order requiring the board of the company to take any action that is required to be taken by the constitution of the company or this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and, on making the order, the court may grant such other consequential relief as it thinks fit.
+Notwithstanding [section 171](#DLM320832), the court may, on the application of a shareholder of a company, if it is satisfied that it is just and equitable to do so, make an order requiring the board of the company to take any action that is required to be taken by the constitution of the company or this Act and, on making the order, the court may grant such other consequential relief as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 172: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM320834"></a>
 
@@ -3701,7 +3751,7 @@ Where a shareholder of a company brings proceedings against the company or a dir
 
 (2) Any alteration or addition to the constitution of a company made by an order under [section 174](#DLM320835) has the same effect as if it had been made by the shareholders of the company pursuant to [section 32](#DLM320138) and the provisions of this Act shall apply to the constitution as altered or added to.
 
-(3) Within 10 working days of the making of an order under [section 174](#DLM320835)  altering or adding to the constitution of a company, the board of the company must ensure that a copy of the order and the constitution as altered or added to is delivered to the Registrar for registration.
+(3) Within 10 working days of the making of an order under [section 174](#DLM320835) altering or adding to the constitution of a company, the board of the company must ensure that a copy of the order and the constitution as altered or added to is delivered to the Registrar for registration.
 
 (4) If the board of a company fails to comply with subsection (3), every director of the company commits an offence and is liable, on conviction, to the penalty set out in [section 374(2)](#DLM323235).
 
@@ -3899,7 +3949,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 #### 185A Jurisdiction of District Courts
 
-(1) A District Court shall have jurisdiction to exercise any power conferred by [sections 182 to 185](#DLM320850)  in any case where—
+(1) A District Court shall have jurisdiction to exercise any power conferred by [sections 182 to 185](#DLM320850) in any case where—
 
 - (a) the occasion for the exercise of the power arises in the course of civil proceedings properly before the court; or
 - (b) the amount of the claim or the value of the property or relief claimed or in issue is not more than $200,000; or
@@ -3986,8 +4036,8 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 - (e) certificates given by directors under this Act within the last 7 years:
 - (f) the full names and addresses of the current directors:
 - (g) copies of all written communications to all shareholders or all holders of the same class of shares during the last 7 years, including annual reports made under [section 208](#DLM321105):
-- (h) copies of all financial statements and group financial statements required to be completed by this Act or the Financial Reporting Act 1993 for the last 7 completed accounting periods of the company:
-- (i) the accounting records required by [section 194](#DLM320874)  for the current accounting period and for the last 7 completed accounting periods of the company:
+- (h) copies of all financial statements and group financial statements required to be completed by this Act or any other enactment for the last 7 completed accounting periods of the company:
+- (i) the accounting records required by [section 194](#DLM320874) for the current accounting period and for the last 7 completed accounting periods of the company:
 - (j) the share register.
 
 (2) The references in paragraphs (b), (d), (e), and (g) of subsection (1) to 7 years and the references in paragraphs (h) and (i) of that subsection to 7 completed accounting periods include such lesser periods as the Registrar may approve by notice in writing to the company.
@@ -4007,7 +4057,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 - Section 189(1)(d): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 189(1)(e): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 189(1)(g): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 189(1)(h): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(1)(h): replaced, on 1 April 2014, by [section 29](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739986) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 189(1)(i): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 189(2): amended, on 1 July 1994, by section 22(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 189(3): amended, on 1 July 1994, by section 22(3) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
@@ -4095,38 +4145,48 @@ direct that the records need not be made available for inspection or limit the i
 
 <a id="DLM320872"></a>
 
-## Part 11 Accounting records and audit
+## Part 11 Accounting records and financial reporting
 
-### Accounting records
+<details><summary>Amendment history</summary>
+
+- Part 11: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042988"></a>
+
+### Subpart 1 Accounting records
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM320874"></a>
 
-#### 194 Accounting records to be kept
+#### 194 Accounting records must be kept
 
-(1) The board of a company must cause accounting records to be kept that—
+(1) The board of a company must ensure that there are kept at all times accounting records that—
 
-- (a) correctly record and explain the transactions of the company; and
-- (b) will at any time enable the financial position of the company to be determined with reasonable accuracy; and
-- (c) will enable the directors to ensure that the financial statements of the company comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and any group financial statements comply with [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act; and
-- (d) will enable the financial statements of the company to be readily and properly audited.
+- (a) correctly record the transactions of the company; and
+- (b) will enable the company to ensure that the financial statements or group financial statements of the company comply with generally accepted accounting practice (if the company is required to prepare such statements under this Act or any other enactment); and
+- (c) will enable the financial statements or group financial statements of the company to be readily and properly audited (if those statements are required to be audited).
 
-(2) Without limiting subsection (1), the accounting records must contain—
-
-- (a) entries of money received and spent each day and the matters to which it relates:
-- (b) a record of the assets and liabilities of the company:
-- (c) if the company's business involves dealing in goods—
-  - (i) a record of goods bought and sold, except goods sold for cash in the ordinary course of carrying on a retail business, that identifies both the goods and buyers and sellers and relevant invoices:
-  - (ii) a record of stock held at the end of the financial year together with records of any stocktakings during the year:
-- (d) if the company's business involves providing services, a record of services provided and relevant invoices.
+(2) The board of a company must establish and maintain a satisfactory system of control of its accounting records.
 
 (3) The accounting records must be kept—
 
-- (a) in written form and in English; or
+- (a) in written form in English; or
 - (b) in a form or manner in which they are easily accessible and convertible into written form in English.
 
-(4) If the board of a company fails to comply with the requirements of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+(4) If the board of a company fails to comply with the requirements of this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(3)](#DLM323235).
 
-1955 No 63 s 151(1), (2), (4), (6), (7); 1980 No 43 s 7(1)
+<details><summary>Amendment history</summary>
+
+- Section 194: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM320875"></a>
 
@@ -4136,282 +4196,936 @@ direct that the records need not be made available for inspection or limit the i
 
 (2) If the records are not kept in New Zealand,—
 
-- (a) the company must ensure that accounts and returns for the operations of the company that—
-  - (i) disclose with reasonable accuracy the financial position of the company at intervals not exceeding 6 months; and
-  - (ii) will enable the preparation in accordance with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the company's financial statements and any group financial statements and any other document required by this Act—
-
-  are sent to, and kept at, a place in New Zealand; and
-
-- (b) notice of the place where—
-  - (i) the accounting records; and
-  - (ii) the accounts and returns required under paragraph (a)—
-
-  are kept, must be given to the Registrar.
+- (a) the company must ensure that accounts and returns for the operations of the company that satisfy the following requirements are sent to, and kept at, a place in New Zealand:
+  - (i) the accounts and returns must enable the preparation of the company's financial statements or group financial statements required by this Act or any other enactment; and
+  - (ii) the accounts and returns must enable the preparation of any other document required by this Act; and
+- (b) notice of the place where the accounting records and the accounts and returns required under paragraph (a) are kept must be given to the Registrar.
 
 (3) If a company fails to comply with subsection (2),—
 
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231):
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
-1955 No 63 s 151; 1980 No 43 s 7(1)
-
-### Auditors
-
-<a id="DLM320877"></a>
-
-#### 196 Appointment of auditors
-
-(1) Subject to this section, a company must, at each annual meeting, appoint an auditor to—
-
-- (a) hold office from the conclusion of the meeting until the conclusion of the next annual meeting; and
-- (b) audit the financial statements of the company and, if the company is required to complete group financial statements, those group financial statements, for the accounting period next after the meeting.
-
-(1A) If a company is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001, the Auditor-General is its auditor in accordance with that Act; and subsection (2) does not apply in respect of that company.
-
-(2) A company need not appoint an auditor in accordance with subsection (1) if, at or before the meeting, a unanimous resolution is passed by all the shareholders who would be entitled to vote on that resolution at a meeting of shareholders. Such a resolution ceases to have effect at the commencement of the next annual meeting.
-
-(3) Nothing in subsection (2) applies to a company—
-
-- (a) to which [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applies; or
-- (b) that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
-
-(3A) An auditor may resign at any time by giving written notice to the board of the company, and the company must, as soon as practicable, notify its shareholders of the auditor's resignation.
-
-(3B) If a company fails to comply with subsection (3A), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
-
-(4) The board of a company may fill any casual vacancy in the office of auditor, but while the vacancy remains, the surviving or continuing auditor, if any, may continue to act as auditor.
-
-(5) If—
-
-- (a) at an annual meeting of a company no auditor is appointed or reappointed and no resolution has been passed pursuant to subsection (2); or
-- (b) a casual vacancy in the office of auditor is not filled within 1 month of the vacancy occurring,—
-
-the Registrar may appoint an auditor.
-
-(6) A company must, within 5 working days of the power becoming exercisable, give written notice to the Registrar of the fact that the Registrar is entitled to appoint an auditor under subsection (5).
-
-(7) If a company fails to comply with subsection (6),—
-
-- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
-
-(8) *\[Repealed\]*
-
-1955 No 63 ss 163(1), (5)–(7), 354(3)–(3C); 1969 No 128 s 2(2); 1976 No 80 s 2(1); 1982 No 152 s 19(2)
-
 <details><summary>Amendment history</summary>
 
-- Section 196(1A): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Section 196(2): replaced, on 30 June 1997, by [section 15](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409553) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Section 196(3): replaced, on 20 April 2010, by [section 4(1)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
-- Section 196(3A): inserted, on 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 196(3B): inserted, on 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 196(8): repealed, on 20 April 2010, by [section 4(2)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
+- Section 195: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
-<a id="DLM320882"></a>
+<a id="DLM6042912"></a>
 
-#### 196A Auditor is not required to audit financial statements of non-active company
-
-If, by virtue of [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the directors of a company are not required to comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act in respect of an accounting period, the auditor of the company is not required to audit financial statements of the company for that period
+### Subpart 2 Financial reporting
 
 <details><summary>Amendment history</summary>
 
-- Section 196A: inserted, on 18 June 2007, by [section 6](../2006/62-companies-amendment-act-no-2-2006.md#DLM392159) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Subpart 2: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320877"></a>
+
+#### 196 Overview
+
+(1) This subpart imposes financial reporting requirements on—
+
+- (a) every large company; and
+- (b) every large overseas company that carries on business in New Zealand; and
+- (c) every other company with 10 or more shareholders (unless the shareholders of the company opt out of compliance); and
+- (d) every other company with fewer than 10 shareholders if shareholders of the company holding at least 5% of the voting shares require the company to comply.
+
+(2) This section is only a guide to the general scheme and effect of this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 196: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM320884"></a>
 
-#### 197 Auditors' fees and expenses
+#### 197 Non-application of subpart if alternative financial reporting duties under financial markets legislation
 
-The fees and expenses of an auditor of a company shall be fixed,—
+This subpart does not apply to a company or an overseas company in relation to an accounting period if financial statements of the company or overseas company, or group financial statements of the group that comprises the company or overseas company and its subsidiaries, are required to be prepared for that period under [subpart 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4702249) of Part 7 of the Financial Markets Conduct Act 2013 or [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013.
 
-- (a) if the auditor is appointed at a meeting of the company, by the company at the meeting or in such manner as the company determines at the meeting:
+<details><summary>Amendment history</summary>
+
+- Section 197: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320886"></a>
+
+#### 198 Interpretation
+
+In this subpart,—
+
+**group** means a group comprising a company or an overseas company and its subsidiaries
+
+**large company** means a company that is large under [section 45](../2013/101-financial-reporting-act-2013.md#DLM5206501) of the Financial Reporting Act 2013
+
+**large overseas company** means a body corporate incorporated outside New Zealand that—
+
+- (a) carries on business in New Zealand within the meaning of [section 332](#DLM322861); and
+- (b) is large under [section 45](../2013/101-financial-reporting-act-2013.md#DLM5206501) of the Financial Reporting Act 2013
+
+**public entity** has the same meaning as in [section 5](../2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001
+
+**qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013
+
+**subsidiary**—
+
+- (a) means a subsidiary within the meaning of [sections 5 to 8](#DLM319999); and
+- (b) includes, except in [section 207D](#DLM6041571), any entity that is classified as a subsidiary in any applicable financial reporting standard
+
+**voting share**, in relation to a company, means a share in the company that confers a currently exercisable right to cast a vote at meetings of shareholders of the company, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
+
+- (a) during a period in which a payment or distribution (or part of a payment or distribution) in respect of the share is in arrears or some other default exists:
+- (b) on a proposal that affects rights attached to the share:
+- (c) during the liquidation of the company:
+- (d) in respect of a special, immaterial, or remote matter that is inconsequential to control of the company.
+
+<details><summary>Amendment history</summary>
+
+- Section 198: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320887"></a>
+
+#### 199 Determining number of shareholders
+
+(1) For the purposes of this subpart and [section 208](#DLM321105), the number of shareholders that a company has, in relation to an accounting period, is the number of shareholders that hold voting shares as at the close of the first day of the period.
+
+(2) Joint holders of a parcel of shares must be counted as a single shareholder.
+
+**Example**
+
+**Example**
+
+ABC Limited has an accounting period of 1 April 2014 to 31 March 2015. ABC Limited is not large (*see* section 45 of the Financial Reporting Act 2013).
+
+At the close of 1 April 2014, 16 shareholders hold ordinary voting shares. (The company also has 12 shareholders who hold non-voting preference shares, but non-voting shares are not relevant to the calculation under this section).
+
+Two of those shareholders hold their parcel of ordinary voting shares jointly. These shareholders are counted as a single shareholder.
+
+For the purposes of this subpart and section 208, ABC Limited has 15 shareholders in relation to the 1 April 2014 to 31 March 2015 period. This means that it must prepare financial statements, have those statements audited, and prepare an annual report unless it opts out of compliance under section 207I.
+
+<details><summary>Amendment history</summary>
+
+- Section 199: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Preparation of financial statements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320893"></a>
+
+#### 200 Application of preparation provisions
+
+(1) [Sections 201](#DLM320894) and [202](#DLM320895) apply to—
+
+- (a) every large company; and
+- (b) every company that is a public entity; and
+- (c) every large overseas company; and
+- (d) every other company with 10 or more shareholders unless the company has opted out of compliance with the provision in accordance with [section 207I](#DLM6041583); and
+- (e) every other company with fewer than 10 shareholders if the company has opted into compliance with the provision in accordance with [section 207K](#DLM6041585).
+
+(2) However, [section 201](#DLM320894) does not apply to a company or an overseas company in relation to a balance date if the company or overseas company has, on that date, 1 or more subsidiaries (*see* [section 202](#DLM320895)).
+
+<details><summary>Amendment history</summary>
+
+- Section 200: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320894"></a>
+
+#### 201 Financial statements must be prepared
+
+Every company or overseas company to which this section applies (**A**) must ensure that, within 5 months after the balance date of A, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to A and that balance date; and
+- (b) dated and signed on behalf of A by 2 directors of A, or, if A has only 1 director, by that director.
+
+1993 No 106 [ss 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 201: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320895"></a>
+
+#### 202 Group financial statements must be prepared
+
+(1) Every company or overseas company to which this section applies (**A**) that has, on the balance date of A, 1 or more subsidiaries must ensure that, within 5 months after that balance date, group financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to that group and that balance date; and
+- (b) dated and signed on behalf of A by 2 directors of A, or, if A has only 1 director, by that director.
+
+(2) Group financial statements are not required under subsection (1) in relation to a balance date if,—
+
+- (a) on the balance date, A is a subsidiary of a body corporate that is incorporated in New Zealand (**B**); and
+- (b) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed in relation to that balance date under this Act or any other enactment.
+
+1993 No 106 [ss 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 202: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320896"></a>
+
+#### 203 Recognition of financial reporting requirements of overseas countries
+
+(1) Subsection (2) applies if the Registrar notifies a large overseas company (**A**) that the Registrar is satisfied that—
+
+- (a) the financial statements of A comply with the requirements of the law in force in the country where A is incorporated or constituted; and
+- (b) those requirements are—
+  - (i) substantially the same as those of this Act; or
+  - (ii) sufficiently equivalent, in relation to the quality of financial reporting they achieve, to the requirements of this Act.
+
+(2) The financial statements must be treated as complying with generally accepted accounting practice.
+
+(3) Subsection (4) applies if the Registrar notifies a large overseas company (**A**) that the Registrar is satisfied that—
+
+- (a) the group financial statements of the group that comprises A and its subsidiaries comply with the law in force in the country where A is incorporated or constituted; and
+- (b) those requirements are—
+  - (i) substantially the same as those of this Act; or
+  - (ii) sufficiently equivalent, in relation to the quality of financial reporting they achieve, to the requirements of this Act.
+
+(4) The group financial statements must be treated as complying with generally accepted accounting practice.
+
+1993 No 106 [ss 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [14(5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md))
+
+<details><summary>Amendment history</summary>
+
+- Section 203: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM320899"></a>
+
+#### 204 Financial statements for overseas company must include financial statements for large New Zealand business
+
+(1) If an overseas company is required to prepare financial statements under section 201 and its New Zealand business is large, the financial statements that are prepared must include, in addition to the financial statements of the overseas company, financial statements for its New Zealand business prepared as if that business were conducted by a company formed and registered in New Zealand.
+
+(2) If an overseas company is required to prepare group financial statements under [section 202](#DLM320895) and the group's New Zealand business is large, the group financial statements that are prepared must include, in addition to the financial statements of the group, financial statements for the group's New Zealand business prepared as if the members of the group were companies formed and registered in New Zealand.
+
+(3) In this section, the New Zealand business or the group's New Zealand business is **large** in respect of an accounting period if at least 1 of the following paragraphs applies (calculated as if that business were an entity):
+
+- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the business exceed $20 million:
+- (b) in each of the 2 preceding accounting periods, the total revenue of the business exceeds $10 million.
+
+(4) A financial reporting standard (or a part of a standard) issued by the External Reporting Board that is expressed as applying for the purposes of subsection (3) must be applied in determining whether that provision applies.
+
+(5) If an overseas company has been granted an exemption under [section 207L](#DLM6041587) from a requirement to prepare financial statements under [section 201](#DLM320894) or group financial statements under [section 202](#DLM320895), subsection (1) or (2) (as the case may be) still applies (except that the financial statements for the New Zealand business are not in addition to the financial statements of the overseas company or its group).
+
+1993 No 106 [ss 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM321100"></a>
+
+#### 205 Balance date of subsidiaries
+
+(1) The board of a company or an overseas company that is required to comply with [section 202](#DLM320895) must ensure that, unless in the board's opinion there are good reasons against it, the balance date of each subsidiary of the company is the same as the balance date of the company.
+
+(2) If the balance date of a subsidiary of a company or an overseas company referred to in subsection (1) is not the same as that of the company, the balance date of the subsidiary for the purposes of any particular group financial statements must be a date that precedes the balance date of the company.
+
+1993 No 106 [s 7(7), (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 205: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Audit of financial statements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM321101"></a>
+
+#### 206 Application of audit requirement
+
+(1) [Section 207](#DLM321102) applies to—
+
+- (a) every large company unless subsection (2) applies; and
+- (b) every company that is a public entity; and
+- (c) every large overseas company; and
+- (d) every company with 10 or more shareholders unless the company has opted out of compliance with that section in accordance with [section 207I](#DLM6041583); and
+- (e) every company with fewer than 10 shareholders if the company has opted into compliance with the section in accordance with [section 207K](#DLM6041585).
+
+(2) Subsection (1)(a) does not apply to a large company (**A**) if—
+
+- (a) A has opted out of compliance with [section 207](#DLM321102) in accordance with [section 207J](#DLM6041584); or
+- (b) the following requirements are satisfied:
+  - (i) A is a wholly-owned subsidiary of another company (**B**) or of a large overseas company (**B**); and
+  - (ii) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed and signed within the time specified in [section 202](#DLM320895); and
+  - (iii) a copy of the group financial statements referred to in subparagraph (ii) and a copy of the auditor's report on those statements are delivered for registration under this Act or for lodgement under another Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 206: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM321102"></a>
+
+#### 207 Financial statements must be audited
+
+(1) Every company or overseas company to which this section applies (**A**) must ensure that the financial statements or group financial statements prepared in respect of A under [section 201](#DLM320894), [202](#DLM320895), or [204](#DLM320899) (if any) are audited by a qualified auditor.
+
+(2) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a company or an overseas company).
+
+<details><summary>Amendment history</summary>
+
+- Section 207: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041565"></a>
+
+#### 207A Audit must be carried out in accordance with auditing and assurance standards
+
+(1) An auditor must, in carrying out an audit for the purposes of [section 207](#DLM321102), comply with all applicable auditing and assurance standards.
+
+(2) Subsection (3) applies if the Registrar notifies a large overseas company (**A**) that the Registrar is satisfied that standards relating to auditing or assurance that are in force in the country where A is incorporated or constituted (the **overseas standards**) are—
+
+- (a) substantially the same as the applicable auditing and assurance standards referred to in subsection (1); or
+- (b) sufficiently equivalent, in relation to the quality of auditing they achieve, to the applicable auditing and assurance standards referred to in subsection (1).
+
+(3) The auditor of A's financial statements or group financial statements may, in carrying out the audit of those statements and in preparing the auditor's report, comply with the overseas standards instead of the applicable auditing and assurance standards.
+
+(4) This section does not apply to a company that is a public entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 207A: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041568"></a>
+
+#### 207B Auditor must report to shareholders
+
+(1) The auditor of a company must make a report to the shareholders on the financial statements or group financial statements audited by the auditor.
+
+(2) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+(3) Subsection (2) is subject to [section 207A(3)](#DLM6041565).
+
+<details><summary>Amendment history</summary>
+
+- Section 207B: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041569"></a>
+
+#### 207C Auditor's report must be sent to Registrar and External Reporting Board if requirements have not been complied with
+
+If the auditor's report indicates that the requirements of this Act have not been complied with, the auditor must, within 7 working days after signing the report, send a copy of the report and a copy of the financial statements or group financial statements to which it relates to the Registrar and the External Reporting Board.
+
+1993 No 106 [s 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207C: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Registration of financial statements of overseas companies and other companies with significant overseas ownership
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041571"></a>
+
+#### 207D Application of registration provisions
+
+(1) [Section 207E](#DLM6041575) applies to each of the following:
+
+- (a) every large overseas company:
+- (b) every large company in which shares that in aggregate carry the right to exercise or control the exercise of 25% or more of the voting power at a meeting of the company are held by—
+  - (i) a subsidiary of a body corporate incorporated outside New Zealand; or
+  - (ii) a body corporate incorporated outside New Zealand; or
+  - (iii) a person not ordinarily resident in New Zealand.
+
+(2) However, [section 207E](#DLM6041575) does not apply to a company or an overseas company (**A**) if the following requirements are satisfied:
+
+- (a) A is a subsidiary of a company that is incorporated in New Zealand (**B**); and
+- (b) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed and signed within the time specified in [section 202](#DLM320895); and
+- (c) a copy of the group financial statements referred to in paragraph (b) and a copy of the auditor's report on those statements are delivered for registration under this Act or for lodgement under another Act.
+
+(3) For the purposes of subsection (1), a person is **ordinarily resident in New Zealand** if that person—
+
+- (a) is domiciled in New Zealand; or
+- (b) is living in New Zealand and the place where that person usually lives, and has been living for the immediately preceding 12 months, is in New Zealand, whether or not that person has on occasions been away from New Zealand during that 12-month period.
+
+1993 No 106 [s 19(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207D: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041575"></a>
+
+#### 207E Financial statements must be registered
+
+(1) A company or an overseas company to which this section applies must ensure that, within 5 months after the balance date of the company or overseas company, copies of its financial statements or group financial statements completed in relation to that balance date under [section 201](#DLM320894), [202](#DLM320895), or [204](#DLM320899) together with a copy of the auditor's report on those statements (if any) are delivered to the Registrar for registration.
+
+(2) The company or overseas company must, when the financial statements or group financial statements are registered, pay to the Registrar the prescribed registration fee (if any).
+
+(3) Any person may, on payment of the prescribed fee (if any), inspect the copies of the financial statements, group financial statements, and auditor's report on those statements delivered to the Registrar under this section.
+
+1993 No 106 [s 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207E: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Shareholders may request copy of financial statements prepared for tax purposes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041577"></a>
+
+#### 207F Shareholders may request copy of financial statements prepared for tax purposes
+
+(1) This section applies if—
+
+- (a) neither financial statements in relation to a company nor group financial statements in relation to a company's group are prepared under this Act or [Part 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013; but
+- (b) financial statements in relation to the company, or group financial statements in relation to its group, are prepared under, or for the purposes of, any of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994).
+
+(2) A shareholder of the company may at any time make a written request to the company for a copy of the financial statements or group financial statements (or both) referred to in subsection (1)(b).
+
+(3) The company must, within 10 working days of receiving a request under subsection (2), provide, free of charge, a copy of the financial statements or group financial statements (or both) to the shareholder together with a copy of the auditor's report on those statements (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 207F: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Financial reporting offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041579"></a>
+
+#### 207G Financial reporting offences
+
+(1) This section applies if—
+
+- (a) a company or an overseas company is required to comply with [section 201](#DLM320894) and financial statements of the company or overseas company—
+  - (i) are not completed and signed within the time specified in that section; or
+  - (ii) fail to comply with an applicable financial reporting standard; or
+- (b) a company or an overseas company is required to comply with [section 202](#DLM320895) and group financial statements of a group comprising the company or overseas company and its subsidiaries—
+  - (i) are not completed and signed within the time specified in that section; or
+  - (ii) fail to comply with an applicable financial reporting standard; or
+- (c) an overseas company is required to comply with [section 204](#DLM320899) and the financial statements or group financial statements referred to in that section—
+  - (i) are not completed and signed within 5 months after the balance date of the overseas company; or
+  - (ii) fail to comply with an applicable financial reporting standard; or
+- (d) a company or an overseas company fails to comply with [section 207](#DLM321102) (which relates to auditing); or
+- (e) a company or an overseas company fails to comply with [section 207E](#DLM6041575) (which relates to registration of financial statements); or
+- (f) a company fails to comply with [section 207F](#DLM6041577) (which relates to the supply of copies of financial statements prepared for tax purposes).
+
+(2) The company or overseas company commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(3) Every director of the company or overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(3)](#DLM323235).
+
+(4) *See* [section 376(2)](#DLM323243) (which provides defences to directors in respect of an offence under this section).
+
+1993 No 106 [ss 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207G: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Provisions relating to opting out and opting in
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041581"></a>
+
+#### 207H Period during which company may opt in or opt out
+
+In sections 207I to 207K, the **opting period**, in relation to the accounting period referred to in [section 207I(3)](#DLM6041583), [207J(3)](#DLM6041584), or [207K(2)](#DLM6041585), is the period from the start of the accounting period until the close of the earliest of the following dates:
+
+- (a) the date that is 6 months after the start of the accounting period:
+- (b) the date of the annual meeting to be held in the accounting period:
+- (c) in the case of an accounting period that is shorter than 6 months (as a result of the date of the registration of the company or a change of the balance date of the company), the balance date of the period.
+
+<details><summary>Amendment history</summary>
+
+- Section 207H: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041583"></a>
+
+#### 207I Companies with 10 or more shareholders may opt out
+
+(1) This section applies to a company with 10 or more shareholders.
+
+(2) However, this section does not apply—
+
+- (a) if the constitution of the company expressly provides that this section does not apply; or
+- (b) if the company is a large company or a public entity.
+
+(3) The shareholders of the company may, at a meeting of shareholders held within the opting period, opt out of compliance with 1 or more of the following provisions in relation to the accounting period by way of a resolution approved by not less than 95% of the votes of those shareholders entitled to vote and voting on the question:
+
+- (a) [sections 201](#DLM320894) and [202](#DLM320895) (preparation of financial statements and group financial statements):
+- (b) [section 207](#DLM321102) (audit requirement):
+- (c) [section 208](#DLM321105) (obligation to prepare annual report).
+
+(4) If the shareholders opt out of compliance with a provision in relation to an accounting period under this section, the provision does not apply to the company in relation to that period.
+
+**Example**
+
+**Example**
+
+ABC Limited has an accounting period of 1 April 2014 to 31 March 2015.
+
+ABC Limited is not a large company in relation to that period (*see* section 45 of the Financial Reporting Act 2013).
+
+Under section 199, it has 15 shareholders.
+
+The opting period ends no later than the close of the date of the annual meeting to be held in that period. At the annual meeting, a resolution to opt out of the preparation provisions (sections 201 and 202) is passed by a 95% majority. Accordingly, ABC Limited does not have to prepare financial statements for that period (section 207, which relates to auditing, also does not apply because financial statements are not required to be prepared).
+
+<details><summary>Amendment history</summary>
+
+- Section 207I: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041584"></a>
+
+#### 207J Large companies may opt out of audit requirement
+
+(1) This section applies to a large company.
+
+(2) However, this section does not apply if—
+
+- (a) the constitution of the company expressly provides that this section does not apply; or
+- (b) the company is a public entity; or
+- (c) the company is required to register financial statements under [section 207E](#DLM6041575).
+
+(3) The shareholders of the company may, at a meeting of shareholders held within the opting period, opt out of compliance with [section 207](#DLM321102) in relation to the accounting period by way of a resolution approved by not less than 95% of the votes of those shareholders entitled to vote and voting on the question.
+
+(4) If the shareholders opt out of compliance with [section 207](#DLM321102) in relation to an accounting period under this section, that section does not apply to the company in relation to that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 207J: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041585"></a>
+
+#### 207K Companies with fewer than 10 shareholders may opt in
+
+(1) This section applies to a company (other than a large company) with fewer than 10 shareholders.
+
+(2) A shareholder of the company who holds, or shareholders of the company who together hold, not less than 5% of the voting shares may, by written notice given to the company within the opting period but not later than 5 working days before the end of that period, require the company to comply with 1 or more of the following provisions in relation to the accounting period:
+
+- (a) [section 201](#DLM320894) or [202](#DLM320895) (preparation of financial statements or group financial statements):
+- (b) [section 207](#DLM321102) (audit requirement):
+- (c) [section 208](#DLM321105) (obligation to prepare annual report).
+
+(3) If a notice is given under subsection (2) in relation to a provision and an accounting period, the provision applies to the company in relation to that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 207K: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+### Registrar may grant exemptions to overseas companies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041587"></a>
+
+#### 207L Registrar may grant exemptions to overseas companies
+
+(1) The Registrar may, by notice in the *Gazette*, exempt any large overseas company, or any class of large overseas companies, from compliance with any provision of [sections 201](#DLM320894), [202](#DLM320895), [207](#DLM321102), and [207E](#DLM6041575).
+
+(2) The Registrar must not grant an exemption under this section unless he or she is satisfied that—
+
+- (a) compliance with the relevant provision would require the overseas company to comply with requirements that are unduly onerous or burdensome; and
+- (b) financial reporting requirements must be complied with in relation to the overseas company under the law in force in the country where the overseas company is incorporated or constituted and that those requirements are satisfactory; and
+- (c) the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption.
+
+(3) The exemption may be granted on any terms and conditions that the Registrar thinks fit.
+
+(4) The Registrar may vary or revoke an exemption in the same way as an exemption may be granted under this section.
+
+1993 No 106 [s 35B(1)–(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207L: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041588"></a>
+
+#### 207M Publication and status of exemptions
+
+(1) The Registrar may give notice of the exemption in any publications he or she thinks fit (in addition to notifying the exemption in the *Gazette*).
+
+(2) Each notice published in the *Gazette* under [section 207L](#DLM6041587) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(3) The Registrar's reasons for granting an exemption (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
+
+1993 No 106 s[35B(4), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207M: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041589"></a>
+
+#### 207N Consultation
+
+In deciding whether or not to grant, amend, or revoke an exemption under section 207L, the Registrar—
+
+- (a) may consult with any persons or organisations that the Registrar thinks fit; but
+- (b) must consult with the Commissioner of Inland Revenue if the exemption involves any provision of [section 201](#DLM320894) or [202](#DLM320895).
+
+1993 No 106 [s 35C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207N: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041590"></a>
+
+#### 207O Exemption may apply to accounting period before exemption is granted
+
+An exemption under [section 207L](#DLM6041587) may, if the Registrar thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if the exemption is granted before financial statements or group financial statements for that period are required to be delivered for registration under [section 207E](#DLM6041575).
+
+1993 No 106 [s 35D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207O: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043027"></a>
+
+### Subpart 3 Miscellaneous auditing provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041591"></a>
+
+#### 207P Auditor must be appointed if financial statements must be audited
+
+(1) This section applies to a company in relation to an accounting period if financial statements or group financial statements of the company for that period are required to be audited under this Act, the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or any other enactment.
+
+(2) A company must, at the annual meeting held in the accounting period referred to in subsection (1), appoint a qualified auditor to—
+
+- (a) hold office from the conclusion of the meeting until the conclusion of the next annual meeting; and
+- (b) audit the financial statements or group financial statements referred to in subsection (1).
+
+(3) However, if a company is a public entity, the Auditor-General is its auditor in accordance with that Act and subsection (2) does not apply.
+
+(4) The first auditor of a company may be appointed by the directors of the company before the first annual meeting, and, if so appointed, holds office until the conclusion of that meeting.
+
+<details><summary>Amendment history</summary>
+
+- Section 207P: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041592"></a>
+
+#### 207Q Registrar may appoint auditor
+
+(1) The Registrar may appoint an auditor if,—
+
+- (a) at an annual meeting of a company, no auditor is appointed or reappointed as required by [section 207P](#DLM6041591); or
+- (b) a casual vacancy in the office of auditor is not filled within 1 month of the vacancy occurring and the company is required to comply with [section 207P](#DLM6041591).
+
+(2) A company must, within 5 working days of the power becoming exercisable, give written notice to the Registrar of the fact that the Registrar is entitled to appoint an auditor under this section.
+
+(3) If a company fails to comply with subsection (2),—
+
+- (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
+- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 207Q: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041593"></a>
+
+#### 207R Resignation and casual vacancy
+
+(1) An auditor may resign at any time by giving written notice to the board of the company, and the company must, as soon as practicable, notify its shareholders of the auditor's resignation.
+
+(2) If a company fails to comply with subsection (1), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+(3) The board of a company may fill any casual vacancy in the office of auditor, but while the vacancy remains the surviving or continuing auditor, if any, may continue to act as auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 207R: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041594"></a>
+
+#### 207S Auditor's fees and expenses
+
+The fees and expenses of an auditor of a company must be fixed,—
+
+- (a) if the auditor is appointed at a meeting of the company, by the company at the meeting or in the manner that the company determines at the meeting:
 - (b) if the auditor is appointed by the directors, by the directors:
 - (c) if the auditor is appointed by the Registrar, by the Registrar:
 - (d) if the auditor is the Auditor-General, in accordance with the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540).
 
 <details><summary>Amendment history</summary>
 
-- Section 197(d): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 207S: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
-<a id="DLM320886"></a>
+<a id="DLM6041595"></a>
 
-#### 198 Appointment of partnership
+#### 207T Automatic reappointment
 
-(1) A partnership may be appointed by the firm name to be the auditor of a company if,—
+(1) An auditor of a company, other than an auditor appointed under [section 207P(4)](#DLM6041591), is automatically reappointed at an annual meeting of the company unless—
 
-- (a) in the case of a company that is an issuer, the partnership is a registered audit firm:
-- (b) in any other case, all or some of the partners are persons who are qualified to be appointed as auditors of the company.
-
-(2) The appointment of a partnership by the firm name to be the auditor of a company is deemed, despite [section 199](#DLM320887), to be the appointment of,—
-
-- (a) in the case of a company that is an issuer, all the partners in the firm, from time to time, who are licensed auditors:
-- (b) in any other case, all the partners in the firm from time to time.
-
-(3) If a partnership that includes persons who are not qualified to be appointed as auditors of a company is appointed as auditor of a company, the persons who are not qualified to be appointed as auditors must not act as auditors of the company.
-
-(4) In this section and [section 199](#DLM320887), **issuer**, **registered audit firm**, and **licensed auditor** have the same meanings as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
-
-<details><summary>Amendment history</summary>
-
-- Section 198: replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-
-</details>
-
-<a id="DLM320887"></a>
-
-#### 199 Qualifications of auditors
-
-(1) A person must not be appointed or act as an auditor of a company unless—
-
-- (a) the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
-- (ab) the person is a licensed auditor; or
-- (b) *\[Repealed\]*
-- (c) the person is a member, fellow, or associate of an association of accountants constituted outside New Zealand where—
-  - (i) the association is, by notice in the *Gazette*, approved for the time being for the purposes of this section by the Registrar; and
-  - (ii) the person is eligible to act as an auditor in the country, State, or territory in which the association is constituted; or
-- (d) the person, not being a person to whom paragraph (c) applies, is—
-  - (i) eligible to act as an auditor in a country, State, or territory outside New Zealand; and
-  - (ii) approved for the time being for the purposes of this section by the Registrar by notice in the *Gazette*.
-
-(1A) However, if the company is an issuer, a person must not be appointed or act as an auditor of the company unless he or she is a licensed auditor.
-
-(2) None of the following persons may be appointed or act as auditor of a company:
-
-- (a) a director or employee of the company:
-- (b) a person who is a partner, or in the employment, of a director or employee of the company:
-- (c) a liquidator or a person who is a receiver in respect of the property of the company:
-- (d) a body corporate:
-- (e) a person who, by virtue of paragraph (a) or paragraph (b), may not be appointed or act as auditor of a related company.
-
-1955 No 63 s 165
-
-<details><summary>Amendment history</summary>
-
-- Section 199(1): replaced, on 16 September 1996, by section 4(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
-- Section 199(1)(a): replaced, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 199(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 199(1)(ab): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 199(1)(b): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Section 199(1A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
-
-</details>
-
-<a id="DLM320893"></a>
-
-#### 200 Automatic reappointment
-
-(1) An auditor of a company, other than an auditor appointed under [section 201(1)](#DLM320894), is automatically reappointed at an annual meeting of the company unless—
-
-- (a) the auditor is not qualified for appointment; or
+- (a) the auditor is not a qualified auditor; or
 - (b) the company passes a resolution at the meeting appointing another person to replace him or her as auditor; or
-- (c) the company passes a resolution under [section 196(2)](#DLM320877)  that no auditor be appointed; or
-- (d) the auditor has given notice to the company that he or she does not wish to be reappointed.
+- (c) the company is not required to appoint an auditor at the meeting (*see* [section 207P](#DLM6041591)); or
+- (d) the auditor has given notice to the company that the auditor does not wish to be reappointed.
 
-(2) An auditor is not automatically reappointed if the person who it is proposed will replace him or her dies, or is, or becomes incapable of, or disqualified from, appointment.
+(2) An auditor is not automatically reappointed if the person who it is proposed will replace the auditor dies, or is or becomes incapable of, or disqualified from, appointment.
 
-1963 No 155 s 163(2)
+<details><summary>Amendment history</summary>
 
-<a id="DLM320894"></a>
+- Section 207T: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-#### 201 Appointment of first auditor
+</details>
 
-(1) The first auditor of a company may be appointed by the directors of the company before the first annual meeting, and, if so appointed, holds office until the conclusion of that meeting.
+<a id="DLM6041596"></a>
 
-(2) If the directors do not appoint an auditor under subsection (1), the company must appoint the first auditor at a meeting of the company.
+#### 207U Replacement of auditor
 
-(3) Neither the directors nor the company need appoint an auditor in accordance with this section if a unanimous resolution is passed by the company that no auditor be appointed. Such a resolution ceases to have effect at the commencement of the first annual meeting.
-
-(4) Nothing in subsection (3) applies to a company referred to in [section 196(3)](#DLM320877).
-
-1955 No 63 s 163(4)
-
-<a id="DLM320895"></a>
-
-#### 202 Replacement of auditor
-
-(1) A company must not appoint a new auditor in the place of an auditor who is qualified for reappointment, unless—
+(1) A company must not appoint a new auditor in the place of an auditor who is a qualified auditor, unless—
 
 - (a) at least 20 working days' written notice of a proposal to do so has been given to the auditor; and
-- (b) the auditor has been given a reasonable opportunity to make representations to the shareholders on the appointment of another person either in writing or by the auditor or his or her representative speaking at a shareholders' meeting (whichever the auditor may choose).
+- (b) the auditor has been given a reasonable opportunity to make representations to the shareholders on the appointment of another person either in writing or by the auditor or the auditor's representative speaking at a shareholders' meeting (whichever the auditor may choose).
 
-(2) An auditor is entitled to be paid by the company reasonable fees and expenses for making the representations to shareholders.
+(2) The auditor is entitled to be paid by the company reasonable fees and expenses for making the representations to shareholders.
 
-1955 No 63 s 164
+<details><summary>Amendment history</summary>
 
-<a id="DLM320896"></a>
+- Section 207U: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-#### 203 Auditor not seeking reappointment or resigning
+</details>
 
-(1) If an auditor gives the board of a company written notice that he or she does not wish to be reappointed or of his or her resignation, the board must, if requested to do so by that auditor,—
+<a id="DLM6041597"></a>
 
-- (a) distribute, as soon as practicable, to all shareholders, at the expense of the company, a written statement of the auditor's reasons for his or her wish not to be reappointed or for his or her resignation; or
-- (b) permit the auditor or his or her representative to explain at a shareholders' meeting the reasons for his or her wish not to be reappointed or for his or her resignation.
+#### 207V Auditor not seeking reappointment or resigning
+
+(1) If an auditor gives the board of a company written notice that the auditor does not wish to be reappointed or of the auditor's resignation, the board must, if requested to do so by that auditor,—
+
+- (a) distribute, as soon as practicable, to all shareholders, at the expense of the company, a written statement of the auditor's reasons for the auditor's wish not to be reappointed or for the auditor's resignation; or
+- (b) permit the auditor or the auditor's representative to explain at a shareholders' meeting the reasons for wishing not to be reappointed or for resigning.
 
 (2) An auditor is entitled to be paid by the company reasonable fees and expenses for making the representations to shareholders.
 
 <details><summary>Amendment history</summary>
 
-- Section 203 heading: amended, on 15 April 2004, by [section 11(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 203(1): replaced, on 15 April 2004, by [section 11(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 207V: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
-<a id="DLM320899"></a>
+<a id="DLM6041598"></a>
 
-#### 204 Auditor to avoid conflict of interest
-
-An auditor of a company must ensure, in carrying out the duties of an auditor under this Part, that his or her judgment is not impaired by reason of any relationship with or interest in the company or any of its subsidiaries.
-
-<a id="DLM321100"></a>
-
-#### 205 Auditor's report
-
-(1) The auditor of a company must make a report to the shareholders on the financial statements audited by him or her.
-
-(2) The auditor's report must state the matters required to be stated in an auditor's report under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
-
-1955 No 63 s 166(1)
-
-<a id="DLM321101"></a>
-
-#### 206 Access to information
-
-(1) The board of a company must ensure that an auditor of a company has access at all times to the accounting records and other documents of the company.
-
-(2) An auditor of a company is entitled to require from a director or employee of the company such information and explanations as he or she thinks necessary for the performance of his or her duties as auditor.
-
-(3) If the board of a company fails to comply with subsection (1), every director commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
-
-(4) A director or employee who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
-
-(5) It is a defence to an employee charged with an offence against subsection (4) if he or she proves that—
-
-- (a) he or she did not have the information required in his or her possession or under his or her control; or
-- (b) by reason of the position occupied by him or her or the duties assigned to him or her, he or she was unable to give the explanations required,—
-
-as the case may be.
-
-1955 No 63 s 166(3), (5)
-
-<a id="DLM321102"></a>
-
-#### 207 Auditor's attendance at shareholders' meeting
+#### 207W Auditor's attendance at shareholders' meeting
 
 (1) The board of a company must ensure that an auditor of the company—
 
 - (a) is permitted to attend a meeting of shareholders of the company; and
-- (b) receives the notices and communications that a shareholder is entitled to receive relating to a meeting of shareholders; and
-- (c) may be heard at a meeting of shareholders which he or she attends on any part of the business of the meeting which concerns him or her as auditor.
+- (b) receives the notices and communications that a shareholder is entitled to receive that relate to a meeting of shareholders; and
+- (c) may be heard at a meeting of shareholders that the auditor attends on any part of the business of the meeting that concerns the auditor as auditor.
 
 (2) If the board of a company fails to comply with subsection (1), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
-1955 No 63 s 166(4)
+<details><summary>Amendment history</summary>
+
+- Section 207W: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6043037"></a>
+
+### Subpart 4 Infringement offence for failing to register financial statements
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6041599"></a>
+
+#### 207X Interpretation in this subpart
+
+In this subpart,—
+
+**infringement fee**, in relation to an infringement offence, means $7,000
+
+**infringement notice** means a notice issued under [section 207Z](#DLM6042207)
+
+**infringement offence** means an offence under [section 207G(2) or (3)](#DLM6041579) in respect of a failure referred to in [section 207G(1)(e)](#DLM6041579) (which relates to failing to register financial statements).
+
+<details><summary>Amendment history</summary>
+
+- Section 207X: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042206"></a>
+
+#### 207Y Infringement offences
+
+(1) If a person is alleged to have committed an infringement offence, that person may—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice as provided in [section 207Z](#DLM6042207).
+
+(2) Proceedings commenced in the way described in subsection (1)(a) do not require leave of a District Court Judge or Registrar under [section 21(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 207Y: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042207"></a>
+
+#### 207Z Infringement notices
+
+(1) The Registrar may issue an infringement notice to a person if the Registrar believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The Registrar may revoke an infringement notice before the infringement fee is paid, or before an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+(3) An infringement notice is revoked by giving written notice to the person to whom it was issued that the notice is revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 207Z: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042208"></a>
+
+#### 207ZA Procedural requirements for infringement notices
+
+(1) An infringement notice may be served on a person—
+
+- (a) by delivering it, or a copy of it, personally to the person who appears to have committed the infringement offence; or
+- (b) by sending it, or a copy of it, by post, addressed to the person at the person's last known place of residence or business.
+
+(2) An infringement notice sent under subsection (1)(b) must be treated as having been served on the person on the date it was posted.
+
+(3) An infringement notice must be in the prescribed form and must contain—
+
+- (a) details of the alleged infringement offence that are sufficient to fairly inform a person of the time, place, and nature of the alleged infringement offence; and
+- (b) the amount of the infringement fee; and
+- (c) an address at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice does not pay the fee and does not request a hearing; and
+- (h) any other prescribed matters.
+
+(4) If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and, in that case,—
+
+- (a) reminder notices may be prescribed under regulations made under this Act; and
+- (b) in all other respects, [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 applies with all necessary modifications.
+
+(5) Reminder notices must contain the prescribed information.
+
+<details><summary>Amendment history</summary>
+
+- Section 207ZA: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6042209"></a>
+
+#### 207ZB Payment of infringement fee
+
+The Registrar must pay all infringement fees received into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 207ZB: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM321103"></a>
 
@@ -4423,15 +5137,21 @@ as the case may be.
 
 #### 208 Obligation to prepare annual report
 
-(1) Subject to subsection (2), the board of every company must, within 5 months after the balance date of the company, prepare an annual report on the affairs of the company during the accounting period ending on that date.
+(1) This section applies to—
 
-(2) The board of an exempt company to which [section 120(1)(b)(i)](#DLM320614)  applies, must, within 9 months after the balance date of the company, prepare an annual report on the affairs of the company during the accounting period ending on that date.
+- (a) every large company (within the meaning of [section 198](#DLM320886)); and
+- (b) every company that is a public entity; and
+- (c) every company that is required to prepare financial statements or group financial statements under [Part 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013 or [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013; and
+- (d) every company with 10 or more shareholders unless the company has opted out of compliance with this section in accordance with [section 207I](#DLM6041583) (in relation to the accounting period referred to in subsection (2)); and
+- (e) every company with fewer than 10 shareholders if the company has opted into compliance with this section in accordance with [section 207K](#DLM6041585) (in relation to the accounting period referred to in subsection (2)).
 
-(3) If the board of a company fails to comply with subsection (1) or subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+(2) The board of every company to which this section applies must, within 5 months after the balance date of the company, prepare an annual report on the affairs of the company during the accounting period ending on that date.
+
+(3) If the board of a company fails to comply with subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
-- Section 208: replaced, on 2 September 1996, by section 5 of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
+- Section 208: replaced, on 1 April 2014, by [section 31](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740277) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -4443,6 +5163,8 @@ as the case may be.
 
 - (a) a copy of the annual report; or
 - (b) a notice containing the statements specified in subsection (3).
+
+(1A) Subsection (1) does not apply if the annual report is not required to be prepared under [section 208](#DLM321105).
 
 (2) Subsection (1) is subject to [section 212](#DLM321127).
 
@@ -4461,23 +5183,22 @@ as the case may be.
 (5) For the purposes of this section and [sections 209A](#DLM321111) and [209B](#DLM321113), every concise annual report for a company must, in relation to an accounting period, include,—
 
 - (a) in relation to a company that has, on the balance date of the company, no subsidiaries,—
-  - (i) financial statements for the accounting period and any auditor's report on those financial statements required under [Part 11](#DLM320872); or
-  - (ii) summary financial statements for the accounting period:
+  - (i) financial statements for the accounting period that comply with generally accepted accounting practice and any auditor's report on those financial statements; or
+  - (ii) summary financial statements for the accounting period that comply with generally accepted accounting practice:
 - (b) in relation to a company that has, on the balance date of the company, 1 or more subsidiaries,—
-  - (i) group financial statements for the accounting period and any auditor's report on those group financial statements required under [Part 11](#DLM320872); or
-  - (ii) summary financial statements for the accounting period prepared in relation to the group comprising the company and its subsidiaries.
+  - (i) group financial statements for the accounting period that comply with generally accepted accounting practice and any auditor's report on those group financial statements; or
+  - (ii) summary financial statements for the accounting period, prepared in relation to the group comprising the company and its subsidiaries, that comply with generally accepted accounting practice.
 
-(6) For the purposes of subsection (5),—
-
-- (a) financial statements must be completed and signed in accordance with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993:
-- (b) group financial statements must be completed and signed in accordance with [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993:
-- (c) summary financial statements must give a true and fair view of the matters to which they relate and comply with generally accepted accounting practice (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993).
+(6) *\[Repealed\]*
 
 (7) If the board of a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
 - Section 209: replaced, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 209(1A): inserted, on 1 April 2014, by [section 32(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740279) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 209(5): replaced, on 1 April 2014, by [section 32(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740279) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 209(6): repealed, on 1 April 2014, by [section 32(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740279) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -4492,6 +5213,8 @@ as the case may be.
 - (a) the request must be treated as a request by the shareholder to send to the shareholder each year a copy of the annual report under [section 209(1)(a)](#DLM321107); and
 - (b) the board of the company must send to the shareholder each year a copy of the annual report under [section 209(1)(a)](#DLM321107) until the shareholder revokes the request by notice to the company.
 
+(2A) Subsection (2) does not require a company to send a copy of an annual report on the affairs of the company during a particular accounting period if the board of the company is not required to comply with [section 208](#DLM321105) in respect of that period.
+
 (3) Subsection (4) applies if—
 
 - (a) the board of a company has sent a notice to a shareholder under [section 209(1)(b)](#DLM321107); and
@@ -4505,6 +5228,7 @@ as the case may be.
 <details><summary>Amendment history</summary>
 
 - Section 209A: inserted, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 209A(2A): inserted, on 1 April 2014, by [section 33](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740280) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -4551,8 +5275,8 @@ as the case may be.
 - (a) describe, so far as the board believes is material for the shareholders to have an appreciation of the state of the company's affairs and will not be harmful to the business of the company or of any of its subsidiaries, any change during the accounting period in—
   - (i) the nature of the business of the company or any of its subsidiaries; or
   - (ii) the classes of business in which the company has an interest, whether as a shareholder of another company or otherwise; and
-- (b) include financial statements for the accounting period completed and signed in accordance with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 and any group financial statements for the accounting period completed and signed in accordance with [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act; and
-- (c) where an auditor's report is required under [Part 11](#DLM320872)  in relation to the financial statements or group financial statements, as the case may be, included in the report, include that auditor's report; and
+- (b) include any financial statements or group financial statements for the accounting period that are required to be prepared under [Part 11](#DLM320872), [Part 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013, or any other enactment (if any); and
+- (c) if an auditor's report is required under [Part 11](#DLM320872), [Part 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013, or any other enactment in relation to the financial statements or group financial statements included in the report, include that auditor's report; and
 - (d) *\[Repealed\]*
 - (e) state particulars of entries in the interests register made during the accounting period; and
 - (f) state, in respect of each director or former director of the company, the total of the remuneration and the value of other benefits received by that director or former director from the company during the accounting period; and
@@ -4564,19 +5288,22 @@ as the case may be.
 
 (2) A company that is required to include group financial statements in its annual report must include, in relation to its subsidiaries, the information specified in paragraphs (e) to (j) of subsection (1).
 
-(3) The annual report of a company need not comply with any of paragraphs (a), and (e) to (j) of subsection (1), and subsection (2) if all shareholders agree that the report need not do so.
+(3) The annual report of a company need not comply with any of paragraphs (a), and (e) to (j) of subsection (1), and subsection (2) if shareholders who together hold at least 95% of the voting shares (within the meaning of [section 198](#DLM320886)) agree that the report need not do so.
 
-(4) Nothing in subsection (3) affects the requirements of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 211(1): amended, on 1 July 1994, by section 25 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 211(1)(b): replaced, on 1 April 2014, by [section 34(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740281) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 211(1)(c): replaced, on 1 April 2014, by [section 34(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740281) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 211(1)(d): repealed, on 3 June 1998, by [section 6(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(1)(f): amended, on 3 June 1998, by [section 6(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(1)(h): amended, on 3 June 1998, by [section 6(1)(c)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(2): amended, on 3 June 1998, by [section 6(2)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(3): replaced, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 211(4): inserted, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(3): amended, on 1 April 2014, by [section 34(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740281) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 211(4): repealed, on 1 April 2014, by [section 34(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740281) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -4584,16 +5311,13 @@ as the case may be.
 
 #### 211A Obligations to prepare and make available annual reports or financial statements do not apply to non-active companies
 
-If, under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the directors of a company are not required to comply with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act in respect of an accounting period, the board of the company is not required to—
-
-- (a) prepare an annual report under [section 208](#DLM321105) in respect of that accounting period; or
-- (b) send or make available under [sections 209 to 209B](#DLM321107) any annual report, notice, or other document in respect of that accounting period.
-
 <details><summary>Amendment history</summary>
 
-- Section 211A: inserted, on 18 June 2007, by [section 9](../2006/62-companies-amendment-act-no-2-2006.md#DLM392166) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 211A: repealed, on 1 April 2014, by [section 35](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740282) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM321127"></a>
 
@@ -4606,10 +5330,13 @@ If, under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guid
 - (a) the purported waiver is invalid; and
 - (b) the board of the company must, in accordance with [section 209(1)](#DLM321107), send to the shareholder a copy of the annual report or a notice under section 209(1)(b).
 
+(3) Subsection (2)(b) does not apply if the board of the company is not required to comply with [section 209(1)](#DLM321107) in respect of an accounting period.
+
 <details><summary>Amendment history</summary>
 
 - Section 212: amended, on 18 June 2007, by [section 10(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 212(2): inserted, on 18 June 2007, by [section 10(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 212(3): inserted, on 1 April 2014, by [section 36](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740283) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -4672,7 +5399,7 @@ that is different from the address of the registered office, the address for ser
 
 #### 215 Public inspection of company records
 
-(1) A company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139)  by a person who serves written notice of intention to inspect on the company:
+(1) A company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139) by a person who serves written notice of intention to inspect on the company:
 
 - (a) the certificate of incorporation or registration of the company:
 - (b) the constitution of the company, if it has one:
@@ -4689,7 +5416,7 @@ that is different from the address of the registered office, the address for ser
 
 #### 216 Inspection of company records by shareholders
 
-(1) In addition to the records available for public inspection, a company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139)  by a shareholder of the company, or by a person authorised in writing by a shareholder for the purpose, who serves written notice of intention to inspect on the company:
+(1) In addition to the records available for public inspection, a company must keep the following records available for inspection in the manner prescribed in [section 217](#DLM321139) by a shareholder of the company, or by a person authorised in writing by a shareholder for the purpose, who serves written notice of intention to inspect on the company:
 
 - (a) minutes of all meetings and resolutions of shareholders:
 - (b) copies of written communications to all shareholders or to all holders of a class of shares during the preceding 10 years, including annual reports, financial statements, summary financial statements (if any), and group financial statements:
@@ -5931,7 +6658,7 @@ Corporations Act 2001 s 438D(2) (Aust)
   - (i) the Crimes Act 1961:
   - (ii) the Securities Act 1978:
   - (iii) the Securities Markets Act 1988:
-  - (iv) the Financial Reporting Act 1993:
+  - (iv) *\[Repealed\]*
   - (v) the Takeovers Act 1993; or
 - (c) a person who has taken part in the formation, promotion, administration, management, or liquidation of the company—
   - (i) may have misapplied or retained or become liable or accountable for the company's money or property (whether in New Zealand or elsewhere); or
@@ -5950,6 +6677,7 @@ Corporations Act 2001 s 438D (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239AI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AI(1)(b)(iv): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -9088,7 +9816,7 @@ on such terms and conditions as the court thinks fit.
 - (a) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 - (b) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
 - (c) the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (d) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+- (d) *\[Repealed\]*
 - (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (f) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
 
@@ -9103,6 +9831,7 @@ on such terms and conditions as the court thinks fit.
 <details><summary>Amendment history</summary>
 
 - Section 258A: replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 258A(1)(d): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -9583,7 +10312,7 @@ The appointment of a person, other than an Official Assignee, as liquidator is o
 
 (3) With the approval of the Official Assignee for New Zealand, an Official Assignee may resign from the office of liquidator by appointing another Official Assignee as his or her successor.
 
-(4) The court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, review the appointment of a successor to a liquidator and may appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678)  to be the liquidator of the company.
+(4) The court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, review the appointment of a successor to a liquidator and may appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678) to be the liquidator of the company.
 
 (5) If, for any reason other than resignation, a vacancy occurs in the office of liquidator, written notice of the vacancy must forthwith be sent or delivered to the Official Assignee for New Zealand by the person vacating office or, if that person is unable to act, by his or her personal representative.
 
@@ -10003,7 +10732,7 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 - (b) for valuable consideration; and
 - (c) without knowledge of the circumstances under which the property was acquired from the company.
 
-(2) The setting aside of a charge or an order made under [section 295](#DLM322303)  does not affect the title or interest of a person in property which that person has acquired—
+(2) The setting aside of a charge or an order made under [section 295](#DLM322303) does not affect the title or interest of a person in property which that person has acquired—
 
 - (a) as the result of the exercise of a power of sale by the grantee of the charge; and
 - (b) for valuable consideration; and
@@ -10152,7 +10881,7 @@ shall, so far as any security on the property or undertaking is conferred, be se
 
 - (a) a company that is in liquidation and is unable to pay all its debts has failed to comply with—
   - (i) [section 194](#DLM320874) (which relates to the keeping of accounting records); or
-  - (ii) [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (which relates to the preparation of financial statements); and
+  - (ii) [section 201](#DLM320894) or [202](#DLM320895) (which relates to the preparation of financial statements or group financial statements) or any other enactment that requires the company to prepare financial statements or group financial statements; and
 - (b) the court considers that—
   - (i) the failure to comply has contributed to the company's inability to pay all its debts, or has resulted in substantial uncertainty as to the assets and liabilities of the company, or has substantially impeded the orderly liquidation; or
   - (ii) for any other reason it is proper to make a declaration under this section,—
@@ -10174,6 +10903,7 @@ the court, on the application of the liquidator, may, if it thinks it proper to 
 
 <details><summary>Amendment history</summary>
 
+- Section 300(1)(a): replaced, on 1 April 2014, by [section 37](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740284) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 300(5): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
@@ -11506,6 +12236,18 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
 - (b) every director of the overseas company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
+<a id="DLM6042911"></a>
+
+#### 340A Financial reporting requirements for large overseas companies
+
+[Subpart 2](#DLM6042912) of Part 11 imposes obligations on large overseas companies (within the meaning of [section 198](#DLM320886)).
+
+<details><summary>Amendment history</summary>
+
+- Section 340A: inserted, on 1 April 2014, by [section 38](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740285) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
 <a id="DLM322877"></a>
 
 #### 341 Overseas company ceasing to carry on business in New Zealand
@@ -11975,9 +12717,9 @@ is admissible in legal proceedings as a copy of the notice.
 (1) The Registrar or a person authorised by the Registrar may,—
 
 - (a) for the purpose of—
-  - (i) ascertaining whether a company or a director of a company is complying, or has complied, with this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
-  - (ii) ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
-  - (iii) detecting offences against this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); and
+  - (i) ascertaining whether a company or a director of a company is complying, or has complied, with this Act; or
+  - (ii) ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act; or
+  - (iii) detecting offences against this Act; and
 - (b) if, in the Registrar's opinion, it is in the public interest to do so,—
 
 do any of the following:
@@ -12013,6 +12755,9 @@ commits an offence and is liable on conviction to the penalty set out in [sectio
 
 <details><summary>Amendment history</summary>
 
+- Section 365(1)(a)(i): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 365(1)(a)(ii): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 365(1)(a)(iii): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 365(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 365(5)(b): amended, on 1 July 1994, by section 44 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
@@ -12239,8 +12984,8 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (f) [section 179(8)](#DLM320842) (which relates to disclosure and use of information obtained in the course of an investigation):
 - (g) [section 189(5)(a)](#DLM320862) (which relates to company records):
 - (h) [section 195(3)(a)](#DLM320875) (which relates to the place where accounting records must be kept):
-- (i) [section 196(7)(a)](#DLM320877) (which relates to the appointment of an auditor):
-- (j) [section 206(4)](#DLM321101) (which relates to access to information by auditors):
+- (i) [section 207Q(3)(a)](#DLM6041592) (which relates to the appointment of an auditor):
+- (j) *\[Repealed\]*
 - (k) [section 215(2)(a)](#DLM321136) (which relates to public inspection of company records):
 - (l) [section 216(2)(a)](#DLM321137) (which relates to inspection of company records by shareholders):
 - (m) [section 250(7)](#DLM321699) (which relates to the termination of the liquidation of a company):
@@ -12278,6 +13023,9 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 373(1)(2): amended, on 1 July 1994, by section 46 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 373(1)(27A): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 373(1)(27B): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 373(2)(h): replaced, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 373(2)(i): replaced, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 373(2)(j): repealed, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 373(2)(ma): replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 373(3)(a): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(b): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
@@ -12325,13 +13073,13 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (12) [section 176(4)](#DLM320837) (which relates to alterations to the constitution of a company by the court):
 - (13) [section 189(5)(b)](#DLM320862) (which relates to company records):
 - (14) [section 190(3)](#DLM320865) (which relates to the form in which company records are kept):
-- (15) [section 194(4)](#DLM320874) (which relates to the keeping of accounting records):
-- (16) [section 195(3)(b)](#DLM320875) (which relates to the place where accounting records must be kept):
-- (16A) [section 196(3B)](#DLM320877) (which relates to the notification of the resignation of an auditor):
-- (17) [section 196(7)(b)](#DLM320877) (which relates to the appointment of an auditor):
-- (18) [section 206(3)](#DLM321101) (which relates to access to information by auditors):
-- (19) [section 207(2)](#DLM321102) (which relates to the attendance of auditors at meetings of shareholders):
-- (20) [section 208(2)](#DLM321105) (which relates to the duty to prepare an annual report):
+- (15) [section 195(3)(b)](#DLM320875) (which relates to the place where accounting records must be kept):
+- (16) [section 207Q(3)(b)](#DLM6041592) (which relates to the appointment of an auditor):
+- (16A) *\[Repealed\]*
+- (17) [section 207R(2)](#DLM6041593) (which relates to the notification of the resignation of an auditor):
+- (18) [section 207W(2)](#DLM6041598) (which relates to the attendance of auditors at meetings of shareholders):
+- (19) [section 208(3)](#DLM321105) (which relates to the duty to prepare an annual report):
+- (20) *\[Repealed\]*
 - (21) [section 209(7)](#DLM321107) (which relates to the obligation to make the annual report available to shareholders):
 - (22) [section 209A(5)](#DLM321111) (which relates to the obligation to send copies of annual reports or concise annual reports to shareholders on request):
 - (22A) [section 209B(3)](#DLM321113) (which relates to making annual reports and concise annual reports available by electronic means):
@@ -12345,13 +13093,25 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (30) [section 339(2)(b)](#DLM322872) (which relates to changes in the constitution of an overseas company):
 - (31) [section 340(6)(b)](#DLM322876) (which relates to the filing of annual returns by overseas companies).
 
+(3) A director of a company who is convicted of an offence against any of the following sections of this Act is liable to a fine not exceeding $50,000:
+
+- (a) [section 194(4)](#DLM320874) (which relates to the keeping of accounting records):
+- (b) [section 207G(3)](#DLM6041579) (which relates to the preparation, audit, and registration of financial statements).
+
 <details><summary>Amendment history</summary>
 
 - Section 374(2)(1): repealed, on 1 July 1994, by section 47 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 374(2)(16A): inserted, on 15 April 2004, by [section 21(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244149) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 374(2)(15): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 374(2)(16): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 374(2)(16A): repealed, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 374(2)(17): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 374(2)(18): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 374(2)(19): replaced, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 374(2)(20): repealed, on 1 April 2014, by [section 40(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 374(2)(21): replaced, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 374(2)(22): replaced, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 374(2)(22A): inserted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 374(3): inserted, on 1 April 2014, by [section 40(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740288) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -12528,7 +13288,9 @@ that person shall not, during the period of 5 years after the conviction or the 
 - (d) *\[Repealed\]*
 - (e) a person has become of unsound mind,—
 
-the court may make an order that the person must not, without the leave of the court, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company for such period not exceeding 10 years as may be specified in the order.
+the court may make an order that the person must not, without the leave of the court, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company permanently or for a period specified in the order.
+
+(1A) The court may make an order under this section permanent or for a period longer than 10 years only in the most serious of cases for which an order may be made.
 
 (2) A person intending to apply for an order under this section must give not less than 10 days' notice of that intention to the person against whom the order is sought, and on the hearing of the application the last-mentioned person may appear and give evidence or call witnesses.
 
@@ -12558,10 +13320,12 @@ the court may make an order that the person must not, without the leave of the c
 
 <details><summary>Amendment history</summary>
 
+- Section 383(1): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 383(1)(c)(i): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 383(1)(d): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 383(1A): inserted, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(3): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(3A): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(3B): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -12596,7 +13360,7 @@ while that person was so acting.
 
 (2) This section also applies in relation to a company the liquidation of which has been completed whether or not the company has been removed from the New Zealand register.
 
-(3) The Registrar or the FMA may, by notice in writing given to a person, prohibit that person from being a director or promoter of a company, or being concerned in, or taking part, whether directly or indirectly, in the management of, a company during such period not exceeding 5 years after the date of the notice as is specified in the notice. Every notice shall be published in the *Gazette*.
+(3) The Registrar or the FMA may, by notice in writing given to a person, prohibit that person from being a director or promoter of a company, or being concerned in, or taking part, whether directly or indirectly, in the management of, a company during such period not exceeding 10 years after the date of the notice as is specified in the notice. Every notice shall be published in the *Gazette*.
 
 (4) The power conferred by subsection (3) may be exercised in relation to—
 
@@ -12631,6 +13395,7 @@ Every such notice shall be published in the *Gazette*.
 
 - Section 385 heading: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(1)(g): inserted, on 1 November 2007, by [section 34](../2006/56-companies-amendment-act-2006.md#DLM389266) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 385(3): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 385(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(4)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(4)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -12806,13 +13571,14 @@ Insolvency Rules 1986 rule 4.229 (UK)
 - (a) it has been known by that name or those names for not less than the period of 12 months before liquidation commences; and
 - (b) it has not been dormant during those 12 months.
 
-(2) For the purposes of subsection (1), a company has not been dormant during the 12-month period if transactions that are required by [section 194(2)](#DLM320874) to be recorded in its accounting records have occurred throughout that period.
+(2) For the purposes of subsection (1), a company has not been dormant during the 12-month period if transactions that are required by [section 194(1)](#DLM320874) to be recorded in its accounting records have occurred throughout that period.
 
 Insolvency Rules 1986 rule 4.230 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 386F: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 386F(2): amended, on 1 April 2014, by [section 41](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740289) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -13134,6 +13900,7 @@ A reference in any enactment to a company incorporated under the Companies Act 1
 
 - (a) the nature of the business to be transacted at the meeting in sufficient detail to enable a shareholder to form a reasoned judgment in relation to it; and
 - (b) the text of any special resolution to be submitted to the meeting; and
+- (ba) the text of any resolution for the purposes of [section 207I](#DLM6041583) or [207J](#DLM6041584) to be submitted to the meeting; and
 - (c) in the case of special resolutions required by [section 106(1)(a) or (b)](#DLM320483), the right of a shareholder under [section 110](#DLM320496).
 
 (3) An irregularity in a notice of a meeting is waived if all the shareholders entitled to attend and vote at the meeting attend the meeting without protest as to the irregularity, or if all such shareholders agree to the waiver.
@@ -13145,6 +13912,7 @@ A reference in any enactment to a company incorporated under the Companies Act 1
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2(2)(b): amended, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Schedule 1 clause 2(2)(ba): inserted, on 1 April 2014, by [section 42](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740290) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 1 clause 2(2)(c): inserted, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Schedule 1 clause 2(3A): inserted, on 1 July 1994, by section 49 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
@@ -13518,9 +14286,10 @@ Except as provided in this schedule, the board may regulate its own procedure.
   - (iii) *\[Repealed\]*
   - (iv) *\[Repealed\]*
 
-  [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a code company within the meaning of [section 2A](107-takeovers-act-1993.md#DLM4721602) of the Takeovers Act 1993:
+  the financial statements or group financial statements of the company were required to be registered or lodged under any Act or the company was a code company within the meaning of [section 2A](107-takeovers-act-1993.md#DLM4721602) of the Takeovers Act 1993:
 
-- (k) in the case of a company which has passed a resolution under [section 196(2)](#DLM320877) that no auditor be appointed, the text and date of the resolution:
+- (k) in the case of a company that has passed a resolution under [section 207I](#DLM6041583) or [207J](#DLM6041584), the text and date of the resolution:
+- (ka) in the case of a company in respect of which a notice has been given under section 207K, the text and date of the notice:
 - (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed.
 - (m) *\[Repealed\]*
 
@@ -13542,13 +14311,16 @@ The information required under paragraph (i) need relate only to persons who hav
 - Schedule 4 paragraph (i)(iv)(B): replaced, on 5 December 2013, by [section 12(2)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (i)(iv)(C): repealed, on 5 December 2013, by [section 12(2)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (i)(iv)(D): repealed, on 5 December 2013, by [section 12(2)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
-- Schedule 4 paragraph (j): amended, on 31 August 2012, by [section 10(2)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012  (2012 No 68).
+- Schedule 4 paragraph (j): amended, on 1 April 2014, by [section 43(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740291) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 4 paragraph (j): amended, on 31 August 2012, by [section 10(2)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012 (2012 No 68).
 - Schedule 4 paragraph (j): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Schedule 4 paragraph (j)(ii): replaced, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (j)(iii): repealed, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (j)(iv): repealed, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (k): replaced, on 1 April 2014, by [section 43(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740291) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 4 paragraph (ka): inserted, on 1 April 2014, by [section 43(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740291) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 4 paragraph (m): repealed, on 5 December 2013, by [section 12(4)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
-- Schedule 4 notes: amended, on 31 August 2012, by [section 10(3)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012  (2012 No 68).
+- Schedule 4 notes: amended, on 31 August 2012, by [section 10(3)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012 (2012 No 68).
 
 </details>
 
@@ -14141,6 +14913,46 @@ This Part amends the Companies Act 1993.
 
 The amendments in Part 1 do not apply to any special resolution passed under section 106(1) of the Companies Act 1993 before this Act comes into force.
 
+**Financial Reporting (Amendments to Other Enactments) Act 2013**
+
+2013-12-03
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
+
+#### 2 Commencement
+
+(1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
+
+(2) To the extent that it is not previously brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
+
+(3) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+
+</details>
+
+### Amendments to Companies Act 1993
+
+#### 23 Principal Act
+
+Sections 24 to 43 amend the Companies Act 1993 (the **principal Act**).
+
+#### 44 Transitional provision
+
+(1) The Companies Act 1993, as amended by sections 24 to 43, applies to a company or an overseas company in relation to accounting periods that commence on or after the commencement of this section.
+
+(2) The Companies Act 1993 and the Financial Reporting Act 1993 (and the regulations and order referred to in section 54(2) and (3)), as in force before the commencement of this section, continue to apply to a company or an overseas company in relation to accounting periods that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
+
+(3) Unless the context otherwise requires, a reference to financial statements or group financial statements in the Companies Act 1993 (other than sections 200 to 207O) includes financial statements or group financial statements prepared under the Financial Reporting Act 1993 (whether under section 55 of the Financial Reporting Act 2013 or otherwise).
+
+(4) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
+
 **Reprints notes**
 
 ### 1 General
@@ -14149,7 +14961,7 @@ This is a reprint of the Companies Act 1993 that incorporates all the amendments
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -14160,6 +14972,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Companies Amendment Act 2013](../2013/111-companies-amendment-act-2013.md#DLM5620800) (2013 No 111)
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 24–43](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963), [126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
@@ -14175,8 +14991,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
-Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
-
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
@@ -14188,8 +15002,6 @@ New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): 
 [Companies Amendment Act (No 2) 2010](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040600) (2010 No 53)
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
-
-[Companies Amendment Act 2010](../2010/13-companies-amendment-act-2010.md#DLM1594700) (2010 No 13)
 
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
 
@@ -14207,7 +15019,7 @@ Property Law Act 2007 (2007 No 91): [sections 364(1)](../2007/91-property-law-ac
 
 [Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297)
 
-[Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140)(2007 No 48)
+[Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140) (2007 No 48)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533)
 
@@ -14245,8 +15057,6 @@ Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-a
 
 [Companies Act 1993 Amendment Act 2001](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90171) (2001 No 18)
 
-Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
-
 Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
 
 [Companies Amendment Act 1999](../1999/19-companies-amendment-act-1999.md#DLM22763) (1999 No 19)
@@ -14256,8 +15066,6 @@ Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/12
 [Companies Act 1993 Amendment Act 1997](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409534) (1997 No 27)
 
 Companies Act 1993 Amendment Act 1996 (1996 No 115)
-
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
