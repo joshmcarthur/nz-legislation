@@ -10,7 +10,9 @@ gazetted: "2013-02-28"
 
 # Accident Compensation (Experience Rating) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/16/en/2013-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/16/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,18 @@ Jerry Mateparae, Governor-General
 At Wellington this 25th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Accident Compensation (Experience Rating) Regulations 2013: revoked, on 1 April 2014, by [regulation 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/73-accident-compensation-experience-rating-regulations-2014.md) of the Accident Compensation (Experience Rating) Regulations 2014 (LI 2014/73).
+
+</details>
 
 Pursuant to [sections 169](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101885), [329(1)(ca), (f), and (g) and (2)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497), and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC, makes the following regulations.
 
@@ -2956,8 +2970,64 @@ The main differences between these regulations and the 2011 regulations are as f
 - *[Schedule 3](#DLM5030433)* sets out the classification units and levy risk groups that applied in the 2010–2011 levy year. (It is the same as [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) of the 2011 regulations.):
 - *[Schedule 4](#DLM5030435)* sets out the classification units and levy risk groups that applied in the 2009–2010 levy year. (It is the same as [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/22-accident-compensation-experience-rating-regulations-2011.md) of the 2011 regulations.)
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 February 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Accident Compensation (Experience Rating) Regulations 2014**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 17th day of March 2014
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to sections 169, 329(1)(ca), (f), and (g) and (2), and 333 of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM6080506"></a>
+
+#### 1 Title
+
+These regulations are the [Accident Compensation (Experience Rating) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/73-accident-compensation-experience-rating-regulations-2014.md).
+
+<a id="DLM6080507"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 April 2014.
+
+<a id="DLM6080508"></a>
+
+#### 24 Revocation and saving
+
+(1) The Accident Compensation (Experience Rating) Regulations 2013 (SR 2013/16) are revoked.
+
+(2) Despite subclause (1), the Accident Compensation (Experience Rating) Regulations 2013 continue to apply as if they had not been revoked to the levy year starting on 1 April 2013 and ending on 31 March 2014.
+
+(3) The Accident Compensation (Experience Rating—Canterbury Adverse Event) Notice 2011 continues to apply for the purposes of these regulations, the Accident Compensation (Experience Rating) Regulations 2011, and the Accident Compensation (Experience Rating) Regulations 2013.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 20 March 2014.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Accident Compensation (Experience Rating) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Accident Compensation (Experience Rating) Regulations 2014 (LI 2014/73): [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/73-accident-compensation-experience-rating-regulations-2014.md)
