@@ -9,17 +9,17 @@ assent: "1969-09-11"
 
 # Building Research Levy Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 11 September 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -39,6 +39,8 @@ An Act to authorise the levying of building contractors to provide money for res
 
 In this Act, unless the context otherwise requires,—
 
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **association** means the Building Research Association of New Zealand (Incorporated), a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and, where appropriate, includes the board of the association
 
 **builder**, in relation to any construction work, means—
@@ -49,7 +51,7 @@ In this Act, unless the context otherwise requires,—
 
 **building consent** means a building consent in terms of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); but does not include a consent issued in respect of any demolition
 
-**chief executive** means the chief executive of the Ministry (within the meaning of the Research, Science, and Technology Act 2010)
+**chief executive** means the chief executive of the Ministry (within the meaning of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910))
 
 **consideration**, in relation to any contract, means the amount agreed between the employer and the builder at the time at which the contract is entered into as being the amount payable to the contractor under the contract; but does not include any addition to or reduction in the amount so agreed which is subsequently agreed on as a result of any variation of the contract made after the levy payable in respect of the contract becomes due
 
@@ -59,7 +61,11 @@ In this Act, unless the context otherwise requires,—
 
 **employer** means any owner or other person who contracts with a builder for the performance of construction work by the builder, or at whose request, or on whose behalf or on whose credit, with his privity or consent, construction work is performed; and includes all persons claiming under him whose rights are acquired after the commencement of the work
 
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
 **financial year** means the period of 12 months ending with 31 March in any year
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -71,6 +77,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **builder**: substituted, on 9 October 1975, by section 2(1) of the Building Research Levy Amendment Act 1975 (1975 No 62).
 - Section 2 **building consent**: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 2 **building consent**: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -79,6 +86,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **construction work** or **work**: substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 2 **construction work** or **work**: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 2 **Director-General**: repealed, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
+- Section 2 **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Minister**: substituted, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
 
@@ -259,66 +268,113 @@ he commits an offence and is liable on conviction to imprisonment for a term not
 
 <a id="DLM391292"></a>
 
-#### 11 Annual accounts, etc
+#### 11 Accounting records must be kept
 
-(1) The association shall at all times ensure that full and correct records of all its financial transactions, assets, liabilities, and funds are kept.
+(1) The association must ensure that there are kept at all times accounting records that—
 
-(2) The association shall appoint some fit person to act as its secretary and to keep all records and books of account.
+- (a) correctly record the transactions of the association; and
+- (b) will enable the association to ensure that the financial statements of the association comply with this Act; and
+- (c) will enable the financial statements of the association to be readily and properly audited.
 
-(3) At the end of each financial year, the association shall prepare an income and expenditure account showing its financial transactions for that year, together with a statement of financial position as at the last day of that year. Every such statement of financial position shall give a true and fair view of the state of affairs of the association as at the end of its financial year, and every such income and expenditure account shall give a true and fair view of the income and expenditure for that year.
+(2) The association must establish and maintain a satisfactory system of control of its accounting records.
+
+(3) The accounting records must be kept—
+
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 11: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044519"></a>
+
+#### 11A Financial statements must be prepared
+
+The association must ensure that, within 3 months after the end of the financial year, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the association and that financial year; and
+- (b) dated and signed on behalf of the association by 2 members of the board of the association.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM391294"></a>
 
-#### 12 Auditors and auditing of accounts
+#### 12 Appointment of auditor
 
-(1) The association shall, at its annual general meeting, appoint a chartered accountant or chartered accountants (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) to hold office until its next annual general meeting as its auditor or auditors for the purpose of auditing its accounts:
+(1) The association must, at its annual general meeting, appoint a person to hold office until its next annual general meeting as its auditor for the purpose of auditing its financial statements.
 
-provided that no person who is an officer, member, or servant of the association shall be capable of being appointed as an auditor under this subsection.
+(1A) No person is qualified for appointment as the auditor unless the person is a qualified auditor within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
+
+(1B) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to the association).
 
 (2) In the event of there being a vacancy in the office of auditor due to death, resignation, removal from office for misconduct, or inability to act, the board of the association may appoint a person qualified to hold office as auditor under subsection (1) to fill the vacancy until the next annual general meeting of the association. While any such vacancy continues the surviving or continuing auditor or auditors (if any) may act.
 
 (3) The remuneration of any auditor appointed under subsection (1) shall be fixed by the association at its annual general meeting. The remuneration of any auditor appointed under subsection (2) shall be fixed by the board of the association.
 
-(4) As soon as practicable after the end of each financial year the board of the association shall cause the income and expenditure account and the statement of financial position for that year to be sent to the auditor or auditors who shall thereupon audit and report on those documents. The auditor or auditors shall, on completion of the audit, return the audited income and expenditure account and statement of financial position to the board, which shall then cause those documents and the report of the auditor or auditors to be submitted to the next annual general meeting of the association for the approval of the meeting.
+(4) *\[Repealed\]*
 
-(5) All the provisions of section 166 of the Companies Act 1955 (which section relates to auditors' reports and auditors' rights of access to books of account and to attend and be heard at general meetings), so far as they are applicable and with the necessary modifications, shall apply to the association as if it were a company registered under the Companies Act 1955. For the purposes of this subsection the term **profit and loss account** in the said section 166 shall be construed as meaning income and expenditure account.
+(5) *\[Repealed\]*
 
-(6) Any unqualified person who acts as auditor of the association commits an offence and is liable on conviction to a fine not exceeding $200.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 12(1): amended, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 12(4): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 12(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12 heading: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(1): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(1A): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(1B): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(4): repealed, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(5): repealed, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(6): repealed, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6044538"></a>
+
+#### 12A Auditing of financial statements
+
+(1) As soon as practicable after the end of each financial year, the board of the association must send the financial statements for the financial year to the auditor.
+
+(2) The auditor must, in carrying out an audit for the purposes of subsection (1), comply with all applicable auditing and assurance standards.
+
+(3) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+(4) The board of the association must, after receiving a copy of the auditor's report, submit the financial statements and the report to the next annual general meeting of the association for the approval of the meeting.
+
+(5) [Section 207W](../1993/105-companies-act-1993.md#DLM6041598) of the Companies Act 1993 (which relates to the auditor's right to attend a meeting of shareholders) applies with all necessary modifications to the association as if it were a company registered under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
 <a id="DLM391298"></a>
 
-#### 13 Copy of statement of financial position to be sent to Minister and members
+#### 13 Copy of financial statements to be sent to Minister and members
 
-(1) The association shall, within 3 months after the expiration of each financial year or within such extended period as the Minister may allow, provide the Minister and the chief executive with a report on its proceedings and activities during that financial year. There shall be annexed to the report copies of the income and expenditure account and statement of financial position of the association together with a copy of the report of the auditor and auditors thereon.
+(1) The association shall, within 3 months after the expiration of each financial year or within such extended period as the Minister may allow, provide the Minister and the chief executive with a report on its proceedings and activities during that financial year. There shall be annexed to the report copies of the financial statements of the association together with a copy of the report of the auditor and auditors thereon.
 
-(2) The Minister shall lay before Parliament a copy of the report sent to him under subsection (1) (together with a copy of the association's income and expenditure account and statement of financial position for the year to which the report relates) within 28 days after the date of his receiving the report if Parliament is then in session or, if Parliament is not in session, within 28 days after the date of the commencement of the next ensuing session.
+(2) The Minister shall lay before Parliament a copy of the report sent to him under subsection (1) (together with a copy of the association's financial statements for the year to which the report relates) within 28 days after the date of his receiving the report if Parliament is then in session or, if Parliament is not in session, within 28 days after the date of the commencement of the next ensuing session.
 
-(3) Within 3 months after the expiration of its financial year, the association shall send to each of its members a copy of the report sent to the Minister under subsection (1), together with a copy of its income and expenditure account and statement of financial position for that year and a copy of the report of the auditor or auditors in respect thereof.
+(3) Within 3 months after the expiration of its financial year, the association shall send to each of its members a copy of the report sent to the Minister under subsection (1), together with a copy of its financial statements for that year and a copy of the report of the auditor or auditors in respect thereof.
 
 (4) Nothing in this section shall be construed so as to limit the application of the provisions of the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) to the association.
 
 <details><summary>Amendment history</summary>
 
-- Section 13 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 13(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 13 heading: amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(1): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 13(1): amended, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
-- Section 13(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 13(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 13(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(3): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -353,66 +409,33 @@ The provisions of [sections 11 to 14](#DLM391292) shall apply to the association
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Building Research Levy Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Research Levy Act 1969 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
-
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
-
 Arbitration Act 1996 (1996 No 99): [section 20](../1996/99-arbitration-act-1996.md#DLM405710)
-
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): section 23
 
 Building Act 1991 (1991 No 150): section 92(1)
 
