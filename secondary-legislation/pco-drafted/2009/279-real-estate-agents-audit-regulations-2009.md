@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Audit) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/279/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/279/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 April 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -76,9 +76,9 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 
 **auditor** means a person who, or a partnership that, is appointed by an agency under [regulation 9](#DLM2393238) to audit the agency's trust accounts
 
-**chartered accountant** has the same meaning as in [section 2](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the New Zealand Institute of Chartered Accountants Act 1996
-
 **notice** means a notice given or served in accordance with [regulation 29](#DLM2393263)
+
+**qualified auditor** has the same meaning as in [section 35](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013
 
 **trust account** means a general or separate account kept by an agency at any bank carrying on business in New Zealand—
 
@@ -98,7 +98,8 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1) **chartered accountant**: amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Regulation 4(1) **chartered accountant**: revoked, on 1 April 2014, by [regulation 4(1)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940624) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 4(1) **qualified auditor**: inserted, on 1 April 2014, by [regulation 4(2)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940624) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
 
 </details>
 
@@ -197,33 +198,32 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 
 (1) A person may be appointed as the auditor of an agency's trust accounts if that person—
 
-- (a) is a chartered accountant; and
-- (b) holds a certificate of public practice (within the meaning of [section 2](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the New Zealand Institute of Chartered Accountants Act 1996); and
-- (c) is not disqualified under [regulation 11](#DLM2393240).
+- (a) is a qualified auditor; and
+- (b) is not disqualified from auditing the agency's trust accounts under [regulation 11](#DLM2393240).
 
-(2) A partnership may be appointed as the auditor of an agency's trust accounts if—
+(2) *See* [sections 37 to 39](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to an agency).
 
-- (a) a majority of the partners meet the requirements set out in subclause (1)(a) and (b); and
-- (b) no partner is disqualified under [regulation 11](#DLM2393240).
+(3) *\[Revoked\]*
 
-(3) If a partnership is appointed as the auditor of an agency's trust accounts,—
-
-- (a) a reference to the auditor in these regulations must be construed as a separate reference to every partner; and
-- (b) the powers, duties, and liabilities of an auditor under these regulations may be exercised, performed, and discharged by any 1 or more partners who meet the requirements set out in subclause (1) acting in the name and on behalf of the partnership.
-
-(4) An auditor who is appointed to audit an agency's trust accounts must promptly give notice to the agency and the Authority if, for any reason, the auditor ceases to meet the requirements of subclause (1) or (2), as applicable.
+(4) An auditor who is appointed to audit an agency's trust accounts must promptly give notice to the agency and the Authority if, for any reason, the auditor ceases to meet the requirements of subclause (1).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(1)(b): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Regulation 10(1): replaced, on 1 April 2014, by [regulation 5(1)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940628) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 10(2): replaced, on 1 April 2014, by [regulation 5(1)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940628) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 10(3): revoked, on 1 April 2014, by [regulation 5(1)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940628) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 10(4): amended, on 1 April 2014, by [regulation 5(2)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940628) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
 
 </details>
 
 <a id="DLM2393240"></a>
 
-#### 11 Persons disqualified from appointment as auditor
+#### 11 Disqualification from auditing trust accounts of an agency
 
-(1) An auditor is disqualified from auditing the trust accounts of an agency if the auditor has a conflict of interest.
+(1) An auditor is disqualified from auditing the trust accounts of an agency if, at any time, either or both of the following apply:
+
+- (a) the auditor is one of the persons listed in [section 36(4)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632946) of the Financial Reporting Act 2013:
+- (b) the auditor has a conflict of interest under subclause (2).
 
 (2) A conflict of interest exists if—
 
@@ -239,7 +239,18 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 - (a) the closing entries at the end of a year or other period; or
 - (b) the preparation of a statement of financial position, a statement of financial performance, or taxation returns of the agency.
 
-(4) If the Authority becomes aware, other than by means of a notice from the agency under [regulation 13(1)](#DLM2393242), that a conflict of interest exists, the Authority must give notice to the agency and to the auditor that the auditor is disqualified from auditing the agency's accounts.
+(4) If the Authority becomes aware, other than by means of a notice from the agency under [regulation 13(1)](#DLM2393242), that the auditor is disqualified from auditing the accounts of the agency, the Authority must give notice to the agency and to the auditor that the auditor is disqualified from auditing the agency's accounts.
+
+(5) To avoid doubt, an auditor is disqualified under subclause (1) regardless of whether notice is given under subclause (4).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 heading: replaced, on 1 April 2014, by [regulation 6(1)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940629) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 11(1): replaced, on 1 April 2014, by [regulation 6(2)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940629) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 11(4): amended, on 1 April 2014, by [regulation 6(3)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940629) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 11(5): inserted, on 1 April 2014, by [regulation 6(4)](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940629) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+
+</details>
 
 <a id="DLM2393241"></a>
 
@@ -254,8 +265,8 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 - (a) specify the name and address of the auditor; and
 - (b) specify the name and identifying bank account number of each trust account that the auditor will audit; and
 - (c) be accompanied by written confirmation from the auditor that he or she—
-  - (i) is a chartered accountant:
-  - (ii) holds a certificate of public practice:
+  - (i) is a qualified auditor:
+  - (ii) *\[Revoked\]*
   - (iii) agrees to audit the trust accounts mentioned in paragraph (b):
   - (iv) is not disqualified under these regulations from acting as an auditor.
 
@@ -264,6 +275,13 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 - (a) if the agency is an individual, by that individual; or
 - (b) if the agency is a partnership, by a member of that partnership; or
 - (c) if the agency is a company, by an officer of the company.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(3)(c)(i): replaced, on 1 April 2014, by [regulation 7](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940630) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 12(3)(c)(ii): revoked, on 1 April 2014, by [regulation 7](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940630) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+
+</details>
 
 <a id="DLM2393242"></a>
 
@@ -283,8 +301,8 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 - (b) specify the name and address of a replacement auditor who is appointed to audit the agency's trust accounts; and
 - (c) specify the name and identifying bank account number of each trust account that the replacement auditor will audit; and
 - (d) be accompanied by written confirmation from the replacement auditor that he or she—
-  - (i) is a chartered accountant:
-  - (ii) holds a certificate of public practice:
+  - (i) is a qualified auditor:
+  - (ii) *\[Revoked\]*
   - (iii) agrees to audit the trust accounts mentioned in paragraph (c):
   - (iv) is not disqualified under these regulations from acting as an auditor.
 
@@ -293,6 +311,13 @@ The purpose of these regulations is to provide for the audit of all trust accoun
 - (a) if the agency is an individual, by that individual; or
 - (b) if the agency is a partnership, by a member of that partnership; or
 - (c) if the agency is a company, by an officer of the company.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(3)(d)(i): replaced, on 1 April 2014, by [regulation 8](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940631) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 13(3)(d)(ii): revoked, on 1 April 2014, by [regulation 8](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940631) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+
+</details>
 
 ### Duties of agencies in relation to audits
 
@@ -580,8 +605,8 @@ The [Real Estate Agents Audit Regulations 1977](https://github.com/joshmcarthur/
 
 (4) The notice given under subclause (2) must also, if the person appointed to audit the agency's accounts meets the requirements of [regulation 10](#DLM2393239), be accompanied by written confirmation from the person that he or she—
 
-- (a) is a chartered accountant:
-- (b) holds a certificate of public practice:
+- (a) is a qualified auditor:
+- (b) *\[Revoked\]*
 - (c) agrees to audit the trust accounts mentioned in subclause (3)(b):
 - (d) is not disqualified under these regulations from acting as an auditor.
 
@@ -589,6 +614,13 @@ The [Real Estate Agents Audit Regulations 1977](https://github.com/joshmcarthur/
 
 - (a) appoint a replacement auditor to audit the agency's accounts for the year beginning 1 April 2010; and
 - (b) notify the Authority of the replacement auditor in accordance with [regulation 13](#DLM2393242).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(4)(a): replaced, on 1 April 2014, by [regulation 9](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940632) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+- Regulation 32(4)(b): revoked, on 1 April 2014, by [regulation 9](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940632) of the Real Estate Agents (Audit) Amendment Regulations 2014 (LI 2014/28).
+
+</details>
 
 <a id="DLM2393268"></a>
 
@@ -598,55 +630,26 @@ If an agency has complied with [regulation 7A](https://github.com/joshmcarthur/n
 
 Michael Webster,<br> for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents (Audit) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Real Estate Agents (Audit) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Real Estate Agents (Audit) Amendment Regulations 2014](../2014/28-real-estate-agents-audit-amendment-regulations-2014.md#DLM5940617) (LI 2014/28)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
