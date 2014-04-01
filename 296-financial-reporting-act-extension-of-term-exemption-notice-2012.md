@@ -10,7 +10,21 @@ gazetted: "2012-09-27"
 
 # Financial Reporting Act (Extension of Term) Exemption Notice 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/296/en/2012-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/296/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Reporting Act (Extension of Term) Exemption Notice 2012: revoked, on 1 April 2014, pursuant to [section 54(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632976) of the Financial Reporting Act 2013 (2013 No 101).
+
+</details>
 
 Pursuant to [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
 
@@ -79,8 +93,24 @@ The Financial Markets Authority, after satisfying itself as to the matters set o
 - the Financial Markets Authority has received and considered submissions on these notices, and substantially developed proposals for new similar exemptions. The conditions of each notice require compliance with financial reporting requirements under the laws in force in certain specified countries where an overseas issuer seeking to rely on the notice can be incorporated or constituted. The Financial Markets Authority has considered the financial reporting requirements of those countries and concluded that they would provide New Zealand securities holders with sufficient financial information in the context of the interests the New Zealand subscribers have in these overseas issuers. The Financial Markets Authority has also considered the other requirements prescribed by the notices. In these circumstances, the extension of the exemptions will not cause significant detriment to subscribers who are members of the public in New Zealand; and
 - the Financial Markets Authority considers that some amendments are appropriate to enhance the effectiveness of the notices in facilitating efficient and transparent financial reporting on the securities to which they relate. The Financial Markets Authority considers that further time is desirable for consultation on, and finalisation of, those proposals. For this purpose, this notice extends the expiry of these notices until 31 March 2013. The Financial Markets Authority considers that this extension is not broader than is reasonably necessary to enable further required consultation and finalisation of the proposals, and so is not broader than the matters giving rise to the exemption.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2012.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Reporting Act (Extension of Term) Exemption Notice 2012 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Reporting Act 2013 (2013 No 101): [section 54(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632976)
