@@ -10,9 +10,9 @@ gazetted: "2013-08-15"
 
 # Education (2014 School Staffing) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/2014-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 January 2014
+**Version as at:** 1 April 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -1254,7 +1254,18 @@ The Secretary may exempt a board, in respect of a school it administers, from th
 
 (2) The circumstances are that the board employed fewer regular teachers at the school during the 2013 school year than equated to the number of FTTEs that the board was entitled to employ under a provision set out in [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) of the Education (2013 School Staffing) Order 2012.
 
+(2A) Despite subclause (1), a board is exempt until 31 December 2014 from the limitations imposed by [clause 14](#DLM5472425) in respect of any surplus as if the exemption were an exemption calculated under [clause 71](#DLM5472430) if—
+
+- (a) the circumstances in subclause (2) exist; and
+- (b) the Secretary considers that the board has been, for reasons beyond its control, unable to use effectively its 2013 school year staffing entitlement.
+
 (3) In this clause, **surplus** means a positive number that is obtained by subtracting the number of FTTEs that the board employed at a school during the 2013 school year from the number it was entitled to employ at the school under [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) of the Education (2013 School Staffing) Order 2012.
+
+<details><summary>Amendment history</summary>
+
+- Clause 73(2A): inserted, on 1 April 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/35-education-2014-school-staffing-amendment-order-2014.md) of the  Education (2014 School Staffing) Amendment Order 2014 (LI 2014/35).
+
+</details>
 
 <a id="DLM5472950"></a>
 
@@ -1514,6 +1525,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (2014 School Staffing) Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/35-education-2014-school-staffing-amendment-order-2014.md) (LI 2014/35)
 
 [Education (2014 School Staffing) Amendment Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) (SR 2013/488)
 
