@@ -9,15 +9,15 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 20 March 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -5720,9 +5720,18 @@ Any money belonging to the Special Fund may, pending its application in accordan
 
 #### 297 Audit of accounts
 
-The accounts of the Special Fund must be audited annually by a chartered accountant appointed for the purpose by the Management Committee.
+(1) The accounts of the Special Fund must be audited annually by a qualified auditor appointed for the purpose by the Management Committee.
+
+(2) No person is qualified for appointment as an auditor of the accounts unless the person is a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 1982 No 123 [s 91G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 297(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 297(2): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM367361"></a>
 
@@ -8623,13 +8632,15 @@ This is a reprint of the Lawyers and Conveyancers Act 2006 that incorporates all
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 4 Amendments incorporated in this reprint)
+### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
