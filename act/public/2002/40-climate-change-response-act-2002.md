@@ -9,15 +9,15 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 18 November 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -210,8 +210,8 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 (1) The purpose of this Act is to—
 
 - (a) enable New Zealand to meet its international obligations under the [Convention](#DLM160014) and the [Protocol](#DLM160087), including (but not limited to)—
-  - (i) its obligation under [Article 3.1](#DLM160408) of the Protocol to retire Kyoto units equal to the number of tonnes of carbon dioxide equivalent of human-induced greenhouse gases emitted from the sources listed in [Annex A](#DLM160435) of the Protocol in New Zealand in the first commitment period; and
-  - (ii) its obligation to report to the Conference of the Parties via the Secretariat under [Article 7](#DLM160412) of the Protocol and [Article 12](#DLM160067) of the Convention:
+  - (i) its obligation under Article 3.1 of the Protocol to retire Kyoto units equal to the number of tonnes of carbon dioxide equivalent of human-induced greenhouse gases emitted from the sources listed in Annex A of the Protocol in New Zealand in the first commitment period; and
+  - (ii) its obligation to report to the Conference of the Parties via the Secretariat under Article 7 of the Protocol and Article 12 of the Convention:
 - (b) provide for the implementation, operation, and administration of a greenhouse gas emissions trading scheme in New Zealand that supports and encourages global efforts to reduce the emission of greenhouse gases by—
   - (i) assisting New Zealand to meet its international obligations under the [Convention](#DLM160014) and the [Protocol](#DLM160087); and
   - (ii) reducing New Zealand's net emissions of those gases to below business-as-usual levels; and
@@ -300,7 +300,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 **assigned amount unit** means a unit issued out of a Party's initial assigned amount and designated as an assigned amount unit by—
 
 - (a) the Registry; or
-- (b) an overseas registry of a Party listed in [Annex B](#DLM160438) of the Protocol
+- (b) an overseas registry of a Party listed in Annex B of the Protocol
 
 **associated person** has the meaning given to it by subsection (3)
 
@@ -314,19 +314,19 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (b) meets any relevant criteria specified in regulations made under this Act; or
 - (c) is constituted as a carbon accounting area by operation of [section 188(7)(b)](#DLM1662781) or [192(3)(b)](#DLM1662791)
 
-**carbon dioxide equivalent**, in relation to a gas in [Annex A](#DLM160435) of the Protocol, means the amount, in tonnes, of carbon dioxide that would produce the same global warming as the amount of that gas, calculated by multiplying the tonnes of that gas by its global warming potential (as determined under [Article 5.3](#DLM160410) of the Protocol, as if the commitment period were binding on New Zealand)
+**carbon dioxide equivalent**, in relation to a gas in Annex A of the Protocol, means the amount, in tonnes, of carbon dioxide that would produce the same global warming as the amount of that gas, calculated by multiplying the tonnes of that gas by its global warming potential (as determined under Article 5.3 of the Protocol, as if the commitment period were binding on New Zealand)
 
 **carbon equivalence**, in relation to land that is the subject of an offsetting forest land application under [section 186A](#DLM4973184), means that the offsetting forest land achieves, within the usual rotation period for forest species on the pre-1990 forest land, the same carbon stock as was contained in the pre-1990 forest land at the time of the clearing as determined in accordance with regulations made under [section 186F](#DLM4973199)
 
 **carry-over** means the transfer of an assigned amount unit, certified emission reduction unit, or emission reduction unit from the relevant commitment period to a subsequent commitment period so that the unit remains capable of being transferred, retired, cancelled, or carried-over in that subsequent commitment period
 
-**CDM registry** means the registry established and maintained as the clean development mechanism registry under [Article 12](#DLM160417) of the Protocol
+**CDM registry** means the registry established and maintained as the clean development mechanism registry under Article 12 of the Protocol
 
 **certified emission reduction unit** means a unit derived from a clean development mechanism project, issued by the CDM registry, and designated as a certified emission reduction unit by the CDM registry
 
 **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of this Act
 
-**clean development mechanism project** means a project undertaken under [Article 12](#DLM160417) of the Protocol for the benefit of a Party not listed in [Annex I](#DLM160083) of the Convention
+**clean development mechanism project** means a project undertaken under Article 12 of the Protocol for the benefit of a Party not listed in Annex I of the Convention
 
 **clear**, in relation to a tree,—
 
@@ -340,7 +340,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 **commitment period reserve** means a number of Kyoto units equal to the lesser of—
 
 - (a) 90% of the assigned amount units issued out of New Zealand's initial assigned amount; or
-- (b) 5 times the number of tonnes of carbon dioxide equivalent of human-induced greenhouse gases emitted from the sources listed in [Annex A](#DLM160435) of the Protocol in the most recent year, as estimated by the most recent inventory of greenhouse gases that has been reported in accordance with [Article 7](#DLM160412) of the Protocol and reviewed in accordance with [Article 8](#DLM160413) of the Protocol
+- (b) 5 times the number of tonnes of carbon dioxide equivalent of human-induced greenhouse gases emitted from the sources listed in Annex A of the Protocol in the most recent year, as estimated by the most recent inventory of greenhouse gases that has been reported in accordance with Article 7 of the Protocol and reviewed in accordance with Article 8 of the Protocol
 
 **Conference of the Parties** means the Conference of the Parties to the [Convention](#DLM160014)
 
@@ -371,7 +371,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (a) means to convert forest land to land that is not forest land; and
 - (b) includes clearing forest land, where [section 179](#DLM1662763) applies
 
-**designated operational entity** means an operational entity designated under [Article 12(5)](#DLM160417) of the Protocol
+**designated operational entity** means an operational entity designated under Article 12(5) of the Protocol
 
 **disposal facility** means any facility, including a landfill,—
 
@@ -395,7 +395,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (d) any book, map, plan, graph, or drawing:
 - (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-**elect**, in relation to a sink activity under [Article 3.4](#DLM160408) of the Protocol, means that a Party has advised the Secretariat of its intention to report to the Secretariat on that activity for the purpose of compliance with that Party's obligations under [Article 3.1](#DLM160408) of the Protocol
+**elect**, in relation to a sink activity under Article 3.4 of the Protocol, means that a Party has advised the Secretariat of its intention to report to the Secretariat on that activity for the purpose of compliance with that Party's obligations under Article 3.1 of the Protocol
 
 **electrical switchgear** means fittings for—
 
@@ -424,7 +424,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 **emission reduction unit** means a unit derived from a joint implementation project, issued by converting an assigned amount unit or removal unit, and designated as an emission reduction unit by—
 
 - (a) the Registry; or
-- (b) an overseas registry of a Party listed in [Annex B](#DLM160438) of the Protocol
+- (b) an overseas registry of a Party listed in Annex B of the Protocol
 
 **emissions**, in relation to an activity listed in [Schedule 3](#DLM1662841) or [4](#DLM1662864), means carbon dioxide equivalent emissions of greenhouse gases from the activity
 
@@ -437,11 +437,11 @@ In order to recognise and respect the Crown’s responsibility to give effect to
   - (iv) an emissions return submitted under [section 186](#DLM1662778), [187](#DLM1662780), [189](#DLM1662782), [191](#DLM1662790), [192](#DLM1662791), or [193](#DLM1662795); and
 - (b) includes any emissions return submitted under [section 65](#DLM1662495), [66](#DLM1662496), [118](#DLM1662686), [186](#DLM1662778), [187](#DLM1662780), [189](#DLM1662782), [191](#DLM1662790), [192](#DLM1662791), or [193](#DLM1662795) that shows nil liability
 
-**entity**, in relation to a group, means a reporting entity or reporting entity’s subsidiary, within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**entity**, in relation to a group, means a reporting entity or a reporting entity's subsidiary, within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
-**executive board** means the board established under [Article 12(4)](#DLM160417) of the Protocol
+**executive board** means the board established under Article 12(4) of the Protocol
 
 **exempt land**—
 
@@ -481,15 +481,15 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **fugitive coal seam gas** means gas released by the activity of mining coal as calculated in accordance with any regulations made under this Act
 
-**general cancellation account** means an account in the Registry for the purpose of holding units on behalf of the Crown that are cancelled for any reason other than sink activities being a source of emissions or a determination that New Zealand is not in compliance with [Article 3.1](#DLM160408) of the Protocol
+**general cancellation account** means an account in the Registry for the purpose of holding units on behalf of the Crown that are cancelled for any reason other than sink activities being a source of emissions or a determination that New Zealand is not in compliance with Article 3.1 of the Protocol
 
 **goods** means all kinds of movable property, including motor vehicles
 
 **goods levy** means the synthetic greenhouse gas levy imposed by [section 227(1)(b)](#DLM4973778)
 
-**greenhouse gas** means a gas listed in [Annex A](#DLM160435) of the Protocol
+**greenhouse gas** means a gas listed in Annex A of the Protocol
 
-**group** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**group** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **holding account** means an account in the Registry for the purpose of holding units that have not been retired, surrendered, converted, or cancelled
 
@@ -508,13 +508,13 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **industrial or trade premises** means any premises used for any industrial or trade purposes, or any premises used for the storage, transfer, treatment, or disposal of waste materials or for other waste-management purposes; but does not include any production land
 
-**initial assigned amount** means the allowance of emissions of greenhouse gas assigned to a Party listed in [Annex B](#DLM160438) of the Protocol, measured in tonnes of carbon dioxide equivalent, and calculated under [Articles 3.7](#DLM160408) and [3.8](#DLM160408) of the Protocol
+**initial assigned amount** means the allowance of emissions of greenhouse gas assigned to a Party listed in Annex B of the Protocol, measured in tonnes of carbon dioxide equivalent, and calculated under Articles 3.7 and 3.8 of the Protocol
 
 **international transaction log** means an international log established and maintained by the Secretariat to confirm the validity of transactions, including the issue and transfer of Kyoto units between registries and between accounts in the Registry
 
 **inventory agency** means the chief executive
 
-**joint implementation project** means a project aimed at reducing the human-induced emissions of greenhouse gases by sources or enhancing the human-induced removals by sink activities of a Party listed in [Annex I](#DLM160083) of the Convention that is undertaken under [Article 6](#DLM160411) of the Protocol
+**joint implementation project** means a project aimed at reducing the human-induced emissions of greenhouse gases by sources or enhancing the human-induced removals by sink activities of a Party listed in Annex I of the Convention that is undertaken under Article 6 of the Protocol
 
 **Kyoto units** means all of the unit types specified in, or in accordance with, the [Protocol](#DLM160087) (namely, assigned amount units, certified emission reduction units, emission reduction units, long-term certified emission reduction units, removal units, and temporary certified emission reduction units)
 
@@ -575,7 +575,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **nominated entity**, in relation to a consolidated group, means an entity appointed under [section 150(4)(b)](#DLM1662725) or [152(3)(b)](#DLM1662727) as the nominated entity of a consolidated group
 
-**non-compliance cancellation account** means an account in the Registry for the purpose of holding any units on behalf of the Crown that are cancelled as a result of a determination that New Zealand is not in compliance with [Article 3.1](#DLM160408) of the Protocol
+**non-compliance cancellation account** means an account in the Registry for the purpose of holding any units on behalf of the Crown that are cancelled as a result of a determination that New Zealand is not in compliance with Article 3.1 of the Protocol
 
 **obligation fuel** means any fuel specified as obligation fuel in regulations made under this Act
 
@@ -589,7 +589,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **overseas registry** means—
 
-- (a) a registry of a Party listed in [Annex B](#DLM160438) of the Protocol (other than New Zealand):
+- (a) a registry of a Party listed in Annex B of the Protocol (other than New Zealand):
 - (b) the CDM registry
 - (c) any other prescribed registry
 
@@ -683,7 +683,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (a) derived from a Party's sink activities that result in a net removal of greenhouse gases; and
 - (b) designated as a removal unit by—
   - (i) the Registry; or
-  - (ii) an overseas registry of a Party listed in [Annex B](#DLM160438) of the Protocol
+  - (ii) an overseas registry of a Party listed in Annex B of the Protocol
 
 **removals**, in relation to a removal activity, means carbon dioxide equivalent greenhouse gases that are, as a result of the removal activity,—
 
@@ -703,8 +703,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **sink activity**, in relation to greenhouse gas removals, means—
 
-- (a) an activity under [Article 3.3](#DLM160408) of the Protocol; or
-- (b) an elected activity under [Article 3.4](#DLM160408) of the Protocol
+- (a) an activity under Article 3.3 of the Protocol; or
+- (b) an elected activity under Article 3.4 of the Protocol
 
 **sink cancellation account** means an account in the Registry for the purpose of holding units that the Minister of Finance has cancelled on behalf of the Crown as a result of sink activities resulting in a net source of emissions
 
@@ -717,7 +717,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (a) is specified or determined under the [Protocol](#DLM160087); and
 - (b) begins and ends after a previous commitment period
 
-**supervisory committee** means the committee established to supervise the verification of emission reduction units generated by project activities under [Article 6](#DLM160411) of the Protocol
+**supervisory committee** means the committee established to supervise the verification of emission reduction units generated by project activities under Article 6 of the Protocol
 
 **surrender** means the transfer of a unit to a surrender account in the Registry with the effect specified in [section 18CA(3) or (4)](#DLM1661733)
 
@@ -860,7 +860,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **emission reduction unit**: amended, on 26 September 2008, by [section 6(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **emissions**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **emissions return**: replaced, on 1 January 2013, by [section 7(3)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) **entity**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **entity**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) **Environmental Protection Authority** or **EPA**: inserted, on 5 December 2011, by [section 4(2)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718908) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) **executive board**: inserted, on 1 August 2003, by [section 5(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) **exempt land**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -881,7 +881,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **fugitive coal seam gas**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **goods**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **goods levy**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) **group**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **group**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) **holding account**: amended, on 26 September 2008, by [section 6(11)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **holding account**: amended, on 1 August 2003, by [section 5(1)(c)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) **import**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -1187,7 +1187,7 @@ The functions of the chief executive are to—
   - (i) the issue, holding, transfer, retirement, surrender, and cancellation of Kyoto units; and
   - (ii) the carry-over of assigned amount units, certified emission reduction units, and emission reduction units; and
   - (iii) the replacement of expired long-term certified emission reduction units and expired temporary certified emission reduction units; and
-- (b) ensure, in accordance with [Article 7.4](#DLM160412) of the Protocol, the accurate, transparent, and efficient exchange of information between—
+- (b) ensure, in accordance with Article 7.4 of the Protocol, the accurate, transparent, and efficient exchange of information between—
   - (i) the Registry and overseas registries; and
   - (ii) the Registry and the international transaction log.
 - (c) *\[Repealed\]*
@@ -1639,9 +1639,9 @@ The Registrar must give effect to any direction relating to the transfer of unit
 
 #### 19 Retirement of Kyoto units by the Crown
 
-(1) The Crown may offset each tonne of carbon dioxide equivalent of human-induced greenhouse gas emissions, emitted from sources listed in [Annex A](#DLM160435) of the Protocol, by transferring a Kyoto unit to the retirement account.
+(1) The Crown may offset each tonne of carbon dioxide equivalent of human-induced greenhouse gas emissions, emitted from sources listed in Annex A of the Protocol, by transferring a Kyoto unit to the retirement account.
 
-(2) Despite subsection (1), the Crown may not retire a CP1 imported assigned amount unit to offset any carbon dioxide equivalent of human-induced greenhouse gas emissions that are emitted after 31 December 2012 from sources listed in [Annex A](#DLM160435) of the Protocol.
+(2) Despite subsection (1), the Crown may not retire a CP1 imported assigned amount unit to offset any carbon dioxide equivalent of human-induced greenhouse gas emissions that are emitted after 31 December 2012 from sources listed in Annex A of the Protocol.
 
 (3) New Zealand units and approved overseas units may not be retired.
 
@@ -2491,9 +2491,9 @@ For the purposes of this subpart, despite anything in [section 4](#DLM158592), *
 
 - (a) estimate annually New Zealand's human-induced emissions by sources and removals by sinks of greenhouse gases; and
 - (b) prepare the following reports for the purpose of discharging New Zealand's obligations:
-  - (i) New Zealand's annual inventory report under [Articles 4](#DLM2481819) and [12](#DLM2481827) of the Convention and [Article 7.1](#DLM160412) of the Protocol, including (but not limited to) the quantities of long-term certified emission reduction units and temporary certified emission reduction units that have expired or have been replaced, retired, or cancelled; and
-  - (ii) New Zealand's national communication (or periodic report) under [Article 7.2](#DLM160412) of the Protocol and [Article 12](#DLM160067) of the Convention; and
-  - (iii) New Zealand's report for the calculation of its initial assigned amount under [Article 7.4](#DLM160412) of the Protocol, including its method of calculation.
+  - (i) New Zealand's annual inventory report under [Articles 4](#DLM2481819) and [12](#DLM2481827) of the Convention and Article 7.1 of the Protocol, including (but not limited to) the quantities of long-term certified emission reduction units and temporary certified emission reduction units that have expired or have been replaced, retired, or cancelled; and
+  - (ii) New Zealand's national communication (or periodic report) under Article 7.2 of the Protocol and Article 12 of the Convention; and
+  - (iii) New Zealand's report for the calculation of its initial assigned amount under Article 7.4 of the Protocol, including its method of calculation.
 
 (2) In carrying out its functions, the inventory agency must—
 
@@ -12312,13 +12312,15 @@ This is a reprint of the Climate Change Response Act 2002 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
