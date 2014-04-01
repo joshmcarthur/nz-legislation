@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 6 September 2006
 
@@ -6725,6 +6725,42 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 </details>
 
+<a id="DLM6074800"></a>
+
+#### 14C Withdrawal to meet tax liability on foreign superannuation withdrawal
+
+(1) A member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), withdraw an amount for the payment of the member's liability for—
+
+- (a) tax, other than interest or penalties, arising under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) from the member's withdrawal of an interest in a foreign superannuation scheme and conversion of the interest into an interest in a KiwiSaver scheme:
+- (b) repayment obligations arising under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) from the member's withdrawal of an interest in a foreign superannuation scheme and conversion of the interest into an interest in a KiwiSaver scheme.
+
+(2) The amount withdrawn under—
+
+- (a) subclause (1)(a) may not exceed the lesser of—
+  - (i) the member's liability for tax referred to in that paragraph:
+  - (ii) the member's liability for terminal tax in the tax year to which the tax relates:
+- (b) subclause (1)(b) may not exceed the member's repayment obligations referred to in that paragraph.
+
+(3) An amount withdrawn under subclause (1) may not exceed the value at the time of the withdrawal of the member's accumulation less the amount of the Crown contribution.
+
+(4) An application under subclause (1) must—
+
+- (a) be made within the period of 24 months beginning from the end of the month in which the liability of the member for tax or student loan repayments is assessed; and
+- (b) be in the form required by the trustees or manager (as the case may be); and
+- (c) must include a completed statutory declaration giving the relevant details of the foreign superannuation withdrawal, the reinvestment, and the resulting liability of the member for tax under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
+- (d) must include any documents and other information that may be required by the trustees or manager (as the case may be) in support of the statutory declaration.
+
+(5) The trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must—
+
+- (a) provide to the Commissioner of Inland Revenue, in a form satisfactory to the Commissioner, the details of any withdrawal made by a member under subclause (1); and
+- (b) if payment to a person other than the member is possible, pay to the Commissioner the amount of the withdrawal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14C: inserted, on 1 April 2014, by [section 140(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198439) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
 <a id="DLM379711"></a>
 
 #### 15 Contributions holiday
@@ -7071,7 +7107,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [section 140(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198439)
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [section 140](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198439)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 91](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5566302), [101(3), (6), (7)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561470), [105](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561489), [107](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561494)
 
