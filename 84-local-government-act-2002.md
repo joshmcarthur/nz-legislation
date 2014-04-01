@@ -9,15 +9,15 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 24 December 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -129,12 +129,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **financial year** means a period of 12 months ending on 30 June
 
-**generally accepted accounting practice** means—
-
-- (a) financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to local authorities and council-controlled organisations; and
-- (b) in relation to matters for which no provision is made in financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and that are not subject to any applicable rule of law, accounting policies that—
-  - (i) are appropriate to the local authority or council-controlled organisation; and
-  - (ii) have authoritative support within the accounting profession in New Zealand
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **good-quality**, in relation to local infrastructure, local public services, and performance of regulatory functions, has the meaning given in [section 10(2)](#DLM171803)
 
@@ -272,8 +267,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **development contribution**: amended, on 5 December 2012, by [section 5(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution policy**: amended, on 5 December 2012, by [section 5(6)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **equity security**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 5(1) **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 5(1) **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **good-quality**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **long-term council community plan**: repealed, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **long-term plan**: inserted, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -1792,9 +1786,15 @@ A report on the operations of a council-controlled organisation under [section 6
 
 #### 70 Auditor-General is auditor of council-controlled organisations
 
-Despite [sections 196 to 203](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993, a council-controlled organisation or a subsidiary of a council-controlled organisation is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+Despite [sections 207P to 207V](../1993/105-companies-act-1993.md#DLM6041591) of the Companies Act 1993, a council-controlled organisation or a subsidiary of a council-controlled organisation is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 1974 No 66 [s 594ZC](../1974/66-local-government-act-1974.md#DLM422627)
+
+<details><summary>Amendment history</summary>
+
+- Section 70: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM172302"></a>
 
@@ -7061,7 +7061,7 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 
 #### 259D Regulations may incorporate financial reporting standards by reference
 
-(1) Regulations made under [section 259(1)(dc)](#DLM174083) may incorporate financial reporting standards made under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), as those standards are defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
+(1) Regulations made under [section 259(1)(dc)](#DLM174083) may incorporate financial reporting standards in effect under the Financial Reporting Act 2013, as those standards are defined in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of that Act.
 
 (2) Financial reporting standards may be incorporated by reference in the regulations—
 
@@ -7073,6 +7073,7 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 <details><summary>Amendment history</summary>
 
 - Section 259D: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259D(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -7082,15 +7083,17 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 
 (1) An amendment to, or replacement of, a financial reporting standard incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) (the **initial regulations**) has legal effect, and commences to apply, as part of the initial regulations on and from the dates referred to in subsection (2) if—
 
-- (a) the amendment or replacement is made by the External Reporting Board in accordance with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); and
+- (a) the amendment or replacement is made by the External Reporting Board in accordance with the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802); and
 - (b) the amendment or replacement is of the same general character as the standard amended or replaced; and
 - (c) the initial regulations state that amendments or replacements have this effect.
 
-(2) An amendment to, or replacement of, a financial reporting standard has legal effect as part of the initial regulations on and from the dates on which the amendment or replacement takes effect, and commences to apply, under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+(2) An amendment to, or replacement of, a financial reporting standard has legal effect as part of the initial regulations on and from the dates on which the amendment or replacement takes effect, and commences to apply, under [sections 27](../2013/101-financial-reporting-act-2013.md#DLM4632930) and [28](../2013/101-financial-reporting-act-2013.md#DLM4632932) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
 - Section 259E: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259E(1)(a): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 259E(2): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -16695,13 +16698,15 @@ This is a reprint of the Local Government Act 2002 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Local Government Act 2002 Amendment Act 2013](../2013/124-local-government-act-2002-amendment-act-2013.md#DLM5623500) (2013 No 124)
 
@@ -16722,8 +16727,6 @@ Search and Surveillance Act 2012 (2012 No 24): [sections 270](../2012/24-search-
 Building Amendment Act 2012 (2012 No 23): [section 91](../2012/23-building-amendment-act-2012.md#DLM4330820)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 [Local Government Act 2002 Amendment Act 2010](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922402) (2010 No 124)
 
