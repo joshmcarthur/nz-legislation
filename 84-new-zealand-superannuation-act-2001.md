@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -19,7 +19,7 @@ assent: "2001-10-11"
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -171,7 +171,7 @@ The purpose of this Act is—
 **subsidiary**—
 
 - (a) means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
-- (b) includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993).
+- (b) includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013).
 
 (2) In this Act, unless the context otherwise requires, the terms **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
@@ -180,6 +180,7 @@ The purpose of this Act is—
 - Section 5(1) **board**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **net cost**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(1) **New Zealand superannuation** paragraph (b): amended, on 5 December 2013, by [section 13(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 5(1) **subsidiary** paragraph (b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **subsidiary** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 5(2): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
@@ -1285,13 +1286,14 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 (3) For the purposes of this Act, an entity is controlled by the Fund if—
 
 - (a) the entity is a subsidiary of the Fund; or
-- (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
+- (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); or
 - (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
 (4) This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004).
 
 <details><summary>Amendment history</summary>
 
+- Section 59(3)(b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 59(3)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 59(4): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 59(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1418,7 +1420,13 @@ The statement of intent of the Guardians prepared each financial year under [Par
 
 (1) The Guardians must ensure that financial statements for the Fund are prepared for each financial year.
 
-(2) The annual financial statements must be prepared in accordance with generally accepted accounting practice (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) as if the Fund were a reporting entity.
+(2) The annual financial statements must be prepared in accordance with generally accepted accounting practice (as defined in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013).
+
+<details><summary>Amendment history</summary>
+
+- Section 66(2): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM114850"></a>
 
@@ -1835,44 +1843,43 @@ The following rates are before deduction of tax:
 
 |  |  | **$** |
 | --- | --- | --- |
-| 1 | - (a) to a person at the single living alone rate | $410.32 a week |
-|  | - (b) to a person at the single sharing accommodation rate | $377.05 a week |
-|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $310.34 a week |
+| 1 | - (a) to a person at the single living alone rate | $421.76 a week |
+|  | - (b) to a person at the single sharing accommodation rate | $387.58 a week |
+|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $319.23 a week |
 | - (2) Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
-|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $620.68 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
-|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $587.46 a week, subject to Income Test 3 |
-| - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to $42.64 a week |
-| - (4) Rate of special disability allowance under [section 20](#DLM114246) |  | $37.76 a week |
+|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $638.46 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
+|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $604.54 a week, subject to Income Test 3 |
+| - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to $43.23 a week |
+| - (4) Rate of special disability allowance under [section 20](#DLM114246) |  | An amount that, after deduction of any income tax, is equal to $38.28 per week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(a) : amended, on 2 September 2013, by [section 11(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Schedule 1 clause 1(a): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 1 clause 1(a): amended, on 1 April 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+- Schedule 1 clause 1(a): amended, on 1 April 2014 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 1 clause 1(a): amended, on 1 April 2014, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 1 clause 1(a): amended, on 2 September 2013, by [section 11(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(b) : amended, on 2 September 2013, by [section 11(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Schedule 1 clause 1(b): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 1 clause 1(b): amended, on 1 April 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+- Schedule 1 clause 1(b): amended, on 1 April 2014 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 1 clause 1(b): amended, on 1 April 2014, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 1 clause 1(b): amended, on 2 September 2013, by [section 11(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(c): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 1 clause 1(c): amended, on 1 April 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+- Schedule 1 clause 1(c): amended, on 1 April 2014 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 1 clause 1(c): amended, on 1 April 2014, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
 - Schedule 1 clause 1(c): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 1(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(a): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 1 clause 2(a): amended, on 1 April 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+- Schedule 1 clause 2(a): amended, on 1 April 2014, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
 - Schedule 1 clause 2(a): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(b): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 1 clause 2(b): amended, on 1 April 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+- Schedule 1 clause 2(b): amended, on 1 April 2014 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
+- Schedule 1 clause 2(b): amended, on 1 April 2014, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
 - Schedule 1 clause 2(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 3: amended, on 1 April 2013, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+- Schedule 1 clause 3: amended, on 1 April 2014, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
 - Schedule 1 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 1 clause 3: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 3: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 4: amended, on 1 April 2013, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+- Schedule 1 clause 4: replaced, on 1 April 2014, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
 
 </details>
 
@@ -2959,7 +2966,7 @@ This is a reprint of the New Zealand Superannuation and Retirement Income Act 20
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -2967,7 +2974,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [6(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
+
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
@@ -2976,8 +2987,6 @@ Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-f
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [Part 1](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365214)
-
-Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md), [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md)
 
 [New Zealand Superannuation and Retirement Income (Indexation—Budget Measures) Amendment Act 2012](../2012/81-new-zealand-superannuation-and-retirement-income-indexationbudget-measures.md#DLM4767500) (2012 No 81)
 
