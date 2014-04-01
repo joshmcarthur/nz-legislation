@@ -9,15 +9,15 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2013-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 7 September 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -180,7 +180,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 **failing to maintain a solvency margin**, in relation to an insurer, means that the insurer is failing to comply with a condition of its licence imposed under [section 21(2)(b) or (c)](#DLM2478286)
 
-**financial statements** has the same meaning as in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **financial strength rating**,—
 
@@ -188,6 +188,8 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 - (b) in relation to a Lloyd's underwriter, means a rating obtained by Lloyd's that applies to the Lloyd's market
 
 **fit and proper standard** means a fit and proper standard issued under [section 36](#DLM3005124)
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **governing body** means,—
 
@@ -198,7 +200,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 **Governor** means the Governor of the Bank appointed under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
 
-**group financial statements** has the same meaning as in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**group financial statements** has the same meaning as in [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013
 
 **health insurance** means insurance against a liability to pay fees or charges relating to the provision of a health service (within the meaning of [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003)
 
@@ -330,7 +332,10 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 **statutory fund** means a statutory fund maintained under [subpart 3](#DLM2478377) of Part 2
 
-**subsidiary** means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
+**subsidiary**—
+
+- (a) means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
+- (b) in [section 81](#DLM2478376), includes any entity that is classified as a subsidiary in any applicable financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013)
 
 **voluntary administration** means voluntary administration under [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993
 
@@ -355,6 +360,15 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 - (a) the form or context in which it is published or supplied; or
 - (b) the omission of any other information that is material in the form and context in which it is published or supplied.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1) **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **group financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM2478259"></a>
 
@@ -1680,9 +1694,9 @@ A licensed insurer commits an offence if it fails to comply with [section 73](#D
 
 #### 77 Review of actuarial information in, or used in the preparation of, financial statements
 
-(1) A licensed insurer must ensure that the actuarial information contained in, or used in the preparation of, the financial statements of the insurer and any group financial statements referred to in [section 81(1)](#DLM2478376) is reviewed by the appointed actuary.
+(1) A licensed insurer must ensure that the actuarial information contained in, or used in the preparation of, the financial statements or group financial statements of the insurer referred to in [section 81(1)](#DLM2478376) is reviewed by the appointed actuary.
 
-(2) The licensed insurer must take all practicable steps to ensure that the review is completed, and the report referred to in [section 78](#DLM2478371) in respect of the review is prepared, before the date on which the relevant financial statements and group financial statements are required to be registered under the Financial Reporting Act 1993.
+(2) The licensed insurer must take all practicable steps to ensure that the review is completed, and the report referred to in [section 78](#DLM2478371) in respect of the review is prepared, before the date on which the financial statements or group financial statements are required to be given to the Bank under [section 81](#DLM2478376).
 
 (3) The review must be carried out in accordance with an applicable solvency standard.
 
@@ -1696,6 +1710,8 @@ A licensed insurer commits an offence if it fails to comply with [section 73](#D
 
 <details><summary>Amendment history</summary>
 
+- Section 77(1): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 77(2): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 77(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1721,10 +1737,16 @@ The appointed actuary's report in respect of a review under [section 77](#DLM247
 
 #### 79 Provisions relating to auditor's report
 
-A licensed insurer must ensure that the auditor's report that is prepared under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 is accompanied by the appointed actuary's report prepared under [section 78](#DLM2478371) when—
+A licensed insurer must ensure that the auditor's report that is prepared in respect of the insurer's financial statements or group financial statements is accompanied by the appointed actuary's report prepared under [section 78](#DLM2478371) when—
 
-- (a) the auditor's report is delivered for registration under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act; and
+- (a) the auditor's report is delivered for registration or lodgement under any enactment; and
 - (b) the auditor's report is included in the insurer's annual report (in the case of an insurer that includes the auditor's report in its annual report).
+
+<details><summary>Amendment history</summary>
+
+- Section 79: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM2478373"></a>
 
@@ -1761,7 +1783,7 @@ A licensed insurer must ensure that the auditor's report that is prepared under 
 
 #### 81 Financial statements and interim financial information must be given to Bank
 
-(1) A licensed insurer must ensure that, on or before the date on which the financial statements of the insurer and any group financial statements are required to be registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md),—
+(1) A licensed insurer must ensure that, on or before the date on which the financial statements or group financial statements of the insurer are required to be registered or lodged under any Act,—
 
 - (a) copies of those statements together with a copy of the auditor's report on those statements are given to the Bank; and
 - (b) a copy of the appointed actuary's report prepared under [section 78](#DLM2478371) in respect of those statements is given to the Bank.
@@ -1771,7 +1793,7 @@ A licensed insurer must ensure that the auditor's report that is prepared under 
 - (a) prepare interim financial information for that half-period that complies with subsection (3); and
 - (b) ensure that copies of that information together with a copy of the auditor's report on the information (if any) are given—
   - (i) to the Bank; and
-  - (ii) for registration to the Registrar if this is required by the regulations.
+  - (ii) for registration to the Registrar of Companies if this is required by the regulations.
 
 (3) The interim financial information must—
 
@@ -1785,7 +1807,7 @@ A licensed insurer must ensure that the auditor's report that is prepared under 
 - (a) the insurer if the insurer, at the end of the half-period, has no subsidiaries; or
 - (b) a group comprising the insurer and its subsidiaries in any other case.
 
-(4A) In this section, **generally accepted accounting practice**, **Registrar**, and **subsidiaries** have the same meanings as in the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
+(4A) *\[Repealed\]*
 
 (5) This section is subject to any exemption under [section 238(1)(a)(iii)](#DLM3005141) in respect of any provision of this section.
 
@@ -1794,10 +1816,12 @@ A licensed insurer must ensure that the auditor's report that is prepared under 
 <details><summary>Amendment history</summary>
 
 - Section 81 heading: amended, on 4 September 2013, by [section 11(1)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865020) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 81(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(2): replaced, on 4 September 2013, by [section 11(2)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865020) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 81(2)(b)(ii): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(3): replaced, on 4 September 2013, by [section 11(2)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865020) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 81(4): replaced, on 4 September 2013, by [section 11(2)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865020) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 81(4A): inserted, on 4 September 2013, by [section 11(2)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865020) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 81(4A): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3668,7 +3692,12 @@ If all or any part of any liability of a body corporate formed and registered un
 
 #### 192 Appointment of auditor and actuary
 
-(1) The statutory manager of a licensed insurer must appoint 1 or more persons (whether as individuals or as the members of any firm or firms) to be the auditor of the insurer, being a person or persons who are qualified for appointment as an auditor of a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and who have been approved by the Bank.
+(1) The statutory manager of a licensed insurer must appoint 1 or more persons (whether as individuals or as the members of any firm or firms) to be the auditor of the insurer.
+
+(1A) The person or persons appointed to be the auditor under subsection (1) must be—
+
+- (a) licensed auditors (within the meaning of [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011); and
+- (b) approved by the Bank.
 
 (2) The statutory manager of a licensed insurer must appoint a person to be the appointed actuary of the insurer, being a person who has been approved by the Bank.
 
@@ -3679,6 +3708,13 @@ If all or any part of any liability of a body corporate formed and registered un
 (5) The auditor or actuary must be paid the fees that are fixed by the statutory manager with the approval of the Bank.
 
 (6) Every auditor and every actuary has a right of access at all times to the books and papers of the licensed insurer, and is entitled to require from its officers and employees the information and explanations that the auditor or actuary thinks necessary for the performance of the auditor's or actuary's duties (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 192(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 192(1A): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM2478552"></a>
 
@@ -4569,7 +4605,9 @@ A person commits an offence if the person fails to comply with an order under [s
   - (ii) [section 60](#DLM1794839); or
   - (iii) any provision of [section 81](#DLM2478376); or
   - (iv) [subpart 3](#DLM2478377) of Part 2:
-- (b) exempting a class of specified persons that have an annual gross premium income (as determined in the manner specified in the regulations) that is less than a specified amount from being an issuer for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) by virtue of [section 4(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act:
+- (b) exempting a class of specified persons that have an annual gross premium income (as determined in the manner specified in the regulations) that is less than a specified amount from being—
+  - (i) an FMC reporting entity for the purposes of the Financial Markets Conduct Act 2013 by virtue of [section 451(h)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of that Act:
+  - (ii) an issuer for the purposes of the Financial Reporting Act 1993 by virtue of [section 4(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act:
 - (c) prescribing terms and conditions that an exemption under paragraph (a) or (b) is subject to.
 
 (2) If the terms and conditions of an exemption under subsection (1)(a) or (b) that are prescribed under subsection (1)(c) are not complied with by a person, the exemption does not apply to the person.
@@ -4584,6 +4622,12 @@ A person commits an offence if the person fails to comply with an order under [s
 
 - (a) a person that was carrying on insurance business in New Zealand immediately before the commencement of this section; or
 - (b) a friendly society (within the meaning of [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982).
+
+<details><summary>Amendment history</summary>
+
+- Section 238(1)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 ### Incorporation by reference
 
@@ -5438,13 +5482,15 @@ This is a reprint of the Insurance (Prudential Supervision) Act 2010 that incorp
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 132): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740)
 
