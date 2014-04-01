@@ -9,15 +9,15 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 21 December 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -194,7 +194,7 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
 
 **appoint** includes,—
 
-- (a) in relation to a member, appointment of the member in accordance with the method in [section 28](#DLM329954) or, in relation to a chairperson or deputy chairperson, appointment in accordance with [Schedule 5](#DLM331131); or
+- (a) in relation to a member, appointment of the member in accordance with the method in [section 28](#DLM329954) or, in relation to a chairperson or deputy chairperson, appointment in accordance with [Schedule 5](#DLM1992925); or
 - (b) appointment by any other person, by election, by designation, by co-option, or by any other method in or under the entity's Act or constitution
 
 **autonomous Crown entity** means a statutory entity named in [Part 2](#DLM331118) of Schedule 1
@@ -377,7 +377,7 @@ This Act binds the Crown.
 
 (6) [Schedules 3](#DLM331127) and [4](#DLM331125) list the provisions that apply to school boards of trustees and tertiary education institutions and their Crown entity subsidiaries.
 
-(7) [Schedule 5](#DLM331131) sets out the board procedure for statutory entities (other than corporations sole).
+(7) [Schedule 5](#DLM1992925) sets out the board procedure for statutory entities (other than corporations sole).
 
 (8) Subsections (1) to (7) are only a guide to the general scheme and effect of this Act.
 
@@ -1303,7 +1303,7 @@ The powers and functions of a statutory entity are not affected by any vacancy i
 
 #### 78 Appointment of chairperson, etc, and board procedure
 
-The provisions set out in [Schedule 5](#DLM331131) govern the appointment of a chairperson and deputy chairperson (including a temporary deputy chairperson) and the proceedings of the board of a statutory entity (other than a corporation sole).
+The provisions set out in [Schedule 5](#DLM1992925) govern the appointment of a chairperson and deputy chairperson (including a temporary deputy chairperson) and the proceedings of the board of a statutory entity (other than a corporation sole).
 
 <details><summary>Amendment history</summary>
 
@@ -2291,12 +2291,7 @@ The address for service in respect of a statutory entity is the address of the h
 
 **forecast financial statements** has the meaning set out in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**generally accepted accounting practice** means—
-
-- (a) financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to the Crown entity:
-- (b) in relation to matters for which no provision is made in financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and that are not subject to any applicable rule of law, accounting policies that—
-  - (i) are appropriate in relation to the Crown entity; and
-  - (ii) have authoritative support within the accounting profession in New Zealand
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **outputs**—
 
@@ -2317,8 +2312,7 @@ The address for service in respect of a statutory entity is the address of the h
 
 <details><summary>Amendment history</summary>
 
-- Section 136(1)  **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 136(1)  **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 136(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -3147,7 +3141,7 @@ The commencement of this Act does not affect the completion of a matter or thing
 There is a period of grace of 6 months after [section 158](#DLM330562) comes into force during which—
 
 - (a) a Crown entity must continue to comply with [section 24](../1989/44-public-finance-act-1989.md#DLM161643) of the Public Finance Act 1989, and (or, as the case may be, or) its entity's Act (if relevant), as if this Act and the [Public Finance Amendment Act 2004](113-public-finance-amendment-act-2004.md#DLM327268) had not been passed; and
-- (b) neither [section 158](#DLM330562), nor any amendment of an entity's Act in relation to bank accounts in [Schedule 6](#DLM331149) of this Act, apply to a Crown entity.
+- (b) neither [section 158](#DLM330562), nor any amendment of an entity's Act in relation to bank accounts in [Schedule 6](#DLM1928304) of this Act, apply to a Crown entity.
 
 <a id="DLM331106"></a>
 
@@ -3217,13 +3211,13 @@ The application, savings, and transitional provisions set out in [Schedule 1AAA]
 
 #### 200 Amendments to other enactments
 
-The enactments specified in [Schedule 6](#DLM331149) are amended in the manner shown in that schedule.
+The enactments specified in [Schedule 6](#DLM1928304) are amended in the manner shown in that schedule.
 
 <a id="DLM331112"></a>
 
 #### 201 Amendment to Gas Amendment Act 2004
 
-(1) *Amendment(s) incorporated in the [Act(s)](../1992/124-gas-act-1992.md#DLM286506)*.
+(1) *Amendment(s) incorporated in the [Act(s)](83-gas-amendment-act-2004.md#DLM315518)*.
 
 (2) For the avoidance of doubt, the [Gas Amendment Act 2004](83-gas-amendment-act-2004.md#DLM315518), assented to by Her Excellency the Governor-General on 17 October 2004, is deemed to be, and always to have been, a valid Act of Parliament.
 
@@ -3508,7 +3502,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 135](#DLM330503) (but only in respect of office holders and employees of tertiary education institutions and Crown entity subsidiaries) | Officials for the purposes of sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) |
 | [Section 136](#DLM330506) | Interpretation for [Part 4](#DLM330504) |
 | [Section 137](#DLM330537) | Application of [subpart 2](#DLM330536) of Part 4 |
-| [Section 154](#DLM330556), as amended by the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) [section 220(2)–(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), in [Schedule 6](#DLM331149) | Financial statements |
+| [Section 154](#DLM330556), as amended by the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) [section 220(2)–(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), in [Schedule 6](#DLM1928304) | Financial statements |
 | [Section 155](#DLM330557) | Statement of responsibility for financial statements |
 | [Section 156](#DLM330558) | Audit report |
 | [Section 157](#DLM330559) | Allows for variation of reporting requirements of multi-parent subsidiaries |
@@ -3892,7 +3886,7 @@ A meeting of the board may be held—
 
 #### Gas Act 1992 (1992 No 124)
 
-*Amendment(s) incorporated in the [Act(s)](../1992/124-gas-act-1992.md#DLM286506)*.
+*Amendment(s) incorporated in the [Act(s)](../1992/124-gas-act-1992.md#DLM285411)*.
 
 <a id="DLM1928332"></a>
 
@@ -4178,7 +4172,7 @@ This is a reprint of the Crown Entities Act 2004 that incorporates all the amend
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -4187,6 +4181,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
