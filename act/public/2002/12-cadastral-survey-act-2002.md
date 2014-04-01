@@ -9,15 +9,15 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 16 May 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -58,6 +58,8 @@ The purpose of this Act is—
 
 In this Act, unless the context otherwise requires,—
 
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **Board** means the Cadastral Surveyors Licensing Board of New Zealand established by [section 10](#DLM142455)
 
 **cadastral survey** means the determination and description of the spatial extent (including boundaries) of interests under a tenure system
@@ -78,6 +80,10 @@ In this Act, unless the context otherwise requires,—
 **digital cadastral survey dataset** means cadastral survey dataset in digital form
 
 **document** has the same meaning as in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
+
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **geodetic system** means a system that enables positions on the surface of the Earth to be determined by reference to a mathematical model that describes the size and shape of the Earth
 
@@ -108,6 +114,14 @@ In this Act, unless the context otherwise requires,—
 **tenure system** means a system that provides for the creation and transfer of interests in land
 
 **tenure-system information** means the information necessary to enable the creation or transfer of interests under a tenure system.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM142445"></a>
 
@@ -340,15 +354,59 @@ The Board may, in any financial year, expend for purposes not authorised by any 
 
 <a id="DLM142465"></a>
 
-#### 19 Accounts
+#### 19 Accounting records must be kept
 
-(1) The Board must keep full and true accounts of all money received and expended by it.
+(1) The Board must ensure that there are kept at all times accounting records that—
 
-(2) As soon as practicable after the end of each financial year ending with 30 June, the Board must prepare and submit to a qualified auditor for auditing full and true statements and accounts of all its income and expenditure in that year and of its assets and liabilities at the end of that year.
+- (a) correctly record the transactions of the Board; and
+- (b) will enable the Board to ensure that the financial statements of the Board comply with this Act; and
+- (c) will enable the financial statements of the Board to be readily and properly audited.
 
-(3) In this section, **qualified auditor** means a person eligible to be appointed as an auditor under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(2) The Board must establish and maintain a satisfactory system of control of those accounting records.
 
-1986 No 123 s 78
+(3) The accounting records must be kept—
+
+- (a) in written form in English; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6045217"></a>
+
+#### 19A Financial statements must be prepared
+
+The Board must ensure that, within 5 months after the end of the financial year ending on 30 June, financial statements that comply with generally accepted accounting practice are—
+
+- (a) completed in relation to the Board and that financial year; and
+- (b) dated and signed on behalf of the Board by 2 members of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="DLM6045218"></a>
+
+#### 19B Financial statements must be audited
+
+(1) The Board must ensure that the financial statements of the Board are audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
+
+(2) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to the Board).
+
+(3) The auditor must, in carrying out an audit for the purposes of subsection (1), comply with all applicable auditing and assurance standards.
+
+(4) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 19B: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM142467"></a>
 
@@ -356,7 +414,7 @@ The Board may, in any financial year, expend for purposes not authorised by any 
 
 (1) The Board must, in each year, make a report to the Minister on the performance of its functions and duties and the exercise of its powers.
 
-(2) The report must contain a copy of the Board's audited accounts and the auditor's report on them.
+(2) The report must contain a copy of the Board's audited financial statements and the auditor's report on them.
 
 (3) The Board must—
 
@@ -368,6 +426,12 @@ The Board may, in any financial year, expend for purposes not authorised by any 
 (4) The Board complies with subsection (3)(b) if it publishes its annual report on the Internet.
 
 1986 No 123 s 21
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
 
 <a id="DLM142468"></a>
 
@@ -1490,13 +1554,15 @@ This is a reprint of the Cadastral Survey Act 2002 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
