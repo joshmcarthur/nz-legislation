@@ -9,15 +9,15 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 April 2014
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -598,7 +598,7 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
 - (aa) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (b) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
 - (c) the [Companies Act 1993](105-companies-act-1993.md#DLM319569); or
-- (d) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
+- (d) *\[Repealed\]*
 - (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508)—
 
 must report that fact to the Registrar.
@@ -613,6 +613,7 @@ must report that fact to the Registrar.
 - Section 28(1): amended, on 1 May 2002, by [section 4(1)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(1)(a): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 28(1)(aa): inserted, on 1 May 2002, by [section 4(2)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(1)(d): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 28(1A): inserted, on 1 May 2002, by [section 4(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1363,7 +1364,7 @@ The obligation imposed on a receiver by [section 28](#DLM327735) to report any o
 
 #### 15 Exception in relation to Commissioners and commission
 
-If a Commissioner of a local authority is or has been appointed under [section 255](../2002/84-local-government-act-2002.md#DLM174077) or [section 258](../2002/84-local-government-act-2002.md#DLM174081) of the Local Government Act 2002 or if a commission has been appointed under [clause 14](../2002/84-local-government-act-2002.md#DLM176421) of Schedule 15 of that Act (either before or after the appointment of a receiver in respect of some or all of the assets or rates of that local authority under [section 40A](#DLM327777) or [section 40B(1)](#DLM327779)), the High Court may order that any receiver so appointed may not, until the High Court so orders, exercise any of the rights, powers, and duties of a receiver.
+If a Commissioner of a local authority is or has been appointed under [section 255](../2002/84-local-government-act-2002.md#DLM174077) or [section 258](../2002/84-local-government-act-2002.md#DLM4925967) of the Local Government Act 2002 or if a commission has been appointed under clause 14 of [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of that Act (either before or after the appointment of a receiver in respect of some or all of the assets or rates of that local authority under [section 40A](#DLM327777) or [section 40B(1)](#DLM327779)), the High Court may order that any receiver so appointed may not, until the High Court so orders, exercise any of the rights, powers, and duties of a receiver.
 
 1974 No 123 [s 122ZM(2)(q)](../1974/66-local-government-act-1974.md#DLM418725)
 
@@ -1399,7 +1400,7 @@ This is a reprint of the Receiverships Act 1993 that incorporates all the amendm
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1408,6 +1409,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
