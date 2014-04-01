@@ -9,15 +9,15 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 April 2014
 
 **Assent:** 27 May 1989
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -121,7 +121,7 @@ An Act—
 - (a) means 2 or more related sequential programmes; but
 - (b) does not include any news or current affairs programme
 
-**total revenue** means all income classified as revenue by the applicable financial reporting standard issued under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**total revenue** means all income classified as revenue by the applicable financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013)
 
 **transmit on demand** means the transmission of content, by any means, made on the demand of a particular person for reception by that person
 
@@ -153,8 +153,7 @@ An Act—
 - Section 2(1) **Minister**: substituted, on 1 July 2000, by [section 3(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 2(1) **series**: inserted, on 1 July 1996, by [section 2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 2(1) **total revenue**: inserted, on 20 September 2007, by [section 4(2)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 2(1) **total revenue**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 2(1) **total revenue**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **transmit on demand**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): added, on 28 August 1990, by [section 3(3)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
@@ -1825,7 +1824,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 **production costs**, in relation to an opening address or a closing address, includes the costs of linking between venues and broadcasting studios
 
-**Register** and **Register of Political Parties** means the Register of Political Parties established under [section 62(2)](../1993/87-electoral-act-1993.md#DLM308571) of the Electoral Act 1993
+**Register** and **Register of Political Parties** means the Register of Political Parties established under [section 62(2)](../1993/87-electoral-act-1993.md#DLM6011512) of the Electoral Act 1993
 
 **RNZ** means Radio New Zealand Limited
 
@@ -1880,7 +1879,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 (2A) Nothing in subsection (1) restricts the amount of money that a political party or group of related political parties may spend on the production costs of an election programme.
 
-(2B) Nothing in this Act derogates from [section 214B](../1993/87-electoral-act-1993.md#DLM310339) of the Electoral Act 1993.
+(2B) Nothing in this Act derogates from [section 214B](../1993/87-electoral-act-1993.md#DLM6013344) of the Electoral Act 1993.
 
 (3) Nothing in subsection (1) restricts the broadcasting, in relation to an election, of news or of comments or of current affairs programmes.
 
@@ -2274,7 +2273,7 @@ the Electoral Commission may, subject to subsection (4), vary the allocation und
 
 (4) Where effect has been given in whole or in part to an allocation made under [section 73](#DLM158428) or [section 74A](#DLM158437) to a political party, the Electoral Commission shall not vary the allocation pursuant to this section unless—
 
-- (a) the registration of that political party is cancelled under [section 70](../1993/87-electoral-act-1993.md#DLM308804) of the Electoral Act 1993; or
+- (a) the registration of that political party is cancelled under [section 70](../1993/87-electoral-act-1993.md#DLM6011557) of the Electoral Act 1993; or
 - (b) the secretary of a political party has failed to submit a list of candidates for election under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993.
 - (c) *\[Repealed\]*
 
@@ -3122,13 +3121,15 @@ This is a reprint of the Broadcasting Act 1989 that incorporates all the amendme
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
