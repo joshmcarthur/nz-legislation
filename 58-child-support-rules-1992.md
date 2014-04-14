@@ -10,9 +10,9 @@ gazetted: "1992-03-26"
 
 # Child Support Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 14 April 2014
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 23rd day of March 1992
 
 Present:<br> Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
 
@@ -540,7 +540,7 @@ SR 1981/261 [r 36](../1981/261-family-proceedings-rules-1981.md#DLM76342)
 
 Where, in relation to any proceedings under the Act,—
 
-- (a) any transfer of proceedings or transfer of hearing is ordered under [rule 26](#DLM153250) or [rule 27](#DLM153251); or
+- (a) any transfer of proceedings or transfer of hearing is ordered under [rule 26](#DLM153250) or [rule 27](#DLM153251),—
 - (b) *\[Revoked\]*
 
 [rule 37](../1981/261-family-proceedings-rules-1981.md#DLM76343) of the [Family Proceedings Rules 1981](../1981/261-family-proceedings-rules-1981.md#DLM75493) (SR 1981/261) shall apply with any necessary modifications to that transfer.
@@ -930,17 +930,27 @@ SR 1981/261 [r 71](../1981/261-family-proceedings-rules-1981.md#DLM76512)
 
 <a id="DLM153292"></a>
 
-#### 55 Order of priority of distress warrants
+#### 55 Order of priority of warrants to seize property
 
-(1) The Registrar shall note on any request for the issue of a distress warrant the precise time of the request.
+(1) The Registrar shall note on any request for the issue of a warrant to seize property the precise time of the request.
 
-(2) Any distress warrant issued shall bear an endorsement by the Registrar of the precise time of the request.
+(2) Any warrant to seize property issued shall bear an endorsement by the Registrar of the precise time of the request.
 
-(3) Where more than 1 distress warrant is issued against the same person, the warrants shall be executed in the order of the times noted under subclause (1).
+(3) Where more than 1 warrant to seize property is issued against the same person, the warrants shall be executed in the order of the times noted under subclause (1).
 
-(4) Any warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act shall rank in order of priority with any distress warrant issued under the District Courts Rules.
+(4) Any warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act shall rank in order of priority with any warrant to seize property issued under the District Courts Rules.
 
 SR 1981/261 [r 72](../1981/261-family-proceedings-rules-1981.md#DLM76513)
+
+<details><summary>Amendment history</summary>
+
+- Rule 55 heading: amended, on 14 April 2014, by [rule 4(1)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639119) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+- Rule 55(1): amended, on 14 April 2014, by [rule 4(2)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639119) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+- Rule 55(2): amended, on 14 April 2014, by [rule 4(2)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639119) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+- Rule 55(3): amended, on 14 April 2014, by [rule 4(2)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639119) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+- Rule 55(4): amended, on 14 April 2014, by [rule 4(2)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639119) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+
+</details>
 
 <a id="DLM153293"></a>
 
@@ -1686,7 +1696,7 @@ The order(s) made is (*or* are) as follows:
 
 \*The child support ordered to be paid under this order shall be credited against the respondent's (*or* applicant's) liability to pay child support under the formula assessment for any period for which this order relates, and for that purpose—
 
-- (\*(a) the child support ordered to be paid under this order has a annual value of $\[*amount*\] and the annual rate of child support payable under any relevant formula assessment is to be reduced, but not below $520, by that amount; or
+- (\*(a) the child support ordered to be paid under this order has an annual value of $\[*amount*\] and the annual rate of child support payable under any relevant formula assessment is to be reduced, but not below $520, by that amount; or
 - (\*(b) the child support ordered to be paid under this order is to count for \[*amount*\]% of the annual rate of child support payable under any relevant formula assessment.
 
 **or**
@@ -2036,7 +2046,7 @@ You should note that if you do not file and serve a notice of defence and accomp
 
 You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
 
-If you do not file and serve a notice of defence and accompanying affidavit, the case may proceed without futher notice to you.
+If you do not file and serve a notice of defence and accompanying affidavit, the case may proceed without further notice to you.
 
 ###### Address for service
 
@@ -2527,7 +2537,7 @@ Signature:
 
 <a id="DLM153682"></a>
 
-### CS 38 Request for issue of warrant of distress
+### CS 38 Request for issue of warrant to seize property
 
 [Section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031), Child Support Act 1991
 
@@ -2537,7 +2547,7 @@ District Court
 
 \[*place*\]
 
-I \[*full name,*\] of \[*address*\], \[*occupation*\], request the issue of a warrant of distress under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act against the respondent.
+I \[*full name,*\] of \[*address*\], \[*occupation*\], request the issue of a warrant to seize property under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act against the respondent.
 
 \[*Set out details of the financial support that is payable by the person under the Act*\].
 
@@ -2554,9 +2564,16 @@ Request filed: \[*date, time, initials*\]
 
 Warrant issued: \[*date, time, initials*\]
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CS 38 heading: replaced, on 14 April 2014, by [rule 5(1)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639120) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+- Schedule 1 form CS 38: amended, on 14 April 2014, by [rule 5(2)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639120) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+
+</details>
+
 <a id="DLM153684"></a>
 
-### CS 39 Warrant of distress
+### CS 39 Warrant to seize property
 
 [Section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031), Child Support Act 1991
 
@@ -2570,7 +2587,7 @@ I direct you forthwith to levy or cause to be levied the sum of \[*amount*\], an
 
 In pursuance of that direction you are also authorised to seize and take away, and deliver to the Registrar of this court, any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or other securities for money belonging to the respondent.
 
-You are directed to pay what you levy to the Registrar of this court (*or* to the Registrar of the court at \[*place*\]) and to make return of what you do by virtue of this warrant immediately upon the execution thereof.
+You are directed to pay what you levy to the Registrar of this court and to make return of what you do by virtue of this warrant immediately upon the execution thereof.
 
 If no sufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this court and to state what your inquiries have shown.
 
@@ -2588,7 +2605,7 @@ Goods seized in execution under this warrant are to be sold by public auction un
 
 ###### Restriction on sale
 
-No goods seized in execution under this warrant are to be sold until the expiration of a period of at least 5 days next following the day on which the goods were seized unless—
+No goods seized in execution under this warrant are to be sold until the expiration of a period of at least 7 days next following the day on which the goods were seized unless—
 
 - (a) the goods are of a perishable nature; or
 - (b) the person whose goods have been seized so requests in writing.
@@ -2612,6 +2629,14 @@ Signature:
 (bailiff *or* constable)
 
 \[*Form 75 in the District Courts Rules 1948 is to be endorsed hereon where necessary.*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CS 39 heading: replaced, on 14 April 2014, by [rule 6(1)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639121) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+- Schedule 1 form CS 39: amended, on 14 April 2014, by [rule 6(2)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639121) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+- Schedule 1 form CS 39: amended, on 14 April 2014, by [rule 6(3)](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639121) of the Child Support Amendment Rules (No 2) 2013 (SR 2013/407).
+
+</details>
 
 <a id="DLM153687"></a>
 
@@ -2700,7 +2725,7 @@ You are liable to pay financial support under the Act.
 
 The amount of $\[*amount*\] was in arrear and unpaid on \[*date*\].
 
-**You are summonded** to appear at \[*time*\] on \[*date*\] at the District Court at \[*place*\] to be examined orally as to your means and as to the reasons for your failure to pay the financial support in arrear. If you pay the above amount before the above date you need not appear for examination.
+**You are summoned** to appear at \[*time*\] on \[*date*\] at the District Court at \[*place*\] to be examined orally as to your means and as to the reasons for your failure to pay the financial support in arrear. If you pay the above amount before the above date you need not appear for examination.
 
 You must bring to the hearing any books, papers, and documents relating to your debts and to your failure to pay.
 
@@ -2962,54 +2987,27 @@ Rules 9A, 26, 30, 33, 34, 35, 48–58 (in respect of infants as parties to proce
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 March 1992.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Child Support Rules 1992. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Child Support Rules 1992 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Child Support Amendment Rules (No 2) 2013](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639112) (SR 2013/407)
 
 [Child Support Amendment Rules 2013](../2013/172-child-support-amendment-rules-2013.md#DLM5184907) (SR 2013/172)
 
