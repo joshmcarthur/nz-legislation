@@ -9,15 +9,15 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 14 April 2014
 
 **Assent:** 17 December 1986
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -206,14 +206,14 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **accommodation broker**: amended, on 1 October 2010, by [section 4(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 2(1) **address for service**: substituted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **address for service**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **adult**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **application** paragraph (d): amended, on 18 August 1992, by [section 2(1)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270371) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 2(1) **approved form**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **assignment**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **bailiff**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **boarding house**, **boarding house tenancy**, **boarding house tenancy agreement**, and **boarding room**: inserted, on 1 October 2010, by [section 4(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 2(1) **chief executive**: substituted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **chief executive**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **contact address**: inserted, on 1 May 1996, by [section 2(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **corporation**: repealed, on 18 August 1992, by [section 2(3)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270371) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 2(1) **department**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -228,14 +228,14 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **letting agent**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **member of the landlord’s family**: repealed, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **member of the landlord’s or owner’s family**: inserted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 2(1) **Minister**: substituted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **Minister**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Ministry**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 2(1) **officer of the Tribunal**: substituted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **officer of the Tribunal**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **possession order**: amended, on 1 October 2010, by [section 4(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **premises**: amended, on 1 October 2010, by [section 4(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **protected tenancy**: repealed, on 1 May 1996, by [section 2(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **Registrar**: replaced, on 12 December 2012, by [section 4](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991307) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
-- Section 2(1) **service tenancy**: substituted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **service tenancy**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Tenancy Mediator**: amended, on 1 May 1996, by [section 2(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **Tenancy Officer**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **working day** paragraph (a): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -263,7 +263,7 @@ This Act applies to every tenancy for residential purposes except as specificall
 
 <details><summary>Amendment history</summary>
 
-- Section 4: substituted, on 1 October 2010, by [section 5](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991242) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 4: replaced, on 1 October 2010, by [section 5](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991242) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -326,27 +326,27 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(b): substituted, on 1 May 1996, by [section 3(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373643) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 5(1)(b): replaced, on 1 May 1996, by [section 3(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373643) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 5(1)(ba): inserted, on 1 December 1996 (not applying to any tenancy that commenced before that date), by [section 3(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373643) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 5(1)(ba): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 5(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 5(1)(h): substituted, on 1 October 2010, by [section 6(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 5(1)(j): substituted, on 1 April 1990, by [section 230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Section 5(1)(h): replaced, on 1 October 2010, by [section 6(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(1)(j): replaced, on 1 April 1990, by [section 230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
 - Section 5(1)(j): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 5(1)(k): substituted, on 1 October 2010, by [section 6(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 5(1)(l): substituted, on 1 October 2010, by [section 6(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 5(1)(n): substituted, on 1 October 2010, by [section 6(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(1)(k): replaced, on 1 October 2010, by [section 6(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(1)(l): replaced, on 1 October 2010, by [section 6(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(1)(n): replaced, on 1 October 2010, by [section 6(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 5(1)(q): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
-- Section 5(1)(s): substituted, on 1 October 2010, by [section 6(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(1)(s): replaced, on 1 October 2010, by [section 6(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 5(1)(t): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 5(1)(ta): inserted, on 1 October 2010, by [section 6(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 5(1)(tb): inserted, on 1 October 2010, by [section 6(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 5(1)(u): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 5(1)(v): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 5(1)(w): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 5(1)(x): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 5(2): added, on 1 October 2010, by [section 6(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 5(3): added, on 1 October 2010, by [section 6(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(1)(u): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(1)(v): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(1)(w): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(1)(x): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(2): inserted, on 1 October 2010, by [section 6(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(3): inserted, on 1 October 2010, by [section 6(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -526,7 +526,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 1 May 1996, by [section 5(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373645) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 12: replaced, on 1 May 1996, by [section 5(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373645) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -546,7 +546,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 1 May 1996, by [section 5(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373645) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 12A(2): substituted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 12A(2): replaced, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
 
@@ -560,7 +560,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 December 1996, by [section 6(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373646) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 13: replaced, on 1 December 1996, by [section 6(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373646) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -693,7 +693,7 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 1 December 1996, by [section 7(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373652) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 15: replaced, on 1 December 1996, by [section 7(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373652) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 15(2): repealed, on 1 October 2010, by [section 10(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991250) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -710,9 +710,9 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted, on 1 December 1996, by [section 7(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373652) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 16: replaced, on 1 December 1996, by [section 7(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373652) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 16(2): repealed, on 1 October 2010, by [section 10(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991250) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 16(3): added, on 1 October 2010, by [section 12](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991254) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 16(3): inserted, on 1 October 2010, by [section 12](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991254) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -859,7 +859,7 @@ Residential Tenancies Act 1978–1981 s 32(2) (SA)
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 1 October 2010, by [section 16(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 19(1)(b): substituted, on 1 May 1996, by [section 8(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373655) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 19(1)(b): replaced, on 1 May 1996, by [section 8(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373655) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 19(1)(b): amended, on 1 October 2010, by [section 16(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 19(1A): inserted, on 1 October 2010, by [section 16(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -882,7 +882,7 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 
 <details><summary>Amendment history</summary>
 
-- Section 20: substituted, on 18 August 1992, by [section 4](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270374) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 20: replaced, on 18 August 1992, by [section 4](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270374) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -907,8 +907,8 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 
 <details><summary>Amendment history</summary>
 
-- Section 21: substituted, on 18 August 1992, by [section 4](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270374) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 21(2): substituted, on 1 May 1996, by [section 9](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373656) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 21: replaced, on 18 August 1992, by [section 4](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270374) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 21(2): replaced, on 1 May 1996, by [section 9](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373656) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 21(2): amended, on 1 October 2010, by [section 17](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2927643) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -942,7 +942,7 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 
 <details><summary>Amendment history</summary>
 
-- Section 22: substituted, on 1 October 2010, by [section 18](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991267) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 22: replaced, on 1 October 2010, by [section 18](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991267) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -1124,10 +1124,10 @@ the day fixed in the notice for the increased rent to become payable is in contr
 
 <details><summary>Amendment history</summary>
 
-- Section 24: substituted, on 1 May 1996, by [section 12](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373659) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 24: replaced, on 1 May 1996, by [section 12](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373659) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 24(1)(c): amended, on 1 October 2010, by [section 19(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 24(1)(f)(i): amended, on 1 October 2010, by [section 19(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 24(1)(g): substituted, on 1 October 2010, by [section 19(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 24(1)(g): replaced, on 1 October 2010, by [section 19(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 24(1A): inserted, on 1 October 2010, by [section 19(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -1163,7 +1163,7 @@ whichever is the later.
 
 (2A) Despite subsection (2), a tenant who is a party to a fixed term tenancy of premises held in a stratum estate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) may apply under subsection (1) within 3 months after the tenant is notified of a change or otherwise becomes aware of a change in the body corporate operational rules made under that Act, if that change affects the tenant.
 
-(3) For the purposes of this Act, the market rent for any tenancy shall be the rent that, without regard to the personal circumstances of the landlord or the tenant, a willing landlord might reasonably expect to receive and a willing tenant might reasonably expect to pay for the tenancy, taking into consideration the general level of rents (other than income-related rents within the meaning of [section 42(1)](../1992/76-housing-restructuring-act-1992.md#DLM269660) of the Housing Restructuring and Tenancy Matters Act 1992) for comparable tenancies of comparable premises in the locality or in similar localities and such other matters as the Tribunal considers relevant.
+(3) For the purposes of this Act, the market rent for any tenancy shall be the rent that, without regard to the personal circumstances of the landlord or the tenant, a willing landlord might reasonably expect to receive and a willing tenant might reasonably expect to pay for the tenancy, taking into consideration the general level of rents (other than income-related rents within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992) for comparable tenancies of comparable premises in the locality or in similar localities and such other matters as the Tribunal considers relevant.
 
 (4) An order made under this section shall take effect on and from a date to be specified in the order, which may be the date of the order or any earlier or later date, but being no earlier than the date of the application for the order and no later than 30 days after the date of the order.
 
@@ -1172,6 +1172,7 @@ whichever is the later.
 <details><summary>Amendment history</summary>
 
 - Section 25(2A): inserted, on 1 October 2010, by [section 21](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991283) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 25(3): amended, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 25(3): amended, on 1 July 2006, by [section 5(2)(g)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 25(3): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 
@@ -1227,7 +1228,7 @@ whichever is the later.
 
 <details><summary>Amendment history</summary>
 
-- Section 28: substituted, on 1 October 2010, by [section 22](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991284) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 28: replaced, on 1 October 2010, by [section 22](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991284) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -1295,7 +1296,7 @@ The Tribunal may, on application by the landlord, make an order increasing the r
 
 <details><summary>Amendment history</summary>
 
-- Section 29(4)(b): substituted, on 1 May 1996, by [section 13](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373660) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 29(4)(b): replaced, on 1 May 1996, by [section 13](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373660) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -1314,7 +1315,7 @@ Residential Tenancies Act 1978–1981 s 38 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1): substituted, on 1 May 1996, by [section 14](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373661) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 30(1): replaced, on 1 May 1996, by [section 14](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373661) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -1348,7 +1349,7 @@ Residential Tenancies Act 1978–1981 s 59 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 32(3): added, on 1 October 2010, by [section 23](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991288) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 32(3): inserted, on 1 October 2010, by [section 23](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991288) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -1372,7 +1373,7 @@ Residential Tenancies Act 1978–1981 s 59 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 33: substituted, on 1 May 1996, by [section 15](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373662) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 33: replaced, on 1 May 1996, by [section 15](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373662) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 33(4)(a): amended, on 1 October 2010, by [section 24](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381106) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -1462,7 +1463,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 1 October 2010, by [section 25](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991292) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 39: replaced, on 1 October 2010, by [section 25](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991292) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -1508,8 +1509,8 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 40(1)(e)(iv): added, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 40(1)(e)(v): added, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 40(1)(e)(iv): inserted, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 40(1)(e)(v): inserted, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 40(2)(ab): inserted, on 1 October 2010, by [section 26(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991295) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 40(3): amended, on 1 October 2010, by [section 26(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991295) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 40(3A): inserted, on 1 October 2010, by [section 26(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991295) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -1553,9 +1554,9 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 42(4): substituted, on 1 October 2010, by [section 27](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991314) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 42(5): added, on 1 October 2010, by [section 27](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991314) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 42(6): added, on 1 October 2010, by [section 27](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991314) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 42(4): replaced, on 1 October 2010, by [section 27](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991314) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 42(5): inserted, on 1 October 2010, by [section 27](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991314) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 42(6): inserted, on 1 October 2010, by [section 27](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991314) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -1575,7 +1576,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 43(1)(a): amended, on 1 May 1996, by [section 19(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 43(1)(d): added, on 1 May 1996, by [section 19(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 43(1)(d): inserted, on 1 May 1996, by [section 19(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 43(2): amended, on 1 May 1996, by [section 19(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
@@ -1608,7 +1609,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 - Section 44 heading: amended, on 1 October 2010, by [section 28(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991315) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 44(2): amended, on 1 October 2010, by [section 28(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991315) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 44(2A): inserted, on 1 October 2010, by [section 28(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991315) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 44(4): substituted, on 1 May 1996, by [section 5(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373645) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 44(4): replaced, on 1 May 1996, by [section 5(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373645) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -1644,7 +1645,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 45(1)(ca): inserted, on 1 October 2010, by [section 29(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 45(1)(d)(ii): substituted, on 1 October 2010, by [section 29(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 45(1)(d)(ii): replaced, on 1 October 2010, by [section 29(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(1A): inserted, on 1 October 2010, by [section 29(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(2A): inserted, on 1 October 2010, by [section 29(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -1672,7 +1673,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 47(2): added, on 1 May 1996, by [section 20](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373670) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 47(2): inserted, on 1 May 1996, by [section 20](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373670) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -1731,13 +1732,13 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 48(1)(a): amended, on 1 October 2010, by [section 30(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 48(2)(c): substituted, on 1 May 1996, by [section 21(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 48(2)(c): replaced, on 1 May 1996, by [section 21(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(d): amended, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(da): inserted, on 1 October 2010, by [section 30(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 48(2)(e): added, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 48(3): substituted, on 1 October 2010, by [section 30(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 48(2)(e): inserted, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 48(3): replaced, on 1 October 2010, by [section 30(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(3A): inserted, on 1 October 2010, by [section 30(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 48(4): substituted, on 1 May 1996, by [section 21(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 48(4): replaced, on 1 May 1996, by [section 21(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48(6): amended, on 1 October 2010, by [section 30(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -1771,7 +1772,7 @@ Residential Tenancies Act 1978–1981 s 61(1) (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 50(a): substituted, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 50(a): replaced, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 50(ab): inserted, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -1847,11 +1848,11 @@ Residential Tenancies Act 1978–1981 ss 62, 64(1)(ca), (2), 65, 69, 70 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 51(1): amended, on 1 October 2010, by [section 33(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 51(1)(a): substituted, on 1 October 2010, by [section 33(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 51(1)(c): substituted, on 1 October 2010, by [section 33(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 51(1)(a): replaced, on 1 October 2010, by [section 33(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 51(1)(c): replaced, on 1 October 2010, by [section 33(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 51(2): amended, on 1 October 2010, by [section 33(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 51(3)(ca): inserted, on 1 October 2010, by [section 33(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 51(6): substituted, on 1 October 2010, by [section 33(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 51(6): replaced, on 1 October 2010, by [section 33(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -1890,7 +1891,7 @@ With the consent of the Tribunal, the parties to a tenancy agreement may provide
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1): substituted, on 1 October 2010, by [section 34(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991320) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 53(1): replaced, on 1 October 2010, by [section 34(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991320) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 53(2): amended, on 1 October 2010, by [section 34(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991320) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 53(3): amended, on 1 October 2010, by [section 34(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991320) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 53(5A): inserted, on 1 October 2010, by [section 34(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991320) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -1967,10 +1968,10 @@ Residential Tenancies Act 1978–1981 ss 66 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 55(1)(c): substituted, on 1 October 2010, by [section 37](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991325) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 55(1)(c): replaced, on 1 October 2010, by [section 37](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991325) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 55(1A): inserted, on 1 May 1996, by [section 22(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373672) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 55(1B): inserted, on 1 May 1996, by [section 22(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373672) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 55(4): added, on 1 May 1996, by [section 22(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373672) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 55(4): inserted, on 1 May 1996, by [section 22(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373672) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -1990,10 +1991,10 @@ Residential Tenancies Act 1978–1981 ss 66 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 56 heading: substituted, on 1 October 2010, by [section 38(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991326) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 56 heading: replaced, on 1 October 2010, by [section 38(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991326) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 56(1)(a): amended, on 1 October 2010, by [section 38(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991326) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 56(1)(b)(i): amended, on 1 October 2010, by [section 38(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991326) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 56(2): added, on 1 May 1996, by [section 23](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373673) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 56(2): inserted, on 1 May 1996, by [section 23](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373673) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -2197,7 +2198,7 @@ Residential Tenancies Act 1978–1981 s 61(2) (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 61(5): added, on 1 October 2010, by [section 43](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991338) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 61(5): inserted, on 1 October 2010, by [section 43](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991338) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -2218,7 +2219,7 @@ Residential Tenancies Act 1978–1981 s 61(2) (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 62: substituted, on 1 October 2010, by [section 44](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381107) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 62: replaced, on 1 October 2010, by [section 44](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381107) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -2370,7 +2371,7 @@ Residential Tenancies Act 1978–1981 s 80 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 64(2): amended, on 1 October 2010, by [section 46](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991341) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 64(4): substituted, on 1 May 1996, by [section 25](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373675) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 64(4): replaced, on 1 May 1996, by [section 25](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373675) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 64(4): amended, on 12 December 2012, by [section 5](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991311) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 
 </details>
@@ -2387,7 +2388,7 @@ Residential Tenancies Act 1978–1981 s 80 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 65(3): added, on 1 October 2010, by [section 47](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991342) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 65(3): inserted, on 1 October 2010, by [section 47](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991342) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -2414,11 +2415,11 @@ Residential Tenancies Act 1980 s 113 (Vic)
 
 <details><summary>Amendment history</summary>
 
-- Section 66: substituted, on 1 May 1996, by [section 27](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373677) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 66: replaced, on 1 May 1996, by [section 27](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373677) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 66 heading: amended, on 1 October 2010, by [section 48(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991343) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 66(2): amended, on 1 October 2010, by [section 48(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991343) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 66(3): added, on 1 October 2010, by [section 48(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991343) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 66(4): added, on 1 October 2010, by [section 48(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991343) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 66(3): inserted, on 1 October 2010, by [section 48(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991343) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 66(4): inserted, on 1 October 2010, by [section 48(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991343) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -3133,7 +3134,7 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 
 - Section 67(2)(b): repealed, on 1 May 1996, by [section 28(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373678) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 67(2A): inserted, on 1 May 1996, by [section 28(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373678) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 67(3): substituted, on 1 May 1996, by [section 28(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373678) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 67(3): replaced, on 1 May 1996, by [section 28(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373678) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 67(3): amended, on 1 October 2010, by [section 50(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991394) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 67(4): repealed, on 1 October 2010, by [section 50(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991394) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 67(5)(b): amended, on 1 October 2010, by [section 50(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991394) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -3170,7 +3171,7 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 
 - Section 68(2): repealed, on 1 October 2010, by [section 51(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991395) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 68(3): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 68(5): substituted, on 1 May 1996, by [section 29](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373679) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 68(5): replaced, on 1 May 1996, by [section 29](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373679) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 68(5)(c): amended, on 1 October 2010, by [section 51(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991395) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -3223,7 +3224,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 <details><summary>Amendment history</summary>
 
-- Section 71(2): substituted, on 1 October 2010, by [section 52](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991396) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 71(2): replaced, on 1 October 2010, by [section 52](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991396) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -3331,13 +3332,13 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 <details><summary>Amendment history</summary>
 
-- Section 76(1): substituted, on 1 May 1996, by [section 31(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 76(2): substituted, on 1 May 1996, by [section 31(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 76(1): replaced, on 1 May 1996, by [section 31(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 76(2): replaced, on 1 May 1996, by [section 31(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 76(2): amended, on 1 October 2010, by [section 56(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 76(3): substituted, on 1 October 2010, by [section 56(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 76(3): replaced, on 1 October 2010, by [section 56(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 76(4): repealed, on 1 May 1996, by [section 31(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 76(8): amended, on 1 October 2010, by [section 56(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 76(9)(a): substituted, on 1 May 1996, by [section 31(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 76(9)(a): replaced, on 1 May 1996, by [section 31(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 76(11)(b): amended, on 1 October 2010, by [section 56(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -3376,7 +3377,10 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - (n) to order the landlord or the tenant under any tenancy agreement to which this Act applies to pay to the other party such sum by way of damages or compensation as the Tribunal shall assess in respect of the breach of any express or implied provision of the tenancy agreement or any provision of this Act:
 - (o) to consider and determine any complaint by any party to a tenancy agreement or by the chief executive that any person has committed an unlawful act, and, where it finds such a complaint to be proved, to order the payment of such sum in the nature of exemplary damages, not exceeding the maximum prescribed by this Act, as the Tribunal may think just:
 - (p) to approve the assignment by the tenant of the rights of the tenant under any tenancy agreement to which this Act applies, or the subletting by the tenant under any such tenancy agreement of the whole or any part of the premises, where the Tribunal finds that the landlord has withheld consent unreasonably and the assignment or subletting is not absolutely prohibited by the tenancy agreement:
+- (pa) to record in any order requiring a party to pay money to any other party that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md):
 - (q) to make orders of a consequential or ancillary nature necessary to exercise or perfect the exercise of any of its jurisdiction.
+
+(2A) If subsection (2)(pa) applies, then [section 78(2AB) to (2AD)](#DLM95580) apply.
 
 (3) The Tribunal shall have jurisdiction to make an order for the recovery by any person of any residential premises to which this Act applies, or the eviction of any person from any such premises, regardless of the value of the premises or the amount of any rent payable for the premises.
 
@@ -3394,7 +3398,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 <details><summary>Amendment history</summary>
 
-- Section 77(1): substituted, on 1 October 2010, by [section 57(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 77(1): replaced, on 1 October 2010, by [section 57(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(ab): inserted, on 1 October 2010, by [section 57(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(ka): inserted, on 1 October 2010, by [section 57(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(ma): inserted, on 1 October 2010, by [section 57(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -3402,11 +3406,13 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - Section 77(2)(mc): inserted, on 1 October 2010, by [section 57(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(o): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 77(2)(p): amended, on 1 October 2010, by [section 57(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 77(4): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 77(2)(pa): inserted, on 14 April 2014, by [section 4(1)](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558303) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 77(2A): inserted, on 14 April 2014, by [section 4(2)](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558303) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 77(4): replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 77(4A): inserted, on 1 October 2010, by [section 57(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 77(5): substituted, on 1 October 2010, by [section 57(7)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 77(5): replaced, on 1 October 2010, by [section 57(7)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(6): amended, on 1 October 2010, by [section 57(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 77(7): substituted, on 1 October 2010, by [section 57(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 77(7): replaced, on 1 October 2010, by [section 57(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -3439,6 +3445,29 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 
 (2A) Where the Tribunal makes an order under any of paragraphs (b), (c), or (h) of subsection (1), the Tribunal may at the same time make an order under subsection (1)(d) to be complied with as an alternative to compliance with the first-mentioned order.
 
+(2AB) The Tribunal may record in an order made under subsection (1)(d) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) if—
+
+- (a) the money order was made at a hearing at which both parties were present; and
+- (b) the party ordered to pay money consented to the payment of the money being enforced by way of an attachment order; and
+- (c) both parties agreed on the terms of the attachment order, including the details specified in subsection (2AC).
+
+(2AC) If subsection (2AB) applies, the money order must include the following details:
+
+- (a) the employer to whom the attachment order will relate; and
+- (b) whether deductions are to be made every week, fortnight, or month, or by reference to some other period (the **earnings period**); and
+- (c) the amount or percentage to be deducted from salary or wages for the earnings period; and
+- (d) the amount or percentage below which the net amount paid for the earnings period must not fall; and
+- (e) the name and address of the person to whom the amounts deducted are to be paid; and
+- (f) that the attachment order is to remain in force until the amount specified in the money order has been paid in full or, if the attachment order is to remain in force for a fixed period, that period.
+
+(2AD) Nothing in subsection (2AC)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from [section 84I(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+
+(2AE) If subsection (2AC) is complied with, the money order may be filed in any District Court and, if so filed, [sections 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [84F to 84N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to the extent they are applicable and subject to any necessary modifications.
+
+(2AF) For the purposes of subsection (2AB)(a), **hearing** includes mediation.
+
+(2AG) In this section, **employer** and **salary or wages** have the same meanings as in [section 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+
 (2B) Where the Tribunal makes any 2 orders under subsection (2) or subsection (2A), it is the right of the person in whose favour the order is made to choose which order to enforce under [section 107](#DLM95930).
 
 (3) Any order made by the Tribunal may be unconditional or subject to such conditions (whether as to the time for, or mode of, compliance, or otherwise) as the Tribunal thinks fit to impose.
@@ -3448,6 +3477,12 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 - Section 78(1A): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 78(1B): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 78(2A): inserted, on 1 May 1996, by [section 32](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373682) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 78(2AB): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AC): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AD): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AE): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AF): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AG): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 - Section 78(2B): inserted, on 1 May 1996, by [section 32](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373682) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
@@ -3513,7 +3548,7 @@ shall be of no effect.
 
 <details><summary>Amendment history</summary>
 
-- Section 83(2): substituted, on 1 May 1996, by [section 33](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373683) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 83(2): replaced, on 1 May 1996, by [section 33](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373683) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -3568,7 +3603,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 <details><summary>Amendment history</summary>
 
-- Section 86: substituted, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 86: replaced, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 86(1): amended, on 12 December 2012, by [section 7(1)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991314) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 86(3): replaced, on 12 December 2012, by [section 7(2)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991314) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 
@@ -3586,7 +3621,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 <details><summary>Amendment history</summary>
 
-- Section 87: substituted, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 87: replaced, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 87(1): amended, on 12 December 2012, by [section 8(1)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 87(2): amended, on 12 December 2012, by [section 8(2)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 87(3): inserted, on 12 December 2012, by [section 8(3)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
@@ -3617,6 +3652,14 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 (7) Where any copy of an order made by a Tenancy Mediator is sealed under this section, it shall have effect as an order of the Tribunal, and shall be enforceable accordingly.
 
+(8) If a Tenancy Mediator makes an order under [section 78(1)(d)](#DLM95580) to give effect to an agreed settlement, [section 78(2AB) to (2AD)](#DLM95580) apply to the order, subject to the following modifications:
+
+- (a) [section 78(2AB) and (2AD)](#DLM95580) must be read as if—
+  - (i) the references to the money order were references to the agreed settlement; and
+  - (ii) the reference to the Tribunal were a reference to the Tenancy Mediator; and
+  - (iii) the reference to a hearing were a reference to mediation:
+- (b) the order made by the Tenancy Mediator under [section 78(1)(d)](#DLM95580) may be filed in any District Court to be enforced as an attachment order only if it is sealed under this section.
+
 <details><summary>Amendment history</summary>
 
 - Section 88(3)(a): amended, on 12 December 2012, by [section 9](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991316) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
@@ -3625,7 +3668,8 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - Section 88(3)(b): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(4): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(5): amended, on 1 October 2010, by [section 61(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 88(6)(a): substituted, on 1 October 2010, by [section 61(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 88(6)(a): replaced, on 1 October 2010, by [section 61(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 88(8): inserted, on 14 April 2014, by [section 6](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558310) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 
 </details>
 
@@ -3671,7 +3715,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - Section 90(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 90(1): amended, on 1 October 2010, by [section 62](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991410) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 90(2)(d): amended, on 1 May 1996, by [section 35](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373685) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 90(2)(e): added, on 1 May 1996, by [section 35](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373685) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 90(2)(e): inserted, on 1 May 1996, by [section 35](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373685) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -3747,7 +3791,7 @@ If a notice or other document that is required to be served on a party is not se
 <details><summary>Amendment history</summary>
 
 - Section 92(1): amended, on 1 May 1996, by [section 36(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373686) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 92(2): added, on 1 October 2010, by [section 64](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991414) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 92(2): inserted, on 1 October 2010, by [section 64](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991414) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -3795,7 +3839,7 @@ If a notice or other document that is required to be served on a party is not se
 - Section 93(2)(b): amended, on 1 October 2010, by [section 65](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991415) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 93(2)(c): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 93(7)(b): amended, on 1 May 1996, by [section 37](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373687) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 93(7)(c): added, on 1 May 1996, by [section 37](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373687) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 93(7)(c): inserted, on 1 May 1996, by [section 37](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373687) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -3831,7 +3875,7 @@ and also includes any order made in any such proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Section 94(3): substituted, on 1 May 1996, by [section 38](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373688) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 94(3): replaced, on 1 May 1996, by [section 38](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373688) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -3946,7 +3990,7 @@ prescribed by or under this Act and relating to the proceedings.
 
 - Section 99 heading: amended, on 1 October 2010, by [section 67(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991417) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 99(2): amended, on 1 October 2010, by [section 67(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991417) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 99(3): added, on 1 October 2010, by [section 67(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991417) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 99(3): inserted, on 1 October 2010, by [section 67(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991417) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -3960,7 +4004,7 @@ prescribed by or under this Act and relating to the proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Section 100: substituted, on 1 May 1996, by [section 40(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373690) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 100: replaced, on 1 May 1996, by [section 40(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373690) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -4008,10 +4052,10 @@ prescribed by or under this Act and relating to the proceedings.
 
 - Section 102(1): amended, on 1 October 2010, by [section 68(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991418) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 102(2)(a): amended, on 1 May 1996, by [section 41(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373691) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 102(2)(d): added, on 1 May 1996, by [section 41(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373691) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 102(3)(a): substituted, on 1 May 1996, by [section 41(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373691) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 102(4): added, on 1 October 2010, by [section 68(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991418) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 102(5): added, on 1 October 2010, by [section 68(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991418) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 102(2)(d): inserted, on 1 May 1996, by [section 41(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373691) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 102(3)(a): replaced, on 1 May 1996, by [section 41(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373691) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 102(4): inserted, on 1 October 2010, by [section 68(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991418) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 102(5): inserted, on 1 October 2010, by [section 68(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991418) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -4073,9 +4117,9 @@ The Tribunal may state a case for the opinion of the High Court on any question 
 
 <details><summary>Amendment history</summary>
 
-- Section 107(2): substituted, on 1 May 1996, by [section 42](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373692) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 107(2): replaced, on 1 May 1996, by [section 42](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373692) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 107(3): amended, on 1 October 2010, by [section 69](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2927644) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 107(6): substituted, on 18 August 1992, by [section 8](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270379) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 107(6): replaced, on 18 August 1992, by [section 8](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270379) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -4117,7 +4161,7 @@ the party in whose favour the work order was made may, instead of applying to th
 - Section 108(2A): inserted, on 1 October 2010, by [section 70](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991421) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 108(4): amended, on 18 August 1992, by [section 9(1)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270380) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 108(5): amended, on 18 August 1992, by [section 9(2)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270380) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 108(6): substituted, on 18 August 1992, by [section 9(3)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270380) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 108(6): replaced, on 18 August 1992, by [section 9(3)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270380) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -4156,12 +4200,12 @@ it would be just to require the person against whom the order is sought to pay a
 <details><summary>Amendment history</summary>
 
 - Section 109(1): amended, on 18 August 1992, by [section 10(1)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270381) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 109(2): substituted, on 1 May 1996, by [section 43(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373693) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 109(4): substituted, on 1 October 2010, by [section 71](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991422) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 109(2): replaced, on 1 May 1996, by [section 43(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373693) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 109(4): replaced, on 1 October 2010, by [section 71](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991422) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 109(4A): inserted, on 1 October 2010, by [section 71](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991422) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 109(5): amended, on 18 August 1992, by [section 10(2)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270381) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 109(6): substituted, on 18 August 1992, by [section 10(3)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270381) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 109(7): added, on 1 May 1996, by [section 43(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373693) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 109(6): replaced, on 18 August 1992, by [section 10(3)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270381) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 109(7): inserted, on 1 May 1996, by [section 43(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373693) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -4236,7 +4280,7 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 <details><summary>Amendment history</summary>
 
-- Section 112: substituted, on 1 May 1996, by [section 44](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373694) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 112: replaced, on 1 May 1996, by [section 44](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373694) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 112(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 112(1): amended, on 1 October 2010, by [section 74](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991426) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -4401,7 +4445,7 @@ The chief executive must ensure that assistance is reasonably available from his
 
 <details><summary>Amendment history</summary>
 
-- Section 113: substituted, on 1 October 2010, by [section 76](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991444) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 113: replaced, on 1 October 2010, by [section 76](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991444) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -4433,7 +4477,7 @@ The chief executive must ensure that assistance is reasonably available from his
 <details><summary>Amendment history</summary>
 
 - Section 114(2): amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
-- Section 114(6): substituted, on 1 October 2010, by [section 77(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991446) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 114(6): replaced, on 1 October 2010, by [section 77(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991446) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 114(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 114(7): amended, on 1 October 2010, by [section 77(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991446) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -4467,7 +4511,7 @@ For the purpose of ensuring that the application and administration of this Act 
   - (iv) the reports of Tenancy Mediators:
 - (e) the withdrawal and amendment of applications:
 - (f) the summoning of witnesses, and the payment of witnesses from public funds or otherwise:
-- (g) the duties, functions, and powers of chief executive and Tenancy Mediators:
+- (g) the duties, functions, and powers of the chief executive and Tenancy Mediators:
 - (h) the transfers of proceedings from the Tribunal to a District Court:
 - (i) the filing of orders of the Tribunal in a District Court for enforcement:
 - (j) the searching of the records of the Tribunal.
@@ -4516,8 +4560,8 @@ For the purpose of ensuring that the application and administration of this Act 
 <details><summary>Amendment history</summary>
 
 - Section 117(1A): inserted, on 1 October 2010, by [section 79(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991448) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 117(2)(b): substituted, on 1 May 1996, by [section 45](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373695) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 117(2)(c): added, on 1 May 1996, by [section 45](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373695) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 117(2)(b): replaced, on 1 May 1996, by [section 45](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373695) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 117(2)(c): inserted, on 1 May 1996, by [section 45](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373695) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 117(5): amended, on 1 October 2010, by [section 79(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991448) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -4568,7 +4612,7 @@ For the purpose of ensuring that the application and administration of this Act 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 18 August 1992, by [section 11](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270382) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Heading: replaced, on 18 August 1992, by [section 11](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270382) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -4580,7 +4624,7 @@ The chief executive is responsible for the general administration of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 121: substituted, on 18 August 1992, by [section 11](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270382) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 121: replaced, on 18 August 1992, by [section 11](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270382) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -4666,7 +4710,7 @@ Residential Tenancies Act 1978–1981 s 11(2)–(9), (12) (SA)
 - Section 124(1) heading: amended, on 18 August 1992, pursuant to [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 124(1): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 124(2): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 124(3): substituted, on 1 May 1996, by [section 46(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373696) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 124(3): replaced, on 1 May 1996, by [section 46(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373696) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 124(4)(a): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 124(4)(b): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 124(4)(c): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
@@ -4706,10 +4750,10 @@ Residential Tenancies Act 1978–1981 s 12 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 126: substituted, on 18 August 1992, by [section 13(1)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270384) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 126: replaced, on 18 August 1992, by [section 13(1)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270384) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 126(1): amended, on 1 October 2010, by [section 81](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991450) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 126(1): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 126(2): substituted, on 1 May 1996, by [section 47](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373697) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 126(2): replaced, on 1 May 1996, by [section 47](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373697) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -4717,7 +4761,7 @@ Residential Tenancies Act 1978–1981 s 12 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 18 August 1992, by [section 14](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270385) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Heading: replaced, on 18 August 1992, by [section 14](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270385) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -4761,7 +4805,7 @@ and shall be paid into a Trust Bank Account called the Residential Tenancies Tru
 
 <details><summary>Amendment history</summary>
 
-- Section 127: substituted, on 18 August 1992, by [section 14](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270385) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 127: replaced, on 18 August 1992, by [section 14](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270385) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 127(4): amended, on 1 October 2010, by [section 82(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991451) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 127(7A): inserted, on 1 October 2010, by [section 82(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991451) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 127(7B): inserted, on 1 October 2010, by [section 82(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991451) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -4778,7 +4822,7 @@ and shall be paid into a Trust Bank Account called the Residential Tenancies Tru
 
 <details><summary>Amendment history</summary>
 
-- Section 128: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 128: replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -4826,7 +4870,7 @@ No money from time to time standing to the credit of the Residential Tenancies T
 
 <details><summary>Amendment history</summary>
 
-- Section 132: substituted, on 18 August 1992, by [section 16](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270387) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 132: replaced, on 18 August 1992, by [section 16](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270387) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -4931,16 +4975,16 @@ Residential Tenancies Act 1978–1981 s 93 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 136(1)(b): substituted, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 136(1)(c): substituted, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 136(1)(d): substituted, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 136(2): substituted, on 1 May 1996, by [section 50(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 136(2)(c): substituted, on 1 October 2010, by [section 84(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 136(1)(b): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 136(1)(c): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 136(1)(d): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 136(2): replaced, on 1 May 1996, by [section 50(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 136(2)(c): replaced, on 1 October 2010, by [section 84(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 136(2A): inserted, on 1 October 2010, by [section 84(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 136(3): amended, on 1 May 1996, by [section 50(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(4): amended, on 1 May 1996, by [section 50(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(7): amended, on 1 May 1996, by [section 50(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 136(8): added, on 1 May 1996, by [section 50(7)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 136(8): inserted, on 1 May 1996, by [section 50(7)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
 
@@ -5036,8 +5080,8 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 
 - Section 140(1)(da): inserted, on 1 May 1996, by [section 49(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373699) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 140(1)(ea): inserted, on 1 October 2010, by [section 86](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991456) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 140(2): added, on 18 August 1992, by [section 17](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270388) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 140(3): added, on 18 August 1992, by [section 17](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270388) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 140(2): inserted, on 18 August 1992, by [section 17](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270388) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 140(3): inserted, on 18 August 1992, by [section 17](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270388) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
 </details>
 
@@ -5063,7 +5107,7 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 142: substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 142: replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -5085,9 +5129,9 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 
 (1) The enactments specified in [Schedule 2](#DLM96431) are hereby repealed.
 
-(2) The regulations specified in [Schedule 3](#DLM96432) are hereby revoked.
+(2) The regulations specified in [Schedule 3](#DLM3136608) are hereby revoked.
 
-(3) The enactments specified in [Schedule 4](#DLM96434) are hereby amended in the manner indicated in that schedule.
+(3) The enactments specified in [Schedule 4](#DLM3136616) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM96428"></a>
 
@@ -5097,7 +5141,7 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: substituted, on 1 October 2010, by [section 88](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991458) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Schedule 1: replaced, on 1 October 2010, by [section 88](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991458) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -5133,7 +5177,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 
 </details>
 
-| **Section** |  | **Amount** <br> **($)** |
+| **Section** |  | **Amount**<br> **($)** |
 | --- | --- | --- |
 | [12](#DLM95015) | (Unlawful discrimination) | 4,000 |
 | [16A(6)](#DLM3295054) | (Landlord failing to appoint agent when outside New Zealand for longer than 21 consecutive days) | 1,000 |
@@ -5271,7 +5315,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the [Residential Tenancies Amendment Act 1996](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373636), and shall be read together with and deemed part of the Residential Tenancies Act 1986 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the [Residential Tenancies Amendment Act 1996](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373636), and shall be read together with and deemed part of the Residential Tenancies Act 1986 (hereinafter referred to as the **principal Act**).
 
 (2) Except as provided in sections 3, 4, 6, 7, and 17 of this Act, this Act shall come into force on 1 May 1996.
 
@@ -5327,11 +5371,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 This Act amends the Residential Tenancies Act 1986.
 
-<a id="DLM3285796"></a>
-
 ## Part 2 Transitional provisions
-
-<a id="DLM3285797"></a>
 
 #### 89 Existing tenancies
 
@@ -5345,8 +5385,6 @@ This Act amends the Residential Tenancies Act 1986.
 - (b) subsisted immediately before that commencement.
 
 (2) A provision of the principal Act as amended, substituted, or inserted by this Act, so far as it is applicable to any tenancy, applies to the tenancy even if the tenancy is an existing tenancy.
-
-<a id="DLM3290602"></a>
 
 #### 90 Existing tenancies not affected by certain amendments
 
@@ -5372,8 +5410,6 @@ This Act amends the Residential Tenancies Act 1986.
 
 (4) This section overrides section 89.
 
-<a id="DLM3290604"></a>
-
 #### 91 Application of certain provisions to existing tenancies deferred
 
 (1) During the period of 6 months after the commencement of section 13 of this Act, section 16A of the principal Act (which requires a landlord to have an agent if out of New Zealand for longer than 21 consecutive days) does not apply to existing tenancies, but applies to those tenancies after the expiry of that period.
@@ -5382,15 +5418,11 @@ This Act amends the Residential Tenancies Act 1986.
 
 (3) This section overrides section 89.
 
-<a id="DLM3290605"></a>
-
 #### 92 Goods abandoned in case of tenancies terminated before relevant commencement
 
 (1) This section applies to goods left on the premises by a tenant under a tenancy that is terminated before the commencement of section 44 of this Act.
 
 (2) The principal Act applies to the goods as if sections 24 and 44 of this Act had not been enacted.
-
-<a id="DLM3290606"></a>
 
 #### 93 Boarding house tenancies
 
@@ -5407,15 +5439,11 @@ This Act amends the Residential Tenancies Act 1986.
 
 (5) Section 9(2) and (3) of the principal Act (which are transitional provisions) apply to existing tenancies as if the references in those provisions to the commencement of this Act were references to the commencement of Part 2A of the principal Act.
 
-<a id="DLM3290607"></a>
-
 #### 94 References to Part 2A to be disregarded before its commencement
 
 (1) Until the commencement of Part 2A of the principal Act, section 50(ab) of the principal Act must be read as if it did not refer to a sole tenant under a boarding house tenancy agreement or to section 66W of the principal Act.
 
 (2) Until the commencement of Part 2A of the principal Act, Schedule 1A of the principal Act must be read as if it did not contain the items that relate to sections located in Part 2A of the principal Act.
-
-<a id="DLM3290608"></a>
 
 #### 95 References to Unit Titles Act 2010 before operation of that Act
 
@@ -5423,13 +5451,9 @@ This Act amends the Residential Tenancies Act 1986.
 
 (2) Until section 37 of the Unit Titles Act 1972 ceases, by operation of sections 218, 220, and 221 of the Unit Titles Act 2010, to be in force in respect of any premises held in a stratum estate, the references in sections 16B(2), 25(2A), and 66(4) of the principal Act to body corporate operational rules must be read as references to rules prescribed by or under section 37 of the Unit Titles Act 1972.
 
-<a id="DLM3290609"></a>
-
 #### 96 Bond refund applications
 
 If an application for payment of a bond under section 22 of the principal Act (as in force before the commencement of this section) is received by the chief executive and appears to have been posted or lodged before that commencement, then the application must be dealt with under the principal Act as in force before that commencement.
-
-<a id="DLM3290610"></a>
 
 #### 97 Proceedings before Tribunal
 
@@ -5438,8 +5462,6 @@ If an application for payment of a bond under section 22 of the principal Act (a
 (2) The Tribunal may not determine or otherwise deal with any dispute that arose before the commencement of this Act unless the Tribunal could have determined or otherwise dealt with that dispute at the time it arose.
 
 (3) The Tribunal may not make any order in respect of a matter that arose before the commencement of this Act unless the Tribunal could have made that order at the time the matter arose.
-
-<a id="DLM3290611"></a>
 
 #### 98 Unlawful acts
 
@@ -5453,13 +5475,15 @@ This is a reprint of the Residential Tenancies Act 1986 that incorporates all th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
@@ -5468,6 +5492,8 @@ Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-
 [Residential Tenancies Amendment Act 2012](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991302) (2012 No 113)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+[Residential Tenancies Amendment Act 2011](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558311) (2011 No 46)
 
 [Residential Tenancies Amendment Act 2010](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038600) (2010 No 95)
 
@@ -5482,8 +5508,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
-
-Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
 
 Human Rights Amendment Act 2001 (2001 No 96): [sections 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579), [71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581)
 
