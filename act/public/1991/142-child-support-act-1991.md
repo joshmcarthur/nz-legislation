@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 14 April 2014
 
 **Assent:** 18 December 1991
 
@@ -385,7 +385,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 (5) *\[Repealed\]*
 
-1964 No 136 [s 27I(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); Child Support (Assessment) Act 1989 s 8 (Aust)
+1964 No 136 s 27I(2), (3); Child Support (Assessment) Act 1989 s 8 (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -4910,7 +4910,7 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 - (b) the obligation to pay financial support; or
 - (c) the right of the Commissioner to receive and recover any financial support.
 
-1964 No 136 [s 27T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1980 No 157 s 7
+1964 No 136 s 27T; 1980 No 157 s 7
 
 <details><summary>Amendment history</summary>
 
@@ -4934,7 +4934,7 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 
 Where a court is considering an appeal under this Act against the disallowance by the Commissioner (in whole or in part) of an objection made under [section 90](#DLM255121), the objector shall not, without leave of the court, be entitled to plead or adduce evidence in support of any ground of objection not specified in the objector's notice of objection.
 
-1964 No 136 [s 27R(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1980 No 157 s 7
+1964 No 136 s 27R(4); 1980 No 157 s 7
 
 <a id="DLM256002"></a>
 
@@ -4949,7 +4949,7 @@ shall be a compellable witness for the Commissioner against the person who, in r
 
 (2) [Section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to any person who fails to comply with this section.
 
-1964 No 136 [s 27R(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1980 No 157 s 7
+1964 No 136 s 27R(6); 1980 No 157 s 7
 
 <a id="DLM256003"></a>
 
@@ -4968,7 +4968,7 @@ shall be a compellable witness for the Commissioner against the person who, in r
 
 (4) *\[Repealed\]*
 
-1964 No 136 [s 27U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1980 No 94 [s 159](../1980/94-family-proceedings-act-1980.md#DLM41830); 1980 No 157 s 7
+1964 No 136 s 27U; 1980 No 94 [s 159](../1980/94-family-proceedings-act-1980.md#DLM41830); 1980 No 157 s 7
 
 <details><summary>Amendment history</summary>
 
@@ -6097,7 +6097,7 @@ Where a payer deducts an amount under this Part from any money payable to a liab
 
 (3) In this section, **PAYE intermediary** means a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
-1964 No 136 [s 27ZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 s 27ZB
 
 <details><summary>Amendment history</summary>
 
@@ -6424,31 +6424,47 @@ the Commissioner—
 
 <a id="DLM257031"></a>
 
-#### 183 Warrant of distress
+#### 183 Warrant to seize property
 
-(1) Where any financial support that is payable by any person under this Act (and any penalty or interest imposed thereon under this Act) is in arrear and unpaid for not less than 14 days, a District Court Judge may issue a warrant of distress against that person for the amount unpaid, or for so much of that amount as for the time being remains unpaid.
+(1) Where any financial support that is payable by any person under this Act (and any penalty or interest imposed thereon under this Act) is in arrear and unpaid for not less than 14 days, a District Court Judge may issue a warrant to seize property against that person for the amount unpaid, or for so much of that amount as for the time being remains unpaid.
 
-(2) Every such warrant of distress shall be in the prescribed form, with any necessary modifications.
+(2) Every such warrant to seize property shall be in the prescribed form, with any necessary modifications.
 
-(3) Except to the extent that they are modified or varied by this section or by any rules of procedure made under this Act, the provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) that apply to warrants of distress shall apply, with any necessary modifications, in respect of a warrant of distress issued under this section.
+(3) Except to the extent that they are modified or varied by this section or by any rules of procedure made under this Act, the provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) that apply to warrants to seize property shall apply, with any necessary modifications, in respect of a warrant to seize property issued under this section.
 
-(4) For the purpose of executing any warrant of distress, the bailiff executing it may at any time enter on any premises, by force if necessary, if the bailiff has reasonable cause to believe that the property in respect of which it is issued is on those premises:
+(4) For the purpose of executing any warrant to seize property, the bailiff executing it may at any time enter on any premises, by force if necessary, if the bailiff has reasonable cause to believe that the property in respect of which it is issued is on those premises:
 
 provided that if any person in actual occupation of the premises requires the bailiff to produce evidence of his or her authority, the bailiff executing the warrant shall produce the warrant before entering on the premises.
 
-(5) Where a person against whom a warrant of distress is issued pays or tenders to the bailiff executing the warrant the sum or sums therein mentioned together with the expenses of the distress up to the time of the payment or tender, the warrant shall be deemed to be satisfied.
+(5) Where a person against whom a warrant to seize property is issued pays or tenders to the bailiff executing the warrant the sum or sums therein mentioned together with the expenses of the seizure of property up to the time of the payment or tender, the warrant shall be deemed to be satisfied.
 
-(6) Where goods have been seized under a warrant of distress and some third person claims to be entitled to the goods either as owner under a hire purchase agreement or under a bill of sale or otherwise by way of security for a debt, a court presided over by a Family Court Judge or District Court Judge may order a sale of the whole or part of the goods upon such terms as to payment of the whole or part of the secured debt or otherwise as the court thinks fit, and may direct the application of the proceeds of the sale in such manner and upon such terms as it deems just.
+(6) Where goods have been seized under a warrant to seize property and some third person claims to be entitled to the goods either as owner under a hire purchase agreement or under a bill of sale or otherwise by way of security for a debt, a court presided over by a Family Court Judge or District Court Judge may order a sale of the whole or part of the goods upon such terms as to payment of the whole or part of the secured debt or otherwise as the court thinks fit, and may direct the application of the proceeds of the sale in such manner and upon such terms as it deems just.
 
-(7) The surplus of the sale, if any, shall be handed by the bailiff to the Registrar, who shall pay the amount to the person against whom the warrant of distress is issued.
+(7) The surplus of the sale, if any, shall be handed by the bailiff to the Registrar, who shall pay the amount to the person against whom the warrant to seize property is issued.
 
-(8) Any goods seized but not sold shall be returned or left by the bailiff at the place from which they were seized.
+(8) *\[Repealed\]*
 
-(9) No distress made under the authority of this Act shall be deemed unlawful, nor shall any person making the same be deemed a trespasser, by reason of any defect or want of form in the warrant of distress, nor shall any such person be deemed a trespasser from the beginning by reason of any irregularity afterwards committed by that person; but all persons aggrieved by any such defect or irregularity may recover satisfaction for the special damage by action at law.
+(9) No seizure of property made under the authority of this Act shall be deemed unlawful, nor shall any person making the same be deemed a trespasser, by reason of any defect or want of form in the warrant to seize property, nor shall any such person be deemed a trespasser from the beginning by reason of any irregularity afterwards committed by that person; but all persons aggrieved by any such defect or irregularity may recover satisfaction for the special damage by action at law.
 
-(10) [Sections 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall not apply in relation to a distress warrant issued under this section.
+(10) [Section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall not apply in relation to a warrant to seize property issued under this section.
 
 1980 No 94 [s 103](../1980/94-family-proceedings-act-1980.md#DLM41249)
+
+<details><summary>Amendment history</summary>
+
+- Section 183 heading: replaced, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(1): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(2): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(3): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(4): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(5): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(6): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(7): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(8): repealed, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(9): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(10): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
 
 ### Charging orders
 
@@ -7505,7 +7521,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 (2) This section is subject to [section 226B(4)](#DLM6026507).
 
-1964 No 136 [s 27W](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1980 No 157 s 7
+1964 No 136 s 27W; 1980 No 157 s 7
 
 <details><summary>Amendment history</summary>
 
@@ -7892,8 +7908,8 @@ in respect of any period before 1 July 1992, and every provision of this Act sha
 
 (1) Notwithstanding the Social Security Amendment Act (No 5) 1991,—
 
-- (a) [sections 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [27I to 27ZI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (except [section 27X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) and [Schedule 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall continue to apply; and
-- (b) [section 27X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall continue to apply—
+- (a) [sections 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), 27I to 27ZI (except section 27X) and [Schedule 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall continue to apply; and
+- (b) section 27X of the Social Security Act 1964 shall continue to apply—
 
 in respect of any liable parent contributions assessed under that Act which are due but unpaid at the close of 30 June 1992 as if those sections and that schedule had not been repealed or amended by the Social Security Amendment Act (No 5) 1991.
 
@@ -7910,13 +7926,13 @@ in respect of any liable parent contributions assessed under that Act which are 
 
 #### 257 Saving in respect of assignment of accident compensation
 
-Notwithstanding [section 241](#DLM257397) of this Act, nothing in section 89 of the Accident Compensation Act 1982 shall affect [section 27Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as applied pursuant to [section 256](#DLM257729) of this Act).
+Notwithstanding [section 241](#DLM257397) of this Act, nothing in section 89 of the Accident Compensation Act 1982 shall affect section 27Y of the Social Security Act 1964 (as applied pursuant to [section 256](#DLM257729) of this Act).
 
 <a id="DLM257733"></a>
 
 #### 258 Saving in respect of jurisdiction of Family Courts
 
-Notwithstanding [section 247](#DLM257709) of this Act, a Family Court shall hear and determine all such proceedings as are to be heard and determined by such a court under or by virtue of [sections 27I to 27ZI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as applied pursuant to [section 256](#DLM257729) of this Act), and [section 11](../1980/161-family-courts-act-1980.md#DLM42279) of the Family Courts Act 1980 shall apply accordingly.
+Notwithstanding [section 247](#DLM257709) of this Act, a Family Court shall hear and determine all such proceedings as are to be heard and determined by such a court under or by virtue of sections 27I to 27ZI of the Social Security Act 1964 (as applied pursuant to [section 256](#DLM257729) of this Act), and [section 11](../1980/161-family-courts-act-1980.md#DLM42279) of the Family Courts Act 1980 shall apply accordingly.
 
 ### Enforcement of maintenance liabilities payable before 1 July 1992
 
@@ -7985,14 +8001,14 @@ the custodian of the qualifying child in respect of whom those contributions are
 (1) Every maintenance order—
 
 - (a) which is made before 1 July 1992 under [Part 6](../1980/94-family-proceedings-act-1980.md#DLM40476) of the Family Proceedings Act 1980 requiring payments to be made towards the maintenance of any child; and
-- (b) which is, as at the close of 30 June 1992, suspended and unenforceable by reason of the operation of [section 27J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964,—
+- (b) which is, as at the close of 30 June 1992, suspended and unenforceable by reason of the operation of section 27J of the Social Security Act 1964,—
 
 shall cease to remain in force at the close of the 30 June 1992.
 
 (2) Every maintenance agreement,—
 
 - (a) which is registered under [section 83](../1980/94-family-proceedings-act-1980.md#DLM40890) of the Family Proceedings Act 1980  and which has effect as a maintenance order under [section 84](../1980/94-family-proceedings-act-1980.md#DLM40892) of that Act; and
-- (b) which is, as at the close of 30 June 1992, suspended and unenforceable by reason of the operation of [section 27J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964,—
+- (b) which is, as at the close of 30 June 1992, suspended and unenforceable by reason of the operation of section 27J of the Social Security Act 1964,—
 
 shall cease to be registered under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) at the close of 30 June 1992.
 
@@ -8228,8 +8244,8 @@ Nothing in [section 9](#DLM253531) shall require any person who is in receipt of
 
 Notwithstanding the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md),—
 
-- (a) a liable parent who is, after 15 March 1992, given notice of a grant of benefit under [section 27L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act shall not be required to notify the Director-General of Social Welfare of his or her total income under [section 27M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-- (b) the Director-General of Social Welfare shall cease to be required, after 15 March 1992, to determine a liable parent's weekly income or to calculate any contribution under [section 27N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+- (a) a liable parent who is, after 15 March 1992, given notice of a grant of benefit under section 27L of that Act shall not be required to notify the Director-General of Social Welfare of his or her total income under section 27M of that Act; and
+- (b) the Director-General of Social Welfare shall cease to be required, after 15 March 1992, to determine a liable parent's weekly income or to calculate any contribution under section 27N of that Act.
 
 <a id="DLM257763"></a>
 
@@ -8986,6 +9002,8 @@ Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+District Courts Amendment Act 2011 (2011 No 30): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
