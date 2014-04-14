@@ -10,9 +10,9 @@ gazetted: "1981-09-22"
 
 # Family Proceedings Rules 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 14 April 2014
 
 David Beattie, Governor-General
 
@@ -22,7 +22,7 @@ At the Government House at Wellington this 21st day of September 1981
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1595,9 +1595,9 @@ provided that the court may, on application, disallow the whole or any part of t
 
 #### 78 Revocations
 
-(1) The rules and orders specified in [Schedule 3](#DLM77603) are hereby revoked.
+(1) The rules and orders specified in [Schedule 3](#DLM4007629) are hereby revoked.
 
-(2) The rules specified in [Schedule 4](#DLM77605) cease to have effect on 1 October 1981 by virtue of the repeal on that date of the Matrimonial Proceedings Act 1963 by [section 189(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42213) of the Family Proceedings Act 1980.
+(2) The rules specified in [Schedule 4](#DLM4007633) cease to have effect on 1 October 1981 by virtue of the repeal on that date of the Matrimonial Proceedings Act 1963 by [section 189(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42213) of the Family Proceedings Act 1980.
 
 <a id="DLM76530"></a>
 
@@ -1681,19 +1681,24 @@ The provisions of these rules, as supplemented or modified by the provisions of 
 
 <a id="DLM76539"></a>
 
-#### 83 Order of priority of distress warrants
+#### 83 Order of priority of warrants to seize property
 
-(1) The Registrar shall note on any request for the issue of a distress warrant the precise time of the request.
+(1) The Registrar shall note on any request for the issue of a warrant to seize property the precise time of the request.
 
-(2) Any distress warrant issued shall bear an endorsement by the Registrar of the precise time of the request.
+(2) Any warrant to seize property issued shall bear an endorsement by the Registrar of the precise time of the request.
 
-(3) Where more than 1 distress warrant is issued against the same person, the warrants shall be executed in the order of the times noted under subclause (1).
+(3) Where more than 1 warrant to seize property is issued against the same person, the warrants shall be executed in the order of the times noted under subclause (1).
 
-(4) Any warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 shall rank in order of priority with any distress warrant issued under the District Courts Rules.
+(4) Any warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 shall rank in order of priority with any warrant to seize property issued under the District Courts Rules.
 
 <details><summary>Amendment history</summary>
 
 - Rule 83: inserted, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 83 heading: replaced, on 14 April 2014, by [rule 4(1)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645719) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
+- Rule 83(1): amended, on 14 April 2014, by [rule 4(2)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645719) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
+- Rule 83(2): amended, on 14 April 2014, by [rule 4(2)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645719) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
+- Rule 83(3): amended, on 14 April 2014, by [rule 4(2)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645719) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
+- Rule 83(4): amended, on 14 April 2014, by [rule 4(2)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645719) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
 
 </details>
 
@@ -3553,7 +3558,7 @@ This application is filed by \[*name*\], whose address for service is at \[*addr
 
 <a id="DLM77463"></a>
 
-### FP 63 Request for issue of warrant of distress
+### FP 63 Request for issue of warrant to seize property
 
 [r 11](#DLM76041)
 
@@ -3565,7 +3570,7 @@ District Court
 
 \[*Place of court*\]
 
-I, \[*full name*\], of \[*address*\], the Maintenance Officer at \[*specify*\] \[*or as the case may be*\], request the issue of a warrant of distress under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 against the respondent.
+I, \[*full name*\], of \[*address*\], the Maintenance Officer at \[*specify*\] \[*or as the case may be*\], request the issue of a warrant to seize property under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 against the respondent.
 
 \[*Set out details of the maintenance order (or maintenance agreement) and any variations*.\]
 
@@ -3585,12 +3590,14 @@ Warrant issued: \[*date*\] \[*time*\] \[*initials*\]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form FP 63: replaced, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 63 heading: replaced, on 14 April 2014, by [rule 5(1)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645720) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
+- Schedule 1 form FP 63: amended, on 14 April 2014, by [rule 5(2)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645720) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
 
 </details>
 
 <a id="DLM77466"></a>
 
-### FP 64 Warrant of distress
+### FP 64 Warrant to seize property
 
 [r 11](#DLM76041)
 
@@ -3606,7 +3613,7 @@ I direct you forthwith to levy or cause to be levied the sum of \[*specify*\], a
 
 In pursuance of that direction you are also authorised to seize and take away, and deliver to the Registrar of this court, any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or other securities for money belonging to the respondent.
 
-You are directed to pay what you levy to the Registrar of this court (*or* to the Registrar of the court at \[*place*\]) and to make return of what you do by virtue of this warrant immediately upon the execution thereof.
+You are directed to pay what you levy to the Registrar of this court and to make return of what you do by virtue of this warrant immediately upon the execution thereof.
 
 If no sufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this court and to state what your inquiries have shown.
 
@@ -3622,7 +3629,7 @@ Goods seized in execution under this warrant are to be sold by public auction un
 
 ###### Restriction on sale
 
-No goods seized in execution under this warrant are to be sold until the expiration of a period of at least 5 days next following the day on which the goods were seized unless—
+No goods seized in execution under this warrant are to be sold until the expiration of a period of at least 7 days next following the day on which the goods were seized unless—
 
 - (a) the goods are of a perishable nature; or
 - (b) the person whose goods have been seized so requests in writing.
@@ -3646,6 +3653,9 @@ Bailiff (*or* constable):
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form FP 64: replaced, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 64 heading: replaced, on 14 April 2014, by [rule 6(1)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645721) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
+- Schedule 1 form FP 64: amended, on 14 April 2014, by [rule 6(2)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645721) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
+- Schedule 1 form FP 64: amended, on 14 April 2014, by [rule 6(3)](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645721) of the Family Proceedings Amendment Rules (No 2) 2013 (SR 2013/415).
 
 </details>
 
@@ -4077,7 +4087,7 @@ Date:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 September 1981.
 
@@ -4085,17 +4095,19 @@ Date of notification in *Gazette*: 22 September 1981.
 
 ### 1 General
 
-This is a reprint of the Family Proceedings Rules 1981 that incorporates all the amendments to that rules as at the date of the last amendment to them.
+This is a reprint of the Family Proceedings Rules 1981 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Proceedings Amendment Rules (No 2) 2013](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645712) (SR 2013/415)
 
 [Family Proceedings Amendment Rules 2013](../2013/182-family-proceedings-amendment-rules-2013.md#DLM5186007) (SR 2013/182)
 
