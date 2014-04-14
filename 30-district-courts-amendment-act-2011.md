@@ -9,15 +9,15 @@ assent: "2011-07-22"
 
 # District Courts Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/30/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/30/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 14 April 2014
 
 **Assent:** 22 July 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -42,6 +42,7 @@ This Act is the District Courts Amendment Act 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 9, 40, 41, and 44(1) brought into force, on 13 February 2012, by the [District Courts Amendment Act 2011 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/386-district-courts-amendment-act-2011-commencement-order-2011.md) (SR 2011/386).
+- Section 2(2): sections 4, 10–39, 42, 43, 44(2)–(4), and the Schedule brought into force, on 14 April 2014, by the [District Courts Amendment Act 2011 Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md) (SR 2013/410).
 
 </details>
 
@@ -532,7 +533,7 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 
 (3) [Section 84N(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) is amended by omitting “Every such application” and substituting “An application under subsection (1)”.
 
-OIC
+OIC SR 2013/410 2014-04-14
 
 [District Courts Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/114-district-courts-amendment-act-2013.md)
 
@@ -937,13 +938,15 @@ This is a reprint of the District Courts Amendment Act 2011 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Amendment Act 2011 Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md) (SR 2013/410)
 
 Bail Amendment Act 2013 (2013 No 66): [section 44](../2013/66-bail-amendment-act-2013.md#DLM4869226)
 
