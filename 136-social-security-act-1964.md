@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 14 April 2014
 
 **Assent:** 4 December 1964
 
@@ -109,7 +109,7 @@ Every person exercising or performing a function, duty or power under this Act m
 
 **activity in the community** means an activity associated with a community project under the supervision of a sponsor who is contracted by the chief executive to provide the activity
 
-**Appeal Authority** or **Authority** means the Social Security Appeal Authority established under [section 12A](#DLM360941); and includes any Special Social Security Appeal Authority established under [section 12D](#DLM360948)
+**Appeal Authority** or **Authority** means the Social Security Appeal Authority established under [section 12A](#DLM5517433); and includes any Special Social Security Appeal Authority established under [section 12D](#DLM360948)
 
 **applicant**, in relation to any benefit, means a person by whom or on whose behalf an application is made for the benefit; and, where the context so requires, includes a beneficiary
 
@@ -300,7 +300,7 @@ and used for paying or reimbursing those costs
   - (xv) any part of a lump sum income-related insurance payment received on the occurrence of a contingency by an applicant for a benefit that has been used or committed by the applicant—
     - (A) to repay or pay any amounts on account of existing debt of the applicant; or
     - (B) to pay any essential costs arising as a consequence of the applicant's health or disability (being costs arising from the contingency in respect of which the payment was made) to the extent that assistance towards those costs is not available under this Act or any other Act:
-  - (xvi) any income-related rent within the meaning of [section 42(1)](../1992/76-housing-restructuring-act-1992.md#DLM269660) of the Housing Restructuring and Tenancy Matters Act 1992:
+  - (xvi) any income-related rent within the meaning of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427):
   - (xvii) any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under [section 132](#DLM365893):
   - (xviii) any tax credit or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
 
@@ -695,6 +695,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **income** paragraph (f)(xiv)(A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **income** paragraph (f)(xv): inserted, on 17 September 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) **income** paragraph (f)(xvi): inserted, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 3(1) **income** paragraph (f)(xvi): amended, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 3(1) **income** paragraph (f)(xvi): amended, on 1 July 2006, by [section 5(2)(h)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 3(1) **income** paragraph (f)(xvii): inserted, on 26 September 2002, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) **income** paragraph (f)(xviii): inserted, on 4 June 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -1678,7 +1679,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 #### 12D Special Appeal Authorities
 
-(1) In addition to the Appeal Authority established by [section 12A](#DLM360941), there may from time to time be established in accordance with this section 1 or more Special Authorities each of which shall be known as a Special Social Security Appeal Authority.
+(1) In addition to the Appeal Authority established by [section 12A](#DLM5517433), there may from time to time be established in accordance with this section 1 or more Special Authorities each of which shall be known as a Special Social Security Appeal Authority.
 
 (2) Every Special Social Security Appeal Authority shall consist of 3 persons appointed by the Governor-General on the recommendation of the Minister given after consultation with the Minister of Justice, and those members shall hold office during the pleasure of the Governor-General.
 
@@ -5180,9 +5181,10 @@ and **owned** has a corresponding meaning
 (2) No person is eligible for an accommodation supplement whose accommodation costs include—
 
 - (a) payments, required to be made under a mortgage security to the Housing Corporation of New Zealand or the Crown in right of the Ministry of Maori Development, that in the chief executive's opinion are required to be made at a concessionary rate; or
-- (b) rent paid in respect of premises (whether owned by the Crown, the company, or any other person) let by or on behalf of the company for occupation by any person as a place of residence.
+- (b) rent paid in respect of premises (whether owned by the Crown, the company, or any other person) let by or on behalf of the company for occupation by any person as a place of residence;
+- (c) if the person has been assessed by the agency as being eligible to be allocated social housing, rent paid in respect of premises owned by a registered community housing provider or let by or on behalf of the provider for occupation by any person as a place of residence.
 
-(2A) In subsection (2), **company** has the same meaning as in the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427).
+(2A) In subsection (2), **agency**, **company**, and **registered community housing provider** have the meanings given to them by [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
 
 (3) Notwithstanding anything to the contrary in this Act, a beneficiary being paid New Zealand superannuation or a veteran's pension shall not be entitled to be paid an accommodation supplement under this section unless the income of that beneficiary or the combined income of that beneficiary and his or her spouse or partner, as the case may be, is less than the appropriate amount in [Part 2](#DLM367718) of Schedule 31.
 
@@ -5202,8 +5204,8 @@ and **owned** has a corresponding meaning
 - Section 61EA(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61EA(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61EA(2): replaced, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 61EA(2A): inserted, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 61EA(2A): amended, on 1 July 2006, by [section 5(2)(h)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 61EA(2)(c): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 61EA(2A): replaced, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 61EA(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EA(3): amended, on 15 April 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61EA(3): amended, on 1 April 2005, by [section 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -5482,7 +5484,7 @@ shall be deemed to be $1 a week of income.
 - (b) amend the definitions, in [section 3(1)](#DLM359124), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
 - (c) *\[Repealed\]*
 - (ca) amend [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; and
-- (d) amend [Schedules 3](#DLM366364), [3A](#DLM5494605),[16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM361057), [19](#DLM361060), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM367436), and [28](#DLM367486)—
+- (d) amend [Schedules 3](#DLM366364), [3A](#DLM5494605),[16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM361057), [19](#DLM361060), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM361205), and [28](#DLM367486)—
 
 by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
@@ -5576,7 +5578,7 @@ This order deemed expired on 5March 2015 (on the close of 12 months after it was
 
 (2) The provisions of [section 61H(2) to (6)](#DLM362960) shall apply, with any necessary modifications, to any Order in Council made under subsection (1) as if that order had been made under section 61H(1).
 
-(3) In this section **Area 1**, **Area 2**, **Area 3**, and **Area 4** refer to the terms defined in [clause 1](#DLM366927) of Part 1 of Schedule 18.
+(3) In this section **Area 1**, **Area 2**, **Area 3**, and **Area 4** refer to the terms defined in [clause 1](#DLM4705465) of Part 1 of Schedule 18.
 
 <details><summary>Amendment history</summary>
 
@@ -10835,7 +10837,7 @@ The chief executive must ensure that there are published, no later than 1 Octobe
 
 #### 126 Cost of repair and replacement of artificial limbs
 
-There shall from time to time be paid out of a Crown Bank Account out of money appropriated by Parliament for the purpose such sums as may be necessary to defray the reasonable cost of the repair or renewal by the New Zealand Artificial Limb Service, or by any other body or person specified from time to time by the Minister, by notice in the *Gazette*, of any artificial arm, hand, leg, or foot belonging to any person who is entitled to have that artificial limb repaired or renewed free of charge pursuant to the provisions of [Part 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104542) of Schedule 1 of the Accident Compensation Act 2001.
+There shall from time to time be paid out of a Crown Bank Account out of money appropriated by Parliament for the purpose such sums as may be necessary to defray the reasonable cost of the repair or renewal by the New Zealand Artificial Limb Service, or by any other body or person specified from time to time by the Minister, by notice in the *Gazette*, of any artificial arm, hand, leg, or foot belonging to any person who is entitled to have that artificial limb repaired or renewed free of charge pursuant to the provisions of [Part 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM2508246) of Schedule 1 of the Accident Compensation Act 2001.
 
 1938 No 7 s 106B; 1963 No 47 s 56
 
@@ -11681,7 +11683,7 @@ Without limiting the general power to make regulations conferred by [section 132
 
 #### 135 Repeals and savings
 
-(1) The enactments specified in [Schedule 13](#DLM366666) are hereby repealed.
+(1) The enactments specified in [Schedule 13](#DLM3296907) are hereby repealed.
 
 (2) For all purposes whatsoever in respect of any social security contribution or social security charge which at the commencement of this Act has already been assessed or paid or is still assessable or payable in or for any year before the year commencing on 1 April 1958, or deductible on or before or after that date from any salary or wages or other income for any period before that date, in accordance with any provision of the Social Security Act 1938 that was repealed before the commencement of this Act, that provision (whether a penal provision or not) and all regulations, orders, warrants, and other acts of authority originating under the Social Security Act 1938 shall, notwithstanding the repeal of that Act by this Act or of any provision thereof by any other enactment, be deemed to remain in full force and effect; and all proceedings under that Act, including proceedings for the recovery of any fine or penalty in respect of any offence committed, whether before or after the commencement of this Act, may be instituted or continued accordingly as if the Social Security Act 1938, or, as the case may be, the provision thereof, had not been repealed.
 
@@ -11758,7 +11760,7 @@ The purpose of this Part is to—
 
 In this Part, unless the context otherwise requires,—
 
-**applicable asset threshold** is the value of assets that is applied to determine whether a resident assessed as requiring care must use his or her assets to pay the cost of contracted care services provided to the person; and the applicable asset thresholds are set out in [Part 1](#DLM367449) of Schedule 27
+**applicable asset threshold** is the value of assets that is applied to determine whether a resident assessed as requiring care must use his or her assets to pay the cost of contracted care services provided to the person; and the applicable asset thresholds are set out in [Part 1](#DLM3313170) of Schedule 27
 
 **contracted care provider** means a provider that—
 
@@ -11872,7 +11874,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) receives contracted care services if he or she is receiving long-term residential care from a contracted care provider, irrespective of whether a funder has any liability to pay for any of the cost of his or her care; and
 - (b) is, or becomes, a resident assessed as requiring care as soon as he or she receives contracted care services and [sections 139 to 142](#DLM366303) therefore apply; and
-- (c) is entitled, under [section 144](#DLM366320), to apply for a means assessment in accordance with [Schedule 27](#DLM367436).
+- (c) is entitled, under [section 144](#DLM366320), to apply for a means assessment in accordance with [Schedule 27](#DLM3313169).
 
 (2) When a person is notified of the results of a needs assessment, the DHB must advise the person to whom it relates—
 
@@ -11947,8 +11949,8 @@ In this Part, unless the context otherwise requires,—
 
 (1) This section applies to a resident assessed as requiring care who—
 
-- (a) has been means assessed as to assets under [Part 2](#DLM367454) of Schedule 27 and been found to have assets equal to or less than the applicable asset threshold; and
-- (b) has had a contribution determined following a means assessment as to income under [Part 3](#DLM367463) of Schedule 27.
+- (a) has been means assessed as to assets under [Part 2](#DLM3313172) of Schedule 27 and been found to have assets equal to or less than the applicable asset threshold; and
+- (b) has had a contribution determined following a means assessment as to income under [Part 3](#DLM3313173) of Schedule 27.
 
 (2) In the case of a person to whom this section applies, the funder must pay the difference between the cost of contracted care services provided to the person and the person's contribution determined following a means assessment as to income.
 
@@ -12009,7 +12011,7 @@ where—
 (3) By way of explanation, the effect of subsection (2) is that a person to whom this section applies—
 
 - (a) may not be means tested as to assets, and, if the person has already been means tested as to assets, the result of that test is to be disregarded; and
-- (b) is not required to pay for contracted care services out of assets, but is required to pay only the contribution (as determined by a means test as to income under [Part 3](#DLM367463) of Schedule 27) towards the cost of those services.
+- (b) is not required to pay for contracted care services out of assets, but is required to pay only the contribution (as determined by a means test as to income under [Part 3](#DLM3313173) of Schedule 27) towards the cost of those services.
 
 <details><summary>Amendment history</summary>
 
@@ -12069,7 +12071,7 @@ In this Part, **date of means assessment** means,—
 
 #### 146 Means assessment as to assets
 
-(1) The first stage of a means assessment is a means assessment as to assets, conducted under [Part 2](#DLM367454) of Schedule 27.
+(1) The first stage of a means assessment is a means assessment as to assets, conducted under [Part 2](#DLM3313172) of Schedule 27.
 
 (2) The means assessment as to assets must assess the value of the non-exempt assets of the person as at the date of means assessment and must determine whether those assets are above, equal to, or less than the applicable asset threshold.
 
@@ -12085,7 +12087,7 @@ In this Part, **date of means assessment** means,—
 
 #### 147 Means assessment as to income
 
-(1) The second stage of a means assessment is a means assessment as to income, conducted under [Part 3](#DLM367463) of Schedule 27.
+(1) The second stage of a means assessment is a means assessment as to income, conducted under [Part 3](#DLM3313173) of Schedule 27.
 
 (2) A means assessment as to income must be conducted if the person's assets, as assessed by a means assessment as to assets, are equal to or less than the applicable asset threshold.
 
@@ -12300,15 +12302,15 @@ A person who has been means assessed as to assets may apply for a loan under the
 - (c) prescribing how a person is to be assessed as being, or no longer being, an elderly victim of crime:
 - (d) providing, in accordance with [section 154](#DLM366352), for payment of a clothing allowance, and setting the amount of any clothing allowance payable:
 - (e) prescribing, for the purpose of [section 147A](#DLM366331), rules relating to deprivation of property, income, or both, and the circumstances in which those rules apply:
-- (f) prescribing the gifting period and the allowable gifts, or the value of any allowable gifts, for the purpose of [Part 2](#DLM367454) of Schedule 27:
-- (g) amending the maximum value of pre-paid funerals for the purposes of paragraph (d) of the definition of exempt assets in [Part 2](#DLM367454) of Schedule 27:
-- (h) prescribing assets, or an amount of assets, that are exempt assets for the purpose of paragraph (f) of the definition of exempt assets in [Part 2](#DLM367454) of Schedule 27:
+- (f) prescribing the gifting period and the allowable gifts, or the value of any allowable gifts, for the purpose of [Part 2](#DLM3313172) of Schedule 27:
+- (g) amending the maximum value of pre-paid funerals for the purposes of paragraph (d) of the definition of exempt assets in [Part 2](#DLM3313172) of Schedule 27:
+- (h) prescribing assets, or an amount of assets, that are exempt assets for the purpose of paragraph (f) of the definition of exempt assets in [Part 2](#DLM3313172) of Schedule 27:
 - (i) increasing the applicable asset thresholds and the income-from-assets exemption in accordance with subsection (2):
-- (j) prescribing an amount or type of income, or an amount of a certain type of income, that is not to be included in a means assessment as to income, as provided for in paragraph (k) of the definition of income in [Part 3](#DLM367463) of Schedule 27:
+- (j) prescribing an amount or type of income, or an amount of a certain type of income, that is not to be included in a means assessment as to income, as provided for in paragraph (k) of the definition of income in [Part 3](#DLM3313173) of Schedule 27:
 - (k) prescribing the amount of personal allowance:
 - (l) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-(2) The applicable asset thresholds set out in [Part 1](#DLM3313170) of Schedule 27 must be increased on 1 July 2013, and on every following 1 July, and the income-from-assets exemption (as defined in [Part 3](#DLM367463) of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the all groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 31 March.
+(2) The applicable asset thresholds set out in [Part 1](#DLM3313170) of Schedule 27 must be increased on 1 July 2013, and on every following 1 July, and the income-from-assets exemption (as defined in [Part 3](#DLM3313173) of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the all groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 31 March.
 
 (2A) The adjustments (by any percentage movement in the All Groups index number of the New Zealand Consumers Price Index) required under subsection (2) as at 1 July in any year from 2011 to 2017 (inclusive) insofar as they are required for the income-from-assets exemption (but not insofar as they are required for the applicable asset thresholds) must, despite that subsection, be calculated,—
 
@@ -14040,7 +14042,7 @@ In determining the base rate in relation to a person in respect of any period th
 
 ## Schedule 21 Rates of family care grants
 
-[ss 86D](#DLM3264811), [86E(2)](#DLM3264812)
+[ss 86D](#DLM364868), [86E(2)](#DLM364872)
 
 <details><summary>Amendment history</summary>
 
@@ -16188,11 +16190,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [sections 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
+Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sections 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 161](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166175)
 
