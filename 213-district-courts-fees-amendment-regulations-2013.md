@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # District Courts Fees Amendment Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/213-district-courts-fees-amendment-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/213-district-courts-fees-amendment-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/213-district-courts-fees-amendment-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/213/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/213-district-courts-fees-amendment-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/213-district-courts-fees-amendment-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/213-district-courts-fees-amendment-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/213/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 April 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -55,6 +63,12 @@ These regulations are the District Courts Fees Amendment Regulations 2013.
 **Act** means the [District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md)
 
 **date appointed** means the date appointed under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2)–(8): regulation 11 brought into force, on 14 April 2014, pursuant to [clause 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md) of the District Courts Amendment Act 2011 Commencement Order 2013 (SR 2013/410).
+
+</details>
 
 <a id="DLM5201083"></a>
 
@@ -380,32 +394,24 @@ Replace the [Schedule](../2009/318-district-courts-fees-regulations-2009.md#DLM2
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5201228"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations (except [regulation 11](#DLM5201001)) come into force on 1 July 2013. They amend the [District Courts Fees Regulations 2009](../2009/318-district-courts-fees-regulations-2009.md#DLM2438152) (the **principal regulations**). The amendments implement changes to civil fees as a result of a civil fees review by the Ministry of Justice (*see* http://www.justice.govt.nz/services/court-fees/documents).
-
-*[Regulation 4](#DLM5201047)* replaces [regulation 3](../2009/318-district-courts-fees-regulations-2009.md#DLM2438158) of the principal regulations to provide for the regulations to apply to any civil proceedings taken in a District Court, except for those proceedings and matters specified in *new regulation 3(2)*.
-
-*[Regulation 5](#DLM5201049)* inserts a new interpretation regulation.
-
-*[Regulation 6](#DLM5201051)* makes consequential amendments to [regulation 4](../2009/318-district-courts-fees-regulations-2009.md#DLM2438129) of the principal regulations.
-
-*[Regulation 7](#DLM5201053)* inserts *new regulation 4A*, which specifies when hearing fees are payable.
-
-*[Regulation 8](#DLM5201055)* replaces [regulations 9](../2009/318-district-courts-fees-regulations-2009.md#DLM2438163) and [10](../2009/318-district-courts-fees-regulations-2009.md#DLM2438164) of the principal regulations with *new regulations 9 to 10D*. The new regulations make provision for the payment of hearing fees in advance of a hearing, the refund of prepaid hearing fees if a hearing takes less than the estimated hearing time, and the reallocation of hearing fees where there are counterclaims or cross-appeals. The fees are calculated on the basis of the estimated time for the hearing, and are refunded if the hearing does not take place. Fees for additional hearing time must be paid on the final day of the hearing.
-
-*[Regulation 9](#DLM5201057)* replaces [regulation 12](../2009/318-district-courts-fees-regulations-2009.md#DLM2438166) of the principal regulations. The *new regulation 12* is a transitional and savings provision.
-
-*[Regulation 10](#DLM5201030)* replaces the [Schedule](../2009/318-district-courts-fees-regulations-2009.md#DLM2438104) of the principal regulations, which sets out the fees payable. There is a new fee for filing an application for judgment in [form 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) or [6CCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (item 9). The amounts of other fees are increased or decreased.
-
-*[Regulation 11](#DLM5201001)* amends the replacement Schedule (inserted by *[regulation 10](#DLM5201030)*) to incorporate new items that will be payable once relevant provisions in the [District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) come into force.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the District Courts Fees Amendment Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+District Courts Amendment Act 2011 Commencement Order 2013 (SR 2013/410): [clause 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md)
