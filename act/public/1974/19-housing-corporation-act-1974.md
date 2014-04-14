@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 14 April 2014
 
 **Assent:** 29 June 1974
 
@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **Director-General**: repealed, on 1 May 1993, by section 2(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 - Section 2 **existing company**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2  **HNZ**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **HNZ**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 **HNZ**: amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 2 **land**: replaced, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 **Minister**: replaced, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
@@ -611,16 +611,18 @@ The Corporation's objectives are—
 
 (2) If, because its statement of intent requires it to do so, the Corporation provides services that it cannot provide on normal business terms, the Crown may wholly or partly recompense it for doing so.
 
-(3) In subsection (1)(b), **income-related rents** and **market rents** have the meanings given to those terms by [section 42(1)](../1992/76-housing-restructuring-act-1992.md#DLM269660) of the Housing Restructuring and Tenancy Matters Act 1992.
+(3) In subsection (1)(b), **income-related rents** and **market rents** have the meanings given to those terms by [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
 
-(4) After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under [section 7](../1992/76-housing-restructuring-act-1992.md#DLM269488) of the Housing Restructuring and Tenancy Matters Act 1992 (or under that section as applied by [section 65](../1992/76-housing-restructuring-act-1992.md#DLM269875) of that Act) has effect as if it were an agreement entered into under a direction under [section 20(1)(b)](#DLM412089).
+(4) After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under [section 7](../1992/76-housing-restructuring-act-1992.md#DLM269488) of the Housing Restructuring and Tenancy Matters Act 1992 (or under that section as applied by section 85 of that Act) has effect as if it were an agreement entered into under a direction under [section 20(1)(b)](#DLM412089).
 
 (5) Nothing in this section limits or affects the generality of [section 20](#DLM412089).
 
 <details><summary>Amendment history</summary>
 
 - Section 20B: inserted, on 1 July 2001, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20B(3): amended, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 20B(3): amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 20B(4): amended, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 20B(4): amended, on 1 July 2006, by [section 5(2)(b)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 20B(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -2605,6 +2607,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
