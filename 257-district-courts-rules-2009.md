@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 14 April 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 31st day of August 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -146,6 +146,8 @@ In these rules, unless the context otherwise requires,—
 
 **allocate**, in relation to a mode of trial, means to decide to proceed by way of that mode of trial
 
+**approved form**, in relation to any matter, means a form approved for the purpose of the matter under the Act by the chief executive of the Ministry of Justice
+
 **chattels** includes all things that are not land
 
 **civil proceedings**, in relation to the Crown, has the same meaning as in [section 2(1)](../../../act/public/1950/54-crown-proceedings-act-1950.md#DLM261472) of the Crown Proceedings Act 1950
@@ -253,6 +255,7 @@ SR 1992/109 [r 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 <details><summary>Amendment history</summary>
 
 - Rule 1.8 **address for service**: amended, on 11 October 2013, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 1.8 **approved form**: inserted, on 14 April 2014, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
 </details>
 
@@ -508,7 +511,9 @@ SR 1992/109 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1.24.1) The forms set out in [Schedule 1](#DLM2300896) must be used in relevant proceedings under these rules. The forms specific to District Courts are set out fully in the schedule, and High Court forms incorporated by reference in these rules are referred to in the table at the beginning of the schedule.
 
-(1.24.2) Despite anything in this Part, reformatted versions of [forms 2 to 6CCA](#DLM2300900) may be provided by the chief executive of the Ministry of Justice for general use and be received for filing. For example, such versions may use different type sizes or fonts, or reposition information or notes.
+(1.24.2) Despite anything in this Part, reformatted versions of forms set out in [Schedule 1](#DLM2300896) may be provided by the chief executive of the Ministry of Justice for general use and be received for filing. For example, such versions may use different type sizes or fonts, or reposition information or notes.
+
+(1.24.2A) If, by these rules, any form is directed or authorised to be used, any variations may be made to the form as the circumstances of any particular case may require, and any information may be added as is required for identification or other official purposes.
 
 (1.24.3) The High Court forms incorporated in these rules need to be modified to suit District Courts.
 
@@ -525,11 +530,16 @@ SR 1992/109 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1.24.8) A document required by these rules for which a form is specified (either in these rules or in a High Court Rule applied for the purpose of these rules) must, in addition, have a cover sheet that complies with [rules 1.29 to 1.32](#DLM2300225).
 
+(1.24.9) Nothing in [rule 1.24.7](#DLM2300220) or [1.24.8](#DLM2300220) applies to a document to which any provision of Part 15 of these rules or Part 6 of the Act applies.
+
 SR 1992/109 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 1.24.2: amended, on 14 April 2014, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Rule 1.24.2A: inserted, on 14 April 2014, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 - Rule 1.24.8: inserted, on 14 June 2012, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
+- Rule 1.24.9: inserted, on 14 April 2014, by [rule 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
 </details>
 
@@ -4162,7 +4172,7 @@ SR 1992/109 [rr 440](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (f) [sections 126](../../../act/public/2004/72-building-act-2004.md#DLM307302), [130](../../../act/public/2004/72-building-act-2004.md#DLM307306), [156](../../../act/public/2004/72-building-act-2004.md#DLM307340), [158](../../../act/public/2004/72-building-act-2004.md#DLM307342), [227](../../../act/public/2004/72-building-act-2004.md#DLM307876), [330](../../../act/public/2004/72-building-act-2004.md#DLM308657), and [381](../../../act/public/2004/72-building-act-2004.md#DLM309033) of the Building Act 2004:
 - (g) [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (h) [sections 9](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM293501) and [10](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM293502) of the Criminal Records (Clean Slate) Act 2004:
-- (i) [sections 52](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246701), [58(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246711), and [78(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246743) of the Crown Minerals Act 1991:
+- (i) [sections 52](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227115), [58(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227129), and [78(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227168) of the Crown Minerals Act 1991:
 - (ia) [sections 32](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559905) and [33](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559907) of the Cultural Property (Protection in Armed Conflict) Act 2012:
 - (j) [section 23(3)](../../../act/public/1992/105-defamation-act-1992.md#DLM281236) of the Defamation Act 1992:
 - (k) [sections 95D](../../../act/public/1993/87-electoral-act-1993.md#DLM309115), [96](../../../act/public/1993/87-electoral-act-1993.md#DLM309117), [180](../../../act/public/1993/87-electoral-act-1993.md#DLM309898), and [208](../../../act/public/1993/87-electoral-act-1993.md#DLM1868323) of the Electoral Act 1993:
@@ -5761,7 +5771,7 @@ SR 1992/109 [r 535](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 12.11 Certificate of judgment or order
 
-(12.11.1) A party to any proceeding who requires a certificate of any judgment or order must state in writing whether it is required for the purposes of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, or for evidential purposes.
+(12.11.1) A party to any proceeding who requires a certificate of any judgment or order must state in writing whether it is required for the purposes of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, or for evidential purposes.
 
 (12.11.2) If a person applying for a certificate of judgment or order is not a party to the proceeding to which the judgment or order relates—
 
@@ -5776,6 +5786,12 @@ SR 1992/109 [r 535](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (12.11.4) The endorsement must be signed by the Registrar and sealed with the seal of the court.
 
 SR 1992/109 [r 536](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 12.11.1: amended, on 14 April 2014, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300674"></a>
 
@@ -5792,13 +5808,21 @@ SR 1992/109 [r 537](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 12.13 Further proceedings after issue of certificate
 
-(12.13.1) If a certificate of judgment or order is issued under [rule 12.11](#DLM2300673) for the purposes of section 66 or 69 of the Act, no further proceedings may be had in the court from which the certificate is issued, unless the party taking out the certificate returns it to the Registrar or satisfies the Registrar that it has not been filed in the High Court or in another District Court.
+(12.13.1) If a certificate of judgment or order is issued under [rule 12.11](#DLM2300673) for the purposes of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, no further proceedings may be had in the court from which the certificate is issued, unless the party taking out the certificate returns it to the Registrar or satisfies the Registrar that it has not been filed in the High Court or in another District Court.
 
-(12.13.2) Despite rule 12.13.1, a judgment that has been removed into one District Court may be later removed to any other District Court, including the District Court in which the judgment was first given.
+(12.13.2) *\[Revoked\]*
 
-(12.13.3) This provisions of this rule, rule 12.11, and [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act apply for the purposes of any removal under rule 12.13.2.
+(12.13.3) *\[Revoked\]*
 
 SR 1992/109 [r 538](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 12.13.1: amended, on 14 April 2014, by [rule 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Rule 12.13.2: revoked, on 14 April 2014, by [rule 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Rule 12.13.3: revoked, on 14 April 2014, by [rule 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300676"></a>
 
@@ -6540,15 +6564,33 @@ SR 1992/109 [r 563](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 ## Part 15 Enforcement
 
+<details><summary>Amendment history</summary>
+
+- Part 15: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 ### Enforcement generally
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300748"></a>
 
 #### 15.1 Payment in reduction of amount
 
-A person liable to pay money under a judgment or order may at any time pay money into court to reduce the amount payable by that person.
+A person liable to pay money under a judgment or an order may at any time pay money into court to reduce the amount payable by that person.
 
-SR 1992/109 [r 564](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 564](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.1](#DLM2300748)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.1: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300749"></a>
 
@@ -6562,7 +6604,13 @@ SR 1992/109 [r 564](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (15.2.4) This rule does not apply to enforcement issued under [section 79(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-SR 1992/109 [r 565](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 565](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.2](#DLM2300749)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.2: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300750"></a>
 
@@ -6570,20 +6618,32 @@ SR 1992/109 [r 565](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 If any difficulty arises in relation to the enforcement of a judgment or order for relief other than the payment of money, the Judge or Registrar may, on the application of an interested party, make an order for the attendance and examination of any party or otherwise as the Judge or Registrar thinks fit in the interests of justice.
 
-SR 1992/109 [r 566](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 566](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.3](#DLM2300750)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.3: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300751"></a>
 
 #### 15.4 Application by judgment creditor of partner
 
-(15.4.1) An application by a separate judgment creditor of a partner for any order under section 26 of the Partnership Act 1908 must be made to the court on notice.
+(15.4.1) An application by a separate judgment creditor of a partner for any order under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) of the Partnership Act 1908 must be made to the court on notice.
 
 (15.4.2) The notice and any order made on the application must be served on—
 
 - (a) the judgment debtor; and
 - (b) the partners of the judgment debtor who are in New Zealand.
 
-SR 1992/109 [r 567(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 567(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.4](#DLM2300751)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.4: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300752"></a>
 
@@ -6597,7 +6657,13 @@ SR 1992/109 [r 567(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (b) the judgment debtor; and
 - (c) the partners of the judgment debtor who do not agree with the application and are in New Zealand.
 
-SR 1992/109 [r 567(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 567(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.5](#DLM2300752)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.5: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300753"></a>
 
@@ -6605,49 +6671,67 @@ SR 1992/109 [r 567(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (15.6.1) This rule applies if any change has taken place after judgment by death, assignment, or otherwise—
 
-- (a) in the parties entitled to a judgment or order; or
-- (b) in the parties liable under a judgment or order.
+- (a) in the parties entitled to a judgment or an order; or
+- (b) in the parties liable under a judgment or an order.
 
 (15.6.2) When this rule applies, the party claiming to be entitled to enforce the judgment or order may apply without notice to the court or a Registrar for leave to issue the necessary process.
 
-(15.6.3) The court or Registrar may,—
+(15.6.3) The court or a Registrar may,—
 
-- (a) if satisfied that the party applying is entitled to issue the process, make an order to that effect:
+- (a) if satisfied that the party applying is entitled to issue the process, make an order to that effect; or
 - (b) if not so satisfied, order that any issue or question necessary to determine the rights of the parties be tried and determined in a manner that the court or Registrar thinks fit.
 
-(15.6.4) Despite anything in [rule 3.1](#DLM2300334), the hearing of any issue or question referred to in rule 15.6.3(b) must be started in the court in which the order was made, unless the court or Registrar otherwise orders.
+(15.6.4) Despite anything in rule 3.1, the hearing of any issue or question referred to in [rule 15.6.3(b)](#DLM2300753) must be started in the court in which the order was made, unless the court or a Registrar otherwise orders.
 
-(15.6.5) Any order made under rule 15.6.3 must be in [form 40](#DLM2300945) and be served on the persons affected.
+(15.6.5) Any order made under [rule 15.6.3](#DLM2300753) must be in [form 40](#DLM2300945) and be served on the persons affected.
 
-(15.6.6) No process may issue from an order made under rule 15.6.3 until 5 working days have expired after the date of service, unless the court or Registrar gives leave.
+(15.6.6) No process may issue from an order made under [rule 15.6.3](#DLM2300753) until 5 working days have expired after the date of service, unless the court or a Registrar gives leave.
 
 (15.6.7) A party claiming to be entitled, by reason of one and the same change, to enforce more than 1 judgment or order may—
 
 - (a) make 1 application in which all the judgments or orders are specified in a schedule; and
 - (b) set out, in the notice of any order made on the application, only that part of the order affecting the person to be served notice.
 
-SR 1992/109 [r 568](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 568](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.6](#DLM2300753)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.6: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300754"></a>
 
 #### 15.7 Change of name, etc, of party after judgment
 
-If the name, address, or occupation of any party to a judgment or order differs from that specified in any application for any process for the enforcement of a judgment or order,—
+If the name, address, or occupation of any party to a judgment or an order differs from that specified in any application for any process for the enforcement of a judgment or an order,—
 
 - (a) the applicant must satisfy the Registrar that the amended name, address, or occupation applies to that party; and
 - (b) both names, addresses, or occupations, as the case may require, must be specified in the process applied for.
 
-SR 1992/109 [r 569](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 569](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.7](#DLM2300754)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.7: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300755"></a>
 
 #### 15.8 Application to Registrar for suspension of judgment, etc
 
-(15.8.1) A person who wishes to apply to the court to suspend or stay any judgment, order, enforcement, or order of committal may apply to the Registrar in the absence of the Judge.
+(15.8.1) A person who wishes to apply to the court to suspend or stay any judgment, order, enforcement, or order of committal may apply to a Registrar in the absence of the Judge.
 
 (15.8.2) The Registrar may suspend or stay the judgment, order, enforcement, or order of committal until an application can be made to the Judge.
 
-SR 1992/109 [r 570](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 570](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.8](#DLM2300755)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.8: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300756"></a>
 
@@ -6666,429 +6750,555 @@ SR 1992/109 [r 570](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) authorise the bailiff to sell part of the goods seized sufficient to pay for the costs, fees, and expenses referred to in paragraph (a), and the expenses of the sale; and
 - (c) give leave to reissue the warrant.
 
-SR 1992/109 [r 571(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 571(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.9](#DLM2300756)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.9: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300757"></a>
 
 #### 15.10 Discharge of person under section 98 of Act
 
-(15.10.1) This rule applies if an order has been made under [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for the discharge of any person arrested or confined in prison under [section 79(2) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(15.10.1) This rule applies if an order has been made under section 98 of the Act for the discharge of any person arrested or confined in prison under [section 79(2) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-(15.10.2) The Registrar of the court that made the order must—
+(15.10.2) The Registrar of the court must send a copy of the order to the prison manager or bailiff who has custody of the person.
 
-- (a) sign a sealed copy of the order; and
-- (b) if the person named in the order was arrested by an officer of another court, send the copy to the Registrar of that court.
+(15.10.3) The prison manager or bailiff must, on receipt of the copy of the order, promptly discharge the person in custody.
 
-(15.10.3) The Registrar of the court that made the order or, as the case may be, the Registrar of the other court must deliver the copy of the order by post or otherwise to the prison manager or bailiff who has custody of the person.
+(15.10.4) If the terms of a discharge referred to in [rule 15.10.1](#DLM2300757) include liability to rearrest if the terms are not complied with,—
 
-(15.10.4) The prison manager or bailiff must, on receipt of the copy of the order, promptly discharge the person in custody.
+- (a) the party entitled to the benefit of the judgment or order may, if the terms are not complied with, apply to the court on notice; and
+- (b) the court may order the person to be rearrested and imprisoned for that part of the term of imprisonment that remains unserved at the time of that person’s discharge.
 
-(15.10.5) If the terms of a discharge referred to in rule 15.10.1 include liability to rearrest if the terms are not complied with,—
-
-- (a) the party entitled to the benefit of the judgment or order may, if the terms are not complied with, apply to the Judge on notice; and
-- (b) the Judge may order the person to be rearrested and imprisoned for that part of the term of imprisonment that remains unserved at the time of that person’s discharge.
-
-(15.10.6) If an order is made under rule 15.10.5(b), an order must be issued and delivered to the bailiff authorising—
+(15.10.5) If an order is made under [rule 15.10.4(b)](#DLM2300757), an order must be issued and delivered to the bailiff authorising—
 
 - (a) the bailiff to rearrest the person; and
 - (b) the prison manager to receive and detain that person for the remainder of the term of imprisonment or until that person is sooner discharged in due course of law.
 
-SR 1992/109 [r 571(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 571(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.10](#DLM2300757)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.10: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300758"></a>
 
-#### 15.11 Enforcement processes
+#### 15.11 Receipt to be attached to warrant
 
-(15.11.1) The Registrar of the court must hand every warrant, writ, or other enforcement process to the bailiff of that court or a constable for enforcement or service.
+(15.11.1) When money is paid on a warrant under an enforcement process, the bailiff or constable must promptly complete and sign a receipt and hand it to the defendant or the person paying the money.
 
-(15.11.2) If the warrant, writ, or other process is required to be executed or served by a bailiff of another court, the Registrar of the court that issued the process must send it to the Registrar of the other court.
+(15.11.2) The bailiff or constable must pay to a Registrar the money that he or she collected under the warrant.
 
-(15.11.3) After the warrant, writ, or other process is received by the Registrar of the other court,—
+(15.11.3) If money is not received, the constable or bailiff must endorse that fact on the warrant.
 
-- (a) the Registrar must endorse on it the time of receipt and immediately deliver it to the bailiff or a constable; and
-- (b) the bailiff or constable must certify to the Registrar what he or she has done in enforcing or serving the process; and
-- (c) if the bailiff or constable has received any money or fees, the bailiff or constable must, after deducting the fees allowed to him or her, pay the Registrar the balance; and
-- (d) the Registrar must, unless the warrant is retained by the prison manager, immediately return the process to the Registrar of the court that issued it, together with any money paid.
+SR 1992/109 [r 573](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.12](#DLM2300759)
 
-SR 1992/109 [r 572](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
+
+- Rule 15.11: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300759"></a>
 
-#### 15.12 Receipt to be attached to warrant
+#### 15.12 Bailiff to enforce warrants, etc
 
-(15.12.1) The Registrar must—
+The bailiff must—
 
-- (a) prepare and attach an official receipt to every warrant under which money is payable and that is issued for enforcement to a constable or a person appointed as an acting bailiff under [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act:
-- (b) issue a book of official receipts to the bailiff.
+- (a) keep and maintain, in an appropriate form, a record of all warrants, writs, and other processes that the bailiff has received for enforcement or service; and
+- (b) include in the record the date that each process was received; and
+- (c) include in the record—
+  - (i) the date of enforcement or service of each warrant, writ, or other process; and
+  - (ii) either—
+    - (A) a brief description of the outcome of the enforcement or service; or
+    - (B) if the warrant, writ, or other process was not enforced or served during the time it was in force, the reason for its non-enforcement or non-service.
 
-(15.12.2) A bailiff must carry his or her book of official receipts when enforcing a warrant under which money is payable.
+SR 1992/109 [r 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.13](#DLM2300760)
 
-(15.12.3) When money is paid on the warrant, the bailiff, constable, or acting bailiff must promptly complete and sign the receipt and hand it to the defendant or the person paying the money.
+<details><summary>Amendment history</summary>
 
-(15.12.4) If a receipt referred to in rule 15.12.1(a) is not used,—
+- Rule 15.12: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-- (a) the constable or acting bailiff must endorse on it a short statement of what was done under the warrant (for example, “insufficient goods and chattels”, “defendant left district”, “cannot be found”, “withdrawn at request of plaintiff”), date and sign the endorsement, and return the receipt to the Registrar who issued it; and
-- (b) the returned receipt must be securely attached to its duplicate in the receipt book.
-
-SR 1992/109 [r 573](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+</details>
 
 <a id="DLM2300760"></a>
 
-#### 15.13 Bailiff to enforce warrants, etc
+#### 15.13 New order for payment of unsatisfied judgment
 
-The bailiff must,—
+(15.13.1) If there is an unsatisfied judgment or order,—
 
-- (a) on receipt of any warrant, writ, or other process, affix his or her initials and the date in the appropriate column of the proper book as evidence of receipt; and
-- (b) keep a record of all processes received by the bailiff for enforcement or service; and
-- (c) enforce or serve all processes promptly; and
-- (d) make periodic reports, as required by the Registrar, on each warrant or writ issued to the bailiff from his or her own court or from any other court.
-
-SR 1992/109 [r 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300761"></a>
-
-#### 15.14 Return of warrants to other court
-
-A Registrar who receives from another court a warrant, writ, or other process for enforcement or service must—
-
-- (a) return the process to that court at the request of the enforcement creditor or Registrar of that court; or
-- (b) if the process was not enforced or served during the time it was in force, return the process within 24 hours after it expires, endorsed with the reason for its non-enforcement or non-service.
-
-SR 1992/109 [r 575](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300762"></a>
-
-#### 15.15 New order for payment of unsatisfied judgment
-
-(15.15.1) If there is an unsatisfied judgment or order,—
-
-- (a) a party entitled to enforce it may apply to the court in which it was given or made for an order that the amount due and unpaid be paid—
+- (a) a party entitled to enforce it may apply to a court for an order that the amount due and unpaid be paid—
   - (i) by instalments; or
   - (ii) if already payable by instalments, by the same or smaller instalments; and
 - (b) the court may make an order on the application accordingly.
 
-(15.15.2) If it appears to the court that a person liable under a judgment or order for the payment of a sum of money is unable to pay it in 1 sum, the court may, on application by the person liable,—
+(15.13.2) If it appears to the court that a person liable under a judgment or an order for the payment of a sum of money is unable to pay it in 1 sum, the court may, on application by the person liable,—
 
 - (a) order that the unpaid amount be paid by instalments:
 - (b) vary any order made under paragraph (a).
 
-(15.15.3) If it appears to the court that a person liable under any order for payment by instalments is able to pay the sum ordered to be paid in 1 sum or by larger or earlier instalments than those ordered, the court may, on application by the person entitled to enforce the order,—
+(15.13.3) If it appears to the court that a person liable under any order for payment by instalments is able to pay the sum ordered to be paid in 1 sum or by larger or earlier instalments than those ordered, the court may, on application by the person entitled to enforce the order,—
 
 - (a) order that the unpaid amount be paid in 1 sum or by larger or earlier instalments; and
 - (b) vary any order made under paragraph (a).
 
-(15.15.4) All applications under this rule must be made on notice in [form 42](#DLM2300947).
+(15.13.4) All applications under this rule must be made on notice in [form 42](#DLM2300947).
 
-SR 1992/109 [r 576](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 576](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.15](#DLM2300762)
 
-### Examination of judgment debtors
+<details><summary>Amendment history</summary>
+
+- Rule 15.13: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300761"></a>
+
+#### 15.14 Application for civil enforcement process
+
+(15.14.1) This rule applies to any application for a civil enforcement process to which this Part or Part 6 of the Act applies.
+
+(15.14.2) The application must be in a form approved in accordance with the Act (if any) or prescribed by these rules.
+
+(15.14.3) If 2 or more judgment debtors are liable under the same judgment or order,—
+
+- (a) a separate application may be filed in respect of each debtor concerned; and
+- (b) a separate application must be filed in respect of each debtor whom the judgment creditor wishes to be subject to the civil enforcement process; and
+- (c) fees must be paid and costs allowed in respect of each application.
+
+(15.14.4) A judgment creditor is not required to state in an application relating to a judgment debtor that is a body corporate the name of a particular officer who is to appear at any hearing relating to the application.
+
+SR 2009/257 [r 15.17(2), (3)](#DLM2300765)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.14: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+### Assessment of judgment debtors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300762"></a>
+
+#### 15.15 Hearing in different court or place
+
+(15.15.1) This rule applies if—
+
+- (a) a financial assessment hearing or a hearing under [section 84D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act is to be held; and
+- (b) the judgment debtor resides or carries on business 35 km or more from the court—
+  - (i) from which the request to the judgment debtor under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act is made by the court or a Registrar; or
+  - (ii) in which an application relating to the judgment debtor is filed under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+
+(15.15.2) The court or a Registrar may order that the hearing be held before the court nearest, or at a place near, to where the judgment debtor resides or carries on business.
+
+(15.15.3) A Registrar must appoint a date and time for the hearing and arrange for service of the notice of hearing in accordance with [section 108A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+
+SR 2009/257 [r 15.18(1), (2)(b)](#DLM2300766)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.15: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300764"></a>
 
-#### 15.16 Financial statements
+#### 15.16 Non-appearance of judgment creditor or witness at assessment hearing
 
-(15.16.1) A notice under [section 84A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act requiring a judgment debtor to complete a financial statement must be in [form 43](#DLM2300948).
+(15.16.1) Whether or not a judgment creditor appears at the financial assessment hearing under [section 84EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, the court or a Registrar may, unless [rule 15.16.2](#DLM2300764) applies, make any order or give any direction under [section 84EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-(15.16.2) A financial statement required to be completed under [section 84A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 44](#DLM2300949).
+(15.16.2) The court or a Registrar may adjourn the assessment hearing if it appears to the court or Registrar that the assessment hearing cannot fairly proceed owing to the absence of either the judgment creditor or a witness.
 
-SR 1992/109 [r 577](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300765"></a>
-
-#### 15.17 Order for examination of judgment debtor
-
-(15.17.1) An order under [section 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for examination of a judgment debtor, or if the judgment debtor is a corporation, an officer of the judgment debtor, must be in [form 45](#DLM2300950).
-
-(15.17.2) If 2 or more judgment debtors are liable under the same judgment or order,—
-
-- (a) the judgment creditor may apply for an order for examination in respect of any 1 or more of them; and
-- (b) a separate application must be filed in respect of each debtor whom the judgment creditor wishes to be examined; and
-- (c) fees must be paid and costs allowed in respect of each application.
-
-(15.17.3) A judgment creditor is not required to state in an application for examination of a judgment debtor that is a corporation the name of a particular officer who is to appear at the examination.
-
-SR 1992/109 [r 578](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300766"></a>
-
-#### 15.18 Examination of judgment debtor in different court
-
-(15.18.1) If the judgment debtor neither resides nor carries on business within 35 km of the court in which the application for the order of examination is made, the order may provide for the attendance and examination of the judgment debtor before the court for the district in which the judgment debtor resides or carries on business.
-
-(15.18.2) If the order so provides,—
-
-- (a) the Registrar of the court in which the order is made must send all documents in his or her custody relating to the proceeding to the Registrar of the court where the examination is to take place; and
-- (b) the Registrar of the court where the examination is to take place must appoint a date and time for the examination and arrange for service of the notice in accordance with [section 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act; and
-- (c) on completion of the examination,—
-  - (i) the court where the examination takes place or Registrar of that court may exercise any power under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act; and
-  - (ii) all documents relating to the proceeding must be returned to the court in which the order was made, unless, at the examination, an order has been made for the transfer of the proceeding under [Part 3](#DLM2300331).
-
-SR 1992/109 [r 579](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300767"></a>
-
-#### 15.19 Non-appearance of judgment creditor or witness at examination
-
-(15.19.1) If a judgment creditor does not appear at the examination, the court or Registrar may, unless rule 15.19.2 applies,—
-
-- (a) conduct the examination on the application of the judgment debtor; and
-- (b) make any order or give any direction under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
-
-(15.19.2) The court or Registrar may adjourn the examination if it appears to the court or Registrar that the examination cannot fairly proceed owing to the absence through illness, accident, or other reasonable cause of either the judgment creditor or a witness.
-
-(15.19.3) An adjournment under rule 15.19.2—
+(15.16.3) An adjournment under [rule 15.16.2](#DLM2300764)—
 
 - (a) is subject to the payment of costs and travel expenses as the court or Registrar thinks fit in the interests of justice; and
 - (b) must always be to a fixed date.
 
-SR 1992/109 [r 580](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 580](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.19](#DLM2300767)
 
-<a id="DLM2300768"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.20 Record of examination
+- Rule 15.16: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.20.1) The court or Registrar must make a written record of—
+</details>
 
-- (a) the date and time of each examination; and
-- (b) the terms of anything done by the court or Registrar under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+<a id="DLM2300765"></a>
 
-(15.20.2) A copy of the record made under rule 15.20.1—
+#### 15.17 Record of assessment hearing
 
-- (a) must, at the conclusion of the examination, be given to every party to the proceeding who is present; and
-- (b) must be sent to every party to the proceeding who is not at the examination.
+(15.17.1) The court or a Registrar must keep a record of—
 
-SR 1992/109 [r 581](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) the date and time of each hearing held under [section 84D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [84EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act; and
+- (b) the terms of anything done by the court or a Registrar under [section 84EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-<a id="DLM2300769"></a>
+(15.17.2) A copy of the record under [rule 15.17.1](#DLM2300765) must be provided to every party to the proceeding.
 
-#### 15.21 Warrant of arrest
+SR 1992/109 [r 581](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.20](#DLM2300768)
 
-A warrant to arrest a judgment debtor issued under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 46](#DLM2300951).
+<details><summary>Amendment history</summary>
 
-SR 1992/109 [r 582](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- Rule 15.17: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-<a id="DLM2300770"></a>
+</details>
 
-#### 15.22 Review of Registrar’s decision
+<a id="DLM2300766"></a>
 
-A person applying under [section 84N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for a review of an order or direction made by a Registrar must—
+#### 15.18 Warrant of arrest
+
+A warrant to arrest a judgment debtor issued under [section 84EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 46](#DLM2300951).
+
+SR 1992/109 [r 582](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.21](#DLM2300769)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.18: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300767"></a>
+
+#### 15.19 Review of Registrar’s decision
+
+A person applying under [section 84N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for a review of an order or a direction made by a Registrar must—
 
 - (a) make the notice of application in [form 47](#DLM2300952); and
 - (b) specify in the application the grounds on which it is made in sufficient detail to fully advise the court and other parties of the issues involved.
 
-SR 1992/109 [r 583](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 583](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.22](#DLM2300770)
 
-### Contempt
+<details><summary>Amendment history</summary>
 
-<a id="DLM2300772"></a>
+- Rule 15.19: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-#### 15.23 Contempt procedures
+</details>
 
-(15.23.1) An application under [section 84O(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for an order that the judgment debtor do community work must—
+### Contempt of enforcement proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300768"></a>
+
+#### 15.20 Contempt of enforcement proceedings
+
+(15.20.1) An application under [section 84O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for contempt of enforcement proceedings must—
 
 - (a) be in [form 48](#DLM2300953); and
 - (b) specify the grounds on which it is made in sufficient detail to fully advise the court and other parties of the issues involved; and
-- (c) be signed by the judgment creditor or the judgment creditor’s solicitor or an agent authorised in writing by the judgment creditor to sign the application.
+- (c) be authenticated by the judgment creditor or the judgment creditor’s solicitor or an agent authorised in writing by the judgment creditor to authenticate the application.
 
-(15.23.2) A supporting affidavit under [section 84O(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act—
+(15.20.2) An application that is authenticated by an agent must be filed with an authority in [form 50](#DLM2300955).
 
-- (a) must be in [form 49](#DLM2300954); and
-- (b) must be made by a person who is conversant with the facts required to be stated in the affidavit.
+(15.20.3) The following documents must be served personally on the judgment debtor not less than 3 working days before the date of the hearing:
 
-(15.23.3) An application that is signed by an agent must be filed with an authority in [form 50](#DLM2300955), but no fee is payable for filing the authority.
-
-(15.23.4) On the filing of the application, the Registrar must fix a date and time for the hearing of the application and notify the applicant of that date and time.
-
-(15.23.5) The following documents must be served personally on the judgment debtor not less than 15 working days before the date of the hearing:
-
-- (a) a copy of the application and supporting affidavit; and
+- (a) a copy of the application; and
 - (b) a summons in [form 51](#DLM2300956) requiring the attendance of the judgment debtor at the hearing of the application.
 
-(15.23.6) An order for community work issued under [section 84O(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 52](#DLM2300957).
+(15.20.4) An order for community work issued under [section 84O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 52](#DLM2300957).
 
-(15.23.7) A warrant to arrest a judgment debtor issued under [section 84O(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 53](#DLM2300958).
+(15.20.5) A warrant to arrest a judgment debtor issued under [section 84OB(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 53](#DLM2300958).
 
-SR 1992/109 [r 584](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 584](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.23(1), (3), (5)–(7)](#DLM2300772)
 
-<a id="DLM2300773"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.24 Hearing of contempt proceeding if judgment debtor outside court district
+- Rule 15.20: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.24.1) If the judgment debtor neither resides nor carries on business within 35 km of the court in which the application for an order that the judgment debtor do community work is made, the court or Registrar may direct that the hearing take place before the court for the district in which the judgment debtor resides or carries on business.
+</details>
 
-(15.24.2) If a direction is made under rule 15.24.1,—
+<a id="DLM2300769"></a>
 
-- (a) the Registrar of the court in which the summons is issued must send all documents in his or her custody relating to the proceeding to the Registrar of the court where the hearing is to take place; and
-- (b) the Registrar of the court where the hearing is to take place must appoint a date and time for the hearing, and arrange for service of the summons and accompanying documentation in accordance with [rule 15.23.5](#DLM2300772); and
-- (c) on completion of the hearing,—
-  - (i) the court where the hearing takes place may exercise any of the powers of the court that issued the summons; and
-  - (ii) all documents relating to the proceeding must be returned to the court that issued the summons unless, at the hearing, an order has been made for the transfer of the proceeding under Part 3.
+#### 15.21 Hearing of contempt of enforcement proceedings if judgment debtor outside court district
 
-SR 1992/109 [r 585](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+If the judgment debtor resides or carries on business 35 km or more from the court in which the application for an order that the judgment debtor do community work is made, the court or a Registrar may direct that the hearing take place before the court nearest to where the judgment debtor resides or carries on business.
+
+SR 1992/109 [r 585](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.24(1)](#DLM2300773)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.21: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+### Fees, costs, and expenses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300770"></a>
+
+#### 15.22 Certain fees, costs, and expenses incurred by judgment creditor may be recovered
+
+A judgment creditor may, unless the court or a Registrar otherwise directs, recover from a judgment debtor—
+
+- (a) the fees relating to the civil enforcement process against the judgment debtor paid by the judgment creditor in accordance with the regulations that prescribe the fees; and
+- (b) costs relating to that process in accordance with [Schedule 3](#DLM2301015); and
+- (c) an amount for expenses incurred for service of documents, if 1 or more documents relating to that process have been served by or on behalf of the judgment creditor, which amount must not exceed the amount prescribed by regulations made under the Act for service by a bailiff.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.22: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Charging orders
 
-<a id="DLM2300775"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.25 Interpretation
+- Heading: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-In [rules 15.26 to 15.48](#DLM2300780), unless the context otherwise requires,—
+</details>
+
+<a id="DLM2300772"></a>
+
+#### 15.23 Interpretation
+
+In [rules 15.24 to 15.46](#DLM2300773), unless the context otherwise requires,—
 
 **charging order** means an order under [section 96A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act
 
-**judgment creditor** means a person who has obtained a judgment or order for the payment of money.
+**judgment creditor** means a person who has obtained a judgment or an order for the payment of money.
 
-<a id="DLM2300780"></a>
+SR 2009/257 [r 15.25](#DLM2300775)
 
-#### 15.26 Application for charging order
+<details><summary>Amendment history</summary>
 
-(15.26.1) A judgment creditor may apply without notice to the court or Registrar for a charging order.
+- Rule 15.23: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.26.2) The application must—
+</details>
+
+<a id="DLM2300773"></a>
+
+#### 15.24 Application for charging order
+
+(15.24.1) A judgment creditor may apply without notice to the court or a Registrar for a charging order.
+
+(15.24.2) The application must—
 
 - (a) be in [form 54](#DLM2300959); and
 - (b) be accompanied by an affidavit in [form 55](#DLM2300960); and
 - (c) describe the property for which the charging order is sought in sufficient detail so as to identify it.
 
-(15.26.3) [Section 96A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act specifies which kinds of property may be subject to a charging order.
+(15.24.3) [Section 96A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act specifies which kinds of property may be subject to a charging order.
 
-SR 1992/109 [r 586](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 586](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.26](#DLM2300780)
 
-<a id="DLM2300781"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.27 Filing of application for charging order
+- Rule 15.24: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.27.1) An application under [rule 15.26.1](#DLM2300780) must be filed in the office of the court in which the judgment was obtained.
+</details>
 
-(15.27.2) An application for a charging order must not be filed until 48 hours have expired from the time the judgment was entered, or the order was made, unless a Judge gives leave for immediate enforcement.
+<a id="DLM2300775"></a>
 
-(15.27.3) The Registrar must note on the application and on the charging order the precise time that the application for the charging order was made.
+#### 15.25 Filing of application for charging order
 
-(15.27.4) The judgment creditor must prepare and file with the application a draft order and a copy for every person the draft order is intended to affect.
+(15.25.1) An application for a charging order must not be filed until 48 hours have expired from the time the judgment was entered, or the order was made, unless a Judge gives leave for immediate enforcement.
 
-(15.27.5) The Registrar must notify the judgment creditor, as soon as practicable after the application has been heard, of the outcome of the hearing.
+(15.25.2) The Registrar must note on the application and on the charging order the precise time that the application for the charging order was made.
 
-SR 1992/109 [r 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(15.25.3) The judgment creditor must prepare and file with the application a draft order and a copy for every person the draft order is intended to affect.
 
-<a id="DLM2300782"></a>
+(15.25.4) The Registrar must notify the judgment creditor, as soon as practicable after the application has been heard, of the outcome of the hearing.
 
-#### 15.28 Value of property exceeding $200,000
+SR 1992/109 [r 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.27(2)–(5)](#DLM2300781)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.25: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300780"></a>
+
+#### 15.26 Value of property exceeding $200,000
 
 An application for a charging order may be filed, and a charging order may be made, even if the property to which the application or charging order relates has a value exceeding $200,000.
 
-SR 1992/109 [r 588](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 588](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.28](#DLM2300782)
 
-<a id="DLM2300783"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.29 Charging order where amount involved small
+- Rule 15.26: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-If the amount involved is so small that the making of a charging order is vexatious or worthless, the court or Registrar may—
+</details>
+
+<a id="DLM2300781"></a>
+
+#### 15.27 Charging order where amount involved small
+
+If the amount involved is so small that the making of a charging order is vexatious or worthless, the court or a Registrar may—
 
 - (a) refuse the application for a charging order; or
 - (b) if the charging order has been made (whether as of right or on application), discharge the charging order.
 
-SR 1992/109 [r 589](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 589](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.29](#DLM2300783)
 
-<a id="DLM2300784"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.30 Form of charging order
+- Rule 15.27: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300782"></a>
+
+#### 15.28 Form of charging order
 
 A charging order must be in [form 56](#DLM2300961), [57](#DLM2300962), or [58](#DLM2300963), as appropriate.
 
-SR 1992/109 [r 590](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 590](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.30](#DLM2300784)
 
-<a id="DLM2300785"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.31 Application for relief by persons prejudicially affected
+- Rule 15.28: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.31.1) A person alleging that he or she is prejudicially affected by a charging order may, at any time, apply to the court for relief.
+</details>
 
-(15.31.2) The court may—
+<a id="DLM2300783"></a>
+
+#### 15.29 Application for relief by persons prejudicially affected
+
+(15.29.1) A person alleging that he or she is prejudicially affected by a charging order may, at any time, apply to the court for relief.
+
+(15.29.2) The court may—
 
 - (a) vary or discharge the order; or
 - (b) cancel the registration or modify the effect of registration of any order affecting land.
 
-(15.31.3) The powers of the court under this rule are in addition to its powers under [rules 3.48.6](#DLM2300421) and [12.15](#DLM2300678).
+(15.29.3) The powers of the court under this rule are in addition to its powers under [rules 3.48.6](#DLM2300421) and [12.15](#DLM2300678).
 
-SR 1992/109 [r 591](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 591](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.31](#DLM2300785)
 
-<a id="DLM2300786"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.32 Claim of third person on property charged
+- Rule 15.29: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.32.1) If it is alleged that land or other property affected by a charging order belongs to a third person, or that a third person has a claim on it by way of lien, charge, or otherwise,—
+</details>
+
+<a id="DLM2300784"></a>
+
+#### 15.30 Claim of third person on property charged
+
+(15.30.1) If it is alleged that land or other property affected by a charging order belongs to a third person, or that a third person has a claim on it by way of lien, charge, or otherwise,—
 
 - (a) the Registrar must issue a summons in [form 59](#DLM2300964) together with a copy of it; and
 - (b) the summons must be served on the third person a reasonable time before the day fixed for the hearing.
 
-(15.32.2) If the third person does not appear at the hearing of the matter, the court, on proof of service, may make any order that it thinks fit in the interests of justice.
+(15.30.2) If the third person does not appear at the hearing of the matter, the court, on proof of service, may make any order that it thinks fit in the interests of justice.
 
-(15.32.3) The third person may, on giving 24 hours’ notice of his or her intention to do so, also attend—
+(15.30.3) The third person may, on giving 24 hours’ notice of his or her intention to do so, also attend—
 
 - (a) the application to make a final charging order; or
 - (b) any application to set aside or vary the charging order.
 
-(15.32.4) Despite rule 15.32.3, the Judge may give the third person leave to attend without giving 24 hours’ notice.
+(15.30.4) Despite [rule 15.30.3](#DLM2300784), the Judge may give the third person leave to attend without giving 24 hours’ notice.
 
-SR 1992/109 [r 592](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 592](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.32](#DLM2300786)
 
-<a id="DLM2300787"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.33 Apportionment when more than 1 charging order
+- Rule 15.30: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.33.1) A person against whom more than 1 charging order is made, or who claims to be affected by more than 1 charging order, may apply to the court for an order under rule 15.33.2.
+</details>
 
-(15.33.2) The court may determine how much or what part of the property affected by the charging order is for the separate use of each party who has obtained a charging order.
+<a id="DLM2300785"></a>
 
-SR 1992/109 [r 593](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+#### 15.31 Apportionment when more than 1 charging order
 
-<a id="DLM2300788"></a>
+(15.31.1) A person against whom more than 1 charging order is made, or who claims to be affected by more than 1 charging order, may apply to the court for an order under rule 15.31.2.
 
-#### 15.34 Order final in first instance
+(15.31.2) The court may determine how much or what part of the property affected by the charging order is for the separate use of each party who has obtained a charging order.
+
+SR 1992/109 [r 593](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.33](#DLM2300787)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.31: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300786"></a>
+
+#### 15.32 Charging order final in first instance
 
 If the property sought to be charged is an estate, right, title, or interest in possession, remainder, reversion, or expectancy, and whether vested or contingent, in any land held by the judgment debtor in that judgment debtor’s own name, the charging order is final in the first instance.
 
-SR 1992/109 [r 594](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 594](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.34](#DLM2300788)
 
-<a id="DLM2300789"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.35 Registration of charging order under Land Transfer Act 1952
+- Rule 15.32: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.35.1) A charging order made under [rule 15.34](#DLM2300788) in respect of land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) must be registered against the certificate of title to the land under that Act.
+</details>
 
-(15.35.2) The charging order—
+<a id="DLM2300787"></a>
 
-- (a) must either—
+#### 15.33 Registration of charging order under Land Transfer Act 1952
+
+(15.33.1) A charging order made under [rule 15.32](#DLM2300786) in respect of land under the Land Transfer Act 1952 must be registered against the certificate of title to the land under that Act.
+
+(15.33.2) The charging order—
+
+- (a) must—
   - (i) contain a description of the land affected sufficient to identify that land; or
   - (ii) refer to a certificate of title or other instrument containing such a description; and
 - (b) must have drawn on it, or annexed to it, a plan of the land showing its extent, boundaries, and relative position, unless the land is—
   - (i) the whole of the land comprised in a certificate or certificates of title; or
   - (ii) shown separately on a plan deposited under the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-(15.35.3) The judgment creditor must deposit a duplicate of the charging order with the Registrar-General of Land unless the Registrar-General has dispensed with the production of duplicate instruments in accordance with the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(15.33.3) The judgment creditor must deposit a duplicate of the charging order with the Registrar-General of Land unless the Registrar-General has dispensed with the production of duplicate instruments in accordance with the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-SR 1992/109 [r 595](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 595](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.35](#DLM2300789)
 
-<a id="DLM2300790"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.36 Registration of charging order under Deeds Registration Act 1908
+- Rule 15.33: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.36.1) A charging order made under [rule 15.34](#DLM2300788) in respect of land that is not under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) must be registered with the Registrar-General of Land.
+</details>
 
-(15.36.2) The charging order—
+<a id="DLM2300788"></a>
+
+#### 15.34 Registration of charging order under Deeds Registration Act 1908
+
+(15.34.1) A charging order made under [rule 15.32](#DLM2300786) in respect of land that is not under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) must be registered with the Registrar-General of Land.
+
+(15.34.2) The charging order—
 
 - (a) must contain a description of the land affected, or refer to the Crown grant or other instrument, sufficient to identify that land; and
 - (b) must have drawn on it, or annexed to it, a plan of the land showing its extent, boundaries, and relative position.
 
-SR 1992/109 [r 596](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 596](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.36](#DLM2300790)
 
-<a id="DLM2300791"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.37 Lodging of charging order under Mining Act 1971
+- Rule 15.34: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.37.1) A charging order made under [rule 15.34](#DLM2300788) in respect of a mining privilege within the meaning of the Mining Act 1971 must be registered by lodging it with the Registrar-General of Land.
+</details>
 
-(15.37.2) The charging order—
+<a id="DLM2300789"></a>
+
+#### 15.35 Lodging of charging order under Mining Act 1971
+
+(15.35.1) A charging order made under [rule 15.32](#DLM2300786) in respect of a mining privilege within the meaning of the Mining Act 1971 must be registered by lodging it with the Registrar-General of Land.
+
+(15.35.2) The charging order—
 
 - (a) must either—
   - (i) contain a description of the land affected sufficient to identify that land; or
@@ -7097,28 +7307,40 @@ SR 1992/109 [r 596](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) comprises the whole of the land to which the mining privilege relates; or
   - (ii) is shown separately on a plan deposited under the Mining Act 1971.
 
-(15.37.3) When the charging order is lodged, a copy of it must be deposited with the chief executive of the department responsible for the administration of the Mining Act 1971.
+(15.35.3) When the charging order is lodged, a copy of it must be deposited with the chief executive of the department responsible for the administration of the Mining Act 1971.
 
-(15.37.4) The Registrar-General of Land is not required to inquire whether rule 15.37.3 has been complied with.
+(15.35.4) The Registrar-General of Land is not required to inquire whether [rule 15.35.3](#DLM2300789) has been complied with.
 
-SR 1992/109 [r 597](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 597](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.37](#DLM2300791)
 
-<a id="DLM2300792"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.38 Sale before registration of charging order
+- Rule 15.35: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.38.1) An unregistered charging order has no effect against a purchaser for valuable consideration.
+</details>
 
-(15.38.2) Rule 15.38.1 applies even if—
+<a id="DLM2300790"></a>
+
+#### 15.36 Sale before registration of charging order
+
+(15.36.1) An unregistered charging order has no effect against a purchaser for valuable consideration.
+
+(15.36.2) [Rule 15.36.1](#DLM2300790) applies even if—
 
 - (a) the sale order may have been actually delivered for enforcement at the time of purchase; and
 - (b) the purchaser may have had actual or constructive notice of the delivery of the sale order for enforcement.
 
-SR 1992/109 [r 598](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 598](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.38](#DLM2300792)
 
-<a id="DLM2300793"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.39 Discharge of land or mining privilege from charging order
+- Rule 15.36: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300791"></a>
+
+#### 15.37 Discharge of land or mining privilege from charging order
 
 The land or mining privilege subject to a charging order is discharged from the charging order on registration with the Registrar-General of Land of—
 
@@ -7126,166 +7348,256 @@ The land or mining privilege subject to a charging order is discharged from the 
 - (b) an order of the court to the effect that the land or mining privilege is discharged from the charging order; or
 - (c) the consent of the person who registered the charging order to the discharge of the land or mining privilege from the charging order.
 
-SR 1992/109 [r 599](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 599](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.39](#DLM2300793)
 
-<a id="DLM2300794"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.40 Charging order expires after 2 years
+- Rule 15.37: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.40.1) A charging order expires 2 years after the date of the charging order unless, before the expiry of that period,—
+</details>
 
-- (a) the charging order is extended under rule 15.40.2; or
+<a id="DLM2300792"></a>
+
+#### 15.38 Charging order expires after 2 years
+
+(15.38.1) A charging order expires 2 years after the date of the charging order unless, before the expiry of that period,—
+
+- (a) the charging order is extended under rule 15.38.2; or
 - (b) the charging order has led to a sale order and a person registers any of the following in relation to the land or mining privilege under that sale order:
   - (i) an instrument of transfer:
   - (ii) a deed of conveyance:
   - (iii) an assignment.
 
-(15.40.2) The court or Registrar may, if the court or Registrar thinks fit in the interests of justice, extend the 2-year period in any case by any period the court or Registrar considers necessary.
+(15.38.2) The court or a Registrar may, if the court or Registrar thinks fit in the interests of justice, extend the 2-year period in any case by any period the court or Registrar considers necessary.
 
-(15.40.3) A charging order that has expired ceases to bind the land or mining privilege affected and is treated as having been discharged.
+(15.38.3) A charging order that has expired ceases to bind the land or mining privilege affected and is treated as having been discharged.
 
-SR 1992/109 [r 600](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 600](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.40](#DLM2300794)
 
-<a id="DLM2300795"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.41 Property other than land that may be charged
+- Rule 15.38: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300793"></a>
+
+#### 15.39 Property other than land that may be charged
 
 [Section 96A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act specifies which kinds of property other than land may be subject to a charging order.
 
-SR 1992/109 [r 601](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 601](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.41](#DLM2300795)
 
-<a id="DLM2300796"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.42 Interim charging order
+- Rule 15.39: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.42.1) A charging order under [rule 15.41](#DLM2300795)—
+</details>
+
+<a id="DLM2300794"></a>
+
+#### 15.40 Interim charging order
+
+(15.40.1) A charging order under [rule 15.39](#DLM2300793)—
 
 - (a) is a limited charging order until sufficient cause is shown to the contrary; and
-- (b) is called an **interim charging order** in this rule and [rules 15.43 to 15.46](#DLM2300798).
+- (b) is called an **interim charging order** in this rule and [rules 15.41 to 15.44](#DLM2300795).
 
-(15.42.2) An interim charging order must be served on the person it is intended to affect.
+(15.40.2) An interim charging order must be served on the person it is intended to affect.
 
-(15.42.3) If an interim charging order is intended to affect an estate, right, or interest in land held under or because of any trust,—
+(15.40.3) If an interim charging order is intended to affect an estate, a right, or an interest in land held under or because of any trust,—
 
 - (a) that interim charging order may also be registered against the land; or
 - (b) a caveat may be entered in respect of the interim charging order.
 
-SR 1992/109 [r 602](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 602](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.42](#DLM2300796)
 
-<a id="DLM2300798"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.43 Effect of interim charging order
+- Rule 15.40: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.43.1) A person served with an interim charging order must refrain from—
+</details>
+
+<a id="DLM2300795"></a>
+
+#### 15.41 Effect of interim charging order
+
+(15.41.1) A person served with an interim charging order must refrain from—
 
 - (a) making, agreeing to, or allowing any conveyance, transfer, assignment, or disposition of any estate, right, or interest, or of any share in a partnership or company, of the judgment debtor; or
 - (b) paying over any income, interest, dividends, bonus, profits, or other money due or accruing due to the judgment debtor.
 
-(15.43.2) However, rule 15.43.1 does not prevent a person from doing any of those things in accordance with these rules or with the leave of the court or a Registrar.
+(15.41.2) However, [rule 15.41.1](#DLM2300795) does not prevent a person from doing any of those things in accordance with these rules or with the leave of the court or a Registrar.
 
-SR 1992/109 [r 603](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 603](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.43](#DLM2300798)
 
-<a id="DLM2300799"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.44 Liability for breach of interim charging order
+- Rule 15.41: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.44.1) The court may order a person who breaches rule [15.43](#DLM2300798) to pay the judgment creditor—
+</details>
+
+<a id="DLM2300796"></a>
+
+#### 15.42 Liability for breach of interim charging order
+
+(15.42.1) The court may order a person who breaches rule [15.41](#DLM2300795) to pay the judgment creditor—
 
 - (a) the amount of money paid, or the value of the property disposed of, in breach of that rule; or
 - (b) a sufficient part of the money paid to satisfy the judgment or order that the judgment creditor has obtained in the proceeding.
 
-(15.44.2) An order made under rule 15.44.1 may be in addition to, or in place of, any penalty that may be imposed under any other rule.
+(15.42.2) An order made under [rule 15.42.1](#DLM2300795) may be in addition to, or in place of, any penalty that may be imposed under any other rule.
 
-SR 1992/109 [r 604](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 604](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.44](#DLM2300799)
 
-<a id="DLM2300800"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.45 Money may be paid into court
+- Rule 15.42: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300798"></a>
+
+#### 15.43 Money may be paid into court
 
 A person served with an interim charging order may pay into court any money to abide the order of the court.
 
-SR 1992/109 [r 605](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 605](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.45](#DLM2300800)
 
-<a id="DLM2300801"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.46 Application to make interim charging order final
+- Rule 15.43: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.46.1) The judgment creditor may, at any time after obtaining the interim charging order, apply to the court to have the interim charging order made final.
+</details>
 
-(15.46.2) The application must be made on notice and must be in [form 60](#DLM2300965).
+<a id="DLM2300799"></a>
 
-(15.46.3) The court or a Registrar may make orders and give directions for the disposal of money paid into court under [rule 15.45](#DLM2300800) as the court or Registrar thinks fit in the interests of justice.
+#### 15.44 Application to make interim charging order final
 
-SR 1992/606 r 606
+(15.44.1) The judgment creditor may, at any time after obtaining the interim charging order, apply to the court to have the interim charging order made final.
+
+(15.44.2) The application must be made on notice and must be in [form 60](#DLM2300965).
+
+(15.44.3) The court or a Registrar may make orders and give directions for the disposal of money paid into court under [rule 15.43](#DLM2300798) as the court or Registrar thinks fit in the interests of justice.
+
+SR 1992/606 r 606; SR 2009/257 [r 15.46](#DLM2300801)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.44: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Miscellaneous provisions relating to charging orders
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300800"></a>
+
+#### 15.45 Costs of charging orders
+
+The judgment creditor may, unless the court or a Registrar otherwise directs, recover from the judgment debtor against whom a charging order has been made the fees, costs, and expenses incurred in respect of, and incidental to, the making of the charging order.
+
+SR 1992/109 [r 607](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.47](#DLM2300803)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.45: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300801"></a>
+
+#### 15.46 Removal of final charging order to High Court
+
+(15.46.1) A judgment creditor who has obtained a final charging order may apply to a Registrar of the District Court for the removal of that charging order to the High Court in order that the charging order may be enforced in the same way as if it had been issued by the High Court.
+
+(15.46.2) On removal of the charging order, the High Court must determine any matter raised relating to the charging order in the same way as if the charging order had been issued by the High Court.
+
+SR 1992/109 [r 608](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.48](#DLM2300804)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.46: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+### Warrants to seize property
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300803"></a>
 
-#### 15.47 Costs of charging orders
+#### 15.47 Application for warrant to seize property
 
-The judgment creditor may, unless the court or Registrar otherwise directs, recover from the judgment debtor against whom a charging order has been made the fees, costs, and expenses incurred in respect of, and incidental to, the making of the charging order.
+(15.47.1) A judgment creditor who wants a warrant to seize property issued must file an application in [form 61](#DLM2300966).
 
-SR 1992/109 [r 607](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(15.47.2) The application must not be filed until 48 hours after judgment has been given, or the order made, unless the Judge gives leave for immediate enforcement.
+
+(15.47.3) The Registrar must record the precise time at which the application is made to issue the warrant.
+
+SR 1992/109 [r 609](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.49](#DLM2300806)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.47: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300804"></a>
 
-#### 15.48 Removal of final charging order to High Court
+#### 15.48 Order of priority
 
-(15.48.1) A judgment creditor who has obtained a final charging order may apply to the Registrar of the District Court for the removal of that charging order to the High Court in order that the charging order may be enforced in the same way as if it had been issued by the High Court.
+If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in the order of the times recorded under [rule 15.47.3](#DLM2300803).
 
-(15.48.2) On removal of the charging order, the High Court must determine any matter raised relating to the charging order in the same way as if the charging order had been issued by the High Court.
+SR 1992/109 [r 610](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.50](#DLM2300807)
 
-SR 1992/109 [r 608](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
 
-### Distress warrants
+- Rule 15.48: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300806"></a>
 
-#### 15.49 Application for distress warrant
+#### 15.49 Issue, duration, and renewal
 
-(15.49.1) A judgment creditor who wants a distress warrant issued must file an application in [form 61](#DLM2300966).
+(15.49.1) A warrant to seize property—
 
-(15.49.2) The application must not be filed until 48 hours after judgment has been given, or the order made, unless the Judge gives leave for immediate enforcement.
+- (a) must be issued by a Registrar in an approved form:
+- (b) may be addressed to any bailiff or constable.
 
-(15.49.3) The Registrar must note on the application and on the distress warrant the precise time when the application is made to issue the warrant.
+(15.49.2) An unenforced warrant to seize property—
 
-SR 1992/109 [r 609](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) expires 1 year after the date of issue unless it is renewed; and
+- (b) may be renewed for 1 year, by leave of the court or a Registrar, before the warrant expires; and
+- (c) may be renewed more than once.
+
+(15.49.3) The Registrar must keep a note of every renewal.
+
+(15.49.4) A warrant that has been renewed has effect and takes priority according to the time of its original issue.
+
+SR 1992/109 [r 611](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.51](#DLM2300808)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.49: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300807"></a>
 
-#### 15.50 Order of priority
+#### 15.50 Enforcement against firm
 
-If more than 1 distress warrant is issued against the same person, the warrants must be executed in the order of the times noted under [rule 15.49.3](#DLM2300806).
-
-SR 1992/109 [r 610](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300808"></a>
-
-#### 15.51 Issue, duration, and renewal
-
-(15.51.1) A distress warrant—
-
-- (a) must be issued by the Registrar in [form 62](#DLM2300967):
-- (b) may be addressed to any bailiff or constable by name, by official designation, or by town or district.
-
-(15.51.2) An unenforced distress warrant—
-
-- (a) expires 1 year after the date of issue unless it is renewed; and
-- (b) may be renewed for 1 year, by leave of the court or Registrar, before the warrant expires; and
-- (c) may be renewed more than once.
-
-(15.51.3) A note of every renewal must be endorsed on the distress warrant.
-
-(15.51.4) A warrant that has been renewed has effect and takes priority according to the time of its original issue.
-
-SR 1992/109 [r 611](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300809"></a>
-
-#### 15.52 Enforcement against firm
-
-(15.52.1) Enforcement in the case of a judgment or order against a firm may issue—
+(15.50.1) Enforcement in the case of a judgment or an order against a firm may issue—
 
 - (a) against any property of the partnership:
 - (b) against any person who has admitted in the proceeding that he or she was a partner when the cause of action arose, or who has been found liable as a partner:
@@ -7293,435 +7605,606 @@ SR 1992/109 [r 611](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) judgment was entered against the person on a summary judgment application where the person failed to serve a response or to file and serve a statement of defence; or
   - (ii) the person failed to appear at the hearing (if any).
 
-(15.52.2) A party who has obtained a judgment or order, and claims to be entitled to issue enforcement against any other person as a partner, may apply to the court for leave to do so, and the following provisions apply:
+(15.50.2) A party who has obtained a judgment or an order, and who claims to be entitled to issue enforcement against any other person as a partner, may apply to the court for leave to do so, and the following provisions apply:
 
 - (a) the party must give the alleged partner at least 3 working days’ notice of the application:
 - (b) the notice must be served on the alleged partner personally:
 - (c) on the hearing of the application, the court may, if liability is not disputed, give leave to issue enforcement:
 - (d) if liability is disputed, the court may order the issue of liability to be heard in any manner it thinks fit and may give all necessary directions for that purpose.
 
-(15.52.3) A judgment against a firm must not render liable, release, or otherwise affect any partner who was out of New Zealand when the summons was issued, unless that partner has been individually served with the summons.
+(15.50.3) A judgment against a firm must not render liable, release, or otherwise affect any partner who was out of New Zealand when the summons was issued, unless that partner has been individually served with the summons.
 
-(15.52.4) Rule 15.52.3 does not apply to a judgment against the property of the partnership.
+(15.50.4) [Rule 15.50.3](#DLM2300807) does not apply to a judgment against the property of the partnership.
 
-SR 1992/109 [r 612](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 612](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.52](#DLM2300809)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.50: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300808"></a>
+
+#### 15.51 Concurrent warrants to seize property
+
+(15.51.1) Warrants to seize property may be issued concurrently for enforcement in 1 or more courts.
+
+(15.51.2) The costs of more than 1 warrant to seize property must not be allowed except by order of the court or a Registrar.
+
+SR 1992/109 [r 613](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.53](#DLM2300810)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.51: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300809"></a>
+
+#### 15.52 Costs of warrants to seize property
+
+The costs of warrants to seize property, whether enforced, unenforced, or unproductive, must be allowed against the enforcement debtor unless—
+
+- (a) the court or a Registrar otherwise orders; or
+- (b) these rules provide otherwise.
+
+SR 1992/109 [r 614](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.54](#DLM2300811)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.52: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300810"></a>
 
-#### 15.53 Concurrent distress warrants
+#### 15.53 Holding over enforcement and withdrawing from possession
 
-(15.53.1) Distress warrants may be issued concurrently for enforcement in 1 or more courts.
+(15.53.1) At any time before enforcement, the enforcement creditor may require the bailiff to return the warrant to seize property to the court.
 
-(15.53.2) The costs of more than 1 distress warrant must not be allowed unless the court or Registrar gives leave.
+(15.53.2) If the enforcement creditor requests the bailiff to withdraw from possession,—
 
-SR 1992/109 [r 613](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) the enforcement creditor is, unless [rule 15.53.4](#DLM2300812) applies, treated as having abandoned the enforcement; and
+- (b) the bailiff must record that the warrant was withdrawn by request of the enforcement creditor.
+
+(15.53.3) If the request to withdraw is made in consequence of a claim under [rule 15.89](#DLM2300859) to the seized goods, the enforcement is treated as having been abandoned only in respect of the goods claimed.
+
+(15.53.4) The bailiff must record that the warrant was suspended by request of the enforcement creditor, if the enforcement creditor—
+
+- (a) requests the bailiff to withdraw from possession; and
+- (b) at the same time, authorises the bailiff to re-enter by filing an authority in [form 63](#DLM2300968) authenticated by the enforcement debtor.
+
+SR 1992/109 [r 615](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.55](#DLM2300812)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.53: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300811"></a>
 
-#### 15.54 Costs of distress warrants
+#### 15.54 Reissue of warrant to seize property
 
-The costs of distress warrants, whether enforced, unenforced, or unproductive, must be allowed against the enforcement debtor unless—
+(15.54.1) A warrant to seize property that has been returned or suspended under rule 15.53 may not be reissued until after the enforcement creditor applies to a Registrar to reissue the warrant.
 
-- (a) the court or Registrar otherwise directs; or
-- (b) these rules provide otherwise.
+(15.54.2) If an application is made to reissue a warrant,—
 
-SR 1992/109 [r 614](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) the Registrar must record the date and the precise time of the application; and
+- (b) for the purposes of [rules 15.47.3](#DLM2300803) and [15.48](#DLM2300804), the reissued warrant is treated as having been applied for at the time so recorded.
 
-<a id="DLM2300812"></a>
-
-#### 15.55 Holding over enforcement and withdrawing from possession
-
-(15.55.1) At any time before enforcement, the enforcement creditor may, in writing, require the bailiff to return the distress warrant to the court.
-
-(15.55.2) If the enforcement creditor requests the bailiff to withdraw from possession,—
-
-- (a) the enforcement creditor is, unless rule 15.55.4 applies, treated as having abandoned the enforcement; and
-- (b) the bailiff must mark the warrant as withdrawn by request of the enforcement creditor.
-
-(15.55.3) If the request to withdraw is made in consequence of a claim under [rule 15.93](#DLM2300864) to the seized goods, the enforcement is treated as having been abandoned only in respect of the goods claimed.
-
-(15.55.4) The bailiff must mark the warrant as suspended by request of the enforcement creditor, if the enforcement creditor—
-
-- (a) requests the bailiff to withdraw from possession; and
-- (b) at the same time, authorises the bailiff to re-enter by filing an authority in [form 63](#DLM2300968) signed by the enforcement debtor.
-
-SR 1992/109 [r 615](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300813"></a>
-
-#### 15.56 Reissue of distress warrant
-
-(15.56.1) A distress warrant that has been returned or suspended under [rule 15.55](#DLM2300812) may not be reissued until after the enforcement creditor applies in writing to the Registrar to reissue the warrant.
-
-(15.56.2) If application is made to reissue a warrant—
-
-- (a) the Registrar must note on the application and the warrant the date and the precise time of the application; and
-- (b) for the purposes of [rules 15.49.3](#DLM2300806) and [15.50](#DLM2300807), the reissued warrant is treated as having been applied for at the time so noted.
-
-(15.56.3) Nothing in this rule—
+(15.54.3) Nothing in this rule—
 
 - (a) prejudices any right of the enforcement creditor to apply for a fresh warrant; or
 - (b) authorises the reissue of a warrant that has been withdrawn, has expired, or has been superseded by the issue of a fresh warrant.
 
-SR 1992/109 [r 615](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 615](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.56](#DLM2300813)
 
-<a id="DLM2300814"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.57 Possession fees
+- Rule 15.54: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300812"></a>
+
+#### 15.55 Possession fees
 
 A possession fee is not payable if an enforcement is paid out at the time of seizure; but a possession fee is payable if the bailiff, out of necessity, has to place a person in possession of the goods even though enforcement is paid out on the same day.
 
-SR 1992/109 [r 616](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 616](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.57](#DLM2300814)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.55: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300813"></a>
+
+#### 15.56 Bailiff to make inventory
+
+(15.56.1) If goods are seized in enforcement, the bailiff or a Registrar must provide to the enforcement debtor—
+
+- (a) a sufficient inventory of the goods seized; and
+- (b) notice, in [form 64](#DLM2300969), of the time at which, and place where, the goods will be sold.
+
+(15.56.2) The inventory and notice must—
+
+- (a) be given or sent in any of the ways specified in [section 108A(1)(a) to (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act; or
+- (b) be left at the place where the goods were seized or sent by post addressed to the enforcement debtor at that place.
+
+(15.56.3) The inventory must be given or sent at the time, or immediately after, the goods are seized.
+
+(15.56.4) The notice must be given or sent at least 24 hours before the time fixed for the sale.
+
+SR 1992/109 [r 617](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.58](#DLM2300815)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.56: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300814"></a>
+
+#### 15.57 Accounts of sale
+
+If goods are sold under an enforcement, the bailiff must, at the request of the enforcement debtor, provide the enforcement debtor with a detailed account of the sale and the application of the proceeds.
+
+SR 1992/109 [r 618](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.59](#DLM2300816)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.57: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300815"></a>
 
-#### 15.58 Bailiff to make inventory
+#### 15.58 Bailiff to furnish statements to Registrar
 
-(15.58.1) If goods are seized in enforcement, the bailiff must give the enforcement debtor—
+(15.58.1) The bailiff must deliver to a Registrar immediately after seizure an inventory of all cheques, bills of exchange, promissory notes, bonds, and other securities for money seized or taken by the bailiff under a warrant to seize property.
 
-- (a) a sufficient inventory of the goods seized; and
-- (b) notice, in [form 64](#DLM2300969), of the time when, and place where, the goods will be sold.
-
-(15.58.2) The inventory and notice must—
-
-- (a) be given to the enforcement debtor personally; or
-- (b) be sent by post to the enforcement debtor’s place of residence; or
-- (c) if the enforcement debtor’s place of residence is not known, be left at the place where the goods were seized or sent by post addressed to the enforcement debtor at that place.
-
-(15.58.3) The inventory must be given or sent at the time, or immediately after, the goods are seized.
-
-(15.58.4) The notice must be given or sent at least 24 hours before the time fixed for the sale.
-
-SR 1992/109 [r 617](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300816"></a>
-
-#### 15.59 Accounts of sale
-
-If goods are sold under an enforcement, the bailiff must, at the request of the enforcement debtor, provide the enforcement debtor with a detailed written account of the sale and the application of the proceeds.
-
-SR 1992/109 [r 618](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300817"></a>
-
-#### 15.60 Bailiff to furnish statements to Registrar
-
-(15.60.1) The bailiff must deliver to the Registrar immediately after seizure an inventory of all cheques, bills of exchange, promissory notes, bonds, and other securities for money seized or taken by the bailiff under a distress warrant.
-
-(15.60.2) When returning a warrant after enforcement, the bailiff must also deliver with it—
+(15.58.2) When returning a warrant after enforcement, the bailiff must also provide—
 
 - (a) a copy of the inventory of the goods signed by the bailiff; and
 - (b) if the goods have been sold,—
   - (i) a statement setting out opposite each article the price realised at the sale; and
   - (ii) a balance sheet in respect of the proceeds of the warrant and expenses in [form 65](#DLM2300970).
 
-(15.60.3) If, after a diligent search, the bailiff cannot find any goods on which to levy, the bailiff must—
+(15.58.3) If, after a diligent search, the bailiff cannot find any goods to seize, the bailiff must report in [form 66](#DLM2300971) the outcome of the search.
 
-- (a) endorse on the warrant his or her return of insufficient goods and chattels in [form 66](#DLM2300971) and sign the warrant; and
-- (b) make a short report setting out the facts, as ascertained by him or her, on which the return is founded; and
-- (c) if there are goods protected by a bill of sale, give all available particulars of the bill of sale.
+(15.58.4) The Registrar must—
 
-(15.60.4) The Registrar must—
+- (a) require that the bailiff provide to the Registrar the various statements, reports, and balance sheets required by these rules, accompanied by vouchers for all disbursements; and
+- (b) examine those documents.
 
-- (a) require that the bailiff deliver to the Registrar the various statements, reports, and balance sheets required by these rules, accompanied by vouchers for all disbursements; and
-- (b) examine them.
+(15.58.5) A warrant returned in accordance with [rule 15.58.2](#DLM2300815) or [15.58.3](#DLM2300815) may not be enforced except under [rule 15.59](#DLM2300816).
 
-(15.60.5) A warrant returned in accordance with rule 15.60.2 or 15.60.3 may not be enforced except under [rule 15.61](#DLM2300818).
+SR 1992/109 [r 619(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.60](#DLM2300817)
 
-SR 1992/109 [r 619(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
 
-<a id="DLM2300818"></a>
+- Rule 15.58: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-#### 15.61 Court may order enforcement on returned distress warrant
+</details>
 
-(15.61.1) After a warrant is returned in accordance with [rule 15.60](#DLM2300817), the court may order that the warrant be enforced against any goods referred to or specified in the order, if satisfied that—
+<a id="DLM2300816"></a>
 
-- (a) there are reasonable grounds to believe that the enforcement debtor or any person on behalf of the enforcement debtor has control or possession of goods on which distress could have been levied under the warrant; and
+#### 15.59 Court may order enforcement on returned warrant to seize property
+
+(15.59.1) After a warrant is returned in accordance with [rule 15.58](#DLM2300815), the court may order that the warrant be enforced against any goods referred to or specified in the order, if satisfied that—
+
+- (a) there are reasonable grounds to believe that the enforcement debtor or any person on behalf of the enforcement debtor has control or possession of goods that could have been seized under the warrant; and
 - (b) no bankruptcy petition based on the enforcement or on the return has been filed.
 
-(15.61.2) If an order is made under rule 15.61.1, the warrant—
+(15.59.2) If an order is made under [rule 15.59.1](#DLM2300816), the warrant—
 
 - (a) continues in force for the purposes of the order; and
 - (b) has the same duration and the same priority in respect of enforcement as it had under these rules when it was originally issued.
 
-(15.61.3) Rule 15.61.1 does not apply to any warrant that would have expired under [rule 15.51](#DLM2300808).
+(15.59.3) [Rule 15.59.1](#DLM2300816) does not apply to any warrant that would have expired under [rule 15.49](#DLM2300806).
 
-SR 1992/109 [r 619(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 619(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.61](#DLM2300818)
 
-<a id="DLM2300819"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.62 Application for private sale
+- Rule 15.59: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.62.1) At least 48 hours’ notice must be given on any application under [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for an order that a sale under a distress warrant may be made other than by public auction.
+</details>
 
-(15.62.2) Notice must be served on the bailiff and on all other parties having an interest in the enforcement.
+<a id="DLM2300817"></a>
 
-(15.62.3) The court or a Registrar may direct that the costs of any party attending be paid by any other party, or otherwise as the court or Registrar thinks fit in the interests of justice.
+#### 15.60 Application for private sale
 
-SR 1992/109 [r 620](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(15.60.1) At least 48 hours’ notice must be given on any application under [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for an order that a sale under a warrant to seize property may be made other than by public auction.
 
-### Attachment orders
+(15.60.2) Notice must be served on the bailiff and on all other parties having an interest in the enforcement.
 
-<a id="DLM2300821"></a>
+(15.60.3) The court or a Registrar may direct that the costs of any party attending be paid by any other party, or otherwise as the court or Registrar thinks fit in the interests of justice.
 
-#### 15.63 Attachment orders
+SR 1992/109 [r 620](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.62](#DLM2300819)
 
-An attachment order made under [section 84G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 67](#DLM2300972).
+<details><summary>Amendment history</summary>
 
-SR 1992/109 [r 621](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- Rule 15.60: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Delivery of chattels
 
-<a id="DLM2300823"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.64 Warrant for recovery of chattels
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.64.1) A plaintiff who has obtained a judgment or order for the delivery of specific chattels may apply to the Registrar in [form 61](#DLM2300966).
+</details>
 
-(15.64.2) On receiving the application, the Registrar may issue a warrant in [form 68](#DLM2300973) to the bailiff requiring that the bailiff demand and seize the specific chattels (if they can be found) and deliver them to the plaintiff.
+<a id="DLM2300818"></a>
 
-SR 1992/109 [r 622](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+#### 15.61 Warrant for recovery of chattels
 
-<a id="DLM2300824"></a>
+(15.61.1) A plaintiff who has obtained a judgment or an order for the delivery of specific chattels may apply to a Registrar in [form 61A](#DLM6095916).
 
-#### 15.65 Warrant of committal
+(15.61.2) On receiving the application, the Registrar may issue a warrant in [form 68](#DLM2300973) to the bailiff requiring that the bailiff demand and seize the specific chattels (if they can be found) and deliver them to the plaintiff.
 
-Any application for a warrant of committal to enforce a judgment or order for the delivery of specific chattels must be made and dealt with in accordance with [rules 15.70](#DLM2300831) and [15.71](#DLM2300834).
+SR 1992/109 [r 622](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.64](#DLM2300823)
 
-SR 1992/109 [r 623](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
 
-<a id="DLM2300825"></a>
+- Rule 15.61: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-#### 15.66 Distress warrant for value of chattels and for damages, etc
+</details>
 
-(15.66.1) A plaintiff may apply to the court on notice to fix the value of the chattels if the court has not fixed the value at the hearing.
+<a id="DLM2300819"></a>
 
-(15.66.2) If possession has not been obtained under a warrant issued under [rule 15.64](#DLM2300823), the Registrar may, once the value of the chattels has been fixed, issue a distress warrant, in [form 69](#DLM2300974), to recover—
+#### 15.62 Warrant of committal
+
+Any application for a warrant of committal to enforce a judgment or an order for the delivery of specific chattels must be made and dealt with in accordance with [rules 15.66](#DLM2300825) and [15.67](#DLM2300826).
+
+SR 1992/109 [r 623](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.65](#DLM2300824)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.62: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300821"></a>
+
+#### 15.63 Warrant to seize property for value of chattels and for damages, etc
+
+(15.63.1) A plaintiff may apply to the court on notice to fix the value of chattels if the court has not fixed the value at the hearing.
+
+(15.63.2) If possession of chattels has not been obtained under a warrant issued under [rule 15.61](#DLM2300818), a Registrar may, once the value of the chattels has been fixed, issue a warrant to seize property in an approved form, to recover—
 
 - (a) the value fixed for the chattels; and
 - (b) any costs and damages awarded at the hearing for detention (unless separate enforcement has been issued).
 
-(15.66.3) Rule 15.66.2 does not prejudice the right of the plaintiff to obtain enforcement, concurrently or at any earlier or later time, for the plaintiff’s costs of suit and any damages awarded to the plaintiff for the detention of the goods.
+(15.63.3) [Rule 15.63.2](#DLM2300821) does not prejudice the right of the plaintiff to obtain enforcement, concurrently or at any earlier or later time, for the plaintiff’s costs of suit and any damages awarded to the plaintiff for the detention of the chattels.
 
-SR 1992/109 [r 624](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 624](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.66](#DLM2300825)
 
-<a id="DLM2300826"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.67 Where possession ordered to be taken until security given
+- Rule 15.63: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.67.1) The bailiff must make an inventory and appraisement of goods that the bailiff has taken possession of under any warrant that—
+</details>
+
+<a id="DLM2300823"></a>
+
+#### 15.64 Where possession ordered to be taken until security given
+
+(15.64.1) The bailiff must make an inventory and appraisement of goods that the bailiff has taken possession of under any warrant that—
 
 - (a) directs the bailiff to take possession of the goods until security is given by some party for the safe keeping of the goods, or for the payment of their value in default of safe keeping; but
 - (b) does not specify the amount of security.
 
-(15.67.2) The amount that the bailiff may receive as a deposit under rule 15.67.3 is—
+(15.64.2) The amount that the bailiff may receive as a deposit under [rule 15.64.3](#DLM2300823) is—
 
 - (a) the amount of the appraisement; or
-- (b) the amount approved by the Registrar as sufficient security for—
+- (b) the amount approved by a Registrar as sufficient security for—
   - (i) the safe keeping of the goods; and
   - (ii) delivering possession of the goods on request.
 
-(15.67.3) On receiving the deposit, the bailiff must relinquish possession of the goods on the condition that the goods must be redelivered to the bailiff on request or held to abide the order of the court.
+(15.64.3) On receiving the deposit, the bailiff must relinquish possession of the goods on the condition that the goods must be redelivered to the bailiff on request or held to abide the order of the court.
 
-SR 1992/109 [r 625](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 625](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.67](#DLM2300826)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.64: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Recovery of land
 
-<a id="DLM2300828"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.68 Issue of warrant
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-The Registrar may, on receipt of an application made in [form 61](#DLM2300966), issue a warrant for the recovery of land after the expiry of the day on which the defendant is required, by the judgment, to give possession of the land.
+</details>
 
-SR 1992/109 [r 626](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<a id="DLM2300824"></a>
 
-<a id="DLM2300829"></a>
+#### 15.65 Warrant to recover land
 
-#### 15.69 Form of warrant
+(15.65.1) A plaintiff or judgment creditor who has obtained a judgment or an order for the recovery of land may apply to a Registrar in [form 61B](#DLM6095917) for a warrant to recover the land.
 
-(15.69.1) A warrant in respect of an order made under [section 31(1)(a), (b), or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be made in [form 70](#DLM2300975).
+(15.65.2) The Registrar may issue a warrant in form 70 for the recovery of land after the expiry of the day on which the defendant is required, by the judgment, to give possession of the land.
 
-(15.69.2) An amount due under a judgment given in the proceeding for rent, mesne profits, damages, or costs may be recovered under a warrant in [form 70](#DLM2300975) or by distress warrant.
+(15.65.3) An amount due under a judgment given in the proceeding for rent, mesne profits, damages, or costs may be recovered under a warrant in [form 70](#DLM2300975) or by a warrant to seize property.
 
-SR 1992/109[r 627](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 2009/257 [rr 15.68](#DLM2300828), [15.69](#DLM2300829)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.65: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Warrant of committal
 
-<a id="DLM2300831"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.70 Judgment or order enforceable by committal
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.70.1) This rule applies to a judgment or order that is—
+</details>
+
+<a id="DLM2300825"></a>
+
+#### 15.66 Judgment or order enforceable by committal
+
+(15.66.1) This rule applies to a judgment or an order that is—
 
 - (a) enforceable by committal; and
 - (b) made for the benefit of one party (the **applicant**) against another party (the **respondent**); and
 - (c) in the nature of an injunction.
 
-(15.70.2) The Registrar must issue a copy of the judgment or order endorsed with a notice in [form 71](#DLM2300976)—
+(15.66.2) The Registrar must issue a copy of the judgment or order endorsed with a notice in [form 71](#DLM2300976)—
 
 - (a) at the time the judgment or order is drawn up; or
 - (b) in any other case, at the request of the applicant.
 
-(15.70.3) The endorsed copy of the judgment or order must be served on the respondent in the manner required under [rule 3.44.2](#DLM2300412) (personal service).
+(15.66.3) The endorsed copy of the judgment or order must be served on the respondent in the manner required under [rule 3.44.2](#DLM2300412) (personal service).
 
-SR 1992/109 [r 628(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 628(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.70](#DLM2300831)
 
-<a id="DLM2300834"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.71 Application for warrant of committal
+- Rule 15.66: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.71.1) If the respondent fails to obey the judgment or order referred to in [rule 15.70](#DLM2300831),—
+</details>
 
-- (a) the Registrar, at the request of the applicant, must issue a notice in [form 72](#DLM2300977) not less than 2 working days after the date of service of the endorsed copy of the judgment or order, unless the Judge gives leave for the notice to be issued sooner; and
+<a id="DLM2300826"></a>
+
+#### 15.67 Application for warrant of committal
+
+(15.67.1) If the respondent fails to obey the judgment or order referred to in [rule 15.66](#DLM2300825),—
+
+- (a) a Registrar, at the request of the applicant, must issue a notice in [form 72](#DLM2300977) not less than 2 working days after the date of service of the endorsed copy of the judgment or order, unless the Judge gives leave for the notice to be issued sooner; and
 - (b) the notice must be served on the respondent in the manner required under [rule 3.44.2](#DLM2300412) (personal service).
 
-(15.71.2) On the day named in the notice, the Judge may order a warrant of committal to be issued if satisfied that—
+(15.67.2) On the day named in the notice, the Judge may order a warrant of committal to be issued if satisfied that—
 
 - (a) the respondent has failed to obey the judgment or order; and
 - (b) if the respondent does not appear, the endorsed copy of the judgment or order and the notice have been served on the respondent.
 
-(15.71.3) The order for the issue of the warrant must be in [form 73](#DLM2300978), and the warrant, which must be signed by the Registrar, must be in [form 74](#DLM2300979).
+(15.67.3) The order for the issue of the warrant must be in [form 73](#DLM2300978), and the warrant, which must be signed by the Registrar, must be in [form 74](#DLM2300979).
 
-(15.71.4) A copy of the order must be served on the respondent either before or at the time the warrant is executed, unless the Judge otherwise orders.
+(15.67.4) A copy of the order must be served on the respondent either before or at the time the warrant is executed, unless the Judge otherwise orders.
 
-SR 1992/109 [r 628(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 628(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.71](#DLM2300834)
 
-<a id="DLM2300835"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.72 Discharge of person in custody
+- Rule 15.67: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.72.1) A person in custody under a warrant who wishes to apply for discharge must—
+</details>
+
+<a id="DLM2300828"></a>
+
+#### 15.68 Discharge of person in custody
+
+(15.68.1) A person in custody under a warrant who wishes to apply for discharge must—
 
 - (a) file an affidavit specifying the grounds on which he or she applies for discharge; and
 - (b) not less than 24 hours before the application is made, serve on the party (if any) at whose instance the warrant of committal was issued a copy of the affidavit and a notice of his or her intention to make the application.
 
-(15.72.2) If the order of committal directs that the application for discharge must be made to the Judge, it may be made at any place appointed by the Judge.
+(15.68.2) If the order of committal directs that the application for discharge must be made to the Judge, it may be made at any place appointed by the Judge.
 
-(15.72.3) If the order of committal does not direct that the application must be made to the Judge, it may be made to a Registrar.
+(15.68.3) If the order of committal does not direct that the application must be made to the Judge, it may be made to a Registrar.
 
-(15.72.4) The order for discharge must be in [form 75](#DLM2300980).
+(15.68.4) The order for discharge must be in [form 75](#DLM2300980).
 
-SR 1992/109 [r 629](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 629](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.72](#DLM2300835)
 
-<a id="DLM2300836"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.73 Release on bail pending hearing of application for discharge from custody
+- Rule 15.68: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.73.1) A person intending to apply for discharge from custody under [rule 15.72.1](#DLM2300835) may, at the time the affidavit under rule 15.72.1(a) is filed, apply to the Judge to be released on bail pending the hearing of the application for discharge from custody.
+</details>
 
-(15.73.2) An application under rule 15.73.1 must be served on the party (if any) at whose instance the warrant of committal was issued at the same time as the affidavit under [rule 15.72.1(a)](#DLM2300835) is served.
+<a id="DLM2300829"></a>
 
-(15.73.3) The order for release on bail under this rule may be made subject to any conditions that the Judge may impose.
+#### 15.69 Release on bail pending hearing of application for discharge from custody
 
-SR 1992/109 [r 630](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(15.69.1) A person intending to apply for discharge from custody under [rule 15.68.1](#DLM2300828) may, at the time the affidavit under rule 15.68.1(a) is filed, apply to the Judge to be released on bail pending the hearing of the application for discharge from custody.
+
+(15.69.2) An application under [rule 15.69.1](#DLM2300829) must be served on the party (if any) at whose instance the warrant of committal was issued at the same time as the affidavit under [rule 15.68.1(a)](#DLM2300828) is served.
+
+(15.69.3) The order for release on bail under this rule may be made subject to any conditions that the Judge may impose.
+
+SR 1992/109 [r 630](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.73](#DLM2300836)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.69: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Garnishee proceedings
 
-<a id="DLM2300838"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.74 Interpretation
+- Heading: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-In [rules 15.75 to 15.92](#DLM2300845), unless the context otherwise requires,—
+</details>
 
-**judgment creditor** means a person who has obtained a judgment or order for the payment of money
+<a id="DLM2300831"></a>
 
-**judgment debtor** means the person against whom a judgment or order for the payment of money has been made
+#### 15.70 Interpretation
+
+In [rules 15.71 to 15.88](#DLM2300834), unless the context otherwise requires,—
+
+**judgment creditor** means a person who has obtained a judgment or an order for the payment of money
+
+**judgment debtor** means the person against whom a judgment or an order for the payment of money has been made
 
 **sub-debtor** means a person against whom a garnishee order is made or sought in respect of any debt owing from the sub-debtor to the judgment debtor.
 
-SR 1992/109 [r 631](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 631](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.74](#DLM2300838)
 
-<a id="DLM2300845"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.75 Garnishee proceeding
+- Rule 15.70: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-A judgment creditor may take a garnishee proceeding in accordance with [rules 15.76 to 15.92](#DLM2300846) in the court in which that person has judgment.
+</details>
 
-SR 1992/109 [r 631](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<a id="DLM2300834"></a>
 
-<a id="DLM2300846"></a>
+#### 15.71 Garnishee proceeding
 
-#### 15.76 Where debt exceeds $200,000
+A judgment creditor may take a garnishee proceeding in accordance with [rules 15.72 to 15.88](#DLM2300835).
+
+SR 1992/109 [r 631](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.75](#DLM2300845)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.71: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300835"></a>
+
+#### 15.72 Where debt exceeds $200,000
 
 A garnishee proceeding may be taken even if the amount of debt owing or accruing from the sub-debtor to the judgment debtor exceeds $200,000.
 
-SR 1992/109 [r 632](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 632](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.76](#DLM2300846)
 
-<a id="DLM2300847"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.77 Starting proceeding
+- Rule 15.72: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.77.1) A garnishee proceeding is started by the judgment creditor filing an affidavit in [form 76](#DLM2300981) in the court in which he or she has the judgment or order.
+</details>
 
-(15.77.2) On the filing of the affidavit, the Registrar must issue a garnishee summons to the sub-debtor in [form 77](#DLM2300982) and a notice to the judgment debtor in [form 78](#DLM2300983).
+<a id="DLM2300836"></a>
 
-SR 1992/109 [r 633](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+#### 15.73 Starting proceeding
 
-<a id="DLM2300848"></a>
+(15.73.1) A garnishee proceeding is started by the judgment creditor filing an affidavit in [form 76](#DLM2300981).
 
-#### 15.78 Service and effect of service
+(15.73.2) On the filing of the affidavit, the Registrar must issue a garnishee summons to the sub-debtor in form 77 and a notice to the judgment debtor in [form 78](#DLM2300983).
 
-(15.78.1) At least 15 working days before the day of the hearing,—
+SR 1992/109 [r 633](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.77](#DLM2300847)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.73: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300838"></a>
+
+#### 15.74 Service and effect of service
+
+(15.74.1) At least 15 working days before the day of the hearing,—
 
 - (a) the summons must be served on the sub-debtor personally; and
 - (b) the notice must be served on the judgment debtor personally.
 
-(15.78.2) When it is served on the sub-debtor, the summons binds in the hands of the sub-debtor as much of the debt owing or accruing from the sub-debtor to the judgment creditor as will satisfy—
+(15.74.2) When it is served on the sub-debtor, the summons binds in the hands of the sub-debtor as much of the debt owing or accruing from the sub-debtor to the judgment creditor as will satisfy—
 
 - (a) the debt due under the judgment or order; and
 - (b) the costs entered on the summons.
 
-SR 1992/109 [r 634](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 634](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.78](#DLM2300848)
 
-<a id="DLM2300849"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.79 Statement to be filed by sub-debtor in respect of deposit or other accounts
+- Rule 15.74: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.79.1) This rule applies if—
+</details>
+
+<a id="DLM2300845"></a>
+
+#### 15.75 Statement to be filed by sub-debtor in respect of deposit or other accounts
+
+(15.75.1) This rule applies if—
 
 - (a) the debt alleged to be due from the sub-debtor comprises a sum that—
   - (i) stands to the credit of the judgment debtor with the sub-debtor; and
   - (ii) is on deposit with the sub-debtor or is held by the sub-debtor in a current or other account (for example, a deposit account); and
 - (b) it is a condition of the deposit or account that a deposit book, receipt for money paid, or other like document must be produced before any money is withdrawn.
 
-(15.79.2) When this rule applies, the sub-debtor must, as soon as practicable after being served with the summons, and at least 3 working days before the date of hearing,—
+(15.75.2) When this rule applies, the sub-debtor must, as soon as practicable after being served with the summons, and at least 3 working days before the date of hearing,—
 
 - (a) file a statement in [form 79](#DLM2300984) in the court office; and
 - (b) serve that statement on the judgment creditor and the judgment debtor.
 
-SR 1992/109 [r 635](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 635](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.79](#DLM2300849)
 
-<a id="DLM2300850"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.80 Payment into court by sub-debtor
+- Rule 15.75: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.80.1) The sub-debtor may, at any time before the day of the hearing, pay into court—
+</details>
+
+<a id="DLM2300846"></a>
+
+#### 15.76 Payment into court by sub-debtor
+
+(15.76.1) The sub-debtor may, at any time before the day of the hearing, pay into court—
 
 - (a) the amount admitted to be due from the sub-debtor to the judgment debtor; or
 - (b) if the amount admitted is more than sufficient to satisfy the amount due under the judgment or order and the costs entered on the summons, a sum sufficient to satisfy that amount and those costs.
 
-(15.80.2) The sub-debtor is treated as having been discharged from the proceeding if—
+(15.76.2) The sub-debtor is treated as having been discharged from the proceeding if—
 
-- (a) the amount admitted to be due from the sub-debtor to the judgment debtor is less than the amount claimed owing under the summons; and
+- (a) the amount admitted to be due from the sub-debtor to the judgment debtor is less than the amount claimed to be owing under the summons; and
 - (b) the judgment creditor files in the court and serves on the judgment debtor and sub-debtor a notice that the judgment creditor accepts the amount.
 
-SR 1992/109 [r 636](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 636](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.80](#DLM2300850)
 
-<a id="DLM2300851"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.81 Payment out of court of money paid by sub-debtor
+- Rule 15.76: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.81.1) Money paid into court by the sub-debtor may be paid out to the judgment creditor before the day of hearing by the Registrar on production of the written consent of the judgment debtor.
+</details>
 
-(15.81.2) In the absence of the judgment debtor’s written consent, the court may, on the day of the hearing, after hearing the judgment creditor and the judgment debtor, if they appear, make any order in the proceedings, including an order for costs, that it thinks fit in the interests of justice.
+<a id="DLM2300847"></a>
 
-SR 1992/109 [r 637](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+#### 15.77 Payment out of court of money paid by sub-debtor
 
-<a id="DLM2300852"></a>
+(15.77.1) Money paid into court by the sub-debtor may be paid out to the judgment creditor before the day of hearing by a Registrar on production of the written consent of the judgment debtor.
 
-#### 15.82 Garnishee order where sub-debtor does not pay into court or appear
+(15.77.2) In the absence of the judgment debtor’s written consent, the court may, on the day of the hearing, after hearing the judgment creditor and the judgment debtor, if they appear, make any order in the proceedings, including an order for costs, that it thinks fit in the interests of justice.
 
-(15.82.1) The court may make an order under rule 15.82.2 if—
+SR 1992/109 [r 637](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.81](#DLM2300851)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.77: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300848"></a>
+
+#### 15.78 Garnishee order where sub-debtor does not pay into court or appear
+
+(15.78.1) The court may make an order under [rule 15.78.2](#DLM2300848) if—
 
 - (a) the sub-debtor does not, before the day of the hearing, pay into court—
   - (i) the amount admitted to be due from the sub-debtor to the judgment debtor or an amount sufficient to satisfy that part of the judgment or order that is unsatisfied; and
@@ -7729,438 +8212,664 @@ SR 1992/109 [r 637](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) the sub-debtor does not, on the day of the hearing, appear and dispute the debt alleged to be due from the sub-debtor to the judgment debtor; and
 - (c) the judgment debtor does not appear on the day of the hearing and show cause to the contrary.
 
-(15.82.2) If rule 15.82.1 applies, the court may order the sub-debtor to pay the judgment creditor—
+(15.78.2) If [rule 15.78.1](#DLM2300848) applies, the court may order the sub-debtor to pay the judgment creditor—
 
 - (a) the amount due from the sub-debtor to the judgment debtor or an amount sufficient to satisfy the judgment or order against the judgment debtor; and
 - (b) costs.
 
-(15.82.3) A garnishee order made under this rule—
+(15.78.3) A garnishee order made under this rule—
 
 - (a) must be entered in the court records:
 - (b) may be enforced as a judgment of the court.
 
-SR 1992/109 [r 638](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 638](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.82](#DLM2300852)
 
-<a id="DLM2300853"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.83 Order in other cases
+- Rule 15.78: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.83.1) A sub-debtor who wishes to dispute liability must, within 5 working days after the service of the summons on the sub-debtor inclusive of the day of service,—
+</details>
+
+<a id="DLM2300849"></a>
+
+#### 15.79 Order in other cases
+
+(15.79.1) A sub-debtor who wishes to dispute liability must, within 5 working days after the service of the summons on the sub-debtor inclusive of the day of service,—
 
 - (a) file, without fee, in the court office a notice in [form 80](#DLM2300985); and
 - (b) serve a copy of the notice on the judgment creditor and the judgment debtor.
 
-(15.83.2) If notice has been given to the judgment creditor under rule 15.83.1 or the amount paid into court under [rule 15.80](#DLM2300850) is not accepted, the court may, after hearing the judgment creditor, the sub-debtor, and the judgment debtor, or any of them that appear, make an order referred to in rule 15.83.3.
+(15.79.2) If notice has been given to the judgment creditor under [rule 15.79.1](#DLM2300849) or the amount paid into court under [rule 15.76](#DLM2300846) is not accepted, the court may, after hearing the judgment creditor, the sub-debtor, and the judgment debtor, or any of them that appear, make an order referred to in [rule 15.79.3](#DLM2300849).
 
-(15.83.3) The court may—
+(15.79.3) The court may—
 
 - (a) determine the liability of the sub-debtor, and make any order as to the payment to the judgment creditor of any sum found to be due from the sub-debtor to the judgment debtor, and costs, that it thinks fit in the interests of justice; or
-- (b) order that any issue necessary for determining the question of the liability of the sub-debtor be tried in a manner that the court thinks fit, and direct which of the persons interested, including any third person referred to in rule [15.84](#DLM2300854), is to be the plaintiff and which is to be the defendant; or
+- (b) order that any issue necessary for determining the question of the liability of the sub-debtor be tried in a manner that the court thinks fit, and direct which of the persons interested, including any third person referred to in [rule 15.80](#DLM2300850), is to be the plaintiff and which is to be the defendant; or
 - (c) order that the judgment creditor be at liberty to sue the sub-debtor for—
   - (i) the amount alleged to be due by the sub-debtor to the judgment debtor, if the amount alleged is less than the judgment debt; or
   - (ii) the amount of the judgment debt with costs of suit, if the amount alleged to be due by the sub-debtor or to the judgment creditor is greater than the judgment debt.
 
-(15.83.4) An order for payment made under this rule may be enforced as a judgment of the court.
+(15.79.4) An order for payment made under this rule may be enforced as a judgment of the court.
 
-(15.83.5) No order may be made under this rule if the sub-debtor disputes the debt and the debt claimed exceeds $200,000.
+(15.79.5) No order may be made under this rule if the sub-debtor disputes the debt and the debt claimed exceeds $200,000.
 
-(15.83.6) At any time before the hearing, the sub-debtor may apply to the court for an order that—
+(15.79.6) At any time before the hearing, the sub-debtor may apply to the court for an order that—
 
 - (a) the garnishee proceeding be transferred, under [Part 3](#DLM2300331), to a court in which it could have been started if it were a proceeding brought against the sub-debtor by the judgment debtor to recover the debt; or
-- (b) the garnishee proceeding be referred to the Registrar of any court for inquiry and report under [rules 3.75](#DLM2300460) and [3.76](#DLM2300461).
+- (b) the garnishee proceeding be referred to a Registrar for inquiry and report under [rules 3.75](#DLM2300460) and [3.76](#DLM2300461).
 
-(15.83.7) The court may make any order in respect of an application under rule 15.83.6 that it thinks fit in the interests of justice.
+(15.79.7) The court may make any order in respect of an application under [rule 15.79.6](#DLM2300849) that it thinks fit in the interests of justice.
 
-SR 1992/109 [r 639](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 639](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.83](#DLM2300853)
 
-<a id="DLM2300854"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.84 Where debt stated to belong to third party
+- Rule 15.79: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.84.1) If it is suggested in a garnishee proceeding that the debt belongs to or is claimed by a third person, or that a third person has or claims to have a lien or charge on it, the court may order the third person to appear and state the nature and particulars of his or her claim to the debt.
+</details>
 
-(15.84.2) After hearing the third person, if that third person appears, the court may—
+<a id="DLM2300850"></a>
+
+#### 15.80 Where debt stated to belong to third party
+
+(15.80.1) If it is suggested in a garnishee proceeding that the debt belongs to or is claimed by a third person, or that a third person has or claims to have a lien or charge on it, the court may order the third person to appear and state the nature and particulars of his or her claim to the debt.
+
+(15.80.2) After hearing the third person, if that third person appears, the court may—
 
 - (a) bar the claim of the third person; or
 - (b) order an issue to be heard between the third person and the judgment creditor; or
 - (c) make any other order, including an order for costs, that it thinks fit in the interests of justice.
 
-SR 1992/109 [r 640](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 640](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.84](#DLM2300854)
 
-<a id="DLM2300855"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.85 Garnishee orders in respect of deposit and other accounts
+- Rule 15.80: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.85.1) This rule applies if—
+</details>
+
+<a id="DLM2300851"></a>
+
+#### 15.81 Garnishee orders in respect of deposit and other accounts
+
+(15.81.1) This rule applies if—
 
 - (a) a garnishee order is sought in respect of a sum that—
   - (i) stands to the credit of the judgment debtor with the sub-debtor (for example, a bank or savings bank); and
   - (ii) is on deposit with the sub-debtor or held by the sub-debtor in a current or other account (for example, a deposit account); and
 - (b) it is a condition of the deposit or account that a document must be produced before any money is withdrawn.
 
-(15.85.2) If it appears to the court that any document must be produced, the court may, by order in [form 81](#DLM2300986), require any person (including the judgment debtor) who has possession or knows the whereabouts of the document to—
+(15.81.2) If it appears to the court that any document must be produced, the court may, by order in form 81, require any person (including the judgment debtor) who has possession or knows the whereabouts of the document to—
 
 - (a) deliver it to the court within 5 working days after the date of service of the order on that person or within any other time that the court specifies in the order; or
 - (b) disclose its whereabouts to the court within that time.
 
-(15.85.3) The judgment creditor may apply without notice for an order under rule 15.85.2.
+(15.81.3) The judgment creditor may apply without notice for an order under [rule 15.81.2](#DLM2300851).
 
-(15.85.4) A person against whom an order is made under rule 15.85.2 must, within 5 working days after the date of service of the order,—
+(15.81.4) A person against whom an order is made under [rule 15.81.2](#DLM2300851) must, within 5 working days after the date of service of the order,—
 
 - (a) file in court an affidavit in [form 82](#DLM2300987); and
 - (b) serve a copy of the affidavit on the judgment creditor.
 
-(15.85.5) The Registrar, subject to any directions of the court, must—
+(15.81.5) The Registrar, subject to any directions of the court, must—
 
-- (a) produce to the sub-debtor any document delivered to the court under rule 15.85.2; and
+- (a) produce to the sub-debtor any document delivered to the court under [rule 15.81.2](#DLM2300851); and
 - (b) retain the document until the garnishee proceeding is disposed of, unless the sub-debtor pays into court the full amount in respect of which an order is sought.
 
-SR 1992/109 [r 641](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 641](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.85](#DLM2300855)
 
-<a id="DLM2300856"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.86 Discharge of sub-debtor as against judgment debtor
+- Rule 15.81: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.86.1) Payment made by or enforcement levied on the sub-debtor under a garnishee proceeding is a valid discharge to the sub-debtor (to the amount paid or levied), as against the judgment debtor, even if the proceeding is later set aside or the judgment or order is reversed.
+</details>
 
-(15.86.2) However, rule 15.86.1 does not apply to the payment or enforcement of costs ordered to be paid by the sub-debtor personally.
+<a id="DLM2300852"></a>
 
-SR 1992/109 [r 642](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+#### 15.82 Discharge of sub-debtor as against judgment debtor
 
-<a id="DLM2300857"></a>
+(15.82.1) Payment made by or enforcement levied on the sub-debtor under a garnishee proceeding is a valid discharge to the sub-debtor (to the amount paid or levied), as against the judgment debtor, even if the proceeding is later set aside or the judgment or order is reversed.
 
-#### 15.87 Court may refuse order
+(15.82.2) However, [rule 15.82.1](#DLM2300852) does not apply to the payment or enforcement of costs ordered to be paid by the sub-debtor personally.
 
-(15.87.1) The court may hear evidence about the circumstances of the judgment debtor.
+SR 1992/109 [r 642](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.86](#DLM2300856)
 
-(15.87.2) If it appears to the court that the judgment debtor reasonably requires all or part of the money sought to be attached for the maintenance and support of the judgment debtor and his or her family, the court may—
+<details><summary>Amendment history</summary>
+
+- Rule 15.82: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300853"></a>
+
+#### 15.83 Court may refuse order
+
+(15.83.1) The court may hear evidence about the circumstances of the judgment debtor.
+
+(15.83.2) If it appears to the court that the judgment debtor reasonably requires all or part of the money sought to be attached for the maintenance and support of the judgment debtor and his or her family, the court may—
 
 - (a) refuse to make a garnishee order; and
 - (b) make an order as to the disposal of any money paid.
 
-(15.87.3) The court may refuse to make a garnishee order if, in its opinion, the amount to be recovered or the debt sought to be attached is too small.
+(15.83.3) The court may refuse to make a garnishee order if, in its opinion, the amount to be recovered or the debt sought to be attached is too small.
 
-SR 1992/109 [r 643](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 643](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.87](#DLM2300857)
 
-<a id="DLM2300858"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.88 Where money due by sub-debtor under judgment or order
+- Rule 15.83: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.88.1) This rule applies to any amount due from the sub-debtor to the judgment debtor under a judgment or order obtained by the judgment debtor against the sub-debtor.
+</details>
 
-(15.88.2) The sub-debtor, unless the court otherwise orders, is not liable to pay the judgment creditor the amount due from the sub-debtor to the judgment debtor by any larger instalments than those that the sub-debtor is liable to pay to the judgment debtor under the judgment or order.
+<a id="DLM2300854"></a>
 
-(15.88.3) The Registrar must enter in the court records relating to the judgment or order a note of—
+#### 15.84 Where money due by sub-debtor under judgment or order
+
+(15.84.1) This rule applies to any amount due from the sub-debtor to the judgment debtor under a judgment or an order obtained by the judgment debtor against the sub-debtor.
+
+(15.84.2) The sub-debtor, unless the court otherwise orders, is not liable to pay the judgment creditor the amount due from the sub-debtor to the judgment debtor by any larger instalments than those that the sub-debtor is liable to pay to the judgment debtor under the judgment or order.
+
+(15.84.3) The Registrar must enter in the court records relating to the judgment or order a note of—
 
 - (a) the amounts paid or ordered to be paid by the sub-debtor in the garnishee proceeding, other than costs ordered to be paid by the sub-debtor personally:
 - (b) any costs that the sub-debtor may, by order of the court, deduct from the amount due from the sub-debtor to the judgment debtor.
 
-SR 1992/109 [r 644](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 644](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.88](#DLM2300858)
 
-<a id="DLM2300859"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.89 Money in court
+- Rule 15.84: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.89.1) If money is standing to the credit of the judgment debtor in any court, the judgment creditor—
+</details>
+
+<a id="DLM2300855"></a>
+
+#### 15.85 Money in court
+
+(15.85.1) If money is standing to the credit of the judgment debtor in any court, the judgment creditor—
 
 - (a) cannot take a garnishee proceeding in respect of that money; but
-- (b) may apply to the court on notice for an order that the money, or the amount of it necessary to satisfy the judgement debt and costs, be paid to the judgment creditor.
+- (b) may apply to the court on notice for an order that the money, or the amount of it necessary to satisfy the judgment debt and costs, be paid to the judgment creditor.
 
-(15.89.2) On receipt of notice of the application, the Registrar must retain the money in court until the application has been heard.
+(15.85.2) On receipt of notice of the application, the Registrar must retain the money in court until the application has been heard.
 
-(15.89.3) On the hearing of the application, the court—
+(15.85.3) On the hearing of the application, the court—
 
 - (a) may make any order as to the money in court that it thinks fit in the interests of justice; and
-- (b) must have regard to the matters mentioned in [rule 15.87](#DLM2300857).
+- (b) must have regard to the matters mentioned in [rule 15.83](#DLM2300853).
 
-(15.89.4) A note of the order must be made in the court records relating to the money standing to the credit of the judgment debtor.
+(15.85.4) A note of the order must be made in the court records relating to the money standing to the credit of the judgment debtor.
 
-SR 1992/109 [r 645](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 645](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.89](#DLM2300859)
 
-<a id="DLM2300860"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.90 Debts owing by firm
+- Rule 15.85: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-[Rules 15.76 to 15.92](#DLM2300846) apply to debts owing by or accruing from a firm carrying on business in New Zealand, although 1 or more members of the firm may be resident outside New Zealand.
+</details>
 
-SR 1992/109 [r 646](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<a id="DLM2300856"></a>
 
-<a id="DLM2300861"></a>
+#### 15.86 Debts owing by firm
 
-#### 15.91 Costs
+[Rules 15.72 to 15.88](#DLM2300835) apply to debts owing by or accruing from a firm carrying on business in New Zealand, although 1 or more members of the firm may be resident outside New Zealand.
 
-(15.91.1) The court may award costs to any sub-debtor attending under [rules 15.76 to 15.92](#DLM2300846), or attending to give evidence under [rules 3.24 to 3.30](#DLM2300375).
+SR 1992/109 [r 646](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.90](#DLM2300860)
 
-(15.91.2) If, within a reasonable time, the judgment creditor fails to give notice under [rule 15.80.2(b)](#DLM2300850), the court may award the sub-debtor the costs incurred by the sub-debtor at the hearing.
+<details><summary>Amendment history</summary>
 
-(15.91.3) The court may also award costs to a judgment debtor attending to give evidence in a garnishee proceeding—
+- Rule 15.86: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300857"></a>
+
+#### 15.87 Costs
+
+(15.87.1) The court may award costs to any sub-debtor attending under [rules 15.72 to 15.88](#DLM2300835), or attending to give evidence under [rules 3.24 to 3.30](#DLM2300375).
+
+(15.87.2) If, within a reasonable time, the judgment creditor fails to give notice under [rule 15.76.2(b)](#DLM2300846), the court may award the sub-debtor the costs incurred by the sub-debtor at the hearing.
+
+(15.87.3) The court may also award costs to a judgment debtor attending to give evidence in a garnishee proceeding—
 
 - (a) if the proceeding is abandoned by the judgment creditor; or
 - (b) for any other reason that the court thinks sufficient.
 
-(15.91.4) No fee is payable in respect of any order of the court for the payment out of court of any money paid into court in any garnishee proceeding.
+(15.87.4) No fee is payable in respect of any order of the court for the payment out of court of any money paid into court in any garnishee proceeding.
 
-(15.91.5) Any costs allowed to the judgment creditor that are not ordered to be paid by the sub-debtor personally, unless it is otherwise ordered, are to be retained by the judgment creditor out of money recovered by the judgment creditor in the garnishee proceeding, in priority to the amount due under the judgment or order.
+(15.87.5) Any costs allowed to the judgment creditor that are not ordered to be paid by the sub-debtor personally, unless it is otherwise ordered, are to be retained by the judgment creditor out of money recovered by the judgment creditor in the garnishee proceeding, in priority to the amount due under the judgment or order.
 
-SR 1992/109 [r 647](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 647](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.91](#DLM2300861)
 
-<a id="DLM2300862"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.92 Garnishee proceeding against the Crown
+- Rule 15.87: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-In the case of a garnishee proceeding against the Crown as a sub-debtor, [rules 15.76 to 15.91](#DLM2300846) apply with the following modifications:
+</details>
 
-- (a) rules 15.76 to 15.91 do not apply to any debt that is excepted by the proviso to [section 26](../../../act/public/1950/54-crown-proceedings-act-1950.md#DLM261975) of the Crown Proceedings Act 1950:
-- (b) the affidavit required under [rule 15.77](#DLM2300847) must be filed, and must give, in addition to the particulars prescribed by [form 76](#DLM2300981), particulars of—
+<a id="DLM2300858"></a>
+
+#### 15.88 Garnishee proceeding against the Crown
+
+In the case of a garnishee proceeding against the Crown as a sub-debtor, [rules 15.72 to 15.87](#DLM2300835) apply with the following modifications:
+
+- (a) [rules 15.72 to 15.87](#DLM2300835) do not apply to any debt that is excepted by the proviso to [section 26](../../../act/public/1950/54-crown-proceedings-act-1950.md#DLM261975) of the Crown Proceedings Act 1950:
+- (b) the affidavit required under [rule 15.73](#DLM2300836) must be filed, and must give, in addition to the particulars prescribed by [form 76](#DLM2300981), particulars of—
   - (i) the circumstances in which it is alleged that the liability of the Crown has arisen; and
   - (ii) the government department or officer of the Crown concerned:
-- (c) the garnishee summons to be served on the sub-debtor under [rule 15.78](#DLM2300848) must be served on the Crown, together with a copy of the affidavit filed in support of the summons, not less than 35 working days before the day of the hearing:
-- (d) the time within which the sub-debtor must, under [rule 15.83.1](#DLM2300853), file a notice to dispute the debt claimed is 30 working days:
-- (e) [rules 15.82.3(b)](#DLM2300852) and [15.83.4](#DLM2300853) have effect subject to [section 24](../../../act/public/1950/54-crown-proceedings-act-1950.md#DLM261973) of the Crown Proceedings Act 1950.
+- (c) the garnishee summons to be served on the sub-debtor under [rule 15.74](#DLM2300838) must be served on the Crown, together with a copy of the affidavit filed in support of the summons, not less than 35 working days before the day of the hearing:
+- (d) the time within which the sub-debtor must, under [rule 15.79.1](#DLM2300849), file a notice to dispute the debt claimed is 30 working days:
+- (e) [rules 15.78.3(b)](#DLM2300848) and [15.79.4](#DLM2300849) have effect subject to [section 24](../../../act/public/1950/54-crown-proceedings-act-1950.md#DLM261973) of the Crown Proceedings Act 1950.
 
-SR 1992/109 [r 648](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 648](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.92](#DLM2300862)
 
-### Interpleader proceedings relating to enforcement
+<details><summary>Amendment history</summary>
 
-<a id="DLM2300864"></a>
+- Rule 15.88: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-#### 15.93 Notice of claim
+</details>
 
-(15.93.1) Any claim under [section 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act to or in respect of the goods seized in enforcement must—
+### Third party claim process relating to enforcement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300859"></a>
+
+#### 15.89 Notice of claim
+
+(15.89.1) Any claim under [section 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act to or in respect of the goods seized in enforcement must—
 
 - (a) be in [form 83](#DLM2300988); and
-- (b) be delivered to the bailiff holding the distress warrant or to the person in charge of the goods.
+- (b) be provided to a bailiff or to the court holding the seized property.
 
-(15.93.2) The bailiff must lodge the claim in the court of which he or she is the bailiff.
+(15.89.2) The bailiff must lodge the claim in a court.
 
-SR 1992/109 [r 649](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 649](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.93](#DLM2300864)
 
-<a id="DLM2300865"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.94 Notice to enforcement creditor
+- Rule 15.89: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-On receipt of the claim, the Registrar must send notice of it to the enforcement creditor in [form 84](#DLM2300989).
+</details>
 
-SR 1992/109 [r 650](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<a id="DLM2300860"></a>
 
-<a id="DLM2300866"></a>
+#### 15.90 Notice to enforcement creditor
 
-#### 15.95 Appraisement
+On receipt of the claim, the Registrar must notify the enforcement creditor in [form 84](#DLM2300989).
 
-(15.95.1) If the value of any goods claimed is disputed, the Registrar may—
+SR 1992/109 [r 650](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.94](#DLM2300865)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.90: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300861"></a>
+
+#### 15.91 Appraisement
+
+(15.91.1) If the value of any goods claimed is disputed, the Registrar may,—
 
 - (a) at the request of the claimant, appoint a person to fix by appraisement the value of the goods; and
 - (b) fix the remuneration to be paid for the appraisement.
 
-(15.95.2) The claimant must pay into court the remuneration fixed by the Registrar, which must be paid to the appraiser.
+(15.91.2) The claimant must pay into court the remuneration fixed by the Registrar, which must be paid to the appraiser.
 
-(15.95.3) The Registrar may revoke the appointment of any appraiser and appoint another person in his or her place.
+(15.91.3) The Registrar may revoke the appointment of any appraiser and appoint another person in the appraiser's place.
 
-(15.95.4) The remuneration fixed for the appraiser may, if the court so orders, be costs in the interpleader proceeding.
+(15.91.4) The remuneration fixed for the appraiser may, if the court so orders, be costs in the third party claim process.
 
-SR 1992/109 [r 651](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 651](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.95](#DLM2300866)
 
-<a id="DLM2300867"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.96 Admission of claim
+- Rule 15.91: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.96.1) If the enforcement creditor gives notice to the Registrar, in [form 85](#DLM2300990), that the enforcement creditor admits the title of the claimant, or requests that the bailiff withdraw from possession,—
+</details>
+
+<a id="DLM2300862"></a>
+
+#### 15.92 Admission of claim
+
+(15.92.1) If the enforcement creditor notifies the Registrar in [form 85](#DLM2300990) that the enforcement creditor admits the title of the claimant, or requests that the bailiff withdraw from possession,—
 
 - (a) the Registrar must notify the bailiff immediately; and
 - (b) the proceeding is stayed; and
 - (c) the enforcement creditor is not liable to the bailiff for any possession fees or expenses incurred after the bailiff was notified by the Registrar.
 
-(15.96.2) The Judge may, on application by the bailiff on not less than 1 working day’s notice in writing to the enforcement creditor, order the enforcement creditor to pay any fees or expenses for which the enforcement creditor is liable.
+(15.92.2) The Judge may, on application by the bailiff on not less than 1 working day’s notification to the enforcement creditor, order the enforcement creditor to pay any fees or expenses for which the enforcement creditor is liable.
 
-SR 1992/109 [r 652](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 652](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.96](#DLM2300867)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.92: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300864"></a>
+
+#### 15.93 Order protecting bailiff
+
+(15.93.1) If the enforcement creditor notifies the Registrar in accordance with [rule 15.92.1](#DLM2300862), the bailiff—
+
+- (a) must withdraw from possession; and
+- (b) may apply to the Judge, on not less than 1 working day’s notification to the claimant, for an order protecting the bailiff from any action in respect of the seizure and possession of the goods.
+
+(15.93.2) On the hearing of the application under [rule 15.93.1(b)](#DLM2300864), the Judge may make any order he or she thinks fit in the interests of justice.
+
+SR 1992/109 [r 653](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.97](#DLM2300868)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.93: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300865"></a>
+
+#### 15.94 Starting proceeding
+
+(15.94.1) If the enforcement creditor does not give notification in accordance with [rule 15.92.1](#DLM2300862), the Registrar must, at the request of the bailiff,—
+
+- (a) fix a day for the hearing; and
+- (b) serve summonses in any of [forms 86 to 89](#DLM2300991) (that apply to the case) on the enforcement creditor and the claimant.
+
+(15.94.2) [Rule 15.94.1](#DLM2300865) does not apply if the claimant has withdrawn his or her claim.
+
+SR 1992/109 [r 654](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.98](#DLM2300869)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.94: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300866"></a>
+
+#### 15.95 Service
+
+A summons under [rule 15.94](#DLM2300865) must be served not less than 7 working days before the day of the hearing.
+
+SR 1992/109 [r 656](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.99(1)](#DLM2300870)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.95: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300867"></a>
+
+#### 15.96 Security for costs where claimant does not reside in New Zealand
+
+(15.96.1) If it appears that the claimant does not reside in New Zealand, the enforcement creditor may apply to the Judge on not less than 1 working day’s notification for an order directing the claimant to give security for costs.
+
+(15.96.2) A claimant who fails to comply with an order under [rule 15.96.1](#DLM2300867) is not entitled to be heard in support of his or her claim, unless the Judge otherwise orders.
+
+SR 1992/109 [r 657](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.100](#DLM2300871)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.96: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300868"></a>
 
-#### 15.97 Order protecting bailiff
+#### 15.97 Particulars and grounds of claim to be lodged
 
-(15.97.1) If the enforcement creditor gives notice in accordance with [rule 15.96.1](#DLM2300867), the bailiff—
+(15.97.1) The claimant must serve on the enforcement creditor, and file in the office of the court dealing with the third party claim, particulars of any goods alleged to be the claimant’s property and of the grounds for his or her claim to the goods.
 
-- (a) must withdraw from possession; and
-- (b) may apply to the Judge, on not less than 1 working day’s notice in writing to the claimant, for an order protecting the bailiff from any action in respect of the seizure and possession of the goods.
-
-(15.97.2) On the hearing of the application under rule 15.97.1(b), the Judge may make any order he or she thinks fit in the interests of justice.
-
-SR 1992/109 [r 653](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300869"></a>
-
-#### 15.98 Starting proceeding
-
-(15.98.1) If the enforcement creditor does not give notice in accordance with [rule 15.96.1](#DLM2300867), the Registrar must, at the request of the bailiff,—
-
-- (a) fix a day for the hearing; and
-- (b) prepare and issue for service interpleader summonses to the enforcement creditor and the claimant in any of [forms 86 to 89](#DLM2300991) that apply to the case.
-
-(15.98.2) Rule 15.98.1 does not apply if the claimant has withdrawn his or her claim.
-
-SR 1992/109 [r 654](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300870"></a>
-
-#### 15.99 Service
-
-(15.99.1) A summons under [rule 15.98](#DLM2300869) must be served in accordance with [rules 15.11](#DLM2300758), [15.13](#DLM2300760), and [15.14](#DLM2300761), but service must be effected not less than 7 working days before the day of the hearing.
-
-(15.99.2) Despite rule 15.99.1, in the case of a claim under [section 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, where the claimant has not made a deposit or given security in accordance with that section, the summons may, if the Registrar thinks fit, be served at any time before the day of the hearing.
-
-SR 1992/109 [r 656](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300871"></a>
-
-#### 15.100 Security for costs where claimant does not reside in New Zealand
-
-(15.100.1) If it appears that the claimant does not reside in New Zealand, the enforcement creditor may apply to the Judge on not less than 1 working day’s notice in writing for an order directing the claimant to give security for costs.
-
-(15.100.2) A claimant who fails to comply with an order under rule 15.100.1 is not entitled to be heard in support of his or her claim, unless the Judge otherwise orders.
-
-SR 1992/109 [r 657](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
-<a id="DLM2300872"></a>
-
-#### 15.101 Particulars and grounds of claim to be lodged
-
-(15.101.1) The claimant must serve on the enforcement creditor and file in the office of the court—
-
-- (a) particulars of any goods alleged to be the claimant’s property and of the grounds for his or her claim to the goods; or
-- (b) in the case of a claim for rent, particulars stating the amount of rent claimed, and the period and the premises in respect of which the rent is claimed to be due.
-
-(15.101.2) The claimant must serve and file the particulars—
+(15.97.2) The claimant must serve and file the particulars—
 
 - (a) within 3 working days after the service of the summons on the claimant inclusive of the day of service; or
 - (b) if the time for service has been shortened, then within such reasonable time before the day of the hearing as the time of service allows.
 
-(15.101.3) The claimant must include in the particulars a statement of his or her full name, address, and occupation.
+(15.97.3) The claimant must include in the particulars a statement of his or her full name, address, and occupation.
 
-SR 1992/109 [r 658](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 658](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.101](#DLM2300872)
 
-<a id="DLM2300873"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.102 Withdrawal or admission
+- Rule 15.97: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.102.1) This rule applies if, before the day of the hearing,—
+</details>
 
-- (a) the claimant serves on the enforcement creditor and files in the office of the court a notice that the claimant withdraws his or her claim; or
-- (b) the enforcement creditor serves on the claimant and files in the office of the court an admission of the title of the claimant.
+<a id="DLM2300869"></a>
 
-(15.102.2) When this rules applies,—
+#### 15.98 Withdrawal or admission
+
+(15.98.1) This rule applies if, before the day of the hearing,—
+
+- (a) the claimant serves on the enforcement creditor and files in the office of the court dealing with the third party claim a notice that the claimant withdraws his or her claim; or
+- (b) the enforcement creditor serves on the claimant and files in the office of that court an admission of the title of the claimant.
+
+(15.98.2) When this rule applies,—
 
 - (a) the goods seized, or the proceeds of the sale, or the money paid into court, as the case may be, must be dealt with as if the claim had not been made or the enforcement had been withdrawn; and
 - (b) the Judge may make any order for costs, fees, charges, and expenses that he or she thinks fit in the interests of justice.
 
-SR 1992/109 [r 659](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 659](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.102](#DLM2300873)
 
-<a id="DLM2300874"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.103 Claim for damages by claimant
+- Rule 15.98: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-If, in the interpleader proceeding, a claimant claims damages from the enforcement creditor or from the bailiff in respect of the seizure of the goods, the claimant must state, in the particulars of his or her claim to the goods,—
+</details>
+
+<a id="DLM2300870"></a>
+
+#### 15.99 Claim for damages by claimant
+
+If, in the third party claim process, a claimant claims damages from the enforcement creditor or from the bailiff in respect of the seizure of the goods, the claimant must state, in the particulars of his or her claim to the goods,—
 
 - (a) the amount claimed for damages; and
 - (b) the grounds on which those damages are claimed.
 
-SR 1992/109 [r 660](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 660](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.103](#DLM2300874)
 
-<a id="DLM2300875"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.104 Claim for damages by enforcement creditor
+- Rule 15.99: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-If, in the interpleader proceeding, the enforcement creditor claims damages against the bailiff arising out of the enforcement, the enforcement creditor must, within the time limited by [rule 15.101.2](#DLM2300872),—
+</details>
 
-- (a) give the bailiff a written notice of his or her claim, stating the grounds and amount of the claim; and
-- (b) file the notice in the office of the court.
+<a id="DLM2300871"></a>
 
-SR 1992/109 [r 661](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+#### 15.100 Claim for damages by enforcement creditor
 
-<a id="DLM2300876"></a>
+If, in the third party claim process, the enforcement creditor claims damages against the bailiff arising out of the enforcement, the enforcement creditor must, within the time limited by [rule 15.97.2](#DLM2300868),—
 
-#### 15.105 Payment into court where damages claimed
+- (a) give the bailiff notice of his or her claim, stating the grounds and amount of the claim; and
+- (b) file the notice in the office of the court dealing with the third party claim.
 
-If, in the interpleader proceeding, the claimant claims damages from the bailiff or from the enforcement creditor, or the enforcement creditor claims damages from the bailiff,—
+SR 1992/109 [r 661](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.104](#DLM2300875)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.100: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300872"></a>
+
+#### 15.101 Payment into court where damages claimed
+
+If, in the third party claim process, the claimant claims damages from the bailiff or from the enforcement creditor, or the enforcement creditor claims damages from the bailiff,—
 
 - (a) the person from whom damages are claimed may pay money into court to satisfy that claim; and
 - (b) the payment must be made in the same manner and has the same effect as if the person claiming damages were the plaintiff in a proceeding and the person from whom damages are claimed were the defendant.
 
-SR 1992/109 [r 662](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 662](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.105](#DLM2300876)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.101: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Writs of arrest
 
-<a id="DLM2300878"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.106 Application for writ
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.106.1) An application for a writ of arrest and an affidavit in support of it must be in [form 90](#DLM2300995).
+</details>
 
-(15.106.2) The applicant must deposit a sum that the Judge or a Registrar thinks reasonable to cover the costs and expenses of arrest.
+<a id="DLM2300873"></a>
 
-(15.106.3) The costs and expenses of arrest are costs in the proceeding.
+#### 15.102 Application for writ
 
-SR 1992/109 [r 663](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(15.102.1) An application for a writ of arrest and an affidavit in support of it must be in [form 90](#DLM2300995).
 
-<a id="DLM2300879"></a>
+(15.102.2) The applicant must deposit a sum that the Judge or a Registrar thinks reasonable to cover the costs and expenses of arrest.
 
-#### 15.107 Form of writ, and procedure
+(15.102.3) The costs and expenses of arrest are costs in the proceeding.
 
-(15.107.1) A writ of arrest must be in [form 91](#DLM2300996), and may be addressed to any bailiff of the court, or to any constable, either by name or official designation.
+SR 1992/109 [r 663](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.106](#DLM2300878)
 
-(15.107.2) The bailiff or constable must, on executing the writ, deliver to the defendant a notice, signed by the Judge or Registrar, in [form 92](#DLM2300997).
+<details><summary>Amendment history</summary>
 
-(15.107.3) If the defendant gives bail for his or her attendance at the hearing, it may be by bond in [form 93](#DLM2300998).
+- Rule 15.102: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.107.4) In default of bail being given, the warrant of remand may be in [form 94](#DLM2300999).
+</details>
 
-(15.107.5) If the defendant consents to a summary hearing, the consent may be in [form 95](#DLM2301000).
+<a id="DLM2300874"></a>
 
-SR 1992/109 [r 664](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+#### 15.103 Form of writ and procedure
+
+(15.103.1) A writ of arrest must be in [form 91](#DLM2300996), and may be addressed to any bailiff or constable.
+
+(15.103.2) The bailiff or constable must, on executing the writ, deliver to the defendant a notice, signed by the Judge or a Registrar, in [form 92](#DLM2300997).
+
+(15.103.3) If the defendant gives bail for his or her attendance at the hearing, it may be by bond in [form 93](#DLM2300998).
+
+(15.103.4) In default of bail being given, the warrant of remand may be in [form 94](#DLM2300999).
+
+(15.103.5) If the defendant consents to a summary hearing, the consent may be in [form 95](#DLM2301000).
+
+SR 1992/109 [r 664](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.107](#DLM2300879)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.103: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 ### Proceedings by and against executors and administrators
 
-<a id="DLM2300881"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.108 Costs where executor sues and fails
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300875"></a>
+
+#### 15.104 Costs where executor sues and fails
 
 If the plaintiff in a proceeding is an executor or administrator and the plaintiff fails, any costs awarded to the defendant must, unless the court otherwise orders, be levied on the goods of the plaintiff.
 
-SR 1992/109 [r 665](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 665](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.108](#DLM2300881)
 
-<a id="DLM2300882"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.109 Judgment and enforcement against executor or administrator
+- Rule 15.104: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-(15.109.1) If the court gives judgment against an executor or administrator sued in his or her capacity as an executor or administrator, the judgment must record that it is given against the defendant in that capacity.
+</details>
 
-(15.109.2) Enforcement on the judgment is, subject to this rule, limited to assets of the estate of the deceased in the hands of the executor or administrator.
+<a id="DLM2300876"></a>
 
-(15.109.3) If the executor or administrator satisfies the court that he or she has no assets, or insufficient assets, in his or her hands to satisfy the claim, the court may give judgment that the amount, or as the case may require, the balance of the amount, be levied on the assets of the estate that, from then on, come into the hands of the executor or administrator.
+#### 15.105 Judgment and enforcement against executor or administrator
 
-(15.109.4) If the executor or administrator unnecessarily denies the claim or unsuccessfully alleges that he or she has no assets, then, in addition to the other remedies available, the court may order that the amount awarded for costs be levied against the executor or administrator personally.
+(15.105.1) If the court gives judgment against an executor or administrator sued in his or her capacity as an executor or administrator, the judgment must record that it is given against the defendant in that capacity.
 
-SR 1992/109 [r 666](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(15.105.2) Enforcement on the judgment is, subject to this rule, limited to assets of the estate of the deceased in the hands of the executor or administrator.
 
-<a id="DLM2300883"></a>
+(15.105.3) If the executor or administrator satisfies the court that he or she has no assets, or insufficient assets, in his or her hands to satisfy the claim, the court may give judgment that the amount, or as the case may require, the balance of the amount, be levied on the assets of the estate that, from then on, come into the hands of the executor or administrator.
 
-#### 15.110 Assets after judgment
+(15.105.4) If the executor or administrator unnecessarily denies the claim or unsuccessfully alleges that he or she has no assets, then, in addition to the other remedies available, the court may order that the amount awarded for costs be levied against the executor or administrator personally.
 
-(15.110.1) If judgment has been given under [rule 15.109.3](#DLM2300882),—
+SR 1992/109 [r 666](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 r 15.109
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.105: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300878"></a>
+
+#### 15.106 Assets after judgment
+
+(15.106.1) If judgment has been given under [rule 15.105.3](#DLM2300876),—
 
 - (a) the plaintiff may apply to the court on notice for an order in respect of the assets in question; and
-- (b) the court may make an order in form 96 if it appears that, since judgment, any assets of the estate have come into the hands of the executor or administrator.
+- (b) the court may make an order in [form 96](#DLM2301001) if it appears that, since judgment, any assets of the estate have come into the hands of the executor or administrator.
 
-(15.110.2) A copy of the order must be served on the executor or administrator.
+(15.106.2) A copy of the order must be served on the executor or administrator.
 
-SR 1992/109 [r 667](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 667](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 r 15.110
 
-<a id="DLM2300884"></a>
+<details><summary>Amendment history</summary>
 
-#### 15.111 Form of distress warrant
+- Rule 15.106: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-A distress warrant against the assets of the estate of a deceased person must be in [form 97](#DLM2301002), and must be issued by a Registrar.
+</details>
 
-SR 1992/109 [r 668](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+### Miscellaneous provisions relating to transmission and authentication of documents, etc
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300879"></a>
+
+#### 15.107 How documents may be sent
+
+The following provisions apply for the purposes of this Part and [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act:
+
+- (a) a requirement to send or provide a document is met if the document is delivered, left, or sent in any of the ways specified in [section 108A(1)(a) to (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act:
+- (b) a requirement to make or keep a record of anything may be kept or made by electronic means:
+- (c) a document or notification may be sent, given, provided, or made by electronic means if the recipient has provided a compatible address for service for the purposes of receiving the document or notification by electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.107: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM2300881"></a>
+
+#### 15.108 Authentication of documents
+
+(15.108.1) A document filed in a court must be authenticated by the person responsible for its content.
+
+(15.108.2) A document issued or sent by a court that is not sealed must be authenticated by a judicial officer or by an officer of the court who is authorised to do.
+
+(15.108.3) A person responsible for the content of a document authenticates the document by—
+
+- (a) signing and dating the document; or
+- (b) any means that adequately identifies that person and the date of authentication.
+
+(15.108.4) A warrant may be authenticated in the manner provided in [rule 15.108.3](#DLM2300881) or by a Registrar entering the particulars of the warrant into a computer system accessible to a constable or a bailiff.
+
+SR 2012/415 [r 2.2](../2012/415-criminal-procedure-rules-2012.md#DLM4913675)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.108: replaced, on 14 April 2014, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300885"></a>
 
@@ -15403,7 +16112,7 @@ Signature:
 
 *Complete and insert the heading as set out in form 1.*
 
-I, \[*full name*\], Registrar/Deputy Registrar\* of the District Court at \[*place*\] certify that the document attached to this certificate (issued for the purposes of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)/[69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)\* of the District Courts Act 1947)† is a true copy of the judgment/order\* in the above case, and that the amount of $\[*amount*\] as set out below is now due on the judgment/order\*.
+I, \[*full name*\], Registrar/Deputy Registrar\* of the District Court at \[*place*\] certify that the document attached to this certificate (issued for the purposes of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947)† is a true copy of the judgment/order\* in the above case, and that the amount of $\[*amount*\] as set out below is now due on the judgment/order\*.
 
 |  |
 | --- |
@@ -15422,7 +16131,7 @@ I, \[*full name*\], Registrar/Deputy Registrar\* of the District Court at \[*pla
 | --- |
 | \*Select one. |
 
-###### Omit the following paragraph if the certificate is issued for the purposes of section 66 or 69 of the District Courts Act 1947.
+###### Omit the following paragraph if the certificate is issued for the purposes of section 66 of the District Courts Act 1947.
 
 This certificate is issued under [rule 12.11](#DLM2300673) of the District Courts Rules 2009 for evidential purposes only.
 
@@ -15437,6 +16146,12 @@ Signature:
 | \*Select one. |
 
 Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 37: amended, on 14 April 2014, by [rule 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300943"></a>
 
@@ -15558,7 +16273,7 @@ Signature:
 
 ### 42 Application for new order for payment
 
-[r 15.15.4](#DLM2300762)
+[15.13.4](#DLM2300760)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -15594,59 +16309,23 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 42 heading: amended, on 14 April 2014, by [rule 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300948"></a>
 
 ### 43 Notice to judgment debtor requiring completion of financial statement
 
 [r 15.16.1](#DLM2300764)
 
-In the District Court at \[*place*\]
+<details><summary>Amendment history</summary>
 
-No: \[*number of proceeding*\]
+- Schedule 1 form 43: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-Warrant No: \[*proceeding*\]
-
-Between \[*full name*\] (judgment creditor)
-
-And \[*full name*\] (judgment debtor)
-
-###### **To** the judgment debtor
-
-**This document notifies you that**—
-
-- (1) On \[*date*\], in the District Court at \[*place*\], the judgment creditor obtained a judgment/order\* in this proceeding for the payment of the sum of $\[*amount*\], including costs.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (2) The judgment creditor is entitled to enforce payment of this sum by you.
-- (3) You are required, under [section 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, to complete and return the attached statement about your financial position within 14 days after the date on which this notice is served on you.
-- (4) You should send the completed form to \[*address*\].
-
-Date:
-
-Signature:
-
-(solicitor for judgment creditor/judgment creditor\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Notes
-
-###### Attendance at court
-
-You may be required to attend before the court for oral examination about your income and expenditure, your assets and liabilities, and whether and how you can pay the amount owed to the judgment creditor.
-
-###### Payment
-
-If you pay the amount due within 14 days after the date on which this notice is served on you, you need not complete or return the attached statement. You should pay the amount due to the judgment creditor at the address shown in paragraph 4 above or you may instead pay it at any office of the District Court. The office hours of the court are from 9 am to 5 pm Mondays to Fridays inclusive.
-
-###### Help or information
-
-If you need any help to complete the attached statement, you should consult your lawyer, or a Citizens' Advice Bureau or community law centre, if one is operating in your district, or talk to the staff at the District Court.
+</details>
 
 <a id="DLM2300949"></a>
 
@@ -15654,84 +16333,11 @@ If you need any help to complete the attached statement, you should consult your
 
 [r 15.16.2](#DLM2300764)
 
-*Complete and insert the heading as set out in form 43.*
+<details><summary>Amendment history</summary>
 
-I, \[*name, place of residence, occupation*\], the judgment debtor, state that—
+- Schedule 1 form 44: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-- (1) My income before tax for the 52 weeks before the date of this statement was as follows:
-- *Specify income for each item—if no income specify “nil”.*
-
-|  |  |  |
-| --- | --- | --- |
-| **Item** | **Particulars** | **Amount ($)** |
-| (a) | salary, wages, or other personal earnings from \[*name and address of employer*\] |  |
-| (b) | superannuation, pension, or benefit from (including any from overseas) \[*name of payer and benefit number*\] |  |
-| (c) | accident compensation |  |
-| (d) | interest and dividends |  |
-| (e) | amount received from boarders (including children over 16 years of age) |  |
-| (f) | all other sources of income \[*specify*\] |  |
-|  | **Total income in the 52 weeks** |  |
-
-- (2) My present weekly income (before tax) from all sources is $\[*amount*\].
-- (3) My expenses for the 52 weeks before the date of this statement were as follows:
-
-| **Item** | **Particulars** | **Amount ($)** |
-| --- | --- | --- |
-| (a) | income tax |  |
-| (b) | rent \[*name and address of landlord*\] |  |
-| (c) | rates |  |
-| (d) | mortgage payments \[*name and address of mortgagee*\] |  |
-| (e) | repairs on home |  |
-| (f) | car maintenance, running, and registration |  |
-| (g) | food and household supplies |  |
-| (h) | insurance and superannuation |  |
-| (i) | medical and hospital benefits |  |
-| (j) | electricity, gas, and fuel |  |
-| (k) | telephone |  |
-| (l) | clothing |  |
-| (m) | child maintenance, care, and education |  |
-| (n) | maintenance for previous marriage partner |  |
-| (o) | entertainment |  |
-| (p) | fares |  |
-| (q) | hire purchase payments \[*name of person to whom paid, and amount outstanding*\] |  |
-| (r) | other expenses \[*specify*\] |  |
-|  | **Total expenses in the 52 weeks** |  |
-
-- (4) My present weekly expenses are $\[*amount*\].
-- (5) The following people live with me and their expenses are included in the total in paragraph 3 of this statement: \[*list full names, ages, and relationship of all such members of household*\].
-- (6) My assets (both in New Zealand and elsewhere) are as follows:
-
-|  |  |  |
-| --- | --- | --- |
-| **Item** | **Particulars** | **Amount ($)** |
-| (a) | land and buildings \[*address, capital value*\] |  |
-| (b) | motor vehicles \[*make, year, value*\] |  |
-| (c) | money in bank accounts \[*specify banks*\] |  |
-| (d) | money not in bank or invested |  |
-| (e) | money lent or in hands of any person \[*name, address*\] |  |
-| (f) | government stock, shares, debentures, or bonds \[*specify details*\] |  |
-| (g) | livestock \[*specify details*\] |  |
-| (h) | interest in business, stock in trade, or venture of any kind \[*specify details*\] |  |
-| (i) | any other property or assets not specified above, including interest in any estate \[*specify details*\] |  |
-|  | **Total assets** |  |
-
-- (7) The property specified in items \[*specify*\] of paragraph 6 of this statement is mortgaged or otherwise secured to \[*full name, address*\] for the sum of $\[*amount*\].
-- (8) My unsecured debts are as follows:
-- (9) I expect to have to meet the following liabilities within the next 6 months:
-
-|  |  |  |
-| --- | --- | --- |
-| **Nature of liability** | **Amount ($)** | **Name and address of person to whom owed** |
-
-All the information given in this statement is true and correct.
-
-I am aware that I may have to show in court that the information is true.
-
-Date:
-
-Signature:
-
-(judgment debtor)
+</details>
 
 <a id="DLM2300950"></a>
 
@@ -15739,197 +16345,290 @@ Signature:
 
 [r 15.17.1](#DLM2300765)
 
-*Complete and insert the heading as set out in form 43.*
+<details><summary>Amendment history</summary>
 
-###### **To** the judgment debtor
+- Schedule 1 form 45: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-On the application of \[*name*\], the court orders that you/\[*if debtor is a company, an officer of the company*\]\* attend the District Court at the place, date, and time specified below, to be examined as to your income, expenditure, assets, liabilities, and generally as to your means for satisfying the judgment debt.
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Complete the following table.
-
-|  |  |
-| --- | --- |
-| **Particulars** | **Amount ($)** |
-| Amount owing on judgment |  |
-| Subsequent court fees and solicitor's costs |  |
-| Fees and costs of this examination |  |
-| Total amount payable |  |
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-You are required to attend for the examination at the District Court at \[*place, date, time*\].
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\* of Court of Examination)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Notes for judgment debtor
-
-###### Attendance at court
-
-- 1 You **must** attend at the District Court for an examination at the time and place shown above. You may be represented at the examination by a barrister or solicitor if you wish.
-
-###### Warrant for arrest
-
-- 2 If you do not attend at that time and place specified, or at any subsequent time and place to which the examination is adjourned, a warrant may be issued for your arrest.
-
-###### Payment
-
-- 3 If you pay the amount due (which is shown above) before the date of the examination, you need not attend.
-- 4 You should pay the amount due to the judgment creditor at the address shown or you may instead pay it at any office of the District Court. The office hours of the court are from 9 am to 5 pm Mondays to Fridays inclusive.
-
-###### Help or information
-
-- 5 If you need any help or information about the examination, you should consult your solicitor, or a Citizens' Advice Bureau or community law centre, if one is operating in your district, or talk to the staff at the District Court.
-
-###### Omit the following notes if an application is made by a judgment creditor.
-
-###### Notes for judgment creditor
-
-###### Application by judgment debtor
-
-- 1 This order for examination has been made on the application of the judgment debtor.
-
-###### Attendance at court
-
-- 2 As judgment creditor, you are entitled to appear at the examination at the time and place shown above and to examine the debtor about his or her means.
-- 3 If you do not attend, an order relating to enforcement of the judgment may still be made. The court can stay any proceeding for enforcement or make an order varying an existing order.
-
-###### Help or information
-
-- 4 If you need any help or information about the examination, you should consult your lawyer, or a Citizens' Advice Bureau or community law centre, if one is operating in your district, or talk to the staff at the District Court.
+</details>
 
 <a id="DLM2300951"></a>
 
-### 46 Warrant to arrest judgment debtor for attendance at examination
+### 46 Warrant to arrest judgment debtor: assessment hearing
 
-[r 15.21](#DLM2300769)
+[r 15.18](#DLM2300766)
 
-*Complete and insert the heading as set out in form 43.*
+Court reference number:
 
-###### **To** a bailiff at the District Court at \[*place*\]/a constable at \[*place*\]\*
+Court enforcement number:
+
+Agent reference number:
+
+This warrant to arrest relates to the court case—
+
+between \[*Full name(s)*\] (judgment creditor(s))
+
+and \[*Full name(s)*\] (judgment debtor(s))
+
+###### To a bailiff or constable
+
+This warrant authorises you to arrest the judgment debtor (or relevant officer where the judgment debtor is a body corporate) unless the amount of $\[*Enforcement total*\] is paid in full.
+
+On \[*Date*\], a summons was issued for \[*Name of judgment debtor*\] to attend a hearing to be questioned about the judgment debtor’s financial means to pay the judgment debt.
+
+Subsequent to the issue of the summons:
+
+*Select one of the following*.
+
+- The summons could not be served on the judgment debtor.
+- *or*
+- The summons was served within the prescribed service period but the judgment debtor did not attend.
+- *or*
+- The court hearing was adjourned to a new date but the judgment debtor did not attend.
+
+You must bring the judgment debtor (or relevant officer) before a Judge or Registrar as soon as possible for a hearing to occur or be continued.
+
+If this is not practical, a bailiff or Police employee can issue a notice of bail.
+
+Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
 |  |
 | --- |
 | \*Select one. |
-
-- (1) The District Court at \[*place, date*\] made an order for the examination of \[*name of judgment debtor*\].
-- (2) *For this paragraph select the statement that applies.*
-
-**Statement A**
-
-- Subsequently the order could not be served.
-
-**Statement B**
-
-- Subsequently the judgment debtor did not appear at the examination.
-
-**Statement C**
-
-- Subsequently the examination was adjourned to the District Court at \[*place, date*\] and the judgment debtor failed to appear.
-- (3) I order, under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, that, unless the total amount stated below is sooner paid, you arrest the judgment debtor and bring the judgment debtor before the court as soon as possible to enable the examination to take place.
-
-###### Complete the following table.
-
-|  |  |
-| --- | --- |
-| **Particulars** | **Amount ($)** |
-| Amount owing on judgment |  |
-| Subsequent court fees and solicitor's costs |  |
-| **Total amount now payable** |  |
 
 Date:
 
-Signature:
+Execute this warrant on: \[*Name of judgment debtor or relevant officer*\], \[*Debtor's date of birth if known*\]
 
-(District Court Judge/Registrar/Deputy Registrar\*)
+Address of debtor:
 
-|  |
-| --- |
-| \*Select one. |
+Phone number of debtor:
+
+###### Note
+
+The **prescribed service period** refers to where a summons must be served on a judgment debtor at least 3 working days before the date of the hearing to which the summons relates. A shorter service period can be agreed by the parties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 46: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300952"></a>
 
 ### 47 Notice of application for review of Registrar's decision
 
-[r 15.22](#DLM2300770)
+[r 15.19](#DLM2300767)
 
-*Complete and insert the heading as set out in form 43.*
+Court reference number:
 
-###### **To** the Registrar of the District Court at \[*place*\]
+Court enforcement number:
 
-and
+Agent reference number:
 
-**To** \[*name of party to be served*\]
+This notice relates to the court case—
 
-**This document notifies you that**—
+between \[*Full name(s)*\] (judgment creditor(s))
 
-- (1) \[*Name of applicant*\] will apply to a District Court Judge at \[*place, date, and time to be filled in by Registrar*\] for a review of the order/direction\* of the Registrar in this proceeding made at the District Court at \[*place, date*\] relating to \[*specify order or direction to be reviewed*\].
+and \[*Full name(s)*\] (judgment debtor(s))
 
-  |  |
-  | --- |
-  | \*Select one. |
+###### To a Registrar of a District Court; and
 
-- (2) The grounds on which this application is made are as follows: \[*specify grounds*\].
+**To** \[*Name of party(parties) to be served*\]
 
-Date:
+This document notifies you that:
 
-Signature:
+The applicant, \[*Name of applicant*\], will apply to a District Court on \[*Date to be filled in by a Registrar*\] for a review of an order/a direction\* of the Registrar in this proceeding.
 
-(judgment creditor/solicitor for judgment creditor/judgment debtor/solicitor for judgment debtor\*)
+The order/direction\* to be reviewed is: \[*Provide details of the Registrar’s decision that you want to review, for example, attachment order*\].
 
 |  |
 | --- |
 | \*Select one. |
 
-This application is filed by \[*name*\], whose address for service is \[*address*\].
+The grounds on which the application is made are as follows: \[*Provide details of the grounds for reviewing the Registrar’s decision. Sufficient detail should be provided here to fully inform the court of the issues involved. For example, what issues – legal or otherwise – are involved, and state your reasons for dissatisfaction with the Registrar’s decision*\].
+
+Your name:
+
+Signature:
+
+Date:
+
+This application is filed by \[*Name*\]
+
+The applicant’s address for service is: \[*Address, phone number, email*\]
+
+Indicate the applicant’s role in the Registrar’s decision that is being reviewed.
+
+- The applicant is the judgment creditor. (The judgment creditor is the person money is owed to.)
+- The applicant is the judgment debtor. (The judgment debtor is the person who owes the money.)
+- Other \[*Specify*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 47: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300953"></a>
 
-### 48 Application for order that judgment debtor do community work
+### 48 Application for contempt of enforcement proceedings
 
-[r 15.23.1](#DLM2300772)
+[r 15.20.1](#DLM2300768)
 
-*Complete and insert the heading as set out in form 43.*
+###### Section A: information required to process your application
 
-###### To the Registrar of the District Court at \[*place*\]
+You must complete all the steps in this section.
 
-and
+###### Step 1: Provide the court reference number this application relates to.
 
-**To** the judgment debtor
+Court reference number:
 
-I, \[*name*\], the judgment creditor, apply for an order that \[*name*\], the judgment debtor/one of the judgment debtors\* do community work on the grounds that the judgment debtor is in contempt of court because—
+You must attach a copy of the court order or judgment if you have not already given the court a copy.
 
-- (a) the judgment debtor has sufficient means to pay the judgment debt but refuses to do so; and
-- (b) all other methods of enforcing the judgment have been considered or tried and are inappropriate or unsuccessful.
+*Select one of the following.*
 
-|  |
-| --- |
-| \*Select one. |
+- I have attached a copy.
+- I have already given the court a copy.
 
-Date:
+###### Step 2: Provide the details of the judgment creditor making this application. (The judgment creditor is the person money is owed to.)
+
+Full name:
+
+Organisation name (if applicable):
+
+Office held by authorised officer making application:
+
+Postal address:
+
+Street address (if different):
+
+Email:
+
+Phone: \[*Home, mobile, business*\]
+
+Indicate your preferred contact address.
+
+- my email address (above)
+- my postal address (above)
+- my lawyer's address (see step 8)
+- my debt recovery company's address (see step 9)
+
+###### Step 3: Provide the details of the judgment debtor. (The judgment debtor is the person who owes the money).
+
+Full name of person or organisation:
+
+Person's date of birth (if known):
+
+Do you have a current address and contact details for the judgment debtor?
+
+- **Yes**. I have written them in the table below.
+- **No**. But I have made a confidential address request and the Ministry of Justice has advised that it is holding current address information.
+
+*If you do not have a current address for the judgment debtor, you can make a confidential address request to the Ministry of Justice or another government agency before filing your application. Refer to the Ministry of Justice website \[insert website address\]. Only complete this form when the Ministry of Justice has advised you that it is holding current address information*
+
+Street address:
+
+Email:
+
+Phone: \[*Home, mobile, business*\]
+
+###### Step 4: Provide details about how the summons will be served on the judgment debtor.
+
+*Select one of the following.*
+
+I will arrange service of the summons.
+
+**or**
+
+I want the court bailiff to serve the summons.
+
+If you have indicated that you want the court bailiff to serve the summons, you must pay the service fee of $\[*Insert amount*\] with your application.
+
+###### Step 5: Provide details about why you think the judgment debtor has the means to pay the debt but is refusing to do so.
+
+*Use a separate sheet if required*.
+
+###### Step 6: Provide details about the enforcement action that has been considered or tried.
+
+|  |  |
+| --- | --- |
+| **List the enforcement action considered or taken in this matter** | **Explain why the enforcement action was either inappropriate or unsuccessful** |
+|  |  |
+
+###### Step 7: Provide the details of the judgment debt and any enforcement costs you want to claim.
+
+You can claim some of your costs from trying to enforce the judgment or court order. Enter the costs you want to claim in the table below.
+
+|  |  |
+| --- | --- |
+| **Debt** | **($)** |
+| Amount of judgment debt |  |
+| Less amount already paid |  |
+| **Sub-total** |  |
+|  |  |
+| **Interest you want to claim (for debts over $3000)** |  |
+| Interest on the remaining debt |  |
+| **Sub-total** |  |
+| **Enforcement costs you want to claim** |  |
+| Fee for filing application |  |
+| Requesting service by a bailiff $\[*Insert amount*\] |  |
+| Lawyer costs for this application |  |
+| Costs of previous enforcement action |  |
+| **Sub-total** |  |
+| **Total amount owed** |  |
+
+###### Section B: extra information to assist the application process
+
+Only complete the steps in section B that are relevant to your application. If you do not need to complete either of the steps in section B, go to section C.
+
+###### Step 8: Provide the details of the lawyer representing you.
+
+Only complete this step if a lawyer is representing you.
+
+Name of law firm:
+
+Name of lawyer:
+
+Postal address:
+
+Email:
+
+Phone:
+
+###### Step 9: Provide the details of the debt recovery company.
+
+Only complete this step if a debt recovery company is collecting the debt for you.
+
+Company name:
+
+Postal address:
+
+Email:
+
+Phone:
+
+Debt recovery company reference number:
+
+###### Section C: date and signature
+
+This section must be completed by the judgment creditor from step 2 or the judgment creditor's lawyer from step 8.
+
+Your name:
 
 Signature:
 
-(judgment creditor/solicitor for judgment creditor\*)
+Date:
 
-|  |
-| --- |
-| \*Select one. |
+*Select one of the following.*
+
+- I am the judgment creditor.
+- I am the judgment creditor's lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 48: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300954"></a>
 
@@ -15937,51 +16636,17 @@ Signature:
 
 [r 15.23.2](#DLM2300772)
 
-*Complete and insert the heading as set out in form 43.*
+<details><summary>Amendment history</summary>
 
-I, \[*name of deponent*\], swear/solemnly and sincerely affirm\*—
+- Schedule 1 form 49: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-|  |
-| --- |
-| \*Select one. |
-
-- (1) On \[*date*\], in the District Court at \[*place*\], I/name of judgment creditor\*, the judgment creditor, obtained a judgment in this proceeding against the judgment debtor for the sum of $\[*amount*\], including costs.
-
-  |  |
-  | --- |
-  | \*If affidavit not made by judgment creditor, state name of judgment creditor. |
-
-- (2) The debtor is also liable for further costs of $\[*amount*\] resulting from \[*specify nature of costs*\].
-- (3) The judgment/the sum of $\[*amount*\], part of the judgment,\* is still unsatisfied.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (4) On \[*date*\], in the District Court at \[*place*\], the judgment debtor was, under section 84B of the District Courts Act 1947, examined as to his or her income, expenditure, assets, and liabilities and generally as to his or her means for satisfying the judgment debt.
-- (5) I believe that the judgment debtor has sufficient means to pay the judgment debt but refuses to do so. The grounds for my belief are \[*specify concisely the reasons for that belief*\].
-- (6) The following methods of enforcing the judgment have been tried \[*specify methods tried and why unsuccessful*\].
-- (7) The following other methods of enforcing the judgment have been considered \[*specify other methods considered*\], but I believe they are inappropriate because \[*give reasons for belief*\].
-- (8) *Include this paragraph if the judgment creditor does not make the affidavit.*
-- I am duly authorised by the judgment creditor to make this affidavit on the judgment creditor's behalf.
-
-Signature of deponent:
-
-Sworn/Affirmed\* at \[*place, date*\]
-
-Before me: \[*name, signature*\]
-
-(Registrar/Deputy Registrar/solicitor/Justice of the Peace\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM2300955"></a>
 
 ### 50 Agent's authority to sign application
 
-[r 15.23.3](#DLM2300772)
+[15.20.2](#DLM2300768)
 
 *Complete and insert the heading as set out in form 43.*
 
@@ -15999,166 +16664,263 @@ Signature:
 
 (judgment creditor)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 50 heading: amended, on 14 April 2014, by [rule 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300956"></a>
 
-### 51 Summons to judgment debtor requiring attendance at hearing of application for community work
+### 51 Summons to hearing: contempt of enforcement proceedings
 
-[r 15.23.5](#DLM2300772)
+[r 15.20.3](#DLM2300768)
 
-*Complete and insert the heading as set out in form 43.*
+Court reference number:
 
-###### **To** the judgment debtor
+Court enforcement number:
 
-- 1 The judgment creditor has applied for an order that you do community work for contempt of court.
-- 2 A copy of that application and a copy of the supporting affidavit, setting out the grounds for the application, are attached to this summons.
-- 3 You are summoned to attend at the District Court at the place, date, and time specified below, to show cause why an order requiring you to do community work should not be made.
+Agent reference number:
 
-Date:
+This summons relates to the court case—
 
-Signature:
+between \[*Full name(s)*\] (judgment creditor(s))
 
-(District Court Judge/Registar/Deputy Registrar\*)
+and \[*Full name(s)*\] (judgment debtor(s))
+
+###### To \[*Name of judgment debtor*\], judgment debtor
+
+This summons orders you to attend a contempt of enforcement proceedings hearing about a judgment debt for $\[*Amount*\].
+
+The judgment creditor has filed an application saying that you have the means to pay the judgment debt but are refusing to do so and that all other enforcement methods have been considered or tried and were either inappropriate or unsuccessful.
+
+A copy of the application setting out the judgment creditor’s reasons for the application is attached to this summons.
+
+###### When and where the hearing will be held
+
+Date and time:
+
+Place:
+
+If you do not attend the hearing, a warrant may be issued for your arrest.
+
+Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
 |  |
 | --- |
 | \*Select one. |
 
-You are required to attend for the hearing at the District Court at \[*place, date, time*\].
-
 Date:
 
-Signature:
+Serve this summons on: \[*Name of judgment debtor*\], \[*Debtor's date of birth if known*\]
 
-(Registrar/Deputy Registrar\* of court of hearing)
+Address of debtor:
 
-|  |
-| --- |
-| \*Select one. |
+Phone number of debtor:
 
-###### Notes
+###### Information for the judgment debtor
 
-###### Attendance
+###### Why have I been served with a summons to attend a contempt of enforcement proceedings hearing?
 
-- (1) You **must** attend at the District Court at the time and place shown above.
+You are the judgment debtor in a civil court proceeding. A court or tribunal ordered you to pay the judgment creditor but you have not paid this debt.
 
-###### Warrant for arrest
+The judgment creditor has filed an application saying that you have the means to pay the debt but are refusing to do so and that all other methods of enforcement have been considered or tried and were inappropriate or unsuccessful.
 
-- (2) If you do not attend at that time and place specified, a warrant may be issued for your arrest.
+###### How much do I owe the judgment creditor?
 
-###### Payment
+You owe the money ordered by the court or tribunal, plus the enforcement costs that the judgment creditor is entitled to claim. The attached application sets out the total amount being claimed by the judgment creditor.
 
-- 3 If you pay the total amount due before the date of hearing, you need not attend.
-- 4 You should pay the amount due to the judgment creditor at the address shown for the judgment creditor or you may instead pay it at any office of the District Court. Court offices are open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
+###### What will happen at the contempt of enforcement proceedings hearing?
 
-###### Community work
+The hearing will be held before a District Court Judge. The Judge can order that you do community work (or make any other enforcement order or direction) if he or she is satisfied beyond reasonable doubt that—
 
-- (5) The court can make an order that you do community work if it is satisfied beyond reasonable doubt that—
-  - (a) you have sufficient means to pay the judgment debt but refuse to do so; and
-  - (b) all other methods of enforcement have been considered or tried and are inappropriate or unsuccessful.
+- you have sufficient means to pay the judgment debt but are refusing to do so; and
+- all other methods of enforcement have been considered or tried and were inappropriate or unsuccessful.
 
-###### Examination as to income, etc
+You may be asked questions about your income and expenditure, your assets and liabilities, and generally about your means for paying the debt.
 
-- (6) You may be asked questions about your income and expenditure, your assets and liabilities, and generally as to your means for satisfying the judgment debt. You should bring with you any information that may help the court decide if you are able to pay.
+You should bring to the hearing any information that may help the Judge decide if you are able to pay.
 
-###### Legal aid
+###### Can the hearing be cancelled?
 
-- (7) You are also entitled to apply for criminal legal aid if you wish to have legal representation but cannot afford it otherwise. The Registrar can help you to apply.
+The hearing will be cancelled if you pay the debt in full before the hearing date. Payment of the debt can be made to the judgment creditor directly, or to the court. District Court offices are open from 9 am to 5 pm on Mondays to Fridays.
 
-###### Help or information
+If payment is made in full to the judgment creditor, please ensure the Collections Unit at the District Court is notified so the hearing can be cancelled.
 
-- (8) If you need any help or information, you should consult your lawyer, or a Citizen's Advice Bureau or community law centre, if one is operating in your district, or talk to the staff at the District Court.
+###### Is legal advice available before the hearing?
+
+You may want to seek legal advice before the hearing. If you decide to seek legal advice, you should do it as soon as possible. You may be eligible for free legal advice through your local Community Law Centre. A list of Community Law Centres is available online at http://www.communitylaw.org.nz.
+
+###### Can I have legal representation at the hearing?
+
+You can ask a lawyer to represent you at the hearing. If you want a lawyer to represent you, you need to organise one before the hearing. You are entitled to apply for Criminal legal aid if you cannot afford to pay for a lawyer. As the judgment debtor, you are still required to attend the hearing yourself.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 51: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300957"></a>
 
-### 52 Order for community work
+### 52 Order for community work: contempt of enforcement
 
-[r 15.23.6](#DLM2300772)
+[r 15.20.4](#DLM2300768)
 
-*Complete and insert the heading as set out in form 43.*
+Court reference number:
 
-###### **To** the judgment debtor
+Court enforcement number:
 
-**This document notifies you that**—
+Agent reference number:
 
-- (1) On \[*date*\], in the District Court at \[*place*\], the judgment creditor obtained a judgment/order\* in this proceeding against the judgment debtor for the payment of the sum of $\[*amount*\], including costs.
-- (2) The total amount outstanding under the judgment/order\* is now $\[*amount*\], including costs and disbursements.
+This order relates to the court case—
 
-  |  |
-  | --- |
-  | \*Select one. |
+between \[*Full name(s)*\] (judgment creditor(s))
 
-- (3) The court is satisfied that—
-  - (a) you are able to pay the judgment debt but refuse to do so; and
-  - (b) all other methods of enforcing the judgment have been considered or tried and are inappropriate or have been unsuccessful.
-- (4) You are ordered to do community work for a term of \[*number*\] hours for contempt of court.
-- (5) The court orders that—
-  - (a) you must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after this order is made:
-  - (b) you must report to the probation officer as directed at any time during the sentence for the purpose of monitoring the sentence:
-  - (c) you must do the work under the sentence at the place(s) and the time(s) notified to you by the probation officer:
-  - (d) the maximum duration that you will be required to do community work at one time is 10 hours, and you will not be required to do community work for more than 40 hours per week.
+and \[*Full name(s)*\] (judgment debtor(s))
 
-Date:
+###### To \[*Name of judgment debtor*\], judgment debtor
 
-Signature:
+You are ordered to do \[*Number*\] hours' community work for contempt of enforcement, for the following reasons:
 
-(District Court Judge/Registrar/Deputy Registrar\*)
+- (1) A court has ordered you to pay $\[*Amount*\] to the judgment creditor and this debt remains unpaid. The total amount outstanding is now $\[*Amount*\], including costs.
+- (2) The court is satisfied that—
+  - you are able to pay the debt but refuse to do so; and
+  - all available steps to enforce the debt have been considered or tried but were either inappropriate or unsuccessful.
+
+The date on which the sentence is imposed is \[*Date*\].
+
+You must report in person to a probation officer in the probation area closest to you as soon as possible, and **not later than 72 hours after the date on which the sentence is imposed**.
+
+This order for community work does not cancel, or affect your liability to pay, the debt and associated costs.
+
+Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
 |  |
 | --- |
 | \*Select one. |
 
-###### Notes
+Date:
 
-- 1 If you pay the full amount of the debt before starting your term of community work, you do not need to start the term.
-- 2 If you pay the full amount of the debt during the term of community work, you do not need to continue the term.
-- 3 You must make payment to the judgment creditor at the address shown for the judgment creditor or to any office of the District Court. District Court offices are open to the public from 9 am to 5 pm Mondays to Fridays inclusive. If you pay the judgment creditor, you must notify the court.
+Serve this order on: \[*Name of judgment debtor*\], \[*Debtor's date of birth if known*\]
+
+Date judgment debtor served with order:
+
+Signature of judgment debtor acknowledging receipt of order:
+
+Date copy of order sent to Department of Corrections:
+
+###### Information for judgment debtor about an order for community work
+
+###### What time frames apply to completing a sentence of community work?
+
+In accordance with section 58(1) and (2) of the Sentencing Act 2002,—
+
+- if the court imposes an order of community work of **100 hours or less**, those hours must be served within 6 months of the date that it commences.
+- if the court imposes an order of community work of **more than 100 hours**, you must serve at **least 100 hours** in every 6-month period from the date on which the sentence commences until the number of hours imposed under the sentence have been served.
+
+In accordance with section 64(3) of the Sentencing Act 2002, no period of community work may be longer than 10 hours, nor will you be required to do more than 40 hours of community work per week.
+
+###### Who do I report to about doing community work?
+
+In accordance with section 59 of the Sentencing Act 2002, you must report in person to a probation officer in the probation area closest to you—
+
+- as soon as practicable, and **not later than 72 hours after the sentence is imposed**; and
+- as directed by a probation officer at any other time during the sentence for the purpose of monitoring the sentence.
+
+In accordance with sections 61 and 64(1) of the Sentencing Act 2002, you must do the community work under the sentence at the place(s) and the time(s) notified to you by the probation officer.
+
+###### Who do I notify if I change my address?
+
+In accordance with section 60 of the Sentencing Act 2002, if you move to a new residential address you must, within 72 hours, notify a probation officer of your new residential address.
+
+###### What happens if I do not complete the community work hours?
+
+Failure to comply with the terms of this sentence, without reasonable excuse, may result in you being charged under section 71 of the Sentencing Act 2002 with an offence punishable by a maximum of 3 months’ imprisonment or a fine up to $1000.
+
+###### Am I still required to do community work if I pay the debt?
+
+If the debt is paid in full **before** you start your sentence of community work, you will not be required to start the community work hours.
+
+If the debt is paid in full once you have **commenced** your community work hours, you will not be required to complete the community work hours.
+
+###### Who do I pay the debt to?
+
+Payment of the debt can be made to the judgment creditor directly, or to the court. District Court offices are open from 9 am to 5 pm on Mondays to Fridays.
+
+If payment is made in full to the judgment creditor, please ensure the Collections Unit at the District Court is notified so the order for community work can be discharged and the Department of Corrections informed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 52: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300958"></a>
 
-### 53 Warrant to arrest judgment debtor for attendance at contempt proceedings
+### 53 Warrant to arrest judgment debtor: contempt of enforcement proceedings
 
-[r 15.23.7](#DLM2300772)
+[r 15.20.5](#DLM2300768)
 
-*Complete and insert the heading as set out in form 43.*
+Court reference number:
 
-###### **To** a bailiff at the District Court at \[*place*\]/constable at \[*place*\]\*
+Court enforcement number:
+
+Agent reference number:
+
+This warrant to arrest relates to the court case—
+
+between \[*Full name(s)*\] (judgment creditor(s))
+
+and \[*Full name(s)*\] (judgment debtor(s))
+
+###### To a bailiff or constable
+
+This warrant authorises you to arrest the judgment debtor unless the amount of $\[*Enforcement total*\] is paid in full.
+
+On \[*Date*\], a summons was issued for \[*Name of judgment debtor*\] to attend a hearing for contempt of enforcement proceedings. A copy of the application for contempt of enforcement proceedings was attached to the summons.
+
+Subsequent to the issue of the summons:
+
+*Select one of the following.*
+
+- The summons could not be served on the judgment debtor.
+- **or**
+- The summons was served within the prescribed service period but the judgment debtor did not attend.
+
+You must bring the judgment debtor before a Judge or Registrar as soon as possible for a hearing to occur.
+
+If this is not practical, a Bailiff or Police employee can issue a notice of bail.
+
+Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
 |  |
 | --- |
 | \*Select one. |
 
-- (1) On \[*date*\], the judgment creditor applied for an order that \[*name of judgment debtor*\] of \[*address*\] do community work for contempt of court.
-- (2) *For this paragraph select the statement that applies.*
-
-**Statement A**
-
-- Subsequently a copy of the application could not be served.
-
-**Statement B**
-
-- Subsequently the judgment debtor did not appear at the hearing of the application.
-- (3) I order, under section 84O(4) of the District Courts Act 1947, that, unless the total amount stated below is sooner paid, you arrest the judgment debtor and bring the judgment debtor before the court as soon as possible to enable the application to be heard.
-
-###### Complete the following table.
-
-|  |  |
-| --- | --- |
-| **Particulars** | **Amount ($)** |
-| Amount owing on judgment |  |
-| Subsequent court fees and solicitor's costs |  |
-| **Total amount now payable** |  |
-
 Date:
 
-Signature:
+Execute this warrant on: \[*Name of judgment debtor*\], \[*Debtor's date of birth if known*\]
 
-(District Court Judge)
+Address of debtor:
+
+Phone number of debtor:
+
+###### Note:
+
+The **prescribed service period** refers to where a summons must be served on a judgment debtor at least 3 working days before the date of the hearing to which the summons relates. A shorter service period can be agreed by the parties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 53: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300959"></a>
 
 ### 54 Application for charging order without notice
 
-[r 15.26.2](#DLM2300780)
+[15.24.2](#DLM2300773)
 
 In the District Court at \[*place*\]
 
@@ -16194,11 +16956,17 @@ Application filed: \[*date, time, initials*\]
 
 Order made: \[*date, time, initials*\]
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 54 heading: amended, on 14 April 2014, by [rule 9(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300960"></a>
 
 ### 55 Affidavit in support of application for charging order
 
-[r 15.26.2](#DLM2300780)
+[15.24.2](#DLM2300773)
 
 *Complete and insert the heading as set out in form 54.*
 
@@ -16253,11 +17021,17 @@ Registrar/Deputy Registrar/Solicitor/Justice of the Peace\*)
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 55 heading: amended, on 14 April 2014, by [rule 9(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300961"></a>
 
 ### 56 Charging order on land
 
-[r 15.30](#DLM2300784)
+[15.28](#DLM2300782)
 
 *Complete and insert the heading as set out in form 54.*
 
@@ -16289,11 +17063,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 56 heading: amended, on 14 April 2014, by [rule 9(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300962"></a>
 
 ### 57 Interim charging order
 
-[r 15.30](#DLM2300784)
+[15.28](#DLM2300782)
 
 *Complete and insert the heading as set out in form 54.*
 
@@ -16325,11 +17105,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 57 heading: amended, on 14 April 2014, by [rule 9(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300963"></a>
 
 ### 58 Final charging order
 
-[r 15.30](#DLM2300784)
+[15.28](#DLM2300782)
 
 *Complete and insert the heading as set out in form 54.*
 
@@ -16349,11 +17135,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 58 heading: amended, on 14 April 2014, by [rule 9(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300964"></a>
 
 ### 59 Summons to persons claiming land or other property subject to charging order
 
-[r 15.32.1](#DLM2300786)
+[15.30.1](#DLM2300784)
 
 *Complete and insert the heading as set out in form 54.*
 
@@ -16405,11 +17197,17 @@ If you need help, consult a solicitor or the staff of the District Court immedia
 
 The office of the court is open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 59 heading: amended, on 14 April 2014, by [rule 9(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300965"></a>
 
 ### 60 Notice of application for final charging order
 
-[r 15.46.2](#DLM2300801)
+[15.44.2](#DLM2300799)
 
 *Complete and insert the heading as set out in form 54.*
 
@@ -16451,79 +17249,436 @@ If you need help, consult a solicitor or the staff of the District Court immedia
 
 The office of the court is open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 60 heading: amended, on 14 April 2014, by [rule 9(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300966"></a>
 
-### 61 Application for distress warrant
+### 61 Application for warrant to seize property
 
-[rr 15.49.1](#DLM2300806), [15.64.1](#DLM2300823)
+[r 15.47.1](#DLM2300803)
 
-In the District Court at \[*place*\]
+###### Section A: information required to process your application
 
-No: \[*number of proceeding*\]
+You must complete all the steps in this section.
 
-Warrant No:
+###### Step 1: Provide the court reference number this application relates to.
 
-Between \[*full name*\], judgment creditor (plaintiff)
+Court reference number:
 
-And \[*full name*\], judgment debtor (defendant)
+You must attach a copy of the court order or judgment if you have not already given the court a copy.
 
-###### **To** the Registrar of the District Court at \[*place*\]
+*Select one of the following.*
 
-###### For this paragraph select the statement that applies.
+- I have attached a copy.
+- I have already given the court a copy.
 
-*Statement A*
+###### Step 2: Provide the details of the judgment creditor making this application. (The judgment creditor is the person money is owed to.)
 
-I request that the judgment/order\* of the District Court at \[*place, date*\] be enforced by the issue of a warrant of/for\* \[*specify type of warrant applied for*\] against \[*name, address*\], the judgment debtor, for the sum of $\[*amount*\], being the unpaid portion (statement attached) of the sum of $\[*amount*\] (including costs) that the judgment debtor was adjudged/ordered\* to pay to me.
+Full name:
 
-|  |
-| --- |
-| \*Select one. |
+Organisation name (if applicable):
 
-###### Statement B
+Office held by authorised officer making application:
 
-I request that the judgment/order\* of the District Court at \[*place, date*\] be enforced by the issue of a warrant of/for\* \[*specify type of warrant applied for*\] against \[*name, address*\], the judgment debtor, for the return of the following specific goods ordered to be returned to me \[*specify*\].
+Postal address:
 
-|  |
-| --- |
-| \*Select one. |
+Street address (if different):
 
-###### Statement C
+Email:
 
-I request that the judgment/order\* of the District Court at \[*place, date*\] be enforced by the issue of a warrant of/for\* \[*specify type of warrant applied for*\] against \[*name, address*\], the judgment debtor, for the recovery of \[*describe land*\], possession of which was ordered to be given to me on \[*date*\], together with the sum of $\[*amount*\] for rent or mesne profits/rent and mesne profits/damages\* and $\[*amount*\] for costs as per the attached statement.
+Phone: \[*Home, mobile, business*\]
 
-|  |
-| --- |
-| \*Select one. |
+Indicate your preferred contact address.
 
-###### Statement D
+- my email address (above)
+- my postal address (above)
+- my lawyer's address (see step 5)
+- my debt recovery company's address (see step 6)
 
-I request that \[*specify alternative application*\].
+###### Step 3: Provide the details of the judgment debtor. (The judgment debtor is the person who owes the money).
 
-###### Complete the following table.
+Full name of person or organisation:
 
-|  |  |  |
-| --- | --- | --- |
-| **Particulars** | **Amount ($)** | **Amount ($)** |
-| Amount of judgment or order, including costs | \[*specify*\] |  |
-| Subsequent costs | \[*specify*\] |  |
-| Solicitor's fee | \[*specify*\] |  |
-| **Total** |  | \[*specify*\] |
-| Amount paid in part satisfaction of above judgment or order |  | \[*specify*\] |
-| **Balance still unpaid, for which distress is requested** |  | \[*specify*\] |
+Person's date of birth (if known):
 
-Date:
+Do you have a current address and contact details for the judgment debtor?
+
+**Yes**. I have written them in the table below.
+
+**No**. But I have made a confidential address request and the Ministry of Justice has advised that it is holding current address information.
+
+*If you do not have a current address for the judgment debtor, you can make a confidential address request to the Ministry of Justice or another government agency before filing your application. Refer to the Ministry of Justice website \[insert website address\]. Only complete this form when the Ministry of Justice has advised you that it is holding current address information.*
+
+Street address:
+
+Email:
+
+Phone: \[*Home, mobile, business*\]
+
+###### Step 4: Provide the details of the judgment debt and any enforcement costs you want to claim.
+
+You can claim some of your costs from trying to enforce the judgment or court order. Enter the costs you want to claim in the table below.
+
+|  |  |
+| --- | --- |
+| **Debt** | **($)** |
+| Amount of judgment debt |  |
+| Less amount already paid |  |
+| **Sub-total** |  |
+|  |  |
+| **Interest you want to claim (for debts over $3000)** |  |
+| Interest on the remaining debt |  |
+| **Sub-total** |  |
+| **Enforcement costs you want to claim** |  |
+| Fee for filing application |  |
+| Lawyer costs for this application |  |
+| Costs of previous enforcement action |  |
+| **Sub-total** |  |
+| **Total amount owed** |  |
+
+###### Section B: extra information to assist the application process
+
+Only complete the steps in section B that are relevant to your application. If you do not need to complete any of the steps in section B, go straight to section C.
+
+###### Step 5: Provide the details of the lawyer representing you.
+
+Only complete this step if a lawyer is representing you.
+
+Name of law firm:
+
+Name of lawyer:
+
+Postal address:
+
+Email:
+
+Phone:
+
+###### Step 6: Provide the details of the debt recovery company.
+
+Only complete this step if a debt recovery company is collecting the debt for you.
+
+Company name:
+
+Postal address:
+
+Email:
+
+Phone:
+
+Debt recovery company reference number:
+
+###### Section C: date and signature
+
+This section must be completed by the judgment creditor from step 2 or the judgment creditor's lawyer from step 5.
+
+Your name:
 
 Signature:
 
-(applicant)
+Date:
 
-Witness to signature:
+*Select one of the following.*
 
-**Note:** Where the application is signed by the solicitor for the judgment creditor it is not necessary for the signature of the applicant to be witnessed.
+- I am the judgment creditor.
+- I am the judgment creditor's lawyer.
 
-Application filed: \[*date, time, initials*\]
+###### Office use only
 
-Warrant issued: \[*date, time, initials*\]
+Application filed: \[*Date, time*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 61: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM6095916"></a>
+
+### Form 61A Application for warrant to recover chattels
+
+[r 15.61.1](#DLM2300818)
+
+###### Section A: information required to process your application
+
+You must complete all the steps in this section.
+
+###### Step 1: Provide the court reference number this application relates to.
+
+Court reference number:
+
+You must attach a copy of the court order or judgment if you have not already given the court a copy.
+
+*Select one of the following.*
+
+- I have attached a copy.
+- I have already given the court a copy.
+
+###### Step 2: Provide the details of the plaintiff making this application.
+
+Full name:
+
+Organisation name (if applicable):
+
+Office held by authorised officer making application:
+
+Postal address:
+
+Street address (if different):
+
+Email:
+
+Phone: \[*Home, mobile, business*\]
+
+Indicate your preferred contact address.
+
+- my email address (above)
+- my postal address (above)
+- my lawyer's address (see step 5)
+- my debt recovery company's address (see step 6)
+
+###### Step 3: Provide the details of the defendant.
+
+Full name of person or organisation:
+
+Person's date of birth (if known):
+
+Do you have a current address and contact details for the defendant?
+
+**Yes**. I have written them in the table below.
+
+**No**. But I have made a confidential address request and the Ministry of Justice has advised that it is holding current address information.
+
+*If you do not have a current address for the defendant, you can make a confidential address request to the Ministry of Justice or another government agency before filing your application. Refer to the Ministry of Justice website \[insert website address\]. Only complete this form when the Ministry of Justice has advised you that it is holding current address information.*
+
+Street address:
+
+Email address:
+
+Phone: \[*Home, mobile, business*\]
+
+###### Step 4: Provide the details of the chattels to be recovered.
+
+The chattels recovered by the bailiff can only be returned to the plaintiff who obtained the judgment or court order.
+
+|  |  |
+| --- | --- |
+| **Description of chattels to be recovered** | **Location of chattels (if different from address given in step 3)** |
+
+###### Section B: extra information to assist the application process
+
+Only complete the steps in section B that are relevant to your application. If you do not need to complete any of the steps in section B, go straight to section C.
+
+###### Step 5: Provide the details of the lawyer representing you.
+
+Only complete this step if a lawyer is representing you.
+
+Name of law firm:
+
+Name of lawyer:
+
+Postal address:
+
+Email:
+
+Phone:
+
+###### Step 6: Provide the details of the debt recovery company.
+
+Only complete this step if a debt recovery company is managing the enforcement process for you.
+
+Company name:
+
+Postal address:
+
+Email:
+
+Phone:
+
+Debt recovery company reference number:
+
+###### Section C: date and signature
+
+This section must be completed by the plaintiff from step 2 or the plaintiff's lawyer from step 5.
+
+Your name:
+
+Signature:
+
+Date:
+
+*Select one of the following.*
+
+- I am the plaintiff.
+- I am the plaintiff's lawyer.
+
+###### Office use only
+
+Application filed \[*Date, time*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 61A: inserted, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
+<a id="DLM6095917"></a>
+
+### Form 61B Application for warrant to recover land
+
+[r 15.65.1](#DLM2300824)
+
+###### Section A: information required to process your application
+
+You must complete all the steps in this section.
+
+###### Step 1: Provide the court reference number this application relates to.
+
+Court reference number:
+
+You must attach a copy of the court order or judgment if you have not already given the court a copy.
+
+*Select one of the following.*
+
+- I have attached a copy.
+- I have already given the court a copy.
+
+###### Step 2: Provide the details of the plaintiff making this application.
+
+Full name:
+
+Organisation name (if applicable):
+
+Office held by authorised officer making application:
+
+Postal address:
+
+Street address (if different):
+
+Email:
+
+Phone: \[*Home, mobile, business*\]
+
+Indicate your preferred contact address.
+
+- my email address (above)
+- my postal address (above)
+- my lawyer's address (see step 8)
+- my debt recovery company's address (see step 9)
+
+###### Step 3: Provide the details of the defendant.
+
+Full name of person or organisation:
+
+Person's date of birth (if known):
+
+Address:
+
+Email:
+
+Phone: \[*Home, mobile, business*\].
+
+###### **Step 4:** Provide the legal description of the land to be recovered.
+
+The land described here must match the description in the judgment or court order.
+
+|  |  |
+| --- | --- |
+| **Legal description of the land (from the certificate of title)** | **Street address of the land to be recovered** |
+
+###### Step 5: Provide the date from the judgment or court order that you were given possession of the land.
+
+Date:
+
+###### Step 6: Provide information about whether money is owed under the judgment or court order and/or whether you are claiming costs or not.
+
+*Select one of the following*.
+
+- This application is only made to recover land. I am not claiming costs. *Go to section B.*
+- **or**
+- This application is made to enforce a judgment or court order for the recovery of land that includes money owed **and** a claim for costs. I want the bailiff to seize and sell property of the defendant to satisfy the debt. *Complete step 7*.
+
+###### Step 7: Provide the details of the judgment debt and any enforcement costs you want to claim.
+
+You can claim some of your costs from trying to enforce the judgment or court order. Enter the costs you want to claim in the table below.
+
+|  |  |
+| --- | --- |
+| **Debt** | **($)** |
+| Amount of judgment debt |  |
+| Less amount already paid |  |
+| **Sub-total** |  |
+|  |  |
+| **Interest you want to claim (for debts over $3000)** |  |
+| Interest on the remaining debt |  |
+| **Sub-total** |  |
+| **Enforcement costs you want to claim** |  |
+| Fee for filing application |  |
+| Lawyer costs for this application |  |
+| Costs of previous enforcement action |  |
+| **Sub-total** |  |
+| **Total amount owed** |  |
+
+###### Section B: extra information to assist the application process
+
+Only complete the steps in section B that are relevant to your application. If you do not need to complete any of the steps in section B, go straight to section C.
+
+###### Step 8: Provide the details of the lawyer representing you.
+
+Only complete this step if a lawyer is representing you.
+
+Name of law firm:
+
+Name of lawyer:
+
+Postal address:
+
+Email:
+
+Phone:
+
+###### Step 9: Provide the details of the debt recovery company.
+
+Only complete this step if a debt recovery company is managing the enforcement process for you.
+
+Company name:
+
+Postal address:
+
+Email:
+
+Phone:
+
+Debt recovery company reference number:
+
+###### Section C: Date and signature
+
+This section must be completed by the plaintiff from step 2 or the plaintiff’s lawyer from step 8.
+
+Your name:
+
+Signature:
+
+Date:
+
+*Select one of the following.*
+
+- I am the plaintiff.
+- I am the plaintiff's lawyer.
+
+###### Office use only
+
+Application filed: \[*Date, time*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 61B: inserted, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300967"></a>
 
@@ -16531,176 +17686,195 @@ Warrant issued: \[*date, time, initials*\]
 
 [r 15.51.1](#DLM2300808)
 
-*Complete and insert the heading as set out in form 61.*
+<details><summary>Amendment history</summary>
 
-###### **To** a bailiff of the District Court at \[*place*\]/constable at \[*place*\]\*
+- Schedule 1 form 62: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-|  |
-| --- |
-| \*Select one. |
+</details>
 
-- (1) The judgment debtor was, on \[*date*\], duly adjudged/ordered\* by the District Court at \[*place*\] to pay the sum of $\[*amount*\] (including costs and expenses), claimed by the judgment creditor, to the Registrar of the court immediately.
+<a id="DLM6105202"></a>
 
-  |  |
-  | --- |
-  | \*Select one. |
+### 63 Notice to bailiff: suspend enforcement and authority to re-enter
 
-- (2) The judgment debtor has not made payment according to the judgment/order\*.
+[r 15.53.4](#DLM2300810)
 
-  |  |
-  | --- |
-  | \*Select one. |
+Court reference number:
 
-- (3) You are ordered immediately to—
-  - (a) levy the sum of $\[*amount*\] and the further expenses incurred in this proceeding by distress and sale of the goods and chattels of the judgment debtor (except the judgment debtor's necessary tools of trade to a value not exceeding $500 and the judgment debtor's necessary household furniture and effects, including the wearing apparel of the judgment debtor and the judgment debtor's family to a value not exceeding $2,000); and
-  - (b) seize and take away any money, bank notes, bills of exchange, promissory notes, bonds, specialties, or other securities for money of the judgment debtor, or such part as may be sufficient to satisfy this enforcement, and the costs of making and enforcing the same.
-- (4) You are ordered to pay the sum levied immediately to the Registrar of this court/Registrar of the court at \[*place*\]\* and, immediately on its enforcement, to complete a return relating to this warrant.
+Court enforcement number:
 
-  |  |
-  | --- |
-  | \*Select one. |
+Agent reference number:
+
+This notice to bailiff relates to the court case—
+
+between \[*Full name(s)*\] (judgment creditor(s))
+
+and \[*Full name(s)*\] (judgment debtor(s))
+
+###### To the bailiff
+
+This document notifies you that—
+
+###### Section A
+
+(*To be completed by the judgment creditor*)
+
+I want to suspend enforcement. Please withdraw from possession of property seized in the enforcement of this proceeding.
+
+The judgment debtor and I have agreed that you can re-enter at any time while the enforcement remains unsatisfied.
+
+Your name:
+
+Signature:
 
 Date:
 
-Signature:
+###### Section B
 
-(Registrar/Deputy Registrar\*)
+(*To be completed by the judgment debtor*)
 
-|  |
-| --- |
-| \*Select one. |
+The judgment creditor has asked that you withdraw from possession of my property seized in the enforcement of this proceeding.
 
-|  |  |
-| --- | --- |
-| **Particulars** | **Amount ($)** |
-| Amount adjudged to be paid |  |
-| Costs of previous enforcements |  |
-| Warrant |  |
-| **Total** |  |
+I authorise you to re-enter and take possession of the same, or any other, property at any time while the enforcement remains unsatisfied.
 
-**Note:** Where a person is placed in possession of goods seized, the bailiff is entitled to demand and levy the cost of keeping possession according to scale. The goods are not to be sold until after the end of 5 days next following the day on which they were taken, unless they are of a perishable nature or the judgment debtor requests in writing that they be sold.
-
-Application was made to the Registrar of the court for the issue of this warrant at \[*time, date*\], by \[*name*\], solicitor for the judgment creditor.
+Your name:
 
 Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-This warrant was received by me on \[*date, time*\].
-
-Signature:
-
-(bailiff)
-
-<a id="DLM2300968"></a>
-
-### 63 Request to suspend enforcement and authority to re-enter
-
-[r 15.55.4](#DLM2300812)
-
-*Complete and insert the heading as set out in form 61.*
-
-###### **To** the bailiff of the District Court at \[*place*\]
-
-In accordance with an agreement made between me and the enforcement debtor that you are at liberty to re-enter, I request you to withdraw from the possession of the goods taken in enforcement in this proceeding.
 
 Date:
 
-Signature:
+<details><summary>Amendment history</summary>
 
-(enforcement creditor)
+- Schedule 1 form 63: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-In consideration of your withdrawing from possession of my goods taken in enforcing this proceeding, I authorise you to re-enter and take possession of the same or any other of my goods and chattels at any time while the enforcement remains unsatisfied.
-
-Date:
-
-Signature:
-
-(enforcement debtor)
+</details>
 
 <a id="DLM2300969"></a>
 
-### 64 Notice of time when and place where goods will be sold under distress warrant
+### 64 Notice of sale of seized property
 
-[r 15.58.1](#DLM2300815)
+[15.56.1](#DLM2300813)
 
-*Complete and insert the heading as set out in form 61.*
+Court reference number:
 
-###### **To** the enforcement debtor
+Court enforcement number:
 
-**This document notifies you that** your goods taken in enforcement in this proceeding will be sold by \[*name*\] at \[*place, date, time*\] unless the amount to be levied under the warrant, together with the fees for the enforcement incurred to the time of payment, are paid to me before the time specified.
+Agent reference number:
 
-Date:
+This notice relates to the court case—
 
-Signature:
+between \[*Full name(s)*\] (judgment creditor(s))
 
-(bailiff)
+and \[*Full name(s)*\] (judgment debtor(s))
 
-<a id="DLM2300970"></a>
+###### To \[*Name of judgment debtor*\], judgment debtor
 
-### 65 Balance sheet of bailiff after executing warrant of distress
+This document notifies you of when and where property seized in the enforcement of this proceeding will be sold.
 
-[r 15.60.2](#DLM2300817)
+The sale can only be stopped if the debt of $\[*Enforcement total*\], including enforcement costs and the further costs of seizure for the warrant to seize property, is paid in full to a District Court before the sale date.
 
-*Complete and insert the heading as set out in form 61.*
+###### When and where the sale will be held
 
-Return for distress warrant from the bailiff of the District Court at \[*place*\] to the Registrar of the District Court at \[*place*\].
+Date and time:
 
-###### Complete the following table.
+Place:
 
-|  |  |
-| --- | --- |
-| **Voucher** |  |
-| **Particulars** | **Amount ($)** |
-| Gross amount seized or received as per inventory attached |  |
-| Payments in deduction |  |
-| Net amount payable to credit of enforcement creditor |  |
+###### Property that will be sold
 
-Date:
+\[*List the property to be sold.*\]
 
-Signature:
-
-(bailiff)
-
-I certify that the above charges are correct, that all disbursements are supported by vouchers, and that the sum of $\[*amount*\] was paid into court on \[*date*\].
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
+Issued by: \[*Name*\], \*Bailiff/Registrar/Deputy Registrar
 
 |  |
 | --- |
 | \*Select one. |
 
-<a id="DLM2300971"></a>
+Date:
 
-### 66 Return of insufficient goods and chattels on distress warrant
+Notice \*sent/given to judgment debtor at: \[*Address*\]
 
-[r 15.60.3](#DLM2300817)
+|  |
+| --- |
+| \*Select one. |
 
-*Complete and insert the heading as set out in form 61.*
+<details><summary>Amendment history</summary>
 
-In the District Court at \[*place*\]
+- Schedule 1 form 64: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-I, \[*name, occupation, address*\], certify that, by virtue of this warrant, I have made diligent search for the goods and chattels of the judgment debtor, and that I can find no sufficient goods and chattels of the judgment debtor on which to levy the sums mentioned in the distress warrant.
+</details>
 
-*State facts on which the above return is made.*
+<a id="DLM2300970"></a>
+
+### 65 Balance sheet: warrant to seize property
+
+[r 15.58.2](#DLM2300815)
+
+Court reference number:
+
+Court enforcement number:
+
+Agent reference number:
+
+This balance sheet relates to the court case—
+
+between \[*Full name(s)*\] (judgment creditor(s))
+
+and \[*Full name(s)*\] (judgment debtor(s))
+
+###### To a Registrar of a District Court
+
+The following proceeds and expenses have been recorded from the sale of property seized under a warrant to seize property.
+
+|  |  |  |
+| --- | --- | --- |
+| **Particulars** | **Reference** | **Amount ($)** |
+| Gross proceeds of sale of seized property |  |  |
+| Less costs of seizure paid by bailiff |  |  |
+| Amount payable to judgment creditor |  |  |
+| Balance payable to judgment debtor |  |  |
+
+Issued by: \[*Name*\] bailiff
 
 Date:
 
-Signature:
+<details><summary>Amendment history</summary>
 
-(bailiff)
+- Schedule 1 form 65: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-###### Note
+</details>
 
-This return is to be endorsed on the appropriate warrant in [form 62](#DLM2300967), [68](#DLM2300973), [69](#DLM2300974), or [97](#DLM2301002).
+<a id="DLM2300971"></a>
+
+### 66 Report on warrant to seize property: insufficient property
+
+[r 15.58.3](#DLM2300815)
+
+Court reference number:
+
+Court enforcement number:
+
+Agent reference number:
+
+This report relates to the court case—
+
+between \[*Full name(s)*\] (judgment creditor(s))
+
+and \[*Full name(s)*\] (judgment debtor(s))
+
+###### To a Registrar of a District Court
+
+I certify that I have made a diligent search for property of the judgment debtor and I cannot find sufficient property to collect the debt mentioned in the warrant to seize property.
+
+\[*Provide the details on which this report is made.*\]
+
+Issued by: \[*Name*\] bailiff
+
+Date:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 66: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300972"></a>
 
@@ -16708,110 +17882,68 @@ This return is to be endorsed on the appropriate warrant in [form 62](#DLM230096
 
 [r 15.63](#DLM2300821)
 
-*Complete and insert the heading as set out in form 61.*
-
-###### **To** \[*employer's name, address*\]
-
-- (1) The court is satisfied that you are the employer of \[*full name of judgment debtor, address*\], the debtor.
-- (2) On \[*date*\], in the District Court at \[*place*\], judgment was given against the debtor for $\[*amount*\], including costs.
-- (3) The debtor has not paid the judgment debt, and after examining the debtor's means, the court has made this attachment order.
-- (4) The court orders that while this order remains in force, whenever any salary or wages become payable to the debtor, you must deduct from it the sum of $\[*amount*\] for each week.
-- (5) However, if in any week the deduction would reduce the net earnings paid to the debtor below the protected earnings rate of $\[*amount*\] per week, you must adjust the amount of the deduction so that the debtor receives the protected earnings rate.
-- (6) The first deduction is to be made on the payday following the date on which you receive this order. A deduction is to be made on every subsequent payday until \[*date*\] or until the judgment debt has been paid in full.
-- (7) The money deducted is to be paid to \[*name, address*\] by the 20th day of the month after the month in which the deduction was made.
-- (8) You are not required to make deductions for more than the total amount payable shown below.
-
-|  |  |
-| --- | --- |
-| **Particulars** | **Amount ($)** |
-| Judgment debt |  |
-| Subsequent court fees and solicitor's fees |  |
-| Fees and costs on application for this order |  |
-| **Total amount payable** |  |
-
-Date:
-
-Signature:
-
-(District Court Judge/Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Notes
-
-- 1 [Section 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 defines the term **salary or wages** to include—
-  - (a) a retiring allowance or pension or other payment of a similar nature:
-  - (b) a bonus or an incentive payment:
-  - (c) a payment of commission:
-  - (d) a payment in consideration of work performed under a contract for services:
-  - (e) all payments of weekly compensation made under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) by the Accident Compensation Corporation:
-  - (f) a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-- That section defines the term **employer** to include a person or body making payments of a kind referred to in paragraphs (a) to (f) above.
-- 2 This attachment order—
-  - (a) applies whether or not the contract of employment in respect of which the salary or wages are due existed at the date of the order:
-  - (b) is subject to certain attachment orders and deduction notices made under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), and the [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179903):
-  - (c) prevails over and has priority to any assignment or charge created by the debtor, whether before or after the making of the order.
-- 3 It is an offence to fail without reasonable excuse to comply with this order.
-- 4 If you do not make payments as required, you could be sued for the amount owing.
-- 5 You must notify the Registrar of the District Court within 7 days if the debtor leaves or is dismissed from your employment.
-- 6 It is an offence to dismiss the debtor or alter the debtor's position in your business or undertaking to the debtor's prejudice because of this order.
-- 7 If you are forced to reduce the amount of any deduction from the debtor's salary or wages so as to leave the debtor with the protected earnings rate specified in paragraph 5 of the order, you should notify the Registrar of the District Court immediately.
-
-###### Advice
-
-- 8 If in doubt as to your obligations under this order, you should consult a solicitor or the Registrar at the District Court immediately.
-
-###### Office hours
-
-- 9 The office hours of the court are from 9 am to 5 pm Mondays to Fridays inclusive.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 67: amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Schedule 1 form 67: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
 </details>
 
 <a id="DLM2300973"></a>
 
-### 68 Warrant for recovery of specific chattels
+### 68 Warrant for recovery of chattels
 
-[r 15.64.2](#DLM2300823)
+[r 15.61.2](#DLM2300818)
 
-*Complete and insert the heading as set out in form 1.*
+Court reference number:
 
-###### **To** a bailiff of the District Court at \[*place*\]/constable at \[*place*\]\*
+Court enforcement number:
+
+Agent reference number:
+
+This warrant for recovery of chattels relates to the court case—
+
+between \[*Full name(s)*\] (plaintiff)
+
+and \[*Full name(s)*\] (defendant)
+
+###### To a bailiff or constable
+
+This warrant authorises you to demand the return of chattels wrongfully detained by the defendant, and to seize the chattels if you are able to locate them.
+
+On \[*Judgment date*\], the \[*Location*\] District Court ordered \[*Name of defendant*\] to deliver specific chattels to \[*Name of plaintiff*\] of \[*Plaintiff's address*\]
+
+\[*Name of defendant*\] has not complied with the judgment or court order.
+
+The details of the chattels to be recovered are:
+
+|  |  |
+| --- | --- |
+| **Description of chattels to be recovered** | **Location of chattels** |
+|  |  |
+
+A return must be completed for this warrant.
+
+Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
 |  |
 | --- |
 | \*Select one. |
-
-- (1) \[*Full name*\], the defendant, was on \[*date*\] adjudged/ordered\* by the District Court at \[*place*\] to return to \[*name, address*\], \[*specify goods to be returned*\] wrongfully detained by the defendant.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (2) The goods have not been returned according to the judgment/order\*.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (3) You are ordered—
-  - (a) to demand the goods from the defendant and to seize those goods if they can be found by you, and to deliver them to \[*address*\]; and
-  - (b) immediately on enforcing this warrant, to complete a return of what you have done under this warrant.
 
 Date:
 
-Signature:
+###### Notes
 
-(Registrar/Deputy Registrar\*)
+Address of defendant:
 
-|  |
-| --- |
-| \*Select one. |
+Phone number of defendant:
+
+Defendant's date of birth (if known):
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 68: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300974"></a>
 
@@ -16819,170 +17951,88 @@ Signature:
 
 [r 15.66.2](#DLM2300825)
 
-*Complete and insert the heading as set out in form 1.*
+<details><summary>Amendment history</summary>
 
-###### **To** a bailiff of the District Court at \[*place*\]/constable at \[*place*\]\*
+- Schedule 1 form 69: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-|  |
-| --- |
-| \*Select one. |
-
-- (1) The defendant was on \[*date*\] adjudged/ordered\* by the District Court at \[*place*\] to return to the plaintiff \[*specify chattels to be returned*\] wrongfully detained by the defendant† and to pay to the plaintiff the sum of $\[*amount*\] for damages for the wrongful detention of such chattels:
-
-  |  |
-  | --- |
-  | \*Select one. |
-  | †Omit this phrase if it does not apply. |
-
-- (2) The chattels have not been returned according to the judgment/order\*.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (3) On \[*date*\], a warrant was issued directing the bailiff to seize the chattels, but the bailiff has certified that he or she has demanded the chattels and that the bailiff was unable to find, obtain possession of, or seize the chattels.
-- (4) *For this paragraph select the statement that applies.*
-
-**Statement A**
-
-- On the application of the plaintiff, the court has fixed the value of the chattels at $\[*amount*\].
-
-**Statement B**
-
-- The court has fixed the value of the chattels at $\[*amount*\].
-- (5) You are ordered to immediately—
-  - (a) levy the sum of $\[*amount*\] (together with the sum of $\[*amount*\] in respect of the judgment for damages for wrongful detention of the chattels)† and the further expenses incurred in this proceeding by distress and sale of the goods and chattels of the defendant (except the judgment debtor's necessary tools of trade to a value not exceeding $500 and the judgment debtor's necessary household furniture and effects, including the wearing apparel of the judgment debtor and the judgment debtor's family to a value not exceeding $2,000); and
-
-    |  |
-    | --- |
-    | †Omit the phrase within brackets if it does not apply. |
-
-  - (b) seize and take away any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or other securities for money of the defendant, or so much as may be sufficient to satisfy this enforcement, and the costs of making and executing the same.
-- (6) You are ordered to pay the sum levied immediately to the Registrar of this court/Registrar of the court at \[*place*\]\* and, immediately on its enforcement, to complete a return for this warrant.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Complete the following table.
-
-|  |  |
-| --- | --- |
-| **Particulars** | **Amount ($)** |
-| Assessed value of the chattels |  |
-| Damages (if any) |  |
-| Costs of previous enforcements |  |
-| Warrant |  |
-| **Total** |  |
-
-**Note:** Where a person is placed in possession of goods seized, the bailiff is entitled to demand and levy the cost of keeping possession according to scale. The goods are not to be sold until after the end of 5 days next following the day on which they were taken, unless they are of a perishable nature, or the defendant requests it in writing.
-
-Application was made to the Registrar of the court for the issue of this warrant at \[*time, date*\] by \[*name*\], solicitor for the plaintiff.
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-This warrant was received by me on \[*date, time*\].
-
-Signature:
-
-(bailiff)
+</details>
 
 <a id="DLM2300975"></a>
 
 ### 70 Warrant for recovery of land
 
-[r 15.69.1](#DLM2300829)
+[r 15.65.2](#DLM2300824)
 
-*Complete and insert the heading as set out in form 1.*
+Court reference number:
 
-###### **To** a bailiff of the District Court at \[*place*\]/constable at \[*place*\]\*
+Court enforcement number:
 
-|  |
-| --- |
-| \*Select one. |
+Agent reference number:
 
-- (1) On \[*date*\], the District Court at \[*place*\] ordered that \[*name*\], the defendant, should immediately/on or before \[*date*\]\* give the plaintiff possession of a certain \[*specify, eg, house, etc, as in statement of claim*\], situated at \[*address*\], and it was adjudged that the plaintiff should recover against the defendant the sum of $\[*amount*\] for costs/rent/mesne profits/rent and mesne profits/damages\*, and $\[*amount*\] for costs, making the total sum of $\[*amount*\].
+Defendant's/judgment debtor's date of birth:
 
-  |  |
-  | --- |
-  | \*Select one. |
+This warrant for recovery of land relates to the court case—:
 
-- (2) The order has not been obeyed.
-- (3) You are therefore ordered immediately to enter the premises, by force if necessary, between the hours of 9 am and 4 pm and to give possession of the premises to the plaintiff.
-- (4) *Omit this paragraph if only possession of tenement is desired.*
+between \[*Full name(s)*\] (plaintiff/judgment creditor)
 
-  Default has been made in payment according to the judgment. You are therefore ordered to immediately—
+and \[*Full name(s)*\] (defendant/judgment debtor)
 
-  - (a) levy the sum of $\[*amount*\] and the further expenses incurred in this proceeding by distress and sale of the goods and chattels of the defendant (except the defendant's necessary tools of trade to a value not exceeding $500 and the defendant's necessary household furniture and effects, including the wearing apparel of the defendant and the defendant's family to a value not exceeding $2,000); and
-  - (b) seize and take away any money, bank notes, bills of exchange, promissory notes, bonds, or other securities for money of the defendant, or so much as may be sufficient to satisfy this enforcement, and the costs of making and enforcing this enforcement.
-- (5) You are also ordered to pay what you levy immediately to the Registrar of this court/to the Registrar of the court at \[*place*\]\* and, immediately on its enforcement, to complete a return for this warrant.
+###### To a Bailiff or Constable
+
+- (1) This warrant authorises you to immediately enter the land located at \[*Address*\], by force if necessary, between the hours of 9 am and 4 pm and to give possession of the land to the plaintiff/judgment creditor.
+- (2) On \[*Judgment date*\], the \[*Location*\] District Court ordered \[*Name of defendant/judgment debtor*\] to give the plaintiff/judgment creditor possession of the land on or before \[*Possession date*\].
+- (3) *Omit this paragraph if no order for rent, mesne profits, damages, or costs is made*. The \[*Location*\] District Court also ordered \[*Name of defendant/judgment debtor*\] to pay the plaintiff/judgment creditor the amount of $\[*Judgment amount*\] for rent, mesne profits, damages, costs\*.
 
   |  |
   | --- |
-  | \*Select one. |
+  | \*Select as appropriate. |
 
-Date:
+- (4) \[*Name of defendant/judgment debtor*\] has not complied with the judgment or court order.
+- (5) *Omit this paragraph if only possession of the land is being sought*. This warrant authorises you to collect from \[*Name of defendant/judgment debtor*\] the sum of $\[*Enforcement total*\] and the further costs of seizure for this warrant by taking any of the following actions:
+  - You can seize and sell property of the defendant/judgment debtor (excluding their necessary tools of trade to a value not exceeding $500, and excluding their household furniture and clothing up to $2000).
+  - You can seize and remove any money, bank notes, securities for money, bills of exchange, promissory notes, or bonds of the defendant/judgment debtor.
+- (6) Any money received is to be paid immediately to the Registrar of a District Court, and a return completed for this warrant.
 
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Complete the following table.
-
-|  |  |
-| --- | --- |
-| **Particulars** | **Amount ($)** |
-| Amount adjudged to be paid |  |
-| Warrant |  |
-| **Total** |  |
-
-**Note:** Where a person is placed in possession of goods seized, the bailiff is entitled to demand and levy the cost of keeping possession of the goods according to scale. The goods are not to be sold until after the end of 5 days next following the day on which they were taken, unless they are of a perishable nature, or the judgment debtor requests it in writing.
-
-Application was made to the Registrar of the court for the issue of this warrant at \[*time, date*\] by \[*name*\], solicitor for the judgment creditor.
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
+Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
 |  |
 | --- |
 | \*Select one. |
 
-This warrant was received by me on \[*date, time*\].
+Date:
 
-Signature:
+Application was made to the Registrar of a court for the issue of this warrant at \[*Application time*\] on \[*Application date*\] by \[*Applicant*\].
 
-(bailiff)
+###### Notes
+
+*Omit these notes if only possession of the land is being sought*. The breakdown of the total amount owed by the defendant/judgment debtor is:
+
+|  |  |  |
+| --- | --- | --- |
+|  |  | **($)** |
+| Amount of judgment debt |  |  |
+|  | *Less amount already paid* |  |
+| Interest on the remaining debt |  |  |
+| Fee for filing application |  |  |
+| Lawyer costs for this application |  |  |
+| Costs of previous enforcement action |  |  |
+| **Total amount owed** |  |  |
+
+Where a person is placed in possession of seized property, the bailiff is entitled to demand and collect the cost of keeping possession of the property according to scale.
+
+The property will not be sold until at least the eighth day after it is seized, unless the property is likely to perish or the defendant/judgment debtor requests in writing that it is sold prior.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 70: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300976"></a>
 
 ### 71 Notice as to consequences of disobedience of order of court
 
-[r 15.70.2](#DLM2300831)
+[15.66.2](#DLM2300825)
 
 ###### **To** \[*full name*\]
 
@@ -16998,11 +18048,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 71 heading: amended, on 14 April 2014, by [rule 9(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300977"></a>
 
 ### 72 Notice to show cause why order of committal should not be made
 
-[r 15.71.1](#DLM2300834)
+[15.67.1](#DLM2300826)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -17040,11 +18096,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 72 heading: amended, on 14 April 2014, by [rule 9(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300978"></a>
 
 ### 73 Order of committal for breach of or neglect to obey order
 
-[r 15.71.3](#DLM2300834)
+[15.67.3](#DLM2300826)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -17072,11 +18134,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 73 heading: amended, on 14 April 2014, by [rule 9(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300979"></a>
 
 ### 74 Warrant of committal
 
-[r 15.71.3](#DLM2300834)
+[15.67.3](#DLM2300826)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -17107,11 +18175,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 74 heading: amended, on 14 April 2014, by [rule 9(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300980"></a>
 
 ### 75 Order for discharge
 
-[r 15.72.4](#DLM2300835)
+[15.68.4](#DLM2300828)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -17133,11 +18207,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 75 heading: amended, on 14 April 2014, by [rule 9(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300981"></a>
 
 ### 76 Affidavit in support of garnishee summons
 
-[r 15.77.1](#DLM2300847)
+[15.73.1](#DLM2300836)
 
 In the District Court at \[*place*\]
 
@@ -17203,11 +18283,17 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 76 heading: amended, on 14 April 2014, by [rule 9(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300982"></a>
 
 ### 77 Garnishee summons to sub-debtor
 
-[r 15.77.2](#DLM2300847)
+[15.73.2](#DLM2300836)
 
 *Complete and insert the heading as set out in form 76.*
 
@@ -17292,11 +18378,17 @@ The office of the court is open to the public from 9 am to 5 pm Mondays to Frida
 
 ###### A printed form of statement of service or affidavit of service, as set out in form G 16 of the High Court Rules, is to be endorsed on this form.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 77 heading: amended, on 14 April 2014, by [rule 9(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300983"></a>
 
 ### 78 Notice to judgment debtor of issue of garnishee summons
 
-[r 15.77.2](#DLM2300847)
+[15.73.2](#DLM2300836)
 
 *Complete and insert the heading as set out in form 76.*
 
@@ -17330,11 +18422,17 @@ The office of the court is open to the public from 9 am to 5 pm Mondays to Frida
 
 ###### A printed form of statement of service or affidavit of service, as set out in form G 16 of the High Court Rules, is to be endorsed on this form.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 78 heading: amended, on 14 April 2014, by [rule 9(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300984"></a>
 
 ### 79 Statement by sub-debtor where money held on deposit
 
-[r 15.79.2](#DLM2300849)
+[15.75.2](#DLM2300845)
 
 *Complete and insert the heading as set out in form 76.*
 
@@ -17386,11 +18484,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 79 heading: amended, on 14 April 2014, by [rule 9(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300985"></a>
 
 ### 80 Notice by sub-debtor that sub-debtor disputes debt claimed
 
-[r 15.83.1](#DLM2300853)
+[15.79.1](#DLM2300849)
 
 *Complete and insert the heading as set out in form 76.*
 
@@ -17412,11 +18516,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 80 heading: amended, on 14 April 2014, by [rule 9(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300986"></a>
 
 ### 81 Order for delivery or disclosure of whereabouts of deposit book
 
-[r 15.85.2](#DLM2300855)
+[15.81.2](#DLM2300851)
 
 *Complete and insert the heading as set out in form 76.*
 
@@ -17467,11 +18577,17 @@ If you are in doubt, consult a solicitor or the staff of the District Court imme
 
 The office of the court is open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 81 heading: amended, on 14 April 2014, by [rule 9(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300987"></a>
 
 ### 82 Affidavit as to whereabouts of deposit book
 
-[r 15.85.4](#DLM2300855)
+[15.81.4](#DLM2300851)
 
 *Complete and insert the heading as set out in form 76.*
 
@@ -17517,272 +18633,471 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 82 heading: amended, on 14 April 2014, by [rule 9(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300988"></a>
 
-### 83 Interpleader claim
+### 83 Third party claim
 
-[r 15.93.1](#DLM2300864)
+[r 15.89.1](#DLM2300859)
 
-In the District Court at \[*place*\]
+###### Section A: information required to process your application
 
-No: \[*number of proceeding*\]
+You must complete all the steps in this section.
 
-Between \[*full name*\] (enforcement creditor)
+###### Step 1: Provide the details of the court case this application relates to.
 
-And \[*full name*\] (enforcement debtor)
+Court reference number (if known):
 
-And \[*full name*\] (claimant)
+Judgment debtor's name:
 
-###### **To** the bailiff of the District Court at \[*place*\]
+Judgment creditor's name (if known):
 
-**This document notifies you that** I, \[*name, address, occupation*\], claim certain goods and chattels/money\*, as specified in the schedule attached to this notice, taken under an enforcement process issued by the District Court at \[*place*\] in this proceeding, and that the grounds of my claim are: \[*specify grounds*\].
+###### Step 2: Provide the details of the person making this application.
 
-|  |
-| --- |
-| \*Select one. |
+Full name:
 
-Date:
+Organisation name (if applicable):
+
+Office held by authorised officer making application:
+
+Postal address:
+
+Street address (if different):
+
+Email:
+
+Phone: \[*Home, mobile, business*\]
+
+Indicate your preferred contact address.
+
+- my email address (above):
+- my postal address (above):
+- my lawyer's address (see step 6):
+
+###### Step 3: Provide details about the type of third party claim.
+
+The claim is made in respect of:
+
+*Select one of the following*.
+
+- Property seized under an enforcement in this court case.
+- Proceeds from the sale of property seized under an enforcement in this court case.
+- The value of the property seized under an enforcement in this court case.
+
+###### Step 4: Provide details about your claim.
+
+|  |  |
+| --- | --- |
+| **List the property that you are claiming** | **Grounds for your claim** |
+
+###### Step 5: Provide details about whether you want to suspend the sale of seized property (where the property has not been sold).
+
+*Select one of the following*.
+
+- No, I do not want to suspend the sale of seized property. *Go to section B.*
+- Yes, I have already deposited money with a bailiff or court or provided security to suspend the sale of seized property. *Please provide details*.
+
+|  |  |  |
+| --- | --- | --- |
+| **Date the money was deposited with a bailiff or court** | **Amount paid or security provided** | **Name of bailiff/court staff or name of court** |
+
+###### Section B: extra information to assist the application process
+
+If you do not need to complete the step in section B, go straight to section C.
+
+###### Step 6: Provide the details of the lawyer representing you.
+
+Only complete this step if a lawyer is representing you.
+
+Name of law firm:
+
+Name of lawyer:
+
+Postal address:
+
+Email:
+
+Phone:
+
+###### Section C: date and signature
+
+This section must be completed by the applicant from step 2 or the applicant’s lawyer from step 6.
+
+Your name:
 
 Signature:
 
-(claimant/solicitor for claimant\*)
+Date:
 
-|  |
-| --- |
-| \*Select one. |
+*Select one of the following.*
 
-###### Schedule
+- I am the applicant.
+- I am the applicant's lawyer.
 
-\[*List goods and chattels/money being claimed.*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 83: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300989"></a>
 
-### 84 Notice of claim to goods taken in enforcement
+### 84 Notice of third party claim
 
-[r 15.94](#DLM2300865)
+[r 15.90](#DLM2300860)
 
-*Complete and insert the heading as set out in form 83.*
+Court reference number:
 
-###### **To** \[*name*\] (enforcement creditor)
+Court enforcement number:
 
-**This document notifies you that**—
+Agent reference number:
 
-- (1) \[*Name, address*\], has claimed \[*insert “the goods” or specify which goods this document relates to*\] taken in enforcement by a bailiff of the District Court at \[*place*\]/by a constable at \[*place*\]\* under a warrant issued in this proceeding.
+This notice relates to the court case—
 
-  |  |
-  | --- |
-  | \*Select one. |
+between \[*Full name(s)*\] (judgment creditor(s))
 
-- (2) If you give notice to me that you admit the title of \[*name of person claiming title*\] to the goods, or request me to direct the bailiff/constable\* to withdraw from possession, you will not be liable to the bailiff/constable\* for any possession fees or expenses incurred after I have notified the bailiff/constable\*.
+and \[*Full name(s)*\] (judgment debtor(s))
 
-  |  |
-  | --- |
-  | \*Select one. |
+###### To \[*Name of judgment creditor*\], judgment creditor
 
-Date:
+This document notifies you that \[*Name of third party*\], a third party, has filed a claim to property seized in the enforcement of this proceeding.
 
-Signature:
+A copy of the third party claim is attached to this notice.
 
-(Registrar/Deputy Registrar\*)
+You can give notice to a Registrar that you admit the title of \[*Name of third party*\] to the property, or ask a Registrar to direct a bailiff/constable\* to withdraw from possession. You will not be liable for any possession fees or expenses incurred after the bailiff/constable\* is notified.
 
 |  |
 | --- |
 | \*Select one. |
+
+If you do not accept the third party claim, a hearing will be scheduled before a District Court Judge, who will make a decision about the third party claim.
+
+###### The third party claim is being managed by the \[*Location*\] District Court
+
+All enquiries and correspondence should be made to the Collections Unit, \[*Generic Email Address*\], \[*Phone*\], \[*Postal address*\].
+
+Issued by: \[*Name*\], Registrar/DeputyRegistrar\*
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 84: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300990"></a>
 
-### 85 Notice by enforcement creditor of admission of title of claimant
+### 85 Notice to Registrar: response to third party claim
 
-[r 15.96.1](#DLM2300867)
+[r 15.92.1](#DLM2300862)
 
-**To** the Registrar of the District Court at \[*place*\]
+Court reference number:
 
-**This document notifies you that** I admit the title of \[*name of person who claimed title*\] to \[*insert “the goods” or specify which goods this document relates to*\] seized by the bailiff under the distress warrant issued under the judgment in this proceeding, and I desire the proceeding to be stayed in respect of those goods/I request that the bailiff withdraw from possession\*.
+Court enforcement number:
 
-|  |
-| --- |
-| \*Select one. |
+Agent reference number:
 
-Date:
+This notice relates to the court case—
+
+between \[*Full name(s)*\] (judgment creditor(s))
+
+and \[*Full name(s)*\] (judgment debtor(s))
+
+###### To a Registrar of a District Court
+
+This document notifies you that:
+
+*Select one of the following*.
+
+- I accept \[*Name of third party*\]'s claim to ownership of the following seized property:
+- I want the bailiff to withdraw from possession of the following seized property:
+
+*List here the seized property being referred to*:
+
+I understand that the enforcement will be treated as having been abandoned.
+
+I understand that I will not be liable for any possession fees or expenses incurred in the enforcement of this proceeding, after the bailiff is notified.
+
+Your name:
 
 Signature:
 
-(enforcement creditor/solicitor for enforcement creditor\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-Received by me, and the bailiff notified.
-
 Date:
 
-Signature:
+*Select one of the following.*
 
-(Registrar/Deputy Registrar\*)
+- I am the judgment creditor.
+- I am the judgment creditor's lawyer.
 
-|  |
-| --- |
-| \*Select one. |
+###### Office use only
+
+Application received by \[*Name of Registrar*\]
+
+Date bailiff notified:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 85: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300991"></a>
 
-### 86 Interpleader summons to enforcement creditor
+### 86 Summons to judgment creditor: third party claim hearing
 
-[r 15.98.1](#DLM2300869)
+[r 15.94](#DLM2300865)
 
-*Complete and insert the heading as set out in form 83.*
+Court reference number:
 
-###### To \[*name*\] (enforcement creditor)
+Court enforcement number:
 
-###### Select the statement that applies.
+Agent reference number:
 
-*Statement A*
+This summons relates to the court case—
 
-The claimant has made a claim to certain goods taken in enforcement under process issued out of this court at your instance.
+between \[*Full name(s)*\] (judgment creditor(s))
 
-*Statement B*
+and \[*Full name(s)*\] (judgment debtor(s))
 
-The claimant has made a claim to the proceeds of sale/value\* of certain goods taken in enforcement under process issued out of this court at your instance.
+and \[*Full name(s)*\] (Third Party)
+
+###### To \[*Name of judgment creditor*\], judgment creditor
+
+This summons orders you to attend a third party claim hearing about \*property seized in the enforcement of this proceeding/\*the proceeds from the sale of property seized in the enforcement of this proceeding/\*the value of the property seized in the enforcement of this proceeding.
 
 |  |
 | --- |
 | \*Select one. |
 
-*Statement C*
+The hearing will be held before a District Court Judge, who will make a decision about the third party claim.
 
-The claimant has made a claim to certain rent alleged to be due to the claimant in respect of, and issued out of, the premises on which certain goods were taken in enforcement under process issued out of this court at your instance.
+###### When and where the hearing will be held
 
-You are summoned to attend at the District Court at \[*place, date, time*\] when the claim will be adjudicated and an order made as the court thinks fit in the interests of justice.
+Date and time:
+
+Place:
+
+Issued by: \[*Name*\] Registrar/Deputy Registrar\*
+
+|  |
+| --- |
+| \*Select one. |
 
 Date:
 
-Signature:
+###### Give or send this summons to: \[*Name of judgment creditor*\]
 
-(Registrar/Deputy Registrar\*)
+Address of creditor:
 
-|  |
-| --- |
-| \*Select one. |
+Phone number of creditor:
 
-The address for service of the claimant is \[*address*\].
+###### Information for the judgment creditor
 
-###### Notes
+###### Why have I been served with a summons to attend a third party claim hearing?
 
-###### Filing and service of claim
+You are the judgment creditor in a civil court proceeding. A court or tribunal ordered the judgment debtor to pay you but they have not paid this debt.
 
-The claimant has been called on to file in the court and to serve on you particulars of his or her claim.
+You filed in court an application for a warrant to seize property to enforce this debt. A bailiff has seized property from the judgment debtor.
 
-###### Advice
+A third party has now filed a claim saying that they own or have an interest in the property that was seized by the bailiff.
 
-If you are in doubt, consult a solicitor or the staff of the District Court immediately.
+You have not advised the court that you admit the third party’s claim to the property.
 
-###### Office hours
+A hearing is now required before a Judge to make a decision about the third party claim.
 
-The office of the court is open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
+###### How will I find out more about the third party claim?
+
+The third party is required to serve you with details of the property that they are claiming, and any further grounds for their claim, prior to the hearing.
+
+###### Is legal advice available before the hearing?
+
+You may want to seek legal advice before the hearing. If you decide to seek legal advice, you should do it as soon as possible. You may be eligible for free legal advice through your local Community Law Centre. A list of Community Law Centres is available online at http://www.communitylaw.org.nz.
+
+###### Can I have legal representation at the hearing?
+
+You can ask a lawyer to represent you at the hearing. If you want a lawyer to represent you, you need to organise one before the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 86: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300992"></a>
 
-### 87 Interpleader summons to claimant claiming goods or rent under an enforcement
+### 87 Summons to third party: third party claim hearing
 
-[r 15.98.1](#DLM2300869)
+[r 15.94](#DLM2300865)
 
-*Complete and insert the heading as set out in form 83.*
+Court reference number:
 
-###### **To** \[*name*\] (claimant)
+Court enforcement number:
 
-- (1) You are summoned to attend at the District Court at \[*place, date, time*\] to support a claim made by you to certain goods taken/to the proceeds of sale or value of certain goods taken/to certain rent alleged by you to be due to you issuing out of premises where certain goods were taken\* in enforcement under process out of this court at the instance of the enforcement creditor, and in default of your then establishing such claim, the goods will be sold and the proceeds of sale paid over/the proceeds of sale will be paid over/the value will be paid over\* according to the requirements of the process.
+Agent reference number:
 
-  |  |
-  | --- |
-  | \*Select one. |
+This summons relates to the court case—
 
-- (2) You are required within 3 working days after you are served with this summons, including the day of service/within such reasonable time before the date of hearing as the time of service permits\* to file in the court office and serve on the enforcement creditor—
+between \[*Full name(s)*\] (judgment creditor(s))
 
-  |  |
-  | --- |
-  | \*Select one. |
+and \[*Full name(s)*\] (judgment debtor(s))
 
-  - (a) *For this paragraph select the statement that applies.*
+and \[*Full name(s)*\] (Third Party)
 
-  **Statement A**
+###### To \[*Name of third party*\], Third Party
 
-  - the particulars of the goods/proceeds/value\* claimed by you; and
-
-    |  |
-    | --- |
-    | \*Select one. |
-
-  **Statement B**
-
-  - the particulars of the amount of the rent and the period for which, and the premises out of which, you claim that rent issues; and
-  - (b) the grounds for your claim; and
-  - (c) your full name, address, and occupation.
-- (3) If you do not provide all particulars required, your claim may not be heard by the court.
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
+This summons orders you to attend a third party claim hearing about \*property seized in the enforcement of this proceeding/\*the proceeds from the sale of property seized in the enforcement of this proceeding/\*the value of the property seized in the enforcement of this proceeding.
 
 |  |
 | --- |
 | \*Select one. |
 
-The address for service of the enforcement creditor is \[*address*\].
+The hearing will be held before a District Court Judge, who will make a decision about your claim.
 
-###### Notes
+###### When and where the hearing will be held
 
-###### Advice
+Date and time:
 
-If you are in doubt, consult a solicitor or the staff of the District Court immediately.
+Place:
 
-###### Office hours
+###### What you must do
 
-This office of the court is open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
+You must complete the following actions within 3 working days± of being served with this summons:
+
+- (1) File in the \[*Location*\] District Court the particulars of your claim. This document must contain:
+  - Details of the property that you are claiming, and any further grounds for your claim.
+  - Your full name, address, and occupation.
+- (2) Provide a copy of the particulars of your claim to \[*Name of judgment creditor*\], the judgment creditor, at \[*Address*\].
+
+|  |
+| --- |
+| ±Or if the time for service has been shortened, then within such reasonable time before the day of the hearing as the time for service allows. |
+
+If you do not provide the particulars of your claim to the court and the judgment creditor, your claim may not be heard by the Judge.
+
+Issued by: \[*Name*\] Registrar/Deputy Registrar\*
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+###### Give or send this summons to: \[*Name of third party*\]
+
+\[*Address of third party*\]
+
+\[*Phone number of third party*\]
+
+###### Information for the third party
+
+###### Why have I been served with a summons to attend a third party claim hearing?
+
+A court or tribunal ordered the judgment debtor to pay the judgment creditor but the debt has not been paid.
+
+The judgment creditor has filed in a court an application for a warrant to seize property to enforce this debt. A bailiff has seized property from the judgment debtor.
+
+You are the third party. You have filed a claim in court saying that you own or have an interest in the property that was seized by a bailiff from the judgment debtor.
+
+The judgment creditor does not admit your claim to the property.
+
+A hearing is now required before a Judge to make a decision about your claim.
+
+###### What form should I use to file and serve the particulars of my claim?
+
+There is no prescribed form that you must use. It is up to you to decide on the format and content of the particulars of your claim as long as it includes the following:
+
+- Details of the property that you are claiming, and your grounds for making the claim to this property.
+- Your full name, address, and occupation.
+
+Please file your particulars of claim with the \[*Location*\] District Court and provide a copy to the judgment creditor within 3 working days± of being served with this summons.
+
+Please remember to include the court reference number, \[*Reference number*\], on the particulars of your claim so that the court can match it to the correct court file.
+
+###### What happens if I fail to establish my claim?
+
+The property will be sold and the proceeds of sale paid out\*/the proceeds of sale will be paid out\*/the value will be paid out\* according to the requirements of the process.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Is legal advice available before the hearing?
+
+You may want to seek legal advice before the hearing. If you decide to seek legal advice, you should do it as soon as possible. You may be eligible for free legal advice through your local Community Law Centre. A list of Community Law Centres is available online at http://www.communitylaw.org.nz.
+
+###### Can I have legal representation at the hearing?
+
+You can ask a lawyer to represent you at the hearing. If you want a lawyer to represent you, you need to organise one before the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 87: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300993"></a>
 
-### 88 Interpleader summons to enforcement creditor and bailiff where claimant claims goods and damages
+### 88 Summons to judgment creditor and bailiff: third party claim hearing involving damages
 
-[r 15.98.1](#DLM2300869)
+[r 15.94](#DLM2300865)
 
-In the District Court at \[*place*\]
+Court reference number:
 
-No: \[*number of proceeding*\]
+Court enforcement number:
 
-Between \[*full name*\] (enforcement creditor)
+Agent reference number:
 
-And \[*full name*\] (enforcement debtor)
+This summons relates to the court case—
 
-and
+between \[*Full name(s)*\] (judgment creditor(s))
 
-Between \[*full name*\] (claimant)
-
-And \[*full name*\] (enforcement creditor) and \[*full name*\] (a bailiff of this court)/\[*specify other*\]\* (respondents)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### To \[name\] (enforcement creditor)
+and \[*Full name(s)*\] (judgment debtor(s))
 
 and
 
-**To** the bailiff/\[*other*\]\*
+between \[*Full name(s)*\] (third party)
+
+and \[*Full name of judgment creditor*\] and \[*Full name*\] (a bailiff of a District Court)/\[*specify other*\]\* (Respondent(s))
 
 |  |
 | --- |
 | \*Select one. |
 
-\[*Name, address, occupation of claimant*\] has made a claim to certain goods/the proceeds of sale of certain goods/the value of certain goods\* taken in enforcement under process issued out of this court at your instance, and has also claimed from you (and from the bailiff of this court) the sum of $\[*amount*\] for damages arising out of the enforcement.
+###### To \[*Name of judgment creditor*\], judgment creditor; and
+
+**To** \[*Name of bailiff/other*\], bailiff/other\*
 
 |  |
 | --- |
 | \*Select one. |
 
-You are therefore summoned to attend at the District Court at \[*place, date, time*\] when the claim relating to the goods/proceeds of sale of the goods/value of the goods\* and the damages will be adjudicated and an order made as the court thinks fit in the interests of justice.
+This summons orders you to attend a third party claim hearing about \*property seized in the enforcement of this proceeding/\*the proceeds from the sale of property seized in the enforcement of this proceeding/\*the value of the property seized in the enforcement of this proceeding.
+
+|  |
+| --- |
+| \*Select one. |
+
+The third party has also made a claim for damages against you (and from the bailiff of a court) for $\[*Damages*\], arising out of the enforcement of this proceeding.
+
+The hearing will be held before a District Court Judge, who will make a decision about the third party claim.
+
+###### When and where the hearing will be held
+
+Date and time:
+
+Place:
+
+Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
 |  |
 | --- |
@@ -17790,80 +19105,145 @@ You are therefore summoned to attend at the District Court at \[*place, date, ti
 
 Date:
 
-Signature:
+###### Give or send this summons to: \[*Name of judgment creditor*\]
 
-(Registrar/Deputy Registrar\*)
+\[*Address of creditor*\]
 
-|  |
-| --- |
-| \*Select one. |
+\[*Phone number of creditor*\]
 
-The address for service of the claimant is \[*address*\].
+###### Information for the judgment creditor
 
-###### Notes
+###### Why have I been served with a summons to attend a third party claim hearing?
 
-###### Filing and service of claim
+You are the judgment creditor in a civil court proceeding. A court or tribunal ordered the judgment debtor to pay you but they have not paid this debt.
 
-The claimant has been called on to file in the court and to serve on you particulars of his or her claim.
+You filed in court an application for a warrant to seize property to enforce this debt. A bailiff has seized property from the judgment debtor.
 
-###### Advice
+A third party has now filed a claim saying that they own or have an interest in the property that was seized by the bailiff.
 
-If you are in doubt, consult a solicitor or the staff of the District Court immediately.
+You have not advised the court that you admit the third party's claim to the property.
 
-###### Office hours
+The third party has also made a claim for damages against you (and from the bailiff of a court) arising out of the enforcement of this proceeding.
 
-The office of the court is open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
+A hearing is now required before a District Court Judge to make a decision about the third party claim and the claim for damages.
+
+###### Is legal advice available before the hearing?
+
+You may want to seek legal advice before the hearing. If you decide to seek legal advice, you should do it as soon as possible. You may be eligible for free legal advice through your local Community Law Centre. A list of Community Law Centres is available online at http://www.communitylaw.org.nz.
+
+###### Can I have legal representation at the hearing?
+
+You can ask a lawyer to represent you at the hearing. If you want a lawyer to represent you, you need to organise one before the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 88: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300994"></a>
 
-### 89 Interpleader summons to claimant claiming goods and damages under an enforcement
+### 89 Summons to third party: Third party claim hearing involving damages
 
-[r 15.98.1](#DLM2300869)
+r 15.94
 
-*Complete and insert the heading as set out in form 83.*
+Court reference number:
 
-###### To \[name\] (claimant)
+Court enforcement number:
 
-- (1) You are summoned to attend at the District Court at \[*place, date, time*\] to support a claim made by you to certain goods/the proceeds of sale of certain goods/the value of certain goods\* taken in enforcement under process issued out of this court at the instance of the enforcement creditor, and also for damages arising out of that enforcement, and in default of your then establishing such claim, the goods will be sold and the proceeds of sale paid over/the proceeds of sale will be paid over/the value will be paid over\* according to the requirements of process.
+Agent reference number:
 
-  |  |
-  | --- |
-  | \*Select one. |
+This summons relates to the court case—
 
-- (2) You are required within 3 working days after you are served with this summons, including the day of service/within such reasonable time before the date of hearing as the time of service permits\* to file in the court office and serve on the execution creditor—
+between \[*Full name(s)*\] (judgment creditor(s))
 
-  |  |
-  | --- |
-  | \*Select one. |
+and \[*Full name(s)*\] (judgment debtor(s))
 
-  - (a) particulars of the goods/proceeds/value\* claimed by you; and
+and \[*Full name(s)*\] (third party)
 
-    |  |
-    | --- |
-    | \*Select one. |
+###### To \[*Name of third party*\], third party
 
-  - (b) the grounds of your claim; and
-  - (c) the amount of damages you claim, and the party from whom you claim the damages, and the grounds of your claim for damages; and
-  - (d) your full name, address, and occupation.
-- (3) In the event of your not giving such particulars as required, your claim may not be heard by the court.
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
+This summons orders you to attend a third party claim hearing about \*property seized in the enforcement of this proceeding/\*the proceeds from the sale of property seized in the enforcement of this proceeding/\*the value of the property seized in the enforcement of this proceeding.
 
 |  |
 | --- |
 | \*Select one. |
 
-The address for service of the enforcement creditor is \[*address*\].
+You have also made a claim for damages against the \*judgment creditor/\*bailiff for $\[*Damages*\], arising out of the enforcement of this proceeding.
+
+|  |
+| --- |
+| \*Select one. |
+
+The hearing will be held before a District Court Judge, who will make a decision about your claim.
+
+###### When and where the hearing will be held
+
+Date and time:
+
+Place:
+
+Issued by: \[*Name*\] Registrar/Deputy Registrar\*
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+###### Give or send this summons to: \[*Name of third party*\]
+
+\[*Address of third party*\]
+
+\[*Phone number of third party*\]
+
+###### Information for the third party
+
+###### Why have I been served with a summons to attend a third party claim hearing?
+
+A court or tribunal ordered the judgment debtor to pay the judgment creditor but the debt has not been paid.
+
+The judgment creditor has filed in court an application for a warrant to seize property to enforce this debt. A bailiff has actioned the warrant and seized property from the judgment debtor.
+
+You are the third party. You have filed a claim in court saying that you own or have an interest in the property that was seized by a bailiff from the judgment debtor.
+
+The judgment creditor does not admit your claim to the property.
+
+You have also made a claim for damages against the \*judgment creditor/\*bailiff arising out of the enforcement of this proceeding.
+
+|  |
+| --- |
+| \*Select one. |
+
+A hearing is now required before a Judge to make a decision about your claim.
+
+###### What happens if I fail to establish my claim?
+
+The property will be sold and the proceeds of sale paid out\*/the proceeds of sale will be paid out\*/the value will be paid out\* according to the requirements of the process.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Is legal advice available before the hearing?
+
+You may want to seek legal advice before the hearing. If you decide to seek legal advice, you should do it as soon as possible. You may be eligible for free legal advice through your local Community Law Centre. A list of Community Law Centres is available online at www.communitylaw.org.nz.
+
+###### Can I have legal representation at the hearing?
+
+You can ask a lawyer to represent you at the hearing. If you want a lawyer to represent you, you need to organise one before the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 89: replaced, on 14 April 2014, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
 
 <a id="DLM2300995"></a>
 
 ### 90 Application for writ of arrest
 
-[r 15.106.1](#DLM2300878)
+[15.102.1](#DLM2300873)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -17933,11 +19313,17 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 90 heading: amended, on 14 April 2014, by [rule 9(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300996"></a>
 
 ### 91 Writ of arrest
 
-[r 15.107.1](#DLM2300879)
+[15.103.1](#DLM2300874)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -17967,11 +19353,17 @@ Signature:
 
 (District Court Judge)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 91 heading: amended, on 14 April 2014, by [rule 9(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300997"></a>
 
 ### 92 Notice to defendant arrested under writ
 
-[r 15.107.2](#DLM2300879)
+[15.103.2](#DLM2300874)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -17993,11 +19385,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 92 heading: amended, on 14 April 2014, by [rule 9(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300998"></a>
 
 ### 93 Bail bond to be given by defendant arrested under writ of arrest
 
-[r 15.107.3](#DLM2300879)
+[15.103.3](#DLM2300874)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -18039,11 +19437,17 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 93 heading: amended, on 14 April 2014, by [rule 9(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2300999"></a>
 
 ### 94 Warrant of remand in default of bail being found
 
-[r 15.107.4](#DLM2300879)
+[15.103.4](#DLM2300874)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -18075,11 +19479,17 @@ Signature:
 
 (District Court Judge)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 94 heading: amended, on 14 April 2014, by [rule 9(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2301000"></a>
 
 ### 95 Consent for summary hearing
 
-[r 15.107.5](#DLM2300879)
+[15.103.5](#DLM2300874)
 
 *Complete and insert the heading as set out in form 1.*
 
@@ -18101,11 +19511,17 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 95 heading: amended, on 14 April 2014, by [rule 9(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2301001"></a>
 
 ### 96 Order against executor or administrator in respect of assets received since judgment
 
-[r 15.110.1](#DLM2300883)
+[15.106.1](#DLM2300878)
 
 In the District Court at \[*place*\]
 
@@ -18149,66 +19565,23 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 96 heading: amended, on 14 April 2014, by [rule 9(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 <a id="DLM2301002"></a>
 
 ### 97 Distress warrant against goods of estate of deceased person
 
-[r 15.111](#DLM2300884)
+r 15.111
 
-*Complete and insert the heading as set out in form 96.*
+<details><summary>Amendment history</summary>
 
-###### **To** a bailiff of the District Court at \[*place*\]/a constable at \[*place*\]\*
+- Schedule 1 form 97: revoked, on 14 April 2014, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
 
-|  |
-| --- |
-| \*Select one. |
-
-- (1) At the District Court at \[*place, date*\], the plaintiff obtained a judgment against \[*name*\], the defendant, as executor/administrator\* of \[*name*\], the deceased, for the sum of $\[*amount*\] for \[*specify*\] owing to the plaintiff by the deceased in his or her lifetime, and the sum of $\[*amount*\] for costs.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (2) Default has been made in payment according to the judgment.
-- (3) I therefore order you to levy the amount due to the plaintiff under the judgment and the further expenses incurred in this proceeding by distress and sale of the goods and chattels of the estate in the hands of the defendant to be administered, and also by seizing and taking any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or securities for money forming part of the assets of the estate, or such part or so much as may be sufficient to satisfy this enforcement.
-- (4) You are also ordered to pay what you levy immediately to the Registrar of the District Court at \[*place*\] and to make return of what you do under this warrant immediately on its enforcement.
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-| **Particulars** | **Amount ($)** |
-| --- | --- |
-| Amount adjudged to be paid |  |
-| Costs |  |
-| Warrant |  |
-| **Total** |  |
-
-**Note:** If a person is placed in possession of goods seized, the bailiff is entitled to demand and levy the cost of keeping possession according to scale. The goods are not to be sold until after the period of 5 days following the day on which they were taken, unless they are of a perishable nature or the defendant requests in writing that they be sold.
-
-Application was made to the Registrar of the court for the issue of this warrant at \[*time, date*\] by \[*name*\], solicitor for the plaintiff.
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-This warrant was received by me on \[*date, time*\].
-
-Signature:
-
-(bailiff)
+</details>
 
 <a id="DLM2301003"></a>
 
@@ -18627,7 +20000,7 @@ Signature:
 | 9.7 | Inspection of documents | 0.4 | 1.0 | 4.0 |
 | 9.8 | Filing and serving memorandum in anticipation of judicial conference | 0.2 | 0.25 | 0.75 |
 | 9.9 | Appearance at judicial conference | 0.3 | 0.3 | 0.3 |
-| 9.10 | Preparing and filing interlocutory application (excluding summary judgment application) and supporting affidavits | 0.25 | 0.4 | 1.0 |
+| 9.10 | Preparing and filing interlocutory application (excluding summary judgment application and application to vary, discharge, or suspend attachment order) and supporting affidavits | 0.25 | 0.4 | 1.0 |
 | 9.11 | Preparing and filing opposition to interlocutory application (excluding summary judgment application) and supporting affidavits | 0.25 | 0.4 | 1.0 |
 | 9.12 | Preparing for hearing of defended interlocutory application (excluding summary judgment application) | The time occupied by the hearing measured in quarter days |  |  |
 | 9.13 | Appearance at hearing of defended interlocutory application (excluding summary judgment application) for sole or principal counsel | Appearance in court measured in quarter days |  |  |
@@ -18672,18 +20045,22 @@ Signature:
 | --- | --- | --- | --- | --- |
 | 19 | Enforcement of judgment or order: |  |  |  |
 | 19.1 | Application for charging order | 0.4 | 0.4 | 0.4 |
-| 19.2 | Application for order for examination | 0.2 | 0.2 | 0.2 |
-| 19.3 | Each attendance at examination hearing | 0.1 | 0.1 | 0.1 |
-| 19.4 | Application for arrest warrant if debtor fails to appear at examination or community work order hearing | 0.1 | 0.1 | 0.1 |
-| 19.5 | Application for community work order | 0.2 | 0.2 | 0.2 |
-| 19.6 | Each attendance at community work order hearing | 0.1 | 0.1 | 0.1 |
-| 19.7 | Application for attachment order | 0.2 | 0.2 | 0.2 |
-| 19.8 | Application for warrant of enforcement: recovery of chattels/distress/recovery of land | 0.2 | 0.2 | 0.2 |
+| 19.2 | Application for financial assessment hearing | 0.1 | 0.1 | 0.1 |
+| 19.3 | Each attendance at financial assessment hearing (if the judgment debtor attends) | 0.1 | 0.1 | 0.1 |
+| 19.4 | Application for arrest warrant if debtor fails to appear at financial assessment hearing or contempt of enforcement proceedings hearing | 0.1 | 0.1 | 0.1 |
+| 19.5 | Application for contempt of enforcement proceedings | 0.2 | 0.2 | 0.2 |
+| 19.6 | Each attendance at contempt of enforcement proceedings hearing (if the judgment debtor attends) | 0.1 | 0.1 | 0.1 |
+| 19.7 | Application for attachment order under section 84G(1)(c) of Act (excluding application to vary, discharge, or suspend attachment order and filing agreed attachment order in accordance with section 79(5C) of Act) | 0.1 | 0.1 | 0.1 |
+| 19.7A | Application to vary, discharge, or suspend attachment order | 0.1 | 0.1 | 0.1 |
+| 19.7B | Agreeing terms of attachment order and filing agreed attachment order in accordance with section 79(5C) of Act | 0.05 | 0.05 | 0.05 |
+| 19.8 | Application for warrant of enforcement: recovery of chattels/seizure of property/recovery of land | 0.2 | 0.2 | 0.2 |
 | 19.9 | Application for warrant of committal | 0.2 | 0.2 | 0.2 |
 | 19.10 | Application for writ of arrest | 0.2 | 0.2 | 0.2 |
 | 19.11 | Garnishee proceedings | 0.4 | 0.4 | 0.4 |
-| 19.12 | Interpleader proceedings (including service) | 0.4 | 0.4 | 0.4 |
+| 19.12 | Third party claim proceedings (including service) | 0.4 | 0.4 | 0.4 |
 | 19.13 | Other enforcement process | 0.4 | 0.4 | 0.4 |
+| 19A | Completion of financial statement under section 84A of Act | 0.1 | 0.1 | 0.1 |
+| 19B | Application for assessment of financial means under section 84C of Act | 0.1 | 0.1 | 0.1 |
 | 20 | Other steps in the proceeding not specifically mentioned | As allowed by court |  |  |
 | 21 | Commencement of appeal (including assessing original decision, noting appealable points, and filing and serving notice of appeal and points of appeal) | 0.2 | 0.4 | 1.0 |
 | 22 | Preparing for judicial conference | 0.1 | 0.2 | 0.4 |
@@ -18691,9 +20068,27 @@ Signature:
 | 24 | Preparing for appeal | The time occupied by the hearing measured in quarter days |  |  |
 | 25 | Appearance at hearing | Appearance in court measured in quarter days |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 item 9.10: replaced, on 14 April 2014, by [rule 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.2: replaced, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.3: replaced, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.4: replaced, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.5: replaced, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.6: replaced, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.7: replaced, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.7A: inserted, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.7B: inserted, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.8: replaced, on 14 April 2014, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19.12: replaced, on 14 April 2014, by [rule 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19A: inserted, on 14 April 2014, by [rule 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+- Schedule 3 item 19B: inserted, on 14 April 2014, by [rule 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) of the District Courts (Civil Enforcement) Amendment Rules 2013 (SR 2013/411).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 September 2009.
 
@@ -18768,13 +20163,15 @@ This is a reprint of the District Courts Rules 2009 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts (Civil Enforcement) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) (SR 2013/411)
 
 [District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) (SR 2013/352)
 
