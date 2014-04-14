@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 14 April 2014
 
 **Assent:** 11 April 2011
 
@@ -288,6 +288,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (g) proceedings before the Social Security Appeal Authority:
 - (h) proceedings before the Tenancy Tribunal:
 - (i) proceedings before a body established under [section 63(1)(a)(i)](../1992/76-housing-restructuring-act-1992.md#DLM269869) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under [section 62](../1992/76-housing-restructuring-act-1992.md#DLM269867) of that Act:
+- (ia) proceedings before any body established under the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) to hear appeals under sections 132 to 135 of that Act or proceedings before any body established under that Act to hear appeals under sections 183 to 188 of that Act:
 - (j) proceedings before the Immigration and Protection Tribunal, as established by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), in respect of appeals against decisions to decline to grant recognition as a refugee or a protected person, or decisions to cease to recognise a person as a refugee or a protected person, as provided in [sections 194(1)](../2009/51-immigration-act-2009.md#DLM1440904) and [195](../2009/51-immigration-act-2009.md#DLM1440906) of that Act, or against liability for deportation arising under [section 162](../2009/51-immigration-act-2009.md#DLM1440850) of that Act:
 - (k) the processing, under [Part 5](../2009/51-immigration-act-2009.md#DLM1440774) of the Immigration Act 2009, of any claim for recognition as a refugee or a protected person:
 - (l) any proceedings before the District Court or High Court following an application made under [section 316](../2009/51-immigration-act-2009.md#DLM1441108) or [324](../2009/51-immigration-act-2009.md#DLM1441118) of the Immigration Act 2009:
@@ -308,11 +309,11 @@ Legal aid may be granted in respect of the following criminal matters:
 (3A) Despite subsection (1), legal aid is only available in proceedings under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) that are to be heard and determined in a Family Court if—
 
 - (a) a lawyer is acting in the proceedings as permitted by any of the following sections of that Act:
-  - (i) section 7A(2); or
-  - (ii) section 7A(4)(b)(ii) or (iii); or
-  - (iii) section 7A(4)(c); or
-  - (iv) section 7A(6); or
-- (b) a lawyer is acting in the proceedings as permitted by section 7A(4)(a) or (b)(i) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
+  - (i) [section 7A(2)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
+  - (ii) [section 7A(4)(b)(ii) or (iii)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
+  - (iii) [section 7A(4)(c)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
+  - (iv) [section 7A(6)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
+- (b) a lawyer is acting in the proceedings as permitted by [section 7A(4)(a) or (b)(i)](../2004/90-care-of-children-act-2004.md#DLM6027320) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
 - (c) a lawyer is providing legal advice to a party who—
   - (i) has indicated at a settlement conference an intention to consent to the making of an order settling 1 or more of the issues in dispute in the proceedings; and
   - (ii) has been advised by the Judge to obtain legal advice before that order is made.
@@ -347,6 +348,7 @@ Legal aid may be granted in respect of the following criminal matters:
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(3A): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(3B): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(6): inserted, on 31 March 2014, by [section 4(2)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
@@ -3773,6 +3775,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
 [Legal Services Amendment Act (No 2) 2013](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617303) (2013 No 81)
 
