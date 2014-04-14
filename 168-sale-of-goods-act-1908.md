@@ -9,15 +9,15 @@ assent: "1908-08-04"
 
 # Sale of Goods Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/168-sale-of-goods-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/168-sale-of-goods-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/168/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/168-sale-of-goods-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/168-sale-of-goods-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/168/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 14 April 2014
 
 **Assent:** 4 August 1908
 
 **Commencement:** 4 August 1908
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -97,7 +97,7 @@ An Act to consolidate certain enactments of the Parliament of New Zealand relati
 
 **warranty** means an agreement with reference to goods which are the subject of a contract of sale, but collateral to the main purpose of such contract, the breach of which gives rise to a claim for damages, but not to a right to reject the goods and treat the contract as repudiated
 
-**writ of execution** means any writ of sale, warrant of distress, or other writ or warrant of execution under which chattels of any kind may be seized or taken to satisfy process issued out of any court.
+**writ of execution** means any writ of sale, warrant to seize property, or other writ or warrant of execution under which chattels of any kind may be seized or taken to satisfy process issued out of any court.
 
 (2) A thing is deemed to be done **in good faith** within the meaning of this Act when it is in fact done honestly, whether it is done negligently or not.
 
@@ -110,6 +110,7 @@ An Act to consolidate certain enactments of the Parliament of New Zealand relati
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **goods**: replaced, on 8 July 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/35-sale-of-goods-amendment-act-2003.md) of the Sale of Goods Amendment Act 2003 (2003 No 35).
+- Section 2(1) **writ of execution**: amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -317,7 +318,7 @@ Subject to the provisions of this Act and of any statute in that behalf, there i
 
 (2) In the case of a contract for sale by sample there is an implied condition—
 
-- (a) that the bulk shall correspond with the sample in quality;
+- (a) that the bulk shall correspond with the sample in quality; and
 - (b) that the buyer shall have a reasonable opportunity of comparing the bulk with the sample; and
 - (c) that the goods shall be free from any defect, rendering them unmerchantable, which would not be apparent on reasonable examination of the sample.
 
@@ -915,6 +916,12 @@ Sections 10 and 11.
 
 This Act may be cited as the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md), and shall be read together with and deemed part of the Sale of Goods Act 1908.
 
+<details><summary>Amendment history</summary>
+
+- Section 1: Layby Sales Act 1971: repealed, on 17 June 2014 (but continuing to apply in relation to a layby sale (having the meaning given to it by section 3) entered into before that date), by [section 42(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673108) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
 <a id="DLM4464429"></a>
 
 #### 2 Interpretation
@@ -933,7 +940,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Layby sale defined
 
-(1) For the purposes of this Act a **layby sale** is a contract of sale of goods at retail under terms, express or implied, which provide that—
+(1) For the purposes of this Act a layby sale is a contract of sale of goods at retail under terms, express or implied, which provide that—
 
 - (a) the goods are not to be delivered to the buyer until the purchase price or a specified part or proportion thereof is paid, whether or not any charge is expressed to be payable for storage or delivery of the goods; and
 - (b) the whole or part of the purchase price—
@@ -1155,7 +1162,7 @@ This is a reprint of the Sale of Goods Act 1908 that incorporates all the amendm
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1164,6 +1171,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
+
+District Courts Amendment Act 2011 (2011 No 30): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md)
 
 [Sale of Goods Amendment Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/35-sale-of-goods-amendment-act-2003.md) (2003 No 35)
 
