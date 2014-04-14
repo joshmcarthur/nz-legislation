@@ -9,11 +9,19 @@ assent: "2013-11-27"
 
 # Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/97/en/2013-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/97/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 April 2014
 
 **Assent:** 27 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Housing and Urban Development and the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -45,7 +53,7 @@ OIC SR 2013/480 2014-04-14
 
 [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)
 
-The above order brings into force Part 2 of the Act (all of the provisions of this Act), except for section 12 as far as it relates to new section 56(2) of the principal Act and section 21, as far as it relates to new section 115(2) of the principal Act
+The above order brings into force Part 2 of the Act (all of the provisions of this Act), except for section 12 as far as it relates to new section 56(2) of the principal Act and section 21, as far as it relates to new section 115(2) of the principal Act. Section 56(2) is repealed on that date by section 2(2)
 
 2016-04-14
 
@@ -58,6 +66,12 @@ The following sections could come into force on an earlier date by OIC otherwise
 [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)
 
 Apart from the above sections mentioned, the rest of this Act come into force the day after the date on which this Act received the Royal assent
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(b): Part 2 (except those provisions already in force referred to in section 2(1)(b), and section 21 as far as it relates to new section 115(2) of the Housing Restructuring and Tenancy Matters Act 1992) brought into force, on 14 April 2014, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/480-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 Commencement Order 2013 (SR 2013/480).
+
+</details>
 
 <a id="DLM5200613"></a>
 
@@ -186,14 +200,15 @@ Replace [section 56](../1992/76-housing-restructuring-act-1992.md#DLM269854) wit
 > - (a) any change in the person's circumstances likely to result in the payment of a higher income-related rent; and
 > - (b) any change known to the person in the circumstances of any other applicable person likely to result in the payment of a higher income-related rent by the first-mentioned person.
 >
-> (2) Every person to whom any HNZ housing is let (whether at an income-related rent or a market rent) must promptly advise HNZ of—
->
-> - (a) any change in the person's circumstances likely to result in the person no longer being eligible to be allocated HNZ housing or the particular HNZ housing the person is being let; and
-> - (b) any change known to the person in the circumstances of any other applicable person likely to result in the first-mentioned person no longer being eligible to be allocated—
->   - (i) HNZ housing; or
->   - (ii) the particular HNZ housing that the first-mentioned person is being let.
+> (2) *\[Repealed\]*
 >
 > (3) Every person who is a prospective tenant must promptly advise HNZ of any change in the circumstances of the person or the person's spouse or partner likely to result in the person not or no longer being eligible to be allocated HNZ housing or allocated, assigned, or let any particular HNZ housing.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 56(2): repealed (without coming into force), on 14 April 2014, by [section 2(2)](#DLM5200612) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+>
+> </details>
 
 <a id="DLM5200644"></a>
 
@@ -878,12 +893,6 @@ After [section 65](../1992/76-housing-restructuring-act-1992.md#DLM269875), inse
 .
 
 (2) [Schedule 2](../1992/76-housing-restructuring-act-1992.md#DLM270302) is repealed on the commencement of the regulations first made under section 114.
-
-OIC SR 2013/480 2014-04-14
-
-[Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)
-
-Section 19(2) in regard to Schedule 2— Part 9, section 114, was brought into force on 14 April 2014
 
 <a id="DLM5200721"></a>
 
@@ -1720,6 +1729,12 @@ After [section 69](../1992/76-housing-restructuring-act-1992.md#DLM269894), inse
 >
 > - (a) being eligible to be allocated social housing; or
 > - (b) needing to be allocated, assigned, or let any particular social housing.
+>
+> <details><summary>Amendment history</summary>
+>
+> - Section 115(2): not yet in force.
+>
+> </details>
 >
 > #### 116 Reviews of income-related rents
 >
@@ -2999,7 +3014,7 @@ After [Schedule 3](../1992/76-housing-restructuring-act-1992.md#DLM270335), inse
 
 <a id="DLM5720611"></a>
 
-#### [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)(1974 No 19)
+#### Housing Corporation Act 1974(1974 No 19)
 
 In [section 20B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), replace “section 42(1)” with “section 2(1)”.
 
@@ -3007,7 +3022,7 @@ In [section 20B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 <a id="DLM5720612"></a>
 
-#### [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) (2011 No 4)
+#### Legal Services Act 2011 (2011 No 4)
 
 After [section 7(1)(i)](../2011/4-legal-services-act-2011.md#DLM3142817), insert:
 
@@ -3017,7 +3032,7 @@ After [section 7(1)(i)](../2011/4-legal-services-act-2011.md#DLM3142817), insert
 
 <a id="DLM5646471"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 In [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), definition of **specified agency**, after paragraph (l), insert:
 
@@ -3027,13 +3042,13 @@ In [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM5646473"></a>
 
-#### [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) (1986 No 120)
+#### Residential Tenancies Act 1986 (1986 No 120)
 
 In [section 25(3)](../1986/120-residential-tenancies-act-1986.md#DLM95059), replace “section 42(1)” with “section 2(1)”.
 
 <a id="DLM5646474"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 In [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **income**, paragraph (f)(xvi), delete “section 42(1) of”.
 
@@ -3055,7 +3070,7 @@ In [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 >
 > s 3A
 >
-> ### Part 1 Transitional and savings provisions
+> ## Part 1 Transitional and savings provisions
 >
 > #### 1 Interpretation of this Part
 >
@@ -3197,7 +3212,7 @@ In [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 >
 > (2) For the purpose of any such prosecution, the functions, powers, and duties of HNZ immediately before the transfer date continue to apply.
 >
-> ### Part 2 Transitional provisions relating to transfer of employees of Corporation to agency
+> ## Part 2 Transitional provisions relating to transfer of employees of Corporation to agency
 >
 > #### 16 Transfer of employees of Corporation to agency
 >
@@ -3256,7 +3271,7 @@ In [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 >
 > No claim for breach of contract lies against HNZ, the Corporation, the agency, or any of their employees in respect of any information, knowledge, intellectual property, or goods to which the agency has gained access or has acquired as a result of the transfer of functions of HNZ and the Corporation to the agency.
 >
-> ### Part 3 Transitional and savings regulations
+> ## Part 3 Transitional and savings regulations
 >
 > #### 20 Transitional and savings regulations
 >
@@ -3278,16 +3293,20 @@ In [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 >
 > (4) No regulations made under this clause may be made, or continue in force, after the close of 14 April 2017.
 
-**Legislative history**
+**Reprints notes**
 
-2013-05-16 Introduction (Bill 116–1), first reading and referral to Social Services Committee
+### 1 General
 
-2013-09-30 Reported from Social Services Committee (Bill 116–2)
+This is a reprint of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-11-07 Second reading
+### 2 Legal status
 
-2013-11-19 Committee of the whole House, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-11-27 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/480-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md) (SR 2013/480)
