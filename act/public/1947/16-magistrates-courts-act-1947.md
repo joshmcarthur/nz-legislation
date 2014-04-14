@@ -9,15 +9,15 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 14 April 2014
 
 **Assent:** 24 October 1947
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -58,7 +58,13 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **Community Magistrate** means a Community Magistrate appointed under [section 11A](#DLM242999); and includes the Chief Community Magistrate
 
+**constable** has the meaning given by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
 **court** or **District Court** means a court constituted under this Act
+
+**financial assessment hearing** has the meaning given by [section 84E](#DLM243962)
+
+**financial statement** has the meaning given by [section 84A](#DLM243948)
 
 **High Court Rules** means the rules from time to time set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
 
@@ -77,6 +83,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **party** means any person who is a plaintiff or defendant in any proceeding; and includes any person added to the proceeding
 
+**Police employee** has the meaning given by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
 **prescribed** means prescribed by the rules for the time being in force
 
 **proceeding** means any application to the court for the exercise of the civil jurisdiction of the court other than an interlocutory application
@@ -85,7 +93,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **rules** means the District Courts Rules made under [section 122](#DLM244468)
 
-**trial Judge** means a Judge appointed under [section 28B](#DLM243281) to exercise the criminal jurisdiction of the courts under [Part 2A](#DLM243272).
+**trial Judge** means a Judge appointed under section 28B to exercise the criminal jurisdiction of the courts under Part 2A.
 
 (2) Except as expressly provided in this Act, nothing in this Act shall be deemed to relate to any court in respect of the exercise of the criminal jurisdiction referred to in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) and every reference to a court shall be deemed to relate to a court in which civil proceedings may be taken.
 
@@ -95,14 +103,18 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 - Section 2(1) **action**: repealed, on 1 July 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **Community Magistrate**: inserted, on 30 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 2(1) **constable**: inserted, on 14 April 2014, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 2(1) **court** and **Magistrate's Court**: repealed, on 1 April 1980, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 2(1) **court** or **District Court**: inserted, on 1 April 1980, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 2(1) **financial assessment hearing**: inserted, on 14 April 2014, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 2(1) **financial statement**: inserted, on 14 April 2014, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 2(1) **High Court Rules**: inserted, on 1 July 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **interlocutory application**: inserted, on 1 July 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **Judge**: inserted, on 1 April 1980, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 2(1) **Magistrate**: repealed, on 1 April 1980, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 2(1) **matter**: repealed, on 1 July 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **party**: substituted, on 1 July 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
+- Section 2(1) **Police employee**: inserted, on 14 April 2014, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 2(1) **proceeding**: inserted, on 1 July 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **proceedings**: repealed, on 1 July 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **rules**: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -435,7 +447,7 @@ Every Judge, by virtue of his office,—
 
 (1) Any person who has retired from office as a Judge on attaining the age of 70 years, or who has sooner resigned, may be appointed from time to time as an acting Judge by the Governor-General by warrant under his hand.
 
-(1A) Notwithstanding [section 28B](#DLM243281), any person so appointed may, at the same time or at any subsequent time during the term of his appointment, be appointed to exercise the criminal jurisdiction of the courts under [Part 2A](#DLM243272); and any such appointment shall take effect during any period when, and in any place where, that person is entitled under subsection (4) to act as a Judge.
+(1A) Notwithstanding section 28B, any person so appointed may, at the same time or at any subsequent time during the term of his appointment, be appointed to exercise the criminal jurisdiction of the courts under Part 2A; and any such appointment shall take effect during any period when, and in any place where, that person is entitled under subsection (4) to act as a Judge.
 
 (2) Notwithstanding the provisions of [section 435](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155048) of the Children, Young Persons, and Their Families Act 1989, any person so appointed may at the same time or at any subsequent time during the term of that person's appointment be designated as a Youth Court Judge, and any such designation shall take effect during any period when and in any place where pursuant to subsection (4) that person is entitled to act as a Judge.
 
@@ -462,7 +474,7 @@ Every Judge, by virtue of his office,—
 
 #### 11 Jurisdiction of Judge in Chatham Islands
 
-(1) The Governor-General may from time to time by warrant under his hand appoint a fit person to be a Judge to exercise criminal and civil jurisdiction, other than the jurisdiction conferred by [Part 2A](#DLM243272), in the Chatham Islands.
+(1) The Governor-General may from time to time by warrant under his hand appoint a fit person to be a Judge to exercise criminal and civil jurisdiction, other than the jurisdiction conferred by Part 2A, in the Chatham Islands.
 
 (2) A Judge so appointed shall hold office during the pleasure of the Governor-General, and shall receive in each and every year such salary as is from time to time appropriated for the purpose by Parliament.
 
@@ -2070,19 +2082,13 @@ and for any fees and costs paid or allowed in connection with the obtaining and 
 
 #### 69 Removal of judgment from one court to another
 
-(1) Where any final judgment or order for the payment of any sum of money is obtained in any one proceeding in a court, the judgment or order may be removed into any other court, and for that purpose the Registrar, upon the application of the judgment creditor or of any person on his behalf, shall issue a certificate thereof in the prescribed form. Every such certificate shall bear on the face thereof a statement that it has been issued for the purposes of this section, and it shall not be available for any other purpose.
-
-(2) No such certificate shall be issued before the expiration of the time allowed for giving notice of appeal or before the time at which execution could be issued out of the court first aforesaid, and if proceedings for enforcement of the judgment or order have been issued out of that court no such certificate shall be issued until after the withdrawal or completion of those proceedings.
-
-(3) The person obtaining the certificate may file the same in any other court by delivering it at the office of the Registrar; and thereupon all proceedings may be taken and enforced in and by that other court for the amount recoverable under the judgment or order, and any fees and costs paid or payable in connection with the obtaining and filing of the certificate, as fully and effectually as if the judgment or order had been a judgment of that other court signed and entered up at the time of filing the certificate, and no further proceedings shall be had or taken in the court from which the judgment or order has been removed as aforesaid.
-
 <details><summary>Amendment history</summary>
 
-- Section 69 heading: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 69(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 69(3): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 69: repealed, on 14 April 2014, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM243777"></a>
 
@@ -2313,7 +2319,7 @@ For the purposes of enforcement proceedings, a judgment or order of the High Cou
 
 (1) Any judgment or order of any court or of any District Court Judge for the payment of a sum of money may be enforced in District Courts by any 1 or more of the proceedings following, that is to say,—
 
-- (a) execution against the goods and chattels of the judgment debtor under a distress warrant:
+- (a) execution against the goods and chattels of the judgment debtor under a warrant to seize property:
 - (b) garnishee proceedings for the attachment of money due to the judgment debtor:
 - (ba) proceedings for a charging order in respect of any property held by the judgment debtor and specified in [section 96A(1A)](#DLM244372):
 - (c) proceedings for an attachment order against the salary or wages of the judgment debtor.
@@ -2331,9 +2337,34 @@ provided that an order for the recovery of land shall not be enforceable by comm
 
 (4) A judgment or order for the delivery of specific chattels may be enforced, by order of the District Court Judge, either under a warrant for the recovery of chattels or by committal.
 
-(5) Except by leave of a District Court Judge, no proceedings for the enforcement of a judgment or order shall be commenced in any court until after the expiry of 48 hours from the time of the entering of the judgment or the making of the order:
+(5) An attachment order to enforce a judgment or order for the payment of money may be made, and proceedings for such an attachment order may be commenced, at any time after the judgment is entered or the order made.
 
-provided that if the judgment or order is one which may be appealed against without the leave of the court, any District Court Judge may order a stay of any proceedings for the enforcement of the judgment or order until after the time allowed for giving notice of appeal has expired.
+(5A) Except as provided in subsection (5), proceedings to enforce a judgment or order may not be commenced unless—
+
+- (a) at least 48 hours have expired after the judgment was entered or the order made; or
+- (b) a Judge grants leave.
+
+(5B) Despite subsections (5) and (5A), if a judgment or order may be appealed against without the leave of the court, a Judge may order a stay of any proceedings to enforce the judgment or order, or order that an attachment order to enforce the judgment or order not take effect, until after the time allowed for giving notice of appeal has expired.
+
+(5C) Despite subsections (5) and (5A), an attachment order may be made, and proceedings for such an attachment order may be commenced, immediately after a judgment or order for the payment of money is filed if,—
+
+- (a) in the case of a money order (as defined in [section 19(1A)](../1988/110-disputes-tribunals-act-1988.md#DLM133657) of the Disputes Tribunals Act 1988 or, as the case may be, [section 78(2AB)](../1986/120-residential-tenancies-act-1986.md#DLM95580) of the Residential Tenancies Act 1986),—
+  - (i) the money order records that the parties have agreed to enforce the payment of money specified in the money order by way of an attachment order made under this Act; and
+  - (ii) [section 19(1B)](../1988/110-disputes-tribunals-act-1988.md#DLM133657) of the Disputes Tribunals Act 1988 or, as the case may be, [section 78(2AC)](../1986/120-residential-tenancies-act-1986.md#DLM95580) of the Residential Tenancies Act 1986 is complied with; or
+- (b) in the case of a judgment or order made by a court,—
+  - (i) the judgment or order records that the parties have agreed to enforce the payment of money specified in the judgment or order by way of an attachment order made under this Act; and
+  - (ii) subsection (5D) is complied with.
+
+(5D) This subsection is complied with if—
+
+- (a) the judgment or order was given or made at or following a hearing at which both parties were present; and
+- (b) the party ordered to pay money consented to the payment of the money being enforced by way of an attachment order; and
+- (c) both parties agreed on the terms of the attachment order, including the details specified in [section 84H](#DLM243984); and
+- (d) the judgment or order includes the details specified in [section 84H](#DLM243984).
+
+(5E) Nothing in subsection (5D)(c) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from [section 84I(3)](#DLM243986).
+
+(5F) For the purposes of subsection (5D), **hearing** includes a judicial settlement conference held under the rules.
 
 (6) It is hereby declared that 2 or more proceedings for the enforcement of a judgment or order may be taken concurrently, but the judgment creditor shall not be entitled to recover a greater sum than the amount owing under the judgment or order and the costs and fees of any proceedings for enforcement.
 
@@ -2342,6 +2373,7 @@ provided that if the judgment or order is one which may be appealed against with
 <details><summary>Amendment history</summary>
 
 - Section 79(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 79(1)(a): amended, on 14 April 2014, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 79(1)(ba): inserted, on 30 March 1987, by section 3(1) of the District Courts Amendment Act 1987 (1987 No 26).
 - Section 79(1)(c): substituted, on 13 November 1989, by section 8 of the District Courts Amendment Act 1989 (1989 No 107).
 - Section 79(2): amended, on 1 January 1986, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
@@ -2349,8 +2381,25 @@ provided that if the judgment or order is one which may be appealed against with
 - Section 79(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 79(2A): inserted, on 1 July 1992, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/17-district-courts-amendment-act-1992.md) of the District Courts Amendment Act 1992 (1992 No 17).
 - Section 79(4): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 79(5): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 79(5) proviso: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 79(5): replaced, on 14 April 2014, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 79(5A): inserted, on 14 April 2014, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 79(5B): inserted, on 14 April 2014, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 79(5C): inserted, on 14 April 2014, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 79(5D): inserted, on 14 April 2014, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 79(5E): inserted, on 14 April 2014, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 79(5F): inserted, on 14 April 2014, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6084941"></a>
+
+#### 79A Judgment may be enforced in any District Court
+
+A judgment or order of a District Court or a District Court Judge may be enforced in the District Court in which the judgment was entered or order made or in any other District Court (and enforcement proceedings may be taken concurrently in accordance with [section 79(6)](#DLM243933) in more than 1 District Court).
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 14 April 2014, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2418,134 +2467,238 @@ Notice of appeal shall not operate as a stay of proceedings under the decision a
 
 </details>
 
-### Discovery in aid of execution
+### Information about judgment debtor's means
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Heading: replaced, on 14 April 2014, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
 <a id="DLM243948"></a>
 
-#### 84A Notice to judgment debtor to complete financial statement
+#### 84A Filing of financial statement
 
-(1) Any person who has obtained a judgment or order for the payment of money may serve on the judgment debtor a notice in the prescribed form requiring him or her to complete and return to that person, within 14 days after the date on which the notice is served on the judgment debtor, a statement in the prescribed form of—
+(1) In this Act, **financial statement** means a statement, in a form approved by the chief executive of the Ministry of Justice, of a judgment debtor's—
 
-- (a) the judgment debtor's income and expenditure for the preceding 52 weeks; and
-- (b) the judgment debtor's assets and liabilities.
+- (a) assets and liabilities; and
+- (b) income and expenditure for the preceding 52 weeks.
 
-(2) An additional copy of the prescribed form, for the judgment debtor's own use, shall be served with the notice.
+(2) A financial statement may be completed by the judgment creditor or the judgment debtor.
 
-1908 No 89 Schedule 2 [r 620](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+(3) If the financial statement is completed by the judgment creditor, the statement must include details of the source of the information contained in the statement and the date to which the information relates.
+
+(4) A completed financial statement may be filed in the court at any time after a judgment or order for the payment of money is entered or made.
+
+(5) The party who files a completed financial statement must serve a copy of the statement on the other party.
 
 <details><summary>Amendment history</summary>
 
-- Section 84A: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84A: replaced, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
 <a id="DLM243950"></a>
 
-#### 84B Order for examination of judgment debtor
+#### 84B Notice to complete financial statement
 
-(1) Whether or not a notice has been served pursuant to [section 84A](#DLM243948), any person who has obtained a judgment or order for the payment of a sum of money may apply to the court *ex parte* for an order that the judgment debtor or, if the judgment debtor is a corporation, an officer of the judgment debtor, do attend before the court and be orally examined as to the judgment debtor's income, expenditure, assets, liabilities, and generally as to the judgment debtor's means for satisfying the judgment debt.
+(1) If a judgment creditor serves a notice to complete a financial statement on the judgment debtor, the judgment debtor must, within 14 days after the date of service,—
 
-(2) Whether or not a notice has been served pursuant to [section 84A](#DLM243948), any judgment debtor may apply to the court *ex parte* for an order under subsection (1).
+- (a) complete a financial statement; and
+- (b) return it to the judgment creditor.
 
-(3) Upon granting the application, the court may order the production at the examination of any books or other documents, and may impose such terms and conditions as it shall think proper in respect of the conduct of the examination or otherwise.
+(2) The notice to complete a financial statement must be—
 
-(4) Where the order has been made on the application of the judgment creditor, a copy of the order in the prescribed form shall be served personally upon the judgment debtor at least 3 days before the date of the examination, and, if requested by the judgment debtor, the person effecting the service shall at the time of service pay or tender to the judgment debtor the travel expenses estimated to be payable under the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
-
-(5) Where the order has been made on the application of the judgment debtor, a copy of the order in the prescribed form shall be served personally upon the judgment creditor at least 3 days before the date of the examination.
-
-(6) The jurisdiction of the District Court under this section may be exercised by the Registrar.
-
-1908 No 89 Schedule 2 [r 621](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1981/259 r 236
+- (a) in a form approved by the chief executive of the Ministry of Justice; and
+- (b) accompanied by 2 copies of the approved form for a financial statement (1 for the judgment debtor to complete and return, the other for the judgment debtor's use).
 
 <details><summary>Amendment history</summary>
 
-- Section 84B: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
-- Section 84B(4): amended, on 5 March 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/4-district-courts-amendment-act-1999.md) of the District Courts Amendment Act 1999 (1999 No 4).
-- Section 84B(6): added, on 1 July 1994, by section 2 of the District Courts Amendment Act 1994 (1994 No 29).
+- Section 84B: replaced, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
 <a id="DLM243954"></a>
 
-#### 84C Where judgment debtor does not appear at examination or order cannot be served
+#### 84C Court to request information about judgment debtor's means
 
-(1) If—
+(1) If a judgment creditor makes an application in a form approved by the chief executive of the Ministry of Justice, the court must request the judgment debtor to provide the court with information about the judgment debtor's means for satisfying the judgment debt.
 
-- (a) any order made under [section 84B](#DLM243950) cannot be served on the judgment debtor; or
-- (b) the judgment debtor fails to appear before the District Court at the time and place specified in any order made under that section, or at any subsequent time and place to which the examination is adjourned,—
+(2) The request may be made by any means of communication that the court considers appropriate.
 
-the order shall not be enforced by committal, but a Judge or a Registrar may issue a warrant to arrest the debtor.
+(3) The information may be provided at any place and using any means of communication that the court considers appropriate; and the court may request the person providing the information to verify it on oath.
 
-(2) Where the judgment debtor is arrested pursuant to this section, the following provisions shall apply:
-
-- (a) the judgment debtor shall be brought before a Judge or a Registrar as soon as possible for the purpose of commencing or continuing the examination:
-- (b) the judgment debtor shall be bailable as of right:
-- (c) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply with any necessary modifications as if any such appearance at the examination before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
-- (d) if the judgment debtor cannot practically be brought immediately before a Judge or a Registrar, then a Police employee or bailiff may grant bail to the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
-
-1957 No 87 [s 88](../1957/87-summary-proceedings-act-1957.md#DLM312264); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
+(4) The jurisdiction of the court under this section may be exercised by the Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 84C: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
-- Section 84C(1): amended, on 10 April 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
-- Section 84C(2)(c): amended, on 1 July 2013, by [section 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
-- Section 84C(2)(c): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 84C(2)(d): replaced, on 4 September 2013, by [section 43(2)](../2013/66-bail-amendment-act-2013.md#DLM4869225) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 84C: replaced, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
 <a id="DLM243960"></a>
 
-#### 84D Conduct of examination
+#### 84D Court may order hearing if information about judgment debtor's means not provided, etc
 
-(1) An examination under [section 84B](#DLM243950) shall be made orally on oath before a District Court Judge or Registrar.
+(1) This section applies if—
 
-(2) The judgment debtor shall appear personally, and may be represented by a barrister or solicitor who may examine the judgment debtor and be heard on the matter of the judgment debtor's means for satisfying the judgment.
+- (a) no information about the judgment debtor's means for satisfying the judgment debt is provided to the court following a request under [section 84C](#DLM243954); or
+- (b) the court wishes to obtain information about the judgment debtor's means for satisfying the judgment debt in addition to information provided under [section 84C](#DLM243954) before exercising its powers under [section 84EC](#DLM6084963); or
+- (c) a person providing information to the court under [section 84C](#DLM243954) refuses to verify it on oath.
 
-(3) The judgment debtor may be cross-examined by or on behalf of the judgment creditor.
+(2) The court may issue a summons, in a form approved by the chief executive of the Ministry of Justice, requiring the judgment debtor or, if the judgment debtor is a body corporate, an officer of the judgment debtor to attend a hearing and be questioned by the court about the judgment debtor's means for satisfying the judgment debt.
 
-(4) Any witness may be cross-examined by or on behalf of the judgment debtor or judgment creditor.
+(3) If the court issues a summons, the court may also—
 
-(5) Any examination under [section 84B](#DLM243950) may from time to time be adjourned by the court to a time and place to be appointed.
+- (a) order any of the judgment debtor's books or other documents to be produced at the hearing:
+- (b) order that the hearing be held at a place other than in a court:
+- (c) impose such other terms and conditions as the court thinks proper in respect of the hearing.
 
-1980 No 94 [s 128](../1980/94-family-proceedings-act-1980.md#DLM41401)
+(4) The summons must be served on the judgment debtor by a person referred to in [section 108A(3)(a)](#DLM6086403) and, at the same time as the summons is served, the judgment debtor must be notified of the court's power to cancel the hearing in the circumstances referred to in subsection (6).
+
+(5) The hearing must not be held until at least 3 working days or any shorter period agreed by the judgment debtor has passed after the date on which the summons was served.
+
+(6) The court may cancel a hearing if, before the date of the hearing,—
+
+- (a) such information about the judgment debtor's means for satisfying the judgment debt is provided that, in the opinion of the court, it is unnecessary for the hearing to take place; and
+- (b) if the court so requests, the person providing the information verifies it on oath.
+
+(7) If a hearing takes place,—
+
+- (a) the judgment debtor or, if the judgment debtor is a body corporate, an officer of the judgment debtor must appear in person:
+- (b) the court may require the judgment debtor or officer and any witness to take an oath before giving evidence:
+- (c) the judgment debtor may be represented by a barrister or solicitor who may question the judgment debtor or officer and be heard on the matter of the judgment debtor's means for satisfying the judgment debt:
+- (d) the judgment debtor or officer may be questioned by the court:
+- (e) any witness may be questioned by or on behalf of the judgment debtor or by the court.
+
+(8) A hearing may from time to time be adjourned by the court to a time and place to be appointed.
+
+(9) The jurisdiction of the court under this section may be exercised by the Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 84D: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84D: replaced, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
 <a id="DLM243962"></a>
 
-#### 84E Orders by court
+#### 84E Application for financial assessment hearing
 
-(1) Upon completion of an examination under [section 84B](#DLM243950), the District Court may, after giving the judgment creditor and judgment debtor an opportunity to be heard, do any 1 or more of the following:
+(1) This section applies if a judgment creditor applies, in a form approved by the chief executive of the Ministry of Justice, for a hearing (a **financial assessment hearing**) for the judgment debtor or, if the judgment debtor is a body corporate, an officer of the judgment debtor to be questioned about the judgment debtor's means for satisfying the judgment debt.
 
-- (a) direct that 1 or more of the proceedings referred to in [section 79(1)](#DLM243933) be commenced or continued, as the case may be, and also direct any steps to be taken in such proceedings, and, for any such purpose, issue any warrant or summons or make any order:
-- (b) make an order that the money owing under the judgment be paid by such instalments payable at such times as the court may fix:
-- (c) stay any proceedings for the enforcement of the judgment:
-- (d) make an order varying any order relating to the enforcement of the judgment made under this Act.
+(2) The court must issue a summons, in a form approved by the chief executive of the Ministry of Justice, requiring the judgment debtor or an officer of the judgment debtor to attend the hearing.
 
-(2) The court may do any 1 or more of the things referred to in subsection (1) as it considers appropriate, notwithstanding—
+(3) The court may also—
 
-- (a) that no application was made for the direction, order, or stay in question; or
-- (b) that application was made for a different direction, order, or stay.
+- (a) order any of the judgment debtor's books or other documents to be produced at the hearing:
+- (b) order that the hearing be held at a place other than in a court:
+- (c) impose such other terms and conditions as the court thinks proper in respect of the hearing.
 
-(3) The jurisdiction of the District Court under this section may be exercised by the Registrar.
+(4) The summons must be served on the judgment debtor by a person referred to in [section 108A(3)(b)](#DLM6086403).
 
-1980 No 94 [s 129](../1980/94-family-proceedings-act-1980.md#DLM41403)
+(5) The hearing must not be held until at least 3 working days or any shorter period agreed by the parties has passed after the date on which the summons was served.
+
+(6) The court may cancel a hearing at the request of the judgment creditor.
+
+(7) The jurisdiction of the court under this section may be exercised by the Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 84E: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84E: replaced, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6084959"></a>
+
+#### 84EA Power to arrest judgment debtor or officer
+
+(1) This section applies if a summons issued under [section 84D](#DLM243960) or [84E](#DLM243962) cannot be served on a judgment debtor.
+
+(2) This section also applies if—
+
+- (a) a summons was served on a judgment debtor at least 3 working days or any shorter period agreed under [section 84D(5)](#DLM243960) or [84E(5)](#DLM243962) before the date of the hearing to which the summons relates; but
+- (b) the judgment debtor fails to appear in person at the hearing or at any subsequent adjournment of the hearing.
+
+(3) This section applies in relation to a judgment debtor that is a body corporate if—
+
+- (a) a summons was served on an officer of the judgment debtor (the **relevant officer**) at least 3 working days or any shorter period agreed under [section 84D(5)](#DLM243960) or [84E(5)](#DLM243962) before the date of the hearing to which the summons relates; and
+- (b) an officer of the judgment debtor (whether or not the relevant officer) fails to appear in person at the hearing or at any subsequent adjournment of the hearing.
+
+(4) The summons must not be enforced by committal, but a Judge or Registrar may issue a warrant to arrest the judgment debtor or relevant officer.
+
+(5) If the judgment debtor or relevant officer is arrested under this section, the following provisions apply:
+
+- (a) the judgment debtor or relevant officer must be brought before a Judge or Registrar as soon as possible for the purpose of commencing or continuing the hearing:
+- (b) the judgment debtor or relevant officer is bailable as of right:
+- (c) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if an appearance at the hearing before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
+- (d) if the judgment debtor or relevant officer cannot practicably be brought immediately before a Judge or Registrar, then a Police employee or bailiff may grant bail to the judgment debtor or relevant officer, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+
+(6) In this section, **summons** means—
+
+- (a) a summons to attend a hearing under [section 84D](#DLM243960):
+- (b) a summons to attend a financial assessment hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 84EA: inserted, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6084962"></a>
+
+#### 84EB Financial assessment hearing
+
+(1) The judgment debtor or, if the judgment debtor is a body corporate, an officer of the judgment debtor must appear in person at a financial assessment hearing.
+
+(2) The court may require the judgment debtor or officer and any witness to take an oath before giving evidence.
+
+(3) The judgment debtor may be represented at the hearing by a barrister or solicitor who may question the judgment debtor or officer and be heard on the matter of the judgment debtor's means for satisfying the judgment debt.
+
+(4) The judgment debtor or officer may be questioned by or on behalf of the judgment creditor or by the court.
+
+(5) Any witness may be questioned by or on behalf of the judgment creditor or judgment debtor or by the court.
+
+(6) A financial assessment hearing may from time to time be adjourned by the court to a time and place to be appointed.
+
+(7) The jurisdiction of the court under this section may be exercised by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 84EB: inserted, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6084963"></a>
+
+#### 84EC Orders by court following filing of financial statement, etc
+
+(1) This section applies if, after a judgment or order for the payment of money has been entered or made,—
+
+- (a) a financial statement is filed in the court; or
+- (b) the judgment debtor provides the court with information about the judgment debtor's means for satisfying the judgment debt under [section 84C](#DLM243954); or
+- (c) a hearing under [section 84D](#DLM243960) or a financial assessment hearing takes place.
+
+(2) The court may do any 1 or more of the following:
+
+- (a) direct that 1 or more of the proceedings referred to in [section 79(1)](#DLM243933) be commenced or continued (as the case may be), and direct that any steps be taken in such proceedings, and, for any such purpose, issue any warrant or summons or make any order:
+- (b) make an attachment order under [section 84G](#DLM243980):
+- (c) order that the money owing under the judgment or order be paid in instalments:
+- (d) stay any proceedings to enforce the judgment or order:
+- (e) vary any order made under this Act relating to the enforcement of the judgment or order.
+
+(3) The court may do any of the things referred to in subsection (2) even though—
+
+- (a) no application is made for the direction, order, or stay in question; or
+- (b) an application is made for a different direction, order, or stay; or
+- (c) no hearing takes place; or
+- (d) in a case where a financial statement is filed in the court by 1 party, the other party has not had the opportunity to make representations to the court about the financial statement.
+
+(4) The jurisdiction of the court under this section may be exercised by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 84EC: inserted, on 14 April 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2562,6 +2715,8 @@ the order shall not be enforced by committal, but a Judge or a Registrar may iss
 #### 84F Interpretation
 
 In [sections 84G to 84M](#DLM243980), unless the context otherwise requires,—
+
+**earnings period** has the meaning given by [section 84H](#DLM243984)
 
 **employer**, in relation to a judgment debtor, includes,—
 
@@ -2583,6 +2738,7 @@ In [sections 84G to 84M](#DLM243980), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 84F: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84F **earnings period**: inserted, on 14 April 2014, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 84F **employer** paragraph (b): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 84F **employer** paragraph (c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 84F **salary or wages** paragraph (ab): inserted, on 10 April 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
@@ -2597,57 +2753,45 @@ In [sections 84G to 84M](#DLM243980), unless the context otherwise requires,—
 
 #### 84G Attachment orders
 
-(1) The court may, on the application of the judgment creditor at any time after judgment has been entered, make an attachment order under this section.
+(1) The court may make an attachment order to enforce a judgment or order for the payment of money—
 
-(2) No attachment order shall be made unless the judgment debtor has been examined under [section 84B](#DLM243950).
+- (a) in the circumstances referred to in [section 79(5C)](#DLM243933); or
+- (b) in the circumstances referred to in [section 84EC(1)](#DLM6084963); or
+- (c) on the application of the judgment creditor or judgment debtor.
 
-(3) An attachment order may be made against a person who is proved to the satisfaction of the court to be an employer of the judgment debtor.
+(2) If an application is made under subsection (1)(c),—
 
-(4) The attachment order shall specify the person to whom the amounts to be deducted are to be paid.
+- (a) the party who makes the application must serve a copy of it on the other party; and
+- (b) the court may make the attachment order even though the other party has not had the opportunity to make representations to the court about the application.
 
-(5) Every attachment order may be made for a fixed period or so as to remain in force until the judgment debt has been paid in full.
+(3) If an attachment order is made, it must be served on the employer to whom the order relates, the judgment creditor, and the judgment debtor.
 
-(6) Every attachment order shall specify an amount (known as the protected earnings rate) below which the net earnings or benefit paid to the judgment debtor shall not be reduced by reason of compliance with the order.
+(4) Except as otherwise ordered by the court, an attachment order takes effect when a copy of the order is served on the employer.
 
-(7) No attachment order under this Act shall operate so that, together with—
-
-- (a) any attachment order under any other Act; and
-- (b) any deduction notice made under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or issued under [section 27Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
-- (c) in the case of a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), any adjustment to or deduction from benefit under [section 27X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act,—
-
-the net earnings or any benefit of the judgment debtor are reduced below the protected earnings rate, and, where necessary, the specified amount to be deducted in any attachment order under this Act shall be reduced or cancelled accordingly.
-
-(8) *\[Repealed\]*
-
-(9) Nothing in [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall apply to an attachment order under this section.
-
-(10) The jurisdiction of the District Court under this section may be exercised by the Registrar.
-
-1957 No 87 [s 103](../1957/87-summary-proceedings-act-1957.md#DLM312591); 1980 No 94 [s 105](../1980/94-family-proceedings-act-1980.md#DLM41253); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
+(5) The jurisdiction of the court under this section may be exercised by the Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 84G: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
-- Section 84G(7)(c): amended, 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 84G(8): repealed, on 1 March 1996, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/65-district-courts-amendment-act-1995.md) of the District Courts Amendment Act 1995 (1995 No 65).
+- Section 84G: replaced, on 14 April 2014, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
 <a id="DLM243984"></a>
 
-#### 84H Attachment order to be served on employer
+#### 84H Content of attachment orders
 
-(1) Where an attachment order is made, a copy of the order shall be served on the employer to whom it relates, either personally or by leaving it at the employer's place of residence or business, or by sending it by letter addressed to the employer at the employer's place of residence or business.
+An attachment order must be in a form approved by the chief executive of the Ministry of Justice and must specify—
 
-(2) Where service of an attachment order is effected by letter, then, in the absence of proof to the contrary, the order shall be deemed to have been served on the fourth working day after the day on which it was posted, and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
-
-(3) Every attachment order shall take effect when a copy of the order is served on the employer in accordance with this section.
-
-1957 No 87 [s 104](../1957/87-summary-proceedings-act-1957.md#DLM312596); 1980 No 94 [s 106](../1980/94-family-proceedings-act-1980.md#DLM41255); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
+- (a) the employer to whom the order relates; and
+- (b) whether deductions are to be made every week, fortnight, or month, or by reference to some other period (the **earnings period**); and
+- (c) the amount or percentage to be deducted from the judgment debtor's salary or wages for the earnings period; and
+- (d) the amount or percentage below which the net amount paid to the judgment debtor for the earnings period must not fall; and
+- (e) the name and address of the person to whom the amounts deducted are to be paid; and
+- (f) that the order is to remain in force until the judgment debt has been paid in full or, if the order is to remain in force for a fixed period, that period.
 
 <details><summary>Amendment history</summary>
 
-- Section 84H: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84H: replaced, on 14 April 2014, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2655,34 +2799,46 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 #### 84I Effect of attachment orders
 
-(1) An attachment order shall direct that the money due and payable under the judgment shall, by way of weekly payments of such amount as is specified in the attachment order, be a charge on any salary or wages that from time to time while the attachment order remains in force become due and payable by the employer to the judgment debtor.
+(1) An attachment order shall direct that the money due and payable under the judgment shall, by way of sums of such amount, and payable by reference to such earnings period, as is specified in the attachment order, be a charge on any salary or wages that from time to time while the attachment order remains in force become due and payable by the employer to the judgment debtor.
 
 (2) The charge so created—
 
-- (a) shall accrue from week to week, and on such day of the week as is specified in the attachment order; and
+- (a) shall accrue from earnings period to earnings period, and on such day of the earnings period as is specified in the attachment order; and
 - (b) shall attach to all salary or wages that become due by the employer to the judgment debtor at any time while the attachment order is in force, whether or not the contract of employment in respect of which the salary or wages so become due existed at the date of the attachment order; and
-- (c) shall be subject to—
-  - (i) any charge created by any attachment order or deduction notice made under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
-  - (ii) any charge created by any attachment order made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
-  - (iii) any deduction notice issued under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-  - (iiia) any deduction notice issued under [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994 (as applied by [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011):
-  - (iv) in the case of an attachment order against a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), any deduction from or adjustment to that benefit under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act,—
-
-  (whether the charge was created or the adjustment or deduction was authorised before or after the making of the attachment order under this Act); but
-
+- (c) shall be subject to any charge created by an attachment order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and to any item referred to in subsection (5)(a) and (b) (whether created, issued, or authorised before or after the date on which the order referred to in subsection (1) was made); but
 - (d) shall prevail over and have priority to any assignment or charge created by the judgment debtor (whether before or after the making of the attachment order under this Act), and so that the attachment order shall have the same effect as if no such assignment or charge had been made or created by the judgment debtor.
+
+(3) Despite subsections (1) and (2), no attachment order is to operate so that, when its effect is considered either alone or with the effect of any item referred to in subsection (5), the net amount paid to a judgment debtor for an earnings period is below the protected earnings rate for the earnings period; and, where necessary, the amount to be deducted from the judgment debtor's salary or wages for the earnings period is treated as being reduced or cancelled accordingly.
+
+(4) Nothing in [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to an attachment order.
+
+(5) The items are—
+
+- (a) a deduction notice under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
+- (b) a deduction for the recovery of payments under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (c) a charge created by an attachment order under this or any other Act.
+
+(6) In this section,—
+
+**net earnings**, in relation to an earnings period, means the balance left after deducting from the judgment debtor's salary or wages for the earnings period the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) if the salary or wages were the only salary or wages paid to the judgment debtor by the employer for the earnings period
+
+**protected earnings rate**, in relation to an earnings period, means the higher of—
+
+- (a) 60% of net earnings for the earnings period; and
+- (b) the amount or percentage referred to in [section 84H(d)](#DLM243984).
 
 1980 No 94 [s 107](../1980/94-family-proceedings-act-1980.md#DLM41257)
 
 <details><summary>Amendment history</summary>
 
 - Section 84I: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
-- Section 84I(2)(c)(iii): substituted, on 1 July 1992, by [section 246(1)](../1991/142-child-support-act-1991.md#DLM257707) of the Child Support Act 1991 (1991 No 142).
-- Section 84I(2)(c)(iiia): inserted, on 21 December 1992, by [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 (1992 No 141).
-- Section 84I(2)(c)(iiia): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 84I(2)(c)(iiia): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 84I(2)(c)(iv): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 84I(2)(c)(iv): amended, on 1 July 1992, by [section 246(2)](../1991/142-child-support-act-1991.md#DLM257707) of the Child Support Act 1991 (1991 No 142).
+- Section 84I(1): amended, on 14 April 2014, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84I(2)(a): amended, on 14 April 2014, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84I(2)(c): replaced, on 14 April 2014, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84I(3): inserted, on 14 April 2014, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84I(4): inserted, on 14 April 2014, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84I(5): inserted, on 14 April 2014, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84I(6): inserted, on 14 April 2014, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2690,7 +2846,7 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 #### 84J Liability of employer
 
-(1) Subject to [section 84G(7)](#DLM243980), as long as an attachment order remains in force, the employer to whom it relates shall from time to time, whenever any money becomes due and payable by the employer to the judgment debtor by way of salary or wages,—
+(1) Subject to [section 84I(3)](#DLM243986), as long as an attachment order remains in force, the employer to whom it relates shall from time to time, whenever any money becomes due and payable by the employer to the judgment debtor by way of salary or wages,—
 
 - (a) deduct from that money such sum as is sufficient to satisfy the charge on the money so far as the same has accrued before the day on which the salary or wages becomes due and payable; and
 - (b) not later than the 20th day of the month next after the month in which the deduction is made, pay the amount so deducted to the person specified in the attachment order.
@@ -2699,7 +2855,9 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 (3) All sums so deducted shall be deemed to have been paid by the judgment debtor in satisfaction of the judgment debtor's liability to pay the judgment debt.
 
-(4) Where a judgment debtor in respect of whom an attachment order is in force leaves or is dismissed from the employment of the employer, the employer shall within 7 days notify the Registrar of the court in which the attachment order was issued.
+(4) If the judgment debtor gives notice of resignation, or is given notice of dismissal, from the employment of the employer to whom the attachment order relates, the employer must, within 7 days after receiving or giving the notice, notify the person referred to in [section 84H(e)](#DLM243984) of the date of the last day of the judgment debtor's employment.
+
+(4A) If the employer to whom the attachment order relates ceases to pay salary or wages to the judgment debtor for a reason other than the judgment debtor's dismissal or resignation from the employment of the employer, the employer must, within 7 days after ceasing to pay the salary or wages, notify the person referred to in [section 84H(e)](#DLM243984) of the day on which the salary or wages ceased to be paid.
 
 (5) Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the judgment creditor, and may be recovered by the judgment creditor by action in any court of competent jurisdiction.
 
@@ -2710,6 +2868,9 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 <details><summary>Amendment history</summary>
 
 - Section 84J: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84J(1): amended, on 14 April 2014, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84J(4): replaced, on 14 April 2014, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84J(4A): inserted, on 14 April 2014, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 84J(6): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
@@ -2718,19 +2879,15 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 #### 84K Wrongful treatment of employee
 
-(1) Every employer commits an offence and is liable on conviction to a fine not exceeding $1,000 who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice by reason of an attachment order having been served on the employer.
+Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice by reason of—
 
-(2) In the prosecution for an offence against subsection (1) in which it is proved that the employer, within 6 months after the serving on the employer of an attachment order in respect of any employee, dismissed the employee or altered the employee's position in the employer's business or undertaking to the employee's prejudice, it shall be deemed to be proved that the action was taken by reason of the order having been served on the employer unless the employer proves to the contrary.
-
-(3) This section also applies to attachment orders made in the High Court.
-
-1957 No 87 [s 106](../1957/87-summary-proceedings-act-1957.md#DLM312616); 1980 No 94 [s 116](../1980/94-family-proceedings-act-1980.md#DLM41277); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
+- (a) the employee having been ordered to pay money owing under 1 or more judgments or orders imposed by a District Court or the High Court for the payment of a sum of money; or
+- (b) an attachment order having been served on the employer; or
+- (c) the employer becoming aware that an attachment order is being made or has been made in respect of the employee.
 
 <details><summary>Amendment history</summary>
 
-- Section 84K: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
-- Section 84K(1): amended, on 1 July 2013, by [section 8(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
-- Section 84K(3): added, on 1 February 2009, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Section 84K: replaced, on 14 April 2014, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2757,17 +2914,13 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 (2) [Sections 84G](#DLM243980) to [84K](#DLM243995) and [section 84M](#DLM244309) shall bind the Crown to the extent of and subject to subsections (3) and (4).
 
-(3) Where the judgment debtor is a servant of the Crown, an attachment order may be made against the Crown as employer, and—
-
-- (a) the employing department shall be named in the order as the employer; and
-- (b) service of the order shall be effected on the chief executive of the employing department, and also on any officer of the Crown (described by the name of the office, the name of the department, and the place where the officer is stationed) specified in the order; and
-- (c) service of the order shall be effected in accordance with [section 84H](#DLM243984), and, where service is effected by post, it shall be sufficient if the letter is addressed to the person to be served by that person's official title or any sufficient description without that person's personal name.
+(3) If the judgment debtor is a servant of the Crown, an attachment order may be made against the Crown as employer.
 
 (4) Where the judgment debtor is entitled to a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), an attachment order may be made against the chief executive of the department for the time being responsible for the administration of that Act, and—
 
-- (a) service of the order must be effected by leaving a copy of the order at, or sending a copy of the order by post to,—
-  - (i) the District Office of that department nearest to the judgment debtor's place of residence; or
-  - (ii) an address notified by the chief executive of that department to the chief executive of the Ministry of Justice; and
+- (a) service of the order must be effected—
+  - (i) by leaving a copy of the order at, or sending a copy of the order by post to, either the District Office of the department nearest to the judgment debtor's place of residence or an address notified by the chief executive of the department to the chief executive of the Ministry of Justice; or
+  - (ii) by sending the order in electronic form to an email address notified by the chief executive of the department to the chief executive of the Ministry of Justice; and
 - (b) [section 84K](#DLM243995) shall not apply.
 
 1957 No 87 [s 106B](../1957/87-summary-proceedings-act-1957.md#DLM312627); 1980 No 94 [s 117](../1980/94-family-proceedings-act-1980.md#DLM41279); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
@@ -2777,9 +2930,10 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 - Section 84L: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
 - Section 84L(1) **employing department** paragraph (b): substituted, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 84L(1) **employing department** paragraph (b)(i): amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 84L(3): replaced, on 14 April 2014, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 84L(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 84L(4): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 84L(4)(a): substituted, on 10 April 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
+- Section 84L(4)(a): replaced, on 14 April 2014, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2787,17 +2941,25 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 #### 84M Variation, suspension, and discharge of attachment orders
 
-(1) Any attachment order may at any time be varied, suspended, or discharged by a District Court, on the application on notice of the judgment creditor or judgment debtor, on good cause being shown to the satisfaction of the court why the order should be so varied, suspended, or discharged.
+(1) A judgment creditor or judgment debtor may apply to the court at any time for an attachment order to be varied, suspended, or discharged.
 
-(2) The variation, suspension, or discharge shall take effect when notice of it is served on the employer in accordance with [section 84H](#DLM243984).
+(2) The party who makes an application under subsection (1) must serve a copy of the application on the other party.
 
-(3) The jurisdiction of a District Court under this section may be exercised by the Registrar of the court.
+(3) If an application under subsection (1) is made, the court may vary, suspend, or discharge the attachment order if good cause is shown to the satisfaction of the court why the order should be so varied, suspended, or discharged.
 
-1968 No 62 s 99; 1980 No 94 [s 109](../1980/94-family-proceedings-act-1980.md#DLM41261)
+(4) The court may vary, suspend, or discharge the attachment order even though the other party has not had the opportunity to make representations to the court about the application.
+
+(5) If an attachment order is varied, suspended, or discharged under subsection (3), notice of the variation, suspension, or discharge must be served on the employer to whom the order relates, the judgment creditor, and the judgment debtor.
+
+(6) A variation, suspension, or discharge of an attachment order takes effect when the notice referred to in subsection (5) is served on the employer, unless (in the case of a discharge) subsection (7) applies.
+
+(7) An attachment order may also be discharged at any time by written notice from the judgment creditor to the employer to whom the order relates; and the discharge takes effect when the notice is given to the employer.
+
+(8) The jurisdiction of the court under this section may be exercised by the Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 84M: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84M: replaced, on 14 April 2014, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2813,9 +2975,11 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 #### 84N Review of Registrar's decision
 
-(1) Any person affected by any order or direction made by a Registrar under [section 84B](#DLM243950) or [section 84C](#DLM243954) or [section 84E](#DLM243962) or [section 84G](#DLM243980) or [section 84M](#DLM244309) may apply to a District Court Judge for a review of the order or direction.
+(1) Any person affected by any order or direction made by a Registrar under [section 84EA](#DLM6084959) or [section 84EC](#DLM6084963) or [section 84G](#DLM243980) or [section 84M](#DLM244309) may apply to a District Court Judge for a review of the order or direction.
 
-(2) Every such application shall be made within 21 days of the making of the order or direction, or within such further time as a Judge, on application, may allow.
+(1A) However, a judgment creditor may apply for a review of an order or direction made by a Registrar under [section 84EC](#DLM6084963) or [84G](#DLM243980) only if a financial assessment hearing that was attended by the judgment creditor or his or her representative has taken place.
+
+(2) An application under subsection (1) shall be made within 21 days of the making of the order or direction, or within such further time as a Judge, on application, may allow.
 
 (3) The Judge may, on receiving any such application, order that any such order or direction shall be suspended pending the review.
 
@@ -2826,7 +2990,10 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 <details><summary>Amendment history</summary>
 
 - Section 84N: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
-- Section 84N(1): amended, on 1 July 1994, by section 3 of the District Courts Amendment Act 1994 (1994 No 29).
+- Section 84N(1): amended, on 14 April 2014, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/114-district-courts-amendment-act-2013.md) of the District Courts Amendment Act 2013 (2013 No 114).
+- Section 84N(1): amended, on 14 April 2014, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84N(1A): inserted, on 14 April 2014, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 84N(2): amended, on 14 April 2014, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2842,51 +3009,82 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 #### 84O Contempt procedures
 
-(1) Where—
+(1) No order may be made under subsection (3) unless any of the circumstances described in subsection (2) apply and the court is satisfied beyond reasonable doubt that—
 
-- (a) a judgment debtor has been examined under [section 84B](#DLM243950); and
-- (b) the court is satisfied beyond reasonable doubt that—
-  - (i) the judgment debtor has sufficient means to pay the judgment debt but refuses to do so; and
-  - (ii) all other methods of enforcing the judgment have been considered or tried and are inappropriate or unsuccessful,—
+- (a) the judgment debtor has sufficient means to pay the judgment debt but refuses to do so; and
+- (b) all other methods of enforcing the judgment have been considered or tried and are inappropriate or unsuccessful.
 
-the court may, on the application of the judgment creditor, order the respondent to do community work for a number of hours, not exceeding 200 hours, as the court thinks fit.
+(2) The circumstances referred to in subsection (1) are as follows:
 
-(2) Every application under subsection (1) shall be supported by an affidavit setting out the details of the judgment debtor's alleged disobedience.
+- (a) a financial statement has been filed in court:
+- (b) the court has been provided with information about the judgment debtor's means for satisfying the judgment debt under [section 84C](#DLM243954):
+- (c) a hearing under [section 84D](#DLM243960) or a financial assessment hearing has taken place.
 
-(3) A copy of the application and affidavit referred to in subsection (2) shall be served on the judgment debtor.
+(3) The court may, on the application of a judgment creditor, order the judgment debtor to do community work, not exceeding 200 hours, as the court thinks fit.
 
-(4) If a copy of that application and affidavit cannot be served on the judgment debtor, or if the judgment debtor fails to appear at the hearing of the application, the Judge may issue a warrant to arrest the judgment debtor and bring the judgment debtor before the court as soon as possible.
+(4) Alternatively, the court may impose any of the orders referred to in [section 79(1), (3), or (4)](#DLM243933) or do any of the things referred to in [section 84EC(2)](#DLM6084963) instead of or in addition to ordering the judgment debtor to do community work under subsection (3).
 
-(5) A warrant under subsection (4) shall cease to have effect if the judgment debtor pays, or causes to be paid, the amount due under the judgment debt.
+(5) An order made under subsection (3) has effect as if it were a sentence of community work, and the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with any necessary modifications, apply accordingly.
 
-(6) Where a judgment debtor is arrested under a warrant issued under subsection (4), the following provisions shall apply:
+(6) If a District Court, acting under this section, orders a respondent to do community work, the judgment debtor has the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court before a Judge alone in relation to a charge.
 
-- (a) the judgment debtor shall be bailable as of right:
-- (b) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply, with such modifications as may be necessary, as if the application under subsection (1) was the hearing of a charge:
-- (c) if the judgment debtor cannot practically be brought immediately before a Judge or a Registrar, then a Police employee or bailiff may grant bail to the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
-
-(7) An order made under subsection (1) shall have effect as if the judgment debtor, following conviction, had been sentenced to community work, and the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with any necessary modifications, shall apply accordingly.
-
-(8) Where a District Court, acting under this section, orders a respondent to do community work, the judgment debtor shall have the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court.
-
-(9) Detention pursuant to this section shall not operate to extinguish or affect the liability of the judgment debtor to pay the judgment debt.
-
-(10) [Section 30](../2002/9-sentencing-act-2002.md#DLM135591) of the Sentencing Act 2002 applies in relation to this section as if the District Court were imposing a sentence of imprisonment.
-
-1980 No 94 [s 130](../1980/94-family-proceedings-act-1980.md#DLM41405)
+(7) An order made under subsection (3) does not operate to extinguish or affect the liability of the judgment debtor to pay the judgment debt.
 
 <details><summary>Amendment history</summary>
 
-- Section 84O: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
-- Section 84O(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 84O(6)(b): amended, on 1 July 2013, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
-- Section 84O(6)(b): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 84O(6)(c): replaced, on 4 September 2013, by [section 43(3)](../2013/66-bail-amendment-act-2013.md#DLM4869225) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 84O(7): amended, on 1 July 2013, by [section 11(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
-- Section 84O(7): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 84O(8): amended, on 1 July 2013, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
-- Section 84O(8): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 84O(10): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 84O: replaced, on 14 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6085527"></a>
+
+#### 84OA Process for dealing with application for contempt procedures
+
+(1) On receipt of an application under [section 84O(3)](#DLM244316), the Registrar must—
+
+- (a) appoint a time and place for the hearing of the application if satisfied, on the basis of information provided with the application, that the judgment debtor has sufficient means to pay the judgment debt but refuses to do so; or
+- (b) if not so satisfied, refer the application to a Judge.
+
+(2) On the referral of the application under subsection (1)(b), the Judge must—
+
+- (a) deal with the application on the papers; and
+- (b) consider whether he or she is satisfied, on the basis of information provided with the application, that the judgment debtor has sufficient means to pay the judgment debt but refuses to do so.
+
+(3) If the Judge is so satisfied, he or she must direct the Registrar to appoint a time and place for the hearing of the application.
+
+(4) If the Judge is not so satisfied, he or she must decline the application.
+
+(5) If the Registrar appoints a time and place for the hearing of the application under subsection (1)(a) or (3), the judgment debtor must be served with a copy of the application, and a notice of the time and place so appointed, by a person referred to in [section 108A(3)(c)](#DLM6086403).
+
+(6) The Registrar must notify the judgment creditor of the time and place so appointed.
+
+(7) If the application is declined under subsection (4), the Registrar must notify the judgment creditor that the application has been declined.
+
+<details><summary>Amendment history</summary>
+
+- Section 84OA: inserted, on 14 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6085528"></a>
+
+#### 84OB Warrant to arrest may be issued if judgment debtor cannot be served or fails to appear at hearing
+
+(1) If a copy of the application cannot be served on the judgment debtor under [section 84OA(5)](#DLM6085527), or if the judgment debtor fails to appear at the hearing of the application, a Judge or Registrar may issue a warrant to arrest the judgment debtor and bring the judgment debtor before the court as soon as possible.
+
+(2) A warrant under subsection (1) ceases to have effect if the judgment debtor pays, or causes to be paid, the amount due under the judgment debt.
+
+(3) If a judgment debtor is arrested under a warrant issued under subsection (1), the following provisions apply:
+
+- (a) the judgment debtor must be brought before a Judge or, if a Judge is not available, the Registrar:
+- (b) if the judgment debtor is brought before the Registrar, the Registrar must appoint a time and place for the judgment debtor to appear before a Judge for the purpose of commencing or continuing the hearing:
+- (c) the judgment debtor is bailable as of right:
+- (d) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any modifications that may be necessary, as if the hearing of the application referred to in subsection (1) were the hearing of a charge:
+- (e) if the judgment debtor cannot practicably be brought immediately before a Judge or Registrar, then a Police employee or bailiff may grant bail to the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 84OB: inserted, on 14 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2908,7 +3106,7 @@ the court may, on the application of the judgment creditor, order the respondent
 
 (1) Where a judgment debtor is doing community work pursuant to an order under [section 84O](#DLM244316), the judgment debtor may pay, or cause to be paid, the amount due in respect of the judgment debt.
 
-(2) If the judgment debtor pays, or causes to be paid, the amount due, a probation officer, on being notified by the Registrar of the payment of that sum, must notify the judgment debtor that he or she is no longer required to report to a community work centre, unless there is some other reason for the judgment debtor being required to report.
+(2) If the judgment debtor pays, or causes to be paid, the amount due, a probation officer, on being notified by the Registrar of the payment of that sum, must notify the judgment debtor that he or she is no longer required to report for community work, unless there is some other reason for the judgment debtor being required to report.
 
 1980 No 94 [s 133](../1980/94-family-proceedings-act-1980.md#DLM41411)
 
@@ -2918,30 +3116,42 @@ the court may, on the application of the judgment creditor, order the respondent
 - Section 84Q heading: amended, on 10 April 2006, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
 - Section 84Q(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 84Q(2): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 84Q(2): amended, on 14 April 2014, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
-### Warrant of distress
+### Warrants to seize property
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 14 April 2014, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
 
 <a id="DLM244335"></a>
 
-#### 85 Warrant of distress
+#### 85 Warrant to seize property
 
-(1) A warrant of distress shall require the bailiff or constable to whom it is directed to levy or cause to be levied such sum of money as is adjudged or ordered to be paid, or so much thereof as then remains unpaid, and also the costs of the execution, and of previous proceedings (if any) for the enforcement of the judgment or order, by seizure and sale of the goods and chattels of the person liable under the judgment or order, and the warrant shall authorize the bailiff or constable aforesaid to seize—
+(1) A warrant to seize property shall require the bailiff or constable to whom it is directed to levy or cause to be levied such sum of money as is adjudged or ordered to be paid, or so much thereof as then remains unpaid, and also the costs of the execution, and of previous proceedings (if any) for the enforcement of the judgment or order, by seizure and sale of the goods and chattels of the person liable under the judgment or order, and the warrant shall authorize the bailiff or constable aforesaid to seize—
 
 - (a) any of the goods and chattels of that person, except his necessary tools of trade to a value not exceeding $500 and his necessary household furniture and effects, including the wearing apparel of himself and his family to a value not exceeding $2,000; and
 - (b) any money, bank notes, bills of exchange, promissory notes, bonds, specialties, or other securities for money belonging to that person.
 
 (2) The Governor-General may from time to time, by Order in Council, amend subsection (1) by increasing any amount specified in that subsection.
 
+(3) A warrant to seize property must be in a form approved by the chief executive of the Ministry of Justice.
+
 1928 No 14 ss 121, 129
 
 <details><summary>Amendment history</summary>
 
+- Section 85 heading: replaced, on 14 April 2014, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 85(1): amended, on 14 April 2014, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 85(1)(a): substituted, on 15 November 1967, by section 4 of the District Courts Amendment Act 1967 (1967 No 42).
 - Section 85(1)(a): amended, on 6 November 1986, by section 3(1)(a) of the District Courts Amendment Act 1986 (1986 No 84).
 - Section 85(1)(a): amended, on 6 November 1986, by section 3(1)(b) of the District Courts Amendment Act 1986 (1986 No 84).
 - Section 85(2): added, on 6 November 1986, by section 3(2) of the District Courts Amendment Act 1986 (1986 No 84).
+- Section 85(3): inserted, on 14 April 2014, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -2949,7 +3159,7 @@ the court may, on the application of the judgment creditor, order the respondent
 
 #### 85A Immobilisation of motor vehicles
 
-(1) A bailiff or constable executing a distress warrant may, instead of seizing a motor vehicle under a warrant of distress, immobilise the vehicle by attaching to it any device designed for the purpose, pending payment of the unpaid sum.
+(1) A bailiff or constable executing a warrant to seize property may, while seizing, or instead of seizing, a motor vehicle, immobilise the vehicle by attaching to it any device designed for the purpose, pending payment of the unpaid sum.
 
 (2) No vehicle may be immobilised under subsection (1) unless, at the time of its immobilisation, the vehicle—
 
@@ -2961,13 +3171,21 @@ the court may, on the application of the judgment creditor, order the respondent
 - (a) may seize the vehicle at any time:
 - (b) must, on the direction of the Registrar, seize the vehicle.
 
-(4) A person commits an offence if, without reasonable excuse, he or she tampers with, removes, or attempts to remove a device attached to a vehicle under subsection (1).
+(4) A person commits an offence if, without reasonable excuse, the person—
+
+- (a) tampers with, removes, or attempts to remove a device attached to a motor vehicle under subsection (1); or
+- (b) removes, or attempts to remove,—
+  - (i) a motor vehicle to which a device is, or has been, attached; or
+  - (ii) any part of that vehicle; or
+  - (iii) any other property from that vehicle.
 
 (5) A person who commits an offence under subsection (4) is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 5 March 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/4-district-courts-amendment-act-1999.md) of the District Courts Amendment Act 1999 (1999 No 4).
+- Section 85A(1): amended, on 14 April 2014, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 85A(4): replaced, on 14 April 2014, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 85A(5): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
@@ -2986,12 +3204,13 @@ the court may, on the application of the judgment creditor, order the respondent
 
 #### 87 Penalty for rescue of goods seized
 
-If any person rescues or attempts to rescue any goods seized in execution under a warrant of distress, he shall be liable, either on an order made by the Judge in that behalf or on conviction, to a fine not exceeding $300, and any bailiff of the court or constable may take him into custody, with or without warrant, and bring him before the Judge.
+If any person rescues or attempts to rescue any goods seized in execution under a warrant to seize property, he shall be liable, either on an order made by the Judge in that behalf or on conviction, to a fine not exceeding $300, and any bailiff of the court or constable may take him into custody, with or without warrant, and bring him before the Judge.
 
 1928 No 14 s 23
 
 <details><summary>Amendment history</summary>
 
+- Section 87: amended, on 14 April 2014, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 87: amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 87: amended, on 1 May 1981, by section 16 of the District Courts Amendment Act 1980 (1980 No 83).
 - Section 87: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -3004,30 +3223,47 @@ If any person rescues or attempts to rescue any goods seized in execution under 
 
 #### 88 Period to elapse before sale
 
-No goods seized in execution under a distress warrant shall be sold for the purpose of satisfying the warrant until the expiration of a period of at least 5 days next following the day on which the goods have been so seized unless—
+No goods seized in execution under a warrant to seize property shall be sold for the purpose of satisfying the warrant until the expiration of a period of at least 7 days next following the day on which the goods have been so seized unless—
 
 - (a) the goods are of a perishable nature; or
 - (b) the person whose goods have been seized so requests in writing.
 
 1928 No 14 s 123(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 88: amended, on 14 April 2014, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 88: amended, on 14 April 2014, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
 <a id="DLM244348"></a>
 
 #### 89 Sale of goods by public auction unless otherwise ordered
 
-(1) Goods seized in execution under a warrant of distress shall be sold by public auction unless a court otherwise orders.
+(1) Goods seized in execution under a warrant to seize property shall be sold by public auction unless a court otherwise orders.
 
-(2) Any bailiff authorized to execute a warrant of distress may, with the prior written authority of the Registrar, sell by auction the goods and chattels seized thereunder without having taken out an auctioneer's licence, anything in the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) or in any other enactment or rule of law to the contrary notwithstanding.
+(2) Any bailiff authorized to execute a warrant to seize property may, with the prior written authority of the Registrar, sell by auction the goods and chattels seized thereunder without having taken out an auctioneer's licence, anything in the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) or in any other enactment or rule of law to the contrary notwithstanding.
+
+(3) The jurisdiction of a court under this section may be exercised by the Registrar.
 
 1928 No 14 s 123(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 14 April 2014, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 89(2): amended, on 14 April 2014, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 89(3): inserted, on 14 April 2014, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
 
 <a id="DLM244349"></a>
 
 #### 90 Protection of bailiff selling goods under execution without notice of claim by third party
 
-(1) Where any goods in the possession of an execution debtor at the time of seizure by a bailiff charged with the enforcement of a distress warrant issued from a court are sold by the bailiff without any claim having been made to them—
+(1) Where any goods in the possession of an execution debtor at the time of seizure by a bailiff charged with the enforcement of a warrant to seize property issued from a court are sold by the bailiff without any claim having been made to them—
 
-- (a) the purchaser of the goods so sold shall acquire a good title to those goods; and
+- (a) the purchaser of the goods so sold shall acquire a good title to those goods free of all ownership interests and other proprietary interests held in them before the sale; and
 - (b) no person shall be entitled to recover against the bailiff, or anyone lawfully acting under his authority, for any sale of the goods, or for paying over the proceeds thereof prior to receipt of a claim to the goods, unless it is proved that the person from whom recovery is sought had notice, or might by making reasonable inquiry have ascertained, that the goods were not the property of the execution debtor.
 
 (2) Nothing in this section shall affect the right of any claimant, who may prove that at the time of sale he had a title to any goods so seized, to any remedy to which he may be entitled against any person other than the bailiff.
@@ -3039,7 +3275,9 @@ County Courts Act 1934 s 130 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 90 heading: amended, on 1 May 1981, by section 11 of the District Courts Amendment Act 1980 (1980 No 83).
+- Section 90(1): amended, on 14 April 2014, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 90(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 90(1)(a): amended, on 14 April 2014, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 90(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 90(3): amended, on 30 June 1997, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993 (1993 No 126).
 - Section 90(3): amended, on 1 May 1981, by section 11 of the District Courts Amendment Act 1980 (1980 No 83).
@@ -3050,13 +3288,34 @@ County Courts Act 1934 s 130 (UK)
 
 #### 91 Procedure when goods seized are secured under bill of sale
 
-Where goods have been seized under a warrant of distress, and some third person claims under a bill of sale or otherwise to be entitled to the goods by way of security for a debt, a Judge may order a sale of the whole or part of the goods upon such terms as to payment of the whole or part of the secured debt or otherwise as he thinks fit, and may direct the application of the proceeds of the sale in such manner and upon such terms as he deems just.
+(1) Where goods have been seized under a warrant to seize property, and some third person claims under a bill of sale or otherwise to be entitled to the goods by way of security for a debt, a Judge may order a sale of the whole or part of the goods upon such terms as to payment of the whole or part of the secured debt or otherwise as he thinks fit, and may direct the application of the proceeds of the sale in such manner and upon such terms as he deems just.
+
+(2) The purchaser of property sold under this section obtains, by virtue of this section, good title to the property free of all ownership interests and other proprietary interests held in the property before that sale.
 
 1928 No 14 s 138
 
 <details><summary>Amendment history</summary>
 
-- Section 91: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 91(1): amended, on 14 April 2014, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 91(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 91(2): inserted, on 14 April 2014, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6085578"></a>
+
+#### 91A Personal property securities register to be checked
+
+(1) If property is seized under a warrant to seize property, the Registrar must, on the next working day after the property is seized, check whether a financing statement that relates to the property has been registered on the personal property securities register kept under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
+
+(2) If a financing statement has been registered, the bailiff must promptly notify the person named as the secured party in the financing statement of the following:
+
+- (a) that the court may, under [section 89](#DLM244348), sell the property after the expiration of 7 days from the date of seizure if the judgment debt remains unpaid and no claim has been made in respect of the property by a person other than the judgment debtor:
+- (b) the rights that may be available to the person under [sections 93](#DLM244358) and [94](#DLM244360).
+
+<details><summary>Amendment history</summary>
+
+- Section 91A: inserted, on 14 April 2014, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -3066,9 +3325,9 @@ Where goods have been seized under a warrant of distress, and some third person 
 
 #### 92 Priority of High Court and District Court executions
 
-(1) Where a writ or warrant against the goods of a party has issued from the High Court, and a warrant of distress against the goods of the same party has issued under the provisions of this Act, the right to the goods seized shall be determined, as the case may be, by the priority of the time of the delivery of the writ or warrant to the Sheriff to be executed or of the application to the Registrar for the warrant of distress.
+(1) Where a writ or warrant against the goods of a party has issued from the High Court, and a warrant to seize property against the goods of the same party has issued under the provisions of this Act, the right to the goods seized shall be determined, as the case may be, by the priority of the time of the delivery of the writ or warrant to the Sheriff to be executed or of the application to the Registrar for the warrant to seize property.
 
-(2) The Sheriff on demand shall, by writing signed by him, inform the bailiff to whom the warrant of distress is directed of the precise time of the delivery of the writ or warrant, and the bailiff of the District Court to whom the warrant of distress is directed shall on demand show the warrant to any Sheriff's officer, and such writing purporting to be so signed, and any endorsement on the warrant concerning the time of application to the Registrar for the warrant, shall respectively be sufficient justification to any Sheriff or bailiff acting thereon.
+(2) The Sheriff on demand shall, by writing signed by him, inform the bailiff to whom the warrant to seize property is directed of the precise time of the delivery of the writ or warrant, and the bailiff of the District Court to whom the warrant to seize property is directed shall on demand show the warrant to any Sheriff's officer, and such writing purporting to be so signed, and any endorsement on the warrant concerning the time of application to the Registrar for the warrant, shall respectively be sufficient justification to any Sheriff or bailiff acting thereon.
 
 1928 No 14 s 128
 
@@ -3076,7 +3335,9 @@ Where goods have been seized under a warrant of distress, and some third person 
 
 - Section 92 heading: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 92 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 92(1): amended, on 14 April 2014, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 92(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 92(2): amended, on 14 April 2014, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 92(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -3085,7 +3346,7 @@ Where goods have been seized under a warrant of distress, and some third person 
 
 #### 93 Sale of goods where claim made thereto
 
-(1) Where a claim is made to or in respect of any goods seized in execution under a distress warrant issued out of a court, the claimant may—
+(1) Where a claim is made to or in respect of any goods seized in execution under a warrant to seize property issued out of a court, the claimant may—
 
 - (a) deposit with the bailiff either—
   - (i) the amount of the value of the goods claimed; or
@@ -3096,22 +3357,28 @@ Where goods have been seized under a warrant of distress, and some third person 
 
 (3) In default of the claimant complying with the foregoing provisions of this section, the bailiff shall sell the goods as if no such claim had been made, and shall pay into court the proceeds of the sale to abide the decision of the Judge.
 
+(4) The purchaser of property sold under this section obtains, by virtue of this section, good title to the property free of all ownership interests and other proprietary interests held in the property before that sale.
+
 1928 No 14 s 136; County Courts Act 1934 s 132 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 93(1): amended, on 14 April 2014, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 93(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 93(1)(a)(ii): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 93(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 93(3): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 93(4): inserted, on 14 April 2014, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
 <a id="DLM244360"></a>
 
-#### 94 Bailiff's interpleader
+#### 94 Third party claim process
 
-(1) If a claim is made to or in respect of any goods or chattels seized in execution under a warrant of distress issued by a court, or in respect of the proceeds or value thereof, the bailiff may, before or after the return of the warrant, and whether an action has been commenced against him for such seizure or not, obtain from the Registrar a summons calling before the court the party at whose instance the process issued and the party making the claim.
+(1) If a claim is made to or in respect of any goods or chattels seized in execution under a warrant to seize property issued by a court, or in respect of the proceeds or value thereof, the bailiff may, before or after the return of the warrant, and whether an action has been commenced against him for such seizure or not, obtain from the Registrar a summons calling before the court the party at whose instance the process issued and the party making the claim.
+
+(1A) If a claim is made under [section 93](#DLM244358) in respect of property that is the subject of a financing statement registered on the personal property securities register kept under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), the bailiff must obtain from the Registrar a summons calling before the court the party making the claim.
 
 (2) Upon the issue of the summons any action brought in any District Court or other court in respect of the claim or of any damage arising out of the execution of the warrant shall be stayed.
 
@@ -3121,7 +3388,10 @@ Where goods have been seized under a warrant of distress, and some third person 
 
 <details><summary>Amendment history</summary>
 
+- Section 94 heading: replaced, on 14 April 2014, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 94(1): amended, on 14 April 2014, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 94(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 94(1A): inserted, on 14 April 2014, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 94(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 94(3): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -3347,13 +3617,14 @@ If at any time it appears to the satisfaction of a Judge that any person confine
 
 (1) If the chattels are not recovered under the warrant aforesaid, application may be made to a Judge for an order or warrant of committal. The order or warrant of committal shall direct the committal of the person named therein for such period as the Judge thinks fit not exceeding 1 month.
 
-(2) If possession of the chattels is not recovered under the warrant referred to in the last preceding section, whether or not an order or warrant of committal is issued, the person entitled to the recovery of the chattels may obtain the issue of a warrant of distress for the value of the chattels, such value to be assessed in such manner as a Judge may direct.
+(2) If possession of the chattels is not recovered under the warrant referred to in the last preceding section, whether or not an order or warrant of committal is issued, the person entitled to the recovery of the chattels may obtain the issue of a warrant to seize property for the value of the chattels, such value to be assessed in such manner as a Judge may direct.
 
 1928 No 14 s 131(2), (3)
 
 <details><summary>Amendment history</summary>
 
 - Section 104(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 104(2): amended, on 14 April 2014, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 104(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -3436,6 +3707,87 @@ County Courts Act 1934 s 147 (UK)
 - Section 108(1): repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 - Section 108(2): repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 - Section 108(3): amended, on 1 July 1992, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
+
+</details>
+
+### Service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2014, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6086403"></a>
+
+#### 108A Service of documents under this Part
+
+(1) If a person is required to serve a document under [sections 84A to 94](#DLM243948), the requirement may be met in any of the following ways:
+
+- (a) by—
+  - (i) delivering the document to the recipient or bringing it to the recipient's notice if the recipient refuses to accept it; or
+  - (ii) leaving the document for the recipient at the recipient's place of residence with another person who appears to be of or over the age of 14 years; or
+  - (iii) leaving the document for the recipient at the recipient's place of business or place of work with another person:
+- (b) by sending the document to the recipient by prepaid post addressed to the recipient's last known place of residence or business:
+- (c) if the recipient has a known electronic address, by sending it to the recipient at that address in electronic form.
+
+(2) For recipients to whom [section 108B](#DLM6086412) applies, subsection (1) is modified to the extent provided by that section.
+
+(3) Despite subsection (1), the following documents must be served in accordance with subsection (1)(a) or, where applicable, [section 108B(2)(b) or (4)](#DLM6086412):
+
+- (a) a summons issued under [section 84D](#DLM243960), which must be served by an authorised process server:
+- (b) a summons issued under [section 84E](#DLM243962), which must be served by or on behalf of the judgment creditor or by an authorised process server:
+- (c) a copy of the application and notice of the time and place appointed for the hearing of the application that is required to be served on the judgment debtor under [section 84OA(5)](#DLM6085527), which must be served by or on behalf of the judgment creditor or by an authorised process server.
+
+(4) This section is subject to [section 84L(4)(a)](#DLM243997).
+
+(5) In this section and in [section 108B](#DLM6086412),—
+
+**authorised process server** means a person who is—
+
+- (a) a constable; or
+- (b) a Police employee authorised by the Commissioner of Police to serve documents under this Act; or
+- (c) an officer of the court; or
+- (d) a person or a member of a class of persons authorised by a District Court Judge or Registrar to serve documents either generally or in respect of a particular case or class of case; or
+- (e) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under this Part
+
+**officer**, in relation to a body corporate or Crown organisation, includes a person involved in the decision making or management of the body or organisation
+
+**recipient** means the person required to be served
+
+**serve**, in relation to a document,—
+
+- (a) includes giving the document to a person; but
+- (b) does not include filing the document in a court under rules of court.
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted, on 14 April 2014, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
+<a id="DLM6086412"></a>
+
+#### 108B Service provisions modified in special cases
+
+(1) If a document is served in accordance with this section, it is, for the purposes of [section 108A](#DLM6086403), taken to be served on the recipient concerned.
+
+(2) If the recipient is a body corporate or a Crown organisation, a document may be served—
+
+- (a) if it may be served under [section 108A(1)(b) or (c)](#DLM6086403), by being sent, in accordance with either of those paragraphs, to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
+- (b) by being delivered to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or bringing it to the officer's notice or the employee's notice if that person refuses to accept it.
+
+(3) If a solicitor has signed a memorandum stating that the solicitor is authorised to accept service of a document on behalf of the recipient, the document may be served on the solicitor in any way authorised by [section 108A](#DLM6086403).
+
+(4) In addition to the ways of service authorised by [section 108A](#DLM6086403), a document may be served by delivering or sending it to, or by leaving it with,—
+
+- (a) in the case of a recipient who lives or works on board a vessel (including a vessel belonging to the Royal New Zealand Navy), the person on board who is apparently in charge of the vessel:
+- (b) in the case of a recipient who is a member of the New Zealand Armed Forces, the officer apparently in command of the unit or detachment to which the recipient belongs:
+- (c) in the case of a recipient who is a prisoner, the manager or other officer apparently in charge of the prison.
+
+<details><summary>Amendment history</summary>
+
+- Section 108B: inserted, on 14 April 2014, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -3620,23 +3972,37 @@ provided that fees in respect of keeping possession, and of storing, removing, a
 
 <a id="DLM244451"></a>
 
-#### 116A Proof of service of documents by officer or constable
+#### 116A Proof of service of documents
 
-(1) Where any summons or any other document is served by any officer of a court or by any constable, the service may be proved either by an endorsement on a copy of the document showing the fact and the time and mode of service or in any other manner prescribed by the rules. Any such endorsement shall be signed by the person who served the summons or document.
+(1) If any summons or any other document is served by a person who is authorised to do so under this Act, the rules, or any other enactment, the service may be proved—
 
-(2) Every officer or constable who wilfully endorses any false statement on a copy of any summons or document commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000, or to both.
+- (a) by an endorsement on a copy of the document or, where applicable, on a printout that records an electronic document, showing the fact, date, time, and mode of service; or
+- (b) in any other manner prescribed by the rules.
 
-(3) *\[Repealed\]*
+(1A) An endorsement under subsection (1)(a) must be signed by the person who served the summons or document.
+
+(2) A person who wilfully endorses any false statement on a copy of any summons or document commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000, or to both.
+
+(3) If a document is served by sending it by prepaid post, then, unless the contrary is shown, the document is served when it would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the letter concerned was properly addressed and posted.
+
+(4) If a document is served by sending it in electronic form, then, unless the contrary is shown, the document is served at the time the electronic communication first enters an information system outside the control of its originator, and in proving service it is sufficient to prove that the document concerned was properly addressed and sent.
+
+(5) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 County Courts Act 1934 s 175 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 116A: inserted, on 12 May 1955, by section 2 of the District Courts Amendment Act 1955 (1955 No 13).
-- Section 116A(1): amended, on 1 July 1992, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
+- Section 116A heading: amended, on 14 April 2014, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 116A(1): replaced, on 14 April 2014, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 116A(1A): inserted, on 14 April 2014, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 116A(2): amended, on 14 April 2014, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 116A(2): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 116A(2): amended, on 1 May 1981, by section 16 of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 116A(3): repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+- Section 116A(3): replaced, on 14 April 2014, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 116A(4): inserted, on 14 April 2014, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 116A(5): inserted, on 14 April 2014, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 
 </details>
 
@@ -3811,6 +4177,25 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 
 </details>
 
+<a id="DLM6086446"></a>
+
+#### 123AA Chief executive of Ministry of Justice may approve forms
+
+(1) The chief executive of the Ministry of Justice may approve and issue forms that the chief executive considers necessary for the purposes of this Act, not being forms required to be prescribed by regulations or rules made under this Act.
+
+(2) Without limiting subsection (1),—
+
+- (a) more than 1 form may be approved and issued in relation to the same matter; and
+- (b) a form may be described by any name that the chief executive considers appropriate even though it relates to a matter that is described by a different name under this Act, so long as the form refers to the appropriate provision of this Act.
+
+(3) Every document purporting to be a form approved and issued by the chief executive under and for the purposes of this Act is deemed to have been so approved and issued unless the chief executive otherwise certifies.
+
+<details><summary>Amendment history</summary>
+
+- Section 123AA: inserted, on 14 April 2014, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+
+</details>
+
 <a id="DLM244481"></a>
 
 #### 123A Reviews of decisions of Registrars concerning fees
@@ -3872,7 +4257,7 @@ Where under any Act any power, authority, or jurisdiction is given to Judges, th
 
 ## Schedule 1 Criminal Record Book
 
-[s 28](#DLM243270)
+s 28
 
 <details><summary>Amendment history</summary>
 
@@ -3884,7 +4269,7 @@ Where under any Act any power, authority, or jurisdiction is given to Judges, th
 
 ## Schedule 1A Offences triable in either District Court or High Court and offences triable only in High Court
 
-[ss 28A(1)](#DLM243274), [28F(3)](#DLM243295)
+ss 28A(1), 28F(3)
 
 <details><summary>Amendment history</summary>
 
@@ -4034,8 +4419,13 @@ This Act is the [District Courts Amendment Act 2011](https://github.com/joshmcar
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 9, 40, 41, and 44(1) brought into force, on 13 February 2012, by the [District Courts Amendment Act 2011 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/386-district-courts-amendment-act-2011-commencement-order-2011.md) (SR 2011/386).
+- Section 2(2): sections 4, 10–39, 42, 43, 44(2)–(4), and the Schedule brought into force, on 14 April 2014, by the [District Courts Amendment Act 2011 Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md) (SR 2013/410).
 
 </details>
+
+#### 3 Principal Act amended
+
+This Act amends the District Courts Act 1947.
 
 #### 44 Transitional provisions
 
@@ -4064,8 +4454,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [District Courts Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/114-district-courts-amendment-act-2013.md) (2013 No 114)
-
-Bail Amendment Act 2013 (2013 No 66): [section 43](../2013/66-bail-amendment-act-2013.md#DLM4869225)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -4129,8 +4517,6 @@ Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 40](../
 
 Legal Services Act 2000 (2000 No 46): [section 127(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
-Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643)
-
 District Courts Amendment Act (No 2) 1999 (1999 No 89)
 
 [District Courts Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/4-district-courts-amendment-act-1999.md) (1999 No 4)
@@ -4151,23 +4537,17 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): [sections 3(1)(c)](
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271)
 
-Income Tax Act 1994 (1994 No 164): section YB 1
-
 District Courts Amendment Act 1994 (1994 No 29)
 
 Companies Act Repeal Act 1993 (1993 No 126): [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md)
 
 Crimes Amendment Act (No 2) 1993 (1993 No 46): section 5(1)
 
-Student Loan Scheme Act 1992 (1992 No 141): [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
 District Courts Amendment Act (No 2) 1992 (1992 No 53)
 
 Private Savings (Transfer of Undertakings) Act 1992 (1992 No 21): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md)
 
 [District Courts Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/17-district-courts-amendment-act-1992.md) (1992 No 17)
-
-Child Support Act 1991 (1991 No 142): [section 246](../1991/142-child-support-act-1991.md#DLM257707)
 
 District Courts Amendment Act (No 2) 1991 (1991 No 107)
 
