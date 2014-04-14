@@ -9,15 +9,15 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 14 April 2014
 
 **Assent:** 28 July 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -509,6 +509,10 @@ shall be of no effect.
 
 (4) In approving an agreed settlement pursuant to subsection (3), a Tribunal shall not be bound by the monetary restrictions provided for by subsections (4) to (7) of [section 19](#DLM133657).
 
+(4A) An agreed settlement approved by the Tribunal under subsection (3) may include the terms of any agreement between the parties for payment of any amount specified in the agreed settlement to be enforced by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+
+(4B) If subsection (4A) applies, then [section 19(1A) to (1C)](#DLM133657) apply.
+
 (5) Where—
 
 - (a) it appears to the Tribunal that it would not be appropriate for it to assist the parties to negotiate an agreed settlement in relation to the claim; or
@@ -528,6 +532,13 @@ the Tribunal shall proceed to determine the dispute.
 
 1976 No 35 s 15
 
+<details><summary>Amendment history</summary>
+
+- Section 18(4A): inserted, on 14 April 2014, by [section 4](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556303) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 18(4B): inserted, on 14 April 2014, by [section 4](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556303) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+
+</details>
+
 <a id="DLM133657"></a>
 
 #### 19 Orders of Tribunal
@@ -541,6 +552,27 @@ the Tribunal shall proceed to determine the dispute.
 - (e) where it appears to the Tribunal that an agreement between the parties, or any term of any such agreement, is harsh or unconscionable, or that any power conferred by an agreement between them has been exercised in a harsh or unconscionable manner, the Tribunal may make an order varying the agreement, or setting it aside (either wholly or in part):
 - (f) where it appears to the Tribunal that an agreement between the parties has been induced by fraud, misrepresentation, or mistake, or any writing purporting to express the agreement between the parties does not accord with their true agreement, the Tribunal may make an order varying, or setting aside, the agreement or the writing (either wholly or in part):
 - (g) the Tribunal may make an order dismissing the claim.
+
+(1A) The Tribunal may record in an order made under subsection (1)(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) if—
+
+- (a) the money order was made at a hearing at which both parties were present; and
+- (b) the party ordered to pay money consented to the payment of the money being enforced by way of an attachment order; and
+- (c) both parties agreed on the terms of the attachment order, including the details specified in subsection (1B).
+
+(1B) If subsection (1A) applies, the money order must include the following details:
+
+- (a) the employer to whom the attachment order will relate; and
+- (b) whether deductions are to be made every week, fortnight, or month, or by reference to some other period (the **earnings period**); and
+- (c) the amount or percentage to be deducted from salary or wages for the earnings period; and
+- (d) the amount or percentage below which the net amount paid for the earnings period must not fall; and
+- (e) the name and address of the person to whom the amounts deducted are to be paid; and
+- (f) that the attachment order is to remain in force until the amount specified in the money order has been paid in full or, if the attachment order is to remain in force for a fixed period, that period.
+
+(1C) Nothing in subsection (1B)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from [section 84I(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+
+(1D) If subsection (1B) is complied with, the money order may be filed in any District Court and, if so filed, [sections 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [84F to 84N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to the extent they are applicable and subject to any necessary modifications.
+
+(1E) In this section, **employer** and **salary or wages** have the same meanings as in [section 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
 
 (2) Any order made by a Tribunal may be unconditional, or subject to such conditions (whether as to the time for, or mode of, compliance, or otherwise) as the Tribunal thinks fit to impose.
 
@@ -566,6 +598,11 @@ the Tribunal shall proceed to determine the dispute.
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1A): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1B): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1C): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1D): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1E): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 19(5)(a): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(b): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(c): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
@@ -1598,7 +1635,7 @@ Nothing in this Act shall limit or restrict the operation of the [Crown Proceedi
 - (h) the Minors' Contracts Amendment Act 1985:
 - (i) the Small Claims Tribunals Amendment Act 1985.
 
-(2) The enactments specified in [Schedule 2](#DLM134182) are hereby consequentially amended in the manner indicated in that schedule.
+(2) The enactments specified in [Schedule 2](#DLM3552014) are hereby consequentially amended in the manner indicated in that schedule.
 
 (3) The repeal by subsection (1) of [sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/5-district-courts-amendment-act-1982.md) and [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/5-district-courts-amendment-act-1982.md) of, and the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/5-district-courts-amendment-act-1982.md) of, the District Courts Amendment Act 1982 shall not affect the validity of anything validated by those sections or that schedule.
 
@@ -1606,7 +1643,7 @@ Nothing in this Act shall limit or restrict the operation of the [Crown Proceedi
 
 #### 83 References to Small Claims Tribunals, etc, deemed references to Disputes Tribunals
 
-Every reference to a Small Claims Tribunal in any enactment (other than an enactment to which [sections 62 to 81](#DLM134121) apply or an enactment specified in [Schedule 2](#DLM134182)) passed before the commencement of this section or in any document executed before that date, shall, after the commencement of this section, be deemed for all purposes to be a reference to a Disputes Tribunal established under this Act, and every reference to a Referee of a Small Claims Tribunal shall, after the commencement of this section, be deemed for all purposes to be a reference to a Referee of a Disputes Tribunal established under this Act.
+Every reference to a Small Claims Tribunal in any enactment (other than an enactment to which [sections 62 to 81](#DLM134121) apply or an enactment specified in [Schedule 2](#DLM3552014)) passed before the commencement of this section or in any document executed before that date, shall, after the commencement of this section, be deemed for all purposes to be a reference to a Disputes Tribunal established under this Act, and every reference to a Referee of a Small Claims Tribunal shall, after the commencement of this section, be deemed for all purposes to be a reference to a Referee of a Disputes Tribunal established under this Act.
 
 <a id="DLM134171"></a>
 
@@ -1728,7 +1765,7 @@ This is a reprint of the Disputes Tribunals Act 1988 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1739,6 +1776,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Disputes Tribunals Amendment Act 2013](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621300) (2013 No 113)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+[Disputes Tribunals Amendment Act 2011](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556309) (2011 No 37)
 
 Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md)
 
