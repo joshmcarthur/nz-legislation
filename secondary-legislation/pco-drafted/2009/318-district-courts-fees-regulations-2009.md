@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 14 April 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 19th day of October 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -407,9 +407,20 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 | *Attendance before Registrar* |  | 12 | Attendance before a Registrar in an inquiry or a reference |  | 400 |
 |  | 13 |  | Examination of witnesses by Registrar under an order of the court |  | 400 |
 |  |  |  |  |  |  |
-| *Enforcing judgments* |  | 14 | Filing an application under [DCR 15.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for an order that any party be examined, for each party |  | 180 |
+| *Enforcing judgments* |  | 13A | Filing a judgment or an order for the payment of money under [section 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 30 |
+|  | 13B |  | Filing a financial statement under [section 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 65 |
+|  | 13C |  | Filing an application for a financial assessment under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 80 |
+|  | 13D |  | Filing an application for a financial assessment hearing under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 130 |
+|  | 13E |  | Requesting service by an authorised process server of a summons to attend a financial assessment hearing issued under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 50 |
+|  | 13F |  | Filing an application for an attachment order under [section 84G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 50 |
+|  | 13G |  | Filing an application for an order for contempt of enforcement proceedings under [section 84O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 200 |
+|  | 13H |  | Requesting service by an authorised process server of a copy of an application and notification of the time and place for the hearing of that application that is required to be served under [section 84OA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 50 |
+|  | 13I |  | Filing an application for 1 of the following, or more than 1 if applied for at the same time and in respect of the same execution address:<br>- (a) a warrant to seize property:<br>- (b) a warrant for recovery of chattels:<br>- (c) a warrant for recovery of land (including filing a possession order under [section 106](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95929) of the Residential Tenancies Act 1986) |  | 200 |
+|  | 13J |  | Obtaining a warrant to seize property for the value of chattels under [section 104(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | no fee |
+|  | 14 |  | Filing an application under [DCR 15.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for an order that any party be examined, for each party |  | 180 |
 |  |  | 15 | Filing an application for an interim charging order or a final charging order |  | 250 |
 |  |  | 16 | Filing an affidavit in support of garnishee summons |  | 250 |
+|  |  | 16A | Filing a new address for service where service is by an authorised process server, or where execution of a warrant pursuant to [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 is by a bailiff or constable (provided that a maximum of 1 fee only may be added to the judgment debt) |  | 50 |
 |  |  | 17 | For expenses of execution of any warrant of committal or writ of arrest<br>**Note:** For the purposes of this item, **actual expenses** means the actual expenses incurred by the bailiff or constable, including the costs of conveyance and lodging in prison of the person arrested |  | actual expenses |
 |  |  | 18 | For storage, cartage, and removal of goods, advertising goods for sale, or auctioning or otherwise disposing of goods |  | actual and reasonable disbursements |
 |  |  | 19 | For each person left in possession of any premises<br>**Note:** For the purposes of this item, **fees, allowances, and expenses** means fees, allowances, and expenses as allowed to a witness in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) |  | fees, allowances, and expenses |
@@ -445,6 +456,17 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 - Schedule item 10(b): replaced, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
 - Schedule item 10(c): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
 - Schedule item 10(d): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
+- Schedule item 13A: inserted, on 14 April 2014, by [regulation 11(1)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13B: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13C: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13D: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13E: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13F: inserted, on 14 April 2014, by [regulation 11(3)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13G: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13H: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13I: inserted, on 14 April 2014, by [regulation 11(5)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 13J: inserted, on 14 April 2014, by [regulation 11(6)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule item 16A: inserted, on 14 April 2014, by [regulation 11(7)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 - Schedule item 19A: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 - Schedule item 19B: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 
@@ -452,7 +474,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 October 2009.
 
@@ -464,7 +486,7 @@ This is a reprint of the District Courts Fees Regulations 2009 that incorporates
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
