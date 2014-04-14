@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 14 April 2014
 
 Silvia Cartwright, Governor-General
 
@@ -5584,21 +5584,25 @@ SR 1992/58 [r 44](../1992/58-child-support-rules-1992.md#DLM153273)
 
 <a id="DLM147566"></a>
 
-#### 270 Order of priority of distress warrants
+#### 270 Order of priority of warrants to seize property
 
-(1) A Registrar must note on a request for the issue of a distress warrant the precise time of the request.
+(1) A Registrar must note on a request for the issue of a warrant to seize property the precise time of the request.
 
-(2) If a distress warrant is issued, the Registrar must endorse the warrant with the precise time of the request.
+(2) If a warrant to seize property is issued, the Registrar must endorse the warrant with the precise time of the request.
 
-(3) If more than 1 distress warrant is issued against the same person, the warrants must be executed in order of the times of the making of the requests noted under subclause (1).
+(3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in order of the times of the making of the requests noted under subclause (1).
 
-(4) A warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act must rank in order of priority with a distress warrant issued under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) or the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+(4) A warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act must rank in order of priority with a warrant to seize property issued under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
 
 SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 1992/58 [r 55](../1992/58-child-support-rules-1992.md#DLM153292)
 
 <details><summary>Amendment history</summary>
 
-- Rule 270(4): amended, on 1 November 2009, by [rule 24](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374369) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 270 heading: replaced, on 14 April 2014, by [rule 4(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 270(1): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 270(2): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 270(3): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 270(4): replaced, on 14 April 2014, by [rule 4(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 
 </details>
 
@@ -6623,14 +6627,11 @@ SR 1996/148 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 324 Enforcement of occupation orders and tenancy orders: District Courts Rules 2009 apply
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
-
-- (a) [15.68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—issue of warrant:
-- (b) [15.69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—form of warrant.
+[DCR 15.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which relates to warrants for the recovery of land) applies, so far as applicable and with all necessary modifications, to the enforcement of occupation orders and tenancy orders made under the Act.
 
 <details><summary>Amendment history</summary>
 
-- Rule 324: replaced, on 1 November 2009, by [rule 28](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374375) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 324: replaced, on 14 April 2014, by [rule 5](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646209) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 
 </details>
 
@@ -6638,11 +6639,11 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 #### 325 Enforcement of ancillary furniture orders and furniture orders: District Courts Rules 2009 apply
 
-[DCR 15.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which relates to warrant for recovery of chattels) applies, so far as applicable and with all necessary modifications, to a proceeding in a court.
+[DCR 15.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which relates to warrants for the recovery of chattels) applies, so far as applicable and with all necessary modifications, to the enforcement of ancillary furniture orders and furniture orders made under the Act.
 
 <details><summary>Amendment history</summary>
 
-- Rule 325: replaced, on 1 November 2009, by [rule 29](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374377) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 325: replaced, on 14 April 2014, by [rule 6](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646211) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 
 </details>
 
@@ -7608,21 +7609,25 @@ SR 1981/261 [r 82](../1981/261-family-proceedings-rules-1981.md#DLM76537)
 
 <a id="DLM149151"></a>
 
-#### 374 Order of priority of distress warrants
+#### 374 Order of priority of warrants to seize property
 
-(1) The Registrar must note on a request for the issue of a distress warrant the precise time of the request.
+(1) The Registrar must note on a request for the issue of a warrant to seize property the precise time of the request.
 
-(2) If a distress warrant is issued, the Registrar must endorse the warrant with the precise time of the request.
+(2) If a warrant to seize property is issued, the Registrar must endorse the warrant with the precise time of the request.
 
-(3) If more than 1 distress warrant is issued against the same person, the warrants must be executed in the order of the times of the making of the requests noted under subclause (1).
+(3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in the order of the times of the making of the requests noted under subclause (1).
 
-(4) A warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act must rank in order of priority with a distress warrant issued under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) or the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+(4) A warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 must rank in order of priority with a warrant to seize property issued under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
 
 SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 1992/58 [r 55](../1992/58-child-support-rules-1992.md#DLM153292)
 
 <details><summary>Amendment history</summary>
 
-- Rule 374(4): amended, on 1 November 2009, by [rule 31](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374380) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 374 heading: replaced, on 14 April 2014, by rule 7(1) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374(1): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374(2): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374(3): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374(4): replaced, on 14 April 2014, by [rule 7(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 
 </details>
 
@@ -12479,7 +12484,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 <a id="DLM2512544"></a>
 
-### CS 29 Request for issue of warrant of distress
+### CS 29 Request for issue of warrant to seize property
 
 [r 255](#DLM147551)
 
@@ -12491,7 +12496,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 District Court at \[*place*\]
 
-I, \[*full name*\], of \[*address*\], \[*occupation*\], request the issue of a warrant of distress under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act against the respondent.
+I, \[*full name*\], of \[*address*\], \[*occupation*\], request the issue of a warrant to seize property under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act against the respondent.
 
 \[*Set out details of the financial support that is payable by the person under the Act.*\]
 
@@ -12508,9 +12513,16 @@ I certify—
 | Request filed: | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ |
 | Warrant issued: | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 29 heading: replaced, on 14 April 2014, by [rule 8(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646214) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 3 form CS 29: amended, on 14 April 2014, by [rule 8(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646214) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+
+</details>
+
 <a id="DLM2512545"></a>
 
-### CS 30 Warrant of distress
+### CS 30 Warrant to seize property
 
 [r 255](#DLM147551)
 
@@ -12540,7 +12552,7 @@ Goods seized in execution under this warrant must be sold by public auction unle
 
 ###### Restriction on sale
 
-Goods seized in execution under this warrant must not be sold until the expiration of a period of at least 5 days following the day on which the goods were seized unless—
+Goods seized in execution under this warrant must not be sold until the expiration of a period of at least 7 days following the day on which the goods were seized unless—
 
 - (a) the goods are of a perishable nature; or
 - (b) the person whose goods have been seized so requests in writing.
@@ -12560,6 +12572,13 @@ This warrant was received by me on \[*date*\] at \[*time*\].
 \_\_\_\_ <br>Bailiff (*or* Constable)
 
 \[*[Form 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) in the District Courts Rules 1992 must be endorsed on this form if necessary.*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 30 heading: replaced, on 14 April 2014, by [rule 9(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646215) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 3 form CS 30: amended, on 14 April 2014, by [rule 9(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646215) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+
+</details>
 
 <a id="DLM2512546"></a>
 
@@ -18128,7 +18147,7 @@ This application is filed by \[*name*\], whose address for service is \[*address
 
 <a id="DLM2512644"></a>
 
-### FP 42 Request for issue of warrant of distress
+### FP 42 Request for issue of warrant to seize property
 
 [r 374](#DLM149151)
 
@@ -18140,7 +18159,7 @@ This application is filed by \[*name*\], whose address for service is \[*address
 
 District Court at \[*place*\]
 
-I, \[*full name*\], of \[*address*\], the Maintenance Officer at \[*place*\] \[*or as the case may be*\], request the issue of a warrant of distress under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 against the respondent.
+I, \[*full name*\], of \[*address*\], the Maintenance Officer at \[*place*\] \[*or as the case may be*\], request the issue of a warrant to seize property under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 against the respondent.
 
 \[*Set out details of the maintenance order (or maintenance agreement) and any variations*.\]
 
@@ -18151,9 +18170,16 @@ I certify—
 
 \_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 42 heading: replaced, on 14 April 2014, by [rule 10(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646216) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 6 form FP 42: amended, on 14 April 2014, by [rule 10(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646216) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+
+</details>
+
 <a id="DLM2512645"></a>
 
-### FP 43 Warrant of distress
+### FP 43 Warrant to seize property
 
 [r 374](#DLM149151)
 
@@ -18169,7 +18195,7 @@ I direct you to immediately levy or cause to be levied the sum of $\[*specify*\]
 
 Under that direction, you are also authorised to seize and take away, and deliver to the Registrar of this court, any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or other securities for money belonging to the respondent.
 
-You are directed to pay what you levy to the Registrar of this court (*or* to the Registrar of the court at \[*place*\]) and to make return of what you do by virtue of this warrant immediately on its execution.
+You are directed to pay what you levy to the Registrar of this court  and to make return of what you do by virtue of this warrant immediately on its execution.
 
 If insufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this court and to state what your inquiries have shown.
 
@@ -18183,7 +18209,7 @@ Goods seized in execution under this warrant may be sold by public auction unles
 
 ###### Restriction on sale
 
-No goods seized in execution under this warrant may be sold until the expiration of a period of at least 5 days next following the day on which the goods were seized unless—
+No goods seized in execution under this warrant may be sold until the expiration of a period of at least 7 days next following the day on which the goods were seized unless—
 
 - (a) the goods are of a perishable nature; or
 - (b) the person whose goods have been seized so requests in writing.
@@ -18203,6 +18229,14 @@ This warrant was received by me on \[*date*\] at \[*time*\].
 \_\_\_\_ <br>Bailiff (*or* Constable)
 
 \[*[Form 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) in the District Courts Rules 1992 must be endorsed on this form if necessary*.\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 43 heading: replaced, on 14 April 2014, by [rule 11(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 6 form FP 43: amended, on 14 April 2014, by [rule 11(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 6 form FP 43: amended, on 14 April 2014, by [rule 11(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+
+</details>
 
 <a id="DLM2512646"></a>
 
@@ -22113,6 +22147,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Family Courts Amendment Rules (No 2) 2014](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884201) (LI 2014/4)
 
 [Family Courts Amendment Rules 2014](../2014/3-family-courts-amendment-rules-2014.md#DLM5883450) (LI 2014/3)
+
+[Family Courts Amendment Rules (No 3) 2013](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646201) (SR 2013/414)
 
 [Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499130) (SR 2013/347)
 
