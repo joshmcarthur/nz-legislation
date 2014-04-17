@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2014
+**Version as at:** 17 April 2014
 
 **Assent:** 22 July 1991
 
@@ -61,13 +61,13 @@ An Act to restate and reform the law relating to the use of land, air, and water
 
 **adverse effects assessment** means an assessment carried out—
 
-- (a) by the Minister of Conservation under [Part 1](#DLM242519) of Schedule 12; or
-- (b) by a regional council under [section 17B(1)(a)](#DLM232510), in accordance with [Part 2](#DLM242524) of Schedule 12
+- (a) by the Minister of Conservation under Part 1 of [Schedule 12](#DLM242515); or
+- (b) by a regional council under [section 17B(1)(a)](#DLM232510), in accordance with Part 2 of [Schedule 12](#DLM242515)
 
 **adverse effects report** means a written report prepared—
 
-- (a) by the Minister of Conservation in accordance with [Part 1](#DLM242519) of Schedule 12; or
-- (b) by a regional council under [section 17B(1)(b)](#DLM232510), in accordance with [Part 2](#DLM242524) of Schedule 12
+- (a) by the Minister of Conservation in accordance with Part 1 of [Schedule 12](#DLM242515); or
+- (b) by a regional council under [section 17B(1)(b)](#DLM232510), in accordance with Part 2 of [Schedule 12](#DLM242515)
 
 **agent** or **agent of the ship**, in relation to a ship, means—
 
@@ -784,7 +784,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **space**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **spat**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **spat catching**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(2)  **State highway**: amended, on 1 August 2008 , by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(2) **State highway**: amended, on 1 August 2008 , by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **structure**: amended, on 7 July 1993, by [section 2(18)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **submission**: replaced, on 1 October 2009, by [section 4(23)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **survey plan**: replaced, on 1 October 2009, by [section 4(24)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -1830,7 +1830,7 @@ The Minister for the Environment may—
 
 <details><summary>Amendment history</summary>
 
-- Section 26(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+- Section 26(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -2851,7 +2851,7 @@ to exercise or carry out all or any of the functions and powers of an enforcemen
 <details><summary>Amendment history</summary>
 
 - Section 38(1)(b): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 38(1)(b): amended, on 1 March 1998, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997  (1997 No 100).
+- Section 38(1)(b): amended, on 1 March 1998, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 38(1)(b): amended, on 17 December 1997, by [section 9(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 38(2): amended, on 7 July 1993, by [section 26](../1993/65-resource-management-amendment-act-1993.md#DLM303331) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 38(2)(a): replaced, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
@@ -5506,7 +5506,7 @@ In this Act, the term **resource consent** means any of the following:
 
 (2) Prospecting, exploring, or mining for Crown owned minerals in the internal waters (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) of the Coromandel Peninsula must be treated as a prohibited activity.
 
-(3) Subsection (2) does not apply to prospecting, exploring, or mining activities set out in [section 61(1A)](70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991.
+(3) Subsection (2) does not apply to prospecting, exploring, or mining activities set out in [section 61(1A)](70-crown-minerals-act-1991.md#DLM5227132) of the Crown Minerals Act 1991.
 
 (4) An activity prohibited by [section 105(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 must be treated as a prohibited activity.
 
@@ -6783,9 +6783,9 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104(2A): amended, on 1 October 2011, by [section 23(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(2B): amended, on 4 September 2013, by [section 17](../2013/63-resource-management-amendment-act-2013.md#DLM5463521) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(a): replaced, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(b): repealed, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -10529,8 +10529,8 @@ the authorisation shall not lapse until the time for lodging an appeal in respec
 
 <details><summary>Amendment history</summary>
 
-- Section 165(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
-- Section 165(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+- Section 165(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 165(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -14589,7 +14589,7 @@ Where—
   - (iii) been reserved from sale or other disposition pursuant to [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987, or [section 58](../1948/64-land-act-1948.md#DLM251718) of the Land Act 1948, or the corresponding provisions of any former Act; and
 - (b) a survey plan of land adjoining that land previously set aside or reserved is submitted to the territorial authority under [section 223](#DLM237213)—
 
-then, notwithstanding that any land of the kind referred to in paragraph [(a)](#DLM237270) has been previously reserved or set aside but subject to any rule in a district plan or any resource consent, there may, as a condition of consent under [section 220(1)(aa)](#DLM237201), be set aside on the survey plan an esplanade reserve adjoining the land previously set aside or reserved, which shall—
+then, notwithstanding that any land of the kind referred to in paragraph (a) has been previously reserved or set aside but subject to any rule in a district plan or any resource consent, there may, as a condition of consent under [section 220(1)(aa)](#DLM237201), be set aside on the survey plan an esplanade reserve adjoining the land previously set aside or reserved, which shall—
 
 - (c) be of a width that is the difference between the width of the land previously set aside or reserved and—
   - (i) the width required by a rule in a district plan under [section 77](#DLM233695) for an esplanade reserve, if any, where any allotment 4 hectares or more is created when land is subdivided; or
@@ -14857,7 +14857,7 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 - Section 239(1)(b): amended, on 7 July 1993, by [section 126(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(1)(b): amended, on 7 July 1993, by [section 126(1)(c)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(1)(c): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 239(1)(d): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 239(1)(d): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 239(2): inserted, on 7 July 1993, by [section 126(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(3): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
@@ -17672,7 +17672,7 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 (2) If an activity is undertaken to which subsection (1) applies, the person who authorised the activity must advise the appropriate consent authority, within 7 days, that the activity has been undertaken.
 
-(3) If such an activity, but for this section, would contravene any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) and the adverse effects of the activity continue, the person who authorised the activity must apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity, within 20 working days of the notification under subsection [(2)](#DLM239014).
+(3) If such an activity, but for this section, would contravene any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) and the adverse effects of the activity continue, the person who authorised the activity must apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity, within 20 working days of the notification under subsection (2).
 
 (4) If the application is made within the time stated in subsection (3), the activity may continue until the application for a resource consent and any appeals have been finally determined.
 
@@ -18155,7 +18155,7 @@ It is a defence to prosecution for an offence of contravening or permitting a co
 <details><summary>Amendment history</summary>
 
 - Section 342(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 342(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+- Section 342(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -18446,7 +18446,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 - Section 352A(2): amended, on 10 August 2005, by [section 122(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 352A(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 352A(4): replaced, on 10 August 2005, by [section 122(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 352A(4)  **Registrar**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 352A(4) **Registrar**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -18814,7 +18814,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 
 <details><summary>Amendment history</summary>
 
-- Section 359(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+- Section 359(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -23802,6 +23802,8 @@ Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
 Maraeroa A and B Blocks Claims Settlement Act 2012
 
+Maungaharuru-Tangitū Hapū Claims Settlement Act 2014
+
 Ngaa Rauru Kiitahi Claims Settlement Act 2005
 
 Ngāi Tahu Claims Settlement Act 1998
@@ -23824,6 +23826,10 @@ Ngāti Pāhauwera Treaty Claims Settlement Act 2012
 
 Ngati Porou Claims Settlement Act 2012
 
+Ngāti Rangiteaorere Claims Settlement Act 2014
+
+Ngāti Rangiwewehi Claims Settlement Act 2014
+
 Ngati Ruanui Claims Settlement Act 2003
 
 Ngati Tama Claims Settlement Act 2003
@@ -23844,6 +23850,8 @@ Raukawa Claims Settlement Act 2014
 
 Rongowhakaata Claims Settlement Act 2012
 
+Tapuika Claims Settlement Act 2014
+
 Te Arawa Lakes Settlement Act 2006
 
 Te Roroa Claims Settlement Act 2008
@@ -23856,6 +23864,7 @@ Waitaha Claims Settlement Act 2013
 
 - Schedule 11 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 48](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375785) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - Schedule 11 Maraeroa A and B Blocks Claims Settlement Act 2012: inserted, on 31 July 2012, by [section 36](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329092) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
+- Schedule 11 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 50](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323134) of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
 - Schedule 11 Ngaa Rauru Kiitahi Claims Settlement Act 2005: inserted, on 28 June 2005, by [section 57](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359653) of the Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84).
 - Schedule 11 Ngai Tāmanuhiri Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 40](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947234) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
 - Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
@@ -23866,6 +23875,8 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Mutunga Claims Settlement Act 2006: inserted, on 22 November 2006, by [section 62](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391771) of the Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61).
 - Schedule 11 Ngāti Pāhauwera Treaty Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
 - Schedule 11 Ngati Porou Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+- Schedule 11 Ngāti Rangiteaorere Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 44](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324314) of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
+- Schedule 11 Ngāti Rangiwewehi Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 46](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992605) of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
 - Schedule 11 Ngati Ruanui Claims Settlement Act 2003: inserted, on 6 May 2003, by [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390) of the Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
 - Schedule 11 Ngati Tama Claims Settlement Act 2003: inserted, on 26 November 2003, by [section 71](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234287) of the Ngati Tama Claims Settlement Act 2003 (2003 No 126).
 - Schedule 11 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005: inserted, on 24 May 2005, by [section 63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255) of the Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72).
@@ -23876,6 +23887,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
 - Schedule 11 Raukawa Claims Settlement Act 2014: inserted, on 20 March 2014, by [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Schedule 11 Rongowhakaata Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 43](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
+- Schedule 11 Tapuika Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 45](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5992974) of the Tapuika Claims Settlement Act 2014 (2014 No 15).
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 - Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
@@ -24464,6 +24476,14 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tapuika Claims Settlement Act 2014 (2014 No 15): [section 45](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5992974)
+
+Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14): [section 46](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992605)
+
+Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13): [section 44](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324314)
+
+Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12): [section 50](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323134)
 
 Raukawa Claims Settlement Act 2014 (2014 No 7): [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587)
 
