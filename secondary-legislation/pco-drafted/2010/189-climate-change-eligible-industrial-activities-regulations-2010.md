@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2014-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 18 April 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,7 +22,7 @@ At Wellington this 5th day of July 2010
 
 Present:<br>The Hon Bill English presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -138,13 +138,13 @@ The allocation factor for electricity used to determine—
 - (a) 2.645, which is the allocative baseline for any 2010 final allocation:
 - (b) 2.726, which is the allocative baseline for any 2011 final allocation:
 - (c) 2.062, which is the allocative baseline for any 2012 final allocation:
-- (d) 7.812, which is the allocative baseline for any 2013 provisional allocation:
-- (e) 7.812, which is the allocative baseline for any 2013 final allocation:
-- (f) 4.628, which is the allocative baseline for any 2014 provisional allocation.
+- (d) 10.441, which is the allocative baseline for any 2013 final allocation:
+- (e) 5.985, which is the allocative baseline for any 2014 provisional allocation:
+- (f) 5.980, which is the allocative baseline for any 2015 provisional allocation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(4): replaced, on 29 March 2013, by [clause 4](../2013/45-climate-change-eligible-industrial-activities-amendment-regulations-2013.md#DLM5080212) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2013 (SR 2013/45).
+- Regulation 7(4): replaced, on 18 April 2014, by [regulation 4](../2014/124-climate-change-eligible-industrial-activities-amendment-regulations-2014.md#DLM6025207) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2014 (LI 2014/124).
 
 </details>
 
@@ -761,7 +761,7 @@ The allocation factor for electricity used to determine—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 July 2010.
 
@@ -779,13 +779,9 @@ Pursuant to section 161A(1) of the Climate Change Response Act 2002, His Excelle
 
 **Regulations**
 
-<a id="DLM4968607"></a>
-
 #### 1 Title
 
 These regulations are the [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2012](../2012/320-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2012.md#DLM4808300).
-
-<a id="DLM4968608"></a>
 
 #### 2 Commencement
 
@@ -794,8 +790,6 @@ These regulations come into force on 1 January 2013.
 #### 3 Principal regulations
 
 These regulations amend the Climate Change (Eligible Industrial Activities) Regulations 2010 (the **principal regulations**).
-
-<a id="DLM4968609"></a>
 
 #### 6 Transitional provision
 
@@ -813,7 +807,7 @@ This is a reprint of the Climate Change (Eligible Industrial Activities) Regulat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -821,9 +815,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736616) (SR 2013/466)
+[Climate Change (Eligible Industrial Activities) Amendment Regulations 2014](../2014/124-climate-change-eligible-industrial-activities-amendment-regulations-2014.md#DLM6025200) (LI 2014/124)
 
-[Climate Change (Eligible Industrial Activities) Amendment Regulations 2013](../2013/45-climate-change-eligible-industrial-activities-amendment-regulations-2013.md#DLM5080205) (SR 2013/45)
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736616) (SR 2013/466)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2012](../2012/320-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2012.md#DLM4808300) (SR 2012/320)
 
