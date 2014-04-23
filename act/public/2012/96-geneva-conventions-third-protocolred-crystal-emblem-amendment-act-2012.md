@@ -9,11 +9,19 @@ assent: "2012-12-11"
 
 # Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/96/en/2012-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/96/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 April 2014
 
 **Assent:** 11 December 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,6 +39,12 @@ This Act is the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendme
 
 (2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council.
 
+<details><summary>Amendment history</summary>
+
+- Section 2: the rest of this Act brought into force, on 23 April 2014, by the [Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/77-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM5974607) (LI 2014/77).
+
+</details>
+
 <a id="DLM2827809"></a>
 
 #### 3 Principal Act amended
@@ -43,7 +57,7 @@ This Act amends the [Geneva Conventions Act 1958](../1958/19-geneva-conventions-
 
 Section 10(3)(b) comes into force only. The rest of this Act comes into force by OIC.
 
-OIC SR 2014/77 2014-04-23
+OIC LI 2014/77 2014-04-23
 
 [Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001)
 
@@ -183,7 +197,7 @@ This Part amends the [Flags, Emblems, and Names Protection Act 1981](../1981/47-
 
 [Schedule 3](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52294) is amended by inserting “Red Crystal” below “Red Crescent” in the second column of the item relating to the Geneva Conventions Act 1958.
 
-OIC
+OIC LI 2014/77 2014-04-23
 
 [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357)
 
@@ -329,16 +343,20 @@ Not yet in force. The rest of this Act comes into force on a date appointed by t
 >
 > ![Image](96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012/genevaannex2v3.jpg)
 
-**Legislative history**
+**Reprints notes**
 
-2010-08-24 Introduction (Bill 127–1)
+### 1 General
 
-2012-06-28 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a reprint of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-08-28 Reported from Foreign Affairs, Defence and Trade Committee (Bill 127–2)
+### 2 Legal status
 
-2012-12-04 Second reading and third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2012-12-11 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Foreign Affairs and Trade.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/77-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM5974607) (LI 2014/77)
