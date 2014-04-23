@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 23 April 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -54,13 +54,19 @@ These regulations are the Real Estate Agents (Licensing) Regulations 2009.
 
 **Act** means the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900)
 
-**industry training organisation** means the industry training organisation for the time being recognised under the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) as the industry training organisation for the real estate industry
+**industry training organisation** means the industry training organisation for the time being recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) as the industry training organisation for the real estate industry
 
 **Registrar** means the Registrar of the register of licensees appointed under [section 33](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1358220) of the Act.
 
 (2) A reference to a numbered form in these regulations is a reference to that form in [Schedule 1](#DLM2375708) or [2](#DLM2375710).
 
 (3) Unless the context otherwise requires, terms used in these regulations have the same meaning as in the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **industry training organisation**: amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+
+</details>
 
 <a id="DLM2377628"></a>
 
@@ -76,7 +82,7 @@ These regulations are the Real Estate Agents (Licensing) Regulations 2009.
 
 [Real Estate Agents (Licensing) Regulations 2009](#DLM2377615)
 
-see reg 4(1) above — reg 5 and Schedule 1 onl;y
+see reg 4(1) above — reg 5 and Schedule 1 only
 
 2010-07-01
 
@@ -108,7 +114,7 @@ see reg 4(3) above — reg 12(2) only
 
 The forms in [Schedule 2](#DLM2375710) specified in the first column of the following table must be used in respect of the matters specified in the third column:
 
-| **Form** | **Relevantsection of Act** | **Matter** |
+| **Form** | **Relevant section of Act** | **Matter** |
 | --- | --- | --- |
 | [1](#DLM2375729) | 38 | Application by an individual for an agent's licence |
 | [2](#DLM2375731) | 38 | Application by a company for an agent's licence |
@@ -158,13 +164,13 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 (1) A company that is licensed as an agent must give written notice to the Registrar under [section 67](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152048) of the Act of any change in—
 
 - (a) the identity of the officer who is, or the officers who are, licensed as an agent as required under [section 44(2)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152017) of the Act; or
-- (b) circumstances of any licensee referred to in paragraph (a) that causes, or may cause, that licensee to become prohibited from holding an agent's licence under [section 37(1)(a)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152009), (b), (e), (g), (i), or (2) of the Act; or
+- (b) circumstances of any licensee referred to in paragraph (a) that causes, or may cause, that licensee to become prohibited from holding an agent's licence under [section 37(1)(a), (b), (e), (g), (i), or (2)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152009) of the Act; or
 - (c) the identity of the persons who are officers of the company, including the addition of any new officer, and the removal or resignation of any existing officer as advised to the Registrar in the company's most recent application relating to the company's licence; or
 - (d) circumstances of any officer of the company that may result in that officer, by reason of his or her personal character or financial position, no longer being a proper person to be an officer of a licensee company.
 
 (2) An individual who is licensed as an agent, a branch manager, or a salesperson must give written notice to the Registrar under [section 67](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152048) of the Act of any change in circumstances that—
 
-- (a) causes, or may cause, that individual to become prohibited from holding a licence under [section 37(1)(a)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152009), (b), (e), (g), (i), or (2) of the Act; or
+- (a) causes, or may cause, that individual to become prohibited from holding a licence under [section 37(1)(a), (b), (e), (g), (i), or (2)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152009) of the Act; or
 - (b) may result in that individual no longer being a fit and proper person to be licensed as an agent, a branch manager, or a salesperson.
 
 (3) If, before a licence is issued to an applicant, there is a change in circumstances that affects the information provided on the application form or any accompanying statutory declaration submitted by that applicant, the applicant must give written notice of that change to the Registrar under [section 67](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152048) of the Act.
@@ -254,7 +260,7 @@ The [Real Estate Agents Regulations 1977](https://github.com/joshmcarthur/nz-leg
 
 ## Schedule 2 Forms
 
-r 6
+[r 6](#DLM2377630)
 
 <a id="DLM2375729"></a>
 
@@ -1118,53 +1124,26 @@ Membership of the Royal Institution of Chartered Surveyors as a member or fellow
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents (Licensing) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Real Estate Agents (Licensing) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
 Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282): [regulation 4](#DLM2377628)
