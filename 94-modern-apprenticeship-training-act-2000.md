@@ -9,19 +9,25 @@ assent: "2000-12-14"
 
 # Modern Apprenticeship Training Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/94-modern-apprenticeship-training-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/94-modern-apprenticeship-training-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/94/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/94-modern-apprenticeship-training-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/94-modern-apprenticeship-training-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/94/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 23 April 2014
 
 **Assent:** 14 December 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 The Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Modern Apprenticeship Training Act 2000: repealed, on 23 April 2014, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+
+</details>
 
 <a id="DLM84620"></a>
 
@@ -516,13 +522,15 @@ This is a reprint of the Modern Apprenticeship Training Act 2000 that incorporat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
