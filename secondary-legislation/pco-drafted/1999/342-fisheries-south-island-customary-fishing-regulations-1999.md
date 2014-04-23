@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Fisheries (South Island Customary Fishing) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 23 April 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 11th day of October 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -77,7 +77,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
   - (ii) Ngati Koata No Rangitoto Ki Te Tonga Trust; or
   - (iii) Ngati Rarua Iwi Trust; or
   - (iv) Ngati Tama Manawhenua Ki Te Tau Ihu Trust; or
-  - (v) Ngati Toa Rangatira Manawhenua Ki Te Tau Ihu Trust; or
+  - (v) Te Runanga o Toa Rangatira Incorporated; or
   - (vi) Te Atiawa Manawhenua Ki Te Tau Ihu Trust; or
   - (vii) Te Runanga A Rangitane O Wairau; or
   - (viii) Te Runanga O Ngati Kuia Trust
@@ -94,6 +94,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **tangata whenua** paragraph (b)(v): replaced, on 23 April 2014, by [section 23](../../../act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953796) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 - Regulation 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -570,7 +571,7 @@ Every Tangata Tiaki/Kaitiaki appointed under these regulations must keep accurat
 
 (1) Within 1 month after the end of each quarter in each calendar year, every Tangata Tiaki/Kaitiaki appointed under these regulations must provide to such person, as is agreed between the tangata whenua and the Ministry, copies of every record kept by the Tangata Tiaki/Kaitiaki under [regulations 32](#DLM297658) and [33](#DLM297659) during the preceding 3 months.
 
-(2) Fishery officers may have access to the records referred in subclause (1), for general compliance purposes, provided agreement is reached with the Tangata Tiaki/Kaitiaki for such access.
+(2) Fishery officers may have access to the records referred to in subclause (1), for general compliance purposes, provided agreement is reached with the Tangata Tiaki/Kaitiaki for such access.
 
 <a id="DLM297663"></a>
 
@@ -766,7 +767,7 @@ Date signed:
 
 Reporting officer:
 
-Reporting officer number: ![Image](342-fisheries-south-island-customary-fishing-regulations-1999/fisheriesschform3.jpg)
+Reporting officer number: ![Spaces betwen lines for inserting numbers](342-fisheries-south-island-customary-fishing-regulations-1999/fisheriesschform3.jpg)
 
 |  |  |  |
 | --- | --- | --- |
@@ -775,7 +776,7 @@ Reporting officer number: ![Image](342-fisheries-south-island-customary-fishing-
 |  | *July to September* | □ |
 |  | *October to December* | □ |
 
-Year: ![Image](342-fisheries-south-island-customary-fishing-regulations-1999/fisheriesschform3.jpg)
+Year: ![Spaces betwen lines for inserting numbers](342-fisheries-south-island-customary-fishing-regulations-1999/fisheriesschform3.jpg)
 
 | Species name/code | Quantity approved | (circle one) | Actual quantity harvested | (circle one) | Fisheries management area |
 | --- | --- | --- | --- | --- | --- |
@@ -842,7 +843,7 @@ Phone:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 October 1999.
 
@@ -854,13 +855,15 @@ This is a reprint of the Fisheries (South Island Customary Fishing) Regulations 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17): [section 23](../../../act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953796)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
