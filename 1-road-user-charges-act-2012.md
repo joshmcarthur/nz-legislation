@@ -9,15 +9,15 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 23 April 2014
 
 **Assent:** 20 February 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -366,12 +366,27 @@ Road user charges are payable in respect of the operation of a RUC vehicle.
   - (ii) evidence of registration under an appropriate alternative payment scheme; or
 - (b) operates a heavy RUC vehicle where the distance licence issued for the vehicle has expired in accordance with this Act.
 
+(4A) For the purposes of subsection (4), a person has a reasonable excuse if—
+
+- (a) a RUC licence is displayed or carried on the RUC vehicle concerned; and
+- (b) the RUC licence is not the correct licence for the vehicle's RUC vehicle type and RUC weight; but
+- (c) having regard to the RUC licence displayed or carried, sufficient payment has been made to cover the RUC charges that applied to the vehicle at the time of the offence.
+
+(4B) Subsection (4A) does not limit what constitutes a reasonable excuse for the purposes of subsection (4).
+
 (5) A person who commits an offence against subsection (4) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $3,000:
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
 1977 No 124 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4A): inserted, on 23 April 2014, by [section 4](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040508) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 9(4B): inserted, on 23 April 2014, by [section 4](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040508) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 <a id="DLM3394957"></a>
 
@@ -418,7 +433,7 @@ The Agency must—
   - (ii) the maximum mass specified in the permit under which the RUC vehicle is operating; and
 - (b) contain the information prescribed by regulations made under [section 89](#DLM3758337) and be displayed in accordance with regulations made under that section.
 
-(5) A person commits an offence if the person, without reasonable excuse, operates a RUC vehicle to which this section applies on a road without a distance licence specifically for RUC vehicle type H, or an additional licence, or without evidence of being registered under an alternative payment scheme (as the case may be).
+(5) A person commits an offence if the person, without reasonable excuse, operates a RUC vehicle to which this section applies on a road without a distance licence specifically for RUC vehicle type H, or an additional licence, or in accordance with an agreement under [section 12A](#DLM6094503), or without evidence of being registered under an alternative payment scheme (as the case may be).
 
 (6) A person who commits an offence against subsection (5) is liable on conviction,—
 
@@ -428,6 +443,27 @@ The Agency must—
 <details><summary>Amendment history</summary>
 
 - Section 12(4)(a)(i): replaced, on 5 December 2013, by [section 5](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624210) of the Road User Charges Amendment Act 2013 (2013 No 130).
+- Section 12(5): amended, on 23 April 2014, by [section 5](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040509) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
+
+<a id="DLM6094503"></a>
+
+#### 12A Agreement to pay road user charges in relation to combination of vehicles
+
+(1) This section specifies the requirements for an agreement to pay road user charges for the purposes of [section 12(5)](#DLM3758319).
+
+(2) The requirements are that—
+
+- (a) the agreement is between the owner or operator of the vehicles concerned and the RUC collector; and
+- (b) the agreement relates to 2 or more vehicles (identified in the agreement by their registration numbers) combined to operate together temporarily; and
+- (c) each vehicle concerned has a distance licence; and
+- (d) any permit required under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to the combined operation of the vehicles has been issued; and
+- (e) under the agreement, the owner or operator agrees that (to the extent that all relevant information is not included in the agreement) the owner or operator will provide the information to the RUC collector under [section 53(2)](#DLM3395014) as soon as practicable after the information becomes available.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 23 April 2014, by [section 6](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040510) of the Road User Charges Amendment Act 2014 (2014 No 23).
 
 </details>
 
@@ -535,11 +571,11 @@ The Agency must—
 
 <a id="DLM3394968"></a>
 
-#### 19 Display of RUC licence
+#### 19 Display or carriage of RUC licence
 
-(1) A RUC licence must be displayed in accordance with regulations made under [section 89](#DLM3758337).
+(1) A RUC licence must be displayed or carried in accordance with regulations made under [section 89](#DLM3758337).
 
-(2) A person commits an offence if the person operates a RUC vehicle on a road without displaying a RUC licence for the vehicle in accordance with subsection (1).
+(2) A person commits an offence if the person operates a RUC vehicle on a road without displaying or carrying a RUC licence for the vehicle in accordance with subsection (1).
 
 (3) A person who commits an offence against subsection (2) is liable on conviction,—
 
@@ -547,6 +583,14 @@ The Agency must—
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
 
 1977 No 124 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: amended, on 23 April 2014, by [section 7(1)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040512) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 19(1): amended, on 23 April 2014, by [section 7(2)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040512) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 19(2): amended, on 23 April 2014, by [section 7(3)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040512) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 <a id="DLM3394969"></a>
 
@@ -751,7 +795,7 @@ where—
 
 (2) The holder of the RUC licence may surrender the licence to the RUC collector.
 
-(3) The RUC collector must, as soon as practicable after a licence has been surrendered under subsection (2), refund (or cause to be refunded) to the holder of the licence the amount of road user charges paid for the licence calculated in accordance with the following formula:
+(3) The RUC collector must, as soon as practicable after being satisfied that subsection (1) applies in relation to a RUC licence, refund (or cause to be refunded) to the holder of the licence the amount of road user charges paid for the licence calculated in accordance with the following formula:
 
 (a − b) × c = d
 
@@ -766,6 +810,12 @@ where—
 *d* is the amount of the refund.
 
 1977 No 124 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(3): amended, on 23 April 2014, by [section 8](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040513) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 <a id="DLM3394992"></a>
 
@@ -864,6 +914,23 @@ If the RUC collector is satisfied that the person held liable for a debt relatin
 
 1977 No 124 [s 24(1)(ga)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
 
+<a id="DLM6094513"></a>
+
+#### 38A Exemption of RUC vehicles not required to be registered
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify the following RUC vehicles as vehicles in respect of which road user charges are not payable:
+
+- (a) all RUC vehicles that are exempt from registration under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); or
+- (b) 1 or more classes of RUC vehicles that are exempt from registration under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+(2) For the purposes of subsection (1), vehicles that are operated in circumstances in which no liability arises from their not being registered are to be treated as vehicles that are exempt from registration under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 23 April 2014, by [section 9](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040514) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
+
 ### Exemptions granted by RUC collector
 
 <a id="DLM4075214"></a>
@@ -898,7 +965,7 @@ If the RUC collector is satisfied that the person held liable for a debt relatin
 
 (3) The RUC collector may grant an exemption in respect of an application made under subsection (1) if the RUC collector is satisfied that the light RUC vehicle to which the application relates—
 
-- (a) belongs to a class of light RUC vehicles prescribed by regulations made under [section 89](#DLM3758337) for which an exemption may be granted; and
+- (a) is, under regulations made under [section 89(l)](#DLM3758337), a light RUC vehicle for which an exemption may be granted; and
 - (b) will be operated almost exclusively off-road; and
 - (c) satisfies any other criteria prescribed by regulations made under [section 89](#DLM3758337) in order to qualify for the exemption.
 
@@ -906,10 +973,26 @@ If the RUC collector is satisfied that the person held liable for a debt relatin
 
 (5) A person commits an offence in respect of an application for an exemption under subsection (1) if the person provides information that the person knows, or ought to have known, is incorrect in a material particular.
 
-(6) A person who commits an offence against subsection (4) is liable on conviction,—
+(6) A person who commits an offence against subsection (5) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $15,000:
 - (b) in the case of a body corporate, to a fine not exceeding $75,000.
+
+(7) A person commits an offence who operates, or permits to be operated, a light RUC vehicle in breach of any condition of an exemption granted under this section in relation to the vehicle.
+
+(8) A person who commits an offence against subsection (7) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $1,000:
+- (b) in the case of a body corporate, to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3)(a): replaced, on 23 April 2014, by [section 10(1)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040516) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 40(6): amended, on 23 April 2014, by [section 10(2)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040516) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 40(7): inserted, on 23 April 2014, by [section 10(3)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040516) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 40(8): inserted, on 23 April 2014, by [section 10(3)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040516) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 <a id="DLM4075216"></a>
 
@@ -1249,13 +1332,22 @@ For the purposes of issuing an assessment under [section 53(1)](#DLM3395014), th
 
 (1) This section applies to a person who—
 
-- (a) has received a notice under [section 55(5)(a)](#DLM3395018) confirming or reducing the amount of the person's liability for unpaid road charges following a review under that section; and
+- (a) has received a notice under [section 55(5)(a)](#DLM3395018) confirming or reducing the amount of the person's liability for unpaid road user charges following a review under that section; and
 - (b) fails to pay the amount of unpaid road user charges specified in the notice.
 
 (2) The person must pay an additional amount (a **penalty**) as follows:
 
 - (a) for an amount that remains unpaid after 1 month of the date specified on the notice given under [section 55(5)(a)](#DLM3395018), 10% of the unpaid amount; and
 - (b) for an amount that remains unpaid after 2 months of the date specified on the notice given under [section 55(5)(a)](#DLM3395018), 10% of the unpaid amount and the penalty imposed under paragraph (a).
+
+(3) However, subsection (2) does not apply if the person has entered into an instalment arrangement under [section 61](#DLM3395027) and the RUC collector is satisfied that the person is meeting the person's obligations under the arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(a): amended, on 23 April 2014, by [section 11(1)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040517) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 57(3): inserted, on 23 April 2014, by [section 11(2)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040517) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 <a id="DLM4075218"></a>
 
@@ -1622,35 +1714,38 @@ In this subpart,—
 
 #### 79 Power to issue search warrant in respect of alleged offence
 
-(1) A search warrant may be issued in accordance with [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 in relation to an alleged specified offence against this Act.
+(1) An issuing officer (within the meaning of [section 3](24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant in relation to a place, vehicle, or other thing if, on application made by a constable in the manner provided in [subpart 3](24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, he or she is satisfied that there are reasonable grounds—
 
-(2) Subsection (1) applies even though the offence is not punishable by imprisonment.
+- (a) to suspect that an offence has been, is being, or will be committed against this Act; and
+- (b) to believe that the search will find evidential material in respect of the offence in the place, vehicle, or other thing.
 
-(3) If a search warrant is issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957, as provided for by subsection (1), the following provisions of that Act apply as far as they are applicable and with any necessary modifications:
+(2) The provisions of [Part 4](24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
-- (a) [section 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016) (which relates to computer access assistance):
-- (b) [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) (which relates to the disposal of things seized).
+(3) Despite subsection (2), [sections 118](24-search-and-surveillance-act-2012.md#DLM2136813) and [119](24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
-(4) It is declared that a person who, under [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 (as applied by subsection (3)), has custody of any thing seized under a warrant provided for by subsection (1) may disclose any information contained in or derived from the thing only—
+<details><summary>Amendment history</summary>
 
-- (a) for the purposes of [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of that Act (as so applied); or
-- (b) for the purposes of investigating or prosecuting an offence; or
-- (c) for the purpose of an appeal or other application that relates to an offence; or
-- (d) for the purposes of complying with any enactment or any order or direction of a court of competent jurisdiction.
+- Section 79: replaced, on 23 April 2014, by [section 12](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040518) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 <a id="DLM3395056"></a>
 
-#### 80 Offence relating to disclosing information acquired during inspection or search
+#### 80 Offence relating to disclosing information acquired during inspection
 
-(1) A person commits an offence if the person, except in the performance of the person's duties, knowingly discloses any information acquired during—
-
-- (a) an inspection of records or other information under [section 66](#DLM3395035) or [67](#DLM3395036); or
-- (b) a search authorised under [section 79](#DLM3395054).
+(1) A person commits an offence if the person, except in the performance of the person's duties, knowingly discloses any information acquired during an inspection of records or other information under [section 66](#DLM3395035) or [67](#DLM3395036).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $25,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 80 heading: amended, on 23 April 2014, by [section 13(1)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040520) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 80(1): replaced, on 23 April 2014, by [section 13(2)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040520) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 ### Infringement offences
 
@@ -1790,7 +1885,7 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 **Display of RUC licence**
 
-- (g) specifying requirements for the display of a licence, including specifying different display requirements for different classes of RUC vehicle or different types or forms of licence:
+- (g) specifying requirements for the display or carriage of a licence, including specifying different display or carriage requirements for different classes of RUC vehicle or different types or forms of licence:
 
 **Payments**
 
@@ -1805,7 +1900,7 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 **Exempt vehicles**
 
 - (l) prescribing or specifying, in relation to exemptions that may be granted under [section 40](#DLM4075215),—
-  - (i) 1 or more classes of light RUC vehicles for which an exemption may be granted:
+  - (i) that an exemption may be granted for any light RUC vehicle or for 1 or more classes of light RUC vehicles as specified in the regulations:
   - (ii) any other criteria that a light RUC vehicle must satisfy in order for the vehicle to qualify for an exemption:
   - (iii) any terms and conditions that apply in respect of an exemption, including the information that the RUC collector may require in order to monitor the ongoing operation of the vehicle under [section 41](#DLM4075216):
   - (iv) the information that must be contained in an application for an exemption:
@@ -1842,6 +1937,14 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 1977 No 124 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 89(g): amended, on 23 April 2014, by [section 14(1)(a)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040521) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 89(g): amended, on 23 April 2014, by [section 14(1)(b)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040521) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 89(l)(i): replaced, on 23 April 2014, by [section 14(2)](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040521) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
+
 <a id="DLM3758338"></a>
 
 #### 90 Transitional regulations
@@ -1856,6 +1959,50 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 - (c) providing for any other matters necessary for facilitating or ensuring an orderly transition from the provisions of the former Act to the provisions of this Act.
 
 (2) No regulations made under this section may be made, or continue in force, later than 1 year after the date on which this section comes into force.
+
+### RUC collector specifying rates of road user charges
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 April 2014, by [section 15](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040522) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
+
+<a id="DLM6094540"></a>
+
+#### 90A RUC collector may, in certain cases, specify rate of road user charges
+
+(1) This section applies if—
+
+- (a) a vehicle is a RUC vehicle or combination vehicle; and
+- (b) the vehicle or combination vehicle requires a licence; and
+- (c) in the rates of road user charges specified in regulations under section 85, there is no rate that applies to the vehicle or combination vehicle.
+
+(2) The RUC collector may, by notice in the *Gazette*, specify a RUC vehicle type and rate of road user charge payable in respect of the class of RUC vehicle that includes that vehicle.
+
+(3) In specifying a rate of road user charge under subsection (2), the RUC collector must use the same methodology as used for the rates of road user charges specified in regulations made under [section 85](#DLM3395071).
+
+(4) [Section 85(4) and (5)](#DLM3395071) applies to a rate of road user charge specified under this section as if the reference to regulations made under subsection (1) of that section were a reference to a notice in the *Gazette* under subsection (2) of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 90A: inserted, on 23 April 2014, by [section 15](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040522) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
+
+<a id="DLM6094541"></a>
+
+#### 90B RUC collector to issue assessment for vehicles in respect of which rate specified under section 90A
+
+(1) After specifying a rate of road user charge under section 90A, the RUC collector must issue to the owner or operator of the vehicle or combination vehicle concerned an assessment of the amount of road user charges payable (including GST payable in respect of those charges).
+
+(2) The provisions of this Act apply, with any necessary modifications, to an assessment issued under this section as if it were an assessment issued under section 53(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 90B: inserted, on 23 April 2014, by [section 15](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040522) of the Road User Charges Amendment Act 2014 (2014 No 23).
+
+</details>
 
 ### Delegations
 
@@ -2102,8 +2249,6 @@ OIC 2012/137 2012-08-01
 
 > - (s) the Road User Charges Act 2012:
 
-.
-
 <a id="DLM4075223"></a>
 
 #### [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (1989 No 24)
@@ -2157,8 +2302,6 @@ Paragraph (a) of the definition of **land transport register** in [section 2(1)]
 [Section 208(1)(a)](../1998/110-land-transport-act-1998.md#DLM435637): omit “; or” and substitute “:” and add:
 
 > - (iv) the Road User Charges Act 2012; or
-
-.
 
 [Section 218(4)](../1998/110-land-transport-act-1998.md#DLM435661): omit “(other than rates of road user charges), which regulation is made under the Transport Act 1962, the Road User Charges Act 1977” and substitute “under the Transport Act 1962”.
 
@@ -2256,13 +2399,15 @@ This is a reprint of the Road User Charges Act 2012 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Road User Charges Amendment Act 2014](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040500) (2014 No 23)
 
 [Road User Charges Amendment Act 2013](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624200) (2013 No 130)
 
