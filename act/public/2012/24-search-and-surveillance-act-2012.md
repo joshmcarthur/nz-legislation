@@ -9,15 +9,15 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 23 April 2014
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -6050,7 +6050,7 @@ OIC SR 2012/229 2012-10-01
 
 (5) [Section 98A(2)](../1961/43-crimes-act-1961.md#DLM328596) is amended by omitting “(within the meaning of section 312A(1))” in each place where it appears.
 
-(6) [Sections 202B](../1961/43-crimes-act-1961.md#DLM329717), [224](../1961/43-crimes-act-1961.md#DLM330211), [225](../1961/43-crimes-act-1961.md#DLM330213), the heading above section 314A, [sections 314A to 314D](../1961/43-crimes-act-1961.md#DLM331219), and [sections 317 to 317B](../1961/43-crimes-act-1961.md#DLM331234) are repealed.
+(6) [Sections 202B](../1961/43-crimes-act-1961.md#DLM329717), [224](../1961/43-crimes-act-1961.md#DLM330211), [225](../1961/43-crimes-act-1961.md#DLM330213), the heading above section 314A, [sections 314A to 314D](../1961/43-crimes-act-1961.md#DLM5827102), and [sections 317 to 317B](../1961/43-crimes-act-1961.md#DLM331234) are repealed.
 
 (7) [Section 216F](../1961/43-crimes-act-1961.md#DLM329848) is amended by repealing subsection (1) and substituting the following subsection:
 
@@ -6058,7 +6058,7 @@ OIC SR 2012/229 2012-10-01
 
 (8) [Section 216F(2)](../1961/43-crimes-act-1961.md#DLM329848) is amended by omitting “subsection (1)(b)(i)” and substituting “subsection (1)”.
 
-(9) [Part 11A](../1961/43-crimes-act-1961.md#DLM330797) is repealed.
+(9) [Part 11A](../1961/43-crimes-act-1961.md#DLM5789500) is repealed.
 
 (10) [Section 216B(2)(b)](../1961/43-crimes-act-1961.md#DLM329814) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
@@ -6443,13 +6443,13 @@ In the period commencing on the date of commencement of [section 98(3)(a)](#DLM2
 
 #### 346 Transitional provision relating to Part 11A of Crimes Act 1961
 
-(1) Despite the repeal of [Part 11A](../1961/43-crimes-act-1961.md#DLM330797) of the Crimes Act 1961 by this Act,—
+(1) Despite the repeal of [Part 11A](../1961/43-crimes-act-1961.md#DLM5789500) of the Crimes Act 1961 by this Act,—
 
 - (a) where an application has been made under that Part before 18 April 2012, and the application is not finally determined before that date, that Part continues to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section) had not been enacted; and
-- (b) that Part (except for [section 312F](../1961/43-crimes-act-1961.md#DLM330968)) continues to apply to a continuing warrant or permit and to any matter or obligation relating to the continuing warrant or permit in all respects as if this Act (other than this section) had not been enacted; and
-- (c) [section 312M](../1961/43-crimes-act-1961.md#DLM330994) of that Act continues to apply to private communications intercepted before 18 April 2012 in all respects as if this Act (other than this section) had not been enacted.
+- (b) that Part (except for section 312F) continues to apply to a continuing warrant or permit and to any matter or obligation relating to the continuing warrant or permit in all respects as if this Act (other than this section) had not been enacted; and
+- (c) section 312M of that Act continues to apply to private communications intercepted before 18 April 2012 in all respects as if this Act (other than this section) had not been enacted.
 
-(2) In this section, **continuing warrant or permit** means an interception warrant or emergency permit issued under [Part 11A](../1961/43-crimes-act-1961.md#DLM330797) of the Crimes Act 1961—
+(2) In this section, **continuing warrant or permit** means an interception warrant or emergency permit issued under [Part 11A](../1961/43-crimes-act-1961.md#DLM5789500) of the Crimes Act 1961—
 
 - (a) before 18 April 2012; or
 - (b) on or after that date on an application made before that date.
@@ -6664,8 +6664,8 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [114](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451312) | Application and issue of search warrants | All (except [subpart 6](#DLM2136860)) |
 |  | [127](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451327) | Applications for warrants under [sections 124 to 126](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451324) | All (except [subpart 6](#DLM2136860)) |
 |  | [146](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451354) | High Court may declare the nature, extent, and value of any person's interest in property specified in a foreign forfeiture order | All (except [subpart 6](#DLM2136860)) |
-| [Crown Minerals Amendment Act 2013](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) | [99B](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756280) | Enforcement officer authorised by Minister may inspect place or structure (other than dwellinghouse or marae) to determine whether permit, [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), or regulations made under that Act being complied with. | All (except [sections 118](../1991/70-crown-minerals-act-1991.md#DLM247359) and [119](../1991/70-crown-minerals-act-1991.md#DLM247360)) |
-|  | [99C](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756281) | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place or vehicle for evidence of offence against [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or regulations made under that Act. | All (except [sections 118](../1991/70-crown-minerals-act-1991.md#DLM247359) and [119](../1991/70-crown-minerals-act-1991.md#DLM247360) in the case of an enforcement officer) |
+| [Crown Minerals Amendment Act 2013](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) | [99B](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756280) | Enforcement officer authorised by Minister may inspect place or structure (other than dwellinghouse or marae) to determine whether permit, [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), or regulations made under that Act being complied with. | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [99C](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756281) | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place or vehicle for evidence of offence against [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or regulations made under that Act. | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) in the case of an enforcement officer) |
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | [139(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | Customs officer and authorised person may board craft if officer or authorised person has reasonable cause to suspect craft is involved in offence against [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or is carrying dutiable, uncustomed, prohibited, or forfeited goods | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
 |  | [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | Customs officer and authorised person may search craft if officer or authorised person has reasonable cause to suspect craft is involved in offence against [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or is carrying dutiable, uncustomed, prohibited, or forfeited goods | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
 |  | [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | Customs officer or, in certain cases, constable may stop and detain vehicle to search it for various kinds of goods | [Subparts 1](#DLM2136771) and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
@@ -6771,6 +6771,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [95(6)](../1977/66-reserves-act-1977.md#DLM444984) | Firearms, traps, nets, or similar objects found illegally in possession of any person in reserve and equipment found in possession of any person that has been used to commit offence in reserve may be seized by constable, ranger, or employee of administering body | All (except [subpart 3](#DLM2136781)) |
 |  | [100(1)](../1977/66-reserves-act-1977.md#DLM445003) | Officer who has good cause to suspect that offence against [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or regulations made under that Act has been committed, on, from, or in respect of certain boats may stop boat and exercise certain powers of search and seizure | All (except [subpart 3](#DLM2136781)) |
 | [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) | [334(1)](../1991/69-resource-management-act-1991.md#DLM239029) | Constable or enforcement officer may obtain and execute search warrant if issuing officer is satisfied that there are reasonable grounds for believing that at, in, on, over, or under any place or vehicle there is any thing in respect of which imprisonable offence under [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any regulations made under that Act has been committed or any thing that is evidence of such offence or that is intended to be used to commit such offence | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+| [Road User Charges Act 2012](1-road-user-charges-act-2012.md#DLM3394800) | [79](1-road-user-charges-act-2012.md#DLM3395054) | Constable may obtain and execute a search warrant for evidence of offences against [Road User Charges Act 2012](1-road-user-charges-act-2012.md#DLM3394800) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Sale and Supply of Alcohol Act 2012](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) | [270](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339787) | Constable may obtain and execute search warrant if issuing officer is satisfied that there are reasonable grounds for believing that certain contraventions of [Sale and Supply of Alcohol Act 2012](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) are occurring | All |
 | [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) | [16](../1994/166-tax-administration-act-1994.md#DLM350182) | Commissioner of Inland Revenue or authorised employee of Inland Revenue Department may have full and free access to things described in [section 16](../1994/166-tax-administration-act-1994.md#DLM350182) of Tax Administration Act 1994 for purpose of inspection as described in that section, including making extracts and copies | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except [sections 102](../1994/166-tax-administration-act-1994.md#DLM354640), [103(3)(b)(ii)](../1994/166-tax-administration-act-1994.md#DLM354649), [103(4)(g)](../1994/166-tax-administration-act-1994.md#DLM354649), [103(7)](../1994/166-tax-administration-act-1994.md#DLM354649), [115(1)(b)](../1994/166-tax-administration-act-1994.md#DLM354959), [118](../1994/166-tax-administration-act-1994.md#DLM354965), [119](#DLM2136815), and [130(4)](#DLM4355803)) |
 |  | [16C(2)](../1994/166-tax-administration-act-1994.md#DLM350195) | Commissioner of Inland Revenue or authorised employee of Inland Revenue Department may obtain and execute warrant to remove books and documents from place and retain them for full and complete inspection if issuing officer is satisfied that this may be required to enable applicant to exercise his or her functions under [section 16](../1994/166-tax-administration-act-1994.md#DLM350182) of Tax Administration Act 1994 | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except [sections 102](../1994/166-tax-administration-act-1994.md#DLM354640), [103(3)(b)(ii)](../1994/166-tax-administration-act-1994.md#DLM354649), [103(4)(g)](../1994/166-tax-administration-act-1994.md#DLM354649), [103(7)](../1994/166-tax-administration-act-1994.md#DLM354649), [115(1)(b)](../1994/166-tax-administration-act-1994.md#DLM354959), [118](../1994/166-tax-administration-act-1994.md#DLM354965), [119](#DLM2136815), and [130(4)](#DLM4355803)) |
@@ -6794,6 +6795,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 23 April 2014, by [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526) of the Road User Charges Amendment Act 2014 (2014 No 23).
 - Schedule: amended, on 18 December 2013, by [section 417(1)](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Schedule: amended, on 1 September 2013, by [section 164](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166179) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013(2013 No 52).
 - Schedule: amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -6810,13 +6812,15 @@ This is a reprint of the Search and Surveillance Act 2012 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Road User Charges Amendment Act 2014 (2014 No 23): [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526)
 
 Government Communications Security Bureau Amendment Act 2013 (2013 No 57): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md)
 
