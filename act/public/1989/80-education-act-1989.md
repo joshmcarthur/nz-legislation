@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 23 April 2014
 
 **Assent:** 29 September 1989
 
@@ -72,7 +72,7 @@ An Act to reform the administration of education
 
 **hostel** means a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school
 
-**industry training organisation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training Act 1992
+**industry training organisation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992
 
 **institution** has the same meaning as it has in [section 159](#DLM182904)
 
@@ -138,7 +138,7 @@ An Act to reform the administration of education
 
 **student**, in relation to a school or institution, means a person enrolled at the school or institution
 
-**tertiary component**, in relation to a secondary-tertiary programme, means the portion of the programme that consists of the participating student's apprenticeship training (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) of the Modern Apprenticeship Training Act 2000), or participation in tertiary education that—
+**tertiary component**, in relation to a secondary-tertiary programme, means the portion of the programme that consists of the participating student's apprenticeship training (as defined in [section 13C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992), or participation in tertiary education that—
 
 - (a) is provided by any 1 or more of the following:
   - (i) a board of a secondary school, a composite school, or a special school that is a relevant school within the meaning of [section 246](#DLM185968):
@@ -186,6 +186,7 @@ An Act to reform the administration of education
 - Section 2(1) **government training establishment**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **hostel**: inserted, on 25 October 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 2(1) **industry training organisation**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **industry training organisation**: amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 2(1) **institution**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **intermediate school**: inserted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **international student**: inserted, on 30 August 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -211,6 +212,7 @@ An Act to reform the administration of education
 - Section 2(1) **sponsor**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **State school**: amended, on 20 May 2010, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(1) **tertiary component**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **tertiary component**: amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 2(2): replaced, on 20 May 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(3): repealed, on 30 August 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(4): inserted, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
@@ -561,7 +563,7 @@ unless there have been paid to the board the fees (if any) prescribed by the boa
 
 (3) Subsections (1) and (2) come into force on 1 January 1990.
 
-1964 No 135 [s 112A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+1964 No 135 s 112A
 
 <a id="DLM177471"></a>
 
@@ -10486,7 +10488,7 @@ The [Official Information Act 1982](../1982/156-official-information-act-1982.md
 
 **grant**, in relation to an award, includes confer and issue
 
-**industry training organisation** means a body corporate for the time being recognised under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) or [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training Act 1992
+**industry training organisation** means a body corporate for the time being recognised under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) or [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992
 
 **institution** means—
 
@@ -10619,6 +10621,7 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **government training establishment**: replaced, on 25 June 1993, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) **government training establishment** paragraph (a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 159(1) **industry training organisation**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) **industry training organisation**: amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 159(1) **institution** paragraph (ba): inserted, on 1 January 2003, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **international student**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **Minister**: replaced, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
@@ -15251,7 +15254,7 @@ A person must not exert undue influence on any student or prospective student wi
 
 #### 229D Sections 229A to 229CA apply to private training establishments
 
-[Sections 229A to 229CA](#DLM185170) apply to private training establishments; and, for the purpose of those sections,—
+[Sections 229A to 229CA](#DLM4234708) apply to private training establishments; and, for the purpose of those sections,—
 
 - (a) every reference to an institution includes a reference to a private training establishment; and
 - (b) every reference to a council includes a reference to the governing body of the private training establishment.
@@ -15582,7 +15585,7 @@ A private training establishment must be registered before it can provide an app
 
 (7) When conditions are imposed, amended, or revoked, the Authority must give written notice to the establishment of the new, amended, or revoked conditions.
 
-1989 No 80 [s 236AA](#DLM185757)
+1989 No 80 s 236AA
 
 <details><summary>Amendment history</summary>
 
@@ -15715,7 +15718,7 @@ Every registered private training establishment must pay the Authority an annual
 
 (3) In subsection (1), **the maximum amount** means the maximum specified in a condition imposed under [section 159YC](#DLM1149689) or [159ZD(2)](#DLM183655) (whichever is applicable) as being the maximum fee (or fee of that kind) that can be charged to a domestic student.
 
-1989 No 80 [s 236C](#DLM185765)
+1989 No 80 s 236C
 
 <details><summary>Amendment history</summary>
 
@@ -15975,7 +15978,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 (2) Subsection (1) does not apply to a student if the establishment is satisfied on reasonable grounds that the student is a domestic student.
 
-1989 No 80 [s 236B](#DLM185763)
+1989 No 80 s 236B
 
 <details><summary>Amendment history</summary>
 
@@ -16040,7 +16043,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 (9) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in [section 226A](#DLM185127) of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
-1989 No 80 [s 238B](#DLM185777)
+1989 No 80 s 238B
 
 <details><summary>Amendment history</summary>
 
@@ -16068,7 +16071,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 (3) The maximum penalty for an offence against subsection (1) or (2) is a fine not exceeding $5,000, and, if the offence is a continuing one, a fine not exceeding $500 for each day the offence continues.
 
-1989 No 80 [s 238C](#DLM185902)
+1989 No 80 s 238C
 
 <details><summary>Amendment history</summary>
 
@@ -16799,7 +16802,7 @@ In this Part, unless the context otherwise requires,—
 
 (1) An approved standard-setting body includes—
 
-- (a) an industry training organisation within the meaning of the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
+- (a) an industry training organisation within the meaning of the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
 - (b) the Ministry of Education; and
 - (c) the Authority; and
 - (d) any other body approved by the Authority under subsection (3).
@@ -16815,6 +16818,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 248B: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 248B(1)(a): amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 
 </details>
 
@@ -17195,6 +17199,8 @@ In this Part, unless the context otherwise requires,—
 - (e) prescribing the requirements for the protection of student fees that must be met by a private training establishment, any person to whom [section 234D](#DLM3983126) applies, any agent or person purporting to act as an agent for a student or private training establishment, and any independent trustee:
 - (f) prescribing matters relating to the general operation of the Qualifications Framework and the Directory of Assessment Standards:
 - (g) prescribing the quality assurance requirements that must be met by providers of adult and community education:
+- (ga) prescribing the amount of, or the method for determining, the annual registration fee required under [section 11F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992, and when and how that fee is payable:
+- (gb) prescribing quality assurance requirements for industry training organisations, including, without limitation, requirements relating to the matters described in [section 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992:
 - (h) providing for the review, amendment, removal, or alteration of the status of qualifications and standards, including their components (including where amendments to titles occur, consequential amendments to programmes of study or training titles, accreditations, and consents to assess against standards):
 - (i) providing any special requirements for NCEA and other secondary school qualifications or awards for the purposes of the Qualifications Framework:
 - (j) providing for the conduct of assessments and examinations relating to any qualifications or awards:
@@ -17235,6 +17241,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 253: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 253(1)(ga): inserted, on 23 April 2014, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 253(1)(gb): inserted, on 23 April 2014, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 
 </details>
 
@@ -17339,7 +17347,7 @@ In this Part, unless the context otherwise requires,—
 - (a) withdraw the consent; or
 - (b) suspend the consent for a specified period, at the expiry of which the Minister must either lift the suspension or withdraw the consent.
 
-1989 No 80 [s 264A](#DLM186282)
+1989 No 80 s 264A
 
 <details><summary>Amendment history</summary>
 
@@ -17376,7 +17384,8 @@ In this Part, unless the context otherwise requires,—
   - (x) consent for the use by a registered establishment of certain terms in its name:
   - (xi) reporting credits for the purposes of rules made under [section 253(1)(o) and (p)](#DLM186208):
 - (b) charge fees to any person or institution for any services provided by the Authority, including fees in relation to sitting for an examination conducted by the Authority, in relation to the making of any assessment by the Authority, or in relation to the granting to any person of an award certifying that the person had passed such an examination or been so assessed:
-- (c) charge fees to any person or institution for any quality assurance activities undertaken by the Authority.
+- (c) charge fees to any person or institution for any quality assurance activities undertaken by the Authority (including quality assurance activities undertaken in accordance with the Authority's functions under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)):
+- (d) charge an application fee to a body corporate applying for recognition as an industry training organisation under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992.
 
 (3) A fee may not be charged under subsection (2)(b) to a person who is a student at a relevant school unless the Minister has consented to the charging of the fee.
 
@@ -17390,6 +17399,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 254: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 254(2)(c): replaced, on 23 April 2014, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 254(2)(d): inserted, on 23 April 2014, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 
 </details>
 
@@ -17629,7 +17640,7 @@ The Authority has power to carry out any research activities that it considers r
 
 The Authority must from time to time appoint a chief executive of the Authority, on terms and conditions agreed by the Authority and the person appointed in accordance with [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
 
-1989 No 80 [s 254B](#DLM186222)
+1989 No 80 s 254B
 
 <details><summary>Amendment history</summary>
 
@@ -17690,7 +17701,7 @@ A member may be paid any allowances in respect of child care that the Authority 
 - (a) the payment of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); or
 - (b) any obligation imposed by that Act.
 
-1989 No 80 [s 254E](#DLM186228)
+1989 No 80 s 254E
 
 <details><summary>Amendment history</summary>
 
@@ -20911,7 +20922,7 @@ In this Part, unless the context otherwise requires,—
 
 **parent**, in [sections 328A to 328D](#DLM187526), means the mother, father, or guardian of a person who has been exempted from the requirements of [section 20](#DLM178225)
 
-**registered school** has the same meaning as it has in section 2(1)
+**registered school** has the same meaning as it has in [section 2(1)](#DLM175965)
 
 **review officer** means a person for the time being designated under [section 326](#DLM187518); and includes the Chief Review Officer.
 
@@ -23713,6 +23724,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [sections 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
