@@ -9,9 +9,13 @@ assent: "1927-09-21"
 
 # Wellington City Empowering and Amendment Act 1927
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1927/4-wellington-city-empowering-and-amendment-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/4-wellington-city-empowering-and-amendment-act-1927.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1927/4-wellington-city-empowering-and-amendment-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1927/4-wellington-city-empowering-and-amendment-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/4-wellington-city-empowering-and-amendment-act-1927.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1927/4-wellington-city-empowering-and-amendment-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/4/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 April 2014
 
 **Assent:** 21 September 1927
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 An Act to confer Additional Powers on the City of Wellington, and to amend the [Wellington City Empowering and Amendment Act 1924](../1924/19-wellington-city-empowering-and-amendment-act-1924.md#DLM44175).
 
@@ -27,40 +31,37 @@ This Act may be cited as the Wellington City Empowering and Amendment Act 1927.
 
 #### 2 Definitions
 
-In this Act, if not inconsistent with the context,—
+<details><summary>Amendment history</summary>
 
-**Corporation** means the Corporation of the Mayor, Councillors, and Citizens of the City of Wellington
+- Section 2: repealed, on 23 April 2014, by [section 99(2)](../../public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953943) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 
-**Council** means the Wellington City Council.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM45250"></a>
 
 #### 3 Vesting of island at Island Bay in Corporation
 
-(1) The island situate off Island Bay, in the City of Wellington, known as Taputeranga, or Reef Islet, and described in the Schedule hereto, shall cease to be a domain under the Public Reserves and Domains Act 1908, and is hereby vested in the Corporation for an estate in fee-simple for the purposes of this Act, and as a pleasure-ground under Part 28 of the Municipal Corporations Act 1920.
+<details><summary>Amendment history</summary>
 
-(2) The foreshore of the island referred to in the last preceding subsection is also hereby vested in the Corporation in trust for the purposes of this Act, but for no other purposes.
+- Section 3: repealed, on 23 April 2014, by [section 99(2)](../../public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953943) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM45251"></a>
 
 #### 4 Power to construct wharves, slipways, aerial conveyors, incinerators, and works for the disposal of fish-offal
 
-(1) The Council may on the said island or on the foreshore thereof or the land below low-water mark adjacent thereto construct such wharves, slipways, landing-stages, and landing-places, and all accessories and approaches thereto, as the Council thinks necessary for the purposes of the fishing industry carried on in and around Island Bay, and may also construct on the said island such incinerators, destructors, or other means for destroying fish-offal, and may construct works for the manufacture of manure from fish-offal on the said island, and may construct such other slipways, tramways, aerial conveyors, and mechanical devices for transport of goods and passengers from the said island to the mainland, and such chutes, elevators, and incidental works in connection therewith, as the Council thinks fit, and may construct a bridge connecting the said island with the mainland:
+<details><summary>Amendment history</summary>
 
-Provided that nothing herein shall restrict the application of the provisions of the Harbours Act 1923, relating to works constructed or ot be constructed in, on, over, or across tidal lands and tidal waters or the bed of the sea below low-water mark.
+- Section 4: repealed, on 23 April 2014, by [section 99(2)](../../public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953943) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 
-(2)
+</details>
 
-- (a) All works constructed under the provisions of subsection [one](#DLM45251) of this section shall vest in and be the property of the Corporation.
-- (b) The said wharves, slipways, landing-stages, landing-places, accessories, and approaches thereto shall be used only for vessels solely employed in fishing and pleasure-boats, and no other class of vessel shall make any use whatsoever of the same.
-- (c) The said wharves, slipways, landing-stages, landing-places, accessories, and approaches thereto when constructed shall not be used for the landing from or placing on board any such fishing-vessel or pleasure-boat of any goods other than fish or fuel or stores to be used for the sole use of such fishing-vessel or pleasure-boat.
-
-(3) The Council may, subject as herein provided, and subject also to the consent in writing of the Minister of Marine, make, in manner prescribed by the provisions of the Municipal Corporations Act 1920, such by-laws as it thinks fit for the purposes of—
-
-- (a) Regulating the use of any wharf or slipway, or any landing-stage or landing-place, or any accessories thereto, constructed under the provisions of this Act, and generally regulating the traffic on same:
-- (b) Prescribing and fixing scales of dues, tolls, and charges to be paid to the Council for the use of the said wharves, slipways, and all landing-stages and landing-places in connection therewith, and all accessories thereto, and all approaches thereto, and for labour supplied or service rendered in connection with or on goods passing over the same:
-- (c) Prohibiting the landing of vessels and boats on defined portions of the foreshore or mainland at Island Bay; and regulating the use of the waters of the sea lying within a distance of seven hundred yards of the said island:
-- (d) Regulating the use of any incinerator or works for the disposal of offal, or the use of any aerial conveyor or mechanical device for transport of goods and persons to or from the said island, and fixing scales of charges to be paid to the Council for the use thereof.
+*\[Repealed\]*
 
 <a id="DLM45252"></a>
 
@@ -108,3 +109,17 @@ Section [four](../1926/9-wellington-city-empowering-act-1926.md#DLM45002) of the
 ## Schedule
 
 ALL that land in the Wellington Land District, containing by admeasurement 8 acres, more or less, being an irregularly shaped island in Island Bay, Block XIII, Port Nicholson Survey District, and bounded on all sides by the sea: as the same is more particularly delineated on Plan No 132/10, deposited in the office of the Chief Surveyor, Wellington Land District.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Wellington City Empowering and Amendment Act 1927 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17): [section 99(2)](../../public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953943)
