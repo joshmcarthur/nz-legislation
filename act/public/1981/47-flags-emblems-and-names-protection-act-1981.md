@@ -9,15 +9,15 @@ assent: "1981-10-15"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 23 April 2014
 
 **Assent:** 15 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -726,7 +726,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 | Cultural Property (Protection in Armed Conflict) Act 2012: [section 36](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559913) | Distinctive emblem of the Convention for the Protection of Cultural Property in the Event of Armed Conflict |
 | Gambling Act 2003: [section 267](../2003/51-gambling-act-2003.md#DLM209780) | New Zealand Lotteries Commission |
 | Gambling Act 2003: [section 268](../2003/51-gambling-act-2003.md#DLM209781) | Golden Kiwi |
-| Geneva Conventions Act 1958: [section 8](../1958/19-geneva-conventions-act-1958.md#DLM318062) | Red Cross or Geneva Cross<br>Red Crescent<br>Red Lion and Sun |
+| Geneva Conventions Act 1958: [section 8](../1958/19-geneva-conventions-act-1958.md#DLM318062) | Red Cross or Geneva Cross<br>Red Crescent<br>Red Crystal<br>Red Lion and Sun |
 | Housing Corporation Act 1974: [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) | Housing New Zealand Corporation and Housing Corporation of New Zealand |
 | Local Government Act 1974: [section 696](../1974/66-local-government-act-1974.md#DLM424264) | Coats of arms of city, borough, county, district, town, regional, and united councils |
 | Museum of New Zealand Te Papa Tongarewa Act 1992: [section 23](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260265) | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
@@ -757,6 +757,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 - Schedule 3 Gambling Act 2003: section 268: inserted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 3 Gaming and Lotteries Act 1977: section 116: repealed, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 3 Gaming and Lotteries Act 1977: section 139: repealed, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Schedule 3 Geneva Conventions Act 1958: section 8: amended, on 23 April 2014, by [section 14](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827823) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Schedule 3 Housing Corporation Act 1974: section 43: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Schedule 3 Industrial Design Act 1966: section 30: repealed, on 10 December 1988, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
 - Schedule 3 Museum of New Zealand Te Papa Tongarewa Act 1992: section 23: inserted, on 1 July 1992, by [section 33(1)](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260279) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
@@ -850,7 +851,7 @@ This is a reprint of the Flags, Emblems, and Names Protection Act 1981 that inco
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -863,6 +864,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 New Zealand International Convention Centre Act 2013 (2013 No 92): [section 19](../2013/92-new-zealand-international-convention-centre-act-2013.md#DLM5362252)
 
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 46](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559930)
+
+Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96): [Part 2](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827821)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
