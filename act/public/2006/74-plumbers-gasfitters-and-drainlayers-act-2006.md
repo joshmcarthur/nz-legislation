@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 23 April 2014
 
 **Assent:** 4 December 2006
 
@@ -2793,7 +2793,13 @@ The Minister must present a copy of the annual report given to him or her under 
 
 (2) The purpose of the matters referred to in subsection (1) is to assist the Board and the industry training organisation to clarify, align, and manage their respective expectations and responsibilities in relation to their respective functions and powers.
 
-(3) In this section, **industry training organisation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training Act 1992.
+(3) In this section, **industry training organisation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Section 157(3): amended, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+
+</details>
 
 <a id="DLM397766"></a>
 
@@ -3570,7 +3576,7 @@ The Board may enter into contracts of insurance insuring members of the Board, m
 
 Definition of **gasfitting** in [section 7](../2004/72-building-act-2004.md#DLM306054): omit “section 2 of the Plumbers, Gasfitters, and Drainlayers Act 1976” and substitute “section 4 of the Plumbers, Gasfitters, and Drainlayers Act 2006”.
 
-[Schedule 1](../2004/72-building-act-2004.md#DLM309339): omit “the Plumbers, Gasfitters, and Drainlayers Act 1976” and substitute “the Plumbers, Gasfitters, and Drainlayers Act 2006”.
+[Schedule 1](../2004/72-building-act-2004.md#DLM5770963): omit “the Plumbers, Gasfitters, and Drainlayers Act 1976” and substitute “the Plumbers, Gasfitters, and Drainlayers Act 2006”.
 
 <a id="DLM1470812"></a>
 
@@ -3656,13 +3662,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 [Plumbers, Gasfitters, and Drainlayers Amendment Act 2013](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073000) (2013 No 73)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-Local Government Act 2002 Amendment Act 2012 (SR 2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
+Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
