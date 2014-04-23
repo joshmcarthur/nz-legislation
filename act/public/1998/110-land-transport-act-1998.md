@@ -9,15 +9,15 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 23 April 2014
 
 **Assent:** 8 December 1998
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -38,7 +38,7 @@ An Act—
 
 (2) [Sections 5(4)](#DLM434509), [23](#DLM434552), [24](#DLM434553), [25](#DLM434555), [28](#DLM434559), [31(1)(c)](#DLM434636), [95](#DLM435024), [96(1), (2), (3), and (5)](#DLM435033), and [199](#DLM435603) come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions.
 
-(3) The repeals specified in [clauses 1 to 14](#DLM435686) of Part 4 of Schedule 2 come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions in that schedule.
+(3) The repeals specified in clauses 1 to 14 of [Part 4](#DLM2245535) of Schedule 2 come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions in that schedule.
 
 (4) *\[Repealed\]*
 
@@ -10224,9 +10224,9 @@ The Agency must pay each assessment centre, from money appropriated for the purp
 
 #### 214 Repeals
 
-(1) The enactments specified in [Parts 1 to 3](#DLM435683) of Schedule 2 are repealed on 1 March 1999.
+(1) The enactments specified in [Parts 1 to 3](#DLM2245501) of Schedule 2 are repealed on 1 March 1999.
 
-(2) The enactments specified in [clauses 1 to 14](#DLM435686) of Part 4 of Schedule 2 are repealed on such date or dates as may be appointed by Order in Council under [section 1(3)](#DLM433617).
+(2) The enactments specified in clauses 1 to 14 of [Part 4](#DLM2245535) of Schedule 2 are repealed on such date or dates as may be appointed by Order in Council under [section 1(3)](#DLM433617).
 
 OIC
 
@@ -10546,8 +10546,8 @@ An application pending under any provision of the [Transport Act 1962](https://g
 (2) [Sections 74](#DLM434841) and [75](#DLM434844) apply in all respects to a blood specimen to which this section applies as if—
 
 - (a) that blood specimen had been delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) in a package properly addressed to the approved analyst; and
-- (b) that approved analyst is deemed to be the approved analyst notified under section 74(4)(b); and
-- (c) any certificate of the kind referred to in section 75(4) that certifies that the blood specimen was sent or caused to be sent by registered post to a ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)) is deemed to certify that the specimen was sent or caused to be sent to a specified approved analyst in accordance with section 74.
+- (b) that approved analyst is deemed to be the approved analyst notified under [section 74(4)(b)](#DLM434841); and
+- (c) any certificate of the kind referred to in [section 75(4)](#DLM434844) that certifies that the blood specimen was sent or caused to be sent by registered post to a ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)) is deemed to certify that the specimen was sent or caused to be sent to a specified approved analyst in accordance with [section 74](#DLM434841).
 
 <a id="DLM2214226"></a>
 
@@ -11582,11 +11582,36 @@ An enforcement authority may, in relation to infringement offences against regul
 
 </details>
 
+<a id="DLM6087601"></a>
+
+#### 269A Additional fee for certain RUC vehicles
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, prescribe an additional fee payable in respect of—
+
+- (a) all RUC vehicles (within the meaning of the Road User Charges Act 2012) that are operated on road and that are exempt from paying road user charges under [section 38](../2012/1-road-user-charges-act-2012.md#DLM4075212) or 38A of that Act; or
+- (b) 1 or more classes of RUC vehicles that are operated on road and that are exempt from paying road user charges under [section 38](../2012/1-road-user-charges-act-2012.md#DLM4075212) or 38A of that Act.
+
+(2) The additional fee—
+
+- (a) is to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
+- (b) is to be set having regard to—
+  - (i) the extent of the use of the vehicles on road; and
+  - (ii) the likely costs that the vehicles generate when used on road; and
+- (c) is payable in addition to the fee payable in respect of an application for the licence for a motor vehicle or for the issue of trade plates (as the case may be).
+
+(3) An additional fee prescribed under subsection (1) may be set at different levels for different classes of vehicles (whether licensed or operating under trade plates).
+
+<details><summary>Amendment history</summary>
+
+- Section 269A: inserted, on 23 April 2014, by [section 4](../2014/22-land-transport-amendment-act-2014.md#DLM5438715) of the Land Transport Amendment Act 2014 (2014 No 22).
+
+</details>
+
 <a id="DLM2214276"></a>
 
 #### 270 Fees and charges identified as land transport revenue
 
-(1) This section applies to regulations made by Order in Council under [section 269](#DLM2214275) that prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (**relevant regulations**).
+(1) This section applies to regulations made by Order in Council under [section 269](#DLM2214275) or [269A](#DLM6087601) that prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (**relevant regulations**).
 
 (2) If relevant regulations are made on or before 30 June in any year, they expire on the close of 31 December of that year except so far as they are expressly confirmed by Act of Parliament passed during that year.
 
@@ -11608,6 +11633,8 @@ An enforcement authority may, in relation to infringement offences against regul
 <details><summary>Amendment history</summary>
 
 - Section 270: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 270(1): amended, on 23 April 2014, by [section 5(a)](../2014/22-land-transport-amendment-act-2014.md#DLM5438717) of the Land Transport Amendment Act 2014 (2014 No 22).
+- Section 270(1): amended, on 23 April 2014, by [section 5(b)](../2014/22-land-transport-amendment-act-2014.md#DLM5438717) of the Land Transport Amendment Act 2014 (2014 No 22).
 
 </details>
 
@@ -12112,13 +12139,15 @@ This is a reprint of the Land Transport Act 1998 that incorporates all the amend
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport Amendment Act 2014](../2014/22-land-transport-amendment-act-2014.md#DLM5438701) (2014 No 22)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
