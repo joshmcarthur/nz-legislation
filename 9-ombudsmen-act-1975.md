@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2014-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2014
+**Version as at:** 30 April 2014
 
 **Assent:** 26 June 1975
 
@@ -1083,7 +1083,7 @@ Civil Aviation Authority of New Zealand
 
 Commerce Commission
 
-Community arts providers designated under the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
+Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994 or the [Arts Council of New Zealand Toi Aotearoa Act 2014](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007300)
 
 Companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989
 
@@ -1369,6 +1369,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Commerce Commission: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Commissioner for Children: repealed, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
 - Schedule 1 Part 2 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994: inserted, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Schedule 1 Part 2 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994: amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 1 Part 2 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Contact Energy Limited: repealed, on 18 June 1999, by [section 3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) of the State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99).
 - Schedule 1 Part 2 Crown Asset Management Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -1917,6 +1918,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
