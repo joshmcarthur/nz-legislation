@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 April 2014
 
 **Assent:** 18 September 2003
 
@@ -5754,7 +5754,7 @@ In addition to the powers specifically provided in this Act, the Board has all t
 
 (1) The Board may allocate from the profits of New Zealand lotteries a specified sum of money for expenditure, in accordance with the terms of their statutes, by any of the following bodies:
 
-- (a) the Arts Council of New Zealand Toi Aotearoa constituted under the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md):
+- (a) the Arts Council of New Zealand Toi Aotearoa constituted under the [Arts Council of New Zealand Toi Aotearoa Act 2014](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007300):
 - (b) the New Zealand Film Commission established under the [New Zealand Film Commission Act 1978](../1978/61-new-zealand-film-commission-act-1978.md#DLM22639):
 - (c) Sport and Recreation New Zealand, as established under the [Sport and Recreation New Zealand Act 2002](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157116).
 
@@ -5762,6 +5762,12 @@ In addition to the powers specifically provided in this Act, the Board has all t
 
 - (a) the Board must notify the Secretary and that body accordingly; and
 - (b) on receipt of the notification, the Secretary must cause the amount allocated to be paid to the body concerned at the intervals that the Board determines.
+
+<details><summary>Amendment history</summary>
+
+- Section 279(1)(a): amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
+
+</details>
 
 ### Distribution committees
 
@@ -6065,7 +6071,7 @@ Despite [sections 277](#DLM209796), [278](#DLM209798), [376](#DLM210737), and [3
 
 (3) The Authority must deliver to the Minister, before the date of dissolution, a report on its operations for the previous financial year and for the period until dissolution.
 
-(4) The Minister must present a copy of that report to the House of Representatives in accordance with [section 44A](../1989/44-public-finance-act-1989.md#DLM162472) of the Public Finance Act 1989.
+(4) The Minister must present a copy of that report to the House of Representatives in accordance with section 44A of the Public Finance Act 1989.
 
 <a id="DLM210228"></a>
 
@@ -8935,6 +8941,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
 [Gambling Amendment Act 2013](../2013/118-gambling-amendment-act-2013.md#DLM5622300) (2013 No 118)
 
