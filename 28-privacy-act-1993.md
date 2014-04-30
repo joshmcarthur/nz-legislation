@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 30 April 2014
 
 **Assent:** 17 May 1993
 
@@ -112,7 +112,7 @@ An Act to promote and protect individual privacy in general accordance with the 
 - (a) the New Zealand Security Intelligence Service; and
 - (b) the Government Communications Security Bureau
 
-**international organisation** means any organisation of states or governments of states or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
+**international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
 
 **local authority**—
 
@@ -203,14 +203,14 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 
 - Section 2(1) **agency** paragraph (b)(viii): amended, on 3 September 1996, by section 2(1) of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 2(1) **agency** paragraph (b)(xiv): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
-- Section 2(1) **Commissioner**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **Commissioner**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Complaints Review Tribunal** or **Tribunal**: repealed, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **Director of Human Rights Proceedings**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **enactment** paragraph (b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **Human Rights Review Tribunal** or **Tribunal**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **news medium**: amended, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
-- Section 2(1) **permanent resident of New Zealand**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 2(1) **personal information**: substituted, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) **personal information**: replaced, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 2(1) **personal information**: amended, on 27 February 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 2(1) **personal information**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) **Proceedings Commissioner**: repealed, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
@@ -532,8 +532,8 @@ by means of—
 
 <details><summary>Amendment history</summary>
 
-- Section 12(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 12(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 12(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -632,8 +632,8 @@ In the performance of his or her functions, and the exercise of his or her power
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 15(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(3): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 15(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -687,7 +687,7 @@ In the performance of his or her functions, and the exercise of his or her power
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -791,7 +791,7 @@ The provisions of [Schedule 1](#DLM298445) shall have effect in relation to the 
 
 - (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 - (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by—
-  - (i) the government of any other country or any agency of such a government; or
+  - (i) the Government of any other country or any agency of such a Government; or
   - (ii) any international organisation; or
 - (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
 - (d) to endanger the safety of any individual.
@@ -799,17 +799,17 @@ The provisions of [Schedule 1](#DLM298445) shall have effect in relation to the 
 (2) An agency may refuse to disclose any information requested pursuant to [principle 6](#DLM297038) if the disclosure of the information would be likely—
 
 - (a) to prejudice the security or defence of—
-  - (i) the self-governing state of the Cook Islands; or
-  - (ii) the self-governing state of Niue; or
+  - (i) the self-governing State of the Cook Islands; or
+  - (ii) the self-governing State of Niue; or
   - (iii) Tokelau; or
   - (iv) the Ross Dependency; or
 - (b) to prejudice relations between any of the Governments of—
   - (i) New Zealand:
-  - (ii) the self-governing state of the Cook Islands:
-  - (iii) the self-governing state of Niue; or
+  - (ii) the self-governing State of the Cook Islands:
+  - (iii) the self-governing State of Niue; or
 - (c) to prejudice the international relations of the Governments of—
-  - (i) the self-governing state of the Cook Islands; or
-  - (ii) the self-governing state of Niue.
+  - (i) the self-governing State of the Cook Islands; or
+  - (ii) the self-governing State of Niue.
 
 1982 No 156 [s 27(1)(a)](../1982/156-official-information-act-1982.md#DLM65646); 1987 No 8 [s 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328); 1987 No 174 [s 26(1)(a)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123028)
 
@@ -878,7 +878,7 @@ The provisions of [Schedule 1](#DLM298445) shall have effect in relation to the 
 
 - Section 29(1)(g): amended, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Section 29(1)(ia): inserted, on 29 June 2009, by [section 39(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1378899) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Section 29(4): added, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 29(4): inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -932,7 +932,7 @@ An information privacy request may be made only by an individual.
 
 <details><summary>Amendment history</summary>
 
-- Section 34: substituted, on 8 September 2010, by [section 5](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362812) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
+- Section 34: replaced, on 8 September 2010, by [section 5](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362812) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
 
 </details>
 
@@ -1763,7 +1763,7 @@ If, during or after any investigation, the Commissioner is of the opinion that t
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+- Heading: replaced (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
 
 </details>
 
@@ -1785,7 +1785,7 @@ If, during or after any investigation, the Commissioner is of the opinion that t
 
 <details><summary>Amendment history</summary>
 
-- Section 81: substituted (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 81: replaced (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
 
 </details>
 
@@ -1924,7 +1924,7 @@ but shall have no greater rights than parties to the proceedings in respect of t
 <details><summary>Amendment history</summary>
 
 - Section 86 heading: amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 86(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 86(1): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 86(2): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 86(3): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 86(3)(a): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
@@ -1987,7 +1987,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 <details><summary>Amendment history</summary>
 
-- Section 89: substituted, on 1 February 1994, by [section 145](82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
+- Section 89: replaced, on 1 February 1994, by [section 145](82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 - Section 89: amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
@@ -2534,7 +2534,7 @@ An Order in Council must—
 - (a) expires on a date appointed in the Order in Council (if any); or
 - (b) is revoked.
 
-(3) An Order in Council must insert into Schedule 2A—
+(3) An Order in Council must insert into [Schedule 2A](#DLM5658600)—
 
 - (a) a description of each of the following:
   - (i) the information sharing agreement that is approved by the Order in Council:
@@ -2902,15 +2902,15 @@ The relevant Minister must—
 
 #### 96Z Power to amend Schedule 2A
 
-(1) Without limiting the matters that an Order in Council made under [section 96J](#DLM5060450) must insert into Schedule 2A in accordance with [section 96L(3)](#DLM5060452), the Governor-General may, by Order in Council,—
+(1) Without limiting the matters that an Order in Council made under [section 96J](#DLM5060450) must insert into [Schedule 2A](#DLM5658600) in accordance with [section 96L(3)](#DLM5060452), the Governor-General may, by Order in Council,—
 
-- (a) make any amendments to Schedule 2A that are required—
+- (a) make any amendments to [Schedule 2A](#DLM5658600) that are required—
   - (i) to recognise the abolition or dissolution of any agency that is party to an approved information sharing agreement or any change in the name of such an agency; or
   - (ii) to reflect any change in the Internet site address where a copy of an approved information sharing agreement can be accessed; or
   - (iii) to reflect any amendments to an approved information sharing agreement that are approved under [section 96V](#DLM5060468); or
   - (iv) to correct any error or omission in any description in that schedule:
-- (b) remove any description or matter in Schedule 2A, including all of the descriptions or matters relating to an approved information sharing agreement if the Order in Council by which it was approved has expired or has been revoked:
-- (c) otherwise amend or replace Schedule 2A.
+- (b) remove any description or matter in [Schedule 2A](#DLM5658600), including all of the descriptions or matters relating to an approved information sharing agreement if the Order in Council by which it was approved has expired or has been revoked:
+- (c) otherwise amend or replace [Schedule 2A](#DLM5658600).
 
 (2) To avoid doubt, any of the matters set out in this section may be included in an Order in Council made under [section 96J](#DLM5060450) or in a separate Order in Council made under this section.
 
@@ -2993,11 +2993,11 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 97 **adverse action** paragraph (g): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 97 **adverse action** paragraph (g): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 97 **monetary payment** paragraph (c): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
-- Section 97 **monetary payment** paragraph (d): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 97 **monetary payment** paragraph (d): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 **monetary payment** paragraph (d): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 97 **specified agency**: substituted, on 15 November 2000, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) of the Privacy Amendment Act 2000 (2000 No 76).
+- Section 97 **specified agency**: replaced, on 15 November 2000, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) of the Privacy Amendment Act 2000 (2000 No 76).
 - Section 97 **specified agency** paragraph (aa): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 **specified agency** paragraph (aa): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 97 **specified agency** paragraph (b): amended, on 1 July 2012, by [section 59(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367697) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -3009,14 +3009,14 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (e): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 **specified agency** paragraph (fa): inserted, on 1 July 2006, by [section 8(2)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 **specified agency** paragraph (ga): inserted, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 97 **specified agency** paragraph (gb): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 97 **specified agency** paragraph (gb): replaced, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97 **specified agency** paragraph (gc): inserted, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 97 **specified agency** paragraph (gd): inserted, on 21 April 2005, by [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 97 **specified agency** paragraph (gd): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (ha): inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 **specified agency** paragraph (ia): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 97 **specified agency** paragraph (k): added, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 97 **specified agency** paragraph (l): added, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 97 **specified agency** paragraph (k): inserted, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 97 **specified agency** paragraph (l): inserted, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 97 **specified agency** paragraph (la): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -3160,7 +3160,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
 - (d) *\[Repealed\]*
-- (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
+- (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002.
 
 1991 No 126 s 18; Data-matching Program (Assistance and Tax) Act 1990 s 11 (Aust); 5 USC 552a(p)(3), (4)
 
@@ -3181,7 +3181,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - Section 103(2A): amended, on 1 October 2008, pursuant to[section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 103(3): amended, on 1 April 2005, by [section 24(4)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(3): amended, on 30 June 1993, by section 2(3)(b) of the Privacy Amendment Act 1993 (1993 No 59).
-- Section 103(5): added, on 10 April 2006, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(5): inserted, on 10 April 2006, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(5) **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) **fine**: replaced, on 13 February 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -3263,7 +3263,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 (1) For the purposes of this Part, the Governor-General may from time to time, by Order in Council, make such amendments to [Schedule 4](#DLM298789) as the Governor-General thinks fit.
 
-(2) The power conferred by subsection (1) includes the power to revoke [Schedule 4](#DLM297986) and substitute a new schedule.
+(2) The power conferred by subsection (1) includes the power to repeal [Schedule 4](#DLM297986) and substitute a new schedule.
 
 (3) No order that amends [Schedule 4](#DLM297986) shall be made otherwise than in accordance with the recommendations of the Commissioner.
 
@@ -3572,7 +3572,7 @@ Data Protection Act 1998 ss 48, 49 (UK)
 (3) Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to [section 77(2)](#DLM297459), the power conferred by subsection (2) of this section shall not extend to—
 
 - (a) any matter that might prejudice—
-  - (i) the security, defence, or international relations of New Zealand (including New Zealand's relations with the government of any other country or with any international organisation); or
+  - (i) the security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation); or
   - (ii) any interest protected by [section 7](../1982/156-official-information-act-1982.md#DLM65368) of the Official Information Act 1982; or
   - (iii) the prevention, investigation, or detection of offences; or
 - (b) any matter that might involve the disclosure of the deliberations of Cabinet; or
@@ -3842,7 +3842,7 @@ The Governor-General may, by Order in Council,—
 
 #### 129A Amendment relating to Legislation Act 2012
 
-Section 129B takes effect on the repeal of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+[Section 129B](#DLM5057488) takes effect on the repeal of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
@@ -3854,7 +3854,13 @@ Section 129B takes effect on the repeal of the [Acts and Regulations Publication
 
 #### 129B New section 96M substituted
 
-*Amendment incorporated in this [Act](#DLM5060453)*.
+*Amendment(s) incorporated in the Act(s)*.
+
+<details><summary>Amendment history</summary>
+
+- Section 129B: inserted, on 27 February 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+
+</details>
 
 ### Transitional provisions and savings
 
@@ -4078,6 +4084,7 @@ The income of the Commissioner shall be exempt from income tax.
 | --- | --- |
 | Agricultural Compounds and Veterinary Medicines Act 1997 | [Section 44ZH](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724194) |
 | Animal Products Act 1999 | [Sections 18](../1999/93-animal-products-act-1999.md#DLM34340), [52](../1999/93-animal-products-act-1999.md#DLM34815), [73](../1999/93-animal-products-act-1999.md#DLM34895), and [112S](../1999/93-animal-products-act-1999.md#DLM4716806) |
+| Arts Council of New Zealand Toi Aotearoa Act 2014 | [Section 12](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007346) |
 | Auditor Regulation Act 2011 | [Section 38](../2011/21-auditor-regulation-act-2011.md#DLM3231472) |
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 | [Sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | Building Act 2004 | [Sections 216](../2004/72-building-act-2004.md#DLM307859), [273](../2004/72-building-act-2004.md#DLM308255), and [298](../2004/72-building-act-2004.md#DLM308616) |
@@ -4131,6 +4138,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 2 Part 1: amended, on 16 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
 - Schedule 2 Part 1: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 17](../2012/70-wine-amendment-act-2012.md#DLM4445000) of the Wine Amendment Act 2012 (2012 No 70).
@@ -4223,7 +4231,7 @@ Documents held by local authorities and containing authorities for the carrying 
 | --- | --- |
 | Accident Compensation Act 2001 | [Sections 246](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103110), [280](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103199), and [281](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103402) |
 | Accident Insurance Act 1998 | Sections 370 and 371 (as saved by [section 343](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104134) of the Accident Compensation Act 2001) |
-| Births, Deaths, Marriages, and Relationships Registration Act 1995 | [Section 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [78B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
+| Births, Deaths, Marriages, and Relationships Registration Act 1995 | [Sections 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [78B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | Citizenship Act 1977 | [Section 26A](../1977/61-citizenship-act-1977.md#DLM444014) |
 | Corrections Act 2004 | [Sections 180 to 180D](../2004/50-corrections-act-2004.md#DLM296572), [181](../2004/50-corrections-act-2004.md#DLM296574), [182](../2004/50-corrections-act-2004.md#DLM296576), and [204](../2004/50-corrections-act-2004.md#DLM297127) |
 | Customs and Excise Act 1996 | [Sections 280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
@@ -4389,7 +4397,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: substituted, on 27 June 1997, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
+- Schedule 5: replaced, on 27 June 1997, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
 
 </details>
 
@@ -4749,9 +4757,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
+
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
-Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97) [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
+Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
 Health and Safety in Employment Amendment Act 2013 (2013 No 95): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md)
 
@@ -5001,6 +5011,6 @@ Human Rights Act 1993 (1993 No 82): [section 145](82-human-rights-act-1993.md#DL
 
 Privacy Amendment Act 1993 (1993 No 59)
 
-Privacy Act 1993 (1993 No 28): [section 129B](#DLM5057488)
+Privacy Act 1993 (1993 No 28): [sections 114](#DLM298406), [129B](#DLM5057488)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
