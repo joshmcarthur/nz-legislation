@@ -9,15 +9,15 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 30 April 2014
 
 **Assent:** 25 November 1968
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1470,7 +1470,7 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - (a) any gift to the New Zealand Historic Places Trust for the purposes of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
 - (b) any gift of a protected New Zealand object, as defined in the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), to the Minister of Internal Affairs on behalf of the Crown, or to any library, museum, or other public institution for the benefit of the public:
 - (ba) any gift to the Museum of New Zealand Te Papa Tongarewa Board for the purposes of the [Museum of New Zealand Te Papa Tongarewa Act 1992](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260203):
-- (c) any gift to the Arts Council of New Zealand Toi Aotearoa for the purposes of the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md):
+- (c) any gift to the Arts Council of New Zealand Toi Aotearoa for the purposes of the [Arts Council of New Zealand Toi Aotearoa Act 2014](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007300):
 - (d) any gift to the Health Research Council of New Zealand for the purposes of health research:
 - (da) any gift to Sport and Recreation New Zealand for the purposes of the [Sport and Recreation New Zealand Act 2002](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157116):
 - (e) any gift to the New Zealand Patriotic Fund Board, the Canteen Fund Board, or any Provincial Patriotic Council for any patriotic purpose, or under the provisions of [section 10C](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246946) of the Patriotic and Canteen Funds Act 1947 (as substituted by [section 3](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100572) of the Patriotic and Canteen Funds Amendment Act 1987):
@@ -1508,8 +1508,7 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - Section 73(2)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 73(2)(b): amended, on 1 April 1976, by [section 23(b)](../1975/41-antiquities-act-1975.md#DLM432533) of the Protected Objects Act 1975 (1975 No 41).
 - Section 73(2)(ba): inserted, on 1 July 1992, by [section 31](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260276) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
-- Section 73(2)(c): amended, on 1 July 1994, pursuant to [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
-- Section 73(2)(c): amended, on 1 July 1994, pursuant to [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Section 73(2)(c): replaced, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Section 73(2)(d): replaced, on 1 October 1990, by [section 54](../1990/68-health-research-council-act-1990.md#DLM213342) of the Health Research Council Act 1990 (1990 No 68).
 - Section 73(2)(da): replaced, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Section 73(2)(e): amended, on 1 October 1987, pursuant to [section 3](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100572) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
@@ -2960,13 +2959,15 @@ This is a reprint of the Estate and Gift Duties Act 1968 that incorporates all t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
@@ -3027,8 +3028,6 @@ Estate and Gift Duties Amendment Act 1995 (1995 No 23)
 Income Tax Act 1994 (1994 No 164): section YB 1
 
 Estate and Gift Duties Amendment Act 1994 (1994 No 78)
-
-Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19): [sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
 
 [Estate and Gift Duties Amendment Act 1993](../1993/132-estate-and-gift-duties-amendment-act-1993.md#DLM328332) (1993 No 132)
 
