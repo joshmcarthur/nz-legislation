@@ -9,15 +9,15 @@ assent: "1959-10-23"
 
 # Public Bodies Contracts Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 30 April 2014
 
 **Assent:** 23 October 1959
 
 **Commencement:** 23 October 1959
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -190,7 +190,7 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | --- | --- |
 | Accident Compensation Corporation | [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49) |
 | Aotea Centre Board of Management | [Auckland Aotea Centre Empowering Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1985/9-auckland-aotea-centre-empowering-act-1985.md) (1985 No 9 (L)) |
-| Arts Council of New Zealand Toi Aotearoa | [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) (1994 No 19) |
+| Arts Council of New Zealand Toi Aotearoa | [Arts Council of New Zealand Toi Aotearoa Act 2014](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007300) (2014 No 1) |
 | Broadcasting Commission | [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25) |
 | Christchurch Town Hall Board of Management | Christchurch Town Hall Board of Management Act 1976 (1976 No 2 (L)) |
 | Decimal Currency Board | [Decimal Currency Act 1964](../1964/27-decimal-currency-act-1964.md#DLM351232) (1964 No 27) |
@@ -234,6 +234,7 @@ but no oral contract shall be made for any sum exceeding $1,000.
 - Schedule 1 Part 2 Accident Compensation Corporation: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 Part 2 Aotea Centre Board of Management: inserted, on 17 December 1985, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1985/9-auckland-aotea-centre-empowering-act-1985.md) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
 - Schedule 1 Part 2 Arts Council of New Zealand Toi Aotearoa: inserted, on 1 July 1994, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Schedule 1 Part 2 Arts Council of New Zealand Toi Aotearoa: amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 1 Part 2 Auckland Electric Power Board: repealed, on 1 October 1993, by [section 95(2)](../1992/56-energy-companies-act-1992.md#DLM268394) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule 1 Part 2 Auckland Harbour Bridge Authority: repealed, on 1 April 1984, by [section 18(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) of the Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
 - Schedule 1 Part 2 Auckland Metropolitan Drainage Board: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -569,13 +570,15 @@ This is a reprint of the Public Bodies Contracts Act 1959 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sections 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
