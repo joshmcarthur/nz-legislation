@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 May 2014
 
 **Assent:** 22 March 1989
 
@@ -183,12 +183,13 @@ Nothing in this Act shall be regarded as imposing on the Registrar, or the FMA, 
 - (b) appointing any person to carry out an investigation of the affairs of any licensed insurer or registered bank under [section 19](#DLM144920):
 - (c) giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
 
-(3) The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer, registered bank, or covered bond SPV.
+(3) The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer, non-bank deposit taker licensed under the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), registered bank, or covered bond SPV.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 8(1) **covered bond SPV**: inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 8(3): amended, on 1 May 2014, by [section 90](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919123) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 8(3): amended, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 8(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -1582,6 +1583,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 90](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919123)
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860)
 
