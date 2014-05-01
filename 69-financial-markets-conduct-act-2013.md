@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 May 2014
 
 **Assent:** 13 September 2013
 
@@ -416,7 +416,7 @@ This Act has the following additional purposes:
 - (c) a court order relating to the financial product:
 - (d) this Act (including, in relation to a managed investment product, all obligations as manager):
 - (e) the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
-- (f) [Part 5D](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989
+- (f) the [Non-bank Deposit Takers Act 2013](104-non-bank-deposit-takers-act-2013.md#DLM3918902)
 
 **KiwiSaver scheme** means a scheme that is registered on the register of managed investment schemes as a KiwiSaver scheme
 
@@ -498,6 +498,8 @@ This Act has the following additional purposes:
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **money** includes money's worth (except in the definitions of debt security, investor money, and investor property)
+
+**NBDT** has the same meaning as in [section 5](104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013
 
 **New Zealand resident for tax purposes** means a person that is a New Zealand resident, as determined under [sections YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) and [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) of the Income Tax Act 2007
 
@@ -741,7 +743,9 @@ This Act has the following additional purposes:
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **licensed insurer**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **NBDT**: inserted, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **Part 7 financial reporting provision**: replaced, on 1 April 2014, by [section 46(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -1634,7 +1638,7 @@ Corporations Act 2001 ss 674, 677, 710, 1013E (Aust)
 
 (3) In this section and [section 83(3)](#DLM4091034),—
 
-**approved rating agency** means a rating agency nominated or approved under [section 80](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200384) of the Reserve Bank of New Zealand Act 1989 or [section 62](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794840) of the Insurance (Prudential Supervision) Act 2010
+**approved rating agency** means a rating agency nominated or approved under [section 80](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200384) of the Reserve Bank of New Zealand Act 1989, [section 86](104-non-bank-deposit-takers-act-2013.md#DLM3919115) of the Non-bank Deposit Takers Act 2013, or [section 62](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794840) of the Insurance (Prudential Supervision) Act 2010
 
 **endorsement** means a statement that—
 
@@ -1649,6 +1653,12 @@ Corporations Act 2001 ss 674, 677, 710, 1013E (Aust)
 **expert statement** means a statement purporting to be made by an expert.
 
 Corporations Act 2001 ss 716, 735(1) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(3) **approved rating agency**: amended, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM4091008"></a>
 
@@ -8767,7 +8777,7 @@ If the FMA thinks it necessary or desirable in the public interest for any order
   - (i) the terms and conditions of the order; and
   - (ii) the reasons for the order; and
   - (iii) any other information the FMA thinks relevant in the circumstances; and
-- (b) must also give the written notice referred to in paragraph (a) to the Registrar and make the notice available on its Internet site, in the case of a stop order, an interim stop order, or an order under section 470; and
+- (b) must also give the written notice referred to in paragraph (a) to the Registrar and make the notice available on its Internet site, in the case of a stop order, an interim stop order, or an order under [section 470](#DLM5155275); and
 - (c) in the case of an order other than a stop order or an interim stop order, may also give the written notice referred to in paragraph (a) to the Registrar and make the notice available on its Internet site; and
 - (d) must also give the written notice referred to in paragraph (a) to the relevant licensed market operator, in the case of a direction order for a contravention of a continuous disclosure obligation or exemption or an order under [section 470](#DLM5155275) or [474](#DLM4702258); and
 - (e) may also give notice to any other person of those matters.
@@ -11679,7 +11689,7 @@ A person is a **wholesale investor**,—
   - (iv) providing a broking service (within the meaning of [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) in relation to financial products; or
   - (v) trading in financial products on behalf of other persons; or
 - (b) a registered bank; or
-- (c) a deposit taker (within the meaning of [section 157C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607346) of the Reserve Bank of New Zealand Act 1989); or
+- (c) an NBDT; or
 - (d) a licensed insurer (within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010); or
 - (e) a manager of a registered scheme, or a discretionary investment management service, that holds a market services licence; or
 - (f) a derivatives issuer that holds a market services licence; or
@@ -11688,6 +11698,12 @@ A person is a **wholesale investor**,—
 (2) Subclause (1)(a) does not apply to an entity if the entity was established or acquired with a view to using it as an entity to which offers of financial products may be made in reliance upon the exclusion in [clause 3](#DLM4092370).
 
 (3) Subclause (2) does not limit [clause 9](#DLM4092395).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 37(1)(c): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM4092471"></a>
 
@@ -13141,7 +13157,7 @@ The reference to regulations in [section 471(1)(a)](#DLM5566406) must be treated
 
 #### 62 Amendment to section 46 of Trustee Act 1956 does not affect existing proceedings
 
-Nothing in the amendment made to [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 by [section 150](#DLM5155253) and the [Schedule](#DLM4092365) of the Financial Markets (Repeals and Amendments) Act 2013 affects any proceeding commenced before that amendment comes into force, and any such proceeding must be decided as if the amendment had not been made.
+Nothing in the amendment made to [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 by [section 150](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) and the [Schedule](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561604) of the Financial Markets (Repeals and Amendments) Act 2013 affects any proceeding commenced before that amendment comes into force, and any such proceeding must be decided as if the amendment had not been made.
 
 **Reprints notes**
 
@@ -13160,5 +13176,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615)
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 46 to 61](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295)
