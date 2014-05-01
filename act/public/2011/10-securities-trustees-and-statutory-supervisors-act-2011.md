@@ -9,15 +9,15 @@ assent: "2011-04-18"
 
 # Securities Trustees and Statutory Supervisors Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/10/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/10/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 May 2014
 
 **Assent:** 18 April 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -61,7 +61,7 @@ The purpose of this Act is to protect the interests of security holders, and of 
 
 **deed of supervision** has the meaning given in [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003 and includes every instrument that amends the deed of supervision
 
-**deposit taker** has the meaning given in [section 157C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607346) of the Reserve Bank of New Zealand Act 1989
+**deposit taker** means an NBDT as defined in [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013
 
 **FMA** means the Financial Markets Authority established under [Part 2](5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
@@ -82,7 +82,7 @@ The purpose of this Act is to protect the interests of security holders, and of 
 - (c) a court order relating to the security:
 - (d) this Act:
 - (e) the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
-- (f) [Part 5D](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989:
+- (f) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
 - (g) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
 - (h) the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
 
@@ -104,7 +104,7 @@ The purpose of this Act is to protect the interests of security holders, and of 
 - (c) a court order relating to a supervised interest:
 - (d) this Act:
 - (e) the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
-- (f) [Part 5D](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989:
+- (f) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
 - (g) the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364):
 - (h) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
 - (i) the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
@@ -174,6 +174,14 @@ The purpose of this Act is to protect the interests of security holders, and of 
 - (b) varying or removing a condition previously imposed on the licence.
 
 (2) Unless the context otherwise requires, a term or expression that is defined in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (in relation to securities) or the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (in relation to retirement villages) and used, but not defined, in this Act has the same meaning as in those Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **deposit taker**: replaced, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 4(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 4(1) **licensee obligation** paragraph (f): replaced, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM2651164"></a>
 
@@ -1695,13 +1703,15 @@ This is a reprint of the Securities Trustees and Statutory Supervisors Act 2011 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
