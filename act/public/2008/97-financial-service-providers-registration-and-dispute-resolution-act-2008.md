@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 May 2014
 
 **Assent:** 29 September 2008
 
@@ -462,11 +462,12 @@ A person is qualified to be registered as a financial service provider if—
 - (d) contain, or be accompanied by, any other prescribed information or documents; and
 - (e) be accompanied by the prescribed fee or levy (if any).
 
-(2) If the application relates to a licensed service, it must be accompanied by any information required, by or under the licensing enactment, to become a licensed provider.
+(2) If the application relates to a licensed service, it must be accompanied by any information required, by or under the licensing enactment, to become a licensed provider, unless otherwise agreed by the relevant licensing authority and the Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(e): amended, on 1 July 2010, by [section 14(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053647) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 15(2): amended, on 1 May 2014, by [section 91(3)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 15(2): amended, on 1 July 2010, by [section 14(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053647) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -1910,9 +1911,8 @@ This schedule identifies—
 - (b) the persons that each licensing authority licenses, registers, authorises, or otherwise approves to provide a licensed service; and
 - (c) the enactments that require the relevant financial service to be provided only by a person who is licensed, registered, authorised, or otherwise approved by that licensing authority.
 
-|  |  |  |
-| --- | --- | --- |
 | **Licensing authority** | **Licensed provider** | **Enactment** |
+| --- | --- | --- |
 | Financial Markets Authority | Authorised financial advisers and qualifying financial entities | [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |
 | Reserve Bank of New Zealand | Registered banks | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
 | Financial Markets Authority | Licensed trustees in respect of debt securities, licensed statutory supervisors in respect of participatory securities, and licensed unit trustees | [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) |
@@ -1944,6 +1944,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 91(3)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
