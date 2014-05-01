@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 May 2014
 
 Catherine A Tizard, Governor-General
 
@@ -85,6 +85,20 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **full-time course** has the meaning given to it by regulation 2(1) of the Student Allowances Regulations 1998 (SR 1998/277)
 
+**general medical practice** means a medical practice that—
+
+- (a) has a contract to provide services to a primary health organisation; or
+- (b) is a member of a primary health organisation
+
+**health practitioner** means a person who—
+
+- (a) is registered under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) with the relevant authority; and
+- (b) is working within the scope of his or her practice; and
+- (c) is providing general medical services; and
+- (d) is a person—
+  - (i) employed by, or contracted to, a general medical practice; or
+  - (ii) employed by, or contracted to, a primary health organisation to work as a member of a general medical practice
+
 **high use health card** means a high use health card issued under [regulation 18](#DLM177303)
 
 **income** has the meaning given to it by section 3(1) of the Social Security Act 1964 (except where it is used in the term net income)
@@ -96,7 +110,15 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - (a) being married to a spouse (subject to [regulations 3(b)](#DLM176689) and [22(2)](#DLM177316)); or
 - (b) being in a civil union with a civil union partner
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+**medical practitioner** means a health practitioner who—
+
+- (a) is registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine or deemed to be so registered; and
+- (b) is working within the scope of his or her practice; and
+- (c) is providing general medical services; and
+- (d) is a person—
+  - (i) employed by, or contracted to, a general medical practice; or
+  - (ii) employed by, or contracted to, a primary health organisation to work as a member of a general medical practice; or
+  - (iii) providing general medical services in accordance with a notice issued by the Minister under [section 88](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203896) of the New Zealand Public Health and Disability Act 2000
 
 **net income** means net income as defined in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and includes—
 
@@ -119,11 +141,13 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **pharmacist** means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by [section 114(5)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy
 
+**primary health organisation** means a primary health organisation that has signed a primary health organisation services agreement for the delivery of primary health care with a district health board
+
 **provider** means a provider of services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
 **recognised course of study** has the meaning given to it by regulation 2(1) of the Student Allowances Regulations 1998 (SR 1998/277)
 
-**residential care disability services** has the meaning given to it in section 3(1) of the Social Security Act 1964
+**residential care disability services** has the meaning given to it in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
 
 **service agreement** has the meaning given to it by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Act; and includes an arrangement that is enforceable under [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Act
 
@@ -173,11 +197,13 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **family credit income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **family credit income** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **family income**: substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **general medical practice**: inserted, on 1 May 2014, by [regulation 4(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
+- Regulation 2(1) **health practitioner**: inserted, on 1 May 2014, by [regulation 4(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 2(1) **income year**: revoked, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **licensed hospital**: substituted, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Regulation 2(1) **married or partnered**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **married person**: revoked, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2(1) **medical practitioner**: replaced, on 1 May 2014, by [regulation 4(2)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 2(1) **net income**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **net income** paragraph (a): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Regulation 2(1) **net income** paragraph (d): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -188,6 +214,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **Part KD credit**: revoked, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **partner**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2(1) **primary health organisation**: inserted, on 1 May 2014, by [regulation 4(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 2(1) **provider**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 2(1) **service agreement**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 2(1) **single**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -646,24 +673,7 @@ fails to comply with any requirement made by the Director-General under subclaus
 
 In this Part, unless the context otherwise requires,—
 
-**general medical services**—
-
-- (a) means all proper and necessary services of medical practitioners funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
-- (b) includes services provided in the form of consultations on contraception; but
-- (c) does not include services that are within any of the following classes:
-  - (i) specialist medical services, which are medical services that involve the application of special skill and experience of a degree or kind that general medical practitioners as a class cannot reasonably be expected to possess:
-  - (ii) maternity services:
-  - (iii) medical services provided by any medical practitioner to his or her dependants or his or her spouse or partner or the dependants of his or her spouse or partner:
-  - (iv) medical services provided by any medical practitioner under an agreement made by that medical practitioner with a friendly society or branch registered under the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
-  - (v) medical services involved in, or incidental to, the extraction of teeth by a medical practitioner:
-  - (vi) medical services in respect of laboratory diagnostic services:
-  - (vii) medical services that are diagnostic imaging services:
-  - (viii) medical services provided by means of advice given by telephone, telegram, or letter, except in circumstances specifically approved by the Ministry of Health:
-  - (ix) medical services not provided by a medical practitioner in person:
-  - (x) medical services provided otherwise than in an emergency in any place of work (within the meaning given to that term by the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)) to any employee there and provided pursuant to an arrangement made by or on behalf of the medical practitioner with the employer of the person in receipt of those services or the agent of the employer:
-  - (xi) medical services that consist only of the administration of a vaccine funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
-
-**general practitioner** means a medical practitioner whose scope of practice includes the provision of general medical services
+**general medical services** means all proper and necessary services of medical practitioners and other health practitioners to maintain and restore health that are funded under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) or [88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (whether those medical services are described in those terms or in any other terms in the relevant funding agreement or instrument)
 
 **geriatric services** means those services designated as such by the Director-General of Health for the treatment of conditions related to, or arising from, ageing, including mental disorders arising from degenerative conditions associated with ageing
 
@@ -687,31 +697,38 @@ In this Part, unless the context otherwise requires,—
 
 **patient** means a person for the time being maintained in a licensed hospital for the purpose of receiving medical treatment
 
+**pharmacist** means a health practitioner who—
+
+- (a) is registered with the Pharmacy Council established by [section 114(5)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy or deemed to be so registered; and
+- (b) is working within the scope of his or her practice; and
+- (c) is providing general medical services; and
+- (d) is a person—
+  - (i) employed by, or contracted to, a general medical practice; or
+  - (ii) employed by, or contracted to, a primary health organisation to work as a member of a general medical practice
+
 **psychopaedic services** means those services designated as such by the Director-General of Health for the care and treatment of persons with intellectual disabilities
 
 **qualifying medical services**—
 
-- (a) means general medical services provided by a general practitioner that are funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), or for which the patient, or some other person is charged; but
+- (a) means general medical services provided by a medical practitioner or other health practitioner that are funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), or for which the patient, or some other person is charged; but
 - (b) does not include treatment paid for (in whole or in part) under the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **scope of practice** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17 **general medical services** paragraph (a): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Regulation 17 **general medical services** paragraph (c)(i): substituted, on 1 February 1999, by [regulation 11(2)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271846) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 17 **general medical services** paragraph (c)(iii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 17 **general medical services** paragraph (c)(viii): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Regulation 17 **general medical services** paragraph (c)(xi): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Regulation 17 **general practitioner**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 17 **general medical services**: replaced, on 1 May 2014, by [regulation 5(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
+- Regulation 17 **general practitioner**: revoked, on 1 May 2014, by [regulation 5(2)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 17 **geriatric services**: amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 17 **maternity services** paragraph (b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 17 **maternity services** paragraph (c): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 17 **medical treatment**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 17 **mental health services**: amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 17 **midwife**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 17 **pharmacist**: inserted, on 1 May 2014, by [regulation 5(3)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 17 **psychopaedic services**: amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 17 **qualifying medical services**: substituted, on 1 February 1999, by [regulation 11(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271846) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
+- Regulation 17 **qualifying medical services** paragraph (a): amended, on 1 May 2014, by [regulation 5(4)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 17 **qualifying medical services** paragraph (a): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 17 **qualifying medical services** paragraph (b): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Regulation 17 **registered midwife**: revoked, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -740,12 +757,13 @@ The Director-General may from time to time, on application, issue any eligible p
 
 Every application for the issue of a high use health card shall be in such form as the Director-General from time to time determines, and shall—
 
-- (a) be dated and signed by a general practitioner for the applicant, and the applicant (or the parent or guardian of the applicant, if the applicant is a dependent child); and
+- (a) be dated and signed by a medical practitioner for the applicant, and the applicant (or the parent or guardian of the applicant, if the applicant is a dependent child); and
 - (b) have attached to it receipts or other evidence acceptable to the Director-General showing that, in the period of 12 months immediately preceding the date of the application, the applicant has received qualifying medical services for a particular medical condition or particular medical conditions on not less than 12 specified dates; and
 - (c) have incorporated in it, or attached to it, such particulars and information as the Director-General requires showing, to the Director-General's satisfaction, that the applicant is suffering from the medical condition or medical conditions to which paragraph (b) refers.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20(a): amended, on 1 May 2014, by [regulation 6](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958622) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 20(b): substituted, on 1 February 1994, by regulation 11 of the Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
 
 </details>
@@ -757,8 +775,8 @@ Every application for the issue of a high use health card shall be in such form 
 A cardholder may use the high use health card issued to that person for 1 or more of the following purposes:
 
 - (a) to provide evidence to the department or a pharmacist that the cardholder has been issued with the card and has been assigned any identifying number that has been endorsed on the card:
-- (b) to provide evidence to the Ministry of Health or Health Benefits Limited or any medical practitioner or any specialist or any pharmacist or any district health board or any licensed hospital or any provider, or an employee of any such person, that the cardholder is eligible for a high use health card:
-- (c) to provide evidence to the Ministry of Health or Health Benefits Limited or any medical practitioner or any specialist or any pharmacist or any hospital or any provider, or an employee of any such person, that the cardholder is eligible for—
+- (b) to provide evidence to the Ministry of Health or Health Benefits Limited or any medical practitioner or other health practitioner or any specialist or any pharmacist or any district health board or any licensed hospital or any provider, or an employee of any such person, that the cardholder is eligible for a high use health card:
+- (c) to provide evidence to the Ministry of Health or Health Benefits Limited or any medical practitioner or other health practitioner or any specialist or any pharmacist or any hospital or any provider, or an employee of any such person, that the cardholder is eligible for—
   - (i) any 1 or more qualifying medical services; or
   - (ii) any exemption from a charge or part of a charge for any 1 or more such services; or
   - (iii) any prescribed maximum amount of charge applicable to persons of the class or classes of which the cardholder forms part, in relation to any 1 or more such services:
@@ -767,7 +785,9 @@ A cardholder may use the high use health card issued to that person for 1 or mor
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 July 1999, by [regulation 4](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285610) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
+- Regulation 20A(b): amended, on 1 May 2014, by [regulation 7](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958624) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 20A(b): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 20A(c): amended, on 1 May 2014, by [regulation 7](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958624) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 20A(c): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -932,6 +952,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958631) (LI 2014/106)
 
 [Health Entitlement Cards Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/33-health-entitlement-cards-amendment-regulations-2014.md) (LI 2014/33)
 
