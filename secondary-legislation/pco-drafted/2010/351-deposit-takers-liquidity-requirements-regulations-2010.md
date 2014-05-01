@@ -10,7 +10,9 @@ gazetted: "2010-10-07"
 
 # Deposit Takers (Liquidity Requirements) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/351/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/351/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2014
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -20,7 +22,19 @@ At Wellington this 4th day of October 2010
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Pursuant to [section 157Z](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607378) of the Reserve Bank of New Zealand Act 1989, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance given in accordance with a recommendation of the Reserve Bank of New Zealand made after consultation in accordance with [section 157E](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607349) and taking into account the principles in [section 157F](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607350) of that Act, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Reserve Bank of New Zealand.
+
+Pursuant to [section 39](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919042) of the Non-bank Deposit Takers Act 2013, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance given in accordance with a recommendation of the Reserve Bank of New Zealand made after consultation in accordance with [section 76](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919102) and taking into account the principles in [section 8](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918997) of that Act, makes the following regulations.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 **Regulations**
 
@@ -35,6 +49,18 @@ These regulations are the Deposit Takers (Liquidity Requirements) Regulations 20
 #### 2 Commencement
 
 These regulations come into force on 1 December 2010.
+
+<a id="DLM6100807"></a>
+
+#### 2A Interpretation
+
+In these regulations, **deposit taker** means a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3245412"></a>
 
@@ -51,18 +77,24 @@ These regulations come into force on 1 December 2010.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3245414"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations require liquidity requirements to be included in the trust deeds of non-bank deposit takers. The regulations come into force on 1 December 2010. This is the date on which the governance requirements in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) relating to deposit takers, and the [Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010](167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md#DLM3032712), come into force.
-
-The liquidity requirements in trust deeds must include at least 1 quantitative liquidity requirement. Quantitative liquidity requirements must take into account the liquidity of both the deposit taker and any borrowing group of which it is part, and be appropriate to the deposit taker's business and the business of any borrowing group of which it is part.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 October 2010.
 
-These regulations are administered by the Reserve Bank of New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Deposit Takers (Liquidity Requirements) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
