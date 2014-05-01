@@ -10,9 +10,9 @@ gazetted: "1981-09-22"
 
 # Family Proceedings Rules 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 1 May 2014
 
 David Beattie, Governor-General
 
@@ -208,6 +208,12 @@ SR 1969/262 r 8
 
 ## Part 3 Counselling
 
+<details><summary>Amendment history</summary>
+
+- Part 3: revoked, on 1 May 2014, by [rule 4](../2014/85-family-proceedings-amendment-rules-2014.md#DLM6003518) of the Family Proceedings Amendment Rules 2014 (LI 2014/85).
+
+</details>
+
 <a id="DLM76037"></a>
 
 #### 9 Counselling
@@ -224,7 +230,13 @@ SR 1969/262 r 8
 
 #### 10 Summons to attend counselling or mediation
 
-Every summons issued under [section 17](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40223) of the Family Proceedings Act 1980 shall be in [form FP 5](#DLM76560).
+<details><summary>Amendment history</summary>
+
+- Rule 10: revoked, on 1 May 2014, by [rule 4](../2014/85-family-proceedings-amendment-rules-2014.md#DLM6003518) of the Family Proceedings Amendment Rules 2014 (LI 2014/85).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM76040"></a>
 
@@ -1795,31 +1807,11 @@ Where pursuant to [section 121](../../../act/public/1980/94-family-proceedings-a
 
 [r 10](#DLM76039)
 
-[Section 17](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40223), Family Proceedings Act 1980
+<details><summary>Amendment history</summary>
 
-###### (General heading—Form FP 6)
+- Schedule 1 form FP 5: revoked, on 1 May 2014, by [rule 5(1)](../2014/85-family-proceedings-amendment-rules-2014.md#DLM6003519) of the Family Proceedings Amendment Rules 2014 (LI 2014/85).
 
-**To** \[*full name*\], of \[*address*\], \[*occupation*\].
-
-The counsellor to whom you were referred has reported that you have failed to comply with a letter sent to you by post requesting you to attend before the counsellor at \[*time*\] on \[*date*\] at \[*place*\]. \[*In the case of a request under [section 11(1)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40094) of the Family Proceedings Act 1980 to attend before a counsellor*.\]
-
-***or***
-
-You have failed to comply with a letter sent to you by post requesting you to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\]. \[*In the case of a request under [section 13(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40209) of the Family Proceedings Act 1980 to attend a mediation conference*.\]
-
-**You are summoned** to attend before the counsellor at \[*time*\] on \[*date*\] at \[*place*\] (*or* to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\]).
-
-\*You are required to bring with you and produce \[*specify what is to be produced*\].
-
-If, without sufficient cause, you refuse or neglect to attend or to produce anything which you are required to produce, you may be prosecuted and fined.
-
-Judge:
-
-Date:
-
-|  |
-| --- |
-| \*Delete if not applicable. |
+</details>
 
 <a id="DLM76562"></a>
 
@@ -2030,8 +2022,6 @@ I say:
 
 \[*Set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-I request the Registrar of the court to arrange a mediation conference to discuss this matter. \[*Delete if not applicable*.\]
-
 Signature of applicant:
 
 Date:
@@ -2076,7 +2066,8 @@ A duly completed information sheet ([form FP 7](#DLM76564)) may be necessary wit
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 15 heading: amended, on 1 July 2005, by [rule 11(a)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326091) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Schedule 1 form FP 15 heading: amended, on 1 July 2005, by [rule 11(a)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326091) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Schedule 1 form FP 15: amended, on 1 May 2014, by [rule 5(2)](../2014/85-family-proceedings-amendment-rules-2014.md#DLM6003519) of the Family Proceedings Amendment Rules 2014 (LI 2014/85).
 
 </details>
 
@@ -2428,8 +2419,6 @@ I say, in answer to the applicant,—
 
 I claim, in reply to the application, the following relief: \[*specify orders or other relief sought. See [section 168](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41855), Family Proceedings Act 1980*\].
 
-I request the Registrar of the court to arrange a mediation conference to discuss this matter. \[*Delete if not applicable.*\]
-
 Respondent:
 
 Date:
@@ -2450,6 +2439,7 @@ This notice is filed by \[*specify*\], whose address for service is at \[*specif
 
 - Schedule 1 form FP 22 heading: amended, on 1 July 2005, by [rule 11(e)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326091) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 - Schedule 1 form FP 22 heading: amended, on 1 July 1995, by rule 33 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 22: amended, on 1 May 2014, by [rule 5(3)](../2014/85-family-proceedings-amendment-rules-2014.md#DLM6003519) of the Family Proceedings Amendment Rules 2014 (LI 2014/85).
 
 </details>
 
@@ -4106,6 +4096,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Proceedings Amendment Rules 2014](../2014/85-family-proceedings-amendment-rules-2014.md#DLM6003510) (LI 2014/85)
 
 [Family Proceedings Amendment Rules (No 2) 2013](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645712) (SR 2013/415)
 
