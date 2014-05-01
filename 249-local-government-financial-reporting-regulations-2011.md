@@ -10,9 +10,9 @@ gazetted: "2011-07-14"
 
 # Local Government (Financial Reporting) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/249-local-government-financial-reporting-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/249-local-government-financial-reporting-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/249-local-government-financial-reporting-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/249/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/249-local-government-financial-reporting-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/249-local-government-financial-reporting-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/249-local-government-financial-reporting-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/249/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2014
+**Version as at:** 1 May 2014
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Financial Reporting) Regulations 2011: revoked, on 1 May 2014, by [regulation 25](../2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md#DLM5994339) of the Local Government (Financial Reporting and Prudence) Regulations 2014 (LI 2014/76).
+
+</details>
 
 Pursuant to [section 259(1)(da) and (db)](../../../act/public/2002/84-local-government-act-2002.md#DLM174083) of the Local Government Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -252,10 +258,6 @@ These regulations do not apply to—
 
 \[*Include the information specified in [clause 15(3) to (5)](../../../act/public/2002/84-local-government-act-2002.md#DLM3419224) of Schedule 10 of the Local Government Act 2002 where relevant.*\]
 
-<a id="DLM3874365"></a>
-
-## Schedule
-
 <a id="DLM3869213"></a>
 
 ### 3 Funding impact statement for annual plan (whole of council)
@@ -439,5 +441,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government (Financial Reporting and Prudence) Regulations 2014 (LI 2014/76): [regulation 25](../2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md#DLM5994339)
 
 [Local Government (Financial Reporting) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/468-local-government-financial-reporting-amendment-regulations-2013.md) (SR 2013/468)
