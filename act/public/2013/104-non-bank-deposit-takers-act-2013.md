@@ -9,11 +9,19 @@ assent: "2013-12-03"
 
 # Non-bank Deposit Takers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2013-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2014
 
 **Assent:** 3 December 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Reserve Bank of New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,6 +43,12 @@ This Act is the Non-bank Deposit Takers Act 2013.
 (2) One or more Orders in Council may be made under subsection (1) appointing different dates for different provisions (and in this subsection **provision** includes any item, or any part of an item, in [Schedule 4](#DLM5742525)).
 
 (3) Subsections (2) and (4) of [section 91](#DLM3919125) come into force on the date that is 1 year after the date on which [section 11](#DLM3919001) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(a): this Act (except section 91(2) and (4), and sections 94–101) brought into force, on 1 May 2014, by the [Non-bank Deposit Takers Act Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/14-non-bank-deposit-takers-act-commencement-order-2014.md#DLM5905609) (LI 2014/14).
+
+</details>
 
 <a id="DLM3918920"></a>
 
@@ -1682,7 +1696,7 @@ An obligation imposed on a person by any other Act or instrument does not preven
 
 (1) An exemption granted under [section 157G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989 that is in force immediately before this section comes into force—
 
-- (a) continues in force as if it were granted under [section 70](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200342) of this Act; and
+- (a) continues in force as if it were granted under [section 70](#DLM3919094) of this Act; and
 - (b) may be amended or revoked as if it were granted under that section.
 
 (2) Any amendment to or revocation of the following exemption notices granted under [section 157G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989 must be treated as being an amendment to or revocation of a class exemption, and therefore be treated in accordance with [section 71(2)](#DLM3919095):
@@ -1745,11 +1759,11 @@ Can be brought into force earlier by OIC (see s 2)
 > | --- | --- | --- |
 > | Reserve Bank of New Zealand | Licensed NBDTs | Non-bank Deposit Takers Act 2013 |
 
-2018-10-01
+2015-05-01
 
 [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
-s 91(2) & (4) come into force 1 year after s 11 comes into force (1 October 2017 unless brought into force earlier by OIC). See s 2(3).
+s 91(2) & (4) come into force 1 year after s 11 comes into force (1 May 2014 by LI 2014/14). See s 2(3).
 
 OIC SR 2014/14 2014-05-01
 
@@ -1796,11 +1810,11 @@ Can be brought into force earlier by OIC (see s 2)
 
 [Sections 95 to 101](#DLM5742504) amend this Act.
 
-2017-10-01
+OIC LI 2014/321 2014-12-01
 
 [Non-bank Deposit Takers Act 2013](#DLM3918902)
 
-Can be brought into force earlier by OIC (see s 2)
+Brought into force at any early date by OIC
 
 <a id="DLM5742504"></a>
 
@@ -2262,7 +2276,7 @@ Enacting statement: omit “section 157E” and substitute “section 76”.
 
 Enacting statement: omit “section 157F” and substitute “section 8”.
 
-New regulation 2A: insert after [regulation 1](../../../secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md#DLM3245410):
+New regulation 2A: insert after [regulation 2](../../../secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md#DLM3245411):
 
 > #### 2A Interpretation
 >
@@ -2320,16 +2334,20 @@ Paragraph (g) of the definition of **licensee obligation** in [section 4(1)](../
 
 .
 
-**Legislative history**
+**Reprints notes**
 
-2011-08-03 Introduction (Bill 312–1)
+### 1 General
 
-2011-08-10 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Non-bank Deposit Takers Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-05-31 Report of the Finance and Expenditure Committee (Bill 312–2)
+### 2 Legal status
 
-2013-11-19 Committee of the whole House, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-12-03 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Reserve Bank of New Zealand.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Non-bank Deposit Takers Act Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/14-non-bank-deposit-takers-act-commencement-order-2014.md#DLM5905609) (LI 2014/14)
