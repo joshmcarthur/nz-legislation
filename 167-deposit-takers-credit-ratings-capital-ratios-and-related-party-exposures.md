@@ -10,7 +10,9 @@ gazetted: "2010-06-24"
 
 # Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/167/en/2010-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/167/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2014
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 21st day of June 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [sections 157B](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607317), [157K](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607356), [157S](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607369), [157V](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607373), and [157ZY](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607410) of the Reserve Bank of New Zealand Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance given in accordance with a recommendation of the Reserve Bank of New Zealand made after consultation in accordance with [section 157E](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607349) and taking into account the principles in [section 157F](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607350) of that Act, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Reserve Bank of New Zealand.
+
+Pursuant to [sections 24](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919020), [33](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919034), [36](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919038), and [74](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919100) of the Non-bank Deposit Takers Act 2013, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance given in accordance with a recommendation of the Reserve Bank of New Zealand made after consultation in accordance with [section 76](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919102) and taking into account the principles in [section 8](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918997) of that Act, makes the following regulations.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 **Regulations**
 
@@ -46,9 +60,9 @@ These regulations come into force on 1 December 2010.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act**  means the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**Act** means the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902)
 
-**asset sale with recourse**, in relation to a deposit taker or member of the borrowing group, means an asset sale where, under the terms of the sale, the deposit taker or member of the borrowing group has an obligation to assume or retain a risk in relation to the asset sold
+**asset sale with recourse**, in relation to a deposit taker or guaranteeing subsidiary, means an asset sale where, under the terms of the sale, the deposit taker or guaranteeing subsidiary has an obligation to assume or retain a risk in relation to the asset sold
 
 **book value**, in relation to an item, means—
 
@@ -57,24 +71,26 @@ These regulations come into force on 1 December 2010.
 
 **consolidated basis** means the basis set out in [regulation 5](#DLM3031912)
 
-**credit rating** means a rating of a deposit taker's creditworthiness that complies with [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act
+**credit rating** means a rating of a deposit taker's creditworthiness that complies with [section 23](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919019) of the Act
 
-**direct credit substitute**, in relation to a deposit taker or member of the borrowing group,—
+**deposit taker** means a licensed NBDT as defined in the Act
 
-- (a) means an off-balance sheet exposure that carries the same credit risk to the deposit taker or member of the borrowing group as a direct extension of credit by the deposit taker or member of the borrowing group; and
+**direct credit substitute**, in relation to a deposit taker or guaranteeing subsidiary,—
+
+- (a) means an off-balance sheet exposure that carries the same credit risk to the deposit taker or guaranteeing subsidiary as a direct extension of credit by the deposit taker or guaranteeing subsidiary; and
 - (b) includes (without limitation)—
   - (i) a bill of exchange; and
   - (ii) a letter of credit serving as a financial guarantee for a loan; and
-  - (iii) a guarantee of a financial obligation given by the deposit taker or member of the borrowing group; but
+  - (iii) a guarantee of a financial obligation given by the deposit taker or guaranteeing subsidiary; but
 - (c) does not include a loan commitment
 
 **exchange rate contract** has the meaning set out in [regulation 27(3)](#DLM3031916)
 
-**forward asset purchase**, in relation to a deposit taker or member of the borrowing group, means a commitment by the deposit taker or member of the borrowing group to purchase on a specified future date a loan, security, or other asset from another party
+**forward asset purchase**, in relation to a deposit taker or guaranteeing subsidiary, means a commitment by the deposit taker or guaranteeing subsidiary to purchase on a specified future date a loan, security, or other asset from another party
 
 **generally accepted accounting practice** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
-**group member** has the meaning set out in [regulation 4(1)(a)](#DLM3031919)
+**holding company** means a company that has subsidiaries; and a company is another company's holding company if, but only if, that other company is its subsidiary
 
 **independent valuer** means a person who is not associated (whether directly or indirectly) with a person who has an interest in the property for which a valuation is made and who is—
 
@@ -122,13 +138,11 @@ These regulations come into force on 1 December 2010.
 - (a) a co-operative company as defined in [section 2](../../../act/public/1996/24-co-operative-companies-act-1996.md#DLM376816) of the Co-operative Companies Act 1996:
 - (b) a credit union as defined in [section 2](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982
 
-**related party** has the meaning set out in [regulation 4](#DLM3031919)
+**related party** has the meaning set out in [section 6](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918991) of the Act
 
 **residential mortgage loan** means a loan secured by a mortgage over a residential property used primarily for residential purposes either by the mortgagor or by a tenant of the mortgagor
 
 **sub-participation** has the meaning set out in [regulation 20(2)](#DLM3031932)
-
-**substantial interest** has the meaning set out in [regulation 4(3)](#DLM3031919).
 
 (2) In these regulations, unless the context otherwise requires, a reference to a financial statement means a financial statement prepared in accordance with generally accepted accounting practice.
 
@@ -136,61 +150,34 @@ These regulations come into force on 1 December 2010.
 
 (4) Any term or expression that is used in these regulations, but not defined in the [Act](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) or these regulations, and that has a meaning according to generally accepted accounting practice has the same meaning in these regulations.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **Act**: replaced, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **asset sale with recourse**: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **credit rating**: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **deposit taker**: inserted, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **direct credit substitute**: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **direct credit substitute** paragraph (a): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **direct credit substitute** paragraph (b)(iii): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **forward asset purchase**: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **group member**: repealed, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **holding company**: inserted, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **related party**: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 3(1) **substantial interest**: repealed, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
+
 <a id="DLM3031919"></a>
 
 #### 4 Definition of related party
 
-(1) The purpose of subclauses (2) and (3) is to restate the statutory definition of related party of a deposit taker in [section 157B](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607317) of the Act, and to declare some additional classes of persons to be related parties for the purposes of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Act with the following effect:
+<details><summary>Amendment history</summary>
 
-- (a) if the deposit taker is part of a borrowing group, persons who are related to any member of the borrowing group (a **group member**) are also treated as related parties of the deposit taker; and
-- (b) the following classes of persons are also related parties:
-  - (i) persons in which the deposit taker or a group member has a substantial interest (*see* subclause (2)(f)):
-  - (ii) sister entities of the deposit taker or of a group member (*see* subclause (2)(g)):
-  - (iii) persons with which the deposit taker or a group member (or a person with a substantial interest in the deposit taker or group member) have inter-locking boards (*see* subclause (2)(h)).
+- Regulation 4: revoked, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-(2) For the purposes of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Act, a person (**A**) is a **related party** of a deposit taker if—
+</details>
 
-**Directors and senior office holders and their relatives**
-
-- (a) A is a director of the deposit taker or of a group member:
-- (b) A is a senior office holder of the deposit taker or of a group member:
-- (c) A is a relative of a director or senior office holder of the deposit taker or of a group member:
-
-**Subsidiaries**
-
-- (d) A is a subsidiary of the deposit taker or of a group member:
-
-**Persons having substantial interest in deposit taker or group member**
-
-- (e) A has a substantial interest in the deposit taker or a group member:
-
-**Entities in which deposit taker or group member has substantial interest and sister entities**
-
-- (f) the deposit taker or a group member has a substantial interest in A:
-- (g) another person with a substantial interest in the deposit taker or a group member has a substantial interest in A:
-
-  **Example**
-
-  **Example**
-
-  If a company (**X co**) that owns 10% of the shares in a deposit taker also owns 10% of the shares in another entity (**Y co**), then X co is a related party of the deposit taker under paragraph (e) and Y co is a related party of the deposit taker under paragraph (g).
-
-**Entities with interlocking boards**
-
-- (h) 40% or more of A’s governing body are the same persons as 40% or more of the governing body of the deposit taker or of a group member (or of another person that has a substantial interest in the deposit taker or of a group member).
-
-(3) In this regulation, a person (**X**) has a **substantial interest** in another person (**an entity**) if—
-
-- (a) the entity is a company and X—
-  - (i) owns, or in any way has the power to control (whether directly or indirectly), or has the right to acquire, 10% or more of the ordinary shares of the entity; or
-  - (ii) owns, or in any way has the power to control (whether directly or indirectly), or has the right to acquire, 10% or more of the voting rights of the entity; or
-  - (iii) has, by any other means, 10% or more of the control of the entity:
-- (b) the entity is not a company and X—
-  - (i) is in a position to control (whether directly or indirectly) 10% or more of the voting rights in relation to the entity; or
-  - (ii) has, by any other means, 10% or more of the control of the entity:
-- (c) X has control (whether directly or indirectly) or significant influence over 25% or more of the composition of the governing body of the entity.
-
-(4) Subclause (1) is intended only as a guide to the general scheme and effect of this regulation.
+*\[Revoked\]*
 
 <a id="DLM3031912"></a>
 
@@ -200,8 +187,14 @@ These regulations come into force on 1 December 2010.
 
 (2) If a calculation is made on a consolidated basis for a borrowing group, then—
 
-- (a) no member of that borrowing group is a related party of the relevant deposit taker for the purposes of the calculation (despite [regulation 4(2)](#DLM3031919)); and
+- (a) no member of that borrowing group is a related party of the relevant deposit taker for the purposes of the calculation (despite the definition of related party); and
 - (b) the calculation is only required to be made on the consolidated basis specified in subclause (1) (rather than on a solo basis for the deposit taker as well as on that consolidated basis).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(a): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3032777"></a>
 
@@ -211,7 +204,13 @@ These regulations come into force on 1 December 2010.
 
 #### 6 Requirements for credit ratings
 
-For the purposes of [section 157I(a)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act, the current rating of a deposit taker's creditworthiness given by an approved rating agency must be a local currency (New Zealand dollar), long-term, issuer rating.
+For the purposes of [section 23(1)(a)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919019) of the Act, the current rating of a deposit taker's creditworthiness given by an approved rating agency must be a local currency (New Zealand dollar), long-term, issuer rating.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3032779"></a>
 
@@ -271,9 +270,7 @@ For the purposes of [section 157I(a)](../../../act/public/1989/157-reserve-bank-
 
 (1) Capital must be calculated in accordance with the following formula:
 
-|  |
-| --- |
-| gross capital – deductions |
+gross capital − deductions
 
 (2) In the formula in subclause (1), **gross capital** is—
 
@@ -296,7 +293,7 @@ For the purposes of [section 157I(a)](../../../act/public/1989/157-reserve-bank-
 - (b) future tax benefits and deferred tax assets:
 - (c) share capital in, and subordinated loans to, related parties:
 - (d) share capital in, and subordinated loans to, other financial institutions or holding companies of other financial institutions (whether held directly or indirectly):
-- (e) unrealised gains and losses on liabilities designated at fair value through profit and loss that arise from changes in the deposit taker's or member of the borrowing group's own credit risk:
+- (e) unrealised gains and losses on liabilities designated at fair value through profit and loss that arise from changes in the deposit taker's or guaranteeing subsidiary's own credit risk:
 - (f) any fair value gain that relates to a financial instrument where—
   - (i) fair value is determined in whole or in part using a valuation technique based on assumptions that are not supported by prices from observable current market transactions in the same instrument; or
   - (ii) fair value is not based on observable market data; or
@@ -319,6 +316,12 @@ For the purposes of [section 157I(a)](../../../act/public/1989/157-reserve-bank-
 
 - (a) 25% of capital, if a deposit taker is not a qualifying mutual; and
 - (b) 50% of capital, if a deposit taker is a qualifying mutual.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3)(e): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 ### Calculation of risk-weighted amount for credit risk
 
@@ -381,7 +384,13 @@ A deposit taker must calculate its risk-weighted amount for credit risk by aggre
 - (a) the person and the issuer or rated counterparty are in the same group of companies; or
 - (b) the person and the issuer or rated counterparty are directly or indirectly under the control of the same persons.
 
-(5) In subclause (4)(a), **group of companies** means a holding company and its subsidiaries within the meaning of [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
+(5) In subclause (4)(a), **group of companies** means a holding company and its subsidiaries.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(5): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3031991"></a>
 
@@ -399,24 +408,28 @@ A deposit taker must calculate its risk-weighted amount for credit risk by aggre
 
 (1) For the purpose of classifying a residential mortgage loan or other loan secured by first mortgage over land, buildings, or both (to avoid doubt, not including a property development loan, *see* [regulation 17](#DLM3031970)), the loan-to-valuation ratio must be calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-|  | loan value | × 100 |
-| property value |  |  |
+(loan value ÷ property value) × 100
 
 (2) In the formula in subclause (1), **loan value**,—
 
 - (a) in relation to a residential mortgage loan, is the total amount of—
   - (i) all claims secured by way of first mortgage over the residential property; and
-  - (ii) subsequent claims of the deposit taker or members of the borrowing group (if the deposit taker is part of a borrowing group) that are secured over the residential property:
+  - (ii) subsequent claims of the deposit taker or guaranteeing subsidiaries (if the deposit taker is part of a borrowing group) that are secured over the residential property:
 - (b) in relation to other loans secured by first mortgage over land, buildings, or both, is the total amount of—
   - (i) all claims secured by way of first mortgage over the land, buildings, or both; and
-  - (ii) subsequent claims of the deposit taker or members of the borrowing group (if the deposit taker is part of a borrowing group) that are secured over the same land, buildings, or both.
+  - (ii) subsequent claims of the deposit taker or guaranteeing subsidiaries (if the deposit taker is part of a borrowing group) that are secured over the same land, buildings, or both.
 
 (3) In the formula in subclause (1), **property value**,—
 
 - (a) in relation to a residential mortgage loan, is the value of the residential property determined under a deposit taker’s property valuation policy:
 - (b) in relation to other loans secured by first mortgage over land, buildings, or both, is the value of the land, buildings, or both, determined under a deposit taker’s property valuation policy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2)(a)(ii): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 16(2)(b)(ii): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3031970"></a>
 
@@ -424,16 +437,13 @@ A deposit taker must calculate its risk-weighted amount for credit risk by aggre
 
 (1) For the purpose of classifying a property development loan, the loan-to-valuation ratio must be calculated using the formula—
 
-|  |  |
-| --- | --- |
-| loan value | × 100 |
-| present value of the property |  |
+(loan value ÷ present value of the property) × 100
 
 (2) In the formula in subclause (1),—
 
 - (a) **loan value** is the total amount of—
   - (i) all claims secured by way of first mortgage over the land, buildings, or both; and
-  - (ii) subsequent claims of the deposit taker or members of the borrowing group (if the deposit taker is part of a borrowing group) that are secured over the same land, buildings, or both:
+  - (ii) subsequent claims of the deposit taker or guaranteeing subsidiaries (if the deposit taker is part of a borrowing group) that are secured over the same land, buildings, or both:
 - (b) **present value of the property** is calculated using the formula—
 
   value × (1 − time to maturity × 0.12)
@@ -443,16 +453,19 @@ A deposit taker must calculate its risk-weighted amount for credit risk by aggre
 - (a) **value** is the net realisable value of the land and buildings at completion as determined by an independent valuer in accordance with the deposit taker's property valuation policy:
 - (b) **time to maturity** is the expected time to maturity of the credit exposure, in years (including part-years, expressed as a decimal), as at the date of calculation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(a)(ii): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
+
 <a id="DLM3031996"></a>
 
 #### 18 How to determine loan-to-valuation ratio for purpose of classifying loans secured over qualifying moveable machinery
 
 (1) For the purpose of classifying a first ranking loan secured over qualifying moveable machinery in respect of which a financing statement has been registered and perfected under the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599), the loan-to-valuation ratio must be calculated using the formula—
 
-|  |  |  |
-| --- | --- | --- |
-|  | loan value | × 100 |
-| property value |  |  |
+(loan value ÷ property value) × 100
 
 (2) In the formula in subclause (1),—
 
@@ -475,26 +488,43 @@ A deposit taker must calculate its risk-weighted amount for credit risk by aggre
 - (h) if the buyer is subject to a trust arrangement, the trustees of that trust are independent of the seller or companies related to the seller both during and after the sale negotiations; and
 - (i) a clean transfer within the meaning of subclause (2) is achieved.
 
-(2) A clean transfer is achieved if, as a result of the transfer, the deposit taker or member of the borrowing group (as applicable)—
+(2) A clean transfer is achieved if, as a result of the transfer, the deposit taker or guaranteeing subsidiary (as applicable)—
 
 - (a) would incur no loss (of interest or principal) in the event of non-performance by the borrower; and
 - (b) reasonably believes that it is not, in any circumstances, required to support the loan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(2): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3031932"></a>
 
 #### 20 Requirements for loans subject to sub-participations to be excluded from calculation of risk-weighted amount for on-balance sheet exposures
 
-(1) A deposit taker may only exclude a loan, or any part of a loan, in respect of which the deposit taker (or member of the borrowing group, as applicable) has entered into a sub-participation from the calculation of its risk-weighted amount for on-balance sheet exposures under [regulation 12](#DLM3031962) if the following requirements are met:
+(1) A deposit taker may only exclude a loan, or any part of a loan, in respect of which the deposit taker (or guaranteeing subsidiary, as applicable) has entered into a sub-participation from the calculation of its risk-weighted amount for on-balance sheet exposures under [regulation 12](#DLM3031962) if the following requirements are met:
 
-- (a) there are no terms or conditions in the underlying loan agreement that would prevent the deposit taker or member of the borrowing group from entering into the sub-participation and all necessary consents have been obtained; and
-- (b) the deposit taker or member of the borrowing group, whether under the terms of the sub-participation agreement or any other agreement or arrangement,—
+- (a) there are no terms or conditions in the underlying loan agreement that would prevent the deposit taker or guaranteeing subsidiary from entering into the sub-participation and all necessary consents have been obtained; and
+- (b) the deposit taker or guaranteeing subsidiary, whether under the terms of the sub-participation agreement or any other agreement or arrangement,—
   - (i) is not under an obligation to assume all or any part of the risk of the sub-participant under the sub-participation in any circumstances; and
   - (ii) has no liability for any losses suffered by the sub-participant under the sub-participation as a result of default by the borrower under the underlying loan agreement; and
-- (c) the sub-participant must have given written acknowledgement to the deposit taker or member of the borrowing group, confirming the matters in paragraph (b); and
-- (d) the deposit taker or member of the borrowing group is not under an obligation to repay any amount to the sub-participant unless and until an equivalent amount is received by the deposit taker or member of the borrowing group under the underlying loan agreement, including if payments under the underlying loan agreement are rescheduled; and
+- (c) the sub-participant must have given written acknowledgement to the deposit taker or guaranteeing subsidiary, confirming the matters in paragraph (b); and
+- (d) the deposit taker or guaranteeing subsidiary is not under an obligation to repay any amount to the sub-participant unless and until an equivalent amount is received by the deposit taker or guaranteeing subsidiary under the underlying loan agreement, including if payments under the underlying loan agreement are rescheduled; and
 - (e) if the sub-participation does not apply to the whole of the underlying loan, the parts of the loan that are subject to the sub-participation must rank equally with the parts of the loan that are not subject to the sub-participation in the event of default by the borrower.
 
-(2) In this regulation, **sub-participation** means a transaction in which a person (the **sub-participant**) places a deposit with the deposit taker or the member of the borrowing group (**A**) in the amount of its participation in respect of a loan (the **underlying loan**) by A to a third party (the **borrower**) on terms under which A's obligation to repay the sub-participant depends on the borrower repaying A under the underlying loan agreement; and **sub-participation agreement** has a corresponding meaning.
+(2) In this regulation, **sub-participation** means a transaction in which a person (the **sub-participant**) places a deposit with the deposit taker or the guaranteeing subsidiary (**A**) in the amount of its participation in respect of a loan (the **underlying loan**) by A to a third party (the **borrower**) on terms under which A's obligation to repay the sub-participant depends on the borrower repaying A under the underlying loan agreement; and **sub-participation agreement** has a corresponding meaning.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 20(1)(a): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 20(1)(b): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 20(1)(c): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 20(1)(d): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Regulation 20(2): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 ### Calculation of amount for market risk and operational risk
 
@@ -504,10 +534,7 @@ A deposit taker must calculate its risk-weighted amount for credit risk by aggre
 
 A deposit taker must calculate its aggregate amount for market risk and operational risk by applying the book value for its total assets as at the date of calculation and its risk-weighted amount for credit risk, calculated in accordance with [regulation 11](#DLM3031955), in the following formula:
 
-|  |  |
-| --- | --- |
-| total assets + deposit taker's risk-weighted amount for credit risk | × 0.175 |
-| 2 |  |
+\[(total assets + deposit takers' risk-weighted amount for credit risk) ÷ 2\] × 0.175
 
 <a id="DLM3032813"></a>
 
@@ -534,12 +561,18 @@ A deposit taker must calculate its aggregate amount for market risk and operatio
 
 (1) Every deposit taker and trustee must ensure that the trust deed includes a maximum limit on aggregate exposures to related parties that the deposit taker must not exceed.
 
-(2) The maximum limit must be fixed by agreement between the deposit taker and the trustee (but *see* [section 157ZD](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607383) of the Act for provisions that apply if there is no agreement).
+(2) The maximum limit must be fixed by agreement between the deposit taker and the trustee (but *see* [section 79](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Act for provisions that apply if there is no agreement).
 
 (3) The maximum limit must be expressed as a ratio that—
 
 - (a) must be calculated in accordance with [regulation 24](#DLM3031977); and
 - (b) must not exceed 15%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(2): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3031977"></a>
 
@@ -554,10 +587,7 @@ A deposit taker must calculate its aggregate amount for market risk and operatio
 - (b) determining the amount of capital under regulation 10, using the book values most recently reported to the trustee; and
 - (c) applying those amounts in the following formula:
 
-  |  |  |
-  | --- | --- |
-  | aggregate exposures | × 100 |
-  | capital |  |
+  (aggregate exposures ÷ capital) × 100
 
 (2) If the deposit taker is part of a borrowing group, both the aggregate exposures and the capital must be calculated on a consolidated basis (*see* [regulation 5](#DLM3031912)).
 
@@ -567,12 +597,18 @@ A deposit taker must calculate its aggregate amount for market risk and operatio
 
 #### 25 Identifying related party exposures
 
-(1) The deposit taker must identify, for the purposes of [regulation 24(1)(a)(i)](#DLM3031977), all actual, potential, or contingent exposures to loss for the deposit taker (or a member of its borrowing group) under a contract or arrangement if a related party fails to discharge its obligations (whether or not the related party is a counterparty to the contract or arrangement).
+(1) The deposit taker must identify, for the purposes of [regulation 24(1)(a)(i)](#DLM3031977), all actual, potential, or contingent exposures to loss for the deposit taker (or a guaranteeing subsidiary) under a contract or arrangement if a related party fails to discharge its obligations (whether or not the related party is a counterparty to the contract or arrangement).
 
 (2) In identifying those exposures, the deposit taker must—
 
 - (a) include those not recorded in the statement of financial position (for example, commitments, contingencies, stand-by lines, letters of credit); and
 - (b) exclude those that are share capital or subordinated loans.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3031981"></a>
 
@@ -581,9 +617,15 @@ A deposit taker must calculate its aggregate amount for market risk and operatio
 (1) An exposure identified under [regulation 25](#DLM3031979) (other than a market-related contract) must then be measured on the following basis:
 
 - (a) if it is included in the statement of financial position, the exposure is the book value most recently reported to the trustee:
-- (b) if it is not included in the statement of financial position, the exposure is the maximum loss that the deposit taker (or member of the borrowing group) would incur, as at the date of calculation, as a result of the related party failing to discharge its obligations.
+- (b) if it is not included in the statement of financial position, the exposure is the maximum loss that the deposit taker (or guaranteeing subsidiary) would incur, as at the date of calculation, as a result of the related party failing to discharge its obligations.
 
 (2) In each case, however, the exposure must be measured net of allowances for impairment loss and without taking into account any credit risk mitigation arrangements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1)(b): amended, on 1 May 2014, by [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+
+</details>
 
 <a id="DLM3031916"></a>
 
@@ -725,73 +767,24 @@ The [Deposit Takers (Credit Ratings) Regulations 2009](https://github.com/joshmc
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM3032832"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 December 2010, prescribe various matters for the purposes of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Reserve Bank of New Zealand Act 1989 (the **Act**), which relates to the prudential regulation of deposit takers.
-
-The regulations—
-
-- specify the type of credit rating that a deposit taker is required to have:
-- require every deposit taker and trustee to ensure that the deposit taker's trust deed includes the minimum capital ratio that the deposit taker must maintain:
-- specify that the minimum capital ratio that must be included in the trust deed is not less than 8% if the deposit taker has a credit rating under the [Act](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and not less than 10% if it does not have such a credit rating:
-- set out how the minimum capital ratio must be calculated:
-- declare additional classes of persons to be related parties of deposit takers for the purposes of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314):
-- require every deposit taker and trustee to ensure that the deposit taker's trust deed includes a maximum limit on aggregate exposures to related parties relative to capital, fixed by agreement between the deposit taker and trustee:
-- provide that the maximum limit on related party exposures included in the trust deed must not exceed 15%:
-- set out how the maximum limit on related party exposures must be calculated.
-
-The regulations are organised into 5 parts as follows:
-
-*Regulations 1 and 2* relate to the title and commencement of the regulations.
-
-#### Part 1: preliminary provisions
-
-*Regulation 3* defines terms used in the regulations. The Act also defines a number of terms used in the regulations.
-
-The effect of *regulation 3(4)* is that if a term is used in the regulations but is not defined and that term has a meaning according to generally accepted accounting practice, then the term must be given the meaning according to generally accepted accounting practice.
-
-*Regulation 4* restates the statutory definition of related party and extends that definition so that any related party of a member of the borrowing group is treated as also being a related party of the deposit taker for the purposes of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314). The following classes are also added:
-
-- sister entities of the deposit taker or any member of the borrowing group:
-- persons in which the deposit taker or any member of the borrowing group has a substantial interest (which, in essence, is 10% control over the entity or control or significant influence over 25% of the board composition):
-- persons with which the deposit taker or a group member (or a person with a substantial interest in the deposit taker or group member) have interlocking boards (in essence, 40% common membership).
-
-The extended definition of related party applies for the purposes of [Part 5D](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607314) of the Act. The term is used in section 157L of the Act (which relates to governance requirements for deposit takers) and in [sections 157V to 157Y](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607373) of the Act and *Part 4* of these regulations (which impose limits on aggregate related party exposures).
-
-*Regulation 5* provides that where a deposit taker is a member of a borrowing group, every calculation that the regulations require a deposit taker to make must be made on a consolidated basis for the deposit taker's borrowing group.
-
-#### Part 2: requirements relating to credit ratings
-
-*Regulation 6* requires the rating of creditworthiness that a deposit taker must have from an approved rating agency under [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act to be a local currency (New Zealand dollar), long-term, issuer rating. These are the same requirements as prescribed by the Deposit Takers (Credit Ratings) Regulations 2009 (which are revoked by these regulations). A long-term issuer rating expresses an opinion about the overall capacity of a deposit taker to meet its financial obligations (in contrast to an issue rating, which relates only to a specific financial obligation).
-
-#### Part 3: requirements relating to maintenance of minimum capital ratio
-
-This Part sets out the regulations needed under [sections 157S to 157U](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607369) of the Act.
-
-*Regulation 8* requires every deposit taker and trustee to ensure that the deposit taker's trust deed includes the minimum capital ratio that the deposit taker has to maintain. This must be not less than 8% if the deposit taker has a credit rating under [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act and not less than 10% if the deposit taker does not have such a credit rating.
-
-*Regulation 9* provides that the capital ratio must be calculated as the ratio (expressed as a percentage) of the deposit taker's capital (calculated as set out in *regulation 10*) to the sum of 2 amounts: its risk-weighted amount for credit risk (calculated as set out in *regulation 11*) and its aggregate amount for market risk and operational risk (calculated as set out in *regulation 21*). If the deposit taker has a borrowing group, the calculation must be done on a consolidated basis.
-
-To calculate its risk-weighted amount for credit risk, the deposit taker must classify each of its on-balance sheet exposures into the first class that applies to the asset in *table 1 of the Schedule* (unless the asset is a loan secured over more than 1 form of security) and then multiply the value of each asset by the risk-weight that applies to that class set out in the second column of the table. The resulting total amount for risk-weighted on-balance sheet exposures must then be added to the deposit taker's following off-balance sheet exposures: direct credit substitutes, asset sales with recourse, and forward asset purchases. In the case of a loan secured over more than 1 form of security, instead of classifying that asset into the first class that applies in *table 1*, it must be classified into the class that refers to one of those forms of security and that produces the highest risk weight. *Regulations 12 to 20* contain more detailed provisions about when certain assets must be included in the calculation of risk-weighted on-balance sheet exposures and requirements that must be satisfied before certain on-balance sheet assets are able to be classified into various of the classes listed in *table 1*.
-
-*Regulation 21* sets out a formula for calculation of the deposit taker's aggregate amount of market risk and operational risk. Two values need to be determined to apply the formula: the deposit taker's total assets (taken from the book value) and the deposit taker's risk-weighted amount for credit risk (taken from the calculation made under *regulation 11*).
-
-#### Part 4: restrictions on related party exposures
-
-This Part sets out the regulations needed to implement [sections 157V to 157Y](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607373) of the Act. The combined effect of the [Act](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and these regulations is to require deposit takers and trustees to include an agreed maximum limit on aggregate exposures to related parties in the trust deed of no more than 15% of capital (expressed as a ratio). It is a limit on aggregate related party exposures, not a limit on exposures to individual related parties. If the deposit taker is part of a borrowing group, the ratio must be calculated on a consolidated basis so that it captures exposures of every member of the borrowing group to a related party of any member of the borrowing group and applies relative to the consolidated capital of the borrowing group.
-
-*Regulation 24* sets out the ratio calculation. For the purposes of that calculation, the related party exposures must be identified in accordance with *regulation 25* and measured in accordance with *regulations 26 and 27*. *Regulation 25* requires the inclusion of not just the standard forms of lending, but all on- and off-balance sheet exposures. Exposures of a capital nature are excluded because they are required to be deducted from capital. *Regulation 26* requires the full potential exposure to be measured. However, market-related contracts must be measured under *regulation 27* by applying a credit conversion factor that is intended to approximate their replacement cost over the lifetime of the contract.
-
-#### Part 5: revocation
-
-*Regulation 28* revokes the Deposit Takers (Credit Ratings) Regulations 2009.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 June 2010.
 
-These regulations are administered by the Reserve Bank of New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
