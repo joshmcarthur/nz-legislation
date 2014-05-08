@@ -9,11 +9,19 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2014-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 May 2014
 
 **Assent:** 17 July 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -55,7 +63,14 @@ In performing functions or duties or exercising powers (either individually or c
   - (ii) evidence, including the results of preclinical and clinical trials:
 - (c) a psychoactive product that poses no more than a low risk of harm to individuals who use the product should be approved:
 - (d) a psychoactive product that poses more than a low risk of harm to individuals who use the product should be prohibited:
-- (e) a psychoactive product that has not been approved by the Authority should be prohibited, on a precautionary basis, until it has been assessed by the Authority and the Authority is satisfied that it poses no more than a low risk of harm to individuals who use it.
+- (e) a psychoactive product that has not been approved by the Authority should be prohibited, on a precautionary basis, until it has been assessed by the Authority and the Authority is satisfied that it poses no more than a low risk of harm to individuals who use it:
+- (f) animals must not be used in trials for the purposes of assessing whether a psychoactive product should be approved.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(f): inserted, on 8 May 2014, by [section 4](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099315) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 <a id="DLM5042930"></a>
 
@@ -89,10 +104,16 @@ In performing functions or duties or exercising powers (either individually or c
   - (vi) the relationship between this Act and other enactments:
   - (vii) authorising the Authority to recall approved products in certain circumstances:
   - (viii) requiring the Ministry to conduct a review of the policy and operation of this Act no later than 5 years after the commencement of the Act:
-  - (ix) providing for the circumstances in which psychoactive substances that were being lawfully sold throughout the period of 3 months before the commencement of this Act may continue to be sold if certain conditions are met:
+  - (ix) *\[Repealed\]*
   - (x) amending other enactments.
 
 (2) This section is a guide only to the general scheme and effect of this Act and does not limit or affect the other provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(c)(ix): repealed, on 8 May 2014, by [section 5](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099316) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 <a id="DLM5042932"></a>
 
@@ -337,34 +358,17 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM5331116"></a>
 
-#### 12 Duty of advisory committee relating to use of animals when evaluating psychoactive products
+#### 12 Advisory committee not to have regard to results of trials involving animals
 
-(1) In performing the function set out in [section 11(2)(a)](#DLM5043010), the advisory committee must comply with subsections (2) and (3), which provide whether and, if so, to what extent the advisory committee may have regard to the results of a trial (whether undertaken in New Zealand or overseas) that involves the use of an animal.
+(1) In performing the function set out in [section 11(2)(a)](#DLM5043010), the advisory committee must not have regard to the results of a trial that involves the use of an animal.
 
-(2) If a suitable alternative exists, the advisory committee must not have regard to the results of a trial that involves the use of an animal.
+(2) However, the advisory committee may have regard to the results of a trial undertaken overseas that involves the use of an animal if the advisory committee considers that the trial shows that the psychoactive product would pose more than a low risk of harm to individuals using the product.
 
-(3) If a suitable alternative does not exist, the advisory committee may have regard to the results of a trial that involves the use of an animal, but only if the following conditions exist:
+<details><summary>Amendment history</summary>
 
-- (a) the trial is based on the relevant International Conference on Harmonisation Guidelines (as amended from time to time); and
-- (b) for a trial undertaken in New Zealand, the trial complies with the restrictions on the use of animals in research, testing, or teaching set out in [Part 6](../1999/142-animal-welfare-act-1999.md#DLM50499) of the Animal Welfare Act 1999; and
-- (c) for a trial undertaken overseas, the trial complies with restrictions on the use of animals in research, testing, or teaching that are equivalent to or exceed those set out in [Part 6](../1999/142-animal-welfare-act-1999.md#DLM50499) of the Animal Welfare Act 1999; and
-- (d) the advisory committee, at least annually, reviews the use of the trial to ensure that there is up-to-date analysis of available alternatives with the aim of—
-  - (i) reducing the number of animals used in research, testing, and teaching to the minimum necessary; and
-  - (ii) refining the techniques used in any research, testing, and teaching so that any harm caused to animals is minimised; and
-  - (iii) replacing animals as subjects for research and testing of psychoactive products, whether undertaken in New Zealand or overseas, as further information becomes available; and
-- (e) the trial complies with any guidelines issued by the Authority relating to the use of animals in trials of psychoactive products.
+- Section 12: replaced, on 8 May 2014, by [section 6](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099317) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
 
-(4) In this section, **suitable alternative** means a trial that does not involve the use of an animal and that is publicly notified, on the recommendation of the advisory committee, as a suitable alternative by the Authority.
-
-(5) In considering whether to recommend a suitable alternative, the advisory committee must have particular regard to—
-
-- (a) the principle set out in [section 4(a)](#DLM5042929); and
-- (b) the likelihood of psychoactive substances being used by young adults.
-
-(6) To avoid doubt, if a suitable alternative exists, the advisory committee is not precluded from having regard to—
-
-- (a) the results of a trial that involves the use of an animal and that was undertaken before the Authority notified the suitable alternative; or
-- (b) the results of any other trial that does not involve the use of an animal.
+</details>
 
 <a id="DLM5043011"></a>
 
@@ -760,12 +764,23 @@ The Authority may issue a compliance notice to any person whose manufacturing fa
 
 #### 37 Grounds for approving product
 
-The Authority must approve a psychoactive product as an approved product if the Authority is satisfied that—
+(1) The Authority must approve a psychoactive product as an approved product if the Authority is satisfied that—
 
 - (a) the application relating to the product—
   - (i) complies with the requirements of [section 33](#DLM5043046); and
   - (ii) does not contain any materially false or misleading information; and
 - (b) the degree of harm that the product poses to individuals using the product is no more than a low risk of harm.
+
+(2) To avoid doubt, if the Authority is unable to satisfy itself of the matter in subsection (1)(b), the Authority must refuse to approve a psychoactive product as an approved product.
+
+(3) In deciding whether or not to approve a psychoactive product as an approved product, the Authority must not have regard to any particulars, information, documents, or other material relating to any trial that the advisory committee must not have regard to under [section 12](#DLM5331116).
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2): inserted, on 8 May 2014, by [section 7](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099319) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Section 37(3): inserted, on 8 May 2014, by [section 7](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099319) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 ### Conditions of approval
 
@@ -2130,88 +2145,89 @@ The application, savings, and transitional provisions set out in [Schedule 1](#D
 
 In this schedule,—
 
-**full application** means,—
+**full application** means, in respect of an activity to which an interim licence relates, an application made under [section 13](#DLM5043014) by the person who was granted the interim licence
 
-- (a) in respect of a psychoactive product granted interim approval, an application made under [section 33](#DLM5043046) by the person who applied for interim approval of the product:
-- (b) in respect of an activity to which an interim licence relates, an application made under [section 13](#DLM5043014) by the person who was granted the interim licence
-
-**interim approval** means an approval of a psychoactive product granted by the Authority under [clause 4](#DLM5331131)
+**interim approval** means an approval of a psychoactive product granted by the Authority under [clause 4](#DLM5331131) before that clause was repealed by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014
 
 **interim licence** means a licence granted by the Authority under [clause 8](#DLM5331136).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 **full application**: replaced, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 1 **interim approval**: replaced, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 <a id="DLM5331128"></a>
 
 #### 2 Transitional arrangement for psychoactive substances or psychoactive products lawfully imported, manufactured, researched, or sold before commencement of Act
 
-(1) This schedule applies to a psychoactive substance or psychoactive product that was lawfully being imported, manufactured, researched, or sold throughout the period of 3 months immediately before the commencement of this Act.
+(1) [Clauses 1 to 15](#DLM5331121) of this schedule apply to a psychoactive substance or psychoactive product that was lawfully being imported, manufactured, researched, or sold throughout the period of 3 months immediately before the commencement of this Act.
 
-(2) The psychoactive substance or psychoactive product may continue to be imported, manufactured, researched, or sold after the commencement of this Act, but only,—
+(2) A psychoactive substance to which this schedule applies may continue to be imported, manufactured, researched, or sold after the commencement of this Act, but only by a person who holds an interim licence and while that licence remains in force.
 
-- (a) in the case of the sale of a psychoactive product, if the Authority has granted an interim approval in respect of the product; and
-- (b) by a person who holds an interim licence while that licence remains in force.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1): amended, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 2(2): replaced, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 ### Interim approval of psychoactive products
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 <a id="DLM5331130"></a>
 
 #### 3 Application for interim approval of psychoactive product
 
-(1) A person who is a New Zealand resident may, within 28 days after the commencement of this Act, apply for the interim approval of a psychoactive product to which this schedule applies.
+<details><summary>Amendment history</summary>
 
-(2) An application under subclause (1) must—
+- Schedule 1 clause 3: repealed, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
 
-- (a) be made in a form or manner approved by the Authority; and
-- (b) contain the following information:
-  - (i) the full name and address (including an electronic address, if available) of the person; and
-  - (ii) the physical address of the premises from which the psychoactive product was manufactured; and
-- (c) be accompanied by—
-  - (i) the information specified in subclause (3); and
-  - (ii) the appropriate fee payable for an application for an interim approval specified in [clause 10](#DLM5331139).
+</details>
 
-(3) For the purposes of subclause (2)(c)(i), the information is—
-
-- (a) a statutory declaration made by the applicant stating that the psychoactive product to which the application relates has been lawfully sold in New Zealand throughout the period of 3 months immediately before the commencement of this Act; and
-- (b) any other information that the Authority reasonably requires and that is notified in writing to the applicant.
-
-(4) The Authority may, as the Authority thinks fit, waive the fee payable for an application for an interim approval of a psychoactive product, in whole or in part, in any particular case or class of cases.
+*\[Repealed\]*
 
 <a id="DLM5331131"></a>
 
 #### 4 Grant of interim approval
 
-[Subparts 2](#DLM5043044) and [3](#DLM5043068) of Part 2 (except [sections 33](#DLM5043046) and [37(a)(i)](#DLM5043057)) apply, with any necessary modifications, to an application for interim approval as if it were an application made under section 33.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: repealed, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5331132"></a>
 
 #### 5 Control of psychoactive products granted interim approval
 
-[Part 3](#DLM5043074) applies, with any necessary modifications, to a psychoactive product granted interim approval as if it were an approved product.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: repealed, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5331133"></a>
 
 #### 6 Duration of interim approval
 
-(1) This clause applies to a psychoactive product granted interim approval by the Authority under [clause 4](#DLM5331131).
+<details><summary>Amendment history</summary>
 
-(2) Within 28 days after the date on which regulations made under [sections 95](#DLM5278459) and [101(1)(a)](#DLM5043134) come into force, the person who applied for an interim approval of the psychoactive product must notify the Authority in writing that the person—
+- Schedule 1 clause 6: repealed, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
 
-- (a) does not wish to make a full application in respect of the product; or
-- (b) wishes to make a full application in respect of the product.
+</details>
 
-(3) If subclause (2)(a) applies, the interim approval of the product is deemed to be revoked on the date on which the Authority receives that notification.
-
-(4) If subclause (2)(b) applies, the person must submit the full application to the Authority—
-
-- (a) as soon as practicable after the date on which regulations made under [sections 95](#DLM5278459) and [101(1)(a)](#DLM5043134) come into force; and
-- (b) no later than 3 months after those regulations come into force or any longer period that the Authority may allow in the circumstances.
-
-(5) If the person submits a full application in accordance with subclause (4), the interim approval granted in respect of the psychoactive product continues in force until the date on which the full application under [section 33](#DLM5043046) is determined under this Act, and the interim approval is then deemed to be revoked.
-
-(6) For the purposes of subclause (4), the Authority may, on any 1 or more occasions, require the person to provide any relevant information that the Authority requires in order to establish whether that person is taking reasonable steps to submit a full application.
-
-(7) If, after considering any information provided under subclause (6), the Authority is not satisfied that the person is taking reasonable steps to submit a full application within the period specified in subclause (4), the Authority must revoke the interim approval granted in respect of the psychoactive product.
-
-(8) If an interim approval is revoked under subclause (7), the revocation takes effect on the date on which the Authority notifies the person who applied for the interim approval of the revocation.
+*\[Repealed\]*
 
 ### Interim licences
 
@@ -2224,9 +2240,9 @@ In this schedule,—
 - (a) an interim licence to import psychoactive substances:
 - (b) an interim licence to manufacture psychoactive substances:
 - (c) an interim licence to research psychoactive substances:
-- (d) an interim licence to sell psychoactive substances:
-- (e) an interim licence to sell a psychoactive product granted interim approval by retail:
-- (f) an interim licence to sell a psychoactive product granted interim approval by wholesale.
+- (d) an interim licence to sell psychoactive substances.
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
 
 (2) An application under subclause (1) must—
 
@@ -2248,11 +2264,27 @@ In this schedule,—
 
 (4) The Authority may, as the Authority thinks fit, waive the fee payable for an application for an interim licence, in whole or in part, in any particular case or class of cases.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(1)(e): repealed, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 7(1)(f): repealed, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
 <a id="DLM5331136"></a>
 
-#### 8 Grant of interim licence
+#### 8 Application of subparts 1 and 3 of Part 2 to interim licence
 
-[Subparts 1](#DLM5043012) and [3](#DLM5043068) of Part 2 (except [sections 13](#DLM5043014) and [16(1)(a)](#DLM5043018)) apply, with any necessary modifications, to an application for an interim licence as if it were an application made under section 13.
+[Subparts 1](#DLM5043012) and [3](#DLM5043068) of Part 2 (except [sections 13](#DLM5043014) and [16(1)(a)](#DLM5043018)) apply, with any necessary modifications,—
+
+- (a) to an application for an interim licence as if it were an application made under [section 13](#DLM5043014); and
+- (b) to an interim licence granted in accordance with paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: replaced, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 <a id="DLM5331137"></a>
 
@@ -2266,19 +2298,203 @@ In this schedule,—
 
 <a id="DLM5331139"></a>
 
-#### 10 Fees payable for interim approval or interim licence
+#### 10 Fees payable for interim licence
 
-The fee payable for an application for interim approval or an application for an interim licence is the fee specified in the second column of the following table opposite the approval or licence specified in the first column:
+The fee payable for an application for an interim licence is the fee specified in the second column of the following table opposite the licence specified in the first column:
 
-| **Interim approval or interim licence** | **Fee ($) (including GST)** |
+| **Interim licence** | **Fee ($) (including GST)** |
 | --- | --- |
-| Interim approval of psychoactive product | 10,000 |
 | Interim licence to import psychoactive substances | 500 |
 | Interim licence to manufacture psychoactive substances | 500 |
 | Interim licence to research psychoactive substances | 500 |
 | Interim licence to sell psychoactive substances that are not approved products | 500 |
-| Interim licence to sell psychoactive products granted interim approval by retail | 500 |
-| Interim licence to sell psychoactive products granted interim approval by wholesale | 500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10 heading: amended, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 10: amended, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 10 table: amended, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+### Interim approvals of psychoactive products and interim licences to sell psychoactive products granted interim approval revoked
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104534"></a>
+
+#### 11 Revocation of interim approvals of psychoactive products
+
+Every interim approval granted in respect of a psychoactive product under [clause 4](#DLM5331131) (before that clause was repealed by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014) is revoked.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104535"></a>
+
+#### 12 Recall of interim approved products
+
+(1) The Authority must, before the close of the day after the date of the commencement of this clause, issue a recall order under [section 88](#DLM5278451) for every psychoactive product described in [clause 11](#DLM6104534) (the **product**).
+
+(2) The Authority must—
+
+- (a) display the date of the recall order prominently on the recall order; and
+- (b) notify the recall order on an Internet site maintained by or on behalf of the Authority.
+
+(3) For the purposes of [section 88(2)](#DLM5278451), the recall order is deemed to have been received by every importer, manufacturer, wholesaler, or retailer of the product on the close of the day after the date displayed on the recall order.
+
+(4) The recall order may—
+
+- (a) require every importer, manufacturer, wholesaler, and retailer (or any combination of them) to—
+  - (i) provide information to the Authority in relation to the amount and type of the product in their possession:
+  - (ii) dispose of or destroy, or arrange for the disposal (including by return to a manufacturer or an importer) or the destruction of, the product in their possession:
+  - (iii) provide information to the Authority on the disposal of or destruction or arrangements for the disposal or destruction of the product in their possession:
+- (b) specify locations where the product can be delivered for disposal or destruction:
+- (c) specify a time limit for compliance with the recall order:
+- (d) specify any ancillary or incidental requirement.
+
+(5) For the avoidance of doubt, [section 88(2)](#DLM5278451) and (3) applies to the recall order issued in accordance with this clause.
+
+(6) It is a defence to a charge of an offence specified in subclause (7) that the action or omission that constitutes the offence was done—
+
+- (a) in good faith in the course of complying with the recall order; and
+- (b) within 14 days after the date of the commencement of this clause.
+
+(7) The offences to which the defence in subclause (6) may apply are—
+
+- (a) an offence under [section 28](#DLM5331118):
+- (b) an offence under [section 70](#DLM5043096):
+- (c) an offence under [section 71](#DLM5043097).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104536"></a>
+
+#### 13 Revocation of interim licences to sell psychoactive products granted interim approval
+
+(1) Every interim licence granted under [clause 7(1)(e)](#DLM5331135) and (f) (before those paragraphs were repealed by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014) is revoked.
+
+(2) Despite the revocation of interim licences under subclause (1), a wholesaler or retailer who held an interim licence immediately before this clause came into force—
+
+- (a) must comply with the recall order issued in accordance with [clause 12](#DLM6104535) as if the wholesaler or retailer continued to hold the licence; and
+- (b) is, for the purposes of [section 88](#DLM5278451), to be treated as if it continued to hold the licence until the close of the 14th day after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104537"></a>
+
+#### 14 Appeals under subpart 3 of Part 2
+
+For the avoidance of doubt, and regardless of the outcome of any appeal under [subpart 3 of Part 2](#DLM5043068), the following may not be granted after the commencement of the [Psychoactive Substances Amendment Act 2014](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099302):
+
+- (a) an interim licence to sell psychoactive products granted interim approval by retail:
+- (b) an interim licence to sell psychoactive products granted interim approval by wholesale:
+- (c) an interim approval.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+### Enforcement powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104539"></a>
+
+#### 15 Power to enter and search retail premises
+
+(1) This clause applies in relation to the retail premises of every holder of an interim licence granted under [clause 7(1)(e)](#DLM5331135) (before that paragraph was repealed by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014) and revoked by [clause 13](#DLM6104536).
+
+(2) An enforcement officer or a constable may, for the purpose of ensuring or enforcing compliance with the recall order issued in accordance with [clause 12](#DLM6104535), exercise any powers under [section 78](#DLM5278447) in relation to those retail premises until the close of the 14th day after the date of the commencement of this clause as if the interim licence concerned had not been revoked.
+
+(3) [Section 78](#DLM5278447), as modified by subclause (2), applies in relation to those retail premises.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+### Moratorium on processing applications under section 13 or 33 until regulations in force
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104541"></a>
+
+#### 16 Moratorium on processing applications for licences under section 13
+
+(1) The Authority must not process any application for a licence of a kind described in [section 13(1)(a)](#DLM5043014) to (d) (whether the application is made before or after the commencement of this clause) until regulations under [section 95](#DLM5278459) prescribing the fees or charges for applications for licences of that kind come into force.
+
+(2) The Authority must not process any application for a licence of a kind described in [section 13(1)(e)](#DLM5043014) or (f) (whether the application is made before or after the commencement of this clause) until both of the following have come into force:
+
+- (a) regulations under [section 95](#DLM5278459) prescribing the fees or charges for applications for licences of that kind; and
+- (b) regulations under [section 101(1)(a)](#DLM5278459) prescribing the particulars, information, documents, samples, or other material that must accompany or be contained in applications for licences of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104542"></a>
+
+#### 17 Moratorium on processing applications for approval of psychoactive product under section 33
+
+The Authority must not process any application for approval of a psychoactive product under [section 33](#DLM5043046) (whether the application is made before or after the commencement of this clause) until both of the following have come into force:
+
+- (a) regulations under [section 95](#DLM5278459) prescribing the fees or charges for applications for approval of psychoactive products; and
+- (b) regulations under [section 101(1)(a)](#DLM5043134) prescribing the particulars, information, documents, samples, or other material that must accompany or be contained in applications for approval of psychoactive products.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+### No compensation or damages
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
+
+<a id="DLM6104544"></a>
+
+#### 18 No compensation or damages
+
+No compensation or damages are payable by the Crown for any loss or damage arising from the enactment of the [Psychoactive Substances Amendment Act 2014](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099302).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 8 May 2014, by [section 8](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099320) of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+
+</details>
 
 <a id="DLM5043152"></a>
 
@@ -2385,20 +2601,20 @@ After [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### [Misuse of Drugs (Restricted Substances) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/373-misuse-of-drugs-restricted-substances-regulations-2008.md) (SR 2008/373)
 
-**Legislative history**
+**Reprints notes**
 
-2013-02-26 Introduction (Bill 100–1)
+### 1 General
 
-2013-04-09 First reading and referral to Health Committee
+This is a reprint of the Psychoactive Substances Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-06-14 Reported from Health Committee (Bill 100–2)
+### 2 Legal status
 
-2013-07-02 Second reading, Committee of the whole House (Bill 100–3)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-07-09 Reported from committee of the whole House
+### 3 Editorial and format changes
 
-2013-07-11 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-07-17 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Health.
+[Psychoactive Substances Amendment Act 2014](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099302) (2014 No 24)
