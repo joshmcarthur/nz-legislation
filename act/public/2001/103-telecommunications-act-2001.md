@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 11 May 2014
 
 **Assent:** 19 December 2001
 
@@ -2317,12 +2317,13 @@ In this subpart, unless the context otherwise requires,—
   - (v) an undertaking approved in accordance with [subpart 4](#DLM4187653) of this Part (undertakings by Chorus); or
   - (vi) an arrangement that is exempted under [section 69N](#DLM4187643); or
   - (vii) an arrangement that relates to ensuring compliance by Telecom, Chorus, or both with—
-    - (A) the duties imposed by the [Telecommunications (Interception Capability) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) on a network operator (within the meaning of that Act); or
+    - (A) the duties imposed by the [Telecommunications (Interception Capability and Security) Act 2013](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177900) on a network operator (within the meaning of that Act); or
     - (B) duties or requirements imposed by any other Act, interception warrant, or other lawful authority that relate to the interception of communications.
 
 <details><summary>Amendment history</summary>
 
 - Section 69C: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69C **sharing arrangement** paragraph (c)(vii)(A): amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 
 </details>
 
@@ -9469,6 +9470,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Telecommunications Amendment Act 2013](../2013/136-telecommunications-amendment-act-2013.md#DLM5628000) (2013 No 136)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
+
+Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
