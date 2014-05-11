@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 11 May 2014
 
 **Assent:** 1 November 2007
 
@@ -6187,7 +6187,7 @@ consideration , income , petroleum miner
 
 - (a) it is directly attributable to drilling or acquiring the exploratory well; and
 - (b) the petroleum miner or a holder of a previous interest in the well is or has been allowed a deduction for it as petroleum exploration expenditure; and
-- (c) it is incurred in relation to the permit held currently by the petroleum miner, or a previous permit surrendered in exchange for the permit currently held under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM246341) of the Crown Minerals Act 1991.
+- (c) it is incurred in relation to the permit held currently by the petroleum miner, or a previous permit surrendered in exchange for the permit currently held under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991.
 
 **Timing of income**
 
@@ -18658,7 +18658,7 @@ Expenditure that a person incurs in buying a petroleum mining asset is treated a
 
 - (a) petroleum is produced in commercial quantities on a continuing basis under a petroleum permit that is the one being bought; or
 - (b) petroleum is produced in commercial quantities on a continuing basis under a petroleum permit that applies to the permit area in which an asset of the kind described in [section CT 7(1)(b) or (c)](#DLM1512971) (Meaning of petroleum mining asset) is to be used; or
-- (c) an application for a petroleum mining permit for the permit area has been made by a person entitled under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM246341) of the Crown Minerals Act 1991.
+- (c) an application for a petroleum mining permit for the permit area has been made by a person entitled under [section 32(3)](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991.
 
 permit area , petroleum , petroleum development expenditure , petroleum mining asset , petroleum permit
 
@@ -34716,7 +34716,7 @@ gross + arrangement.
 (11) Income of a CFC from a telecommunications service physically performed in New Zealand is not included in an attributable CFC amount under subsection (3)(n) if—
 
 - (a) the service is the transmission, emission, or reception of information between New Zealand and a country or territory with which the CFC has a taxed CFC connection; and
-- (b) the CFC is a network operator under the [Telecommunications (Interception Capability) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) (a **network operator**), or—
+- (b) the CFC is a network operator under the [Telecommunications (Interception Capability and Security) Act 2013](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177900) (a **network operator**), or—
   - (i) a group of persons has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in the CFC; and
   - (ii) the group of persons also has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in a network operator; and
 - (c) the service is performed by a person, other than the CFC, who—
@@ -34776,8 +34776,8 @@ accounting period , agreement for the sale or purchase of property or services ,
 - Section EX 20B(3)(n): amended, on 29 August 2011, by [section 36(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819622) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B(3)(o): added, on 29 August 2011, by [section 36(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819622) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B(3)(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by [section 23(1)](#DLM2516225) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 23(2)](#DLM2516225) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 157(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400357) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(5)(d)(i): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(5)(d)(ii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -34785,7 +34785,8 @@ accounting period , agreement for the sale or purchase of property or services ,
 - Section EX 20B(7)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(9)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 157(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400357) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(11)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by [section 23(3)](#DLM2516225) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(11)(b): amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 - Section EX 20B(11)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by [section 43(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955124) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 20B(11)(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(11)(d): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -57664,7 +57665,7 @@ amount , deduction , income year , limited partner
   - (i) [section CX 56](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs):
   - (ii) [section CX 56B](#DLM2891825) (Distributions to investors in multi-rate PIEs):
   - (iii) [section DB 54B](#DLM3996903) (Expenditure incurred by foreign investment PIEs):
-  - (iv) [section HM 6B](#DLM4013207), for the optional look-through treatment of income derived from other PIEs:
+  - (iv) [section HM 6B](#DLM4889075), for the optional look-through treatment of income derived from other PIEs:
   - (v) [section HM 19B](#DLM4020210), for the particular requirements for foreign investment zero-rate PIEs:
   - (vi) [section HM 19C](#DLM4020224), for the particular requirements for foreign investment variable-rate PIEs:
   - (vii) [section HM 35C](#DLM4021004), which is about the determination of the income tax liability of a foreign investment PIE and the calculation of attributed PIE income for a notified foreign investor:
@@ -68506,7 +68507,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 (3) For the purposes of subsection (1), the person is allowed a deduction for—
 
 - (a) the amount of any payment, made by the person during the income year, of the kind referred to in [section CW 32](#DLM1513238) (Maintenance payments); and
-- (b) the amount of any payment made by the person during the income year under [section 27K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, as saved by [section 256](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991.
+- (b) the amount of any payment made by the person during the income year under section 27K of the Social Security Act 1964, as saved by [section 256](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991.
 
 **Tax loss of qualifying company**
 
@@ -82101,7 +82102,7 @@ pay , provisional tax , tax year
 
 - (a) to withhold under [section RA 5](#DLM1519735) an amount of tax for a payment and pay it to the Commissioner; or
 - (b) to withhold and pay, or pay, under [section RA 6](#DLM1519737) an amount to the Commissioner for a payment received or benefit provided by them; or
-- (c) to withhold and pay under section RA 6B an amount of tax to the Commissioner for a retirement scheme contribution.
+- (c) to withhold and pay under [section RA 6B](#DLM1630908) an amount of tax to the Commissioner for a retirement scheme contribution.
 
 **When payment due**
 
@@ -93793,7 +93794,7 @@ In this Act, unless the context requires otherwise,—
 
 **non-resident person** is defined in [section CW 22(3)](#DLM1513200) (Amounts derived by overseas experts and trainees in New Zealand by government arrangement) for the purposes of that section
 
-**non-resident seasonal worker**
+**non-resident seasonal worker** means a non-resident person employed under the recognised seasonal employment scheme to undertake work in New Zealand
 
 **non-resident taxpayer** is defined in [section HD 26(2)](#DLM1517447) (Agency in relation to non-residents generally) for the purposes of [sections HD 27](#DLM1517450) and [HD 28](#DLM1517452) (which relate to employers and certain payments)
 
@@ -96199,7 +96200,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-resident entertainer** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident investment company**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(31)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **non-resident mining operator**: amended, on 1 April 2014, by [section 127(37)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section YA 1 **non-resident seasonal worker**: repealed (with effect on 6 October 2009), on 21 December 2010, by [section 132(31)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **non-resident seasonal worker**: replaced, on 6 October 2009, by [section 557(135)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **notified foreign investor**: inserted, on 29 August 2011, by [section 130(11)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **notified investor rate**: inserted, on 1 April 2010, by [section 557(136)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **notified investor rate**: amended, on 1 October 2010, by [section 30(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -101671,7 +101672,7 @@ Section 216(5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007�
 
 #### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
 
-Schedule 7, clause 5, paragraphs (b) to (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+Schedule 7, clause 1(5), paragraphs (b) to (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4327860"></a>
 
@@ -120370,6 +120371,8 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 92–97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740480), [126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+
+Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/438-income-tax-minimum-family-tax-credit-order-2013.md)
 
