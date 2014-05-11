@@ -9,15 +9,15 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 11 May 2014
 
 **Assent:** 20 February 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1772,7 +1772,7 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 **access information** includes codes, passwords, and encryption keys, and any related information that enables access to a computer system or any other data storage device
 
-**call associated data** has the meaning given in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the Telecommunications (Interception Capability) Act 2004
+**call associated data** has the meaning given in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **computer system**—
 
@@ -1794,7 +1794,7 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 **law enforcement agency** means the Ministry or the NAIT organisation
 
-**network operator** has the meaning given in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the Telecommunications (Interception Capability) Act 2004
+**network operator** has the meaning given in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **Registrar** and **Deputy Registrar** mean the Registrar and Deputy Registrar of the District Court
 
@@ -1809,6 +1809,13 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 - (a) with or without access information; and
 - (b) whether or not either or both computers are currently turned on; and
 - (c) whether or not access is currently occurring.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(1) **call associated data**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Schedule 2 clause 1(1) **network operator**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+
+</details>
 
 <a id="DLM3752710"></a>
 
@@ -3590,13 +3597,15 @@ This is a reprint of the National Animal Identification and Tracing Act 2012 tha
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
