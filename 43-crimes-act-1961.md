@@ -9,15 +9,15 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 11 May 2014
 
 **Assent:** 1 November 1961
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -5139,7 +5139,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 **courier** means a person carrying on business as a courier
 
-**network operator** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the Telecommunications (Interception Capability) Act 2004
+**network operator** has the same meaning as in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **postal operator** has the same meaning as in [section 2(1)](../1998/2-postal-services-act-1998.md#DLM423264) of the Postal Services Act 1998
 
@@ -5153,6 +5153,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 <details><summary>Amendment history</summary>
 
 - Section 216K: inserted, on 5 December 2006, by [section 4](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398244) of the Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75).
+- Section 216K(4) **network operator**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 
 </details>
 
@@ -9776,13 +9777,15 @@ This is a reprint of the Crimes Act 1961 that incorporates all the amendments to
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 [Crimes Amendment Act 2013](../2013/27-crimes-amendment-act-2013.md#DLM5189013) (2013 No 27)
 
