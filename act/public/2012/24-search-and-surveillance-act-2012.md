@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 11 May 2014
 
 **Assent:** 5 April 2012
 
@@ -1090,7 +1090,7 @@ A Judge must not issue a surveillance device warrant that is primarily intended 
 - (d) the name, address, or other description of the person, place, vehicle, or other thing that is the object of the proposed surveillance:
 - (e) the evidential material relating to the suspected offence that may be obtained by use of the surveillance device:
 - (f) that an enforcement officer carrying out the activities authorised by the warrant may use any assistance that is reasonable in the circumstances:
-- (g) that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide call associated data (as defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the Telecommunications (Interception Capability) Act 2004) that is—
+- (g) that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide call associated data (as defined in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013) that is—
   - (i) a document within the meaning of [section 70](#DLM2136737); and
   - (ii) related to that telecommunication:
 - (h) that, subject to [section 45](#DLM3330212), an enforcement officer carrying out the activities authorised by the warrant may do any or all of the following, using any force that is reasonable in the circumstances to do so, in order to install, maintain, or remove the surveillance device, or to access and use electricity to power the surveillance device:
@@ -1101,6 +1101,12 @@ A Judge must not issue a surveillance device warrant that is primarily intended 
 (4) Despite subsection (3)(d) and (e), if the Judge has not been provided in the application, or otherwise, with the information specified in those provisions because the applicant is unable to provide it, the warrant must instead state the details (as provided under [section 52(2)](#DLM2136705) or otherwise) of the circumstances in which the surveillance is to be undertaken in enough detail to identify the parameters of, and objectives to be achieved by, the use of the surveillance device.
 
 (5) Despite subsection (1)(c), a Judge may issue a further surveillance device warrant in respect of the same suspected offence in regard to which the Judge, or another Judge, has previously issued a surveillance device warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(3)(g): amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+
+</details>
 
 ### Carrying out authorised surveillance activities and evidential material relevant to other offences
 
@@ -1326,9 +1332,15 @@ A Judge may make a declaratory order if he or she is satisfied that the use of a
 
 In this subpart,—
 
-**call associated data** and **network operator** have the same meanings as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the Telecommunications (Interception Capability) Act 2004
+**call associated data** and **network operator** have the same meanings as in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **document** includes call associated data and the content of telecommunications in respect of which, at the time an application is made under [section 71](#DLM2136746) for a production order against a network operator, the network operator has storage capability for, and stores in the normal course of its business, that data and content.
+
+<details><summary>Amendment history</summary>
+
+- Section 70 **call associated data** and **network operator**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+
+</details>
 
 <a id="DLM2136746"></a>
 
@@ -6824,6 +6836,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Road User Charges Amendment Act 2014 (2014 No 23): [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526)
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
+
+Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Government Communications Security Bureau Amendment Act 2013 (2013 No 57): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md)
 
