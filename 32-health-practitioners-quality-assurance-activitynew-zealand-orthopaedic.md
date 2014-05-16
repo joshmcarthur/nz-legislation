@@ -10,9 +10,9 @@ gazetted: "2009-02-26"
 
 # Health Practitioners (Quality Assurance Activity—New Zealand Orthopaedic Association National Joint Registry) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/32-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/32-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/32-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/32/en/2014-02-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/32-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/32-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/32-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/32/en/2014-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 February 2014
+**Version as at:** 16 May 2014
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -22,7 +22,7 @@ This notice is administered by the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Health Practitioners (Quality Assurance Activity—New Zealand Orthopaedic Association National Joint Registry) Notice 2009: expired, on 16 February 2014, pursuant to [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Health Practitioners (Quality Assurance Activity—New Zealand Orthopaedic Association National Joint Registry) Notice 2009: revoked, on 16 May 2014 (after expiring on 16 February 2014), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/150-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md) of the Health Practitioners (Quality Assurance Activity—New Zealand Orthopaedic Association National Joint Registry) Notice 2014 (LI 2014/150).
 
 </details>
 
@@ -141,5 +141,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health Practitioners (Quality Assurance Activity—New Zealand Orthopaedic Association National Joint Registry) Notice 2014 (LI 2014/150): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/150-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852)
