@@ -9,15 +9,15 @@ assent: "2006-11-21"
 
 # Ngāti Mutunga Claims Settlement Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/61/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/61/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 21 November 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -35,7 +35,7 @@ This Act is administered by the Ministry of Justice.
 
 #### The rohe of Ngāti Mutunga
 
-(3) According to Ngāti Mutunga, the traditional rohe of Ngāti Mutunga is indelibly etched into both physical and historical landscapes. The Titoki ridge rising from the marine shelf in the northwest signals interface with Ngāti Tama. From here, the Titoki Stream outlines the extremities of tūpuna mana as far north as the Mangahia Stream from which an easterly direction is struck to Huanui, then northeast to Waitara-iti. The rohe then finds a natural eastern definition in the Waitara River as the river flows southward to the Pouiatoa precinct. From here the border extends further south and then northwest along the Waitara River to a point where the river connects with the Makara Stream. The confines of mana whenua are then traced in a northerly direction skirting slightly west of the Poukekewa, Poutotara, and Pukemai Streams. The Mangahewa Stream then provides an outline for the duration of the course to the coast. The old settlement in the district of Te Rau o te Huia was bounded by the Waiau River and its remains mark the area of Ngāti Mutunga’s traditional southern boundary:
+(3) According to Ngāti Mutunga, the traditional rohe of Ngāti Mutunga is indelibly etched into both physical and historical landscapes. The Titoki ridge rising from the marine shelf in the north-west signals interface with Ngāti Tama. From here, the Titoki Stream outlines the extremities of tūpuna mana as far north as the Mangahia Stream from which an easterly direction is struck to Huanui, then north-east to Waitara-iti. The rohe then finds a natural eastern definition in the Waitara River as the river flows southward to the Pouiatoa precinct. From here the border extends further south and then north-west along the Waitara River to a point where the river connects with the Makara Stream. The confines of mana whenua are then traced in a northerly direction skirting slightly west of the Poukekewa, Poutotara, and Pukemai Streams. The Mangahewa Stream then provides an outline for the duration of the course to the coast. The old settlement in the district of Te Rau o te Huia was bounded by the Waiau River and its remains mark the area of Ngāti Mutunga’s traditional southern boundary:
 
 (4) The area of the Ngāti Mutunga rohe described above was approximately 63 200 hectares (156 000 acres) according to a digital map calculation in 2003:
 
@@ -476,7 +476,7 @@ In this Act, unless the context otherwise requires,—
 
 **administering body** has the meaning given to it in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
-**archaeological site** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**archaeological site** has the meaning given to it in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **area of interest** means the area that Ngāti Mutunga identifies as its area of interest, as set out in Schedule 4 of the deed of settlement
 
@@ -558,7 +558,7 @@ In this Act, unless the context otherwise requires,—
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued under [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **initial trustees** means the persons holding office as trustees of the Ngāti Mutunga Iwi Authority Incorporated immediately before the date of the charter
 
@@ -714,7 +714,10 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 12 **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -1402,11 +1405,17 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 (1) The only purposes of the statutory acknowledgements are—
 
-- (a) to require relevant consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgements, as provided for in [sections 50 to 52](#DLM391755); and
+- (a) to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgements, as provided for in [sections 50 to 52](#DLM391755); and
 - (b) to require relevant consent authorities to forward summaries of resource consent applications to the trustees, as provided for in [section 54](#DLM391760); and
 - (c) to enable the trustees and a member of Ngāti Mutunga to cite the statutory acknowledgements as evidence of the association of Ngāti Mutunga with the relevant statutory areas, as provided for in [section 55](#DLM391761).
 
 (2) This section does not limit the operation of [sections 58 to 61](#DLM391766).
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM391755"></a>
 
@@ -1426,9 +1435,18 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 <a id="DLM391757"></a>
 
-#### 52 Historic Places Trust and Environment Court to have regard to statutory acknowledgements
+#### 52 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements
 
-On and from the effective date, the Historic Places Trust and the Environment Court must have regard to a statutory acknowledgement in forming an opinion under [section 14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as the case may be, as to whether the trustees are (or, for the purposes of section 14(6)(a) of that Act, may be) persons directly affected in relation to an archaeological site within the statutory area.
+If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
+
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the trustees are persons directly affected by the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 52: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM391758"></a>
 
@@ -1475,14 +1493,14 @@ On and from the effective date, the Historic Places Trust and the Environment Co
 
 #### 55 Use of statutory acknowledgements
 
-(1) The trustees and a member of Ngāti Mutunga may, as evidence of the association of Ngāti Mutunga with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Minister (in relation to a restricted coastal activity in a statutory area), the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+(1) The trustees and a member of Ngāti Mutunga may, as evidence of the association of Ngāti Mutunga with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Minister (in relation to a restricted coastal activity in a statutory area), the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the statutory area.
 
 (2) The content of the statement of association is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) relevant consent authorities:
 - (b) the Minister:
 - (c) the Environment Court:
-- (d) the Historic Places Trust:
+- (d) Heritage New Zealand Pouhere Taonga:
 - (e) parties to proceedings before those bodies:
 - (f) any other person able to participate in those proceedings.
 
@@ -1491,6 +1509,13 @@ On and from the effective date, the Historic Places Trust and the Environment Co
 (4) Neither the trustees nor a member of Ngāti Mutunga are precluded from stating that Ngāti Mutunga have an association with a statutory area that is not described in the statutory acknowledgement.
 
 (5) The content and existence of the statutory acknowledgement does not limit a statement made under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 55(2)(d): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM391762"></a>
 
@@ -2173,13 +2198,19 @@ provided that the classification of any government purpose reserve for railway p
 
 (4) No revocation of the reservation of any land as a nature or scientific reserve, or any part thereof, shall be made except where in the opinion of the Minister the reserve or the part thereof is, by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
 
-(5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from the New Zealand Historic Places Trust before making his decision.
+(5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from Heritage New Zealand Pouhere Taonga before making his decision.
 
 (6) Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under [section 22](../1977/66-reserves-act-1977.md#DLM444621) or [section 36](../1977/66-reserves-act-1977.md#DLM444664) to control and manage that reserve.
 
 (7) Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974 (as enacted by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978) or as a condition of any resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 
 provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 section 24(5): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 **Reprints notes**
 
@@ -2189,13 +2220,15 @@ This is a reprint of the Ngāti Mutunga Claims Settlement Act 2006 that incorpor
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
