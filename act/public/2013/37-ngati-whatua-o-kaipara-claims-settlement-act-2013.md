@@ -9,11 +9,19 @@ assent: "2013-06-12"
 
 # Ngāti Whātua o Kaipara Claims Settlement Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2013-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 May 2014
 
 **Assent:** 12 June 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM4653014"></a>
 
@@ -323,7 +331,7 @@ In this Act, unless the context otherwise requires,—
 
 **effective date** means the date that is 6 months after the settlement date
 
-**Historic Places Trust** has the meaning given to **Trust** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given in [section 13](#DLM4653148)
 
@@ -396,6 +404,13 @@ In this Act, unless the context otherwise requires,—
 - (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; or
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
 - (c) the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 11 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM4653138"></a>
 
@@ -1232,9 +1247,15 @@ The Crown acknowledges the statements of association.
 
 The only purposes of the statutory acknowledgement are to—
 
-- (a) require relevant consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgement, in accordance with [sections 62 to 64](#DLM4653259); and
+- (a) require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, in accordance with [sections 62 to 64](#DLM4653259); and
 - (b) require relevant consent authorities to provide summaries of resource consent applications or, as the case requires, copies of notices of applications to the trustees in accordance with [section 66](#DLM4653264); and
 - (c) enable the trustees or any member of Ngāti Whātua o Kaipara to cite the statutory acknowledgement as evidence of the association of Ngāti Whātua o Kaipara with the relevant statutory area, as provided for in [section 67](#DLM4653265).
+
+<details><summary>Amendment history</summary>
+
+- Section 61(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM4653259"></a>
 
@@ -1258,21 +1279,20 @@ The only purposes of the statutory acknowledgement are to—
 
 <a id="DLM4653261"></a>
 
-#### 64 Historic Places Trust and Environment Court to have regard to statutory acknowledgement
+#### 64 New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement
 
-(1) This section applies if, on or after the effective date, an application is made under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 for an authority to destroy, damage, or modify an archaeological site within a statutory area.
+(1) If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
 
-(2) The Historic Places Trust must have regard to the statutory acknowledgement relating to the statutory area—
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the trustees are persons directly affected by the decision.
 
-- (a) in exercising its powers under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 in relation to the application; and
-- (b) in determining whether the trustees are persons directly affected by an extension of time.
+(2) In this section, **archaeological site** has the meaning given in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014.
 
-(3) The Environment Court must have regard to the statutory acknowledgement relating to the statutory area—
+<details><summary>Amendment history</summary>
 
-- (a) when it determines, under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, an appeal against a decision of the Historic Places Trust in relation to an application; and
-- (b) when it determines whether the trustees are persons directly affected by the decision.
+- Section 64: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
-(4) In this section, **archaeological site** has the meaning given in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993.
+</details>
 
 <a id="DLM4653263"></a>
 
@@ -1329,7 +1349,7 @@ The only purposes of the statutory acknowledgement are to—
 
 - (a) the relevant consent authorities; or
 - (b) the Environment Court; or
-- (c) the Historic Places Trust; or
+- (c) Heritage New Zealand Pouhere Taonga; or
 - (d) the Environmental Protection Authority or a board of inquiry under [Part 6AA](../1991/69-resource-management-act-1991.md#DLM2418625) of the Resource Management Act 1991.
 
 (2) The content of a statement of association is not, by virtue of the statutory acknowledgement, binding as fact on—
@@ -1344,6 +1364,12 @@ The only purposes of the statutory acknowledgement are to—
 
 - (a) neither the trustees nor members of Ngāti Whātua o Kaipara are precluded from stating that Ngāti Whātua o Kaipara has an association with a statutory area that is not described in the statutory acknowledgement; and
 - (b) the content and existence of the statutory acknowledgement do not limit any statement made.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM4653266"></a>
 
@@ -1788,10 +1814,17 @@ In this subpart,—
 
 **protected site** means any area of land situated in the licensed land that—
 
-- (a) is wāhi tapu or a wāhi tapu area within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993; and
-- (b) is, or at any time becomes, a registered place within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of that Act
+- (a) is wāhi tapu or a wāhi tapu area within the meaning of [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014; and
+- (b) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero, as defined in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of that Act
 
 **right of access** means the right conferred by [section 92](#DLM4653365).
+
+<details><summary>Amendment history</summary>
+
+- Section 91 **protected site** paragraph (a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 91 **protected site** paragraph (b): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM4653365"></a>
 
@@ -2723,18 +2756,20 @@ Notices given under [sections 100](#DLM4653435), [103](#DLM4653438), and [104](#
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Reprints notes**
 
-2012-08-09 Introduction (Bill 43–1)
+### 1 General
 
-2012-09-19 First reading and referral to Māori Affairs Committee
+This is a reprint of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-12-12 Reported from Māori Affairs Committee (Bill 43–2)
+### 2 Legal status
 
-2013-04-17 Second reading, committee of the whole House (Bill 43–3)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-06-05 Third reading
+### 3 Editorial and format changes
 
-2013-06-12 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
