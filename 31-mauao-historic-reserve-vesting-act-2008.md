@@ -9,11 +9,19 @@ assent: "2008-05-22"
 
 # Mauao Historic Reserve Vesting Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/31/en/2008-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/31/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 May 2014
 
 **Assent:** 22 May 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by Te Puni Kōkiri.
 
 <a id="DLM1037704"></a>
 
@@ -103,12 +111,18 @@ This Act binds the Crown.
 
 - (a) this Act; and
 - (b) the encumbrances set out in [Schedule 2](#DLM1037754); and
-- (c) any authority granted to the Tauranga City Council under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) to retain, maintain, and replace existing fencing on the reserve; and
+- (c) any authority granted to the Tauranga City Council under the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) to retain, maintain, and replace existing fencing on the reserve; and
 - (d) any statutory access or other rights in relation to the reserve that any person may have (including rights of access under the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) to the trig station and navigational beacon on the reserve).
 
 (2) The trustees must hold the fee simple estate on trust for Ngāi Te Rangi, Ngāti Ranginui, and Ngāti Pūkenga in accordance with the deed of trust.
 
 (3) This section is subject to [section 7](#DLM1188201).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(c): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM1037735"></a>
 
@@ -309,20 +323,20 @@ For Waitaha, that place is borne of the occupation of the maunga by Tutauaroa (t
 
 For Waitaha, the enduring protection of Waitaha’s ancestral associations and historical connections with Mauao is paramount.
 
-**Legislative history**
+**Reprints notes**
 
-2007-11-21 Introduction (Bill 179–1)
+### 1 General
 
-2007-12-11 First reading and referral to Māori Affairs Committee
+This is a reprint of the Mauao Historic Reserve Vesting Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2008-04-09 Reported from Māori Affairs Committee (Bill 179–2)
+### 2 Legal status
 
-2008-04-17 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2008-05-13 Reported from committee of the whole House (Bill 179–3)
+### 3 Editorial and format changes
 
-2008-05-14 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2008-05-22 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by Te Puni Kōkiri.
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
