@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 23 December 1977
 
@@ -108,6 +108,8 @@ under [section 59A](#DLM444760)
 
 **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **Land Settlement Board** means the Land Settlement Board established by the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
 
 **lease**, in relation to a reserve vested in the Crown,—
@@ -148,8 +150,6 @@ and **licensee** has a corresponding meaning
 **Maori reservation** means a Maori reservation constituted under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993 or the corresponding provisions of any former Act
 
 **Minister** means the Minister of Conservation
-
-**New Zealand Historic Places Trust** means the New Zealand Historic Places Trust established by the Historic Places Act 1954
 
 **Nga Whenua Rahui kawenata** means an agreement entered into under [section 77A](#DLM444916)
 
@@ -235,6 +235,7 @@ but does not include—
 - Section 2(1) **Director-General**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) **lease**: inserted, on 1 July 1996, by [section 2(4)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **licence**: inserted, on 1 July 1996, by [section 2(4)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -244,6 +245,7 @@ but does not include—
 - Section 2(1) **Minister**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **National Parks and Reserves Authority**: repealed, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Nature Conservation Council**: repealed, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **New Zealand Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) **Nga Whenua Rahui kawenata**: inserted, on 24 March 1993, by section 2 of the Reserves Amendment Act 1993 (1993 No 8).
 - Section 2(1) **non-GAAP standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **permit**: inserted, on 1 July 1996, by [section 2(5)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
@@ -295,7 +297,7 @@ but does not include—
 
 provided that no excavation or other activities may be made or carried on on any private land or any Crown land subject to a Crown lease without the consent of the owner of the land first being obtained:
 
-provided also that no excavation or other activities shall be made or carried on that would contravene the provisions of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md).
+provided also that no excavation or other activities shall be made or carried on that would contravene the provisions of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
 
 (2) Where any such land is Crown land, it may be set apart as a reserve under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948.
 
@@ -311,7 +313,7 @@ that has been commenced but not completed before the commencement of this Act, s
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) second proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 4(1) second proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -555,7 +557,7 @@ provided also that, notwithstanding anything in subsection (2) of [section 23](.
 - (a) the Minister shall give public notice of the proposal, in accordance with [section 119](#DLM445069), stating that a plan of the proposal is available for inspection at a place and at times specified in the notice, and calling upon persons or organisations interested to lodge with the administering body written objections to or submissions in support of or suggestions on the proposal before a specified date, being not less than 3 months after the date of publication of the notice. The Minister shall give full consideration, in accordance with [section 120](#DLM445072), to all objections and submissions in relation to the proposal received pursuant to the said [section 120](#DLM445072); and
 - (b) the Minister shall give to the Minister of Energy not less than 3 months' notice of the proposal.
 
-(4) In any case where a reserve that the Minister considers should be declared a national reserve is one which another Minister of the Crown or the New Zealand Historic Places Trust has been appointed to control and manage, he or she shall obtain the consent of that other Minister or, as the case may be, of the Trust before making any recommendation to the Governor-General that an Order in Council be made under subsection (1).
+(4) In any case where a reserve that the Minister considers should be declared a national reserve is one which another Minister of the Crown or Heritage New Zealand Pouhere Taonga has been appointed to control and manage, he or she shall obtain the consent of that other Minister or, as the case may be, of the Trust before making any recommendation to the Governor-General that an Order in Council be made under subsection (1).
 
 (5) When a reserve has been declared by Order in Council to be a national reserve the reserve shall—
 
@@ -572,6 +574,7 @@ in order to provide for the application of management policies to protect the va
 - Section 13: replaced, on 1 January 1980, by section 3(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 13(1): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(2): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
+- Section 13(4): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 13(5)(a): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 
 </details>
@@ -850,7 +853,7 @@ provided that the Minister shall not change the name of a reserve that is contro
 - (a) the public shall have freedom of entry and access to the reserve, subject to the specific powers conferred on the administering body by [sections 53](#DLM444714) and [54](#DLM444717), to any bylaws under this Act applying to the reserve, and to such conditions and restrictions as the administering body considers to be necessary for the protection and general well-being of the reserve and for the protection and control of the public using it:
 - (b) where scenic, historic, archaeological, biological, geological, or other scientific features or indigenous flora or fauna or wildlife are present on the reserve, those features or that flora or fauna or wildlife shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-  provided that nothing in this subsection shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  provided that nothing in this subsection shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
 - (c) those qualities of the reserve which contribute to the pleasantness, harmony, and cohesion of the natural environment and to the better use and enjoyment of the reserve shall be conserved:
 - (d) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
@@ -859,7 +862,7 @@ provided that the Minister shall not change the name of a reserve that is contro
 
 <details><summary>Amendment history</summary>
 
-- Section 17(2)(b) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 17(2)(b) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -877,14 +880,14 @@ provided that the Minister shall not change the name of a reserve that is contro
 - (d) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained:
 - (e) except where the Minister otherwise determines, the indigenous flora and fauna and natural environment shall as far as possible be preserved:
 
-provided that nothing in paragraph (c) shall authorise the doing of anything with respect to fauna or wildlife that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, and nothing in this subsection shall authorise the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md).
+provided that nothing in paragraph (c) shall authorise the doing of anything with respect to fauna or wildlife that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, and nothing in this subsection shall authorise the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
 
 1953 No 69 ss 63, 64
 
 <details><summary>Amendment history</summary>
 
 - Section 18(2)(b): amended, on 1 January 1980, by section 19(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 18(2) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 18(2) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -904,7 +907,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 - (c) to the extent compatible with the principal or primary purposes of the retention and preservation of the natural or scenic values, open portions of the reserve may be developed for amenities and facilities where these are necessary to enable the public to obtain benefit and enjoyment from the reserve:
 - (d) where historic, archaeological, geological, biological, or other scientific features are present in the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
 - (e) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
@@ -915,7 +918,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 - (c) to the extent compatible with the principal or primary purposes of the retention and preservation of the natural or scenic values, open portions of the reserve may be developed for amenities and facilities where these are necessary to enable the public to obtain benefit and enjoyment from the reserve:
 - (d) where historic, archaeological, geological, biological, or other scientific features are present in the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
 - (e) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
@@ -923,8 +926,8 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 <details><summary>Amendment history</summary>
 
-- Section 19(2)(d) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
-- Section 19(3)(d) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 19(2)(d) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 19(3)(d) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -941,7 +944,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 - (c) for the better protection and preservation of the flora and fauna in its natural state, no person shall enter the reserve, except under the authority of a permit granted under [section 48A](#DLM444702) or [section 57](#DLM444740) or in accordance with a notice given under section 57(2) and, for the purposes of this paragraph, the expression **enter the reserve** shall, in the case of a nature reserve or part of a nature reserve that is an island or that comprises most of an island, be deemed to include any physical contact with the land by a boat; and for this purpose any physical contact with the land shall be deemed to include the attaching (by rope or otherwise) of a boat to the reserve or to a wharf constructed on or partly on the reserve:
 - (d) where scenic, historic, archaeological, biological, geological, or other scientific features are present on the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
 - (e) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
@@ -951,7 +954,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 - Section 20(2)(c): amended, on 27 December 1983, by section 6(2) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 20(2)(c): amended, on 23 September 1981, by section 3(1) of the Reserves Amendment Act 1981 (1981 No 30).
-- Section 20(2)(d) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 20(2)(d) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -967,7 +970,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 - (b) for the adequate protection and management of the reserve, the Minister may from time to time, by notice in the *Gazette*, prohibit access to the whole or any specified part of the reserve, and in that case no person shall enter the reserve or, as the case may be, the part so specified, except under the authority of a permit issued under [section 48A](#DLM444702) or [section 59](#DLM444755):
 - (c) where scenic, historic, archaeological, biological, or natural features are present on the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
 - (d) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained:
 - (e) with the consent of the Minister, the reserve, or any specified part of the reserve, may be manipulated for experimental purposes or to gain further scientific knowledge.
@@ -979,7 +982,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 <details><summary>Amendment history</summary>
 
 - Section 21(2)(b): amended, on 23 September 1981, by section 3(2) of the Reserves Amendment Act 1981 (1981 No 30).
-- Section 21(2)(c) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 21(2)(c) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -997,7 +1000,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 - (a) where scenic, historic, archaeological, biological, cultural, scientific, or natural features or wildlife are present on the reserve, those features or wildlife shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
 - (b) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water and forest conservation area shall be maintained.
 
@@ -1007,7 +1010,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 - Section 22(1): replaced, on 1 January 1980, by section 5 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 22(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 22(4)(a) proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 22(4)(a) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 22(5): amended, on 23 September 1981, by section 3(3) of the Reserves Amendment Act 1981 (1981 No 30).
 
 </details>
@@ -1022,7 +1025,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 - (a) where scenic, historic, archaeological, biological, or natural features are present on the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
   provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or under [Part 20](../1978/43-local-government-amendment-act-1978.md#DLM21245) of the Local Government Amendment Act 1978 or under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
 
@@ -1036,7 +1039,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
 - Section 23(1): replaced, on 1 January 1980, by section 6(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2): amended, on 1 January 1980, by section 6(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 23(2) first proviso: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 23(2)(a) first proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 23(2)(a) second proviso: replaced, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2)(a) second proviso: amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -1073,7 +1076,7 @@ provided that the classification of any government purpose reserve for railway p
 
 (4) *\[Repealed\]*
 
-(5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from the New Zealand Historic Places Trust before making his or her decision.
+(5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from Heritage New Zealand Pouhere Taonga before making his or her decision.
 
 (6) Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under [section 22](#DLM444621) or [section 36](#DLM444664) to control and manage that reserve.
 
@@ -1104,6 +1107,7 @@ provided that the Minister may, after considering such evidence as may be submit
 - Section 24(2)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 24(2)(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(4): repealed, on 24 May 2013, by [section 8(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(5): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 24(7): amended, on 17 December 1997, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 24(8): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
@@ -2654,7 +2658,7 @@ provided that in their application to any such land or interest [sections 93 to 
 (2) Notwithstanding anything in subsection (1),—
 
 - (a) in the case of a reserve which a Minister of the Crown other than the Minister of Conservation has been appointed to control and manage pursuant to [section 22](#DLM444621) or [section 36](#DLM444664), the money referred to in subsection (1) shall be paid in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) into a Crown Bank Account, a Departmental Bank Account, or a Trust Bank Account, and applied in managing, administering, or improving reserves in accordance with this Act, or, shall be paid into a Crown Bank Account, as directed by that first-mentioned Minister:
-- (b) in the case of a reserve of which the New Zealand Historic Places Trust is the administering body, the money referred to in subsection (1) shall be applied by that Trust for the purposes of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md).
+- (b) in the case of a reserve of which Heritage New Zealand Pouhere Taonga is the administering body, the money referred to in subsection (1) shall be applied by that Trust for the purposes of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
 
 (3) All money received by way of gift or legacy or contributed by any local authority out of its general funds in respect of any reserve that is not for the time being under the control and management of an administering body or a Minister of the Crown other than the Minister of Conservation shall be paid into a Trust Bank Account established under [section 67](../1989/44-public-finance-act-1989.md#DLM162983) of the Public Finance Act 1989 and applied, as directed by the Minister, in purchasing, taking on lease, managing, administering, maintaining, protecting, improving, or developing reserves of any classification, or as consideration for conservation covenants or as the Minister may direct pursuant to [section 84](#DLM444940), or otherwise in carrying out in respect of that reserve the objects of this Act.
 
@@ -2670,7 +2674,7 @@ provided that in their application to any such land or interest [sections 93 to 
 - Section 78(2)(a): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 78(2)(a): amended (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 78(2)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 78(2)(b): amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 78(2)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 78(3): amended (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 78(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
@@ -4193,6 +4197,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 3](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425525)
@@ -4249,13 +4255,11 @@ Reserves Amendment Act (No 3) 1993 (1993 No 75)
 
 Reserves Amendment Act (No 2) 1993 (1993 No 42)
 
-Historic Places Act 1993 (1993 No 38): [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
-
 Reserves Amendment Act 1993 (1993 No 8)
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
 
-Public Finance Amendment Act 1992 (1992 No 142): section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
+Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
 
 New Zealand Tourism Board Act 1991 (1991 No 110): [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395)
 
