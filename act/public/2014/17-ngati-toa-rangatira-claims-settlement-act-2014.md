@@ -9,11 +9,19 @@ assent: "2014-04-22"
 
 # Ngati Toa Rangatira Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/17/en/2014-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/17/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 May 2014
 
 **Assent:** 22 April 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -325,7 +333,7 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 **general RFR land** has the meaning given by [section 183](#DLM5954113)
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given by [section 15](#DLM5953782)
 
@@ -418,6 +426,13 @@ It is the intention of Parliament that the provisions of this Act are interprete
 (2) In this Act, a reference to a transfer or vesting of any land (being the fee simple estate in the land) to or in any trustees includes the transfer or vesting of an undivided share of the fee simple estate in the land.
 
 (3) Subsection (2) applies unless the context requires another meaning.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1) **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12(1) **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM5953737"></a>
 
@@ -752,9 +767,15 @@ The Crown acknowledges the statements of association and the statements of coast
 
 The only purposes of the statutory acknowledgement are—
 
-- (a) to require relevant consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgement, as provided for in [sections 27 to 29](#DLM5953815); and
+- (a) to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, as provided for in [sections 27 to 29](#DLM5953815); and
 - (b) to require relevant consent authorities to provide summaries of resource consent applications, or copies of notices of resource consent applications, to the trustee of the Toa Rangatira Trust, as provided for in [section 31](#DLM5953820); and
 - (c) to enable the trustee of the Toa Rangatira Trust and members of Ngati Toa Rangatira to cite the statutory acknowledgement as evidence of the association of Ngati Toa Rangatira with a statutory area, as provided for in [section 32](#DLM5953821).
+
+<details><summary>Amendment history</summary>
+
+- Section 26(a): amended, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM5953815"></a>
 
@@ -774,15 +795,20 @@ The only purposes of the statutory acknowledgement are—
 
 <a id="DLM5953817"></a>
 
-#### 29 Historic Places Trust and Environment Court to have regard to statutory acknowledgement
+#### 29 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement
 
-(1) This section applies if, on or after the effective date, an application is made under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 for an authority to destroy, damage, or modify an archaeological site within a statutory area.
+(1) If, on or after the effective date, an application is made under [section 44](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
 
-(2) The Historic Places Trust must have regard to the statutory acknowledgement relating to a statutory area in exercising its powers under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 in relation to the application, including in determining whether the trustee of the Toa Rangatira Trust is directly affected by an extension of time.
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the trustees are persons directly affected by the decision.
 
-(3) The Environment Court must have regard to the statutory acknowledgement relating to a statutory area in determining under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 an appeal against a decision of the Historic Places Trust in relation to the application, including in determining whether the trustee of the Toa Rangatira Trust is directly affected by the decision.
+(2) In this section, **archaeological site** has the meaning given in [section 6](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014.
 
-(4) In this section, **archaeological site** has the meaning given by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993.
+<details><summary>Amendment history</summary>
+
+- Section 29: replaced, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM5953819"></a>
 
@@ -828,14 +854,14 @@ The only purposes of the statutory acknowledgement are—
 
 #### 32 Use of statutory acknowledgement
 
-(1) The trustee of the Toa Rangatira Trust and any member of Ngati Toa Rangatira may, as evidence of the association of Ngati Toa Rangatira with a statutory area, cite the statutory acknowledgement that relates to that area in submissions to, and in proceedings before, a relevant consent authority, the Environmental Protection Authority or a board of inquiry under [Part 6AA](../1991/69-resource-management-act-1991.md#DLM2418625) of the Resource Management Act 1991, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or directly affecting the statutory area.
+(1) The trustee of the Toa Rangatira Trust and any member of Ngati Toa Rangatira may, as evidence of the association of Ngati Toa Rangatira with a statutory area, cite the statutory acknowledgement that relates to that area in submissions to, and in proceedings before, a relevant consent authority, the Environmental Protection Authority or a board of inquiry under [Part 6AA](../1991/69-resource-management-act-1991.md#DLM2418625) of the Resource Management Act 1991, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or directly affecting the statutory area.
 
 (2) The content of a statement of association or statement of coastal values is not, by virtue of the statutory acknowledgement, binding as fact on—
 
 - (a) relevant consent authorities:
 - (b) the Environmental Protection Authority or a board of inquiry under [Part 6AA](../1991/69-resource-management-act-1991.md#DLM2418625) of the Resource Management Act 1991:
 - (c) the Environment Court:
-- (d) the Historic Places Trust:
+- (d) Heritage New Zealand Pouhere Taonga:
 - (e) parties to proceedings before those bodies:
 - (f) any other person who is entitled to participate in those proceedings.
 
@@ -846,20 +872,33 @@ The only purposes of the statutory acknowledgement are—
 - (a) neither the trustee of the Toa Rangatira Trust nor members of Ngati Toa Rangatira are precluded from stating that Ngati Toa Rangatira has an association with a statutory area that is not described in the statutory acknowledgement; and
 - (b) the content and existence of the statutory acknowledgement do not limit any statement made.
 
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
+
 <a id="DLM5953822"></a>
 
 #### 33 Trustee may waive rights
 
 (1) The trustee of the Toa Rangatira Trust may waive the right to be provided with summaries, and copies of notices, of resource consent applications under [section 31](#DLM5953820) in relation to a statutory area.
 
-(2) The trustee may waive the right to have a relevant consent authority, the Environment Court, or the Historic Places Trust have regard to the statutory acknowledgement under [sections 27 to 29](#DLM5953815) in relation to a coastal statutory area.
+(2) The trustee may waive the right to have a relevant consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga have regard to the statutory acknowledgement under [sections 27 to 29](#DLM5953815) in relation to a coastal statutory area.
 
-(3) Rights must be waived by written notice to the relevant consent authority, the Environment Court, or the Historic Places Trust stating—
+(3) Rights must be waived by written notice to the relevant consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga stating—
 
 - (a) the scope of the waiver; and
 - (b) the period for which it applies.
 
 (4) An obligation under this subpart does not apply to the extent that the corresponding right has been waived under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2): amended, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 33(3): amended, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Deeds of recognition
 
@@ -3419,12 +3458,20 @@ In this subpart,—
 
 #### 179 Interpretation
 
-(1) In this subpart, **protected site** means any area of land situated in a licensed property that is—
+(1) In this subpart, **protected site** means any area of land situated in a licensed property that—
 
-- (a) a wahi tapu or wahi tapu area; and
-- (b) a registered place.
+- (a) is a wāhi tapu or wāhi tapu area within the meaning of [section 6](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014; and
+- (b) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero as defined in [section 6](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of that Act.
 
-(2) In subsection (1), **registered place**, **wahi tapu**, and **wahi tapu area** have the meanings given by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 179(1) **protected site** paragraph (a): replaced, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 179(1) **protected site** paragraph (b): replaced, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 179(2): repealed, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM5954107"></a>
 
@@ -4231,12 +4278,20 @@ A notice by or to an RFR landowner, or the trustees of an offer trust or recipie
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Reprints notes**
 
-2014-02-19 Divided from Te Tau Ihu Claims Settlement Bill (Bill 123–2) by Clerk of the House as Bill 123–3C
+### 1 General
 
-2014-04-16 Third reading
+This is a reprint of the Ngati Toa Rangatira Claims Settlement Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-04-22 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
