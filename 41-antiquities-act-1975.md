@@ -9,15 +9,15 @@ assent: "1975-09-19"
 
 # Protected Objects Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 20 May 2014
 
 **Assent:** 19 September 1975
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -821,7 +821,7 @@ provided that no right, title, estate, or interest in any such taonga tūturu sh
 
 (3) Every person who, after the commencement of this Act, finds any taonga tūturu anywhere in New Zealand or within the territorial waters of New Zealand shall, within 28 days of finding the taonga tūturu, notify either the chief executive or the nearest public museum, which shall notify the chief executive, of the finding of the taonga tūturu:
 
-provided that in the case of any taonga tūturu found during the course of any archaeological investigation authorised by the New Zealand Historic Places Trust under section 44 of the Historic Places Act 1980, the notification shall be made within 28 days of the completion of the field work undertaken in connection with the investigation.
+provided that in the case of any taonga tūturu found during the course of any archaeological investigation authorised by Heritage New Zealand Pouhere Taonga under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568) of the Heritage New Zealand Pouhere Taonga Act 2014, the notification shall be made within 28 days of the completion of the field work undertaken in connection with the investigation.
 
 (4) Upon receipt of a notification in accordance with subsection (3), the chief executive must—
 
@@ -857,8 +857,8 @@ provided that in the case of any taonga tūturu found during the course of any a
 - Section 11(2) proviso: amended, on 1 November 2006, by [section 16(3)(c)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(3): amended, on 1 November 2006, by [section 16(4)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(3): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 11(3) proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11(3) proviso: amended, on 1 November 2006, by [section 16(4)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(3) proviso: amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
 - Section 11(4): substituted, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(5): substituted, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(6): added, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -981,7 +981,7 @@ provided that this subsection shall not apply to any disposition by any person t
 (2) The chief executive shall, where reasonable grounds for doing so exist, have power to refuse registration and in particular shall not be required to register as a collector of ngā taonga tūturu any person—
 
 - (a) who is not ordinarily resident in New Zealand; or
-- (b) who has been convicted of an offence against any provision of this Act or of the Historic Places Act 1980.
+- (b) who has been convicted of an offence against any provision of this Act or of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
 
 (3) It shall be a condition of registration of any person as a registered collector that—
 
@@ -992,7 +992,7 @@ provided that this subsection shall not apply to any disposition by any person t
 
 (4) Every application for registration as a collector of ngā taonga tūturu shall be in the form provided by the chief executive, and, where registration is granted by the chief executive to any person, a certificate of registration shall be issued to the applicant under the hand of the chief executive.
 
-(5) The chief executive shall revoke the registration of any registered collector who is convicted of an offence against this Act or the Historic Places Act 1980.
+(5) The chief executive shall revoke the registration of any registered collector who is convicted of an offence against this Act or the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
 
 (6) Every person commits an offence who,—
 
@@ -1014,7 +1014,7 @@ provided that this subsection shall not apply to any disposition by any person t
 - Section 14(1): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 14(2): amended, on 1 November 2006, by [section 20(2)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(2): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(2)(b): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
+- Section 14(2)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 14(3)(a): amended, on 1 November 2006, by [section 20(3)(a)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(3)(b): amended, on 1 November 2006, by [section 20(3)(b)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(3)(b): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
@@ -1025,8 +1025,8 @@ provided that this subsection shall not apply to any disposition by any person t
 - Section 14(3)(d): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 14(4): amended, on 1 November 2006, by [section 20(4)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(4): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(5): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 14(5): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(5): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
 - Section 14(6): substituted, on 1 November 2006, by [section 20(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(7): added, on 1 November 2006, by [section 20(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1077,7 +1077,7 @@ provided that this subsection shall not apply to any disposition by any person t
 
 (5) The chief executive shall revoke the licence of any licensed auctioneer or licensed secondhand dealer—
 
-- (a) who is convicted of an offence against this Act or the Historic Places Act 1980; or
+- (a) who is convicted of an offence against this Act or the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); or
 - (b) who ceases to be an auctioneer licensed under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) or, as the case may be, a secondhand dealer licensed under the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111).
 
 (6) Every person commits an offence who,—
@@ -1123,7 +1123,7 @@ provided that this subsection shall not apply to any disposition by any person t
 - Section 15(3): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 15(4): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 15(5): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 15(5)(a): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
+- Section 15(5)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 15(5)(b): amended, on 1 April 2005, by [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
 - Section 15(6): substituted, on 1 November 2006, by [section 22(10)](../2006/37-protected-objects-amendment-act-2006.md#DLM376289) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 15(7): added, on 1 November 2006, by [section 22(10)](../2006/37-protected-objects-amendment-act-2006.md#DLM376289) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -2029,7 +2029,13 @@ This category includes any taonga tūturu.
 
 #### 6 New Zealand archaeological objects
 
-This category consists of any objects, assemblages, scientific samples, and organic remains derived from a New Zealand archaeological site, as defined by the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md).
+This category consists of any objects, assemblages, scientific samples, and organic remains derived from a New Zealand archaeological site, as defined by the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM432643"></a>
 
@@ -2141,13 +2147,15 @@ This is a reprint of the Protected Objects Act 1975 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
@@ -2172,5 +2180,3 @@ Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/jo
 Copyright Act 1994 (1994 No 143): [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117)
 
 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): [section 34](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260281)
-
-Historic Places Act 1980 (1980 No 16): section 61
