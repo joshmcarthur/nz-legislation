@@ -10,7 +10,9 @@ gazetted: "2009-12-17"
 
 # Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/397/en/2009-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/397/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 May 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 14th day of December 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for the Environment given in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act, makes the following regulations.
 
@@ -811,9 +819,15 @@ These regulations come into force on 14 January 2010.
 
 (7) Earthworks must not be carried out on the bed of a lake or river or in the coastal marine area.
 
-(8) Earthworks must not be carried out in a historic heritage area unless they are carried out on an archaeological site in accordance with the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md).
+(8) Earthworks must not be carried out in a historic heritage area unless they are carried out on an archaeological site in accordance with the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
 
 (9) Earthworks must not be carried out on land that a local authority has identified as containing, or possibly containing, contaminants that pose a risk to the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(8): amended, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM2626146"></a>
 
@@ -936,18 +950,24 @@ An activity to which these regulations apply (under [regulation 4](#DLM2626030))
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2626160"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations provide national environmental standards for electricity transmission. The regulations categorise activities that relate to the operation, maintenance, upgrading, relocation, or removal of existing transmission lines. Activities are categorised as permitted activities, controlled activities, restricted discretionary activities, non-complying activities, or discretionary activities.
-
-The regulations come into force on 14 January 2010.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 December 2009.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
