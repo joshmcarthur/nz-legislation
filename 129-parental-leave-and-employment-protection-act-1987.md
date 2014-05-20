@@ -9,15 +9,15 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 20 May 2014
 
 **Assent:** 10 July 1987
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -139,12 +139,12 @@ The purpose of this Act is to—
 
 **union** means a union registered under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
-(2) Where it is necessary, for the purpose of applying any of the provisions of [sections 7(b)](#DLM120458), [8(1)(b)](#DLM120461), [17(c)](#DLM120487), [18(1)(b)](#DLM120494), [23(b)](#DLM120639), [24(1)(b)](#DLM120642), and [43](#DLM121003), to ascertain, in relation to any of the circumstances mentioned in [clauses 1 to 5](#DLM121796) of the Schedule,—
+(2) Where it is necessary, for the purpose of applying any of the provisions of [sections 7(b)](#DLM120458), [8(1)(b)](#DLM120461), [17(c)](#DLM120487), [18(1)(b)](#DLM120494), [23(b)](#DLM120639), [24(1)(b)](#DLM120642), and [43](#DLM121003), to ascertain, in relation to any of the circumstances mentioned in [clauses 1 to 5](#DLM121796) of Schedule 1,—
 
 - (a) whether any employee has remained in the employment of the same employer during any period of time; or
 - (b) whether any employee has resumed service with the same employer—
 
-the provisions of the Schedule shall apply.
+the provisions of Schedule 1 shall apply.
 
 (3) [Section 72A](#DLM121773) applies if it is necessary, for the purpose of applying any of the provisions of [sections 7(b)](#DLM120458), [8(1)(b)](#DLM120461), [17(c)](#DLM120487), [18(1)(b)](#DLM120494), [23(b)](#DLM120639), and [24(1)(b)](#DLM120642), to ascertain whether an employee will have been in the employment of the same employer for at least an average of 10 hours a week during a 12-month period (or 6-month period, as the case may be).
 
@@ -295,6 +295,18 @@ An employee's entitlement to rights and benefits in respect of parental leave an
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+
+</details>
+
+<a id="DLM6120800"></a>
+
+#### 2C Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6120018) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2C: inserted, on 20 May 2014, by [section 4](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107718) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 
 </details>
 
@@ -2979,9 +2991,63 @@ and the female employee shall be entitled to the same rights and benefits as the
 
 may be continued and determined in accordance with the provisions of the Maternity Leave and Employment Protection Act 1980.
 
+<a id="DLM6120018"></a>
+
+## Schedule 1AA Transitional provisions relating to amendments to this Act coming into force on and after 1 April 2015
+
+s 2C
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 20 May 2014, by [section 5](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316668) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
+
+</details>
+
+<a id="DLM6120002"></a>
+
+## Part 1 Transitional provision relating to amendments to this Act made by sections 6 to 18 of Parental Leave and Employment Protection Amendment Act 2014
+
+<a id="DLM6120003"></a>
+
+#### 1 Application of sections 6 to 18 of Parental Leave and Employment Protection Amendment Act 2014
+
+(1) The amendments made by [sections 6 to 18](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107722) of the Parental Leave and Employment Protection Amendment Act 2014 apply to an employee or self-employed person who takes parental leave in respect of a child if—
+
+- (a) the expected date of delivery of the child is on or after 1 April 2015; or
+- (b) the child is born on or after 1 April 2015; or
+- (c) in the case of adoption, the date on which the employee or self-employed person, or his or her spouse or partner, with a view to adoption, assumes the care of the child, is on or after 1 April 2015.
+
+(2) An employee or self-employed person to whom the amendments referred to in subclause (1) apply may, before 1 April 2015,—
+
+- (a) give notice of a wish to take parental leave, in which case the employee may begin his or her parental leave before 1 April 2015 as if those amendments were already in force; and
+- (b) apply for a parental leave payment under Part 7A as if those amendments were already in force.
+
+2004 No 89 [ss 4](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316666), [26](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317207)
+
+<a id="DLM6120004"></a>
+
+## Part 2 Transitional provision relating to amendments to this Act made by sections 19 to 31 of Parental Leave and Employment Protection Amendment Act 2014
+
+<a id="DLM6120005"></a>
+
+#### 2 Application of sections 19 to 31 of Parental Leave and Employment Protection Amendment Act 2014
+
+(1) The amendments made by [sections 19 to 31](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107736) of the Parental Leave and Employment Protection Amendment Act 2014 apply to an employee or self-employed person who takes parental leave in respect of a child if—
+
+- (a) the expected date of delivery of the child is on or after 1 April 2016; or
+- (b) the child is born on or after 1 April 2016; or
+- (c) in the case of adoption, the date on which the employee or self-employed person, or his or her spouse or partner, with a view to adoption, assumes the care of the child is on or after 1 April 2016.
+
+(2) An employee or self-employed person to whom the amendments referred to in subclause (1) apply may, before 1 April 2016,—
+
+- (a) give notice of a wish to take parental leave, in which case the employee may begin his or her parental leave before 1 April 2016 as if those amendments were already in force; and
+- (b) apply for a parental leave payment under [Part 7A](#DLM121500) as if those amendments were already in force.
+
+2004 No 89 [ss 4](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316666), [26](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317207)
+
 <a id="DLM121795"></a>
 
-## Schedule Change of employer
+## Schedule 1 Change of employer
 
 [s 2(2)](#DLM120117)
 
@@ -3007,7 +3073,7 @@ If by or under any Act, whether passed before or after the date of the commencem
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 2: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Schedule 1 clause 2: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -3219,13 +3285,15 @@ This is a reprint of the Parental Leave and Employment Protection Act 1987 that 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parental Leave and Employment Protection Amendment Act 2014](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107703) (2014 No 27)
 
 [Parental Leave and Employment Protection Amendment Act 2013](../2013/126-parental-leave-and-employment-protection-amendment-act-2013.md#DLM5623600) (2013 No 126)
 
