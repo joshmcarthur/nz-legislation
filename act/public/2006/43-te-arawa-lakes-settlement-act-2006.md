@@ -9,15 +9,15 @@ assent: "2006-09-25"
 
 # Te Arawa Lakes Settlement Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 25 September 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -347,7 +347,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the Te Arawa lakes, as identified in attachment A of the fisheries protocol set out in Part 2 of the Relationship Schedule; and
 - (b) the streams and rivers flowing into the Te Arawa lakes, to the extent specifically provided for in clauses 6 to 8 of the fisheries protocol
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **included species** has the meaning set out in [section 72(1)](#DLM381997)
 
@@ -472,6 +472,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 11 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 11 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -632,9 +634,15 @@ In this Act, **Te Arawa lakes remaining annuity issues**—
 
 (1) The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies except to the extent that this Act expressly excludes its application.
 
-(2) Nothing in this Act limits the application of the provisions of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) in relation to the Te Arawa lakebeds.
+(2) Nothing in this Act limits the application of the provisions of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) in relation to the Te Arawa lakebeds.
 
 (3) [Section 26ZO](../1987/65-conservation-act-1987.md#DLM106019) of the Conservation Act 1987 does not apply to a Te Arawa lakebed.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Date when actions or matters occur or take effect
 
@@ -1255,11 +1263,17 @@ In this subpart,—
 
 (1) The only purposes of the statutory acknowledgement are—
 
-- (a) to require the relevant consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgement, as provided for in [sections 62 to 64](#DLM381982); and
+- (a) to require the relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, as provided for in [sections 62 to 64](#DLM381982); and
 - (b) to require the relevant consent authorities to forward summaries of all applications for resource consents to the Trustees of the Te Arawa Lakes Trust, as provided for in [section 66](#DLM381987); and
 - (c) to enable the Trustees and members of Te Arawa to cite the statutory acknowledgement as evidence of the association of Te Arawa with the statutory area, as provided for in [section 67](#DLM381988).
 
 (2) This section does not limit the operation of [sections 68](#DLM381990) and [69](#DLM381991).
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM381982"></a>
 
@@ -1279,11 +1293,20 @@ In this subpart,—
 
 <a id="DLM381984"></a>
 
-#### 64 Historic Places Trust and Environment Court to have regard to statutory acknowledgement
+#### 64 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement
 
-(1) From the effective date, the Historic Places Trust and the Environment Court must have regard to the statutory acknowledgement in forming an opinion under [section 14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as the case may be, as to whether the Trustees of the Te Arawa Lakes Trust are (or, for the purposes of section 14(6)(a), may be) persons directly affected in relation to an archaeological site within the statutory area.
+(1) If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
 
-(2) In this section, **archaeological site** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993.
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the Trustees of the Lake Te Arawa Lakes Trust are persons directly affected by the decision.
+
+(2) In this section, **archaeological site** has the meaning given in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM381986"></a>
 
@@ -1323,13 +1346,13 @@ In this subpart,—
 
 #### 67 Use of statutory acknowledgement
 
-(1) The Trustees of the Te Arawa Lakes Trust or a member of Te Arawa may, as evidence of the association of Te Arawa with the statutory area, cite the statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+(1) The Trustees of the Te Arawa Lakes Trust or a member of Te Arawa may, as evidence of the association of Te Arawa with the statutory area, cite the statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the statutory area.
 
 (2) The content of the statement of association is not, by reason of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) relevant consent authorities:
 - (b) the Environment Court:
-- (c) the Historic Places Trust:
+- (c) Heritage New Zealand Pouhere Taonga:
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
@@ -1338,6 +1361,13 @@ In this subpart,—
 (4) Neither the Trustees of the Te Arawa Lakes Trust nor members of Te Arawa are precluded from stating that Te Arawa has an association with the statutory area that is not described in the statutory acknowledgement.
 
 (5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 67(2)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### General provisions relating to statutory acknowledgement
 
@@ -1841,8 +1871,6 @@ The Te Arawa Maori Trust Board Order 1988 (SR 1988/96) is revoked.
 >
 > **Te Arawa fisheries area** has the same meaning as in section 72(1) of the Te Arawa Lakes Settlement Act 2006
 
-.
-
 (3) [Regulation 4](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM268626) of the Fisheries (Kaimoana Customary Fishing) Regulations 1998 (SR 1998/434) is amended by inserting, after subclause (1), the following subclause:
 
 > (1A) However, these regulations do not limit any regulations made under section 74 of the Te Arawa Lakes Settlement Act 2006, to the extent that the later regulations relate to included species in the Te Arawa fisheries area.
@@ -1883,7 +1911,7 @@ The Te Arawa Maori Trust Board Order 1988 (SR 1988/96) is revoked.
 | **Lakebed site** | **Legal description (all in South Auckland Land District–Rotorua District)** | **Encumbrances** |
 | --- | --- | --- |
 | Bed of Lake Rotorua | 8 088.0000 hectares, more or less, being Section 1 SO 338985. Part *Gazette* 1955, page 1377 | Hamurana Wildlife Refuge. *Gazette* 1958, page 466. |
-|  |  | Lake Rotorua (Motutara) Wildlife Refuge. ([SR 1993/135](../../../secondary-legislation/pco-drafted/1993/135-lake-rotorua-motutara-wildlife-refuge-order-1993.md#DLM175824)). |
+|  |  | Lake Rotorua (Motutara) Wildlife Refuge. [Lake Rotorua (Motutara) Wildlife Refuge Order 1993](../../../secondary-legislation/pco-drafted/1993/135-lake-rotorua-motutara-wildlife-refuge-order-1993.md#DLM175824) (SR 1993/135). |
 |  |  | The right of the Rotorua District Council to disturb the lakebed and remove sediment at Ruapeka Bay, Ohinemutu (Bay of Plenty Regional Council resource consent No 51136). |
 | Bed of Lake Rotoiti | 3 418.5000 hectares, more or less, being Section 1 SO 338986 |  |
 | Bed of Lake Rotoehu | 798.5100 hectares, more or less, being Section 1 SO 338988 |  |
@@ -2085,13 +2113,15 @@ This is a reprint of the Te Arawa Lakes Settlement Act 2006 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
