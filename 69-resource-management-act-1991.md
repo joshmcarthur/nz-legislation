@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 22 July 1991
 
@@ -1208,7 +1208,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - (c) effected by the establishment, change, or cancellation of a reserve under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993; or
 - (ca) effected by a transfer under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or a resumption under [section 27D](../1986/124-state-owned-enterprises-act-1986.md#DLM98405) of that Act; or
 - (cb) effected by any vesting in or transfer or gift of any land to the Crown or any local authority or administering body (as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) for the purposes (other than administrative purposes) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act; or
-- (cc) effected by transfer or gift of any land to the New Zealand Historic Places Trust or the Queen Elizabeth the Second National Trust for the purposes of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800); or
+- (cc) effected by transfer or gift of any land to Heritage New Zealand Pouhere Taonga or the Queen Elizabeth the Second National Trust for the purposes of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) or the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800); or
 - (d) effected by any transfer, exchange, or other disposition of land made by an order under [subpart 3](../2007/91-property-law-act-2007.md#DLM969578) of Part 6 of the Property Law Act 2007 (which relates to the granting of access to landlocked land).
 
 (2) Subsection (1) does not apply in respect of Maori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) unless that Act otherwise provides.
@@ -1221,6 +1221,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - Section 11(1)(ca): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(cb): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(cc): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 11(1)(cc): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 11(2): amended, on 7 July 1993, by [section 9(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -4134,7 +4135,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 - (a) any—
   - (i) management plans and strategies prepared under other Acts; and
   - (ii) *\[Repealed\]*
-  - (iia) relevant entry in the Historic Places Register; and
+  - (iia) relevant entry on the New Zealand Heritage List/Rārangi Kōrero required by the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and
   - (iii) regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non-commercial Maori customary fishing); and
   - (iv) *\[Repealed\]*
 
@@ -4158,6 +4159,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 - Section 61(1): replaced, on 3 December 2013, for all purposes, by [section 76](../2013/63-resource-management-amendment-act-2013.md#DLM5463704) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 61(2)(a)(ii): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 61(2)(a)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 61(2)(a)(iia): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 61(2)(a)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 61(2)(a)(iv): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 61(2)(b): amended, on 28 June 2013, by [section 176(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -4339,7 +4341,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 - (c) any—
   - (i) management plans and strategies prepared under other Acts; and
   - (ii) *\[Repealed\]*
-  - (iia) relevant entry in the Historic Places Register; and
+  - (iia) relevant entry on the New Zealand Heritage List/Rārangi Kōrero required by the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and
   - (iii) regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non-commercial Maori customary fishing); and
   - (iv) *\[Repealed\]*
 
@@ -4364,7 +4366,8 @@ whether or not a coastal occupation charging regime applying to persons who occu
 - Section 66(2): amended, on 10 August 2005, by [section 40(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 66(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(2)(c)(ii): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Subsection (2)(c)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 66(2)(c)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 66(2)(c)(iia): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 66(2)(c)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 66(2)(c)(iv): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 66(2)(d): amended, on 28 June 2013, by [section 176(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -4674,7 +4677,7 @@ The purpose of the preparation, implementation, and administration of district p
 - (b) any—
   - (i) management plans and strategies prepared under other Acts; and
   - (ii) *\[Repealed\]*
-  - (iia) relevant entry in the Historic Places Register; and
+  - (iia) relevant entry on the New Zealand Heritage List/Rārangi Kōrero required by the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and
   - (iii) regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non-commercial Maori customary fishing),—
 
   to the extent that their content has a bearing on resource management issues of the district; and
@@ -4692,6 +4695,7 @@ The purpose of the preparation, implementation, and administration of district p
 - Section 74(2)(a): replaced, on 17 December 1997, by [section 15(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(2)(b)(ii): repealed, on 1 August 2003, by [section 31(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195985) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 74(2)(b)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 74(2)(b)(iia): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 74(2)(b)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 74(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 74(3): inserted, on 17 December 1997, by [section 15(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -5269,9 +5273,9 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 #### 86A Purpose of sections 86B to 86G
 
-(1) The purpose of [sections 86B to 86G](#DLM233869) is to specify when a rule in a proposed plan or change described in section 86B(6) has legal effect.
+(1) The purpose of [sections 86B to 86G](#DLM2414465) is to specify when a rule in a proposed plan or change described in section 86B(6) has legal effect.
 
-(2) Except to the extent that subsection (1) applies, [sections 86B to 86G](#DLM233869) do not limit or affect the weight that a consent authority gives to objectives, policies, and other issues, reasons, or methods in plans before the plan becomes operative.
+(2) Except to the extent that subsection (1) applies, [sections 86B to 86G](#DLM2414465) do not limit or affect the weight that a consent authority gives to objectives, policies, and other issues, reasons, or methods in plans before the plan becomes operative.
 
 <details><summary>Amendment history</summary>
 
@@ -5508,11 +5512,12 @@ In this Act, the term **resource consent** means any of the following:
 
 (3) Subsection (2) does not apply to prospecting, exploring, or mining activities set out in [section 61(1A)](70-crown-minerals-act-1991.md#DLM5227132) of the Crown Minerals Act 1991.
 
-(4) An activity prohibited by [section 105(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 must be treated as a prohibited activity.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 87B: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87B(4): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -12862,13 +12867,13 @@ In this Act—
   - (i) the Minister of Conservation acting either on his or her own motion or on the recommendation of the New Zealand Conservation Authority, a local conservation board, the New Zealand Fish and Game Council, or a Fish and Game Council; and
   - (ii) the Minister of Maori Affairs acting either on his or her own motion or on the recommendation of an iwi authority:
 - (b) a local authority acting either on its own motion or on the recommendation of an iwi authority:
-- (c) the New Zealand Historic Places Trust in so far as it exercises its functions under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+- (c) Heritage New Zealand Pouhere Taonga, in so far as it carries out its functions under [section 13(1)(i)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005511) of the Heritage New Zealand Pouhere Taonga Act 2014:
 - (d) a body corporate that is approved as a heritage protection authority under [section 188](#DLM236712).
 
 <details><summary>Amendment history</summary>
 
 - Section 187 **heritage order**: amended, on 7 July 1993, by [section 100(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303523) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 187 **heritage protection authority** paragraph (c): amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 187 **heritage protection authority** paragraph (c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 187 **heritage protection authority** paragraph (d): amended, on 7 July 1993, by [section 100(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303523) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -24485,6 +24490,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20): [section 55](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954900)
 
