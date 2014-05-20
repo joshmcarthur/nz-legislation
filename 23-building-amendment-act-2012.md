@@ -9,15 +9,15 @@ assent: "2012-03-12"
 
 # Building Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 20 May 2014
 
 **Assent:** 12 March 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -528,7 +528,7 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 >   - (i) the project information memorandum (if any) for the building work to which the building consent relates; and
 >   - (ii) a development contribution notice under section 36 (if any); and
 >   - (iii) a certificate issued under section 37 (if any); and
-> - (c) contain confirmation that the New Zealand Historic Places Trust has been notified under section 39 (if applicable); and
+> - (c) contain confirmation that Heritage New Zealand Pouhere Taonga has been notified under section 39 (if applicable); and
 > - (d) if a compliance schedule is required as a result of the building work, state—
 >   - (i) the specified systems that must be covered by the compliance schedule; and
 >   - (ii) the performance standards for the specified systems; and
@@ -771,6 +771,7 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 
 <details><summary>Amendment history</summary>
 
+- Section 17: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 17: amended, on 28 November 2013, by [section 74(2)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
 - Section 17: amended, on 28 November 2013, by [section 74(3)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
 - Section 17: amended, on 28 November 2013, by [section 74(4)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
@@ -1786,15 +1787,15 @@ The following section is inserted above [section 402](../2004/72-building-act-20
 
 #### 88 Schedule 1 amended
 
-(1) The [Schedule 1](../2004/72-building-act-2004.md#DLM309339) heading is amended by omitting “s 41(1)(b)” and substituting “s 42(1)(b)”.
+(1) The [Schedule 1](../2004/72-building-act-2004.md#DLM5770963) heading is amended by omitting “s 41(1)(b)” and substituting “s 42(1)(b)”.
 
-(2) Paragraph (ad) of [Schedule 1](../2004/72-building-act-2004.md#DLM309339) is amended by omitting “section 3 of the Plumbers, Gasfitters, and Drainlayers Act 1976” and substituting “section 6 of the Plumbers, Gasfitters, and Drainlayers Act 2006”.
+(2) Paragraph (ad) of [Schedule 1](../2004/72-building-act-2004.md#DLM5770963) is amended by omitting “section 3 of the Plumbers, Gasfitters, and Drainlayers Act 1976” and substituting “section 6 of the Plumbers, Gasfitters, and Drainlayers Act 2006”.
 
 <a id="DLM3387920"></a>
 
 #### 89 New Schedules 1A to 1H inserted
 
-The Schedules 1A to 1H set out in the [Schedule](#DLM3387927) of this Act are inserted after [Schedule 1](../2004/72-building-act-2004.md#DLM309339) of the principal Act.
+The Schedules 1A to 1H set out in the [Schedule](#DLM3387927) of this Act are inserted after [Schedule 1](../2004/72-building-act-2004.md#DLM5770963) of the principal Act.
 
 <a id="DLM3387921"></a>
 
@@ -2146,12 +2147,14 @@ This is a reprint of the Building Amendment Act 2012 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Building Amendment Act 2013 (2013 No 100): [section 74](../2013/100-building-amendment-act-2013.md#DLM4818954)
