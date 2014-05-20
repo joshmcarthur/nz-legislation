@@ -9,17 +9,17 @@ assent: "1987-09-25"
 
 # Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/5/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/5/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2001
+**Version as at:** 20 May 2014
 
 **Assent:** 25 September 1987
 
 **Commencement:** 25 September 1987
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act—
 
@@ -104,7 +104,7 @@ provided that the Minister, either generally or in any particular case, may give
 
 #### 6 Removal of statutory constraints over part of Lambton Harbour Development Area
 
-(1) The land described in clauses 1, 2, and 3 of Schedule 2 shall be free from all trusts, endowment provisions, reservations, or restrictions imposed upon it by the [Wellington Harbour Board and Corporation Land Act 1880](../1880/21-wellington-harbour-board-and-corporation-land-act-1880.md#DLM15179), the Wellington Harbour Board Loans Consolidation and Empowering Act 1884, the [Wellington Corporation and Harbour Board Streets and Lands Act 1892](../1892/23-wellington-corporation-and-harbour-board-streets-and-lands-act-1892.md#DLM23804), the Wellington Harbour Board Reclamation and Empowering Act 1898, the Harbours Act 1950, or any prior Harbours Act, or by or as a result of any Act, Order in Council, Proclamation, *Gazette* notice, or other authorisation relating to the reclamation or acquisition of that land.
+(1) The land described in clauses 1, 2, and 3 of [Schedule 2](#DLM78152) shall be free from all trusts, endowment provisions, reservations, or restrictions imposed upon it by the [Wellington Harbour Board and Corporation Land Act 1880](../1880/21-wellington-harbour-board-and-corporation-land-act-1880.md#DLM15179), the Wellington Harbour Board Loans Consolidation and Empowering Act 1884, the [Wellington Corporation and Harbour Board Streets and Lands Act 1892](../1892/23-wellington-corporation-and-harbour-board-streets-and-lands-act-1892.md#DLM23804), the Wellington Harbour Board Reclamation and Empowering Act 1898, the Harbours Act 1950, or any prior Harbours Act, or by or as a result of any Act, Order in Council, Proclamation, *Gazette* notice, or other authorisation relating to the reclamation or acquisition of that land.
 
 (2) The District Land Registrar shall take all such steps and make all such entries in the registers as are necessary to give effect to subsection (1).
 
@@ -271,13 +271,19 @@ The financial year for the Lambton Harbour Development Project shall end with 30
 - (a) the [Conservation Act 1987](../../public/1987/65-conservation-act-1987.md#DLM103609):
 - (b) sections 175 to 188 and 203 to 207 of the Harbours Act 1950:
 - (c) the [Health Act 1956](../../public/1956/65-health-act-1956.md#DLM305839):
-- (d) the Historic Places Act 1980:
+- (d) the [Heritage New Zealand Pouhere Taonga Act 2014](../../public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (e) the New Zealand Ports Authority Act 1968:
 - (f) the [Public Works Act 1981](../../public/1981/35-public-works-act-1981.md#DLM45426):
 - (g) except as provided in [section 12](#DLM78140) of this Act, the Town and Country Planning Act 1977:
 - (h) the Water and Soil Conservation Act 1967.
 
 (2) Nothing in this Act shall be construed as limiting the application of the Local Authorities Loans Act 1956, and any borrowing by any company of which the Board or the Council, jointly or severally, have control associated with the Lambton Harbour Development Project shall be deemed for the purposes of the Local Authorities Loans Act 1956 to be borrowing by the Board or the Council, jointly or severally, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(d): replaced, on 20 May 2014, by [section 107](../../public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM78150"></a>
 
@@ -403,50 +409,23 @@ see section 1(2)
 
 (5) Subsection (2) shall come into force on 1 January 1993.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Public Audit Act 2001 (2001 No 10): [sections 52](../../public/2001/10-public-audit-act-2001.md#DLM88956), [54(1)(a)](../../public/2001/10-public-audit-act-2001.md#DLM88959)
 
