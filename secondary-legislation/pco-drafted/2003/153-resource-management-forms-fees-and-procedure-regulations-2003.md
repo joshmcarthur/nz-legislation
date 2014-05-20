@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2013-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2013
+**Version as at:** 20 May 2014
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 30th day of June 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -211,9 +211,9 @@ In the following table, the forms listed in column 1 must generally be followed 
 - (d) any other iwi authorities, local authorities, persons, or bodies that the consent authority considers should have notice of the application or review:
 - (e) the Minister of Conservation, if the application or review relates to an activity in a coastal marine area or on land that adjoins a coastal marine area:
 - (f) the Minister of Fisheries, the Minister of Conservation, and the relevant Fish and Game Council, if an application relates to fish farming (as defined in the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)) other than in the coastal marine area:
-- (g) the New Zealand Historic Places Trust, if the application or review—
+- (g) Heritage New Zealand Pouhere Taonga, if the application or review—
   - (i) relates to land that is subject to a heritage order or a requirement for a heritage order or that is otherwise identified in the plan or proposed plan as having heritage value; or
-  - (ii) affects any historic place, historic area, wahi tapu, or wahi tapu area registered under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  - (ii) affects any historic place, historic area, wāhi tūpuna, wahi tapu, or wahi tapu area entered on the New Zealand Heritage List/Rārangi Kōrero under the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (h) a protected customary rights group that, in the opinion of the consent authority, may be adversely affected by the grant of a resource consent or the review of consent conditions:
 - (ha) a customary marine title group that, in the opinion of the consent authority, may be adversely affected by the grant of a resource consent for an accommodated activity:
 - (i) Transpower New Zealand, if the application or review may affect the national grid.
@@ -228,6 +228,8 @@ In the following table, the forms listed in column 1 must generally be followed 
 - Regulation 10(1)(b): amended, on 1 November 2010, by [regulation 6(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134109) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 10(2)(a): substituted, on 1 November 2010, by [regulation 6(3)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134109) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 10(2)(f): substituted, on 1 January 2005, by [section 34](../../../act/public/2004/103-resource-management-amendment-act-no-2-2004.md#DLM324106) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Regulation 10(2)(g): amended, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Regulation 10(2)(g)(ii): amended, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Regulation 10(2)(h): added, on 17 January 2005, by [section 39](../../../act/public/2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320795) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Regulation 10(2)(h): amended, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Regulation 10(2)(ha): inserted, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -3230,7 +3232,7 @@ The special tribunal may require you to provide further information on your subm
 
 - (9) Access to the strip is on the following terms:
 
-  \[*state the terms on which persons may access the strip in accordance with [clauses 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM242500), [5](../../../act/public/1991/69-resource-management-act-1991.md#DLM1882541), and [6](../../../act/public/1991/69-resource-management-act-1991.md#DLM242502) of Schedule 10 of the Resource Management Act 1991*\].
+  \[*state the terms on which persons may access the strip in accordance with [clauses 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM242500), [5](../../../act/public/1991/69-resource-management-act-1991.md#DLM242501), and [6](../../../act/public/1991/69-resource-management-act-1991.md#DLM242502) of Schedule 10 of the Resource Management Act 1991*\].
 
 - (\*10) The strip may be closed to public access at the following times for the following purposes:
 
@@ -4492,7 +4494,7 @@ If you have any questions about this application, contact the Environment Court 
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 July 2003.
 
@@ -4504,13 +4506,15 @@ This is a reprint of the Resource Management (Forms, Fees, and Procedure) Regula
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569249) (SR 2013/385)
 
