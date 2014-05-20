@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 31 March 2011
 
@@ -371,7 +371,7 @@ To avoid doubt, this Act does not affect—
 
 **tikanga** means Māori customary values and practices
 
-**wāhi tapu** and **wāhi tapu area** have the meanings given to the terms **wahi tapu** and **wahi tapu area** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**wāhi tapu** and **wāhi tapu area** have the meanings given to the terms **wahi tapu** and **wahi tapu area** in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **warden** means a person appointed under [section 80](#DLM3213404).
 
@@ -380,6 +380,7 @@ To avoid doubt, this Act does not affect—
 <details><summary>Amendment history</summary>
 
 - Section 9(1) **privilege** paragraph (a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 9(1) **wāhi tapu** and **wāhi tapu area**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -476,7 +477,7 @@ This Act binds the Crown.
 
 (7) In any case where a road in the marine and coastal area is not part of the common marine and coastal area, the ownership, management, and control of the road is determined and governed by the enactments that apply to the road.
 
-(8) Nothing in this section (except subsection (7)) and in [section 15](#DLM3597234) applies to a private road.
+(8) Nothing in this section (except subsection (7)) or in [section 15](#DLM3597234) applies to a private road.
 
 (9) In this section,—
 
@@ -1121,7 +1122,7 @@ This Part sets out the legal rights and interests that give expression to custom
 - (a) include advice that any iwi, hapū, or whānau that consider they are affected iwi, hapū, or whānau may provide that advice to the Director-General; and
 - (b) state the day by which any iwi, hapū, or whānau who may be affected must provide their views; and
 - (c) provide sufficient information about the subject matter and scope of the application or proposal—
-  - (i) to inform iwi, hapū, or whānau who may be affected by the obligations on the Director-General under this subpart; and
+  - (i) to inform iwi, hapū, or whānau who may be affected, of the obligations on the Director-General under this subpart; and
   - (ii) to assist affected iwi, hapū, or whānau to decide whether they wish to make a submission on the application or proposal; and
   - (iii) to advise where further information on an application or proposal may be viewed.
 
@@ -1207,7 +1208,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 - (a) delegate or transfer the rights conferred by a protected customary rights order or an agreement in accordance with tikanga:
 - (b) derive a commercial benefit from exercising its protected customary rights, except in relation to the exercise of—
   - (i) a non-commercial aquaculture activity; or
-  - (ii) a non-commercial fishery activity that is not a right or interest subject to the declarations in [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1991:
+  - (ii) a non-commercial fishery activity that is not a right or interest subject to the declarations in [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992:
 - (c) determine who may carry out any particular activity, use, or practice in reliance on a protected customary rights order or agreement:
 - (d) limit or suspend, in whole or in part, the exercise of a protected customary right.
 
@@ -1265,7 +1266,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 (4) In the case where a deemed accommodated activity within the meaning of [section 65(1)(b)(i)](#DLM3597270) applies, the consent authority must, when considering applications for a resource consent relating to that activity, have particular regard to the nature of the protected customary right.
 
-(5) The provisions of [Part 1 of Schedule 1](#DLM3213507) apply for the purposes of subsections (2) and (3).
+(5) The provisions of [Part 1](#DLM3213507) of Schedule 1 apply for the purposes of subsections (2) and (3).
 
 ### Controls
 
@@ -1285,7 +1286,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 (4) If the Minister is not satisfied that an application under subsection (2) raises reasonable concerns that the exercise of a protected customary right has, or is likely to have, a significant adverse effect on the environment, the Minister must advise the applicant accordingly, giving reasons for that decision.
 
-(5) [Part 2 of Schedule 1](#DLM3213512) applies to making a determination as to whether there is, or is likely to be, a significant adverse effect on the environment, for the purpose of imposing controls under this section.
+(5) [Part 2](#DLM3213512) of Schedule 1 applies to making a determination as to whether there is, or is likely to be, a significant adverse effect on the environment, for the purpose of imposing controls under this section.
 
 <a id="DLM3213369"></a>
 
@@ -1332,9 +1333,9 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 - (a) the commencement of this Act; and
 - (b) the effective date.
 
-(3) For the purposes of subsection (1)(b)(ii),—
+(3) For the purposes of subsection (1)(b)(ii), a transfer is a customary transfer if—
 
-- (a) a transfer is a customary transfer if a customary interest in a specified area of the common marine and coastal area was transferred—
+- (a) a customary interest in a specified area of the common marine and coastal area was transferred—
   - (i) between or among members of the applicant group; or
   - (ii) to the applicant group or some of its members from a group or some members of a group who were not part of the applicant group; and
 - (b) the transfer was in accordance with tikanga; and
@@ -1468,7 +1469,7 @@ In this section and in sections 64 and 65,—
   - (iv) an electricity generator (as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992):
   - (v) a port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988):
   - (vi) a port operator (as defined in [Part 3A](../1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994):
-- (c) reasonably necessary to—
+- (c) reasonably necessary for—
   - (i) the national social or economic well-being; or
   - (ii) the social or economic well-being of the region in which the infrastructure is located
 
@@ -1561,14 +1562,14 @@ In this section and in sections 64 and 65,—
     - (A) the national social or economic well-being; or
     - (B) the social or economic well-being of the region in which the infrastructure is located; and
   - (iv) in any case where the construction of infrastructure is to take place at any time after the commencement of this Act, that construction is either—
-    - (A) agreed in principle in accordance with [Part 1 of Schedule 2](#DLM3597425) (subject to all necessary consents being obtained) by the group that holds a customary marine title order in the area relevant to the proposed infrastructure; or
-    - (B) classified by the Minister for Land Information as a deemed accommodated activity (subject to all necessary resource consents being obtained) in accordance with [Part 1 of Schedule 2](#DLM3597425):
+    - (A) agreed in principle in accordance with [Part 1](#DLM3597425) of Schedule 2 (subject to all necessary consents being obtained) by the group that holds a customary marine title order in the area relevant to the proposed infrastructure; or
+    - (B) classified by the Minister for Land Information as a deemed accommodated activity (subject to all necessary resource consents being obtained) in accordance with [Part 1](#DLM3597425) of Schedule 2:
 - (b) any activity—
   - (i) that, at any time after the commencement of this Act, is necessary for, or reasonably related to, prospecting, exploration, mining operations, or mining (as those terms are defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991) for petroleum under a privilege; and
-  - (ii) for which an agreement or an arbitral award has been made under [Part 2 of Schedule 2](#DLM3597439):
+  - (ii) for which an agreement or an arbitral award has been made under [Part 2](#DLM3597439) of Schedule 2:
 - (c) any activity—
   - (i) that, at any time after the commencement of this Act, is necessary for, or reasonably related to, the exercise of a privilege in existence immediately before the effective date and of the rights associated with that privilege, as provided for in [section 84(1)](#DLM3597400); and
-  - (ii) for which an agreement or arbitral award has been made under [Part 2 of Schedule 2](#DLM3597439).
+  - (ii) for which an agreement or arbitral award has been made under [Part 2](#DLM3597439) of Schedule 2.
 
 (2) Nothing in subsection (1)(a) or (b) limits the discretion of a consent authority—
 
@@ -1672,7 +1673,7 @@ In this section and in sections 64 and 65,—
 
 <a id="DLM3597272"></a>
 
-#### 70 Court may make enforcement orders
+#### 70 Environment Court may make enforcement orders
 
 (1) Subsection (3) applies only if, in relation to the exercise of a resource consent,—
 
@@ -1718,7 +1719,7 @@ In this section and in sections 64 and 65,—
   - (ii) to impose conditions, including conditions not sought by the customary marine title group, or more stringent conditions than those it may have sought; or
 - (b) the matters provided for in [sections 74](#DLM3213394) and [75](#DLM3213395).
 
-(6) Nothing in this section or [sections 72](#DLM3213391) and [73](#DLM3213392) applies to an accommodated activity.
+(6) Nothing in this section or [sections 72](#DLM3213391) or [73](#DLM3213392) applies to an accommodated activity.
 
 <a id="DLM3213391"></a>
 
@@ -1893,19 +1894,17 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 
 (2) Every person commits an offence who intentionally fails to comply with a prohibition or restriction notified for that wāhi tapu or wāhi tapu area, and is liable on conviction to a fine not exceeding $5,000.
 
-(3) Despite subsection (2), the offence provisions of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) apply if a wāhi tapu or wāhi tapu area subject to a wāhi tapu protection right—
-
-- (a) is protected by a heritage covenant under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of that Act; or
-- (b) has interim registration under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of that Act.
+(3) Despite subsection (2), the offence provisions of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) apply if a wāhi tapu or wāhi tapu area subject to a wāhi tapu protection right is protected by a heritage covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of that Act.
 
 (4) To avoid doubt, it is not an offence for a person to do anything that is inconsistent with the prohibition or restriction included in the wāhi tapu conditions if—
 
-- (a) the person is carrying out an emergency activity (within the meaning of [section 63)](#DLM3597253); or
+- (a) the person is carrying out an emergency activity (within the meaning of [section 63](#DLM3597253)); or
 - (b) the person has an exemption notified under [section 79(1)(c)](#DLM3213402).
 
 <details><summary>Amendment history</summary>
 
 - Section 81(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 81(3): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -1961,7 +1960,7 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 
 - (a) privileges in existence immediately before the effective date; and
 - (b) rights that can be exercised under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) by the holders of those privileges or any other person; and
-- (c) subsequent rights and privileges granted to those holders or any other person following the exercise of the rights referred to in paragraph (b) (including those provided for by [section 32](../1991/70-crown-minerals-act-1991.md#DLM246341) of the Crown Minerals Act 1991); and
+- (c) subsequent rights and privileges granted to those holders or any other person following the exercise of the rights referred to in paragraph (b) (including those provided for by [section 32](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991); and
 - (d) the obligations on those holders or any other person imposed by or under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); and
 - (e) the exercise by the Crown of its functions and powers under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) in relation to any of the matters referred to in paragraphs (a) to (d).
 
@@ -2006,9 +2005,15 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 (5) The planning document may include only matters that may be regulated under—
 
 - (a) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the Acts listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act:
-- (b) the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+- (b) the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (c) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
 - (d) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+<details><summary>Amendment history</summary>
+
+- Section 85(5)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM3213414"></a>
 
@@ -2040,12 +2045,21 @@ The obligations arising under [sections 89](#DLM3213418) and [91](#DLM3213422) d
 
 <a id="DLM3213418"></a>
 
-#### 89 Obligation on New Zealand Historic Places Trust
+#### 89 Obligation on Heritage New Zealand Pouhere Taonga
 
-If a customary marine title group lodges a planning document with the New Zealand Historic Places Trust (the **Trust**), on and after the date that the planning document is registered,—
+If a customary marine title group lodges a planning document with Heritage New Zealand Pouhere Taonga, on and after the date that the planning document is registered,—
 
-- (a) the Trust must have particular regard to matters set out in the document that relate to the functions of the Trust when considering an application under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 to destroy, damage, or modify an archaeological site within the customary marine title area of the group; and
-- (b) in the event of an appeal under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of that Act against a decision of the Trust made under paragraph (a), the Environment Court must have particular regard to the planning document.
+- (a) Heritage New Zealand Pouhere Taonga must have particular regard to matters set out in the document that relate to the functions of Heritage New Zealand Pouhere Taonga when considering an application under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562) of the Heritage New Zealand Pouhere Taonga Act 2014 to destroy or modify an archaeological site within the customary marine title area of the group; and
+- (b) in the event of an appeal under [section 58](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005583) of that Act against a decision of Heritage New Zealand Pouhere Taonga made under paragraph (a), the Environment Court must have particular regard to the planning document.
+
+<details><summary>Amendment history</summary>
+
+- Section 89 heading: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 89: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 89(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 89(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM3213420"></a>
 
@@ -2133,11 +2147,11 @@ In this section and section 93, unless the context otherwise requires,—
 - (b) would not achieve the purpose of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) would be more effectively and efficiently addressed in another way.
 
-(11) If a regional council determines that no alterations should be notified in a proposed policy statement or plan that is notified under [clause 5 of Schedule 1](../1991/69-resource-management-act-1991.md#DLM241213) of the Resource Management Act 1991, it must inform the customary marine title group in writing and provide reasons for its decision within 5 working days of that decision.
+(11) If a regional council determines that no alterations should be notified in a proposed policy statement or plan that is notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991, it must inform the customary marine title group in writing and provide reasons for its decision within 5 working days of that decision.
 
-(12) If an application is made to a regional council under [Part 2 of Schedule 1](../1991/69-resource-management-act-1991.md#DLM242517) of the Resource Management Act 1991 for a private plan change that includes a customary marine title area in respect of which a planning document has been lodged,—
+(12) If an application is made to a regional council under [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of Schedule 1 of the Resource Management Act 1991 for a private plan change that includes a customary marine title area in respect of which a planning document has been lodged,—
 
-- (a) the provisions of [Part 2](../1991/69-resource-management-act-1991.md#DLM242517) of that schedule apply to the application, subject to the regional council having regard to any matters in the planning document when making a decision under [clause 25](../1991/69-resource-management-act-1991.md#DLM241526) of that schedule; and
+- (a) the provisions of [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of that schedule apply to the application, subject to the regional council having regard to any matters in the planning document when making a decision under [clause 25](../1991/69-resource-management-act-1991.md#DLM241526) of that schedule; and
 - (b) if the private plan change is not rejected or treated as a resource consent application, the regional council must adopt the request and initiate the process required by subsection (6).
 
 <a id="DLM3213426"></a>
@@ -2231,7 +2245,7 @@ The responsible Minister must, without delay, provide a copy of any agreement re
 - (c) the existence of a trust:
 - (d) an obligation of any kind.
 
-(6) Nothing in this section limits [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1993.
+(6) Nothing in this section limits [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
 
 (7) Subsection (3) does not limit [section 112](#DLM3213455).
 
@@ -2412,7 +2426,13 @@ Rules not inconsistent with this Act may be made under [section 51C](https://git
 - (a) publicly notify the conditions; and
 - (b) give written notice of the conditions to—
   - (i) the customary marine title group; and
-  - (ii) the New Zealand Historic Places Trust.
+  - (ii) Heritage New Zealand Pouhere Taonga.
+
+<details><summary>Amendment history</summary>
+
+- Section 110(3)(b)(ii): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM3213453"></a>
 
@@ -3267,48 +3287,48 @@ In this Part,—
 
 [Section 2(2)(b)](../1991/70-crown-minerals-act-1991.md#DLM242543): omit “Crown land is public foreshore and seabed” and substitute “land is part of the common marine and coastal area”.
 
-[Section 25(1A)](../1991/70-crown-minerals-act-1991.md#DLM246328): repeal and substitute:
+[Section 25(1A)](../1991/70-crown-minerals-act-1991.md#DLM5226925): repeal and substitute:
 
 > (1A) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned, except in the case of minerals owned by customary marine title groups,—
 >
 > - (a) as provided for by section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 > - (b) subject to section 84 of that Act.
 
-[Section 32(7)](../1991/70-crown-minerals-act-1991.md#DLM246341): add “except in the case of minerals owned by customary marine title groups, as provided for in section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to section 84 of that Act”.
+[Section 32(7)](../1991/70-crown-minerals-act-1991.md#DLM5226938): add “except in the case of minerals owned by customary marine title groups, as provided for in section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to section 84 of that Act”.
 
-[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM246396): omit “the owner and occupier” and substitute “each owner and occupier, and any customary marine title group”.
+[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM5227101): omit “the owner and occupier” and substitute “each owner and occupier, and any customary marine title group”.
 
-[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM246396): omit “every owner and every occupier of the land” and substitute “each person or group whose consent is required”.
+[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM5227101): omit “every owner and every occupier of the land” and substitute “each person or group whose consent is required”.
 
-[Section 49(4)](../1991/70-crown-minerals-act-1991.md#DLM246396): insert “or customary marine title group” after “occupier”.
+[Section 49(4)](../1991/70-crown-minerals-act-1991.md#DLM5227101): insert “or customary marine title group” after “occupier”.
 
-[Section 50](../1991/70-crown-minerals-act-1991.md#DLM246397): add:
+[Section 50](../1991/70-crown-minerals-act-1991.md#DLM5227104): add:
 
 > (2) This section does not apply in the case of entry onto land that is in the common marine and coastal area.
 
-[Section 53](../1991/70-crown-minerals-act-1991.md#DLM246703): add:
+[Section 53](../1991/70-crown-minerals-act-1991.md#DLM5227117): add:
 
 > (3) Subsection (2) does not apply if the permit relates to land in the common marine and coastal area, but if the permit relates to land described in Schedule 4, the permit holder may exercise the permit only—
 >
 > - (a) in respect of land that is not subject to a customary marine title order or agreement; and
 > - (b) in accordance with an access agreement agreed in writing between the permit holder and the appropriate Minister.
 
-[Section 54](../1991/70-crown-minerals-act-1991.md#DLM246704): add:
+[Section 54](../1991/70-crown-minerals-act-1991.md#DLM5227119): add:
 
 > (3) Subsection (2) does not apply if the permit relates to land in the common marine and coastal area, but if the permit relates to land described in Schedule 4, the permit holder may exercise the permit only—
 >
 > - (a) in respect of land that is not subject to a customary marine title order or agreement; and
 > - (b) in accordance with an access agreement agreed in writing between the permit holder and the appropriate Minister.
 
-[Section 55](../1991/70-crown-minerals-act-1991.md#DLM246706): add:
+[Section 55](../1991/70-crown-minerals-act-1991.md#DLM5227123): add:
 
 > (3) Land within the common marine and coastal area is deemed, for the purpose of subsection (2), not to be within any of the classes of land described in that subsection.
 
-Heading to [section 61](../1991/70-crown-minerals-act-1991.md#DLM246714): add “**and land in common marine and coastal area**”.
+Heading to [section 61](../1991/70-crown-minerals-act-1991.md#DLM5227132): add “**and land in common marine and coastal area**”.
 
-[Section 61(1)](../1991/70-crown-minerals-act-1991.md#DLM246714): add “or the common marine and coastal area”.
+[Section 61(1)](../1991/70-crown-minerals-act-1991.md#DLM5227132): add “or the common marine and coastal area”.
 
-[Section 61(1A)](../1991/70-crown-minerals-act-1991.md#DLM246714): insert “or land of the common marine and coastal area” after “1977)”.
+[Section 61(1A)](../1991/70-crown-minerals-act-1991.md#DLM5227132): insert “or land of the common marine and coastal area” after “1977)”.
 
 <a id="DLM3597466"></a>
 
@@ -3891,6 +3911,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
