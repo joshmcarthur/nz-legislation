@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 6 April 2001
 
@@ -1037,6 +1037,8 @@ Fishing Industry Board
 
 Game Animal Council
 
+Heritage New Zealand Pouhere Taonga
+
 Maori Purposes Fund Board
 
 Maori Soldiers Trust
@@ -1052,8 +1054,6 @@ Museum of Transport and Technology
 New Zealand Council for Educational Research
 
 New Zealand Defence Force
-
-New Zealand Historic Places Trust
 
 New Zealand Horticulture Export Authority
 
@@ -1122,9 +1122,11 @@ Winston Churchill Memorial Trust
 - Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by [section 22(2)(a)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by [section 75(4)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145125) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Schedule 2 Game Animal Council: inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
+- Schedule 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 2 Māori Television Service: inserted, on 8 May 2003, by [section 60](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM194564) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 - Schedule 2 Maori Trustee: repealed, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Schedule 2 Montfort Trimble Foundation: inserted, on 11 December 2003, by [section 26](../../local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md#DLM88364) of the Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)).
+- Schedule 2 New Zealand Historic Places Trust: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by [section 82(2)](../2005/38-registered-architects-act-2005.md#DLM344094) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by [section 22(2)(b)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
@@ -1912,6 +1914,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
