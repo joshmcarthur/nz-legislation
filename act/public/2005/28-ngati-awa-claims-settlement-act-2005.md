@@ -9,15 +9,15 @@ assent: "2005-03-24"
 
 # Ngāti Awa Claims Settlement Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/28-ngati-awa-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/28-ngati-awa-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/28-ngati-awa-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/28/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/28-ngati-awa-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/28-ngati-awa-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/28-ngati-awa-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/28/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 24 March 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -590,7 +590,7 @@ In this Act, unless the context otherwise requires,—
 
 **ancillary claims** and **ancillary deeds of settlement** have the meanings set out in [section 161](#DLM340146)
 
-**archaeological site** has the meaning given by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**archaeological site** has the meaning given by [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
@@ -652,7 +652,7 @@ In this Act, unless the context otherwise requires,—
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **licensee**, in relation to a Crown forestry licence, means the holder of the licence
 
@@ -763,7 +763,10 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 **antiquities protocol**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **antiquities protocol area**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **protected New Zealand objects protocol**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **protected New Zealand objects protocol area**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 
@@ -1318,12 +1321,18 @@ The Crown acknowledges the statements made by Ngāti Awa of the particular cultu
 
 (1) The only purposes of the statutory acknowledgements are—
 
-- (a) to require relevant consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgements, as provided for in [sections 42 to 44](#DLM339715); and
+- (a) to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgements, as provided for in [sections 42 to 44](#DLM339715); and
 - (b) to require relevant consent authorities to forward summaries of resource consent applications to the Ngāti Awa governance entity, as provided for in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and a member of Ngāti Awa to cite the statutory acknowledgements as evidence of the association of Ngāti Awa with the relevant statutory areas, as provided for in [section 47](#DLM339720); and
 - (d) to provide a statement by Ngāti Awa, for inclusion in a deed of recognition, of the association of Ngāti Awa with a statutory area.
 
 (2) This section does not limit the operation of [sections 54 to 57](#DLM339730).
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM339715"></a>
 
@@ -1343,9 +1352,18 @@ The Crown acknowledges the statements made by Ngāti Awa of the particular cultu
 
 <a id="DLM339717"></a>
 
-#### 44 Historic Places Trust and Environment Court to have regard to statutory acknowledgements
+#### 44 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements
 
-From the effective date, the Historic Places Trust and the Environment Court must have regard to a statutory acknowledgement in forming an opinion under [section 14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as the case may be, as to whether the Ngāti Awa governance entity is a person directly affected in relation to an archaeological site within the statutory area.
+If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
+
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the Ngāti Awa governance entity is a person directly affected by the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 44: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM339718"></a>
 
@@ -1390,13 +1408,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 
 #### 47 Use of statutory acknowledgement
 
-(1) The Ngāti Awa governance entity and a member of Ngāti Awa may, as evidence of the association of Ngāti Awa with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+(1) The Ngāti Awa governance entity and a member of Ngāti Awa may, as evidence of the association of Ngāti Awa with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the statutory area.
 
 (2) The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) relevant consent authorities:
 - (b) the Environment Court:
-- (c) the Historic Places Trust:
+- (c) Heritage New Zealand Pouhere Taonga:
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
@@ -1405,6 +1423,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 (4) Neither the Ngāti Awa governance entity nor a member of Ngāti Awa is precluded from stating that Ngāti Awa have an association with a statutory area that is not described in the statutory acknowledgement.
 
 (5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 47(2)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Deeds of recognition
 
@@ -1611,7 +1636,7 @@ No act or proceeding of the joint advisory committee is invalid merely because o
 
 (1) The Crown must pay the members of the joint advisory committee nominated by the Director-General, the actual and reasonable costs and expenses incurred by members of the committee acting in their capacity as members.
 
-(2) The Crown must meet the proportion of the administrative costs and expenses of the joint advisory committee that equates to the proportion of members nominated by the Director-General bears to the total number of members of the committee.
+(2) The Crown must meet the proportion of the administrative costs and expenses of the joint advisory committee that equates to the proportion of members nominated by the Director-General to the total number of members of the committee.
 
 (3) The Ngāti Awa governance entity must meet the costs as set out in clause 5.3.6 of the Ngāti Awa deed of settlement.
 
@@ -2470,7 +2495,7 @@ In this subpart,—
   - (iii) Part Section 30 Block III Rotoma Survey District and shown as Otamarakau 3C on ML 22160; and
   - (iv) Part Section 31 Block III Rotoma Survey District and shown as Otamarakau 3D on ML 22161; and
 - (b) any area of land situated within the redress licensed land that—
-  - (i) becomes a registered place within the meaning of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md); and
+  - (i) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero (as defined in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014); and
   - (ii) is wahi tapu or a wahi tapu area within the meaning of that Act
 
 **redress licensed land**—
@@ -2480,6 +2505,12 @@ In this subpart,—
   - (ii) all Rotoehu East Licensed Land; and
   - (iii) Part Rotoehu West Licensed Land; but
 - (b) excludes, subject to the terms of the Crown forestry licences, all trees and improvements that are excluded from the definition of **the land** in the relevant Crown forestry licences.
+
+<details><summary>Amendment history</summary>
+
+- Section 139 **protected site** paragraph (b)(i): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340097"></a>
 
@@ -2508,13 +2539,13 @@ In this subpart,—
 
 #### 142 Effect of Crown forestry licences on redress licensed land
 
-(1) The Ngāti Awa governance entity is the licensor under any Crown forestry licences in relation to the redress licensed land as if that land had been returned to Māori ownership under [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forests Assets Act 1989.
+(1) The Ngāti Awa governance entity is the licensor under any Crown forestry licences in relation to the redress licensed land as if that land had been returned to Māori ownership under [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forest Assets Act 1989.
 
 (2) To the extent that the Crown has not completed the process described in clause 17.4 of the Crown forestry licences in relation to the redress licensed land before the settlement date, it must continue the process after the settlement date until its completion.
 
 (3) For the period from the settlement date until the completion by the Crown of the process referred to in subsection (2), the licence fee payable under the Crown forestry licence in respect of the redress licensed land is the amount described in clause 8.4.3(a) of the Ngāti Awa deed of settlement.
 
-(4) To avoid doubt, [section 36(1)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forests Assets Act 1989 does not apply to the redress licensed land.
+(4) To avoid doubt, [section 36(1)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forest Assets Act 1989 does not apply to the redress licensed land.
 
 ### Right of access over redress licensed land
 
@@ -2676,7 +2707,7 @@ In this subpart, unless the context otherwise requires,—
 
 <a id="DLM340128"></a>
 
-## Part 6 Awanuiarāngi II title
+## Part 6 Awanuiārangi II title
 
 <a id="DLM340129"></a>
 
@@ -2693,7 +2724,7 @@ In this Part, unless the context otherwise requires,—
 
 <a id="DLM340134"></a>
 
-#### 155 Registration of land in name of Awanuiarāngi II
+#### 155 Registration of land in name of Awanuiārangi II
 
 (1) Despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment or rule of law, the Ngāti Awa governance entity may direct the Registrar-General in writing that the fee simple estate of any land that is registrable or registered under that Act in the name of the Ngāti Awa governance entity—
 
@@ -2760,7 +2791,7 @@ In the absence of evidence to the contrary, it is sufficient evidence that the d
 
 (3) [Section 342](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292898) of Te Ture Whenua Maori Act 1993 applies to the protected land as if the interest of the Ngāti Awa governance entity in the land were a beneficial interest in Maori freehold land.
 
-(4) [Section 108(9)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 applies to the protected land as if it were Māori land within the meaning of the [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
+(4) [Section 108(9)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 applies to the protected land as if it were Māori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
 
 (5) The provisions of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) apply to the protected land as if it were Māori freehold land.
 
@@ -2772,7 +2803,7 @@ In the absence of evidence to the contrary, it is sufficient evidence that the d
 
 #### 160 Amendment to section 51 of Crown Minerals Act 1991
 
-*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM246398).*
+*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM5227106).*
 
 <a id="DLM340144"></a>
 
@@ -3148,7 +3179,7 @@ The mauri of the coastal area represents the essence that binds the physical and
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Koohi Point, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Koohi Point, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Koohi Point as provided in [section 47](#DLM339720).
 
@@ -3170,6 +3201,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Koohi Point to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340416"></a>
 
@@ -3213,7 +3250,7 @@ The Mokorua Scenic Reserve is the repository of many kōiwi tangata, secreted aw
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Mokorua Scenic Reserve, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Mokorua Scenic Reserve, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Mokorua Scenic Reserve as provided in [section 47](#DLM339720).
 
@@ -3235,6 +3272,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Mokorua Scenic Reserve to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340423"></a>
 
@@ -3286,7 +3329,7 @@ The traditional values of mana, mauri, whakapapa, and tapu are central to the re
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōhope Scenic Reserve, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōhope Scenic Reserve, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Ōhope Scenic Reserve as provided in [section 47](#DLM339720).
 
@@ -3308,6 +3351,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Ōhope Scenic Reserve to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340430"></a>
 
@@ -3359,7 +3408,7 @@ The mauri of Moutohorā represents the essence that binds the physical and spiri
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Moutohorā (Whale Island) Wildlife Management Reserve, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Moutohorā (Whale Island) Wildlife Management Reserve, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Moutohorā (Whale Island) Wildlife Management Reserve as provided in [section 47](#DLM339720).
 
@@ -3381,6 +3430,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Moutohorā (Whale Island) Wildlife Management Reserve to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340437"></a>
 
@@ -3431,7 +3486,7 @@ The Ōhiwa Harbour is of great cultural and historical importance to Ngāti Awa.
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Part Ōhiwa Harbour, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Part Ōhiwa Harbour, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Part Ōhiwa Harbour as provided in [section 47](#DLM339720).
 
@@ -3453,6 +3508,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Part Ōhiwa Harbour to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340444"></a>
 
@@ -3490,7 +3551,7 @@ In 1862 a dispute over rights to Uretara Island arose between Ngāti Awa and Wha
 
 Uretara Island is one of the areas where the footprints of Ngāti Awa tipuna remain. It is a place where the people of Ngāti Awa would be able to sit and reflect on the life of their ancestors sensing the ihi (power), wehi (fear), and the mauri (life force) emanating from the land and water.
 
-The Ngāti Awa tipuna had considerable knowledge of whakapapa, traditional trails and tauranga waka, places for gathering kai, other taonga, and ways in which to use the resources of Uretara Island. The tipuna were also knowleageable in the relationship of people with the area and their dependence on it, and tikanga for the proper and sustainable utilisation of resources. All of these values remain important to the hapū of Ngāti Awa today.
+The Ngāti Awa tipuna had considerable knowledge of whakapapa, traditional trails and tauranga waka, places for gathering kai, other taonga, and ways in which to use the resources of Uretara Island. The tipuna were also knowledgeable in the relationship of people with the area and their dependence on it, and tikanga for the proper and sustainable utilisation of resources. All of these values remain important to the hapū of Ngāti Awa today.
 
 Uretara Island is also the repository of kōiwi tangata. Urupā are the resting places of Ngāti Awa tipuna and, as such, are the focus of whānau traditions. Urupā and wāhi tapu are places holding the memories, traditions, victories, and defeats of Ngāti Awa tipuna.
 
@@ -3502,7 +3563,7 @@ To the people of Ngāti Awa, Uretara Island is of the utmost importance because 
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uretara Island, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uretara Island, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Uretara Island as provided in [section 47](#DLM339720).
 
@@ -3524,6 +3585,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Uretara Island to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340451"></a>
 
@@ -3575,7 +3642,7 @@ Whakapapa defines the genealogical relationship of Ngāti Awa to the Whakatāne 
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Whakatāne River, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Whakatāne River, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to the Whakatāne River as provided in [section 47](#DLM339720).
 
@@ -3608,6 +3675,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Whakatāne River to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340458"></a>
 
@@ -3663,7 +3736,7 @@ The Rangitaiki River has always been an integral part of the social, spiritual, 
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rangitaiki River, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rangitaiki River, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to the Rangitaiki River as provided in [section 47](#DLM339720).
 
@@ -3696,6 +3769,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Rangitaiki River to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340466"></a>
 
@@ -3747,7 +3826,7 @@ The tipuna had considerable knowledge of whakapapa, traditional trails and taura
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Tarawera River, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Tarawera River, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to the Tarawera River as provided in [section 47](#DLM339720).
 
@@ -3780,6 +3859,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Tarawera River to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340473"></a>
 
@@ -3825,7 +3910,7 @@ The mauri of Te Kaokaoroa Reserve represents the essence that binds the physical
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Kaokaoroa Historic Reserve, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Kaokaoroa Historic Reserve, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Te Kaokaoroa Historic Reserve as provided in [section 47](#DLM339720).
 
@@ -3847,6 +3932,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Te Kaokaoroa Historic Reserve to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340480"></a>
 
@@ -3892,7 +3983,7 @@ In the 1960s, using public works legislation, the Crown took land from Ngāti Aw
 
 Under [section 41](#DLM339714), and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Former Matahina A5 Block, as provided in [sections 42 to 44](#DLM339715); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Former Matahina A5 Block, as provided in [sections 42 to 44](#DLM339715); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in [section 46](#DLM339719); and
 - (c) to enable the Ngāti Awa governance entity and any member of Ngāti Awa to cite this statutory acknowledgement as evidence of the association of Ngāti Awa to Former Matahina A5 Block as provided in [section 47](#DLM339720).
 
@@ -3914,6 +4005,12 @@ Except as expressly provided in [subpart 3](#DLM339711) of Part 4, this statutor
 ##### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Former Matahina A5 Block to a person or persons other than Ngāti Awa or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM340487"></a>
 
@@ -3964,13 +4061,15 @@ This is a reprint of the Ngāti Awa Claims Settlement Act 2005 that incorporates
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
