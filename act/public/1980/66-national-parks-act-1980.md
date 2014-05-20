@@ -9,15 +9,15 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 20 May 2014
 
 **Assent:** 17 December 1980
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -615,11 +615,11 @@ In addition to the functions specified elsewhere in this Act or in any other Act
 
 #### 18A Minister to consult Authority in respect of access notice under Crown Minerals Act 1991
 
-The Minister shall consult the Authority in respect of any notice requesting an access arrangement in respect of a national park served on the Minister pursuant to [section 59](../1991/70-crown-minerals-act-1991.md#DLM246712) of the Crown Minerals Act 1991, as soon as practicable after receiving the notice.
+The Minister shall consult the Authority in respect of any notice requesting an access arrangement in respect of a national park served on the Minister pursuant to [section 59](../1991/70-crown-minerals-act-1991.md#DLM5227130) of the Crown Minerals Act 1991, as soon as practicable after receiving the notice.
 
 <details><summary>Amendment history</summary>
 
-- Section 18A: inserted, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Section 18A: inserted, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
 
 </details>
 
@@ -2186,12 +2186,12 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 #### 77 Approval under this Act not to authorise actions in contravention of other Acts
 
-Nothing in any authorisation by the Minister to do any act that would otherwise be unlawful under this Act shall be deemed to authorise any person to do any act in contravention of the [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the Historic Places Act 1993, the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), or any other Act, or any regulation, proclamation, warrant, bylaw, or notification made or issued under any Act.
+Nothing in any authorisation by the Minister to do any act that would otherwise be unlawful under this Act shall be deemed to authorise any person to do any act in contravention of the [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402), the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), or any other Act, or any regulation, proclamation, warrant, bylaw, or notification made or issued under any Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 77: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 77: amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 77: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 
 </details>
 
@@ -2430,7 +2430,7 @@ An Act to amend the National Parks Act 1980
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the National Parks Amendment Act 1996, and shall be read together with and deemed part of the National Parks Act 1980 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the National Parks Amendment Act 1996, and shall be read together with and deemed part of the National Parks Act 1980 (hereinafter referred to as the **principal Act**).
 
 (2) Sections 2, 4, 5, 6, 7, 8, 9, 10, and 12 shall come into force on 1 July 1996.
 
@@ -2454,13 +2454,15 @@ This is a reprint of the National Parks Act 1980 that incorporates all the amend
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 2](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425519)
 
@@ -2506,9 +2508,7 @@ National Parks Amendment Act 1996 (1996 No 4)
 
 National Parks Amendment Act 1994 (1994 No 112)
 
-Historic Places Act 1993 (1993 No 38): [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
-
-Crown Minerals Act 1991 (1991 No 70): [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364)
+Crown Minerals Act 1991 (1991 No 70): section 121
 
 Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
