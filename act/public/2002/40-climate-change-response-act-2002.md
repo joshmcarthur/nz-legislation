@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 18 November 2002
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry for the Environment and the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Ministry for the Environment.
 
 <a id="DLM158587"></a>
 
@@ -3340,10 +3340,13 @@ A participant must, in respect of each activity listed in [Schedule 3](#DLM16628
 
 (2) If a participant is liable to surrender units under this Act, the participant must make an application under [section 18C](#DLM159543) to transfer the required number of units from the participant’s holding account to a surrender account designated by the EPA.
 
+(3) Subsection (1) is subject to [section 191(1)(c)](#DLM1662790).
+
 <details><summary>Amendment history</summary>
 
 - Section 63: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 63(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 63(3): inserted (with effect on 16 May 2014), on 20 May 2014, by [section 4](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111615) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
 
 </details>
 
@@ -8733,7 +8736,10 @@ where—
   - (i) required to be covered by the return under subsection (2), liable to surrender the unit balance of the carbon accounting area; and
   - (ii) required to be covered by the return under subsection (3),—
     - (A) liable to surrender the unit balance relating to any land removed from the carbon accounting area or on which the person has ceased to carry out the activity, plus or minus any units that the person is required to surrender for emissions or entitled to receive for removals in respect of the land remaining in the carbon accounting area, as calculated under subsection (4); or
-    - (B) entitled to receive the number of units assessed as the participant’s entitlement for removals from the land remaining in the carbon accounting area, less the unit balance relating to any land removed from the carbon accounting area or upon which the person has ceased to carry out the activity, calculated under subsection (4).
+    - (B) entitled to receive the number of units assessed as the participant’s entitlement for removals from the land remaining in the carbon accounting area, less the unit balance relating to any land removed from the carbon accounting area or upon which the person has ceased to carry out the activity, calculated under subsection (4); and
+- (c) must, despite [section 63](#DLM1662493), use only New Zealand units to surrender the unit balance that the person is liable to surrender under paragraph (b).
+
+(1A) The purpose of subsection (1)(c) is to prevent reregistration arbitrage, which was an unintended consequence in the operation of the Act before the commencement of subsection (1)(c) and arose from significant differences between the price of New Zealand units and the price of certain Kyoto units.
 
 (2) An emissions return submitted under this section—
 
@@ -8787,6 +8793,9 @@ where—
 
 - Section 191: substituted, on 8 December 2009, by [section 66](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595570) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 191(1)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 191(1)(b)(ii)(B): amended (with effect on 16 May 2014), on 20 May 2014, by [section 5(1)](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111616) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
+- Section 191(1)(c): inserted (with effect on 16 May 2014), on 20 May 2014, by [section 5(2)](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111616) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
+- Section 191(1A): inserted (with effect on 16 May 2014), on 20 May 2014, by [section 5(3)](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111616) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
 - Section 191(6): replaced, on 1 January 2013, by [section 87](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677297) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
@@ -12319,6 +12328,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change Response (Unit Restriction) Amendment Act 2014](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111600) (2014 No 30)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
