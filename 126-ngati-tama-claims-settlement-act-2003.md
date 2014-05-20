@@ -9,15 +9,15 @@ assent: "2003-11-25"
 
 # Ngati Tama Claims Settlement Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/126/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/126/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 25 November 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -248,7 +248,7 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 In this Act, unless the context otherwise requires,—
 
-**archaeological site** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**archaeological site** has the meaning given to it in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
@@ -319,7 +319,7 @@ In this Act, unless the context otherwise requires,—
 
 **governance entity** means Te Runanga o Ngati Tama Trust established in accordance with clause 3.3 of the deed of settlement
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) provided for in [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **LINZ protocol** means a protocol issued under [section 20](#DLM233977) by the Minister for Land Information that—
 
@@ -402,7 +402,10 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9 **antiquities protocol**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 9 **antiquities protocol area**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 9 **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 9 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 9 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 9 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 9 **protected New Zealand objects protocol**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 9 **protected New Zealand objects protocol area**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 
@@ -437,9 +440,9 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, registered, or notified on or before the settlement date) that Ngati Tama (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, and that—
   - (i) is founded on a right arising—
-    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or the principles of the Treaty of Waitangi: or
+    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or the principles of the Treaty of Waitangi; or
     - (B) under legislation or at common law (including aboriginal title or customary law); or
-    - (C) from fiduciary duty, or
+    - (C) from fiduciary duty; or
     - (D) otherwise; and
   - (ii) arises from, or relates to, acts or omissions before 21 September 1992—
     - (A) by, or on behalf of, the Crown; or
@@ -1080,7 +1083,7 @@ The Crown acknowledges the statements made by Ngati Tama of the particular cultu
 
 (1) The only purposes of the statutory acknowledgements are—
 
-- (a) to require consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgements, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgements, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require relevant consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and a member of Ngati Tama to cite the statutory acknowledgements as evidence of the association of Ngati Tama with the relevant statutory areas, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama, for inclusion in a deed of recognition, of the association of Ngati Tama with a statutory area.
@@ -1088,6 +1091,12 @@ The Crown acknowledges the statements made by Ngati Tama of the particular cultu
 (2) This section does not limit the operation of [sections 67 to 70](#DLM234282).
 
 (3) In this subpart, **relevant consent authority** means a consent authority of the region or district that contains, or is adjacent to, a statutory area.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234266"></a>
 
@@ -1107,9 +1116,18 @@ The Crown acknowledges the statements made by Ngati Tama of the particular cultu
 
 <a id="DLM234268"></a>
 
-#### 57 Historic Places Trust and Environment Court to have regard to statutory acknowledgements
+#### 57 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements
 
-From the effective date, the Historic Places Trust and the Environment Court must have regard to a statutory acknowledgement in forming an opinion under [section 14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as the case may be, as to whether the governance entity is a person directly affected in relation to an archaeological site within the statutory area.
+If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
+
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the governance entity is a person directly affected by the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234269"></a>
 
@@ -1154,13 +1172,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 
 #### 60 Use of statutory acknowledgement
 
-(1) The governance entity and a member of Ngati Tama may, as evidence of the association of Ngati Tama with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+(1) The governance entity and a member of Ngati Tama may, as evidence of the association of Ngati Tama with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the statutory area.
 
 (2) The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) consent authorities:
 - (b) the Environment Court:
-- (c) the Historic Places Trust:
+- (c) Heritage New Zealand Pouhere Taonga:
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
@@ -1169,6 +1187,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 (4) Neither the governance entity nor a member of Ngati Tama is precluded from stating that Ngati Tama have an association with a statutory area that is not described in the statutory acknowledgement.
 
 (5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 60(2)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Deeds of recognition
 
@@ -1524,7 +1549,7 @@ Where the cliffs incline to sea level, there are a number of tauranga waka (cano
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to part of the Mimi–Pukearuhe coast marginal strip, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to part of the Mimi–Pukearuhe coast marginal strip, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with part of the Mimi–Pukearuhe coast marginal strip, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Mimi–Pukearuhe coast marginal strip for inclusion in a deed of recognition.
@@ -1546,6 +1571,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of part of the Mimi–Pukearuhe coast marginal strip.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234538"></a>
 
@@ -1581,7 +1612,7 @@ Kiwi, kahurangi, kereru, eels, inanga, and the paua slug were traditional resour
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest for inclusion in a deed of recognition.
@@ -1603,6 +1634,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the part of the Mount Messenger conservation area in the Ngati Tama area of interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234547"></a>
 
@@ -1634,7 +1671,7 @@ This area is important to Ngati Tama for the inland walking track that Ngati Tam
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, and the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Moki conservation area, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Moki conservation area, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Moki conservation area, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Moki conservation area for inclusion in a deed of recognition.
@@ -1648,7 +1685,7 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
     - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
     - (ii) affect the lawful rights or interests of a person who is not a party to the deed of settlement:
     - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Moki conservation area; and
-  - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Moki conservation area. described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Moki conservation area.
+  - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Moki conservation area described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Moki conservation area.
 - (2) Clause 1(b) does not limit clause 1(a).
 
 <a id="DLM234555"></a>
@@ -1656,6 +1693,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Moki conservation area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234556"></a>
 
@@ -1687,7 +1730,7 @@ Te Umukaha Pa was another important defence link in this area in the chain of Ng
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu conservation area, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu conservation area, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Tongaporutu conservation area, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Tongaporutu conservation area, for inclusion in a deed of recognition.
@@ -1709,6 +1752,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Tongaporutu conservation area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234565"></a>
 
@@ -1740,7 +1789,7 @@ This is an area that has many significant wahi tapu. It is also valuable to Ngat
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino swamp conservation area, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino swamp conservation area, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino swamp conservation area, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Mohakatino swamp conservation area for inclusion in a deed of recognition.
@@ -1762,6 +1811,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino swamp conservation area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234574"></a>
 
@@ -1797,7 +1852,7 @@ Many urupa (burial sites) are to be found on both sides of the river. These prov
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Pou Tehia historic reserve, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Pou Tehia historic reserve, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Pou Tehia historic reserve, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Pou Tehia historic reserve for inclusion in a deed of recognition.
@@ -1819,6 +1874,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Pou Tehia historic reserve.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234583"></a>
 
@@ -1854,7 +1915,7 @@ Te Rangihiroa wrote in loving recollection of his kuia Kapuakore’s stories abo
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Mohakatino River for inclusion in a deed of recognition.
@@ -1876,6 +1937,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234592"></a>
 
@@ -1909,7 +1976,7 @@ The proximity and quantity of sea and forest resources, the abundance of river a
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu River, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu River, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Tongaporutu River, as provided for in [section 60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Tongaporutu River for inclusion in a deed of settlement.
@@ -1931,6 +1998,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Tongaporutu River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234901"></a>
 
@@ -1964,7 +2037,7 @@ The area was also a valuable source of mahinga kai for Ngati Tama. Tuna (eels), 
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 1) marginal strip, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 1) marginal strip, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River (No 1) marginal strip, as provided for in [section 60](#DLM234272).
 
@@ -1985,6 +2058,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino River (No 1) marginal strip.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234910"></a>
 
@@ -2016,7 +2095,7 @@ This area is important to Ngati Tama as a mahinga kai reserve. Abundant river re
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 2) marginal strip, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 2) marginal strip, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River (No 2) marginal strip, as provided for in [section 60](#DLM234272).
 
@@ -2037,6 +2116,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino River (No 2) marginal strip.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234919"></a>
 
@@ -2072,7 +2157,7 @@ The mataitai resources along this beach are of great value to the tribes associa
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino coastal marginal strip as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino coastal marginal strip as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino coastal marginal strip, as provided for in [section 60](#DLM234272).
 
@@ -2093,6 +2178,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino coastal marginal strip.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM234928"></a>
 
@@ -2126,7 +2217,7 @@ Te Rangihiroa (Sir Peter Buck) wrote of Ngati Tama’s renown throughout the cou
 
 Under [section 54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the coastal marine area adjoining the Ngati Tama area of interest, as provided for in [sections 55 to 57](#DLM234266); and
+- (a) to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the coastal marine area adjoining the Ngati Tama area of interest, as provided for in [sections 55 to 57](#DLM234266); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity as provided for in [section 59](#DLM234271); and
 - (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the coastal marine area adjoining the Ngati Tama area of interest, as provided for in [section 60](#DLM234272).
 
@@ -2148,6 +2239,12 @@ Under [section 54](#DLM234264), and without limiting the rest of this schedule, 
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the coastal marine area adjoining the Ngati Tama area of interest.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 14: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
+
 **Reprints notes**
 
 ### 1 General
@@ -2156,13 +2253,15 @@ This is a reprint of the Ngati Tama Claims Settlement Act 2003 that incorporates
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
