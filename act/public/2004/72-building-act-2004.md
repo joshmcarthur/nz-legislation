@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 24 August 2004
 
@@ -76,7 +76,7 @@ This Act has the following purposes:
   - (ii) buildings have attributes that contribute appropriately to the health, physical independence, and well-being of the people who use them; and
   - (iii) people who use a building can escape from the building if it is on fire; and
   - (iv) buildings are designed, constructed, and able to be used in ways that promote sustainable development:
-- (b) to promote the accountability of owners, designers, builders, and building consent authorities who have responsibilities for ensuring that building work complies with the building code.
+- (b) to promote the accountability of owners, designers, builders, and building consent authorities who have responsibilities for ensuring that building work complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 <details><summary>Amendment history</summary>
 
@@ -92,21 +92,21 @@ This Act has the following purposes:
 
 - (a) the Minister; and
 - (b) the chief executive; and
-- (c) a territorial authority or regional authority (but only to the extent that the territorial authority or regional authority is performing functions or duties, or exercising powers, in relation to the grant of waivers or modifications of the building code and the adoption and review of policy on dangerous, earthquake-prone, and insanitary buildings or, as the case may be, dangerous dams).
+- (c) a territorial authority or regional authority (but only to the extent that the territorial authority or regional authority is performing functions or duties, or exercising powers, in relation to the grant of waivers or modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and the adoption and review of policy on dangerous, earthquake-prone, and insanitary buildings or, as the case may be, dangerous dams).
 
 (2) In achieving the purpose of this Act, a person to whom this section applies must take into account the following principles that are relevant to the performance of functions or duties imposed, or the exercise of powers conferred, on that person by this Act:
 
 - (a) when dealing with any matter relating to 1 or more household units,—
   - (i) the role that household units play in the lives of the people who use them, and the importance of—
-    - (A) the building code as it relates to household units; and
-    - (B) the need to ensure that household units comply with the building code:
+    - (A) the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) as it relates to household units; and
+    - (B) the need to ensure that household units comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
   - (ii) the need to ensure that maintenance requirements of household units are reasonable:
   - (iii) the desirability of ensuring that owners of household units are aware of the maintenance requirements of their household units:
 - (b) the need to ensure that any harmful effect on human health resulting from the use of particular building methods or products or of a particular building design, or from building work, is prevented or minimised:
 - (c) the importance of ensuring that each building is durable for its intended use:
 - (d) the importance of recognising any special traditional and cultural aspects of the intended use of a building:
 - (e) the costs of a building (including maintenance) over the whole of its life:
-- (f) the importance of standards of building design and construction in achieving compliance with the building code:
+- (f) the importance of standards of building design and construction in achieving compliance with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
 - (g) the importance of allowing for continuing innovation in methods of building design and construction:
 - (h) the reasonable expectations of a person who is authorised by law to enter a building to undertake rescue operations or firefighting to be protected from injury or illness when doing so:
 - (i) the need to provide protection to limit the extent and effects of the spread of fire, particularly with regard to—
@@ -123,9 +123,9 @@ This Act has the following purposes:
 - (p) the need to facilitate the reduction in the generation of waste during the construction process.
 - (q) the need to ensure that owners, designers, builders, and building consent authorities are each accountable for their role in ensuring that—
   - (i) the necessary building consents and other approvals are obtained for proposed building work; and
-  - (ii) plans and specifications are sufficient to result in building work that (if built to those plans and specifications) complies with the building code; and
+  - (ii) plans and specifications are sufficient to result in building work that (if built to those plans and specifications) complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
   - (iii) building work for which a building consent is issued complies with that building consent; and
-  - (iv) building work for which a building consent is not required complies with the building code.
+  - (iv) building work for which a building consent is not required complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 1991 No 150 s 6(2)
 
@@ -150,7 +150,7 @@ This Act has the following purposes:
   - (i) the purpose of this Act:
   - (ii) interpretation:
   - (iii) the application of this Act to the Crown:
-- (b) [Part 2](#DLM306332) and [Schedules 1](#DLM5770963) and [2](#DLM309341) deal with matters relating to the building code and building control, including—
+- (b) [Part 2](#DLM306332) and [Schedules 1](#DLM5770963) and [2](#DLM309341) deal with matters relating to the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and building control, including—
   - (i) the requirements relating to building work (for example, the requirement for a building consent):
   - (ii) the requirements relating to the use of buildings (for example, the requirement for a compliance schedule or the provisions relating to access to buildings by persons with disabilities):
   - (iii) provisions for certain categories of buildings (including dangerous, earthquake-prone, or insanitary buildings):
@@ -244,7 +244,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means work—
   - (i) for, or in connection with, the construction, alteration, demolition, or removal of a building; and
-  - (ii) on an allotment that is likely to affect the extent to which an existing building on that allotment complies with the building code; and
+  - (ii) on an allotment that is likely to affect the extent to which an existing building on that allotment complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (b) includes sitework; and
 - (c) includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act; and
 - (d) in [Part 4](#DLM308268), and the definition in this section of supervise, also includes design work (relating to building work) of a kind declared by the Governor-General by Order in Council to be building work for the purposes of [Part 4](#DLM308268)
@@ -394,7 +394,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) not held under the same ownership; and
 - (b) includes a road
 
-**outbuilding** has the same meaning as in the building code
+**outbuilding** has the same meaning as in the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576)
 
 **owner**, in relation to land and any buildings on the land,—
 
@@ -600,8 +600,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the mechanical, electrical, or other system is attached to the structure referred to in subsection (1)(a); and
 - (b) the system—
-  - (i) is required by the building code; or
-  - (ii) if installed, is required to comply with the building code.
+  - (i) is required by the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); or
+  - (ii) if installed, is required to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (3) Subsection (1)(c) only applies in relation to—
 
@@ -696,7 +696,7 @@ Under this Act, the chief executive—
 - (c) specifies the kinds of applications for a building consent that must be copied to the New Zealand Fire Service Commission under [section 46](#DLM306382); and
 - (ca) has the functions set out in [section 168A](#DLM4357170) in relation to the implementation, administration, and review of this Act; and
 - (d) monitors and reports annually to the Minister in accordance with [section 169](#DLM307366); and
-- (e) publishes guidance information on the requirements of this Act and the building code; and
+- (e) publishes guidance information on the requirements of this Act and the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (f) registers building consent authorities that have been accredited to allow them to perform functions under [Parts 2](#DLM306332) and [3](#DLM307363); and
 - (g) makes determinations under [subpart 1](#DLM307364) of Part 3; and
 - (h) reviews the operation of territorial authorities, regional authorities, and building consent authorities in relation to their functions under this Act; and
@@ -736,7 +736,7 @@ Under this Act, the chief executive—
 
 (1) Under this Act, a building consent authority—
 
-- (a) issues building consents, but not if a building consent is required to be subject to a waiver or modification of the building code; and
+- (a) issues building consents, but not if a building consent is required to be subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (b) inspects building work for which it has granted a building consent; and
 - (c) issues notices to fix; and
 - (d) issues code compliance certificates; and
@@ -744,17 +744,17 @@ Under this Act, the chief executive—
 
 (2) Under this Act, a territorial authority—
 
-- (a) performs the functions of a building consent authority set out in subsection (1)(a) (including the issue of building consents subject to a waiver or modification of the building code) if—
+- (a) performs the functions of a building consent authority set out in subsection (1)(a) (including the issue of building consents subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576)) if—
   - (i) the territorial authority is also a building consent authority; and
   - (ii) an owner applies to the territorial authority for a building consent; and
 - (b) issues project information memoranda; and
 - (c) grants exemptions under [Schedule 1](#DLM5770963); and
-- (d) grants waivers and modifications of the building code; and
+- (d) grants waivers and modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (e) issues certificates of acceptance; and
 - (f) issues and amends compliance schedules; and
 - (g) administers annual building warrants of fitness; and
 - (h) enforces the provisions relating to annual building warrants of fitness; and
-- (i) decides the extent to which buildings must comply with the building code when—
+- (i) decides the extent to which buildings must comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) when—
   - (i) they are altered; or
   - (ii) their use is changed; or
   - (iii) their specified intended life changes; and
@@ -768,14 +768,14 @@ Under this Act, the chief executive—
 
 Under this Act, a regional authority—
 
-- (a) performs the functions of a building consent authority set out in [section 12](#DLM306328) to the extent that those functions relate to dams (including the issue of building consents subject to a waiver or modification of the building code); and
+- (a) performs the functions of a building consent authority set out in [section 12](#DLM306328) to the extent that those functions relate to dams (including the issue of building consents subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576)); and
 - (b) considers and approves dam classifications; and
 - (c) considers and approves dam safety assurance programmes; and
 - (d) administers the provisions of this Act relating to—
   - (i) dam classifications; and
   - (ii) dam safety assurance programmes; and
   - (iii) dam compliance certificates; and
-- (e) enforces the provisions of the building code and this Act and regulations that relate to dams; and
+- (e) enforces the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and this Act and regulations that relate to dams; and
 - (f) adopts a policy on dangerous dams; and
 - (g) carries out any other functions and duties specified in this Act; and
 - (h) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs (a) to (g).
@@ -843,7 +843,7 @@ Under this Act, a regional authority—
 An owner is responsible for—
 
 - (a) obtaining any necessary consents, approvals, and certificates:
-- (b) ensuring that building work carried out by the owner complies with the building consent or, if there is no building consent, with the building code:
+- (b) ensuring that building work carried out by the owner complies with the building consent or, if there is no building consent, with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
 - (c) ensuring compliance with any notices to fix.
 
 <details><summary>Amendment history</summary>
@@ -868,9 +868,9 @@ An owner-builder is responsible for ensuring that restricted building work carri
 
 #### 14D Responsibilities of designer
 
-(1) In subsection (2), **designer** means a person who prepares plans and specifications for building work or who gives advice on the compliance of building work with the building code.
+(1) In subsection (2), **designer** means a person who prepares plans and specifications for building work or who gives advice on the compliance of building work with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
-(2) A designer is responsible for ensuring that the plans and specifications or the advice in question are sufficient to result in the building work complying with the building code, if the building work were properly completed in accordance with those plans and specifications or that advice.
+(2) A designer is responsible for ensuring that the plans and specifications or the advice in question are sufficient to result in the building work complying with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), if the building work were properly completed in accordance with those plans and specifications or that advice.
 
 <details><summary>Amendment history</summary>
 
@@ -887,7 +887,7 @@ An owner-builder is responsible for ensuring that restricted building work carri
 (2) A builder is responsible for—
 
 - (a) ensuring that the building work complies with the building consent and the plans and specifications to which the building consent relates:
-- (b) ensuring that building work not covered by a building consent complies with the building code.
+- (b) ensuring that building work not covered by a building consent complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (3) A licensed building practitioner who carries out or supervises restricted building work is responsible for—
 
@@ -907,7 +907,7 @@ An owner-builder is responsible for ensuring that restricted building work carri
 A building consent authority is responsible for—
 
 - (a) checking, in accordance with the requirements of this Act for each type of building consent, to ensure that—
-  - (i) an application for a building consent complies with the building code:
+  - (i) an application for a building consent complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
   - (ii) building work has been carried out in accordance with the building consent for that work:
 - (b) issuing building consents and certificates in accordance with the requirements of this Act.
 
@@ -921,9 +921,9 @@ A building consent authority is responsible for—
 
 #### 14G Responsibilities of product manufacturer or supplier
 
-(1) In subsection (2), **product manufacturer or supplier** means a person who manufactures or supplies a building product and who states that the product will, if installed in accordance with the technical data, plans, specifications, and advice prescribed by the manufacturer, comply with the relevant provisions of the building code.
+(1) In subsection (2), **product manufacturer or supplier** means a person who manufactures or supplies a building product and who states that the product will, if installed in accordance with the technical data, plans, specifications, and advice prescribed by the manufacturer, comply with the relevant provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
-(2) A product manufacturer or supplier is responsible for ensuring that the product will, if installed in accordance with the technical data, plans, specifications, and advice prescribed by the manufacturer, comply with the relevant provisions of the building code.
+(2) A product manufacturer or supplier is responsible for ensuring that the product will, if installed in accordance with the technical data, plans, specifications, and advice prescribed by the manufacturer, comply with the relevant provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 <details><summary>Amendment history</summary>
 
@@ -945,8 +945,8 @@ A building consent authority is responsible for—
 
 (1) In general terms, this Part provides—
 
-- (a) that all building work must comply with the building code to the extent required by this Act:
-- (b) how compliance with the building code is to be established:
+- (a) that all building work must comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) to the extent required by this Act:
+- (b) how compliance with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) is to be established:
 - (ba) the effect of a national multiple-use approval and how to apply for one:
 - (c) when a project information memorandum is required and how to apply for one:
 - (d) when a building consent is required and how to apply for one:
@@ -956,7 +956,7 @@ A building consent authority is responsible for—
 - (h) that a building consent authority may inspect building work for which it has granted a consent:
 - (i) that all building work under a building consent must have a code compliance certificate issued by the building consent authority that issued the building consent or another building consent authority that agrees to assume responsibility for the building work:
 - (j) that a compliance schedule and annual building warrant of fitness is required for buildings with specified systems:
-- (k) that when a building undergoes alterations it may have to be upgraded to comply with the building code:
+- (k) that when a building undergoes alterations it may have to be upgraded to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
 - (l) for requirements that must be met when the use or intended life of a building changes:
 - (m) for access and facilities for persons with disabilities to and within buildings:
 - (n) for territorial authorities to perform functions relating to dangerous, earthquake-prone, or insanitary buildings:
@@ -981,13 +981,13 @@ A building consent authority is responsible for—
 
 #### 16 Building code: purpose
 
-The building code prescribes functional requirements for buildings and the performance criteria with which buildings must comply in their intended use.
+The [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) prescribes functional requirements for buildings and the performance criteria with which buildings must comply in their intended use.
 
 <a id="DLM306338"></a>
 
 #### 17 All building work must comply with building code
 
-All building work must comply with the building code to the extent required by this Act, whether or not a building consent is required in respect of that building work.
+All building work must comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) to the extent required by this Act, whether or not a building consent is required in respect of that building work.
 
 1991 No 150 s 7(1)
 
@@ -997,8 +997,8 @@ All building work must comply with the building code to the extent required by t
 
 (1) A person who carries out any building work is not required by this Act to—
 
-- (a) achieve performance criteria that are additional to, or more restrictive than, the performance criteria prescribed in the building code in relation to that building work; or
-- (b) take any action in respect of that building work if it complies with the building code.
+- (a) achieve performance criteria that are additional to, or more restrictive than, the performance criteria prescribed in the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) in relation to that building work; or
+- (b) take any action in respect of that building work if it complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (2) Subsection (1) is subject to any express provision to the contrary in any Act.
 
@@ -1010,7 +1010,7 @@ All building work must comply with the building code to the extent required by t
 
 #### 19 How compliance with building code is established
 
-(1) A building consent authority must accept any or all of the following as establishing compliance with the building code:
+(1) A building consent authority must accept any or all of the following as establishing compliance with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
 
 - (a) compliance with regulations referred to in [section 20](#DLM306344):
 - (b) compliance with an acceptable solution:
@@ -1018,9 +1018,9 @@ All building work must comply with the building code to the extent required by t
 - (c) a determination to that effect made by the chief executive under [subpart 1](#DLM307364) of Part 3:
 - (ca) a current national multiple-use approval issued under [section 30F](#DLM2719422), if every relevant condition in that national multiple-use approval is met:
 - (d) a current product certificate issued under [section 269](#DLM308249), if every relevant condition in that product certificate is met:
-- (e) to the extent that compliance with a requirement imposed by regulations made under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) is compliance with any particular provisions of the building code, a certificate issued under any of those regulations to the effect that any energy work complies with those requirements.
+- (e) to the extent that compliance with a requirement imposed by regulations made under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) is compliance with any particular provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), a certificate issued under any of those regulations to the effect that any energy work complies with those requirements.
 
-(2) In considering whether something complies with the building code, a building consent authority or, as the case may be, a regional authority—
+(2) In considering whether something complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), a building consent authority or, as the case may be, a regional authority—
 
 - (a) must have regard to any relevant warning issued, and ban declared, under [section 26(2)](#DLM306354); and
 - (b) may have regard to any guidance information published by the chief executive under [section 175](#DLM307372).
@@ -1043,9 +1043,9 @@ All building work must comply with the building code to the extent required by t
 
 #### 20 Regulations may specify that there is only 1 means of complying with building code
 
-(1) Regulations may be made under [section 401](#DLM309068) that specify that there is only 1 means of complying with all or any of the provisions of the building code.
+(1) Regulations may be made under [section 401](#DLM309068) that specify that there is only 1 means of complying with all or any of the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
-(2) Without limiting subsection (1), the regulations may specify the means of compliance with the building code by requiring the use in the prescribed circumstances (if any) of all or any of the following:
+(2) Without limiting subsection (1), the regulations may specify the means of compliance with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) by requiring the use in the prescribed circumstances (if any) of all or any of the following:
 
 - (a) prescribed acceptable solutions:
 - (b) prescribed verification methods:
@@ -1055,9 +1055,9 @@ All building work must comply with the building code to the extent required by t
 
 #### 21 What happens if regulations specifying that there is only 1 means of complying with building code are made or not made
 
-(1) If regulations referred to in [section 20](#DLM306344) are made, a person who carries out any building work must, in order to comply with the building code, comply with those regulations to the extent that they are relevant to the building work.
+(1) If regulations referred to in [section 20](#DLM306344) are made, a person who carries out any building work must, in order to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), comply with those regulations to the extent that they are relevant to the building work.
 
-(2) If the regulations are not made, a person may comply with the building code by any means, including by complying with an acceptable solution or a verification method.
+(2) If the regulations are not made, a person may comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) by any means, including by complying with an acceptable solution or a verification method.
 
 <details><summary>Amendment history</summary>
 
@@ -1077,9 +1077,9 @@ All building work must comply with the building code to the extent required by t
 
 #### 22 Acceptable solution or verification method for use in establishing compliance with building code
 
-(1) The chief executive may, by notice in the *Gazette*, issue an acceptable solution or a verification method for use in establishing compliance with the building code.
+(1) The chief executive may, by notice in the *Gazette*, issue an acceptable solution or a verification method for use in establishing compliance with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
-(2) A person who complies with an acceptable solution or a verification method must, for the purposes of this Act, be treated as having complied with the provisions of the building code to which that acceptable solution or verification method relates.
+(2) A person who complies with an acceptable solution or a verification method must, for the purposes of this Act, be treated as having complied with the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) to which that acceptable solution or verification method relates.
 
 (3) Subsection (2) is subject to any regulations referred to in [section 20](#DLM306344).
 
@@ -1093,7 +1093,7 @@ All building work must comply with the building code to the extent required by t
 
 #### 23 Effect of acceptable solution or verification method
 
-A person may comply with an acceptable solution or a verification method in order to comply with the provisions of the building code to which that acceptable solution or verification method relates, but doing so is not the only means of complying with those provisions.
+A person may comply with an acceptable solution or a verification method in order to comply with the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) to which that acceptable solution or verification method relates, but doing so is not the only means of complying with those provisions.
 
 <details><summary>Amendment history</summary>
 
@@ -1162,7 +1162,7 @@ The chief executive must ensure that—
 
 #### 26 Chief executive may issue warning about, or ban use of, building methods or products
 
-(1) This section applies if the chief executive considers on reasonable grounds that the use of a building method or product has resulted, or is likely to result, in a building or building work failing to comply with the building code.
+(1) This section applies if the chief executive considers on reasonable grounds that the use of a building method or product has resulted, or is likely to result, in a building or building work failing to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (2) The chief executive may—
 
@@ -1320,7 +1320,7 @@ The chief executive must ensure that—
 
 #### 30A National multiple-use approval establishes compliance with building code
 
-(1) A national multiple-use approval establishes that the plans and specifications to which it relates comply with the building code.
+(1) A national multiple-use approval establishes that the plans and specifications to which it relates comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (2) To avoid doubt, a national multiple-use approval does not confer the right to carry out building work that requires a building consent.
 
@@ -1366,8 +1366,8 @@ The chief executive must ensure that—
 - (a) provided by 1 or more licensed building practitioners who carried out or supervised that design work; and
 - (b) that identifies that design work; and
 - (c) that states—
-  - (i) that the design work complies with the building code; or
-  - (ii) whether waivers or modifications of the building code are required and, if so, what those waivers or modifications are.
+  - (i) that the design work complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); or
+  - (ii) whether waivers or modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) are required and, if so, what those waivers or modifications are.
 
 <details><summary>Amendment history</summary>
 
@@ -1430,11 +1430,11 @@ The chief executive must ensure that—
 - (b) the applicant has paid the prescribed fee (if any); and
 - (c) the application meets the prescribed eligibility criteria for a national multiple-use approval (if any); and
 - (d) the application does not involve the use of a building method or product in relation to which the chief executive has publicly notified a ban under [section 26](#DLM306354); and
-- (e) if building work were properly completed in accordance with the plans and specifications that accompanied the application, that building work would comply with the building code.
+- (e) if building work were properly completed in accordance with the plans and specifications that accompanied the application, that building work would comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (2) A national multiple-use approval may be issued subject to—
 
-- (a) a waiver or modification of the building code; and
+- (a) a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (b) 1 or more conditions, including, but not limited to, conditions that the approval applies only—
   - (i) in specified regions; or
   - (ii) in specified climates or conditions; or
@@ -1470,7 +1470,7 @@ If the chief executive is not satisfied of the matters in [section 30F](#DLM2719
 
 - (a) the approval was obtained by fraud, misrepresentation, or the concealment of facts; or
 - (b) the approval no longer meets the prescribed eligibility criteria for a national multiple-use approval; or
-- (c) building work properly completed in accordance with the approval will no longer comply with the building code because of an amendment to the code.
+- (c) building work properly completed in accordance with the approval will no longer comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) because of an amendment to the code.
 
 (2) Before revoking or suspending a national multiple-use approval the chief executive must give the holder of the approval a reasonable opportunity to be heard.
 
@@ -1483,8 +1483,8 @@ If the chief executive is not satisfied of the matters in [section 30F](#DLM2719
 
 - (a) amendments are made to—
   - (i) the prescribed eligibility criteria for a national multiple-use approval; or
-  - (ii) the building code; and
-- (b) the national multiple-use approval no longer meets the eligibility criteria, or complies with the building code, solely as a result of those amendments.
+  - (ii) the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
+- (b) the national multiple-use approval no longer meets the eligibility criteria, or complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), solely as a result of those amendments.
 
 (5) The limit in subsection (4) applies only during the period of 3 months after the date on which the amendments referred to in that subsection come into force.
 
@@ -1601,14 +1601,14 @@ An owner may apply to a territorial authority for a project information memorand
   - (i) a statement of the requirements to be met in order for the authorisation to be granted or imposed; and
   - (ii) the conditions to which an authorisation will be subject; and
 - (e) if the territorial authority considers that the owner of the building or proposed building to which the project information memorandum relates is likely to be required, under [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, to make provision for a scheme that provides for evacuation from the scene of a fire, a statement to that effect; and
-- (f) if the territorial authority considers that notification to the New Zealand Historic Places Trust is likely to be required under [section 39](#DLM306374), a statement to that effect; and
+- (f) if the territorial authority considers that notification to Heritage New Zealand Pouhere Taonga is likely to be required under [section 39](#DLM306374), a statement to that effect; and
 - (g) either—
   - (i) confirmation, subject to this Act, that building work may be carried out subject to the requirements of a building consent and subject also to all other necessary authorisations being obtained; or
   - (ii) notification that building work may not be carried out because any necessary authorisation has been refused, despite the issue of any building consent; and
 - (h) if [section 75](#DLM306823) applies, the statement referred to in [section 75(2)](#DLM306823); and
 - (i) if the building is one that is intended to be used for, or associated with, 1 or more of the purposes specified in [Schedule 2](#DLM309341), a statement that the building must comply with—
   - (i) [section 118](#DLM306890) (relating to access and facilities for persons with disabilities to and within buildings); and
-  - (ii) the provisions of the building code that relate to providing for persons with disabilities to have access to buildings and to facilities within buildings.
+  - (ii) the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relate to providing for persons with disabilities to have access to buildings and to facilities within buildings.
 
 (2) In this section,—
 
@@ -1628,6 +1628,7 @@ An owner may apply to a territorial authority for a project information memorand
 <details><summary>Amendment history</summary>
 
 - Section 35(1AA): inserted, on 1 February 2010, by [section 11](../2009/25-building-amendment-act-2009.md#DLM1524738) of the Building Amendment Act 2009 (2009 No 25).
+- Section 35(1)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 35(1)(h): amended, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 - Section 35(1)(i): inserted, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 
@@ -1692,20 +1693,24 @@ If a project information memorandum contains information previously supplied to 
 
 <a id="DLM306374"></a>
 
-#### 39 Territorial authority must advise New Zealand Historic Places Trust in certain circumstances
+#### 39 Territorial authority must advise Heritage New Zealand Pouhere Taonga in certain circumstances
 
 (1) This section applies if—
 
-- (a) an application for a project information memorandum, or for a building consent, affects a registered historic place, historic area, wāhi tapu, or wāhi tapu area; and
-- (b) the territorial authority has not previously advised the New Zealand Historic Places Trust about the building work to which that application relates.
+- (a) an application for a project information memorandum, or for a building consent, affects a historic place, historic area, wāhi tapu, or wāhi tapu area that has been entered on the New Zealand Heritage List/Rārangi Kōrero; and
+- (b) the territorial authority has not previously advised Heritage New Zealand Pouhere Taonga about the building work to which that application relates.
 
-(2) The territorial authority must advise the New Zealand Historic Places Trust within 5 days after receiving the application.
+(2) The territorial authority must advise Heritage New Zealand Pouhere Taonga within 5 days after receiving the application.
 
 1991 No 150 s 30(4)
 
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 1 February 2010, by [section 14](../2009/25-building-amendment-act-2009.md#DLM1524743) of the Building Amendment Act 2009 (2009 No 25).
+- Section 39 heading: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 39(1)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 39(1)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 39(2): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -1787,10 +1792,10 @@ If a project information memorandum contains information previously supplied to 
 
 (2) Subsection (1) is subject to the following conditions:
 
-- (a) the building work complies with the building code to the extent required by this Act:
+- (a) the building work complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) to the extent required by this Act:
 - (b) after the building work is completed, the building,—
-  - (i) if it complied with the building code immediately before the building work began, continues to comply with the building code; or
-  - (ii) if it did not comply with the building code immediately before the building work began, continues to comply at least to the same extent as it did then comply:
+  - (i) if it complied with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the building work began, continues to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); or
+  - (ii) if it did not comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the building work began, continues to comply at least to the same extent as it did then comply:
 - (c) the building work does not breach any other enactment:
 - (d) the building to which the building work relates is not a building that is required to be licensed under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
@@ -1813,7 +1818,7 @@ If a project information memorandum contains information previously supplied to 
 - (a) energy work that relates to any specified system that is contained in, or proposed to be contained in, any building (whether existing or proposed) and that,—
   - (i) in the case of an existing specified system, is covered by a compliance schedule, or would be covered if a compliance schedule were issued in respect of the building; or
   - (ii) in the case of a proposed specified system, will be required to be covered by a compliance schedule; and
-- (b) energy work in any case where, if that work required a building consent, a consent could not be granted unless it was granted subject to a waiver or modification of the building code.
+- (b) energy work in any case where, if that work required a building consent, a consent could not be granted unless it was granted subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (3) An owner who wishes to obtain a building consent for energy work that does not require a building consent may apply for a building consent for that work (whether or not the application also relates to any other building work), and in that case this Act applies as if the energy work required a building consent.
 
@@ -1863,8 +1868,8 @@ If a project information memorandum contains information previously supplied to 
 - (a) provided by 1 or more licensed building practitioners who carried out or supervised that design work; and
 - (b) that identifies that design work; and
 - (c) that states—
-  - (i) that the design work complies with the building code; or
-  - (ii) whether waivers or modifications of the building code are required and, if so, what those waivers or modifications are.
+  - (i) that the design work complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); or
+  - (ii) whether waivers or modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) are required and, if so, what those waivers or modifications are.
 
 (3A) A certificate of work provided under subsection (3) does not, of itself,—
 
@@ -1955,7 +1960,7 @@ If a project information memorandum contains information previously supplied to 
 - (a) provisions for means of escape from fire:
 - (b) the needs of persons who are authorised by law to enter the building to undertake fire-fighting.
 
-(2) The New Zealand Fire Service Commission must not, in the memorandum referred to in subsection (1), set out advice that provides for the building to meet performance criteria that exceed the requirements of the building code.
+(2) The New Zealand Fire Service Commission must not, in the memorandum referred to in subsection (1), set out advice that provides for the building to meet performance criteria that exceed the requirements of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (3) If the New Zealand Fire Service Commission does not provide a memorandum within the period specified in subsection (1), the building consent authority may proceed to determine the application without the memorandum.
 
@@ -1996,7 +2001,7 @@ If a project information memorandum contains information previously supplied to 
 
 #### 49 Grant of building consent
 
-(1) A building consent authority must grant a building consent if it is satisfied on reasonable grounds that the provisions of the building code would be met if the building work were properly completed in accordance with the plans and specifications that accompanied the application.
+(1) A building consent authority must grant a building consent if it is satisfied on reasonable grounds that the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) would be met if the building work were properly completed in accordance with the plans and specifications that accompanied the application.
 
 (2) However, a building consent authority is not required to grant a building consent until it receives—
 
@@ -2036,13 +2041,13 @@ If a building consent authority refuses to grant an application for a building c
   - (i) the project information memorandum (if any) for the building work to which the building consent relates; and
   - (ii) a development contribution notice under [section 36](#DLM306371) (if any); and
   - (iii) a certificate issued under [section 37](#DLM306372) (if any); and
-- (ba) contain confirmation that the New Zealand Historic Places Trust has been notified under [section 39](#DLM306374) (if applicable); and
+- (ba) contain confirmation that Heritage New Zealand Pouhere Taonga has been notified under [section 39](#DLM306374) (if applicable); and
 - (c) if a compliance schedule is required as a result of the building work, state—
   - (i) the specified systems that must be covered by the compliance schedule; and
-  - (ii) the performance standards for the specified systems that are required by the building code; and
+  - (ii) the performance standards for the specified systems that are required by the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (d) if an amendment to an existing compliance schedule is required as a result of the building work, state—
   - (i) the specified systems that must be covered by the compliance schedule; and
-  - (ii) the performance standards for the specified systems that are required by the building code.
+  - (ii) the performance standards for the specified systems that are required by the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (2) The issue of a building consent does not, of itself,—
 
@@ -2059,6 +2064,7 @@ If a building consent authority refuses to grant an application for a building c
 
 - Section 51(1)(b)(i): amended, on 1 February 2010, by [section 18(1)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
 - Section 51(1)(ba): inserted, on 1 February 2010, by [section 18(2)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
+- Section 51(1)(ba): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 51(3): replaced, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
 - Section 51(4): replaced, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
 
@@ -2309,11 +2315,11 @@ As soon as practicable after the expiry of 3 years beginning on the commencement
 
 #### 67 Territorial authority may grant building consent subject to waivers or modifications of building code
 
-(1) A building consent authority that is a territorial authority may grant an application for a building consent subject to a waiver or modification of the building code.
+(1) A building consent authority that is a territorial authority may grant an application for a building consent subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
-(2) A waiver or modification of the building code under subsection (1) may be subject to any conditions that the territorial authority considers appropriate.
+(2) A waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) under subsection (1) may be subject to any conditions that the territorial authority considers appropriate.
 
-(3) The territorial authority cannot grant an application for a building consent subject to a waiver or modification of the building code relating to access and facilities for people with disabilities.
+(3) The territorial authority cannot grant an application for a building consent subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) relating to access and facilities for people with disabilities.
 
 <details><summary>Amendment history</summary>
 
@@ -2325,20 +2331,20 @@ As soon as practicable after the expiry of 3 years beginning on the commencement
 
 #### 68 Territorial authority must notify chief executive if waiver or modification granted
 
-If a territorial authority grants a building consent subject to a waiver or modification of the building code, the territorial authority must notify the chief executive of the waiver or modification.
+If a territorial authority grants a building consent subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), the territorial authority must notify the chief executive of the waiver or modification.
 
 <a id="DLM306815"></a>
 
 #### 69 Waiver or modification may only be granted by chief executive in certain cases
 
-(1) This section applies to a waiver or modification of the building code that relates to—
+(1) This section applies to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relates to—
 
 - (a) an existing building to which [section 118](#DLM306890) applies; and
 - (b) access and facilities for use by persons with disabilities.
 
 (2) If this section applies, the chief executive may grant a waiver or modification only in a determination issued under [subpart 1](#DLM307364) of Part 3.
 
-(3) This section does not apply to a waiver or modification of the building code that relates to a new building or that is contained in a national multiple-use approval.
+(3) This section does not apply to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relates to a new building or that is contained in a national multiple-use approval.
 
 <details><summary>Amendment history</summary>
 
@@ -2354,7 +2360,7 @@ If a territorial authority grants a building consent subject to a waiver or modi
 (1) This section applies if any part of an application for a building consent—
 
 - (a) relates to energy work; and
-- (b) involves the grant or refusal of a waiver or modification of the building code in relation to that energy work.
+- (b) involves the grant or refusal of a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) in relation to that energy work.
 
 (2) If this section applies,—
 
@@ -2410,7 +2416,7 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 
 - (a) the building work to which an application for a building consent relates will not accelerate, worsen, or result in a natural hazard on the land on which the building work is to be carried out or any other property; and
 - (b) the land is subject or is likely to be subject to 1 or more natural hazards; and
-- (c) it is reasonable to grant a waiver or modification of the building code in respect of the natural hazard concerned.
+- (c) it is reasonable to grant a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) in respect of the natural hazard concerned.
 
 1991 No 150 s 36(2)
 
@@ -3054,7 +3060,7 @@ If a building consent authority refuses to issue a code compliance certificate, 
   - (iii) the territorial authority is unable or refuses to issue a code compliance certificate for the work; and
   - (iv) the application for the certificate of acceptance was made before 31 March 2010.
 
-(2) A territorial authority may issue a certificate of acceptance only if it is satisfied, to the best of its knowledge and belief and on reasonable grounds, that, insofar as it could ascertain, the building work complies with the building code.
+(2) A territorial authority may issue a certificate of acceptance only if it is satisfied, to the best of its knowledge and belief and on reasonable grounds, that, insofar as it could ascertain, the building work complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (3) This section—
 
@@ -3478,20 +3484,20 @@ An owner of a building for which a compliance schedule has been issued must—
 
 (1) A building consent authority must not grant a building consent for the alteration of an existing building, or part of an existing building, unless the building consent authority is satisfied that, after the alteration,—
 
-- (a) the building will comply, as nearly as is reasonably practicable, with the provisions of the building code that relate to—
+- (a) the building will comply, as nearly as is reasonably practicable, with the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relate to—
   - (i) means of escape from fire; and
   - (ii) access and facilities for persons with disabilities (if this is a requirement in terms of [section 118](#DLM306890)); and
 - (b) the building will,—
-  - (i) if it complied with the other provisions of the building code immediately before the building work began, continue to comply with those provisions; or
-  - (ii) if it did not comply with the other provisions of the building code immediately before the building work began, continue to comply at least to the same extent as it did then comply.
+  - (i) if it complied with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the building work began, continue to comply with those provisions; or
+  - (ii) if it did not comply with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the building work began, continue to comply at least to the same extent as it did then comply.
 
-(2) Despite subsection (1), a territorial authority may, by written notice to the owner of a building, allow the alteration of an existing building, or part of an existing building, without the building complying with provisions of the building code specified by the territorial authority if the territorial authority is satisfied that,—
+(2) Despite subsection (1), a territorial authority may, by written notice to the owner of a building, allow the alteration of an existing building, or part of an existing building, without the building complying with provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) specified by the territorial authority if the territorial authority is satisfied that,—
 
-- (a) if the building were required to comply with the relevant provisions of the building code, the alteration would not take place; and
+- (a) if the building were required to comply with the relevant provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), the alteration would not take place; and
 - (b) the alteration will result in improvements to attributes of the building that relate to—
   - (i) means of escape from fire; or
   - (ii) access and facilities for persons with disabilities; and
-- (c) the improvements referred to in paragraph (b) outweigh any detriment that is likely to arise as a result of the building not complying with the relevant provisions of the building code.
+- (c) the improvements referred to in paragraph (b) outweigh any detriment that is likely to arise as a result of the building not complying with the relevant provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 1991 No 150 s 38
 
@@ -3554,14 +3560,14 @@ An owner of a building for which a compliance schedule has been issued must—
 
 An owner of a building must not change the use of the building,—
 
-- (a) in a case where the change involves the incorporation in the building of 1 or more household units where household units did not exist before, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use, will comply, as nearly as is reasonably practicable, with the building code in all respects; and
+- (a) in a case where the change involves the incorporation in the building of 1 or more household units where household units did not exist before, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use, will comply, as nearly as is reasonably practicable, with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) in all respects; and
 - (b) in any other case, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use,—
-  - (i) will comply, as nearly as is reasonably practicable, with every provision of the building code that relates to the following:
+  - (i) will comply, as nearly as is reasonably practicable, with every provision of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relates to the following:
     - (A) means of escape from fire, protection of other property, sanitary facilities, structural performance, and fire-rating performance:
     - (B) access and facilities for people with disabilities (if this is a requirement under [section 118](#DLM306890)); and
   - (ii) will,—
-    - (A) if it complied with the other provisions of the building code immediately before the change of use, continue to comply with those provisions; or
-    - (B) if it did not comply with the other provisions of the building code immediately before the change of use, continue to comply at least to the same extent as it did then comply.
+    - (A) if it complied with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the change of use, continue to comply with those provisions; or
+    - (B) if it did not comply with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the change of use, continue to comply at least to the same extent as it did then comply.
 
 1991 No 150 s 46(2)
 
@@ -3599,13 +3605,13 @@ An owner of a building must not change the use of the building,—
 
 A territorial authority must not issue a certificate under [section 224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 for the purpose of giving effect to a subdivision affecting a building or part of a building unless satisfied, on reasonable grounds, that the building—
 
-- (a) will comply, as nearly as is reasonably practicable, with every provision of the building code that relates to the following matters:
+- (a) will comply, as nearly as is reasonably practicable, with every provision of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relates to the following matters:
   - (i) means of escape from fire:
   - (ii) access and facilities for persons with disabilities (if this is a requirement under [section 118](#DLM306890)):
   - (iii) protection of other property; and
 - (b) will,—
-  - (i) if it complied with the other provisions of the building code immediately before the application for a subdivision was made, continue to comply with those provisions; or
-  - (ii) if it did not comply with the other provisions of the building code immediately before the application for a subdivision was made, continue to comply at least to the same extent as it did then comply.
+  - (i) if it complied with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the application for a subdivision was made, continue to comply with those provisions; or
+  - (ii) if it did not comply with the other provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the application for a subdivision was made, continue to comply at least to the same extent as it did then comply.
 
 <details><summary>Amendment history</summary>
 
@@ -3850,7 +3856,7 @@ A building is **insanitary** for the purposes of this Act if the building—
 - (c) every person who has an interest in the land on which the building is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
 - (e) any statutory authority, if the land or building has been classified; and
-- (f) the New Zealand Historic Places Trust, if the building is a heritage building.
+- (f) Heritage New Zealand Pouhere Taonga, if the building is a heritage building.
 
 (3) However, the notice, if fixed on the building, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection (2).
 
@@ -3861,6 +3867,7 @@ A building is **insanitary** for the purposes of this Act if the building—
 - Section 125 heading: replaced, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
 - Section 125(1): replaced, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
 - Section 125(1A): inserted, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
+- Section 125(2)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -4682,9 +4689,15 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 - (c) every person who has an interest in the land on which the dam is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
 - (e) any statutory authority, if the land or dam has been classified; and
-- (f) the New Zealand Historic Places Trust, if the dam is a heritage dam.
+- (f) Heritage New Zealand Pouhere Taonga, if the dam is a heritage dam.
 
 (3) However, the notice, if fixed on the dam, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 155(2)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM307340"></a>
 
@@ -4867,7 +4880,7 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) to building work required during the period in which a building consent is operative; or
 - (b) in respect of building work for which a building consent should have been obtained; or
-- (c) in respect of building work for which a building consent was not required but where there was a requirement that the work meet the building code.
+- (c) in respect of building work for which a building consent was not required but where there was a requirement that the work meet the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
 (2) A building consent authority that is not a territorial authority or a regional authority that issues a notice to fix must, within 5 working days after issuing it, give a copy of it to—
 
@@ -4952,7 +4965,7 @@ The chief executive must—
 
 (1) The chief executive must monitor current and emerging trends in building design, building technologies, and other factors that may affect—
 
-- (a) the building code and acceptable solutions and verification methods:
+- (a) the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and acceptable solutions and verification methods:
 - (b) any warnings issued, and bans declared, under [section 26](#DLM306354) in relation to any building method or product:
 - (c) any guidance information published by the chief executive under [section 175](#DLM307372):
 - (d) any other functions and duties of the chief executive under this Act.
@@ -4983,7 +4996,7 @@ The chief executive must, in performing his or her functions, consult with,—
 (1) The chief executive may, at any time, seek advice from a building advisory panel appointed under [section 172](#DLM307369) on—
 
 - (a) current and emerging trends in building design, building technologies, and other factors that may affect—
-  - (i) the building code and acceptable solutions and verification methods:
+  - (i) the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and acceptable solutions and verification methods:
   - (ii) any warnings issued, or bans declared, under [section 26](#DLM306354) in relation to any building method or product:
   - (iii) any guidance information published by the chief executive under [section 175](#DLM307372):
 - (b) whether this Act or the regulations are achieving their purpose:
@@ -5087,7 +5100,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 - (d) the licensed building practitioner concerned with the relevant building work:
 - (da) any person to whom a notice to fix relating to the relevant building work has been issued under [section 164](#DLM307354):
 - (e) if the matter for determination relates to—
-  - (i) a provision in the building code that has the purpose of protecting other property, the owner of the other property:
+  - (i) a provision in the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that has the purpose of protecting other property, the owner of the other property:
   - (ii) a dam, the regional authority:
 - (f) if the matter for determination relates to the provision of access and facilities for persons with disabilities to, and within, a building, any person who—
   - (i) has a direct interest in the matter; and
@@ -5109,7 +5122,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 (1) A party may apply to the chief executive for a determination in relation to either or both of the following:
 
-- (a) whether particular matters comply with the building code:
+- (a) whether particular matters comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576):
 - (b) the exercise, failure or refusal to exercise, or proposed or purported exercise by an authority in subsection (2), (3), or (4) of a power of decision to which this paragraph applies by virtue of that subsection.
 
 (2) Subsection (1)(b) applies to any power of decision of a building consent authority in respect of all or any of the following:
@@ -5123,7 +5136,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 (3) Subsection (1)(b) applies to any power of decision of a territorial authority in respect of, or under, all or any of the following:
 
-- (a) any waiver or modification of the building code under [section 67](#DLM306812):
+- (a) any waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) under [section 67](#DLM306812):
 - (b) a certificate of acceptance under [section 96](#DLM306854):
 - (c) an exemption from building consent requirements under paragraph (k) of [Schedule 1](#DLM5770963):
 - (d) an amendment to a compliance schedule under [section 106](#DLM306867), [107](#DLM306868), or [109](#DLM306871):
@@ -5317,7 +5330,7 @@ The chief executive must, within 10 working days after the date on which he or s
 
 (3) A determination may incorporate—
 
-- (a) waivers or modifications of the building code; and
+- (a) waivers or modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (b) conditions that a territorial authority or regional authority, as the case may be, is able to grant or impose.
 
 (4) Subsection (1) is subject to [section 181(2)(b)](#DLM307379).
@@ -7012,7 +7025,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 - (a) the certificate has been obtained by fraud, misrepresentation, or concealment of facts; or
 - (b) the building method or product no longer meets the prescribed criteria and standards for certification (whether this becomes apparent as a result of an annual review of a product certificate under [section 270](#DLM308250) or otherwise); or
 - (c) any certification, or similar authorisation issued or granted in respect of that building method or product, has been revoked or cancelled for any reason; or
-- (d) the building code no longer applies to the building method or product because of an amendment to the code.
+- (d) the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) no longer applies to the building method or product because of an amendment to the code.
 
 (2) A product certification body that, or chief executive who, suspends a product certificate must—
 
@@ -9169,7 +9182,7 @@ The continued existence of anything, or the intermittent repetition of any actio
 
 (2) The injunction may be granted and the order made on any other terms that the District Court considers appropriate.
 
-(3) In the case of a building that does not comply with the provisions of the building code, the injunction or order may be issued in respect of the owner of the building, whether or not the owner has committed an offence against [section 40](#DLM306376) or [section 168](#DLM307362), and without prejudice to the liability of any other person.
+(3) In the case of a building that does not comply with the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), the injunction or order may be issued in respect of the owner of the building, whether or not the owner has committed an offence against [section 40](#DLM306376) or [section 168](#DLM307362), and without prejudice to the liability of any other person.
 
 (4) The District Court may, at any time, rescind or vary an injunction granted or order made under [section 381](#DLM309033).
 
@@ -9518,7 +9531,7 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 #### 400 Regulations: building code
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations, to be called the building code, that prescribe—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations, to be called the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), that prescribe—
 
 - (a) functional requirements for buildings; and
 - (b) the performance criteria that buildings must comply with in their intended use.
@@ -9536,7 +9549,7 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe—
 
-- (a) acceptable solutions or verification methods, or both, that must be used to comply with the building code; and
+- (a) acceptable solutions or verification methods, or both, that must be used to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (b) the particular circumstances in which those acceptable solutions or verification methods, or both, must be used; and
 - (c) the circumstances in which building methods or products that have a current product certificate issued under [section 269](#DLM308249) must be used.
 
@@ -9988,7 +10001,7 @@ The enactments specified in [Schedule 4](#DLM309388) are amended in the manner i
   - (iii) the provisions setting out the functions of the chief executive under the Act come into force; and
   - (iv) the obligation of territorial authorities to adopt a policy on dangerous, earthquake-prone, and insanitary buildings comes into force; and
   - (v) the licensing regime for building practitioners comes into force; and
-  - (vi) the obligation of the chief executive to review the building code comes into force; and
+  - (vi) the obligation of the chief executive to review the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) comes into force; and
 - (b) between 30 November 2004 and 31 March 2005, the chief executive must perform the functions and duties, and exercise the powers, of the Authority under the Building Act 1991; and
 - (c) on 31 March 2005,—
   - (i) the rest of this Act (except some provisions) comes into force; and
@@ -10085,7 +10098,7 @@ All rights, assets, liabilities, and debts that the Authority had immediately be
   - (i) financial statements of the Authority prepared, in accordance with [Part 5](../1989/44-public-finance-act-1989.md#DLM162706) of the Public Finance Act 1989, for that financial year; and
   - (ii) an audit report prepared by the Auditor-General and a management statement relating to those financial statements.
 
-(3) The Minister must present a copy of the report delivered to the Minister under this section to the House of Representatives under [section 44A](../1989/44-public-finance-act-1989.md#DLM162472) of the Public Finance Act 1989.
+(3) The Minister must present a copy of the report delivered to the Minister under this section to the House of Representatives under section 44A of the Public Finance Act 1989.
 
 <a id="DLM309305"></a>
 
@@ -10237,7 +10250,7 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 - (a) remains in force as if this Act had not been passed; but
 - (b) must be read as if—
-  - (i) a code compliance certificate may be issued only if the territorial authority is satisfied that the building work concerned complies with the building code that applied at the time the building consent was granted; and
+  - (i) a code compliance certificate may be issued only if the territorial authority is satisfied that the building work concerned complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that applied at the time the building consent was granted; and
   - (ii) section 43(4) were omitted.
 
 <a id="DLM309321"></a>
@@ -10291,7 +10304,7 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (1) This section applies if, before the commencement of this section,—
 
-- (a) a document for use in establishing compliance with the building code has been prepared or approved under section 49(1) of the former Act; and
+- (a) a document for use in establishing compliance with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) has been prepared or approved under section 49(1) of the former Act; and
 - (b) in a case where that document has been approved, the approval has not been withdrawn under section 49(6) of that Act.
 
 (2) On and from the commencement of this section, the document referred to in subsection (1) must be treated as if it were an acceptable solution or a verification method.
@@ -10370,7 +10383,7 @@ Every approved building certifier has until 31 May 2006 to apply to be registere
 (1) For the purposes of [sections 444](#DLM309330) and [445](#DLM309331),—
 
 - (a) sections 54 to 57 of the former Act remain in force as if this Act had not been passed; and
-- (b) a building consent authority must accept, under [section 19(1)](#DLM306341), a building certificate issued under section 56 of the former Act as establishing compliance with the building code; and
+- (b) a building consent authority must accept, under [section 19(1)](#DLM306341), a building certificate issued under section 56 of the former Act as establishing compliance with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (c) a party may apply, under [section 177](#DLM307374), for a determination in relation to a decision by an approved building certifier to issue, or refuse to issue, a building certificate or a code compliance certificate.
 
 (2) For the purposes of subsection (1)(c), [sections 176 to 190](#DLM307373) apply with all necessary modifications.
@@ -10459,13 +10472,13 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 (1) The chief executive must, within 3 years after the commencement of this section,—
 
-- (a) review the building code; and
-- (b) prepare for the Minister a report on the review that includes recommendations setting out any amendments to the building code that are necessary or desirable.
+- (a) review the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
+- (b) prepare for the Minister a report on the review that includes recommendations setting out any amendments to the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that are necessary or desirable.
 
 (2) In conducting the review, the chief executive must consider—
 
-- (a) the extent to which the building code complies with and meets the requirements of this Act; and
-- (b) the extent to which the building code is stated in sufficient detail to provide clear guidance on performance standards that buildings must meet to ensure compliance with the building code.
+- (a) the extent to which the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) complies with and meets the requirements of this Act; and
+- (b) the extent to which the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) is stated in sufficient detail to provide clear guidance on performance standards that buildings must meet to ensure compliance with the building code.
 
 <a id="DLM5770963"></a>
 
@@ -10500,7 +10513,7 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 - (a) complete or substantial replacement of a specified system; or
 - (b) complete or substantial replacement of any component or assembly contributing to the building's structural behaviour or fire-safety properties; or
-- (c) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
+- (c) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
 - (d) sanitary plumbing or drainlaying under the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777).
 
 <a id="DLM5770967"></a>
@@ -10509,8 +10522,8 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 Any building work in respect of which the territorial authority or regional authority considers that a building consent is not necessary for the purposes of this Act because the authority considers that—
 
-- (a) the completed building work is likely to comply with the building code; or
-- (b) if the completed building work does not comply with the building code, it is unlikely to endanger people or any building, whether on the same land or on other property.
+- (a) the completed building work is likely to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); or
+- (b) if the completed building work does not comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), it is unlikely to endanger people or any building, whether on the same land or on other property.
 
 <a id="DLM5770968"></a>
 
@@ -10573,7 +10586,7 @@ The repair or replacement of all or part of an outbuilding if—
 
 Building work in connection with a window (including a roof window) or an exterior doorway in an existing dwelling that is not more than 2 storeys or in an existing outbuilding that is not more than 2 storeys, except,—
 
-- (a) in the case of replacement, if the window or doorway being replaced has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
+- (a) in the case of replacement, if the window or doorway being replaced has failed to satisfy the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
 - (b) if the building work modifies or affects any specified system.
 
 <a id="DLM5770975"></a>
@@ -10808,7 +10821,7 @@ The removal of a building element from a building that is not more than 3 storey
 (3) However, subclauses (1) and (2) do not include the following building work:
 
 - (a) complete or substantial replacement of a specified system; or
-- (b) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
+- (b) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
 - (c) repair or replacement of any water heater (unless permitted under [clauses 36 to 38](#DLM5771808)).
 
 <a id="DLM5771804"></a>
@@ -11651,6 +11664,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 [Building Amendment Act 2013](../2013/100-building-amendment-act-2013.md#DLM3957232) (2013 No 100)
 
