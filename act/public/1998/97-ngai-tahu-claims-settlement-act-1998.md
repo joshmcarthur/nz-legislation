@@ -9,15 +9,15 @@ assent: "1998-10-01"
 
 # Ngāi Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 1 October 1998
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -407,7 +407,7 @@ In this Act, unless the context otherwise requires,—
 
 **deed of recognition** has the meaning given to it in [section 205](#DLM430021)
 
-**deed of settlement** means the deed of settlement executed on 21 November 1997 by the then Prime Minister the Right Honourable James Brendan Bolger, for the Crown, and Te Rūnanga o Ngāi Tahu, comprising the introduction and [sections 1 to 20](#DLM429099) and including the attachments to it and the deed maps and allocation plans appended to it and includes that deed of settlement as from time to time amended in accordance with its terms
+**deed of settlement** means the deed of settlement executed on 21 November 1997 by the then Prime Minister the Right Honourable James Brendan Bolger, for the Crown, and Te Rūnanga o Ngāi Tahu, comprising the introduction and sections 1 to 20 and including the attachments to it and the deed maps and allocation plans appended to it and includes that deed of settlement as from time to time amended in accordance with its terms
 
 **Director-General** has the same meaning as in [section 2](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
@@ -454,6 +454,8 @@ In this Act, unless the context otherwise requires,—
 **gift areas** has the meaning given to it in [section 102](#DLM429819)
 
 **gift date** has the meaning given to it in [section 14](#DLM429646)
+
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historic reserve** has the same meaning as in [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977
 
@@ -696,6 +698,7 @@ to which any redress is provided, or any property is transferred, pursuant to th
 
 - Section 8 **Crown body**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 **District Land Registrar**: repealed, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+- Section 8 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 8 **mixed ownership model company**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 **Registrar**: inserted, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
@@ -2486,7 +2489,7 @@ on the date determined pursuant to section 139(2).
 
 #### 144 Noting on titles
 
-As soon as reasonably practicable after land referred to in [sections 140 to 143](#DLM429902) has been declared by notice in the *Gazette* to be protected private land and upon lodgment by the Minister of Conservation with the Registrar of the *Gazette* notice, the Registrar must make a notation upon each certificate of title to that land, to record—
+As soon as reasonably practicable after land referred to in [sections 140 to 143](#DLM429902) has been declared by notice in the *Gazette* to be protected private land and upon lodgement by the Minister of Conservation with the Registrar of the *Gazette* notice, the Registrar must make a notation upon each certificate of title to that land, to record—
 
 - (a) that the land is declared to be protected private land under [section 76](../1977/66-reserves-act-1977.md#DLM444911) of the Reserves Act 1977; and
 - (b) the date of the relevant agreement entered into pursuant to clause 11.3.6(a) of the deed of settlement.
@@ -2578,9 +2581,15 @@ In respect of the reserves vested in Te Rūnanga o Ngāi Tahu by this Act, Te R�
 
 (1) In this section, **Maerewhenua** means the historic reserve described by that name in [Part B](#DLM430818) of Schedule 7.
 
-(2) The appointment of the Historic Places Trust to control and manage Maerewhenua as a reserve is revoked.
+(2) The appointment of Heritage New Zealand Pouhere Taonga to control and manage Maerewhenua as a reserve is revoked.
 
 (3) Maerewhenua is deemed to be vested in Te Rūnanga o Ngāi Tahu pursuant to [section 26](../1977/66-reserves-act-1977.md#DLM444650) of the Reserves Act 1977, as an historic reserve.
+
+<details><summary>Amendment history</summary>
+
+- Section 151(2): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM429924"></a>
 
@@ -2588,9 +2597,15 @@ In respect of the reserves vested in Te Rūnanga o Ngāi Tahu by this Act, Te R�
 
 (1) In this section, **Takiroa** means the historic reserve described by that name in [Part B](#DLM430818) of Schedule 7.
 
-(2) The appointment of the Historic Places Trust to control and manage Takiroa as a reserve is revoked.
+(2) The appointment of Heritage New Zealand Pouhere Taonga to control and manage Takiroa as a reserve is revoked.
 
 (3) Takiroa is deemed to be vested in Te Rūnanga o Ngāi Tahu pursuant to [section 26](../1977/66-reserves-act-1977.md#DLM444650) of the Reserves Act 1977, as an historic reserve.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(2): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM429926"></a>
 
@@ -3342,21 +3357,37 @@ From the effective date, and without derogating from its obligations under [Part
 
 <a id="DLM430048"></a>
 
-#### 210 Historic Places Trust and Environment Court to have regard to statutory acknowledgements
+#### 210 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements
 
-(1) In this section, **archaeological site** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993.
+(1) If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
 
-(2) From the effective date, the Historic Places Trust or the Environment Court (as the case may be) must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion pursuant to [section 14](#DLM429646), and for the purpose of [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md), of the Historic Places Act 1993, as to whether Te Rūnanga o Ngāi Tahu is a person directly affected in relation to an archaeological site within the statutory area.
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether Te Rūnanga o Ngāi Tahu is a person directly affected by the decision.
+
+(2) In this section, **archaeological site** has the meaning given in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 210: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430050"></a>
 
 #### 211 Use of statutory acknowledgement with submissions
 
-(1) Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui may cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on a statutory area as evidence of Ngāi Tahu's association with the statutory area.
+(1) Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui may cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on a statutory area as evidence of Ngāi Tahu's association with the statutory area.
 
-(2) For the avoidance of doubt, the content of the association, as recorded in a statutory acknowledgement, is not by virtue of the statutory acknowledgement binding as deemed fact upon consent authorities, the Environment Court, the Historic Places Trust, parties to proceedings before those bodies, or any other person able to participate in those proceedings, but the statutory acknowledgement may be taken into account by them.
+(2) For the avoidance of doubt, the content of the association, as recorded in a statutory acknowledgement, is not by virtue of the statutory acknowledgement binding as deemed fact upon consent authorities, the Environment Court, Heritage New Zealand Pouhere Taonga, parties to proceedings before those bodies, or any other person able to participate in those proceedings, but the statutory acknowledgement may be taken into account by them.
 
 (3) Neither Te Rūnanga o Ngāi Tahu nor any member of Ngāi Tahu Whānui is precluded from stating that Ngāi Tahu has any association with the statutory area not described in the relevant statutory acknowledgement, nor does the content or existence of the statutory acknowledgement derogate from any such statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 211(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 211(2): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430051"></a>
 
@@ -3388,9 +3419,15 @@ In the event that land in respect of which a deed of recognition applies is alie
 Without limiting [sections 216 to 219](#DLM430055), the only purposes of the statutory acknowledgements are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu, as required by regulations made pursuant to [section 207](#DLM430042); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to the statutory acknowledgements in relation to the statutory areas, as provided in [sections 208 to 210](#DLM430045); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to the statutory acknowledgements in relation to the statutory areas, as provided in [sections 208 to 210](#DLM430045); and
 - (c) to empower the Minister of the Crown responsible for management of the statutory areas, or the Commissioner of Crown Lands, as the case may be, to enter into deeds of recognition, as provided in [section 212](#DLM430051); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite statutory acknowledgements as evidence of the association of Ngāi Tahu to the statutory areas, as provided in [section 211](#DLM430050).
+
+<details><summary>Amendment history</summary>
+
+- Section 215(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430055"></a>
 
@@ -4957,7 +4994,7 @@ In [sections 355 to 370](#DLM430349), unless the context otherwise requires,—
 
 #### 357 Representative body of holders of Fenton entitlement
 
-(1) The holders of a Fenton entitlement must, within 6 months of the vesting order made by the Maori Land Court in relation to the Fenton entitlement pursuant to [subsection 346(1)](#DLM430319) and at all times thereafter, have a representative body for the purposes of facilitating communication by and with the land holding agent in respect of the use and management of the Fenton entitlement.
+(1) The holders of a Fenton entitlement must, within 6 months of the vesting order made by the Maori Land Court in relation to the Fenton entitlement pursuant to [section 346(1)](#DLM430319) and at all times thereafter, have a representative body for the purposes of facilitating communication by and with the land holding agent in respect of the use and management of the Fenton entitlement.
 
 (2) The Crown may, after taking reasonable steps to notify the holders of their obligations under subsection (1), suspend a Fenton entitlement if, and for so long as, the holders of a Fenton entitlement do not comply with that subsection.
 
@@ -5592,7 +5629,7 @@ is vested in the ancillary claims trustees.
 
 (4) The vesting by subsection (3)(b) is subject to the encumbrance relating to the Bruce Bay site (No 3) described in [Schedule 111](#DLM431386).
 
-(5) Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 1) pursuant to [subsection 346(1)](#DLM430319), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 1) providing access from the State highway to the river and to Bruce Bay site (No 2) and Bruce Bay site (No 3) in favour of the occupiers of those sites and New Zealand Transport Agency in the form set out in attachment 14.8 of the deed of settlement.
+(5) Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 1) pursuant to [section 346(1)](#DLM430319), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 1) providing access from the State highway to the river and to Bruce Bay site (No 2) and Bruce Bay site (No 3) in favour of the occupiers of those sites and New Zealand Transport Agency in the form set out in attachment 14.8 of the deed of settlement.
 
 (6) Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 3) pursuant to [section 346(1)](#DLM430319), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 3) providing access from the structures on that site to the Bruce Bay site (No 1) in favour of the occupiers of the Bruce Bay site (No 3) in the form set out in attachment 14.9 of the deed of settlement.
 
@@ -6034,7 +6071,7 @@ If the representatives of the successors to Korako Karetai, Te Rūnanga Ōtākou
 
 #### 436 Vesting of Taiaroa Head site (No 2)
 
-(1) The Taiaroa Head site (No 2) is deemed to be vested in Te Rūnanga Ōtākou (to hold but not administer) pursuant to [section 26](../1977/66-reserves-act-1977.md#DLM444650) of the Reserves Act 1997, as a nature reserve.
+(1) The Taiaroa Head site (No 2) is deemed to be vested in Te Rūnanga Ōtākou (to hold but not administer) pursuant to [section 26](../1977/66-reserves-act-1977.md#DLM444650) of the Reserves Act 1977, as a nature reserve.
 
 (2) The vesting by subsection (1) is effective on the business day which is 25 business days after the establishment and naming of the joint management body pursuant to clause 14.27.12 of the deed of settlement.
 
@@ -7100,7 +7137,7 @@ All the land situated in Southland Land District, Invercargill City, comprising�
 | **Reserve** | **Description** | **Conditions and restrictions on administration of reserve to which vesting is subject** |
 | --- | --- | --- |
 | Kahutara | All that land situated in Marlborough Land District, Kaikoura District, comprising—<br>- (a) 13.2894 hectares, more or less, being Section 44, Block IX, Mt Fyffe Survey District (SO 5541) and Sections 38, 47 and Part Section 39, Block IX, Mt Fyffe Survey District (SO 4261 and 3912). All *Gazette* 1982, page 335 and Part *Gazette* 1982, page 661, respectively:<br>- (b) 5.5954 hectares, more or less, being Part Section 37, Block IX, Mt Fyffe Survey District (SO 4261). Part *Gazette* 1982, page 661:<br>- (c) 11.0016 hectares, more or less, being Parts Section 37, Block IX, Mt Fyffe Survey District (SO 4261). Part *Gazette* 1982, page 661:<br>- (d) 9.8310 hectares, more or less, being Section 36, Block IX, Mt Fyffe Survey District (SO 4261). Part *Gazette* 1982, page 661.<br>Subject to survey, as shown on Allocation Plans MS 28/1, 28/2, 28/3, 28/4 and 28/5 (SO 7314, 7315, 7305, 7306 and 7316). | Subject to grazing licence dated 27 November 1995 between the Minister of Conservation and Karl Robert Townsend over Part Section 37 and Part Section 36.<br>Subject to camping ground lease over parts (a), (b) and (c) for 5 years (plus 2 terms of renewal) from 11 October 1996 to R G Smithson and L Prenderville for 7.5 hectares of Section 38 and parts of Part 37, 47 and 39.<br>Subject to right by New Zealand Transport Agency to use road spoil dumping site on section 44. |
-| Kātiki | All that land situated in Otago Land District, Dunedin City, comprising—<br>- (a) an undefined area, being Section 45 and Part Section 51, Block II, Moeraki Survey District (SO 1112 and 21285). Balance *Gazette* Notice 661384, subject to lease registered as Document 480078:<br>- (b) an undefined area, being Parts Section 55, Block II, Moeraki Survey District (SO 21358). Part *Gazette* Notice 779247/2:<br>- (c) an undefined area, being Section 2 and Part Section 3, (SO 23358). Part *Gazette* Notice 790001/2.<br>Subject to survey, as shown on Allocation Plan MS 24 (SO 24700). | Subject to existing lease to Jones (and successors) dated 5 May 1977.<br>Subject to the condition that P R Jones and J A Jones, their successors, servants, tenants, agents, workmen, sublessees, licensees, and invitees have the full, free, uninterrupted, and unrestricted right, liberty, and privilege from time to time and at all times by day and by night to go, pass, and repass with, or without, horses and domestic animals of any kind and with, or without, carriages, vehicles, motor vehicles, machinery, and implements of any kind over and along the existing track as shown by a dotted line on Allocation Plan MS 24 (SO 24700), for so long as the Jones have a lease over the reserve, provided that persons accompanied by dogs are excluded from the right of access.<br>Subject to sewage easement dated 14 December 1996 in favour of Jones (and successors and sublessees).<br>Subject to the condition that officers of the Department of Conservation and persons authorised by them have the full, free, uninterrupted, and unrestricted right, liberty, and privilege from time to time and at all times by day and by night to go pass and repass with or without motor vehicles, machinery and implements of any kind as shown by a dotted line on Allocation Plan MS 24 (SO 24700) for the purpose of management of wildlife on the land or on any adjoining land administered by the Department.<br>Subject to continuing public access to the wildlife reserve adjacent to the reserve over and along the existing track, as shown by a dotted line on Allocation Plan MS 24 (SO 24700). |
+| Kātiki | All that land situated in Otago Land District, Dunedin City, comprising—<br>- (a) an undefined area, being Section 45 and Part Section 51, Block II, Moeraki Survey District (SO 1112 and 21285). Balance *Gazette* Notice 661384, subject to lease registered as Document 480078:<br>- (b) an undefined area, being Parts Section 55, Block II, Moeraki Survey District (SO 21358). Part *Gazette* Notice 779247/2:<br>- (c) an undefined area, being Section 2 and Part Section 3, (SO 23358). Part *Gazette* Notice 790001/2.<br>Subject to survey, as shown on Allocation Plan MS 24 (SO 24700). | Subject to existing lease to Jones (and successors) dated 5 May 1977.<br>Subject to the condition that P R Jones and J A Jones, their successors, servants, tenants, agents, workmen, sublessees, licensees, and invitees have the full, free, uninterrupted, and unrestricted right, liberty, and privilege from time to time and at all times by day and by night to go, pass, and repass, with or without, horses and domestic animals of any kind and with, or without, carriages, vehicles, motor vehicles, machinery, and implements of any kind over and along the existing track as shown by a dotted line on Allocation Plan MS 24 (SO 24700), for so long as the Jones have a lease over the reserve, provided that persons accompanied by dogs are excluded from the right of access.<br>Subject to sewage easement dated 14 December 1996 in favour of Jones (and successors and sublessees).<br>Subject to the condition that officers of the Department of Conservation and persons authorised by them have the full, free, uninterrupted, and unrestricted right, liberty, and privilege from time to time and at all times by day and by night to go, pass, and repass, with or without motor vehicles, machinery and implements of any kind as shown by a dotted line on Allocation Plan MS 24 (SO 24700) for the purpose of management of wildlife on the land or on any adjoining land administered by the Department.<br>Subject to continuing public access to the wildlife reserve adjacent to the reserve over and along the existing track, as shown by a dotted line on Allocation Plan MS 24 (SO 24700). |
 | Kopuwai | All that land situated in Otago Land District, Central Otago District, comprising—<br>- (a) 2.2210 hectares, more or less, being Section 68, Block II, Cairnhill Survey District. All Special Lease 10A/399:<br>- (b) an undefined area being Part Section 2, SO 24511. Part Pastoral Lease 386/69.<br>Subject to survey, as shown on Allocation Plan MS 6 (SO 24698). | Subject to existing BCL lease.<br>Part (b) subject to the obligation on the Commissioner of Crown Lands to grant a grazing permit over the area, if surrendered, pursuant to an agreement dated 22 March 1996 between the Crown and the lessees of the Earnscleugh station. |
 | Maranuku | All that land situated in Otago Land District, Clutha District, comprising—<br>- (a) 21.8000 hectares, more or less, being Section 3, SO 22413. Part Proclamation 2276:<br>- (b) 26.8000 hectares, more or less, being Section 2, SO 22413. Part Proclamation 2276.<br>Subject to survey, as shown on Allocation Plan A 190 (SO 24693). | None. |
 | Maerewhenua | All that land situated in Otago Land District, Waitaki District, comprising 7786 square metres, more or less, being Section 72, Block III, Maerewhenua Survey District (SO 21225). All *Gazette* Notice 549762. As shown on Allocation Plan MS 15 (SO 24680). | None. |
@@ -7362,7 +7399,7 @@ To Ngāi Tahu, Aoraki represents the most sacred of ancestors, from whom Ngāi T
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Aoraki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Aoraki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Aoraki or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Aoraki as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7378,6 +7415,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Aoraki.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430848"></a>
 
@@ -7420,7 +7463,7 @@ The mauri of the Aparima represents the essence that binds the physical and spir
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Aparima River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Aparima River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Aparima River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Aparima River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7436,6 +7479,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Aparima River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430849"></a>
 
@@ -7480,7 +7529,7 @@ The mauri of the Hakataramea represents the essence that binds the physical and 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hakataramea River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hakataramea River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Hakataramea River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Hakataramea River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7496,6 +7545,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Hakataramea River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 16: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430850"></a>
 
@@ -7532,7 +7587,7 @@ The mauri of the Hakatere represents the essence that binds the physical and spi
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hakatere, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hakatere, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Hakatere or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Hakatere as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7548,6 +7603,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Hakatere.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430851"></a>
 
@@ -7590,7 +7651,7 @@ The mauri of Hananui represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Hananui, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Hananui, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Hananui or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Hananui as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7606,6 +7667,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Hananui.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430852"></a>
 
@@ -7642,7 +7709,7 @@ The mauri of Hekeao and Tokara represent the essence that binds the physical and
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hekeao, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hekeao, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Hekeao or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Hekeao as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7658,6 +7725,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Hekeao.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430853"></a>
 
@@ -7700,7 +7773,7 @@ The mauri of Hoka Kura represents the essence that binds the physical and spirit
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Hoka Kura, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Hoka Kura, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Hoka Kura or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Hoka Kura as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7716,6 +7789,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Hoka Kura.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 20: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430854"></a>
 
@@ -7754,7 +7833,7 @@ The mauri of the Hurunui represents the essence that binds the physical and spir
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hurunui River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Hurunui River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Hurunui River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Hurunui River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7770,6 +7849,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Hurunui River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430855"></a>
 
@@ -7810,7 +7895,7 @@ The mauri of Kā Moana Haehae represents the essence that binds the physical and
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kā Moana Haehae, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kā Moana Haehae, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Kā Moana Haehae or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Kā Moana Haehae as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7826,6 +7911,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Kā Moana Haehae.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 22: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430856"></a>
 
@@ -7866,7 +7957,7 @@ The mauri of the Kakaunui represents the essence that binds the physical and spi
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kakaunui River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kakaunui River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Kakaunui River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Kakaunui River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7882,6 +7973,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Kakaunui River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 23: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430857"></a>
 
@@ -7924,7 +8021,7 @@ The mauri of Karangarua Lagoon represents the essence that binds the physical an
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Karangarua Lagoon, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Karangarua Lagoon, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Karangarua Lagoon or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Karangarua Lagoon as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -7940,6 +8037,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Karangarua Lagoon.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 24: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430858"></a>
 
@@ -7986,7 +8089,7 @@ The mauri of Kōtuku-Whakaoho represents the essence that binds the physical and
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to section [207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kōtuku-Whakaoho, as provided in [section 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kōtuku-Whakaoho, as provided in [section 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Kōtuku-Whakaoho or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Kōtuku-Whakaoho as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8002,6 +8105,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Kōtuku-Whakaoho.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430859"></a>
 
@@ -8040,7 +8149,7 @@ The mauri of the Kōwai River represents the essence that binds the physical and
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kōwai River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kōwai River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Kōwai River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Kōwai River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8056,6 +8165,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Kōwai River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 26: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430860"></a>
 
@@ -8102,7 +8217,7 @@ The mauri of Kura Tāwhiti represents the essence that binds the physical and sp
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kura Tāwhiti, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kura Tāwhiti, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Kura Tāwhiti or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Kura Tāwhiti as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8118,6 +8233,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Kura Tāwhiti.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 27: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430861"></a>
 
@@ -8158,7 +8279,7 @@ The mauri of Kuramea represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kuramea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Kuramea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Kuramea or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Kuramea as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8174,6 +8295,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Kuramea.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 28: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430862"></a>
 
@@ -8210,7 +8337,7 @@ The mauri of Hauroko represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Hauroko, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Hauroko, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Lake Hauroko or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Lake Hauroko as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8226,6 +8353,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Hauroko.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 29: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430863"></a>
 
@@ -8268,7 +8401,7 @@ The mauri of Hawea represents the essence that binds the physical and spiritual 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Hawea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Hawea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Lake Hawea or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Lake Hawea as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8284,6 +8417,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Hawea.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430864"></a>
 
@@ -8326,7 +8465,7 @@ The mauri of Kaniere represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Kaniere, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Kaniere, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Lake Kaniere or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Lake Kaniere as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8342,6 +8481,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Kaniere.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 31: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430865"></a>
 
@@ -8386,7 +8531,7 @@ The mauri of Ōhau represents the essence that binds the physical and spiritual 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Ōhau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Ōhau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Lake Ōhau or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Lake Ōhau as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8402,6 +8547,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Ōhau.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430866"></a>
 
@@ -8442,7 +8593,7 @@ The mauri of Lake Pāringa represents the essence that binds the physical and sp
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Pāringa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Pāringa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Lake Pāringa or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Lake Pāringa as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8458,6 +8609,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Pāringa.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 33: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430867"></a>
 
@@ -8498,7 +8655,7 @@ The mauri of Pūkaki represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Pūkaki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Pūkaki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Lake Pūkaki or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Lake Pūkaki as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8514,6 +8671,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Pūkaki.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 34: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430868"></a>
 
@@ -8556,7 +8719,7 @@ The mauri of Rotorua represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Rotorua, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Rotorua, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Rotorua or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Rotorua as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8572,6 +8735,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Rotorua.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430869"></a>
 
@@ -8605,7 +8774,7 @@ Wanaka was traditionally noted as a rich tuna (eel) fishery, with many thousands
 
 The tūpuna had considerable knowledge of whakapapa, traditional trails and tauranga waka, places for gathering kai and other taonga, ways in which to use the resources of Wanaka, the relationship of people with the lake and their dependence on it, and tikanga for the proper and sustainable utilisation of resources. All of these values remain important to Ngāi Tahu today.
 
-In 1836 an eeling party was attacked by Te Puoho, a rangatira (chief) of the North Island Ngāti Tama iwi. Te Puoho had plans of conquering Te Wai Pounamu, beginning his campaign at the southern end of the island. He compared his strategy to boning an eel which is started at the tail end of the fish. Having travelled down Te Tai Poutini (the West Coast) to Jackson Bay, Te Puoho crossed Haast Past into Wanaka and Lake Hawea where he found a Ngāi Tahu eeling party which he captured at Makarora. Two infant girls were captured and eaten. Te Puoho suspected this family was an outpost and so he gave instructions for two guards to follow a young teenager called Pukuharuru who was ordered to show them where the main camp was. However, Pukuharuru managed to escape after dark and alert his father, Te Raki. Te Raki killed the two guards, who were lost without their guide, and the Wanaka families managed to escape the region.
+In 1836 an eeling party was attacked by Te Puoho, a rangatira (chief) of the North Island Ngāti Tama iwi. Te Puoho had plans of conquering Te Wai Pounamu, beginning his campaign at the southern end of the island. He compared his strategy to boning an eel which is started at the tail end of the fish. Having travelled down Te Tai Poutini (the West Coast) to Jackson Bay, Te Puoho crossed Haast Pass into Wanaka and Lake Hawea where he found a Ngāi Tahu eeling party which he captured at Makarora. Two infant girls were captured and eaten. Te Puoho suspected this family was an outpost and so he gave instructions for two guards to follow a young teenager called Pukuharuru who was ordered to show them where the main camp was. However, Pukuharuru managed to escape after dark and alert his father, Te Raki. Te Raki killed the two guards, who were lost without their guide, and the Wanaka families managed to escape the region.
 
 Te Puoho continued his campaign at Tuturau where there were other families fishing. However, some of the people managed to escape to Tiwai Point near Bluff where they lit a warning fire. This fire alerted the southern forces and, under the leadership of Tuhawaiki, Ngāi Tahu prepared to meet Te Puoho at Tuturau. After discussing the situation with the tohunga, Ngāi Tahu were assured of victory. While the priests chanted their karakia to the gods of war, the heart of the enemy chief appeared before Ngāi Tahu in the firelight, carried by the wings of a bird. With this omen that the gods of war were on the side of Ngāi Tahu, they attacked Te Puoho the next morning.
 
@@ -8620,7 +8789,7 @@ The mauri of Wanaka represents the essence that binds the physical and spiritual
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Wanaka, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Wanaka, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Lake Wanaka or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Lake Wanaka as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8636,6 +8805,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Wanaka.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430870"></a>
 
@@ -8682,7 +8857,7 @@ Notwithstanding more recent man-made changes to the landscape and waterways, the
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Mahi Tīkumu, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Mahi Tīkumu, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Mahi Tīkumu or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Mahi Tīkumu as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8698,6 +8873,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Mahi Tīkumu.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430871"></a>
 
@@ -8748,7 +8929,7 @@ The mauri of the Makaawhio represents the essence that binds the physical and sp
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Makaawhio, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Makaawhio, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Makaawhio or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Makaawhio as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8764,6 +8945,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Makaawhio.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 38: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430872"></a>
 
@@ -8806,7 +8993,7 @@ The mauri of Manawapōpōre/Hikuraki represents the essence that binds the physi
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Manawapōpōre/ Hikuraki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Manawapōpōre/ Hikuraki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Manawapōpōre/Hikuraki or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Manawapōpōre/Hikuraki as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8822,6 +9009,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Manawapōpōre/Hikuraki.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 39: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430873"></a>
 
@@ -8866,7 +9059,7 @@ The mauri of Mata-au represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mata-au, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mata-au, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Mata-au or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Mata-au as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8882,6 +9075,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Mata-au.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 40: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430874"></a>
 
@@ -8924,7 +9123,7 @@ The mauri of Matakaea represents the essence that binds the physical and spiritu
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Matakaea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Matakaea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Matakaea or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Matakaea as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8940,6 +9139,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Matakaea.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 41: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430875"></a>
 
@@ -8978,7 +9183,7 @@ The mauri of the Mataura represents the essence that binds the physical and spir
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mataura River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mataura River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Mataura River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Mataura River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -8994,6 +9199,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Mataura River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 42: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430876"></a>
 
@@ -9032,7 +9243,7 @@ The mauri of Moana Rua represents the essence that binds the physical and spirit
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Moana Rua, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Moana Rua, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Moana Rua or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Moana Rua as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9048,6 +9259,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Moana Rua.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 43: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430877"></a>
 
@@ -9086,7 +9303,7 @@ The mauri of Motupōhue represents the essence that binds the physical and spiri
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Motupōhue, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Motupōhue, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Motupōhue or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Motupōhue as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9102,6 +9319,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Motupōhue.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 44: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430878"></a>
 
@@ -9144,7 +9367,7 @@ The mauri of Moturau represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Moturau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Moturau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Moturau or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Moturau as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9160,6 +9383,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Moturau.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 45: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430879"></a>
 
@@ -9204,7 +9433,7 @@ The mauri of Ō Tū Wharekai represents the essence that binds the physical and 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ō Tū Wharekai, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ō Tū Wharekai, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Ō Tū Wharekai or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Ō Tū Wharekai as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9220,6 +9449,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Ō Tū Wharekai.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 46: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430880"></a>
 
@@ -9262,7 +9497,7 @@ The mauri of Ōkari represents the essence that binds the physical and spiritual
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōkari Lagoon, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōkari Lagoon, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Ōkari Lagoon or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Ōkari Lagoon as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9278,6 +9513,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Ōkari Lagoon.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 47: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430881"></a>
 
@@ -9316,7 +9557,7 @@ The mauri of Ōkārito represents the essence that binds the physical and spirit
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōkārito Lagoon, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōkārito Lagoon, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Ōkārito Lagoon or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Ōkārito Lagoon as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9332,6 +9573,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Ōkārito.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 48: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430882"></a>
 
@@ -9380,7 +9627,7 @@ The mauri of Ōrakipaoa represents the essence that binds the physical and spiri
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōrakipaoa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Ōrakipaoa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Ōrakipaoa or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Ōrakipaoa as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9396,6 +9643,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Ōrakipaoa.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 49: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430883"></a>
 
@@ -9438,7 +9691,7 @@ The mauri of the Ōreti represents the essence that binds the physical and spiri
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Ōreti River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Ōreti River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Ōreti River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Ōreti River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9454,6 +9707,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Ōreti River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 50: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430884"></a>
 
@@ -9498,7 +9757,7 @@ The mauri of Pikirakatahi represents the essence that binds the physical and spi
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Pikirakatahi, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Pikirakatahi, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Pikirakatahi or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Pikirakatahi as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9514,6 +9773,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Pikirakatahi.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 51: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430885"></a>
 
@@ -9550,7 +9815,7 @@ The mauri of the Pomahaka represents the essence that binds the physical and spi
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Pomahaka River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Pomahaka River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Pomahaka River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Pomahaka River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9566,6 +9831,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Pomahaka River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 52: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430886"></a>
 
@@ -9608,7 +9879,7 @@ The mauri of Pouerua represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Pouerua, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Pouerua, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Pouerua or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Pouerua as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9624,6 +9895,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Pouerua.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 53: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430887"></a>
 
@@ -9664,7 +9941,7 @@ The mauri of Punatarakao represents the essence that binds the physical and spir
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Punatarakao, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Punatarakao, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Punatarakao or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Punatarakao as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9680,6 +9957,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Punatarakao.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 54: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430888"></a>
 
@@ -9718,7 +10001,7 @@ The mauri of the Rangitata represents the essence that binds the physical and sp
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rangitata River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rangitata River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Rangitata River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Rangitata River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9734,6 +10017,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Rangitata River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 55: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430889"></a>
 
@@ -9776,7 +10065,7 @@ The mauri of Taramakau represents the essence that binds the physical and spirit
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Taramakau River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Taramakau River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Taramakau River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Taramakau River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9792,6 +10081,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Taramakau River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 56: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430890"></a>
 
@@ -9834,7 +10129,7 @@ The mauri of Takapo represents the essence that binds the physical and spiritual
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Takapo, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Takapo, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Takapo or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Takapo as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9850,6 +10145,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Takapo.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 57: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430891"></a>
 
@@ -9879,7 +10180,7 @@ For Ngāi Tahu, traditions such as this represent the links between the cosmolog
 
 Te Ana-au figures in Ngāi Tahu histories as one of the last places where Ngāi Tahu and Ngāti Mamoe came into conflict after the peace established between Rakiihia and Te Hautapunui o Tū. After Rakiihia had died, his bones were stripped of flesh and were buried in a cave on a cliff facing the seaside near Dunedin. However, a landslip led to the bones being uncovered. The bones were found by Ngāi Tahu fishermen and made into fish hooks, an act designed to insult. Among Māori it was a practice to take the bones of enemy leaders who had recently died, fashion them into fish hooks and present fish caught with them to the enemy as a gift. Once the fish had been eaten, the enemy would be told they had feasted on fish that had in turn feasted on their dead.
 
-While Ngāi Tahu were fishing with their Ngāti Mamoe relations, one of the Ngāi Tahu fisherman referred to the fish biting the bones of Rakiihia. The Ngāti Mamoe fisherman recognised the insult and checked the cave in which their leader had been interred. Finding that the grave had been desecrated, the Ngāti Mamoe found and killed the son of a senior Ngāi Tahu rangatira (chief). Before Ngāi Tahu could retaliate, the Ngāti Mamoe were warned that they should leave the coast for the inland lakes where they would not be found. Ngāti Mamoe headed to Te Ana-au. Among this Ngāti Mamoe party was Rakiihia's brother, Pukutahi. Pukutahi fell sick along Te Ana-au's shoreline and rested while his followers explored the lake to find a safer place.
+While Ngāi Tahu were fishing with their Ngāti Mamoe relations, one of the Ngāi Tahu fishermen referred to the fish biting the bones of Rakiihia. The Ngāti Mamoe fisherman recognised the insult and checked the cave in which their leader had been interred. Finding that the grave had been desecrated, the Ngāti Mamoe found and killed the son of a senior Ngāi Tahu rangatira (chief). Before Ngāi Tahu could retaliate, the Ngāti Mamoe were warned that they should leave the coast for the inland lakes where they would not be found. Ngāti Mamoe headed to Te Ana-au. Among this Ngāti Mamoe party was Rakiihia's brother, Pukutahi. Pukutahi fell sick along Te Ana-au's shoreline and rested while his followers explored the lake to find a safer place.
 
 Approaching the lakes, Te Hau, the leader of the Ngāi Tahu party, observed that the fugitives had divided in two, and unfortunately for Pukutahi, decided to follow the trail up to Te Ana-au. The Ngāti Mamoe camp was found and in the morning the chiefs of Ngāti Mamoe, including Pukutahi, were killed. This was to be one of the last battles between the tribes.
 
@@ -9894,7 +10195,7 @@ The mauri of Te Ana-au represents the essence that binds the physical and spirit
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Ana-au, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Ana-au, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Te Ana-au or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Ana-au as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9910,6 +10211,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Ana-Au.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 58: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430892"></a>
 
@@ -9956,7 +10263,7 @@ Notwithstanding more recent man-made changes to the landscape and waterways, the
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Ao Mārama, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Ao Mārama, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Te Ao Mārama or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Ao Mārama as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -9972,6 +10279,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Ao Mārama.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430893"></a>
 
@@ -10012,7 +10325,7 @@ Much of Te Tauraka Poti's continuing significance to Ngāi Tahu lies in the fact
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tauraka Poti, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tauraka Poti, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Te Tauraka Poti or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Tauraka Poti as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10028,6 +10341,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Tauraka Poti.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 60: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430894"></a>
 
@@ -10070,7 +10389,7 @@ The mauri of Te Wairere represents the essence that binds the physical and spiri
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Wairere, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Wairere, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Te Wairere or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Wairere as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10086,6 +10405,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Wairere.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 61: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430895"></a>
 
@@ -10128,7 +10453,7 @@ The mauri of Tititea represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Tititea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Tititea, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Tititea or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Tititea as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10144,6 +10469,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Tititea.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 62: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430896"></a>
 
@@ -10180,7 +10511,7 @@ Much of Toi Toi's value lies in its pristine and unmodified character. The mauri
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Toi Toi as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Toi Toi as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Toi Toi or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Toi Toi as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10196,6 +10527,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Toi Toi.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 63: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430897"></a>
 
@@ -10238,7 +10575,7 @@ The mauri of Tokatā represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Tokatā, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Tokatā, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Tokatā or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Tokatā as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10254,6 +10591,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Tokatā.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 64: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430898"></a>
 
@@ -10294,7 +10637,7 @@ The mauri of Tūtae Putaputa represents the essence that binds the physical and 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Tūtae Putaputa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Tūtae Putaputa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Tūtae Putaputa or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Tūtae Putaputa as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10310,6 +10653,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Tūtae Putaputa.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM430899"></a>
 
@@ -10352,7 +10701,7 @@ Mountains such as Tūtoko are linked in whakapapa to the gods, and being the clo
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Tūtoko, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Tūtoko, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Tūtoko or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Tūtoko as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10368,6 +10717,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Tūtoko.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431300"></a>
 
@@ -10410,7 +10765,7 @@ The mauri of Uerau represents the essence that binds the physical and spiritual 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uerau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uerau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Uerau or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Uerau as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10426,6 +10781,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Uerau.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431301"></a>
 
@@ -10468,7 +10829,7 @@ The mauri of Uruwera represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uruwera, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uruwera, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Uruwera or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Uruwera as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10484,6 +10845,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Uruwera.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431302"></a>
 
@@ -10525,7 +10892,7 @@ The tūpuna had considerable knowledge of whakapapa, traditional trails and taur
 
 Place names provide many indicators of the values associated with different areas, including Waiharakeke (flax), Papatōtara (tōtara logs or bark), Kirirua (a type of eel found in the lagoon), Te Rua o te Kaiamio (a rock shelter that was a “designated meeting place” for the local Māori, similar to a marae) and Kā Kerehu o Tamatea – (“charcoal from the fire of Tamatea” – black rocks near old Tuatapere ferry site).
 
-The Waiau River was a major travelling route connecting Murihiku and Te Ara a Kiwa (Foveaux Strait) to Te Tai Poutini (the West Coast) and, as such, was a important link between hapū and iwi. Pounamu on the West Coast, and summer expeditions to Manapōuri (Motu-ua or Moturau) for mahinga kai were the main motivations for movement up and down the Waiau. Mōkihi (vessels made from raupō) were utilised for travel down the river and were a very effective and common mode of travel, making transportation of substantial loads of resources possible.
+The Waiau River was a major travelling route connecting Murihiku and Te Ara a Kiwa (Foveaux Strait) to Te Tai Poutini (the West Coast) and, as such, was an important link between hapū and iwi. Pounamu on the West Coast, and summer expeditions to Manapōuri (Motu-ua or Moturau) for mahinga kai were the main motivations for movement up and down the Waiau. Mōkihi (vessels made from raupō) were utilised for travel down the river and were a very effective and common mode of travel, making transportation of substantial loads of resources possible.
 
 The tūpuna had an intimate knowledge of navigation, river routes, safe harbours and landing places, and the locations of food and other resources on the Waiau. The river was an integral part of a network of trails which were used in order to ensure the safest journey and incorporated locations along the way that were identified for activities including camping overnight and gathering kai. Knowledge of these trails continues to be held by whānau and hapū and is regarded as a taonga. The traditional mobile lifestyle of the people led to their dependence on the resources of the river.
 
@@ -10540,7 +10907,7 @@ The mauri of the Waiau represents the essence that binds the physical and spirit
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waiau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waiau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Waiau or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Waiau as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10556,6 +10923,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Waiau.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431303"></a>
 
@@ -10612,7 +10985,7 @@ The mauri of Waihola/Waipori represents the essence that binds the physical and 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Waihola/Waipori, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Waihola/Waipori, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Waihola/Waipori or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Waihola/Waipori as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10628,6 +11001,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Waihola/Waipori.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431304"></a>
 
@@ -10672,7 +11051,7 @@ The mauri of Wairewa represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Wairewa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Wairewa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Wairewa or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Wairewa as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10688,6 +11067,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Wairewa.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 71: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431305"></a>
 
@@ -10744,7 +11129,7 @@ The mauri of the Waitaki River represents the essence that binds the physical an
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waitaki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waitaki, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Waitaki or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Waitaki as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10760,6 +11145,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Waitaki.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431306"></a>
 
@@ -10800,7 +11191,7 @@ The mauri of Waituna represents the essence that binds the physical and spiritua
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Waituna, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Waituna, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Waituna or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Waituna as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10816,6 +11207,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Waituna.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431307"></a>
 
@@ -10856,7 +11253,7 @@ The mauri of the Waipara River represents the essence that binds the physical an
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waipara River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waipara River, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of the Waipara River or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to the Waipara River as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10872,6 +11269,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Waipara River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 74: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431308"></a>
 
@@ -10920,7 +11323,7 @@ Whakatipu-wai-māori is an important source of freshwater, the lake itself being
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whakatipu-wai-māori, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whakatipu-wai-māori, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Whakatipu-wai-māori or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Whakatipu-wai-māori as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10936,6 +11339,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Whakatipu-wai-māori.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 75: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431309"></a>
 
@@ -10980,7 +11389,7 @@ The mauri of Whakamatau represents the essence that binds the physical and spiri
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whakamatau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whakamatau, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Whakamatau or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Whakamatau as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -10996,6 +11405,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Whakamatau.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431310"></a>
 
@@ -11040,7 +11455,7 @@ The mauri of Whakarukumoana represents the essence that binds the physical and s
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whakarukumoana, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whakarukumoana, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Whakarukumoana or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Whakarukumoana as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -11056,6 +11471,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Whakarukumoana.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431311"></a>
 
@@ -12258,7 +12679,7 @@ The mauri of the coastal area represents the essence that binds the physical and
 Pursuant to [section 215](#DLM430054) and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Marokura, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Marokura, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Tai o Marokura as provided in [section 208](#DLM430045) (clause 12.2.5 of the deed of settlement).
 
 <a id="DLM431350"></a>
@@ -12268,11 +12689,17 @@ Pursuant to [section 215](#DLM430054) and without limiting the rest of this sche
 Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430052) and [215](#DLM430054),—
 
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
-- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Marokura (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Te Tai o Marokura.
+- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Marokura (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Te Tai o Marokura.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Tai o Marokura.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 100: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431351"></a>
 
@@ -12306,15 +12733,15 @@ Waitaha traditions tell that after Rakaihautu had dug the southern lakes with hi
 
 For Ngāi Tahu, traditions such as these represent the links between the cosmological world of the gods and present generations. These histories reinforce tribal identity and solidarity, and continuity between generations, and document the events which shaped the environment of Te Wai Pounamu and Ngāi Tahu as an iwi.
 
-Because of its attractiveness as a place to establish permanent settlements, including pā (fortified settlements), the coastal area was visited and occupied by Waitaha, Ngāti Mamoe and Ngāi Tahu in succession, who through conflict and alliance, have merged in the whakapapa (geneology) of Ngāi Tahu Whānui. Battle sites, urupā and landscape features bearing the names of tūpuna (ancestors) record this history. Prominent headlands, in particular, were favoured for their defensive qualities and became the headquarters for a succession of rangatira and their followers.
+Because of its attractiveness as a place to establish permanent settlements, including pā (fortified settlements), the coastal area was visited and occupied by Waitaha, Ngāti Mamoe and Ngāi Tahu in succession, who through conflict and alliance, have merged in the whakapapa (genealogy) of Ngāi Tahu Whānui. Battle sites, urupā and landscape features bearing the names of tūpuna (ancestors) record this history. Prominent headlands, in particular, were favoured for their defensive qualities and became the headquarters for a succession of rangatira and their followers.
 
-Ngāi Tahu connections to Akaroa came after the settling of Kaiapoi Pa in North Canterbury. Akaroa harbour was soon allocated to a number of chiefs by Tūrākautahi of Kaiapoi. One chief, Te Ruahikihiki, settled at Whakamoa near the Akaroa Heads at the south east end of the habour. Te Ruahikihiki fell in love with the elder sister of his wife, Hikaiti. As it was customary at that time for chiefs to have several wives, Te Ruahikihiki took the elder sister, Te Ao Taurewa, as his wife.
+Ngāi Tahu connections to Akaroa came after the settling of Kaiapoi Pā in North Canterbury. Akaroa harbour was soon allocated to a number of chiefs by Tūrākautahi of Kaiapoi. One chief, Te Ruahikihiki, settled at Whakamoa near the Akaroa Heads at the south east end of the harbour. Te Ruahikihiki fell in love with the elder sister of his wife, Hikaiti. As it was customary at that time for chiefs to have several wives, Te Ruahikihiki took the elder sister, Te Ao Taurewa, as his wife.
 
 Hikaiti fell into a deep depression and resolved to kill herself. She arose early in the morning, combed her hair and wrapped her cloak tightly around herself. She went to the edge of the cliff where she wept and greeted the land and the people of her tribe. With her acknowledgements made, she cast herself over the cliff where she was killed on the rocks. The body remained inside the cloak she had wrapped around herself. This place became known as Te Tarere a Hikaiti (the place where Hikaiti leapt). After a long period of lamentation, Te Ruahikihiki and his people moved to the south end of Banks Peninsula to Te Waihora (Lake Ellesmere).
 
-Another one of the senior chiefs within the Akaroa harbour was Te Ake whose hapū was Ngāi Tuhaitara. Ōtokotoko was claimed by Te Ake when he staked his tokotoko (staff) at that end of the bay. Te Ake's daughter, Hine Ao, is now represented as a taniwha that dwells with another taniwha, Te Rangiorahina, in a rua (hole) off Opukutahi Reserve in the Akaroa Harbour. Hine Ao now carries the name Te Wahine Marukore. These taniwha act as (kaitiaki) guardians for local fisherman.
+Another one of the senior chiefs within the Akaroa harbour was Te Ake whose hapū was Ngāi Tuhaitara. Ōtokotoko was claimed by Te Ake when he staked his tokotoko (staff) at that end of the bay. Te Ake's daughter, Hine Ao, is now represented as a taniwha that dwells with another taniwha, Te Rangiorahina, in a rua (hole) off Opukutahi Reserve in the Akaroa harbour. Hine Ao now carries the name Te Wahine Marukore. These taniwha act as (kaitiaki) guardians for local fishermen.
 
-The results of the struggles, alliances and marriages arising out of these migrations were the eventual emergence of a stable, organised and united series of hapū located at permanent or semi-permanent settlements along the coast, with a intricate network of mahinga kai (food gathering) rights and networks that relied to a large extent on coastal resources.
+The results of the struggles, alliances and marriages arising out of these migrations were the eventual emergence of a stable, organised and united series of hapū located at permanent or semi-permanent settlements along the coast, with an intricate network of mahinga kai (food gathering) rights and networks that relied to a large extent on coastal resources.
 
 The whole of the coastal area offered a bounty of mahinga kai, including a range of kaimoana (sea food); sea fishing; eeling and harvest of other freshwater fish in lagoons and rivers; marine mammals providing whale meat and seal pups; waterfowl, sea bird egg gathering and forest birds; and a variety of plant resources, including harakeke (flax), fern and tī root.
 
@@ -12331,7 +12758,7 @@ The mauri of the coastal area represents the essence that binds the physical and
 Pursuant to [section 215](#DLM430054) and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Mahaanui, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Mahaanui, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Tai o Mahaanui as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
 <a id="DLM2937637"></a>
@@ -12341,11 +12768,17 @@ Pursuant to [section 215](#DLM430054) and without limiting the rest of this sche
 Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430052), and [215](#DLM430054),—
 
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaws; and
-- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Mahaanui (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Te Tai o Mahaanui.
+- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Mahaanui (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Te Tai o Mahaanui.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Tai o Mahaanui.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 101: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431352"></a>
 
@@ -12402,7 +12835,7 @@ The mauri of Te Mimi o Tū Te Rakiwhānoa represents the essence that binds the 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Mimi o Tū Te Rakiwhānoa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Mimi o Tū Te Rakiwhānoa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Mimi o Tū Te Rakiwhānoa as provided in [section 208](#DLM430045) (clause 12.2.5 of the deed of settlement).
 
 <a id="DLM2937642"></a>
@@ -12412,11 +12845,17 @@ Pursuant to [section 215](#DLM430054), and without limiting the rest of this sch
 Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430052), and [215](#DLM430054),—
 
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaws; and
-- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Mimi o Tū Te Rakiwhānoa (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Te Mimi o Tū Te Rakiwhānoa.
+- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Mimi o Tū Te Rakiwhānoa (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Te Mimi o Tū Te Rakiwhānoa.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Mimi o Tū Te Rakiwhānoa.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 102: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431353"></a>
 
@@ -12466,7 +12905,7 @@ Other resources were also important in the coastal area. Paru (black mud used fo
 
 The Otago coast was also a major highway and trade route, particularly in areas where travel by land was difficult. Pounamu and tītī were traded north with kūmara, taro, waka, stone resources and carvings coming south. Travel by sea between settlements and hapū was common, with a variety of different forms of waka, including the southern waka hunua (double-hulled canoe) and, post-contact, whale boats plying the waters continuously. Hence tauranga waka (landing places) occur up and down the coast in their hundreds and wherever a tauranga waka is located there is also likely to be a nohoanga (settlement), fishing ground, kaimoana resource, rimurapa (bull kelp - used to make the pōhā, in which tītī were and still are preserved) with the sea trail linked to a land trail or mahinga kai resource. The tūpuna had a huge knowledge of the coastal environment and weather patterns, passed from generation to generation. This knowledge continues to be held by whānau and hapū and is regarded as a taonga. The traditional mobile lifestyle of the people led to their dependence on the resources of the coast.
 
-Numerous urupā are being exposed or eroded at various times along much of coast. Water burial sites on the coast, known as waiwhakaheketūpāpaku, are also spiritually important and linked with important sites on the land. Places where kaitangata (the eating of those defeated in battle) occurred are also wāhi tapu. Urupā are the resting places of Ngāi Tahu tūpuna and, as such, are the focus for whānau traditions. These are places holding the memories, traditions, victories and defeats of Ngāi Tahu tūpuna, and are frequently protected in secret locations.
+Numerous urupā are being exposed or eroded at various times along much of the coast. Water burial sites on the coast, known as waiwhakaheketūpāpaku, are also spiritually important and linked with important sites on the land. Places where kaitangata (the eating of those defeated in battle) occurred are also wāhi tapu. Urupā are the resting places of Ngāi Tahu tūpuna and, as such, are the focus for whānau traditions. These are places holding the memories, traditions, victories and defeats of Ngāi Tahu tūpuna, and are frequently protected in secret locations.
 
 The mauri of the coastal area represents the essence that binds the physical and spiritual elements of all things together, generating and upholding all life. All elements of the natural environment possess a life force, and all forms of life are related. Mauri is a critical element of the spiritual relationship of Ngāi Tahu Whānui with the coastal area.
 
@@ -12477,7 +12916,7 @@ The mauri of the coastal area represents the essence that binds the physical and
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Arai Te Uru, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Arai Te Uru, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Tai o Arai Te Uru as provided in [section 208](#DLM430045) (clause 12.2.5 of the deed of settlement).
 
 <a id="DLM2937647"></a>
@@ -12487,11 +12926,17 @@ Pursuant to [section 215](#DLM430054), and without limiting the rest of this sch
 Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430052), and [215](#DLM430054),—
 
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
-- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Arai Te Uru (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Te Tai o Arai Te Uru.
+- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Arai Te Uru (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Te Tai o Arai Te Uru.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Tai o Arai Te Uru.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 103: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431354"></a>
 
@@ -12515,7 +12960,7 @@ Under [section 313](#DLM430232), the Crown acknowledges Te Rūnanga o Ngāi Tahu
 
 ###### Ngāi Tahu association with Rakiura/Te Ara a Kiwa
 
-Generally the formation of the coastline of Te Wai Pounamu relates to the tradition of Te Waka o Aoraki, which foundered on a submerged reef, leaving its occupants, Aoraki and his brother to turn to stone. They are manifested now in the highest peaks of the Kā Tititiri of Te Moana (the Southern Alps). The bays, inlets, estuaries and fiords which stud the coast are all the creations of Tū Te Rakiwhānoa, who took on the job of making the island suitable for human habitation.
+Generally the formation of the coastline of Te Wai Pounamu relates to the tradition of Te Waka o Aoraki, which foundered on a submerged reef, leaving its occupants, Aoraki and his brother to turn to stone. They are manifested now in the highest peaks of the Kā Tititiri o Te Moana (the Southern Alps). The bays, inlets, estuaries and fiords which stud the coast are all the creations of Tū Te Rakiwhānoa, who took on the job of making the island suitable for human habitation.
 
 The naming of various features along the coastline reflects the succession of explorers and iwi (tribes) who travelled around the coastline at various times. The first of these was Māui, who fished up the North Island, and is said to have circumnavigated Te Wai Pounamu. In some accounts the island is called Te Waka o Māui in recognition of his discovery of the new lands. A number of coastal place names are attributed to Māui, particularly on the southern coast. Māui is said to have sojourned at Ōmaui (at the mouth of the New River Estuary) for a year, during which time he claimed the South Island for himself. It is said that in order to keep his waka from drifting away he reached into the sea and pulled up a stone to be used as an anchor, which he named Te Puka o Te Waka o Māui (Rakiura or Stewart Island).
 
@@ -12523,7 +12968,7 @@ The great explorer Rakaihautu travelled overland along the coast, identifying th
 
 Particular stretches of the coastline also have their own traditions. Foveaux Strait is known as Te Ara a Kiwa (the pathway of Kiwa), the name relating to the time when Kiwa became tired of having to cross the land isthmus which then joined Murihiku (Southland) with Rakiura (Stewart Island). Kiwa requested the obedient Kewa (whale) to chew through the isthmus and create a waterway so Kiwa could cross to and fro by waka. This Kewa did, and the crumbs that fell from his mouth are the islands in Foveaux Strait, Solander Island being Te Niho a Kewa, a loose tooth that fell from the mouth of Kewa.
 
-The waka Takitimu, captained by the northern rangatira (chief) Tamatea, travelled around much of Te Wai Pounamu coast, eventually breaking its back at the mouth of the Waiau River in Murihiku. Many place names on the coast can be traced back to this voyage, including Monkey Island near Ōrepuki which is known as Te-Punga (or Puka)-a-Takitimu. While sailing past the cliffs at Ōmaui it is said that Tamatea felt a desire to go ashore and inspect the inland, and so he turned to the helmsman and gave the order “Tārere ki whenua uta” (“swing towards the mainland”), but before they got to the shore he countermanded the order and sailed on. Subsequently the whole area from Ōmaui to Bluff was given the name of Te Takiwā o Tārere ki Whenua Uta. In olden days when people from the Bluff went visiting they were customarily welcomed on to the hosts' marae with the call, “haere mai koutou te iwi tārere ki whenua uta”. One of the whare at Te Rau Aroha marae in Bluff if also named “Tārere ki Whenua uta” in memory of this event.
+The waka Takitimu, captained by the northern rangatira (chief) Tamatea, travelled around much of Te Wai Pounamu coast, eventually breaking its back at the mouth of the Waiau River in Murihiku. Many place names on the coast can be traced back to this voyage, including Monkey Island near Ōrepuki which is known as Te-Punga (or Puka)-a-Takitimu. While sailing past the cliffs at Ōmaui it is said that Tamatea felt a desire to go ashore and inspect the inland, and so he turned to the helmsman and gave the order “Tārere ki whenua uta” (“swing towards the mainland”), but before they got to the shore he countermanded the order and sailed on. Subsequently the whole area from Ōmaui to Bluff was given the name of Te Takiwā o Tārere ki Whenua Uta. In olden days when people from the Bluff went visiting they were customarily welcomed on to the hosts' marae with the call, “haere mai koutou te iwi tārere ki whenua uta”. One of the whare at Te Rau Aroha marae in Bluff is also named “Tārere ki Whenua uta” in memory of this event.
 
 The Takitimu's voyage through the Strait came to an end and when the waka was overcome by three huge waves, named Ō-te-wao, Ō-roko and Ō-kaka, finally coming to rest on a reef near the mouth of the Waiau (Waimeha). According to this tradition, the three waves continued on across the low lying lands of Murihiku, ending up as permanent features of the landscape.
 
@@ -12561,9 +13006,9 @@ The tītī season still involves a large movement across the Strait to the islan
 
 Travel by sea between settlements and hapū was common, with a variety of different forms of waka, including the southern waka hunua (double-hulled canoe) and, post-contact, whale boats plying the waters continuously. Hence tauranga waka occur up and down the coast, including spots at Pahi, Ōraka and Aparima, and wherever a tauranga waka is located there is also likely to be a nohoanga (settlement), fishing ground, kaimoana resource, rimurapa (bull kelp - used to make the pōhā, in which tītī were and still are preserved) and the sea trail linked to a land trail or mahinga kai resource. Knowledge of these areas continues to be held by whānau and hapū and is regarded as a taonga. The traditional mobile lifestyle of the people led to their dependence on the resources of the coast.
 
-The New River Estuary contains wāhi tapu, as do many of the coastal dunes and estuarine complexes for the length of the Foveaux Strait. Many urupā are located on islands and prominent headlands overlooking the Strait and the surrounding lands and mountains. The rangatira Te Wera, of Huriawa fame, is buried at Taramea (Howells Point), near Riverton. There are two particularly important urupā in Colac Bay, as well as an old quarry site (Tīhaka). From Colac Bay to Wakapatu, the coastal sandhills are full of middens and ovens, considered to be linked to the significant mahinga kai gathering undertaken in Lake George (Urewera). Urupā are the resting places of Ngāi Tahu tūpuna and, as such, are the focus for whānau traditions. These are places holding the memories, traditions, victories and defeats of Ngāi Tahu tūpuna, and are frequently protected in secret locations.
+The New River Estuary contains wāhi tapu, as do many of the coastal dunes and estuarine complexes for the length of the Foveaux Strait. Many urupā are located on islands and prominent headlands overlooking the Strait and the surrounding lands and mountains. The rangatira Te Wera, of Huriawa fame, is buried at Taramea (Howells Point), near Riverton. There are two particularly important urupā in Colac Bay, as well as an old quarry site (Tīhaka). From Colac Bay to Wakapatu, the coastal sandhills are full of middens and ovens, considered to be linked to the significant mahinga kai gathering undertaken in Lake George (Uruwera). Urupā are the resting places of Ngāi Tahu tūpuna and, as such, are the focus for whānau traditions. These are places holding the memories, traditions, victories and defeats of Ngāi Tahu tūpuna, and are frequently protected in secret locations.
 
-The mauri of the coastal area represent the essence that binds the physical and spirtual elements of all things together, generating and upholding all life. All elements of the natural environment possess a life force, and all forms of life are related. Mauri is a critical element of the spiritual relationship of Ngāi Tahu Whānui with the coastal area.
+The mauri of the coastal area represent the essence that binds the physical and spiritual elements of all things together, generating and upholding all life. All elements of the natural environment possess a life force, and all forms of life are related. Mauri is a critical element of the spiritual relationship of Ngāi Tahu Whānui with the coastal area.
 
 <a id="DLM2937651"></a>
 
@@ -12572,7 +13017,7 @@ The mauri of the coastal area represent the essence that binds the physical and 
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Rakiura/Te Ara a Kiwa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Rakiura/Te Ara a Kiwa, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Rakiura/Te Ara a Kiwa as provided in [section 208](#DLM430045) (clause 12.2.5 of the deed of settlement).
 
 <a id="DLM431355"></a>
@@ -12582,11 +13027,17 @@ Pursuant to [section 215](#DLM430054), and without limiting the rest of this sch
 Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430052), and [215](#DLM430054),—
 
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaws; and
-- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Rakiura/Te Ara a Kiwa (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Rakiura/Te Ara a Kiwa.
+- (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Rakiura/Te Ara a Kiwa (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Rakiura/Te Ara a Kiwa.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Rakiura/Te Ara a Kiwa.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 104: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431356"></a>
 
@@ -12790,7 +13241,7 @@ The mauri of Whenua Hou represents the essence that binds the physical and spiri
 Pursuant to [section 215](#DLM430054), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of relevant resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to [section 207](#DLM430042) (clause 12.2.3 of the deed of settlement); and
-- (b) to require that relevant consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whenua Hou, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
+- (b) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Whenua Hou, as provided in [sections 208 to 210](#DLM430045) (clause 12.2.4 of the deed of settlement); and
 - (c) to empower the Minister responsible for management of Whenua Hou or the Commissioner for Crown Lands, as the case may be, to enter into a deed of recognition as provided in [section 212](#DLM430051) (clause 12.2.6 of the deed of settlement); and
 - (d) to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Whenua Hou as provided in [section 211](#DLM430050) (clause 12.2.5 of the deed of settlement).
 
@@ -12806,6 +13257,12 @@ Except as expressly provided in [sections 208 to 211](#DLM430045), [213](#DLM430
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Whenua Hou.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 108: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM431368"></a>
 
@@ -13434,13 +13891,15 @@ This is a reprint of the Ngāi Tahu Claims Settlement Act 1998 that incorporates
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
