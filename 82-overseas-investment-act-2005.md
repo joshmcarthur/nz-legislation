@@ -9,15 +9,15 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 21 June 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -332,7 +332,7 @@ but any reference to land **adjoining the foreshore** is to land that adjoins th
 
 (2) If A is an **associate** of B, B is also an **associate** of A.
 
-(3) For the purposes of subsection (1), it does not matter whether the control, direction power, influence, arrangement, or other relationship between A and B is—
+(3) For the purposes of subsection (1), it does not matter whether the control, direction, power, influence, arrangement, or other relationship between A and B is—
 
 - (a) direct or indirect:
 - (b) general or specific:
@@ -496,12 +496,18 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
   - (ii) providing, protecting, or improving walking access to those habitats by the public or any section of the public:
 - (d) whether there are or will be adequate mechanisms in place for protecting or enhancing historic heritage within the relevant land, for example, any 1 or more of the following:
   - (i) conditions for conservation (including maintenance and restoration) and access:
-  - (ii) agreement to support registration of any historic place, historic area, wahi tapu, or wahi tapu area under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+  - (ii) agreement to support the entry on the New Zealand Heritage List/Rārangi Kōrero of any historic place, historic area, wahi tapu, or wahi tapu area under the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
   - (iii) agreement to execute a heritage covenant:
   - (iv) compliance with existing covenants:
 - (e) whether there are or will be adequate mechanisms in place for providing, protecting, or improving walking access over the relevant land or a relevant part of that land by the public or any section of the public:
 - (f) if the relevant land is or includes foreshore, seabed, or a bed of a river or lake, whether that foreshore, seabed, riverbed, or lakebed has been offered to the Crown in accordance with regulations:
 - (g) any other factors set out in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(d)(ii): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM358029"></a>
 
@@ -1365,7 +1371,7 @@ Land is **sensitive** under this Act if—
 
 ##### Table 1
 
-| **Land is sensitive if it is or includes this type of land** | **... and that type exceeds this area threshold (if any)** |
+| **Land is sensitive if it is or includes this type of land** | **… and that type exceeds this area threshold (if any)** |
 | --- | --- |
 | non-urban land | 5 hectares |
 | land on islands specified in [Part 2](#DLM358556) of this schedule | 0.4 hectares |
@@ -1374,8 +1380,14 @@ Land is **sensitive** under this Act if—
 | bed of a lake | 0.4 hectares |
 | land held for conservation purposes under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) | 0.4 hectares |
 | land that a district plan or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) provides is to be used as a reserve, as a public park, for recreation purposes, or as open space | 0.4 hectares |
-| land subject to a heritage order, or a requirement for a heritage order, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or by the Historic Places Trust under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) | 0.4 hectares |
-| a historic place, historic area, wahi tapu, or wahi tapu area that is registered or for which there is an application or proposal for registration under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) | 0.4 hectares |
+| land subject to a heritage order, or a requirement for a heritage order, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or by Heritage New Zealand Pouhere Taonga under the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) | 0.4 hectares |
+| a historic place, historic area, wahi tapu, or wahi tapu area that is entered on the New Zealand Heritage List/Rārangi Kōrero or for which there is an application that is notified under [section 67(4)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034916) or [68(4)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034917) of the Heritage New Zealand Pouhere Taonga Act 2014 | 0.4 hectares |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 Table 1: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM1774608"></a>
 
@@ -1390,8 +1402,14 @@ Land is **sensitive** under this Act if—
 | any regional park created under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) | 0.4 hectares |
 | land that is listed, or in a class listed, as a reserve, a public park, or other sensitive area by the regulator under [section 37](#DLM358050) | 0.4 hectares |
 | land that adjoins the sea or a lake and exceeds 0.4 hectares and is 1 of the following types of land:<br>- an esplanade reserve or esplanade strip (within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991); or<br>- a recreation reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); or<br>- a road (as defined in [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)); or<br>- a Maori reservation to which [section 340](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292890) of Te Ture Whenua Maori Act 1993 applies | 0.4 hectares |
-| land over 0.4 hectares that is subject to a heritage order, or a requirement for a heritage order, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or by the Historic Places Trust under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) | 0.4 hectares |
-| land over 0.4 hectares that includes a historic place, historic area, wahi tapu, or wahi tapu area that is registered or for which there is an application or proposal for registration under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) | 0.4 hectares |
+| land over 0.4 hectares that is subject to a heritage order, or a requirement for a heritage order, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or by Heritage New Zealand Pouhere Taonga under the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) | 0.4 hectares |
+| land over 0.4 hectares that includes a historic place, historic area, wahi tapu, or wahi tapu area that is entered on the New Zealand Heritage List/Rārangi Kōrero or for which there is an application that is notified under [section 67(4)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034916) or [68(4)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034917) of the Heritage New Zealand Pouhere Taonga Act 2014 | 0.4 hectares |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 Table 2: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM358556"></a>
 
@@ -1491,7 +1509,7 @@ Whanganui Island
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314)*.
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307)*.
 
 <a id="DLM1814112"></a>
 
@@ -1517,13 +1535,15 @@ This is a reprint of the Overseas Investment Act 2005 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
