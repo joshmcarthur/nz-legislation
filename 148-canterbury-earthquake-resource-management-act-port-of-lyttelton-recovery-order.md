@@ -10,7 +10,9 @@ gazetted: "2011-05-26"
 
 # Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/148/en/2011-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/148/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 May 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 23rd day of May 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for the Environment.
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -138,7 +146,7 @@ The land to which this order applies comprises an area of up to a total of 10 ha
 
 - (a) Te Rūnanga o Ngāi Tahu or any relevant Papatipu Rūnanga identified by Te Rūnanga o Ngāi Tahu; and
 - (b) the Department of Conservation; and
-- (c) the New Zealand Historic Places Trust; and
+- (c) Heritage New Zealand Pouhere Taonga; and
 - (d) Maritime New Zealand; and
 - (e) the Lyttelton-Mount Herbert Community Board; and
 - (f) Lyttelton Community Association Incorporated; and
@@ -150,6 +158,12 @@ The land to which this order applies comprises an area of up to a total of 10 ha
 - (a) a summary of the consultation undertaken and of the views (if any) of the persons or bodies consulted under subclause (3); and
 - (b) the response of the applicant to those views; and
 - (c) any conditions that the applicant proposes be imposed on the resource consents applied for.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(3)(c): replaced, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Certain procedural matters disapplied
 
@@ -244,38 +258,24 @@ For the purposes of reclamation work or a port activity undertaken under a resou
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM3736243"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-The purpose of this order is to permit the reclamation and port activities necessary for the recovery of the Port of Lyttelton to proceed without being unduly impeded by certain processes of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264). The order comes into force on 27 May 2011, the day after its gazettal, and expires on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
-
-*[Clauses 4](#DLM3736207) and [5](#DLM3736230)* define certain terms used in the order, including the applicant, reclamation land, reclamation works, and port activities.
-
-*[Clauses 6](#DLM3736232) and [7](#DLM3736233)* set out, respectively, the scope of the area of up to 10 hectares to which the order applies and the location and extent of the haul road.
-
-*[Clause 8](#DLM3736235)* provides for the scope of the order, namely, that the only permitted applicant is Lyttelton Port Company Limited, and that the only consent authorities are the Christchurch City Council and Canterbury Regional Council. It provides that applications that may be dealt with under the order are those made under [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) or [127](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220) of the Resource Management Act 1991 (the **Act**). Before an application may be lodged, the applicant must consult the specified bodies and any other person or body that it thinks appropriate, and must include with the application a summary of the views of the bodies or persons consulted and of the applicant's response to those views.
-
-*[Clauses 9](#DLM3703501) and [10](#DLM3703502),* respectively, disapply the discounting obligations that would otherwise apply under the Act and prevent the granting of extensions of time without the consent of the applicant.
-
-*[Clause 11](#DLM3703506)* deems activities for which applications are made under the order to be controlled activities, within the meaning of [section 87A(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the Act, irrespective of any enactment or any rules to the contrary in the district, regional, or regional coastal plans that would otherwise apply. It also sets out the matters for which conditions may be imposed by the consent authority. There are 4 categories of activity that are reserved for conditions as controlled activities.
-
-*[Clause 12](#DLM3736236)* provides that applications lodged in reliance on this order must not be notified, but must be determined in accordance with [Part 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM233845) of the Act. This clause applies instead of [sections 95 to 103A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326) of the Act (which relate to notification, submissions, pre-hearing, and hearing matters). It also disapplies [sections 36A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233033) and [89A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416165) of the Act (which relate, respectively, to consultation and applications affecting to navigation).
-
-*[Clause 13](#DLM3736237)* sets out matters relevant to the commencement of resource consents. It disapplies [sections 89(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233874) and [116(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234865) of the Act, and deems both consent authorities to have the powers, functions, and duties under the Act for the reclamation land, and for reclamation works and port activities in relation to that land. It also requires the applicant to obtain a certificate for the reclamation work and activities undertaken on the reclamation land within 2 years of any construction work commencing and provides that the dual jurisdiction of the consent authorities comes to an end on the day that the certificate is issued under [section 245(5)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237630) of the Act.
-
-*[Clause 14](#DLM3736239)* requires a consent authority to notify its determination not later than 5 working days after the date when the application was lodged. Any issue of when an application is lodged falls to be determined under [Part 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM233845) of the Act.
-
-*[Clause 15](#DLM3736241)* provides for enforcement powers (including the power to seek declaratory orders) for a consent authority or Minister of the Crown, including where a consent holder is alleged to have breached [section 16](../../../act/public/1991/69-resource-management-act-1991.md#DLM231995) or [17](../../../act/public/1991/69-resource-management-act-1991.md#DLM232500) of the Act.
-
-The order, and any consents granted under it, do not affect ownership of the land once it has been reclaimed nor affect the processes under the [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
-
-This Order in Council is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and its effect is temporary.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 May 2011.
 
-This order is administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
