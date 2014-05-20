@@ -9,15 +9,15 @@ assent: "2003-05-05"
 
 # Ngati Ruanui Claims Settlement Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/20/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/20/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 5 May 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -453,7 +453,7 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 In this Act, unless the context otherwise requires,—
 
-**archaeological site** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**archaeological site** has the meaning given to it in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
@@ -526,6 +526,8 @@ In this Act, unless the context otherwise requires,—
 
 **governance entity** means Te Runanga o Ngaati Ruanui Trust established by deed of trust dated 10 December 2001, in accordance with clause 3.3 of the deed of settlement
 
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **indigenous species** means the indigenous fish, flora, and fauna species found within the DOC protocol area and for which the Department of Conservation has statutory responsibility
 
 **land holding agent** means the Minister of the Crown responsible for the department of State that manages an existing or proposed Ukaipo site, or the Commissioner of Crown Lands, as the case may be
@@ -539,7 +541,7 @@ In this Act, unless the context otherwise requires,—
 
 **MED protocol area** means the area shown on the map attached to the MED protocol, together with the adjacent waters
 
-**member of Ngati Ruanui** means every individual referred to in section 13(1)(b)
+**member of Ngati Ruanui** means every individual referred to in [section 13(1)(b)](#DLM193025)
 
 **national park management plan** has the same meaning as management plan in [section 2](../1980/66-national-parks-act-1980.md#DLM36968) of the National Parks Act 1980
 
@@ -615,7 +617,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 **antiquities protocol**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **antiquities protocol area**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **protected New Zealand objects protocol**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **protected New Zealand objects protocol area**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 
@@ -692,8 +696,8 @@ In this Act, unless the context otherwise requires,—
 
 (3) In this Act, **Ngati Ruanui historical claims** does not include—
 
-- (a) a claim that an individual referred to in section 13(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
-- (b) a claim that a hapu, group, family, or whanau referred to in section 13(1)(c) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
+- (a) a claim that an individual referred to in [section 13(1)(b)](#DLM193025) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
+- (b) a claim that a hapu, group, family, or whanau referred to in [section 13(1)(c)](#DLM193025) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
 - (c) a claim that Ngati Ruanui may have as a result of loss of interest in land, or natural or physical resources, in the land area outside Taranaki; or
 - (d) a claim that a representative entity may have, to the extent that the claim is, or is based on, a claim referred to in paragraph (a), paragraph (b), or paragraph (c).
 
@@ -708,9 +712,9 @@ In this Act, unless the context otherwise requires,—
 - (a) the governance entity; and
 - (b) a person appointed as an agent for Ngati Ruanui under clause 3.4 of the deed of settlement; and
 - (c) a person (including a trust or trustees) acting for, or on behalf of,—
-  - (i) the iwi or collective group referred to in section 13(1)(a):
-  - (ii) 1 or more of the individuals referred to in section 13(1)(b):
-  - (iii) 1 or more of the hapu, groups, families, or whanau referred to in section 13(1)(c).
+  - (i) the iwi or collective group referred to in [section 13(1)(a)](#DLM193025):
+  - (ii) 1 or more of the individuals referred to in [section 13(1)(b)](#DLM193025):
+  - (iii) 1 or more of the hapu, groups, families, or whanau referred to in [section 13(1)(c)](#DLM193025).
 
 <a id="DLM193039"></a>
 
@@ -1649,12 +1653,18 @@ The Crown acknowledges the statements made by Ngati Ruanui of the particular cul
 
 (1) The only purposes of the statutory acknowledgements are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to the statutory acknowledgements in relation to the statutory areas, as provided for in [sections 90 to 92](#DLM193365):
+- (a) to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court to have regard to the statutory acknowledgements in relation to the statutory areas, as provided for in [sections 90 to 92](#DLM193365):
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 94](#DLM193370):
 - (c) to enable the governance entity and a member of Ngati Ruanui to cite the statutory acknowledgements as evidence of the association of Ngati Ruanui with the statutory areas, as provided for in [section 95](#DLM193375):
 - (d) to enable the Minister of the Crown responsible for the management of the statutory areas, or the Commissioner of Crown Lands, to enter into deeds of recognition, as provided for in [section 96](#DLM193377).
 
 (2) This section does not limit the operation of [sections 103 to 106](#DLM193385).
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM193365"></a>
 
@@ -1678,9 +1688,18 @@ From the effective date, and without limiting its obligations under [Part 2](../
 
 <a id="DLM193368"></a>
 
-#### 92 New Zealand Historic Places Trust and Environment Court must have regard to statutory acknowledgements
+#### 92 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements
 
-From the effective date, the New Zealand Historic Places Trust and the Environment Court must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion under [section 14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as the case may be, as to whether the governance entity is a person directly affected in relation to an archaeological site within the statutory area.
+If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
+
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the governance entity is a person directly affected by the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 92: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM193369"></a>
 
@@ -1733,13 +1752,13 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 
 #### 95 Use of statutory acknowledgement
 
-(1) The governance entity and a member of Ngati Ruanui may, as evidence of the association of Ngati Ruanui with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the New Zealand Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+(1) The governance entity and a member of Ngati Ruanui may, as evidence of the association of Ngati Ruanui with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the statutory area.
 
 (2) The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) consent authorities:
 - (b) the Environment Court:
-- (c) the New Zealand Historic Places Trust:
+- (c) Heritage New Zealand Pouhere Taonga:
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
@@ -1748,6 +1767,13 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 (4) Neither the governance entity nor a member of Ngati Ruanui is precluded from stating that Ngati Ruanui have an association with a statutory area that is not described in the statutory acknowledgement.
 
 (5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 95(2)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Deeds of recognition
 
@@ -2215,7 +2241,7 @@ The pa remains one of the areas where the footsteps of our Tupuna remain pristin
 
 Under [section 89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Otoki Gorge scenic reserve, as provided for in [sections 90 to 92](#DLM193365); and
+- (a) to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court to have regard to this statutory acknowledgement in relation to the Otoki Gorge scenic reserve, as provided for in [sections 90 to 92](#DLM193365); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 94](#DLM193370); and
 - (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Otoki Gorge scenic reserve, as provided for in [section 95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Otoki Gorge scenic reserve for inclusion in a deed of recognition.
@@ -2236,6 +2262,12 @@ Under [section 89](#DLM193364), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of the Otoki Gorge scenic reserve.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM193655"></a>
 
@@ -2275,7 +2307,7 @@ The people of Ngati Hine believe that they did something wrong and in turn were 
 
 Under [section 89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to Te Moananui A Kupe O Ngati Ruanui, as provided for in [sections 90 to 92](#DLM193365); and
+- (a) to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court to have regard to this statutory acknowledgement in relation to Te Moananui A Kupe O Ngati Ruanui, as provided for in [sections 90 to 92](#DLM193365); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 94](#DLM193370); and
 - (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui, as provided for in [section 95](#DLM193375).
 
@@ -2295,6 +2327,12 @@ Under [section 89](#DLM193364), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of Te Moananui A Kupe O Ngati Ruanui.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM193662"></a>
 
@@ -2338,7 +2376,7 @@ To the people of Ngati Ruanui, all the rivers and their respective valleys are o
 
 Under [section 89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Tangahoe River, as provided for in [sections 90 to 92](#DLM193365); and
+- (a) to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court to have regard to this statutory acknowledgement in relation to the Tangahoe River, as provided for in [sections 90 to 92](#DLM193365); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 94](#DLM193370); and
 - (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Tangahoe River as provided for in [section 95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Tangahoe River for inclusion in a deed of recognition.
@@ -2359,6 +2397,12 @@ Under [section 89](#DLM193364), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of the Tangahoe River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM193670"></a>
 
@@ -2400,7 +2444,7 @@ This river, like the others within the rohe, will always be an integral part of 
 
 Under [section 89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Whenuakura River, as provided for in [sections 90 to 92](#DLM193365); and
+- (a) to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court to have regard to this statutory acknowledgement in relation to the Whenuakura River, as provided for in [sections 90 to 92](#DLM193365); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 94](#DLM193370); and
 - (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Whenuakura River as provided for in [section 95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Whenuakura River for inclusion in a deed of recognition.
@@ -2421,6 +2465,12 @@ Under [section 89](#DLM193364), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui or the governance entity in respect of the Whenuakura River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM193678"></a>
 
@@ -2468,7 +2518,7 @@ The newly claimed river, because of its spiritual and life-giving resources, was
 
 Under [section 89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court, to have regard to this statutory acknowledgement in relation to the Patea River, as provided for in [sections 90 to 92](#DLM193365); and
+- (a) to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, to have regard to this statutory acknowledgement in relation to the Patea River, as provided for in [sections 90 to 92](#DLM193365); and
 - (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 94](#DLM193370); and
 - (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Patea River, as provided for in [section 95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Patea River for inclusion in a deed of recognition.
@@ -2489,6 +2539,12 @@ Under [section 89](#DLM193364), and without limiting the rest of this schedule, 
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of the Patea River.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM193686"></a>
 
@@ -2556,13 +2612,15 @@ This is a reprint of the Ngati Ruanui Claims Settlement Act 2003 that incorporat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
