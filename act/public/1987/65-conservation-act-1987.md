@@ -9,15 +9,15 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 31 March 1987
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -161,7 +161,7 @@ under [Part 3B](#DLM104633)
 
 **guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a guide dog or a dog under training as a guide dog
 
-**historic resource** means a historic place within the meaning of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md); and includes any interest in a historic resource
+**historic resource** means a historic place within the meaning of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and includes any interest in a historic resource
 
 **hunting weapon** means a weapon within the meaning of the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926)
 
@@ -310,7 +310,7 @@ but does not include any person who has seized or taken custody of the dog under
 - (a) in relation to any plant, includes the breaking, cutting, destroying, digging up, gathering, plucking, pulling up, and removing, of the plant; and **to take** has a corresponding meaning:
 - (b) in relation to any fish, means fishing; and **takes** and **to take** have a corresponding meaning
 
-**Taupo Fishery** means the fishery to which [section 14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
+**Taupo Fishery** means the fishery to which [section 14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
 
 **vehicle** has the same meaning as in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); but includes any vehicle from which any wheels have been removed
 
@@ -375,7 +375,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **game hunting guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **guide dog**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **guide dog**: amended, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
-- Section 2(1) **historic resource**: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 2(1) **historic resource**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) **indigenous fish**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **lake**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **lease**: substituted, on 1 July 1996, by [section 2(2)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -2560,7 +2560,7 @@ Every sanctuary area shall be managed to preserve in their natural state the ind
 - (a) land held under this Act for conservation purposes; or
 - (b) a reserve classified pursuant to [section 16](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977; or
 - (c) held under [section 21(2)(a)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9004) of the Queen Elizabeth the Second National Trust Act 1977; or
-- (d) subject to an agreement under [section 76](../1977/66-reserves-act-1977.md#DLM444911) or [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977, [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977, or [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993,—
+- (d) subject to an agreement under [section 76](../1977/66-reserves-act-1977.md#DLM444911) or [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977, [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977, or [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014,—
 
 adjoins any river, lake, or stream, for which a water conservation order has been made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or that is otherwise protected, and has, when considered with the river, lake, or stream, outstanding wild, scenic, or other natural or recreational characteristics, the Minister may, by notice in the *Gazette*, declare it to be held for the purpose of a watercourse area; and, subject to this Act, it shall thereafter be so held.
 
@@ -2580,7 +2580,7 @@ adjoins any river, lake, or stream, for which a water conservation order has bee
 <details><summary>Amendment history</summary>
 
 - Section 23(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 23(1)(d): amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 23(1)(d): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -6373,7 +6373,7 @@ Where, immediately before the commencement of this Act, there was in existence a
 (7) After the commencement of this Act, every reference in—
 
 - (a) any regulation, order, Proclamation, notice, rule, notification, certificate, agreement, deed, instrument, application, licence, authority, permit or other document whatsoever made, given, issued, granted, or entered into pursuant to, by, or under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any former corresponding enactment; or
-- (b) any protection notice issued pursuant to section 36 of the Historic Places Act 1980; or
+- (b) *\[Repealed\]*
 - (c) any District Anglers Notice given pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983;—
 
 to the Minister of, Secretary for, or Department of Internal Affairs shall be read as a reference to the Minister, Director-General, or, as the case may be, Department of Conservation.
@@ -6409,6 +6409,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 - Section 65(2)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 65(5): substituted, on 10 April 1990, by [section 35(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208747) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 65(7)(b): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 65(12): substituted, on 10 April 1990, by[section 35(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208747) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 65(14): added (with effect on 1 April 1987), on 2 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 
@@ -6628,7 +6629,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 #### Maori Land Amendment and Maori Land Claims Adjustment Act 1926 (1926 No 64)
 
-*Amendment(s) incorporated in the [Act(s)](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952).*
+*Amendment(s) incorporated in the [Act(s)](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702).*
 
 <a id="DLM2913645"></a>
 
@@ -7134,13 +7135,15 @@ This is a reprint of the Conservation Act 1987 that incorporates all the amendme
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
@@ -7244,7 +7247,7 @@ Conservation Amendment Act (No 2) 1993 (1993 No 97)
 
 Wildlife Amendment Act 1993 (1993 No 39): section 6
 
-Historic Places Act 1993 (1993 No 38): [section 118(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
+Historic Places Act 1993 (1993 No 38): [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
 
 Conservation Amendment Act 1993 (1993 No 9)
 
