@@ -9,9 +9,9 @@ assent: "2010-10-26"
 
 # Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2014-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 26 October 2010
 
@@ -478,7 +478,7 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 - (b) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (c) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625):
 - (d) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
-- (e) [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+- (e) [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (f) [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976):
 - (g) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
 - (h) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
@@ -488,6 +488,12 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 - (l) [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771):
 - (m) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
 - (n) [Walking Access Act 2008](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364).
+
+<details><summary>Amendment history</summary>
+
+- Section 18(7)(e): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Reviews
 
@@ -2232,6 +2238,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Raukawa Claims Settlement Act 2014 (2014 No 7): [section 138](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821)
 
