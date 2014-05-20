@@ -9,9 +9,9 @@ assent: "1914-11-02"
 
 # Riccarton Bush Act 1914
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/15-riccarton-bush-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/15/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/15-riccarton-bush-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/15/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 2 November 1914
 
@@ -538,7 +538,7 @@ A management plan must—
 
 - (a) the council; and
 - (b) the Royal Society of New Zealand Canterbury Branch Incorporated; and
-- (c) the New Zealand Historic Places Trust.
+- (c) Heritage New Zealand Pouhere Taonga.
 
 (3) The Board must make the draft management plan available for inspection free of charge during ordinary office hours at the Board's office.
 
@@ -560,6 +560,7 @@ A management plan must—
 <details><summary>Amendment history</summary>
 
 - Section 26: inserted, on 14 November 2012, by [section 10](../2012/4-riccarton-bush-amendment-act-2012.md#DLM4501323) of the Riccarton Bush Amendment Act 2012 (2012 No 4 (L)).
+- Section 26(2)(c): replaced, on 20 May 2014, by [section 107](../../public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -628,6 +629,8 @@ This is an eprint of the Riccarton Bush Act 1914 that incorporates all the amend
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../../public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
