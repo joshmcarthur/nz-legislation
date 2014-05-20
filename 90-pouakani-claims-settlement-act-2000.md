@@ -9,15 +9,15 @@ assent: "2000-12-12"
 
 # Pouakani Claims Settlement Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 12 December 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -217,6 +217,8 @@ In this Act, unless the context otherwise requires,—
 
 **encumbrance** means a lease, licence, permit, easement, access arrangement, consent, or third party right, whether registered or unregistered as at 19 November 1999
 
+**Heritage New Zealand Pouhere Taonga** has the meaning given in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **Māori freehold land** has the same meaning as in [section 4](#DLM79582) of Te Ture Whenua Maori Act 1993
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -270,6 +272,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 9 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 9 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -693,10 +696,16 @@ The Crown acknowledges the statements made by the Pouakani people of the particu
 Without limiting [sections 48 to 50](#DLM80020), the only purposes of the statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to the Pouakani governance entity as required by regulations made under [section 37](#DLM80002); and
-- (b) to require that consent authorities, the Historic Places Trust, and the Environment Court have regard to the statutory acknowledgement in relation to the Crown-owned area of Titiraupenga, as provided in [sections 38 to 40](#DLM80005); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, and the Environment Court have regard to the statutory acknowledgement in relation to the Crown-owned area of Titiraupenga, as provided in [sections 38 to 40](#DLM80005); and
 - (c) to enable the Pouakani governance entity and any member of the Pouakani people to cite the statutory acknowledgement as evidence of the association of the Pouakani people to the Crown-owned area of Titiraupenga, as provided in [section 41](#DLM80010).
 
 1998 No 97 [s 215](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430054)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM80002"></a>
 
@@ -743,25 +752,32 @@ From the effective date, and without derogating from its obligations under [Part
 
 <a id="DLM80008"></a>
 
-#### 40 Historic Places Trust and Environment Court to have regard to statutory acknowledgement under sections 14 and 20 of Historic Places Act 1993
+#### 40 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement
 
-(1) From the effective date, the Historic Places Trust and the Environment Court must have regard to the statutory acknowledgement in forming an opinion, for the purposes of [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as to whether the Pouakani governance entity is directly affected in relation to an archaeological site within the Crown-owned area of Titiraupenga.
+(1) If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
 
-(2) In this section, **archaeological site** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993.
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the Crown-owned area of Titiraupenga, including in making a determination as to whether the Pouakani governance entity is a person directly affected by the decision.
 
-1998 No 97 [s 210](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430048)
+(2) In this section, **archaeological site** has the meaning given in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 40: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM80010"></a>
 
 #### 41 Use of statutory acknowledgement with submissions
 
-(1) The Pouakani governance entity and any member of the Pouakani people may, as evidence of the Pouakani people’s association with the Crown-owned area of Titiraupenga, cite the statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the Crown-owned area of Titiraupenga.
+(1) The Pouakani governance entity and any member of the Pouakani people may, as evidence of the Pouakani people’s association with the Crown-owned area of Titiraupenga, cite the statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the Crown-owned area of Titiraupenga.
 
 (2) The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) consent authorities; and
 - (b) the Environment Court; and
-- (c) the Historic Places Trust; and
+- (c) Heritage New Zealand Pouhere Taonga; and
 - (d) parties to proceedings before those bodies; and
 - (e) any other person able to participate in those proceedings.
 
@@ -774,6 +790,13 @@ From the effective date, and without derogating from its obligations under [Part
 (6) The content and existence of the statutory acknowledgement do not derogate from a statement made under subsection (5).
 
 1998 No 97 [s 211](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430050)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 41(2)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM80011"></a>
 
@@ -1093,7 +1116,7 @@ Titiraupenga and Pureora stand today as they always have, ancient sentinels in t
 Under [section 36](#DLM80001) of the Pouakani Claims Settlement Act 2000 (clause 3.2.5 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to the Pouakani governance entity as required by regulations made under [section 37](#DLM80002) of the Pouakani Claims Settlement Act 2000 (clause 3.2.2 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust, and the Environment Court have regard to this statutory acknowledgement in relation to the Crown-owned area of Titiraupenga, as provided in [sections 38 to 40](#DLM80005) of the Pouakani Claims Settlement Act 2000 (clause 3.2.3 of the deed of settlement); and
+- (b) to require that consent authorities, the Heritage New Zealand Pouhere Taonga, and the Environment Court have regard to this statutory acknowledgement in relation to the Crown-owned area of Titiraupenga, as provided in [sections 38 to 40](#DLM80005) of the Pouakani Claims Settlement Act 2000 (clause 3.2.3 of the deed of settlement); and
 - (c) to enable the Pouakani governance entity and any member of the Pouakani people to cite this statutory acknowledgement as evidence of the association of the Pouakani people to the Crown-owned area of Titiraupenga, as provided in [section 41](#DLM80010) of the Pouakani Claims Settlement Act 2000 (clause 3.2.4 of the deed of settlement).
 
 <a id="DLM80047"></a>
@@ -1111,6 +1134,12 @@ Except as expressly provided in the Pouakani Claims Settlement Act 2000, this st
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Crown-owned area of Titiraupenga to persons other than the Pouakani people.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
+
 **Reprints notes**
 
 ### 1 General
@@ -1119,13 +1148,15 @@ This is a reprint of the Pouakani Claims Settlement Act 2000 that incorporates a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
