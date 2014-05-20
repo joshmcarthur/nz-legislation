@@ -9,15 +9,15 @@ assent: "2005-05-23"
 
 # Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/72/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/72/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 23 May 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -438,7 +438,7 @@ It is the intention of Parliament that the provisions in this Act are interprete
 
 In this Act, unless the context otherwise requires,—
 
-**archaeological site** has the meaning given by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**archaeological site** has the meaning given by [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
@@ -507,7 +507,7 @@ In this Act, unless the context otherwise requires,—
 
 **governance entity** means the Ngāti Tuwharetoa (Bay of Plenty) Settlement Trust established in accordance with clause 2.1 of the deed of settlement
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **licensee**, in relation to a Crown forestry licence, means the holder of the licence
 
@@ -580,7 +580,10 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 **antiquities protocol**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **antiquities protocol area**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **protected New Zealand objects protocol**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **protected New Zealand objects protocol area**: inserted, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 
@@ -1041,12 +1044,18 @@ The Crown acknowledges the statements made by Ngāti Tuwharetoa (Bay of Plenty) 
 
 (1) The only purposes of the statutory acknowledgements are—
 
-- (a) to require relevant consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgements, as provided for in [sections 39 to 41](#DLM350220); and
+- (a) to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgements, as provided for in [sections 39 to 41](#DLM350220); and
 - (b) to require relevant consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in [section 43](#DLM350224); and
 - (c) to enable the governance entity and a member of Ngāti Tuwharetoa (Bay of Plenty) to cite the statutory acknowledgements as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with the relevant statutory areas, as provided for in [section 44](#DLM350225); and
 - (d) to provide a statement by Ngāti Tuwharetoa (Bay of Plenty) for inclusion in a deed of recognition of the association of Ngāti Tuwharetoa (Bay of Plenty) with a statutory area.
 
 (2) This section does not limit the operation of [sections 59 to 62](#DLM350250).
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350220"></a>
 
@@ -1066,9 +1075,18 @@ The Crown acknowledges the statements made by Ngāti Tuwharetoa (Bay of Plenty) 
 
 <a id="DLM350222"></a>
 
-#### 41 Historic Places Trust and Environment Court to have regard to statutory acknowledgements
+#### 41 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements
 
-From the effective date, the Historic Places Trust and the Environment Court must have regard to a statutory acknowledgement in forming an opinion under [section 14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as the case may be, as to whether the governance entity is a person directly affected in relation to an archaeological site within the statutory area.
+If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
+
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the governance entity is a person directly affected by the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350223"></a>
 
@@ -1092,7 +1110,7 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 (2) The information provided under subsection (1) must be—
 
 - (a) the same as would be provided under [section 93](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991 to persons likely to be adversely affected, or any other information that may be agreed between the governance entity and the relevant consent authority; and
-- (b) provided as soon as is reasonably practicable after the application is received, and before a determination is made under [section 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991.
+- (b) provided as soon as is reasonably practicable after the application is received, and before a determination is made under [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991.
 
 (3) The governance entity may, by notice in writing to a relevant consent authority,—
 
@@ -1108,13 +1126,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 
 #### 44 Use of statutory acknowledgement
 
-(1) The governance entity and a member of Ngāti Tuwharetoa (Bay of Plenty) may, as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+(1) The governance entity and a member of Ngāti Tuwharetoa (Bay of Plenty) may, as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the statutory area.
 
 (2) The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) relevant consent authorities:
 - (b) the Environment Court:
-- (c) the Historic Places Trust:
+- (c) Heritage New Zealand Pouhere Taonga:
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
@@ -1123,6 +1141,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 (4) Neither the governance entity nor a member of Ngāti Tuwharetoa (Bay of Plenty) is precluded from stating that Ngāti Tuwharetoa (Bay of Plenty) have an association with a statutory area that is not described in the statutory acknowledgement.
 
 (5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 44(2)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Geothermal statutory acknowledgement
 
@@ -2001,13 +2026,13 @@ The redress licensed land ceases to be Crown forest land immediately on registra
 
 #### 124 Effect of Crown forestry licences on redress licensed land
 
-(1) On and from the redress licensed land settlement date, the governance entity is the licensor under any Crown forestry licences in relation to the redress licensed land as if that land had been returned to Maori ownership under [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forests Assets Act 1989.
+(1) On and from the redress licensed land settlement date, the governance entity is the licensor under any Crown forestry licences in relation to the redress licensed land as if that land had been returned to Maori ownership under [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forest Assets Act 1989.
 
 (2) To the extent that the Crown has not completed the process described in clause 17.4 of the Crown forestry licences in relation to the redress licensed land before the redress licensed land settlement date, it must continue the process after that date until its completion.
 
 (3) For the period from the redress licensed land settlement date until the completion by the Crown of the process referred to in subsection (2), the licence fee payable under the Crown forestry licence in respect of the redress licensed land is the amount described in clause 6.3.5(a) of the deed of settlement.
 
-(4) To avoid doubt, [section 36(1)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forests Assets Act 1989 does not apply to the redress licensed land.
+(4) To avoid doubt, [section 36(1)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forest Assets Act 1989 does not apply to the redress licensed land.
 
 ### Rights of access over redress licensed land
 
@@ -2027,8 +2052,14 @@ The redress licensed land ceases to be Crown forest land immediately on registra
 
 (3) In this section, **protected site** means any area of land situated in the redress licensed land that—
 
-- (a) becomes a registered place within the meaning of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md); and
+- (a) becomes a registered place within the meaning of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and
 - (b) is wāhi tapu or a wāhi tapu area within the meaning of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 125(3)(a): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350554"></a>
 
@@ -2126,7 +2157,7 @@ Under [section 37](#DLM350218), the Crown acknowledges the statement by Ngāti T
 
 For Ngāti Tuwharetoa (Bay of Plenty) whānui, Te Atua Reretahi, which is within the Rotoma Forest Conservation Area, is a very sacred urupā (burial place). This is because our eponymous ancestor Tuwharetoa is buried there. The caves that extend beyond Te Atua Reretahi into the adjacent Apurangi and Tautara basins are also the resting places of many of the descendants of Tuwharetoa.
 
-Te Ngako o te Rangi (a descendent of Tuwharetoa) prepared a special cave at Te Atua Reretahi as the burial place for Tuwharetoa. Other ancestors were also taken there. It is for this reason that Ngāti Tuwharetoa (Bay of Plenty)—whānau, hapū, and iwi—acknowledge the whakatauki: neke neke atu, ko te Waha o te Pārata, aue ko Te Atua Reretahi, ko Mawake Taupo, ko Hine-te-Ariki, ko Hāhuru, ko ngā kāhui Ariki, moe mai i te moenga roa ee ee.
+Te Ngako o te Rangi (a descendant of Tuwharetoa) prepared a special cave at Te Atua Reretahi as the burial place for Tuwharetoa. Other ancestors were also taken there. It is for this reason that Ngāti Tuwharetoa (Bay of Plenty)—whānau, hapū, and iwi—acknowledge the whakatauki: neke neke atu, ko te Waha o te Pārata, aue ko Te Atua Reretahi, ko Mawake Taupo, ko Hine-te-Ariki, ko Hāhuru, ko ngā kāhui Ariki, moe mai i te moenga roa ee ee.
 
 It is particularly significant to Tuwharetoa people as visiting the urupā is a special occasion for us. Our tupuna have resided over our tribal area since time immemorial.
 
@@ -2148,7 +2179,7 @@ Other significant food sources in this area were the makaika (a species of Māor
 
 Under [section 38](#DLM350219), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rotoma Forest Conservation Area, as provided in [sections 39 to 41](#DLM350220); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rotoma Forest Conservation Area, as provided in [sections 39 to 41](#DLM350220); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the governance entity as provided in [section 43](#DLM350224); and
 - (c) to enable the governance entity and any member of Ngāti Tuwharetoa (Bay of Plenty) to cite this statutory acknowledgement as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with the Rotoma Forest Conservation Area as provided in [section 44](#DLM350225).
 
@@ -2170,6 +2201,12 @@ Except as expressly provided in [subpart 3](#DLM350216) of Part 4, this statutor
 ##### No limitation on Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Rotoma Forest Conservation Area to persons other than Ngāti Tuwharetoa (Bay of Plenty) or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350572"></a>
 
@@ -2209,7 +2246,7 @@ Morihana was traditionally caught at Lake Tamurenui from the beginning of the ra
 
 Under [section 38](#DLM350219), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Tamurenui Wildlife Management Reserve, as provided in [sections 39 to 41](#DLM350220); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Tamurenui Wildlife Management Reserve, as provided in [sections 39 to 41](#DLM350220); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the governance entity as provided in [section 43](#DLM350224); and
 - (c) to enable the governance entity and any member of Ngāti Tuwharetoa (Bay of Plenty) to cite this statutory acknowledgement as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with the Lake Tamurenui Wildlife Management Reserve as provided in [section 44](#DLM350225).
 
@@ -2231,6 +2268,12 @@ Except as expressly provided in [subpart 3](#DLM350216) of Part 4, this statutor
 ##### No limitation on Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Lake Tamurenui Wildlife Management Reserve to persons other than Ngāti Tuwharetoa (Bay of Plenty) or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350579"></a>
 
@@ -2274,7 +2317,7 @@ There are burial caves around Otitapu which are sacred to Tuwharetoa people. Lak
 
 Under [section 38](#DLM350219), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Lake Rotoma Scenic Reserve, as provided in [sections 39 to 41](#DLM350220); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Lake Rotoma Scenic Reserve, as provided in [sections 39 to 41](#DLM350220); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the governance entity as provided in [section 43](#DLM350224); and
 - (c) to enable the governance entity and any member of Ngāti Tuwharetoa (Bay of Plenty) to cite this statutory acknowledgement as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with the Lake Rotoma Scenic Reserve as provided in [section 44](#DLM350225).
 
@@ -2296,6 +2339,12 @@ Except as expressly provided in [subpart 3](#DLM350216) of Part 4, this statutor
 ##### No limitation on Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Lake Rotoma Scenic Reserve to persons other than Ngāti Tuwharetoa (Bay of Plenty) or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350586"></a>
 
@@ -2337,7 +2386,7 @@ The people travelled along the river by canoe, often to visit relatives, to the 
 
 Under [section 38](#DLM350219), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rangitaiki River, as provided in [sections 39 to 41](#DLM350220); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rangitaiki River, as provided in [sections 39 to 41](#DLM350220); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the governance entity as provided in [section 43](#DLM350224); and
 - (c) to enable the governance entity and any member of Ngāti Tuwharetoa (Bay of Plenty) to cite this statutory acknowledgement as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with the Rangitaiki River as provided in [section 44](#DLM350225).
 
@@ -2370,6 +2419,12 @@ Except as expressly provided in [subpart 3](#DLM350216) of Part 4, this statutor
 ##### No limitation on Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Rangitaiki River to persons other than Ngāti Tuwharetoa (Bay of Plenty) or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350594"></a>
 
@@ -2413,7 +2468,7 @@ The Tarawera River ran like a thread through every family living along its banks
 
 Under [section 38](#DLM350219), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Tarawera River, as provided in [sections 39 to 41](#DLM350220); and
+- (a) to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Tarawera River, as provided in [sections 39 to 41](#DLM350220); and
 - (b) to require that relevant consent authorities forward summaries of resource consent applications to the governance entity as provided in [section 43](#DLM350224); and
 - (c) to enable the governance entity and any member of Ngāti Tuwharetoa (Bay of Plenty) to cite this statutory acknowledgement as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with the Tarawera River as provided in [section 44](#DLM350225).
 
@@ -2446,6 +2501,12 @@ Except as expressly provided in [subpart 3](#DLM350216) of Part 4, this statutor
 ##### No limitation on Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Tarawera River to persons other than Ngāti Tuwharetoa (Bay of Plenty) or a representative entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM350802"></a>
 
@@ -2517,13 +2578,15 @@ This is a reprint of the Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
