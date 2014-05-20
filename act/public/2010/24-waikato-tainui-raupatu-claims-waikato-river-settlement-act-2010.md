@@ -9,15 +9,15 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 7 May 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -566,7 +566,7 @@ This Act binds the Crown.
 - (b) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (c) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625):
 - (d) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
-- (e) [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+- (e) [Heritage New Zealand Pouhere Taonga Act 2014:](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402)
 - (f) [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976):
 - (g) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
 - (h) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
@@ -576,6 +576,12 @@ This Act binds the Crown.
 - (l) [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771):
 - (m) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
 - (n) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000).
+
+<details><summary>Amendment history</summary>
+
+- Section 17(7)(e): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Reviews
 
@@ -3338,13 +3344,15 @@ This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlemen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
