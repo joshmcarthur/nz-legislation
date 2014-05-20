@@ -9,9 +9,9 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 25 November 1968
 
@@ -1467,7 +1467,7 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 (2) Without limiting the provisions of subsection (1), the following classes of gifts shall not constitute dutiable gifts:
 
 - (aa) any gift required by an order of a court under the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) or the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745):
-- (a) any gift to the New Zealand Historic Places Trust for the purposes of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+- (a) any gift to Heritage New Zealand Pouhere Taonga for the purposes of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (b) any gift of a protected New Zealand object, as defined in the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), to the Minister of Internal Affairs on behalf of the Crown, or to any library, museum, or other public institution for the benefit of the public:
 - (ba) any gift to the Museum of New Zealand Te Papa Tongarewa Board for the purposes of the [Museum of New Zealand Te Papa Tongarewa Act 1992](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260203):
 - (c) any gift to the Arts Council of New Zealand Toi Aotearoa for the purposes of the [Arts Council of New Zealand Toi Aotearoa Act 2014](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007300):
@@ -1502,9 +1502,9 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 <details><summary>Amendment history</summary>
 
 - Section 73(1): amended, on 1 July 2008, by [section 57(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 73(1): amended, on 1 July 2008, by [section 72](../2005/39-charities-act-2005.md#DLM345515) of the  Charities Act 2005 (2005 No 39).
+- Section 73(1): amended, on 1 July 2008, by [section 72](../2005/39-charities-act-2005.md#DLM345515) of the Charities Act 2005 (2005 No 39).
 - Section 73(2)(aa): inserted (with effect on 24 May 1999), on 7 September 2010, by [section 195(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(a): amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 73(2)(a): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 73(2)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 73(2)(b): amended, on 1 April 1976, by [section 23(b)](../1975/41-antiquities-act-1975.md#DLM432533) of the Protected Objects Act 1975 (1975 No 41).
 - Section 73(2)(ba): inserted, on 1 July 1992, by [section 31](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260276) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
@@ -2967,6 +2967,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
+
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
@@ -3030,8 +3032,6 @@ Income Tax Act 1994 (1994 No 164): section YB 1
 Estate and Gift Duties Amendment Act 1994 (1994 No 78)
 
 [Estate and Gift Duties Amendment Act 1993](../1993/132-estate-and-gift-duties-amendment-act-1993.md#DLM328332) (1993 No 132)
-
-Historic Places Act 1993 (1993 No 38): [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
 
 Estate and Gift Duties Amendment Act (No 2) 1992 (1992 No 117)
 
