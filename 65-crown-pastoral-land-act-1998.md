@@ -9,15 +9,15 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 23 June 1998
 
 **Commencement:** 23 June 1998
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -151,7 +151,7 @@ and **natural resource** has a corresponding meaning
 **protective mechanism** means—
 
 - (a) easement under [section 12](../1977/66-reserves-act-1977.md#DLM444476) of the Reserves Act 1977, [section 7(2)](../1987/65-conservation-act-1987.md#DLM104251) of the Conservation Act 1987, or [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Walking Access Act 2008; or
-- (b) covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977, [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977, [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987, or [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993; or
+- (b) covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977, [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977, [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987, or [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014; or
 - (c) sustainable management covenant
 
 **renewable lease** means renewable lease as defined in—
@@ -230,6 +230,7 @@ and **natural resource** has a corresponding meaning
 - Section 2 **Minister**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 **pastoral lease**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 **protective mechanism** paragraph (a): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 2 **protective mechanism** paragraph (b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2 **rent review date**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 **rental value**: repealed, on 6 July 2012, by [section 4(2)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 **stock unit**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
@@ -532,7 +533,7 @@ An occupation licence gives the holder the exclusive right of pasturage over the
 - (a) has been given notice of the application; and
 - (b) has an adequate opportunity to appear and be heard in relation to it.
 
-(4) [Sections 244 to 257](../2007/91-property-law-act-2007.md#DLM969451) of the Property Law Act 2007 is not available in respect of a forfeiture under subsection (2)(c) of this section.
+(4) [Sections 244 to 257](../2007/91-property-law-act-2007.md#DLM969451) of the Property Law Act 2007 are not available in respect of a forfeiture under subsection (2)(c) of this section.
 
 (5) [Section 105](../1948/64-land-act-1948.md#DLM252176) of the Land Act 1948 does not apply to a breach of a reviewable instrument committed after the commencement of this Act.
 
@@ -1334,7 +1335,13 @@ subject (in addition to any other conditions) to the creation of 1 or more prote
 - (a) a local authority or other body approved by the Minister of Conservation is to be a party to the covenant; and
 - (b) the local authority or other body has not given its prior written consent to the designation.
 
-(5) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 without the prior written consent of the New Zealand Historic Places Trust.
+(5) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 without the prior written consent of Heritage New Zealand Pouhere Taonga.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(5): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM427036"></a>
 
@@ -1939,10 +1946,10 @@ When an approved plan designating any reserve as land to be disposed of by way o
 - (a) is deemed for the purposes of that section to be the owner of the land; and
 - (b) must promptly create the covenant over the land, on the terms and conditions specified in the substantive proposal concerned.
 
-(6) When an approved plan designating any land as land over which a covenant under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 is to be created has been registered,—
+(6) When an approved plan designating any land as land over which a covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 is to be created has been registered,—
 
 - (a) the Commissioner is deemed for the purposes of that section to be the owner of the land; and
-- (b) the Commissioner must promptly execute a heritage covenant over the land in favour of the New Zealand Historic Places Trust, on the terms and conditions specified in the substantive proposal concerned; and
+- (b) the Commissioner must promptly execute a heritage covenant over the land in favour of Heritage New Zealand Pouhere Taonga, on the terms and conditions specified in the substantive proposal concerned; and
 - (c) the Board of Trustees of the Trust is deemed (by virtue of having given its consent under [section 40](#DLM427035)) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
 
 <details><summary>Amendment history</summary>
@@ -1950,6 +1957,8 @@ When an approved plan designating any reserve as land to be disposed of by way o
 - Section 80(3): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 80(3)(a)(ii): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 80(3)(b): substituted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 80(6): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 80(6)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
 
@@ -2352,13 +2361,15 @@ This is a reprint of the Crown Pastoral Land Act 1998 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
