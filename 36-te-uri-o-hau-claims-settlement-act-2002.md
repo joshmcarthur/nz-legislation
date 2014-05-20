@@ -9,15 +9,15 @@ assent: "2002-10-17"
 
 # Te Uri o Hau Claims Settlement Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/36/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/36/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 20 May 2014
 
 **Assent:** 17 October 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -588,7 +588,7 @@ The rule against perpetuities or any relevant provisions of the [Perpetuities Ac
   - (i) lawful commercial use affecting the bed of Lake Humuhumu; and
   - (ii) lawful rights to own, use, and occupy structures attached to the bed of Lake Humuhumu.
 
-(3) In this section, **part Humuhumu lake bed** means the land described by that name in [Schedule 2](#DLM156174).
+(4) In this section, **part Humuhumu lake bed** means the land described by that name in [Schedule 2](#DLM156174).
 
 <a id="DLM155569"></a>
 
@@ -651,7 +651,7 @@ If an action is required to be undertaken by the Registrar-General under this Ac
 - (a) affects private rights to sub-surface minerals; or
 - (b) limits [sections 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
-(3) The vesting of the fee simple estate in a cultural redress property under this Act is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914)  of that Act do not apply to the disposition.
+(3) The vesting of the fee simple estate in a cultural redress property under this Act is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
 (4) [Sections 24](../1977/66-reserves-act-1977.md#DLM444632) and [25](../1977/66-reserves-act-1977.md#DLM444648) of the Reserves Act 1977 do not apply to the reserve status of a cultural redress property vested under this Act.
 
@@ -909,7 +909,7 @@ The purpose or classification of an area as a national park, conservation area, 
 
 (1) In this subpart and in [Schedules 5 to 10](#DLM156185),—
 
-**archaeological site** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993
+**archaeological site** has the same meaning as in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **coastal areas** means the areas described in [Schedules 9](#DLM156413) and [10](#DLM156425), of which the landward boundary is the line of mean high water springs
 
@@ -918,6 +918,8 @@ The purpose or classification of an area as a national park, conservation area, 
 **deed of recognition** means a deed of recognition described in [sections 67](#DLM155845) and [68](#DLM155846)
 
 **effective date** means the date that is 6 months after the settlement date
+
+**Heritage New Zealand Pouhere Taonga** has the meaning given in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **resource consent** has the same meaning as in [section 87](../1991/69-resource-management-act-1991.md#DLM233848) of the Resource Management Act 1991
 
@@ -930,6 +932,13 @@ The purpose or classification of an area as a national park, conservation area, 
 
 (2) SO references are included in [Schedules 5 to 10](#DLM156185) for the purposes of indicating the general location of the statutory areas, and are not intended to establish the precise boundaries of the statutory areas.
 
+<details><summary>Amendment history</summary>
+
+- Section 57(1) **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 57(1) **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
+
 ### Statutory acknowledgements
 
 <a id="DLM155832"></a>
@@ -939,11 +948,17 @@ The purpose or classification of an area as a national park, conservation area, 
 (1) The only purposes of the statutory acknowledgements are—
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity, as required by regulations made under [section 64](#DLM155839); and
-- (b) to require that consent authorities, the Historic Places Trust, or the Environment Court have regard to the statutory acknowledgements in relation to the statutory areas, as provided in [sections 60 to 62](#DLM155834); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court have regard to the statutory acknowledgements in relation to the statutory areas, as provided in [sections 60 to 62](#DLM155834); and
 - (c) to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite statutory acknowledgements as evidence of the association of Te Uri o Hau with the statutory areas, as provided in [section 65](#DLM155842); and
 - (d) to empower the Minister of the Crown responsible for management of the statutory areas, or the Commissioner of Crown Lands, to enter into deeds of recognition, as provided in [section 67](#DLM155845).
 
 (2) This section does not limit the operation of [sections 70 to 73](#DLM155849).
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM155833"></a>
 
@@ -973,9 +988,18 @@ From the effective date, and without derogation from its obligations under [Part
 
 <a id="DLM155837"></a>
 
-#### 62 Historic Places Trust and Environment Court to have regard to statutory acknowledgements
+#### 62 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements
 
-From the effective date, the Historic Places Trust and the Environment Court must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion, under [section 14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993, as to whether Te Uri o Hau governance entity is an entity directly affected in relation to an archaeological site within the statutory area.
+If, on or after the effective date, an application is made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area,—
+
+- (a) Heritage New Zealand Pouhere Taonga, in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of that Act in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area; and
+- (b) the Environment Court, in determining under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of that Act any appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application, must have regard to the statutory acknowledgement relating to the statutory area, including in making a determination as to whether the Te Uri o Hau governance entity is a person directly affected by the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 62: replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM155838"></a>
 
@@ -1020,13 +1044,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 
 #### 65 Use of statutory acknowledgement with submissions
 
-(1) Te Uri o Hau governance entity and any member of Te Uri o Hau may, as evidence of the association of Te Uri o Hau with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+(1) Te Uri o Hau governance entity and any member of Te Uri o Hau may, as evidence of the association of Te Uri o Hau with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or Heritage New Zealand Pouhere Taonga concerning activities within, adjacent to, or impacting directly on the statutory area.
 
 (2) The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
 - (a) consent authorities:
 - (b) the Environment Court:
-- (c) the Historic Places Trust:
+- (c) Heritage New Zealand Pouhere Taonga:
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
@@ -1035,6 +1059,13 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 (4) Neither Te Uri o Hau governance entity nor any member of Te Uri o Hau is precluded from stating that Te Uri o Hau have an association with a statutory area that is not described in the statutory acknowledgement.
 
 (5) The content and existence of the statutory acknowledgement do not derogate from a statement made under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 65(2)(c): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 ### Deeds of recognition
 
@@ -1732,7 +1763,7 @@ The Crown must incorporate the changes made by [sections 114](#DLM156157) and [1
 
 (2) An easement granted under subsection (1)—
 
-- (a) is registrable under [17ZA(2)](../1987/65-conservation-act-1987.md#DLM104660) of the Conservation Act 1987 as if it were a deed to which that provision applied; and
+- (a) is registrable under [section 17ZA(2)](../1987/65-conservation-act-1987.md#DLM104660) of the Conservation Act 1987 as if it were a deed to which that provision applied; and
 - (b) is enforceable on its terms despite [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987.
 
 <a id="DLM156163"></a>
@@ -1889,7 +1920,7 @@ Done at Waitangi this Sixth day of February in the year of Our Lord One thousand
 | Pukekaroro site | North Auckland Land District – Kaipara District |  |
 |  | 11.1700 hectares, more or less, being Section 1 SO 70762. Part Certificate of Title 1123/287. 1.3000 hectares, more or less, being Sections 2 and 3 SO 70762. Part *Gazette* Notice 764049.1. | Subject to a protected private land agreement as set out in Schedule 4.2 of the deed of settlement. |
 | Pukeareinga site | North Auckland Land District – Kaipara District |  |
-|  | 283 square metres, more or less, being Section 1 SO 70764. Part Proclamation 5362. | Subject to a conservation convenant as set out in Schedule 4.3 of the deed of settlement. |
+|  | 283 square metres, more or less, being Section 1 SO 70764. Part Proclamation 5362. | Subject to a conservation covenant as set out in Schedule 4.3 of the deed of settlement. |
 | First Whakahuranga Pa site | North Auckland Land District – Rodney District |  |
 |  | 3 191 square metres, more or less, being Lot 1 DP 211035. All Transfer D692397.5. | Subject to a right of way as set out in Schedule 4.4 of the deed of settlement;<br>Together with:<br>a right of way created by Transfer D 036844.1;<br>a right of way specified in Easement Certificate D194200.1;<br>a right of way shown marked A on DP 211035. |
 | Second Whakahuranga Pa site | North Auckland Land District – Rodney District |  |
@@ -2023,8 +2054,8 @@ The mauri (life force) of this region represents the essence that binds the phys
 
 Under [section 58](#DLM155832) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are:
 
-- (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under [section 64](#DLM155839) of Te Uri o Hau Claims Settlement Act 2002  (clause 5.2.8 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Pouto stewardship area, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5 and 5.2.6 of the deed of settlement); and
+- (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under [section 64](#DLM155839) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Pouto stewardship area, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5 and 5.2.6 of the deed of settlement); and
 - (c) to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Pouto stewardship area as provided in [section 65](#DLM155842) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement); and
 - (d) to empower the Minister of Conservation to enter into a deed of recognition as provided in [section 67](#DLM155845) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.15 of the deed of settlement).
 
@@ -2046,6 +2077,12 @@ Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Sett
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Pouto stewardship area to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM156192"></a>
 
@@ -2086,7 +2123,7 @@ The mauri (life force) of the Mangawhai and adjacent coastline represents the es
 Under [section 58](#DLM155832) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are:
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under [section 64](#DLM155839) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mangawhai marginal strip, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mangawhai marginal strip, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
 - (c) to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Mangawhai marginal strip as provided in [section 65](#DLM155842) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement); and
 - (d) to empower the Minister of Conservation to enter into a deed of recognition as provided in [section 67](#DLM155845) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.15 of the deed of settlement).
 
@@ -2108,6 +2145,12 @@ Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Sett
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Mangawhai marginal strip to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM156199"></a>
 
@@ -2154,7 +2197,7 @@ The mauri (life force) of this area represents the essence that binds the physic
 Under [section 58](#DLM155832) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are:
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under [section 64](#DLM155839) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Oruawharo River stewardship area, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002  (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Oruawharo River stewardship area, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
 - (c) to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Oruawharo River stewardship area as provided in [section 65](#DLM155842) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement); and
 - (d) to empower the Minister of Conservation to enter into a deed of recognition as provided in [section 67](#DLM155845) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.15 of the deed of settlement).
 
@@ -2176,6 +2219,12 @@ Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Sett
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Oruawharo River stewardship area to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM156406"></a>
 
@@ -2212,7 +2261,7 @@ The mauri (life force) of Pukekaroro represents the essence that binds the physi
 Under [section 58](#DLM155832) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this Schedule, the only purposes of this statutory acknowledgement are:
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under [section 64](#DLM155839) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Pukekaroro scenic reserve, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Pukekaroro scenic reserve, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
 - (c) to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Pukekaroro scenic reserve as provided in [section 65](#DLM155842) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement); and
 - (d) to empower the Minister of Conservation to enter into a deed of recognition as provided in [section 67](#DLM155845) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.15 of the deed of settlement).
 
@@ -2234,6 +2283,12 @@ Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Sett
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Pukekaroro scenic reserve to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM156413"></a>
 
@@ -2344,7 +2399,7 @@ The mauri (life force) of the Whakakei River represents the essence that binds t
 Under [section 58](#DLM155832) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are:
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under [section 64](#DLM155839) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kaipara Harbour, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kaipara Harbour, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
 - (c) to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Kaipara Harbour as provided in [section 65](#DLM155842) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement).
 
 <a id="DLM1975561"></a>
@@ -2365,6 +2420,12 @@ Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Sett
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Kaipara Harbour to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM156425"></a>
 
@@ -2403,7 +2464,7 @@ The mauri (life force) of the Mangawhai Harbour represents the essence that bind
 Under [section 58](#DLM155832) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are:
 
 - (a) to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under [section 64](#DLM155839) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
-- (b) to require that consent authorities, the Historic Places Trust or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Mangawhai Harbour, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
+- (b) to require that consent authorities, Heritage New Zealand Pouhere Taonga or the Environment Court as the case may be, have regard to this statutory acknowledgement in relation to the Mangawhai Harbour, as provided in [sections 60 to 62](#DLM155834) of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
 - (c) to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Mangawhai Harbour as provided in [section 65](#DLM155842) of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement).
 
 <a id="DLM1975567"></a>
@@ -2424,6 +2485,12 @@ Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Sett
 ##### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Mangawhai Harbour to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
 
 <a id="DLM2476210"></a>
 
@@ -2636,7 +2703,7 @@ The mauri (life force) of all species is important to Te Uri o Hau, the essence 
 | Waikere Creek | Waikeri Creek | 36° 19´ S | 174° 09.1´ E | Q 09 | 139 423 |
 | N/A | Manukapua Island | 36° 23.1´ S | 174° 14.6´ E | Q 09 | 221 346 |
 | N/A | Rangitane Pa | 36° 17.7´ S | 174° 04.7´ E | P 09 | 073 449 |
-| N/A | Mahipatua Pa | 36° 18.4´ S | 174° 06 E´ | P 09 | 093 436 |
+| N/A | Mahipatua Pa | 36° 18.4´ S | 174° 06´ E | P 09 | 093 436 |
 | N/A | Lake Wairere | 36° 16.6´ S | 174° 00.9´ E | P 09 | 018 470 |
 | N/A | Lake Otapuiti | 36° 21.7´ S | 174° 04.4´ E | P 09 | 069 375 |
 | N/A | Rotopouri | 36° 18.3´ S | 174° 05.3´ E | P 09 | 083 438 |
@@ -2649,13 +2716,15 @@ This is a reprint of the Te Uri o Hau Claims Settlement Act 2002 that incorporat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
