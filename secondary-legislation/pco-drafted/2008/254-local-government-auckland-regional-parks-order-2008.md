@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Local Government (Auckland Regional Parks) Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/254/en/2010-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/254/en/2014-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 November 2010
+**Version as at:** 22 May 2014
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 11th day of August 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Department of Internal Affairs.
 
@@ -64,6 +64,7 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | NA94A/55 | 121.2348 | Lot 3 DP 156421 |
 | **Atiu Creek Farm** |  |  |
 | 284377 | 840.7760 | Lot 2 DP 370114 |
+| All CFR 284376 | 2.3932 | Lot 1 DP 370114 |
 | **Awhitu Regional Park** |  |  |
 | NA1012/4 | 0.2023 | Lots 3 and 4 DP 38497 |
 | NA1012/5 | 3.6869 | Part Lot 2 Deeds Plan O 27 |
@@ -87,6 +88,7 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | NA35A/1458 | 0.0478 | Section 16, Block XI, Otahuhu Survey District |
 | **Duder Regional Park** |  |  |
 | NA51B/727 | 148.2279 | Lot 1 DP 43599, Part Lot 6 DP 31974, and Lot 2 DP 64104 |
+| All CFR 527390 | 13.7000 | Section 1 SO 431633 |
 | **Hunua Ranges Parkland** |  |  |
 | NA49C/1233 | 69.4080 | Section 1, Block IV, Orere Survey District |
 | NA1191/96 | 119.8249 | Lot 2 DP 43094 |
@@ -183,6 +185,9 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | NA967/157 | 4.0721 | Lot 1 DP 36861 |
 | **Te Arai** |  |  |
 | All CFR 227231 (Limited as to Parcels) | 49.8460 | Lots 30 and 31 DP 355691 |
+| **Te Muri** |  |  |
+| All CFR NA18C/770 (Limited as to Parcels) | 381.1617 | Part Puhoi Block |
+| All CFR NA106D/215 | 0.6096 | Lot 2 DP 173965 |
 | **Te Rau Puriri** |  |  |
 | All CFR NA110D/724 | 58.8329 | Lots 2 and 6 DP 179864 |
 | All CFR NA110D/725 | 16.2923 | Lot 3 DP 179864 |
@@ -466,6 +471,8 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | All CFR 12D/362 (Limited as to Parcels) | 100.6296 | Allotments 129, 130, and Part Allotment 72, Parish of Karangahape |
 | All CFR 38A/376 (Limited as to Parcels) | 48.7504 | Part Allotments W87 and 88, Parish of Waitakere |
 | All CFR NA35A/956 (Limited as to Parcels) | 51.7997 | Allotment 86, Parish of Waitakere |
+| All CFR 193580 | 20.4154 | Lot 200 DP347095 |
+| GN B116049.1 (NZ *Gazette* 1982 p 3115) | 0.6474 | Part Lot 5 DP 84902, shown marked “A” on SO 56310 |
 | **Waitawa Regional Park** |  |  |
 | NA1C/1059 | 182.4712 | Section 4, Block V, Wairoa Survey District, Parts Mataitai 3 and Waitawa Blocks (Part Land on DP 16450), Lot 2 DP 27540, Lots 1, 2, and 3 DP 27722, Lots 1 and 2 DP 31198, Lot 1 DP 45518, and Part Waitawa Block (Part Land on DP 17785) |
 | NA4B/22 | 0.0268 | Section 5, Block V, Wairoa Survey District |
@@ -486,6 +493,10 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 22 May 2014, by [clause 4](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064407) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
+- Schedule: amended, on 22 May 2014, by [clause 5(1)](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064408) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
+- Schedule: amended, on 22 May 2014, by [clause 5(2)](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064408) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
+- Schedule: amended, on 22 May 2014, by [clause 6](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064411) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
 - Schedule: amended, on 18 November 2010, by [clause 4](../2010/370-local-government-auckland-regional-parks-amendment-order-2010.md#DLM3284207) of the Local Government (Auckland Regional Parks) Amendment Order 2010 (SR 2010/370).
 - Schedule: amended, on 18 November 2010, by [clause 5(1)](../2010/370-local-government-auckland-regional-parks-amendment-order-2010.md#DLM3284208) of the Local Government (Auckland Regional Parks) Amendment Order 2010 (SR 2010/370).
 - Schedule: amended, on 18 November 2010, by [clause 5(2)](../2010/370-local-government-auckland-regional-parks-amendment-order-2010.md#DLM3284208) of the Local Government (Auckland Regional Parks) Amendment Order 2010 (SR 2010/370).
@@ -497,53 +508,26 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 August 2008.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Regional Parks) Order 2008. The reprint incorporates all the amendments to the order as at 18 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Regional Parks) Order 2008 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Local Government (Auckland Regional Parks) Amendment Order 2014](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064400) (LI 2014/135)
 
 [Local Government (Auckland Regional Parks) Amendment Order 2010](../2010/370-local-government-auckland-regional-parks-amendment-order-2010.md#DLM3284200) (SR 2010/370)
