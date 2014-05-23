@@ -10,9 +10,9 @@ gazetted: "1999-10-21"
 
 # Weights and Measures Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2014-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 23 May 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 18th day of October 1999
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -348,7 +348,7 @@ If an unstamped weight, unstamped measure, or unstamped weighing or measuring in
 
 (2) The mark used to obliterate any stamp must be a six-pointed star, designed as follows:
 
-![Image](373-weights-and-measures-regulations-1999/weightsr15.jpg)
+![six-pointed star](373-weights-and-measures-regulations-1999/weightsr15.jpg)
 
 (3) If the stamp on any weight, measure, or weighing or measuring instrument has been obliterated, that weight, measure, or weighing or measuring instrument must be treated as being unstamped.
 
@@ -372,14 +372,14 @@ In this Part, unless the context otherwise requires,—
 - (a) Lloyds Register Quality Assurance Limited:
 - (b) the Standards Association of New Zealand:
 - (c) the Testing Laboratory Registration Council:
-- (d) the Ministry of Consumer Affairs:
+- (d) the Consumer Affairs division of the Ministry of Business, Innovation, and Employment:
 - (e) any other body or organisation that satisfies the Secretary that it is competent to assess quality management systems
 
 **quality management system** means a system of operation for exercising or performing the powers, functions, and duties of an accredited person.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16 **competent organisation** paragraph (d): amended, on 1 April 2010, by [regulation 8](../2009/377-weights-and-measures-amendment-regulations-2009.md#DLM2599014) of the Weights and Measures Amendment Regulations 2009 (SR 2009/377).
+- Regulation 16 **competent organisation** paragraph (d): replaced, on 23 May 2014, by [regulation 4](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063908) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 
 </details>
 
@@ -593,9 +593,9 @@ If a measure of length is graduated on both sides, each set of graduations must 
 
 (1) All measures of length used for trade must be classified into one of the following accuracy classes:
 
-- (a) class I (high accuracy), which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30ag1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30ag2.jpg)”:
-- (b) class II (medium accuracy), which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30bg1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30bg2.jpg)”:
-- (c) class III (ordinary accuracy), which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30cg1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30cg2.jpg)”.
+- (a) class I (high accuracy), which must be marked “![mark I](373-weights-and-measures-regulations-1999/weightsr30ag1.jpg)” or “![mark I](373-weights-and-measures-regulations-1999/weightsr30ag2.jpg)”:
+- (b) class II (medium accuracy), which must be marked “![mark II](373-weights-and-measures-regulations-1999/weightsr30bg1.jpg)” or “![mark II](373-weights-and-measures-regulations-1999/weightsr30bg2.jpg)”:
+- (c) class III (ordinary accuracy), which must be marked “![mark III](373-weights-and-measures-regulations-1999/weightsr30cg1.jpg)” or “![mark III](373-weights-and-measures-regulations-1999/weightsr30cg2.jpg)”.
 
 (2) A measure of length must be classified into the accuracy class having the smallest limits of maximum permissible error, or of maximum permissible difference, as the case may require, with which that measure complies.
 
@@ -947,10 +947,10 @@ Non-automatic weighing instruments must be classified as 1 or more of the follow
 
 All weighing instruments used for trade must be classified into one of the following accuracy classes:
 
-- (a) class I (special accuracy), which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30ag1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30ag2.jpg)”:
-- (b) class II (high accuracy), which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30bg1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30bg2.jpg)”:
-- (c) class III (medium accuracy), which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30cg1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30cg2.jpg)”:
-- (d) class IIII (ordinary accuracy), which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr52g1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr52g2.jpg)”.
+- (a) class I (special accuracy), which must be marked “![mark I](373-weights-and-measures-regulations-1999/weightsr30ag1.jpg)” or “![mark I](373-weights-and-measures-regulations-1999/weightsr30ag2.jpg)”:
+- (b) class II (high accuracy), which must be marked “![mark II](373-weights-and-measures-regulations-1999/weightsr30bg1.jpg)” or “![mark II](373-weights-and-measures-regulations-1999/weightsr30bg2.jpg)”:
+- (c) class III (medium accuracy), which must be marked “![mark III](373-weights-and-measures-regulations-1999/weightsr30cg1.jpg)” or “![mark III](373-weights-and-measures-regulations-1999/weightsr30cg2.jpg)”:
+- (d) class IIII (ordinary accuracy), which must be marked “![mark IIII](373-weights-and-measures-regulations-1999/weightsr52g1.jpg)” or “![mark IIII](373-weights-and-measures-regulations-1999/weightsr52g2.jpg)”.
 
 <a id="DLM301887"></a>
 
@@ -1366,9 +1366,9 @@ A fixed oil measuring instrument must not be used for trade unless its construct
 
 (1) All length measuring instruments used for trade must be classified into one of the following accuracy classes:
 
-- (a) class I, which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30ag1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30ag2.jpg)”:
-- (b) class II, which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30bg1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30bg2.jpg)”:
-- (c) class III, which must be marked “![Image](373-weights-and-measures-regulations-1999/weightsr30cg1.jpg)” or “![Image](373-weights-and-measures-regulations-1999/weightsr30cg2.jpg)”.
+- (a) class I, which must be marked “![mark I](373-weights-and-measures-regulations-1999/weightsr30ag1.jpg)” or “![mark I](373-weights-and-measures-regulations-1999/weightsr30ag2.jpg)”:
+- (b) class II, which must be marked “![mark II](373-weights-and-measures-regulations-1999/weightsr30bg1.jpg)” or “![mark II](373-weights-and-measures-regulations-1999/weightsr30bg2.jpg)”:
+- (c) class III, which must be marked “![mark III](373-weights-and-measures-regulations-1999/weightsr30cg1.jpg)” or “![mark III](373-weights-and-measures-regulations-1999/weightsr30cg2.jpg)”.
 
 (2) A length measuring instrument used for trade must have its accuracy class clearly marked on it.
 
@@ -1681,10 +1681,10 @@ For the purposes of these regulations, a package is an inadequate package if it 
 
 |  |  |
 | --- | --- |
-|  | ![Image](373-weights-and-measures-regulations-1999/p2440g1.jpg) |
+|  | ![formula](373-weights-and-measures-regulations-1999/p2440g1.jpg) |
 | where— |  |
-| ![Image](373-weights-and-measures-regulations-1999/weightsr84f.jpg) | is the weighted average quantity of the packages in a sample |
-| ![Image](373-weights-and-measures-regulations-1999/p2440g3.jpg) | is the sample mean calculated in accordance with subclause (2) |
+| ![x subscript o symbol](373-weights-and-measures-regulations-1999/weightsr84f.jpg) | is the weighted average quantity of the packages in a sample |
+| ![sample mean symbol](373-weights-and-measures-regulations-1999/p2440g3.jpg) | is the sample mean calculated in accordance with subclause (2) |
 | *s* | is the standard deviation of the sample calculated in accordance with subclause (3) |
 | *c* | is the sample correction factor calculated in accordance with subclause (4). |
 
@@ -1692,9 +1692,9 @@ For the purposes of these regulations, a package is an inadequate package if it 
 
 |  |  |
 | --- | --- |
-|  | ![Image](373-weights-and-measures-regulations-1999/p2440g4.jpg) |
+|  | ![formula](373-weights-and-measures-regulations-1999/p2440g4.jpg) |
 | where— |  |
-| ![Image](373-weights-and-measures-regulations-1999/p2440g3.jpg) | is the sample mean |
+| ![sample mean symbol](373-weights-and-measures-regulations-1999/p2440g3.jpg) | is the sample mean |
 | Σ *x* | is the sum of the quantities of all of the packages in the sample |
 | *n* | is the number of packages in the sample. |
 
@@ -1702,11 +1702,11 @@ For the purposes of these regulations, a package is an inadequate package if it 
 
 |  |  |
 | --- | --- |
-|  | ![Image](373-weights-and-measures-regulations-1999/p2440g5.jpg) |
+|  | ![formula](373-weights-and-measures-regulations-1999/p2440g5.jpg) |
 | where— |  |
 | *s* | is the standard deviation of the sample |
 | *x* | is the quantity of each package in the sample |
-| ![Image](373-weights-and-measures-regulations-1999/p2440g3.jpg) | is the sample mean calculated in accordance with subclause (2) |
+| ![sample mean symbol](373-weights-and-measures-regulations-1999/p2440g3.jpg) | is the sample mean calculated in accordance with subclause (2) |
 | *n* | is the number of packages in the sample. |
 
 (4) The sample correction factor (*c*),—
@@ -1750,6 +1750,22 @@ For the purposes of these regulations, a package is an inadequate package if it 
 
 An offence against any of [regulations 7](#DLM301813), [80](#DLM301934), [84](#DLM301940), and [85](#DLM301961) is an infringement offence.
 
+<a id="DLM6135401"></a>
+
+#### 86A Infringement fees
+
+(1) [Schedule 4A](#DLM6135403) specifies infringement fees for infringement offences that are prescribed in the Act or in these regulations.
+
+(2) The fees specified in the third column of the tables in [Schedule 4A](#DLM6135403) are the infringement fees for offences against the corresponding provisions specified in the first column of the tables.
+
+(3) The descriptions given in the second column of the tables are indications only of the content of the provisions they describe and are not intended to be used in the interpretation of the provisions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86A: inserted, on 23 May 2014, by [regulation 5](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063909) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
+
+</details>
+
 ### Forms
 
 <a id="DLM301965"></a>
@@ -1778,9 +1794,17 @@ A notice of non-compliance under [section 23](../../../act/public/1987/15-weight
 
 <a id="DLM301968"></a>
 
-#### 90 Infringement notices
+#### 90 Infringement notices and reminder notices
 
-An infringement notice issued under [section 32A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102942) of the Act must be in [form 10](#DLM302317) or [form 11](#DLM302323), whichever is applicable.
+(1) An infringement notice issued under [section 32A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102942) of the Act must be in [form 10](#DLM302317).
+
+(2) An infringement reminder notice must be in [form 11](#DLM302323).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90: replaced, on 23 May 2014, by [regulation 6](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063911) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
+
+</details>
 
 ### Revocations
 
@@ -2205,6 +2229,48 @@ In this note, L<sub>m</sub> is the minimum measurable length permitted for that 
 | 5 g and over | 500 | 10 000 | 20 |
 | *Class IIII*<br>5 g and over | 100 | 1 000 | 10 |
 
+<a id="DLM6135403"></a>
+
+## Schedule 4A Infringement fees
+
+[r 86A](#DLM6135401)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 23 May 2014, by [regulation 7](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063913) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
+
+</details>
+
+<a id="DLM6135404"></a>
+
+### Part 1 Offences in Act
+
+| **Section** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [8](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102553) | Failing to comply with prescribed obligation to use metric system of weights and measures | 500 |
+| [10](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102555) | Failing to comply with prescribed obligation to use metric system in advertising goods for sale | 200 |
+| [14](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102560) | Failing to comply with prescribed requirement to—<br>- sell, offer, or expose goods for sale by net weight or measure<br>- send or deliver prescribed invoice or delivery note | 200 |
+| [15](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102561) | Failing to comply with prescribed requirement to count goods offered or exposed for retail sale | 200 |
+| [15A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM5859643) | Failing to comply with prescribed requirement to weigh or measure goods offered or exposed for retail sale | 200 |
+| [16](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102562) | Delivering lesser quantity of goods than purchased where goods sold by weight, measure, or number | 500 |
+| [16A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102564) | Supplying packaged goods where weight, measure, or number is less than that stated on the package or label | 500 |
+| [17](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102576) | Purchaser incorrectly determining weight, measure, or number | 500 |
+| [18](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102577) | Failing to provide seller with statement of true weight, measure, or number | 500 |
+| [21](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102582) | Using for trade, or possessing for use for trade, any weight, measure, or weighing or measuring instrument that is not stamped with prescribed verification mark | 200 |
+| [22B](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM5860100) | Using for trade, or possessing for use for trade, any specified weighing or measuring instrument without current certificate of accuracy | 500 |
+| [24](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102588) | Using for trade, or possessing for use for trade, any false or unjust weight, measure, or weighing or measuring instrument | 500 |
+
+<a id="DLM6135406"></a>
+
+### Part 2 Offences in regulations
+
+| **Regulation** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [7](#DLM301813) | Failing to comply with condition or limitation prescribed in certificate of approval | 200 |
+| [80](#DLM301934) | Selling or exposing for sale any goods or package of food that is not marked as prescribed | 200 |
+| [84](#DLM301940) | Failing to comply with prescribed requirement relating to solid fuel | 200 |
+| [85](#DLM301961) | Using or having in any abattoir a weighing instrument that does not indicate and record the true weight of goods weighed | 200 |
+
 <a id="DLM301993"></a>
 
 ## Schedule 5 Forms
@@ -2249,7 +2315,7 @@ Please receive with this ticket \[*insert description of solid fuel delivered*\]
 
 |  |  |
 | --- | --- |
-|  | Ministry of Consumer Affairs \[*Logo*\]\* |
+|  | Ministry of Business, Innovation, and Employment \[*Logo*\]\* |
 | \[*Photograph of appointee*\] | Certificate of appointment issued under [section 27](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102599), Weights and Measures Act 1987 |
 
 Signature: \[*signature of appointee*\]
@@ -2274,6 +2340,12 @@ as Inspector (*or* Trainee Inspector) of Weights and Measures.
 - (d) seize and detain—
   - (i) weights, measures, and weighing or measuring instruments that do not comply with, or are used in contravention of, the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241):
   - (ii) goods in respect of which an offence against the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241) has been committed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form 2: amended, on 23 May 2014, by [regulation 8(1)](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063914) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
+
+</details>
 
 <a id="DLM301997"></a>
 
@@ -2331,12 +2403,13 @@ The following natural persons will exercise or perform the powers, duties, and f
 
 Unless sooner revoked under [section 30D](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102918) of the Weights and Measures Act 1987, or renewed under [section 30C](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102912) of that Act, this letter of accreditation will expire on \[*insert date*\].
 
-\_\_\_\_ <br>Chief Executive of the <br>Ministry of Economic Development
+\_\_\_\_ <br>Chief Executive of the <br>Ministry of Business, Innovation, and Employment
 
 \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form 4: amended, on 23 May 2014, by [regulation 8(2)](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063914) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 - Schedule 5 form 4: amended, on 7 September 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
@@ -2390,7 +2463,7 @@ The use for trade, or the possession for use for trade, of weights, measures, or
 ###### Notes\*
 
 - (1) This notice must be given immediately to the person in charge of the weight, measure, or weighing or measuring instrument that is found not to be in compliance with the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241) or the Weights and Measures Regulations 1999. If it is not possible or practicable to give the notice to that person, this notice must be attached to the non-complying weight, measure, or weighing or measuring instrument.
-- (2) A copy of this notice must be sent to the chief executive of the Ministry of Economic Development as soon as practicable.
+- (2) A copy of this notice must be sent to the chief executive of the Ministry of Business, Innovation, and Employment as soon as practicable.
 
 |  |
 | --- |
@@ -2398,6 +2471,7 @@ The use for trade, or the possession for use for trade, of weights, measures, or
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form 5: amended, on 23 May 2014, by [regulation 8(2)](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063914) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 - Schedule 5 form 5: amended, on 7 September 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
@@ -2410,7 +2484,7 @@ The use for trade, or the possession for use for trade, of weights, measures, or
 
 |  |  |
 | --- | --- |
-| <br>Ministry of Consumer Affairs | \[*Logo*\]\* |
+| Ministry of Business, Innovation, and Employment | \[*Logo*\]\* |
 
 |  |
 | --- |
@@ -2441,6 +2515,7 @@ A certificate of accuracy in label form may not be issued in respect of—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form 6: amended, on 23 May 2014, by [regulation 8(1)](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063914) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 - Schedule 5 form 6: amended, on 1 April 2010, by [regulation 16(1)](../2009/377-weights-and-measures-amendment-regulations-2009.md#DLM2599025) of the Weights and Measures Amendment Regulations 2009 (SR 2009/377).
 
 </details>
@@ -2490,7 +2565,7 @@ A certificate of accuracy in label form may not be issued in respect of—
 
 |  |  |
 | --- | --- |
-| <br>Ministry of Consumer Affairs | \[*Logo*\]\* |
+| Ministry of Business, Innovation, and Employment | \[*Logo*\]\* |
 
 |  |
 | --- |
@@ -2514,6 +2589,7 @@ This certificate of accuracy expires on \[*insert date*\].
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form 8: amended, on 23 May 2014, by [regulation 8(1)](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063914) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 - Schedule 5 form 8: amended, on 1 April 2010, by [regulation 16(2)](../2009/377-weights-and-measures-amendment-regulations-2009.md#DLM2599025) of the Weights and Measures Amendment Regulations 2009 (SR 2009/377).
 
 </details>
@@ -2556,45 +2632,51 @@ Personal identifier \[*insert personal identifier of person issuing the certific
 
 <a id="DLM302317"></a>
 
-### 10 Form of infringement notice
+### 10 Infringement notice
 
 [r 90](#DLM301968)
 
-###### (Front)
-
-|  |  |
-| --- | --- |
-| Weights and Measures Infringement Notice | Notice No: |
+[Section 32A(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102942), Weights and Measures Act 1987
 
 |  |
 | --- |
-| *Issued under [section 32A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102942), Weights and Measures Act 1987* |
+| (Front page) |
 
-Enforcement Authority: Ministry of Economic Development
+Weights and Measures Infringement Notice No:
 
-**To** \[*full name*\] of \[*full address*\]
+\_\_\_\_
 
-Date of birth:
+**To** \[*full name, full address*\]
+
+Date of birth (if known):\*
+
+Gender (if known):\*
+
+Occupation (if known):\*
+
+Telephone number (if known):\*
+
+|  |
+| --- |
+| \*Not required if the notice is served on a company. |
+
+###### Enforcement authority
+
+Ministry of Business, Innovation, and Employment
+
+\[*Specify address of enforcement authority*\]
 
 ###### Alleged infringement offence
 
-\[*Tick the appropriate box*\]
+You are alleged to have committed an infringement offence against \[*specify provision*\] of the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241)/Weights and Measures Regulations 1999\*.
 
-You are alleged to have committed an infringement offence against
-
-[section 16(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102562)
-
-[section 16(2)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102562)
-
-[section 16A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102564)
-
-[section 17(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102576)
-
-[section 24(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102588)
-
-of the Weights and Measures Act 1987, as follows:
+|  |
+| --- |
+| \*Select one. |
 
 ###### Details of alleged infringement offence
+
+Name or number of inspector who issued notice: \[*specify*\]
 
 Nature of infringement:
 
@@ -2604,124 +2686,149 @@ Date:
 
 Approximate time:
 
-**The fee for this infringement is $500**.
-
-###### Payment of infringement fee
-
-The infringement fee is payable to the chief executive of the Ministry of Economic Development within 28 days after \[*date notice attached to weight, measure, or weighing or measuring instrument, or delivered personally, or posted*\]
-
-The infringement fee may be paid to the chief executive of the Ministry of Economic Development at \[*address at which fee may be paid*\].
-
-Payments by cheque or money order should be crossed “a/c payee”.
-
-Inspector No:
+The fee for this infringement is \$200/\$500\*.
 
 |  |
 | --- |
-| **Important** |
-| **Please read summary of rights printed overleaf** |
+| \*Select one. |
 
-###### (Back)
+###### Payment of infringement fee
 
-###### Summary of rights
+The infringement fee is payable to the Ministry of Business, Innovation, and Employment within 28 days after \[*date notice served*\].
 
-**Note**: If, after reading these notes, you do not understand anything in the notes, you should consult a lawyer immediately.
+Payment is to be made by any of the following methods: \[*specify payment methods and address(es) or place(s) at which fee may be paid or, alternatively, refer to accompanying letter*\].
 
-- (1) This notice sets out 1 or more alleged infringement offences. Each offence that is identified by a number is a separate infringement offence. You may decide what to do in respect of each alleged offence individually, and may act in the same way in respect of all alleged offences or in different ways in respect of different alleged offences, as set out below.
+Please quote the infringement notice number shown above when making payment.
 
-**Note**: If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time to pay arrangement with an informant in respect of an infringement fee payable by you, paragraphs 6(b), 6(c), 7, and 8 below do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+Payments by cheque or money order must be made payable to the Ministry of Business, Innovation, and Employment and marked “a/c payee”.
 
-###### Payments
+\_\_\_\_
 
-- (2) If you pay the infringement fee within 28 days of the issue of this notice, no further action will be taken. Payments may be made at the places indicated on the front of this notice.
+**Important**: Please read the summary of rights printed overleaf.
+
+###### (Back page) \_\_\_\_ Summary of rights
+
+###### Important information
+
+- (1) If, after reading these notes, you do not understand anything in the notes, you should consult a lawyer immediately.
+- (2) This notice sets out 1 alleged infringement offence. If you have received a notice for other alleged infringement offences, you may act in the same way in respect of all alleged offences or in different ways in respect of different alleged offences, as set out below.
+- If you wish to deny the alleged offence, request the cancellation of this notice, request the transfer of this notice to another person, or have a court consider submissions as to penalty or otherwise, follow the directions in paragraph 8.
+- **Note**: If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with the Ministry of Business, Innovation, and Employment in respect of an infringement fee payable by you, paragraphs 8(b), 8(c), 9, and 10 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Payment of infringement fee
+
+- (3) If you pay the infringement fee within 28 days of the service of this notice, no further action will be taken. Payment may be made as specified on the front page of this notice.
+- **Note**: Payment of the infringement fee is not a personal admission of guilt and will not result in the establishment of a criminal record.
 
 ###### Defences
 
-- (3) You have a complete defence against proceedings if the infringement fee has been paid to the \[*enforcement authority*\] at any of the places for payment shown on the front page of this notice before or within 28 days after you have been served with a reminder notice. **Note** that late payment or payment at any other place will not be a defence.
-- (4) If this infringement notice relates to an offence against [section 16A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102564) of the Weights and Measures Act 1987 in the case of a package from a lot of packages containing desiccating goods, you have a defence to proceedings for that offence if you are able to prove that,—
+- (4) You will have a complete defence against proceedings if the infringement fee has been paid to the Ministry of Business, Innovation, and Employment by any of the methods, or at any of the place(s) for payment, indicated on the front page of this notice within 28 days after you have been served with a reminder notice.
+
+  **Note**: Late payment, or payment made at any other place, will not constitute a defence to proceedings in respect of the alleged offence.
+
+- (5) If this infringement notice relates to an offence against [section 14(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102560) of the Weights and Measures Act 1987 in respect of delivery to the purchaser of an invoice or a delivery note showing the true net weight or measure of goods purchased, it is a defence to the proceedings for that offence if you are able to prove that—
+  - (a) you were not the seller of the goods delivered to the purchaser; and
+  - (b) you neither knew, nor might reasonably have been expected to know, nor had any reason to suspect, that the weight or measure stated on the invoice or delivery note was not the true weight or measure of the goods.
+- (6) If this infringement notice relates to an offence against [section 16A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102564) of the Weights and Measures Act 1987 in relation to a package from a lot of packages containing desiccating goods, it is a defence to proceedings for that offence if you are able to prove that,—
   - (a) at all times during the period beginning at the time when the package was made up and ending on the 7th day after the day the package was made up,—
     - (i) the weighted average quantity of any sample taken from the lot of packages, as determined in accordance with the Weights and Measures Regulations 1999, was equal to or exceeded the quantity stated on the package or a label attached to it; and
     - (ii) the number of non-standard packages in any sample taken from the lot of packages was equal to or less than the appropriate number specified for the purpose by those regulations; and
     - (iii) there were no inadequate packages in any sample taken from the lot of packages; or
   - (b) at any time after the close of the period specified in subparagraph (a), a sample taken from the lot contained no inadequate packages.
-- (5) If this infringement notice relates to an offence against [section 24](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102588) of the Weights and Measures Act 1987 (which makes it an offence to use for trade, or have in possession for use in trade, any weight, measure, or weighing or measuring instrument which is false or unjust, even though it is stamped), you have a defence to proceedings for that offence if you are able to prove—
-  - (a) that at the time of the offence there was in force in respect of the weight, measure, or weighing or measuring instrument a certificate of accuracy; and
-  - (b) that you neither knew, nor had any reason to suspect, that the weight, measure, or weighing or measuring instrument was false or unjust.
+- (7) If this infringement notice relates to an offence against [section 24](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102588) of the Weights and Measures Act 1987 (which makes it an offence to use for trade, or have in possession for use in trade, any weight, measure, or weighing or measuring instrument that is false or unjust, even if it is stamped with a verification mark), you have a defence to proceedings for that offence if you are able to prove that—
+  - (a) there was a certificate of accuracy in force at the time of the offence in respect of the weight, measure, or weighing or measuring instrument; and
+  - (b) you neither knew nor had any reason to suspect that the weight, measure, or weighing or measuring instrument was false or unjust.
 
 ###### Further action
 
-- (6) If you wish to—
-  - (a) raise any matter relating to the alleged offence for consideration by the \[*enforcement authority*\]; **or**
-  - (b) deny liability for the offence and request a court hearing (refer to paragraph 7 below); **or**
-  - (c) admit liability for the offence, but wish to have a court consider written submissions as to penalty or otherwise (refer to paragraph 8 below),—
+- (8) You should write to the Ministry of Business, Innovation, and Employment at the address indicated on the front page of this notice if you wish to—
+  - (a) raise any matter relating to the alleged offence for consideration by the Ministry of Business, Innovation, and Employment (including cancellation of this notice or request for transfer of the notice to another person); or
+  - (b) deny liability for the offence and request a court hearing (refer to paragraph 9); or
+  - (c) admit liability for the offence, but wish to have a court consider written submissions as to penalty or otherwise (refer to paragraph 10).
 
-  you should write to the \[*enforcement authority*\] at the address shown on the front page of this notice. Any such letter should be personally signed.
+  You must ensure that your request is received on or before the last day for payment. Any such letter should be personally signed.
 
-- (7) If you deny liability for the offence and request a hearing, the \[*enforcement authority*\] will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless it decides not to start court proceedings).
-- **Note** that if the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
-- (8) If you admit liability for the offence but want the court to consider your submissions as to penalty or otherwise, you should in your letter—
-  - (a) ask for a hearing; **and**
-  - (b) admit the offence; **and**
-  - (c) set out the written submissions you wish to be considered by the court.
+- (9) If you deny liability for the offence and request a hearing, the Ministry of Business, Innovation, and Employment will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless the Ministry decides not to commence court proceedings).
+- **Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
+- (10) If you admit liability for the offence but want the court to consider your submissions as to penalty or otherwise, you should in your letter—
+  - (a) ask for a hearing; and
+  - (b) admit the offence; and
+  - (c) set out the written submissions you wish the court to consider.
 
-The \[*enforcement authority*\] will then file your letter with the court (unless it decides not to commence court proceedings). There is no provision for an oral hearing before the court if you follow this course of action.
+  The Ministry of Business, Innovation, and Employment will then file your letter with the court (unless the Ministry decides not to commence court proceedings). There is no provision for an oral hearing before the court if you follow this course of action.
 
-**Note** that costs will be imposed in addition to any penalty.
+  **Note**: Costs will be imposed in addition to any penalty.
 
-###### Non-payment of fee
+###### Consequences of taking no action
 
-- (9) If you do not pay the infringement fee and do not request a hearing within 28 days after the issue of this notice, you will be served with a reminder notice (unless the \[*enforcement authority*\] decides otherwise).
-- (10) If you do not pay the infringement fee and do not request a hearing within 28 days after being served with the reminder notice, you will become liable to pay **costs in addition to the infringement fee** (unless the \[*enforcement authority*\] decides not to commence proceedings against you).
+- (11) If you do not pay the infringement fee and do not request a hearing within 28 days after the service of this notice, you will be served with a reminder notice (unless the Ministry of Business, Innovation, and Employment decides otherwise).
+- (12) If you do not pay the infringement fee and do not request a hearing within 28 days after being served with the reminder notice, you will become liable to pay costs **in addition to the infringement fee** (unless the Ministry of Business, Innovation, and Employment decides not to commence proceedings against you).
 
 ###### Queries/correspondence
 
-- (11) When writing or making payment, please include—
-  - (a) the date of the infringement; **and**
-  - (b) the infringement notice number; **and**
+- (13) When writing or making payment, please include—
+  - (a) the date of the infringement; and
+  - (b) the infringement notice number; and
   - (c) your address for replies.
+- **Note**: All queries and correspondence regarding this infringement must be directed to the Ministry of Business, Innovation, and Employment at \[*specify address for correspondence or refer to accompanying letter*\].
 
-**Note:** All queries and all correspondence regarding this infringement must be directed to the \[*enforcement authority*\] at the address shown.
+###### Further information
+
+- (14) Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, you should contact a lawyer.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form 10: amended, on 1 April 2010, by [regulation 16(3)](../2009/377-weights-and-measures-amendment-regulations-2009.md#DLM2599025) of the Weights and Measures Amendment Regulations 2009 (SR 2009/377).
-- Schedule 5 form 10: amended, on 10 October 2006, by [regulation 4(a)](../2006/272-weights-and-measures-amendment-regulations-2006.md#DLM407830) of the Weights and Measures Amendment Regulations 2006 (SR 2006/272).
-- Schedule 5 form 10: amended, on 10 October 2006, by [regulation 4(b)](../2006/272-weights-and-measures-amendment-regulations-2006.md#DLM407830) of the Weights and Measures Amendment Regulations 2006 (SR 2006/272).
-- Schedule 5 form 10: amended, on 14 November 2001, by [regulation 4(1)](../2001/305-weights-and-measures-amendment-regulations-2001.md#DLM87047) of the Weights and Measures Amendment Regulations 2001 (SR 2001/305).
-- Schedule 5 form 10: amended, on 14 November 2001, by [regulation 4(2)](../2001/305-weights-and-measures-amendment-regulations-2001.md#DLM87047) of the Weights and Measures Amendment Regulations 2001 (SR 2001/305).
-- Schedule 5 form 10: amended, on 7 September 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Schedule 5 form 10: replaced, on 23 May 2014, by [regulation 8(3)](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063914) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 
 </details>
 
 <a id="DLM302323"></a>
 
-### 11 Form of infringement notice
+### 11 Reminder notice in respect of infringement offence
 
 [r 90](#DLM301968)
 
-###### (Front)
-
-|  |  |
-| --- | --- |
-| Weights and Measures Infringement Notice | Notice No: |
+[Section 32B(4)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102944), Weights and Measures Act 1987
 
 |  |
 | --- |
-| *Issued under [section 32A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102942), Weights and Measures Act 1987* |
+| (Front page) |
 
-Enforcement Authority: Ministry of Economic Development
+Reminder notice No:
 
-**To** \[*full name*\] of \[*full address*\]
+###### Details of person to whom infringement notice issued
 
-Date of birth:
+**To** \[*full name, full address*\]
+
+Date of birth (if known):\*
+
+Gender (if known):\*
+
+Occupation (if known):\*
+
+Telephone number (if known):\*
+
+|  |
+| --- |
+| \*Not required if the notice is served on a company. |
+
+###### Enforcement authority
+
+Ministry of Business, Innovation, and Employment
+
+\[*Specify address of enforcement authority*\]
 
 ###### Alleged infringement offence
 
-\[*Fill in appropriate blank*\]
+You are alleged to have committed an infringement offence against \[*specify provision*\] of the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241)/Weights and Measures Regulations 1999\*.
 
-You are alleged to have committed an infringement offence against section  \_\_\_\_  of the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241), or regulation  \_\_\_\_  of the Weights and Measures Regulations 1999, as follows:
+|  |
+| --- |
+| \*Select one. |
 
 ###### Details of alleged infringement offence
+
+Name or number of inspector who issued notice: \[*specify name or number*\]
 
 Nature of infringement:
 
@@ -2731,83 +2838,124 @@ Date:
 
 Approximate time:
 
-**The fee for this infringement is $200**.
-
-###### Payment of infringement fee
-
-The infringement fee is payable to the chief executive of the Ministry of Economic Development within 28 days after \[*date notice attached to weight, measure, or weighing or measuring instrument, or delivered personally, or posted*\]
-
-The infringement fee may be paid to the chief executive of the Ministry of Economic Development at \[*address at which fee may be paid*\].
-
-Payments by cheque or money order should be crossed “a/c payee”.
-
-Inspector No:
+The fee for this infringement is \$200/\$500\*.
 
 |  |
 | --- |
-| **Important** |
-| **Please read summary of rights printed overleaf** |
+| \*Select one. |
 
-###### (Back)
+###### Service details
 
-###### Summary of rights
+(*To be provided for filing in court*.)
 
-**Note**: If, after reading these notes, you do not understand anything in the notes, you should consult a lawyer immediately.
+Infringement notice served by \[*method of service*\] on \[*date of service*\]
 
-- (1) This notice sets out 1 or more alleged infringement offences. Each offence that is identified by a number is a separate infringement offence. You may decide what to do in respect of each alleged offence individually, and may act in the same way in respect of all alleged offences or in different ways in respect of different alleged offences, as set out below.
+Reminder notice served by \[*method of service*\] on \[*date of service*\]
 
-**Note**: If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time to pay arrangement with an informant in respect of an infringement fee payable by you, paragraphs 5(b), 5(c), 6, and 7 below do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+Address at which reminder notice served: \[*insert full address or, if notice sent electronically, electronic address at which notice served*\]
 
-###### Payments
+The last date for payment is \[*date*\], being 28 days after the date of service recorded on this notice.
 
-- (2) If you pay the infringement fee within 28 days of the issue of this notice, no further action will be taken. Payments may be made at the places indicated on the front of this notice.
+###### Infringement fee
+
+The infringement fee for this offence is \$200/\$500\*.
+
+|  |
+| --- |
+| \*Select one. |
+
+Amount of infringement fee unpaid: $\[*amount*\]
+
+**Total payable**: $\[amount\]
+
+###### Procedure for payment of infringement fee
+
+Payment is to be made to the Ministry of Business, Innovation, and Employment by any of the following methods: \[*specify payment methods and address(es) or place(s) at which fee may be paid or, alternatively, refer to accompanying letter*\].
+
+Please quote the infringement notice number shown above when making payment.
+
+Payments by cheque or money order should be made payable to the Ministry of Business, Innovation, and Employment and marked “a/c payee”.
+
+\_\_\_\_
+
+**Important**: Please read the notes to defendant printed overleaf.
+
+###### (Back page) \_\_\_\_ Notes to defendant
+
+###### Important information
+
+- (1) If, after reading these notes, you do not understand anything in the notes, you should consult a lawyer immediately.
+- (2) If you wish to deny the alleged offence, request the cancellation of this notice, request the transfer of this notice to another person, or have a court consider submissions as to penalty or otherwise, follow the directions in paragraph 10.
+- **Note**: If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with the Ministry of Business, Innovation, and Employment in respect of an infringement fee payable by you, paragraphs 10(b), 10(c), 11, and 12 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Final due date
+
+- (3) The due date for payment of the infringement fee was \[*specify date*\]. By that date, payment was not received (or payment was not received in full) and you had not requested a hearing.
+- (4) The final due date is now \[*specify date*\], which is 28 days after the day on which this notice was served on you.
+
+###### Payment of infringement fee
+
+- (5) If you pay the infringement fee within 28 days after the service of this notice, no further action will be taken against you. Payments may be made as indicated on the front page of this notice and must be received on or before the final due date.
+- **Note**: Payment of the infringement fee is not a personal admission of guilt and will not result in the establishment of a criminal record.
 
 ###### Defences
 
-- (3) You have a complete defence against proceedings if the infringement fee has been paid to the \[*enforcement authority*\] at any of the places for payment shown on the front page of this notice before or within 28 days after you have been served with a reminder notice. **Note** that late payment or payment at any other place will not be a defence.
-- (4) If this infringement notice relates to an offence against [section 14(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102560) of the Weights and Measures Act 1987 in respect of the delivering or sending to the purchaser an invoice or delivery note showing the true net weight or measure of those goods, you have a defence to the proceedings for that offence if you are able to prove that—
+- (6) You will have a complete defence against proceedings if you can show the infringement fee has been paid to the Ministry of Business, Innovation, and Employment at any of the place(s) for payment indicated on the front page of this notice before or within 28 days after you were served with this reminder notice.
+
+  **Note**: Late payment, or payment made at any other place, will not constitute a defence to proceedings in respect of the alleged offence.
+
+- (7) If this reminder notice relates to an offence against [section 14(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102560) of the Weights and Measures Act 1987 in respect of delivery to the purchaser of an invoice or a delivery note showing the true net weight or measure of goods purchased, it is a defence to the proceedings for that offence if you are able to prove that—
   - (a) you were not the seller of the goods delivered to the purchaser; and
-  - (b) you neither knew, nor might reasonably have been expected to know, nor had any reason to suspect, that the weight or measure stated on the invoice or delivery note was not the true weight or measure of the goods.
+  - (b) you neither knew nor might reasonably have been expected to know, nor had any reason to suspect, that the weight or measure stated on the invoice or delivery note was not the true weight or measure of the goods.
+- (8) If this reminder notice relates to an offence against [section 16A](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102564) of the Weights and Measures Act 1987 in relation to a package from a lot of packages containing desiccating goods, it is a defence to proceedings for that offence if you are able to prove that,—
+  - (a) at all times during the period beginning at the time when the package was made up and ending on the 7th day after the day the package was made up,—
+    - (i) the weighted average quantity of any sample taken from the lot of packages, as determined in accordance with the [Weights and Measures Regulations 1999](#DLM301527), was equal to or exceeded the quantity stated on the package or a label attached to it; and
+    - (ii) the number of non-standard packages in any sample taken from the lot of packages was equal to or less than the appropriate number specified for the purpose by those regulations; and
+    - (iii) there were no inadequate packages in any sample taken from the lot of packages; or
+  - (b) at any time after the close of the period specified in subparagraph (a), a sample taken from the lot contained no inadequate packages.
+- (9) If this reminder notice relates to an offence against [section 24](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102588) of the Weights and Measures Act 1987 (which makes it an offence to use for trade, or have in possession for use in trade, any weight, measure, or weighing or measuring instrument that is false or unjust, even if it is stamped with a verification mark), you have a defence to proceedings for that offence if you are able to prove that—
+  - (a) there was a certificate of accuracy in force at the time of the offence in respect of the weight, measure, or weighing or measuring instrument; and
+  - (b) you neither knew nor had any reason to suspect that the weight, measure, or weighing or measuring instrument was false or unjust.
 
 ###### Further action
 
-- (5) If you wish to—
-  - (a) raise any matter relating to the alleged offence for consideration by the \[*enforcement authority*\]; **or**
-  - (b) deny liability for the offence and request a court hearing (refer to paragraph 6 below); **or**
-  - (c) admit liability for the offence, but wish to have a court consider written submissions as to penalty or otherwise (refer to paragraph 7 below),—
+- (10) You should write to the Ministry of Business, Innovation, and Employment at the address indicated on the front page of this notice if you wish to—
+  - (a) raise any matter relating to the alleged offence for consideration by the Ministry of Business, Innovation, and Employment (including cancellation of this notice or request for transfer of the notice to another person); or
+  - (b) deny liability for the offence and request a court hearing (refer to paragraph 11); or
+  - (c) admit liability for the offence, but wish to have a court consider written submissions as to penalty or otherwise (refer to paragraph 12).
 
-  you should write to the \[*enforcement authority*\] at the address shown on the front page of this notice. Any such letter should be personally signed.
+  You must ensure that your request is received on or before the last day for payment. Any such letter should be personally signed.
 
-- (6) If you deny liability for the offence and request a hearing, the \[*enforcement authority*\] will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless it decides not to start court proceedings).
-- **Note** that if the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
-- (7) If you admit liability for the offence but want the court to consider your submissions as to penalty or otherwise, you should in your letter—
-  - (a) ask for a hearing; **and**
-  - (b) admit the offence; **and**
-  - (c) set out the written submissions you wish to be considered by the court.
+- (11) If you deny liability for the offence and request a hearing, the Ministry of Business, Innovation, and Employment will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless the Ministry decides not to commence court proceedings).
+- **Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
+- (12) If you admit liability for the offence but want the court to consider your submissions as to penalty or otherwise, you should in your letter—
+  - (a) ask for a hearing; and
+  - (b) admit the offence; and
+  - (c) set out the written submissions you wish the court to consider.
 
-The \[*enforcement authority*\] will then file your letter with the court (unless it decides not to commence court proceedings). There is no provision for an oral hearing before the court if you follow this course of action.
+  The Ministry of Business, Innovation, and Employment will then file your letter with the court (unless the Ministry decides not to commence court proceedings). There is no provision for an oral hearing before the court if you follow this course of action.
 
-**Note** that costs will be imposed in addition to any penalty.
+  **Note**: Costs will be imposed in addition to any penalty.
 
-###### Non-payment of fee
+###### Consequences of taking no action
 
-- (8) If you do not pay the infringement fee and do not request a hearing within 28 days after the issue of this notice you will be served with a reminder notice (unless the \[*enforcement authority*\] decides otherwise).
-- (9) If you do not pay the infringement fee and do not request a hearing within 28 days after being served with the reminder notice, you will become liable to pay **costs in addition to the infringement fee** (unless the \[*enforcement authority*\] decides not to commence proceedings against you).
+- (13) If you do not pay the infringement fee and do not request a hearing within 28 days after the service of this notice, you will become liable to pay costs **in addition to the infringement fee** (unless the Ministry of Business, Innovation, and Employment decides not to commence proceedings against you).
 
 ###### Queries/correspondence
 
-- (10) When writing or making payment, please include—
-  - (a) the date of the infringement; **and**
-  - (b) the infringement notice number; **and**
+- (14) When writing or making payment, please include—
+  - (a) the date of the infringement; and
+  - (b) the infringement notice number; and
   - (c) your address for replies.
+- **Note**: All queries and correspondence regarding this infringement must be directed to the Ministry of Business, Innovation, and Employment \[*specify address for correspondence or refer to accompanying letter*\].
 
-**Note: All queries and all correspondence regarding this infringement must be directed to the \[enforcement authority\] at the address shown.**
+###### Further information
+
+- (15) Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, you should contact a lawyer.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form 11: amended, on 10 October 2006, by [regulation 4(a)](../2006/272-weights-and-measures-amendment-regulations-2006.md#DLM407830) of the Weights and Measures Amendment Regulations 2006 (SR 2006/272).
-- Schedule 5 form 11: amended, on 10 October 2006, by [regulation 4(b)](../2006/272-weights-and-measures-amendment-regulations-2006.md#DLM407830) of the Weights and Measures Amendment Regulations 2006 (SR 2006/272).
-- Schedule 5 form 11: amended, on 7 September 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Schedule 5 form 11: replaced, on 23 May 2014, by [regulation 8(3)](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063914) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 
 </details>
 
@@ -2844,7 +2992,7 @@ The \[*enforcement authority*\] will then file your letter with the court (unles
 - (b) the stamping of measuring equipment:
 - (c) the issuing of certificates of accuracy
 
-**management representative** means the person nominated in accordance with clause 4
+**management representative** means the person nominated in accordance with [clause 4](#DLM301808)
 
 **measuring equipment** means weights, measures, and weighing or measuring instruments
 
@@ -3039,7 +3187,7 @@ Every accredited person must ensure that all measuring equipment under that accr
 
 ### Table 1 Lots and sampling characteristics
 
-| **Column 1**<br>**Number of packages in the lot of packages** | **Column 2**<br>**Minimum sample size** | **Column 3**<br>**Sample correction factor** ***(c)*** | **Column 4**<br>**Number of non- standard packages permitted in a sample** |
+| **Column 1**<br>**Number of packages in the lot of packages** | **Column 2**<br>**Minimum sample size** | **Column 3**<br>**Sample correction factor** ***(c)*** | **Column 4**<br>**Number of non-standard packages permitted in a sample** |
 | --- | --- | --- | --- |
 | 2 | 2 | 0 | 0 |
 | 3 | 3 | 0 | 0 |
@@ -3101,7 +3249,7 @@ Every accredited person must ensure that all measuring equipment under that accr
 | 45–63 | 5 |
 | 64–83 | 6 |
 | 84–100 | 7 |
-| More than 100 | ![Image](373-weights-and-measures-regulations-1999/weightssch7ag1.jpg) |
+| More than 100 | ![formula](373-weights-and-measures-regulations-1999/weightssch7ag1.jpg) |
 | **Note**: For the purposes of the formula set out in column 2 (in the case of a sample size of more than 100),—<br>- (a) *n* is the sample size; and<br>- (b) the amount calculated in accordance with the formula must be rounded up to the nearest whole number. |  |
 
 <a id="DLM2849317"></a>
@@ -3112,13 +3260,13 @@ Every accredited person must ensure that all measuring equipment under that accr
 | --- | --- |
 | **Column 1** | **Column 2** |
 | **Number of packages in**<br>**the lot of packages** | **Sample correction factor** **(c)** |
-| 13–39 | ![Image](373-weights-and-measures-regulations-1999/p2445g1.jpg) |
-| 40–79 | ![Image](373-weights-and-measures-regulations-1999/p2445g2.jpg) |
-| 80–149 | ![Image](373-weights-and-measures-regulations-1999/p2445g3.jpg) |
-| 150–399 | ![Image](373-weights-and-measures-regulations-1999/p2445g4.jpg) |
-| 400–4 000 | ![Image](373-weights-and-measures-regulations-1999/p2445g5.jpg) |
-| More than 4 000 | ![Image](373-weights-and-measures-regulations-1999/p2445g6.jpg) |
-| **Note**: For the purposes of the formulas included in this table,—<br>- (a) *n* is the sample size; and<br>- (b) *t* is the amount calculated in accordance with the following formula:<br>![Image](373-weights-and-measures-regulations-1999/weightssch7ag2.jpg)<br>- (where *n* is the sample size). |  |
+| 13–39 | ![formula](373-weights-and-measures-regulations-1999/p2445g1.jpg) |
+| 40–79 | ![formula](373-weights-and-measures-regulations-1999/p2445g2.jpg) |
+| 80–149 | ![formula](373-weights-and-measures-regulations-1999/p2445g3.jpg) |
+| 150–399 | ![formula](373-weights-and-measures-regulations-1999/p2445g4.jpg) |
+| 400–4 000 | ![formula](373-weights-and-measures-regulations-1999/p2445g5.jpg) |
+| More than 4 000 | ![formula](373-weights-and-measures-regulations-1999/p2445g6.jpg) |
+| **Note**: For the purposes of the formulas included in this table,—<br>- (a) *n* is the sample size; and<br>- (b) *t* is the amount calculated in accordance with the following formula:<br>![formula](373-weights-and-measures-regulations-1999/weightssch7ag2.jpg)<br>- (where *n* is the sample size). |  |
 
 <a id="DLM302369"></a>
 
@@ -3148,54 +3296,27 @@ Every accredited person must ensure that all measuring equipment under that accr
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 October 1999.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Weights and Measures Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Weights and Measures Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Weights and Measures Amendment Regulations 2014](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063900) (LI 2014/136)
 
 [Weights and Measures Amendment Regulations 2012](../2012/246-weights-and-measures-amendment-regulations-2012.md#DLM4686989) (SR 2012/246)
 
@@ -3206,8 +3327,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 26(2)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404081)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857)
-
-[Weights and Measures Amendment Regulations 2006](../2006/272-weights-and-measures-amendment-regulations-2006.md#DLM407821) (SR 2006/272)
 
 [Weights and Measures Amendment Regulations 2003](../2003/243-weights-and-measures-amendment-regulations-2003.md#DLM211177) (SR 2003/243)
 
