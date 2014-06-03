@@ -9,15 +9,15 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2014-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 3 June 2014
 
 **Assent:** 4 August 1908
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -3650,10 +3650,10 @@ then, after the commencement of that Act,—
 
 - (c) the court shall continue to have jurisdiction to grant that relief or remedy or to do that thing; but
 - (d) the court shall not issue any such writ; and
-- (e) the court shall grant that relief or remedy or do that thing by way of judgment or order under this Act and the [High Court Rules](#DLM147655); and
-- (f) proceedings for that relief or remedy or for the doing of that thing shall be in accordance with this Act and the [High Court Rules](#DLM147655).
+- (e) the court shall grant that relief or remedy or do that thing by way of judgment or order under this Act and the [High Court Rules](#DLM147653); and
+- (f) proceedings for that relief or remedy or for the doing of that thing shall be in accordance with this Act and the [High Court Rules](#DLM147653).
 
-(2) Subject to the [High Court Rules](#DLM147655), this section does not apply to—
+(2) Subject to the [High Court Rules](#DLM147653), this section does not apply to—
 
 - (a) the writ of habeas corpus; or
 - (b) any writ of execution for the enforcement of a judgment or order of the court; or
@@ -3969,7 +3969,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means the [Judicature Act 1908](#DLM144692)
+**Act** means the Judicature Act 1908
 
 **address for service**, in relation to a party, means the address of a place in New Zealand at which a document may be left for that party, or to which it may be sent by post to that party, under these rules or, if the party is a defendant as defined in [section 4(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
@@ -9223,7 +9223,7 @@ When an application is made under [rule 7.69](#DLM1818935), a Judge may give any
 (3) Subclause (1) does not apply to—
 
 - (a) an application for an interim payment under [subpart 5](#DLM1818932):
-- (b) an application for discovery under [subpart 3](#DLM1818973) of Part 8:
+- (b) an application for discovery under [subpart 3](#DLM4266214) of Part 8:
 - (c) an application in relation to evidence under [Part 9](#DLM1819011):
 - (d) an application for a freezing order under [Part 32](#DLM1820047).
 
@@ -11183,13 +11183,14 @@ In [rules 9.59 to 9.67](#DLM1819086), unless the context otherwise requires, ter
 
 (4) The file relating to an application must be kept separate from the file relating to the proceeding to which the subpoena relates.
 
-(5) As provided in [rule 3.11](#DLM1818600), no document relating to an application under this rule may be searched, inspected, or copied without the leave of a Judge.
+(5) As provided in [rule 3.12(4)](#DLM1818602), no document relating to an application under this rule may be searched, inspected, or copied without the leave of a Judge.
 
 1908 No 89 Schedule 2 r 502C
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 9.60(2)(c): amended, on 11 October 2013, by [rule 17](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502019) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 9.60(5): amended, on 3 June 2014, by [rule 4](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039939) of the High Court Amendment Rules 2014 (LI 2014/127).
 - Schedule 2 rule 9.60(5): amended, on 12 June 2009, by [rule 5](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034214) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
@@ -12523,11 +12524,12 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 #### 12.5 Service out of New Zealand
 
-A plaintiff who makes an application under [rule 12.2](#DLM1819197) or [12.3](#DLM1819198) must serve the documents referred to in rule 12.4(4) on a defendant who is overseas not less than 25 days before the date for hearing the application.
+A plaintiff who makes an application under [rule 12.2](#DLM1819197) or [12.3](#DLM1819198) must serve the documents referred to in [rule 12.4(4)](#DLM1819199) on a defendant who is overseas not less than 25 working days before the date for hearing the application.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 12.5: replaced, on 11 November 2013, by [rule 19](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618655) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 12.5: amended, on 3 June 2014, by [rule 5](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039940) of the High Court Amendment Rules 2014 (LI 2014/127).
 
 </details>
 
@@ -13267,7 +13269,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 
 (1) This rule applies if, or to the extent that, the defendant does not file a statement of defence within the number of working days required by the notice of proceeding, and the plaintiff seeks judgment by default for other than a liquidated demand.
 
-(2) The proceeding must be listed for formal proof.
+(2) The proceeding must be listed for formal proof and no notice is required to be given to the defendant.
 
 (3) After a proceeding is listed for a formal proof hearing, no statement of defence may be filed without the leave of a Judge granted on the ground that there will or may be a miscarriage of justice if judgment by default is entered, and on such terms as to time or otherwise as the Judge thinks just.
 
@@ -13280,6 +13282,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 15.9: replaced, on 4 February 2013, by [rule 21](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895542) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 15.9(2): amended, on 3 June 2014, by [rule 6](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039941) of the High Court Amendment Rules 2014 (LI 2014/127).
 
 </details>
 
@@ -19695,7 +19698,15 @@ At the same time as the originating application is filed, the plaintiff must fil
 - (c) disposed of in accordance with [Part 19](#DLM1819485); and
 - (d) determined at the same time as the plaintiff’s application to enforce the award by entry as a judgment.
 
+(5) To avoid doubt, an application under this rule is concerned with the recognition or enforcement of an award and not with any question of law arising out of the award that may be determined by the court or the Court of Appeal under [clause 5](../1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 of the Act.
+
 1908 No 89 Schedule 2 r 901
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 26.27(5): inserted, on 3 June 2014, by [rule 14](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039951) of the High Court Amendment Rules 2014 (LI 2014/127).
+
+</details>
 
 <a id="DLM1819889"></a>
 
@@ -22493,6 +22504,8 @@ Since you are resident outside New Zealand you are further notified that—
 - The appearance is not treated as a submission to the jurisdiction of the court.
 - (8) If you want to dispute the jurisdiction of the High Court or to defend the plaintiff’s claim, you should either directly, or through a qualified legal adviser in the place where you are, send written authority (by fax or email) to a solicitor in New Zealand to act for you.
 
+**Note**: This form should not be used if the defendant is to be served in Australia under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010. Use instead the information that [section 15](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335) of that Act requires to be served on the defendant (*see* [form 1](../../../secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500338) of the Schedule of the Trans-Tasman Proceedings Regulations and Rules 2013).
+
 Date:
 
 Signature:
@@ -22505,6 +22518,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Schedule 1 form G 6: amended, on 3 June 2014, by [rule 15](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039952) of the High Court Amendment Rules 2014 (LI 2014/127).
 - Schedule 2 Schedule 1 form G 6: amended, on 1 January 2011, by [rule 25](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329049) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
@@ -23892,14 +23906,14 @@ Signature:
 
 ### G 36 Notice to admit facts
 
-[r 8.14(2)](#DLM1818971)
+[r 8.14(2)](#DLM4266208)
 
 **To** \[*name of party required to admit facts*\]
 
 ###### This document notifies you that—
 
 - (1) The party giving notice, \[*name of party giving notice*\], requires you to admit the facts set out in paragraph 4 of this notice. The admissions are for the purpose of this proceeding only.
-- (2) The requirement is made under [rule 8.14](#DLM1818971) of the High Court Rules.
+- (2) The requirement is made under [rule 8.14](#DLM4266208) of the High Court Rules.
 - (3) If you refuse or neglect to admit the facts within 5 working days after the day on which you are served with this notice, you will have to pay the costs of proving the facts, unless a Judge orders otherwise.
 - (4) The facts that you are required to admit are as follows: \[*specify facts party is required to admit, numbering them if more than 1.*\]
 
@@ -30088,13 +30102,15 @@ This is a reprint of the Judicature Act 1908 that incorporates all the amendment
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Amendment Rules 2014](../../../secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md#DLM6039932) (LI 2014/127)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
