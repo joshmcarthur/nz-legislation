@@ -9,15 +9,15 @@ assent: "1981-10-14"
 
 # Food Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 7 June 2014
 
 **Assent:** 14 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -589,7 +589,7 @@ If the Director-General proposes to refuse to grant an exemption, the Director-G
 
 #### 8J Duration of exemption
 
-(1) The Director-General may specify in any exemption granted under [section 8F](#DLM49945)  that the exemption is to have effect indefinitely or for a stated period.
+(1) The Director-General may specify in any exemption granted under [section 8F](#DLM49945) that the exemption is to have effect indefinitely or for a stated period.
 
 (2) Every exemption granted under [section 8F](#DLM49945)—
 
@@ -3214,7 +3214,7 @@ shall, unless he proves the contrary, be deemed to have so manufactured, importe
 
 #### 35 Courts may order withdrawal of goods from circulation
 
-(1) If any person who manufactures, packs, or imports foods of any description, or appliances of any kind, is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182)  in respect of food of that description, or appliances of that kind, the court may in its discretion order that person to withdraw from sale all food of that description, or appliances of that kind, until the matter in relation to which the offence was committed has been remedied.
+(1) If any person who manufactures, packs, or imports foods of any description, or appliances of any kind, is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182) in respect of food of that description, or appliances of that kind, the court may in its discretion order that person to withdraw from sale all food of that description, or appliances of that kind, until the matter in relation to which the offence was committed has been remedied.
 
 (2) If the court makes an order under subsection (1), the Director-General shall cause particulars of the order and of the offence in relation to which the order was made to be published in the *Gazette*; and thereupon every distributor, wholesaler, or retailer who has possession of any food of the same description, or appliances of the same kind, that are packed and labelled in the same way as the food or appliances in relation to which the offence was committed shall withdraw them from sale, and may—
 
@@ -3255,11 +3255,13 @@ shall, unless he proves the contrary, be deemed to have so manufactured, importe
 
 #### 37 Statements by Director-General
 
-(1) The Director-General may from time to time, for the purpose of protecting the public, publish statements relating to any food or appliance, or to any matter contained or implied in advertisements, either generally or in any particular advertisement or class or classes of advertisements, relating to any food or appliance.
+<details><summary>Amendment history</summary>
 
-(2) Every statement published under this section shall be protected by qualified privilege.
+- Section 37: repealed, on 7 June 2014, by [section 420(1)](../2014/32-food-act-2014.md#DLM2996583) of the Food Act 2014 (2014 No 32).
 
-1969 No 7 s 42; 1979 No 27 s 77
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM51334"></a>
 
@@ -3287,11 +3289,13 @@ No person who does any act in pursuance or intended pursuance of any of the func
 
 #### 40 Recall of food
 
-(1) The Minister may, for the purpose of protecting the public, issue to any importer, manufacturer, or seller of food, an order directing the recall of any food or appliance, or requiring the destruction or denaturing of any food that is unsound or unfit for human consumption or is damaged or deteriorated or perished, or that is contaminated with any poisonous, deleterious, or injurious substance.
+<details><summary>Amendment history</summary>
 
-(2) The importer, manufacturer, or seller shall, on receipt of the recall order, advise the Minister of the details of the manner in which he proposes to comply with the order, and shall give written notice to the Minister when the recall has been completed.
+- Section 40: repealed, on 7 June 2014, by [section 420(1)](../2014/32-food-act-2014.md#DLM2996583) of the Food Act 2014 (2014 No 32).
 
-(3) Every person commits an offence against this Act who fails to comply in any respect with any of the provisions of this section or any order issued under this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM51338"></a>
 
@@ -3448,13 +3452,15 @@ This is a reprint of the Food Act 1981 that incorporates all the amendments to t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Act 2014 (2014 No 32): [section 420(1)](../2014/32-food-act-2014.md#DLM2996583)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
