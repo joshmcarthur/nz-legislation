@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 7 June 2014
 
 **Assent:** 14 October 1999
 
@@ -1069,10 +1069,15 @@ A security agreement may provide for security interests in after-acquired proper
 
 #### 44 Attachment of security interests in after-acquired property
 
-A security interest in after-acquired property attaches without specific appropriation by the debtor, unless the after-acquired property is consumer goods where—
+(1) A security interest in after-acquired property attaches without specific appropriation by the debtor, unless the after-acquired property is consumer goods where—
 
 - (a) those consumer goods are not an accession or do not replace the collateral described in the security agreement; or
 - (b) the security interest in those consumer goods is not a purchase money security interest.
+
+(2) However, in relation to an appropriation of after-acquired property that is consumer goods, such appropriation—
+
+- (a) must be made by the debtor, either personally or by the debtor's agent; and
+- (b) cannot be made by the creditor acting as the debtor's attorney or agent.
 
 **Example**
 
@@ -1085,6 +1090,12 @@ After the security agreement has been entered into, person B purchases a compute
 Person A's security interest in person B's computer attaches when person B buys the computer.
 
 Personal Property Security Act 1993 s 13(1) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(2): inserted, on 7 June 2014, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 ### Proceeds
 
@@ -4396,6 +4407,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
