@@ -9,17 +9,17 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 7 June 2014
 
 **Assent:** 17 October 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -603,7 +603,7 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 <details><summary>Amendment history</summary>
 
-- Section 32(1)(a): amended, on 4 June 2005, by [section 76](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351724) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 32(1)(a): amended, on 4 June 2005, by section 76 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 
 </details>
 
@@ -662,7 +662,7 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 <details><summary>Amendment history</summary>
 
-- Section 33A: inserted, on 4 June 2005, by [section 77](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351725) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 33A: inserted, on 4 June 2005, by section 77 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 
 </details>
 
@@ -987,6 +987,97 @@ Law enforcement agencies that hold property of a person (other than an offender)
 
 1987 No 173 s 7
 
+### Code for victims
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 June 2014, by [section 30](../2014/35-victims-rights-amendment-act-2014.md#DLM3942692) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6152101"></a>
+
+#### 51A Interpretation
+
+In [sections 51B to 51E](#DLM6152106),—
+
+**code** means the code for victims
+
+**Minister** means the Minister of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 51A: inserted, on 7 June 2014, by [section 30](../2014/35-victims-rights-amendment-act-2014.md#DLM3942692) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6152106"></a>
+
+#### 51B Secretary to prepare code
+
+(1) As soon as practicable after the commencement of this section, the Secretary must prepare a code.
+
+(2) The purpose of the code is to make available to victims information that is consistent with this Act and any other Act about—
+
+- (a) the rights of victims; and
+- (b) the services available to victims from government agencies and other organisations; and
+- (c) the duties and responsibilities of government agencies when dealing with victims.
+
+(3) In preparing the code, the Secretary—
+
+- (a) must consult the government agencies that provide services to victims; and
+- (b) may consult any persons or representatives of persons as the Secretary considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 51B: inserted, on 7 June 2014, by [section 30](../2014/35-victims-rights-amendment-act-2014.md#DLM3942692) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6152107"></a>
+
+#### 51C Code to be approved by Minister
+
+A code prepared under [section 51B](#DLM6152106) does not have any effect for the purposes of this Act until—
+
+- (a) it has been submitted to the Minister; and
+- (b) the Minister, after being satisfied that appropriate consultation has been carried out under [section 51B(3)](#DLM6152106), has approved and signed the code.
+
+<details><summary>Amendment history</summary>
+
+- Section 51C: inserted, on 7 June 2014, by [section 30](../2014/35-victims-rights-amendment-act-2014.md#DLM3942692) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6152108"></a>
+
+#### 51D Publication of code
+
+(1) As soon as practicable after the code has been approved by the Minister, the Secretary must notify the approval of the code in the *Gazette*.
+
+(2) The Secretary must—
+
+- (a) promote awareness of the code in a variety of communications media; and
+- (b) make copies of the code accessible to members of the public (whether electronically or otherwise).
+
+<details><summary>Amendment history</summary>
+
+- Section 51D: inserted, on 7 June 2014, by [section 30](../2014/35-victims-rights-amendment-act-2014.md#DLM3942692) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="DLM6152109"></a>
+
+#### 51E Amendment to code
+
+The Secretary may at any time amend the code in the manner provided in [sections 51B to 51D](#DLM6152106), except that consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
+
+<details><summary>Amendment history</summary>
+
+- Section 51E: inserted, on 7 June 2014, by [section 30](../2014/35-victims-rights-amendment-act-2014.md#DLM3942692) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
 ### Director-General of Health may delegate duties under Act
 
 <a id="DLM158557"></a>
@@ -1116,50 +1207,23 @@ This Act amends the Victims' Rights Act 2002.
 
 A victim impact statement may be submitted under section 21A of the principal Act (as inserted by section 6 of this Act) even if it was prepared before the date on which section 6 came into force.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Victims' Rights Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Victims' Rights Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Victims’ Rights Amendment Act 2014](../2014/35-victims-rights-amendment-act-2014.md#DLM3942602) (2014 No 35)
 
 [Victims' Rights Amendment Act 2011](../2011/95-victims-rights-amendment-act-2011.md#DLM4059504) (2011 No 95)
 
@@ -1177,7 +1241,7 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
-Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): [sections 76](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351724), [77](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351725)
+Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): sections 76, 77
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
