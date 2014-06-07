@@ -9,15 +9,15 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 7 June 2014
 
 **Assent:** 13 October 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -2282,19 +2282,45 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing any class of credit contract that is exempted from being a consumer credit contract and the terms and conditions (if any) applying to the exemption:
+- (ab) exempting any credit contract or other agreement or class of credit contract or other agreement from the application of any provision or provisions of this Act, and prescribing the terms and conditions (if any) of the exemption:
+- (ac) prescribing matters for the purposes of [section 19(1)(i)](#DLM212760), including what warning and other information must be contained, how the warning and information must be presented, how amounts or other matters are calculated or determined, and the circumstances (if any) in which the warning or information is not required:
 - (b) prescribing any other information that must be disclosed under [section 22](#DLM212764) or [section 23](#DLM212765) or [section 26](#DLM212769):
 - (c) prescribing, for the purposes of [section 23](#DLM212765) or [section 26](#DLM212769), any alternative publication requirements in relation to disclosing a change to the amount of an interest rate or a change to the amount of any fee or charge payable:
-- (d) prescribing any class of change to a matter for which disclosure under [section 23](#DLM212765) is not required:
-- (e) prescribing model disclosure statements that comply with [section 32](#DLM212777), and the terms and conditions on which the model disclosure statements may be used:
+- (d) prescribing any class of change to a matter to which [section 23(5)](#DLM212765) applies:
+- (da) prescribing circumstances for the purposes of section 26A(3):
+- (db) prescribing matters for the purposes of [section 32(1)(ba)](#DLM212777), including prescribing—
+  - (i) 1 or more forms:
+  - (ii) when a form must be used:
+  - (iii) information or warnings that must be included in the form that are in addition to the key information set out in [Schedule 1](#DLM213543) or other information required by this Act:
+- (dc) prescribing the particular matters required to meet all or any of the requirements under this Act for publication, disclosure, notice, or other provision of information:
+- (dd) prescribing the form of statements that must be used to meet all or any of the requirements under this Act for publication, disclosure, notice, or other provision of information:
+- (de) prescribing how the information to be disclosed must be presented, including, but not limited to, requirements as to the precise manner of disclosure:
+- (e) prescribing model disclosure statements for the purposes of [section 34](#DLM212779) that comply with [section 32](#DLM212777), and the terms and conditions on which the model disclosure statements may be used:
 - (f) prescribing, for the purposes of [section 33](#DLM212778), the assumptions that may be made when disclosing information that is required to be disclosed under this Act and the terms and conditions (if any) that apply to those assumptions:
 - (g) prescribing a procedure or procedures for calculating a reasonable estimate of a creditor's loss arising from full prepayment:
 - (h) prescribing, for the purposes of [section 52](#DLM213104), the procedure for calculating a proportionate rebate of any premium paid for any consumer credit insurance product financed under a consumer credit contract:
+- (ha) prescribing, for the purposes of section 52A or 52B, the procedure for calculating a proportionate rebate of any additional consideration paid for a repayment waiver or extended warranty:
 - (i) prescribing the procedure for determining the maximum amount payable by a lessee on the termination of a consumer lease before the end of its term:
 - (j) prescribing the form of the certificate that must be given under [section 73](#DLM213144):
+- (ja) prescribing consumer goods or documents for the purposes of section 83ZN(1)(c):
 - (k) prescribing, for the purposes of [Schedule 1](#DLM213543), any other information or warnings as key information concerning a consumer credit contract:
 - (l) prescribing, for the purposes of [Schedule 2](#DLM213546), any other information or warnings as information concerning a consumer lease:
 - (m) prescribing, for the purposes of [Schedule 3](#DLM213547), any other information or warnings as information concerning a buy-back transaction:
 - (n) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(1A) Regulations may be made under subsection (1)(a) or (ab) only on the recommendation of the Minister, and the Minister may make a recommendation only if he or she—
+
+- (a) has had regard to the purposes of this Act set out in [section 3](#DLM211518); and
+- (b) is satisfied that the exemption would not cause significant detriment to debtors under credit contracts, lessees under consumer leases, or occupiers under buy-back transactions; and
+- (c) is satisfied, in the case of—
+  - (i) subsection (1)(a), that compliance with the provisions of this Act relating to consumer credit contracts would, in the circumstances, require a creditor or a class of creditors to comply with requirements that are unduly onerous or burdensome:
+  - (ii) subsection (1)(ab), that compliance with the relevant provision or provisions would, in the circumstances, require a creditor, lessor, or transferee or a class of creditors, lessors, or transferees to comply with requirements that are unduly onerous or burdensome.
+
+(1B) If the Minister makes a recommendation under subsection (1A) relating to an exemption in regulations made under subsection (1)(a) or (ab), the Minister’s reasons for making the recommendation (including why the exemption is appropriate) must be published together with the regulations.
+
+(1C) Regulations may be made under subsection (1)(da) only on the recommendation of the Minister, and the Minister may make a recommendation only if he or she is satisfied that the circumstances that are prescribed relate to a securitisation or covered bond arrangement or any similar arrangement.
+
+(1D) For the purposes of subsection (1)(db) to (de), regulations may prescribe different requirements for different types or classes of disclosure, persons who are required to make disclosure, contracts, leases, transactions, or other circumstances.
 
 (2) For the purposes of subsection (1)(e), regulations may—
 
@@ -2308,6 +2334,26 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (c) when any advance or payment will be made or will become payable; and
 - (d) when any interest charge, fee, or other charge will be paid or become payable; and
 - (e) the actions or behaviour of any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 138(1)(ab): inserted, on 7 June 2014, by [section 77(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(ac): inserted, on 7 June 2014, by [section 77(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(d): replaced, on 7 June 2014, by [section 77(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(da): inserted, on 7 June 2014, by [section 77(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(db): inserted, on 7 June 2014, by [section 77(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(dc): inserted, on 7 June 2014, by [section 77(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(dd): inserted, on 7 June 2014, by [section 77(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(de): inserted, on 7 June 2014, by [section 77(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(e): amended, on 7 June 2014, by [section 77(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(ha): inserted, on 7 June 2014, by [section 77(5)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1)(ja): inserted, on 7 June 2014, by [section 77(6)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1A): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1B): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1C): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1D): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 ### Acts amended and repealed
 
@@ -2337,6 +2383,18 @@ The following enactments are repealed:
 (2) This Act applies to every buy-back transaction, whether made before or after the commencement of this subsection.
 
 (3) However, [subpart 3](#DLM213141) of Part 3 does not apply to a buy-back transaction made before the commencement of this subsection.
+
+<a id="DLM6150835"></a>
+
+#### 141A Application, savings, and transitional provisions relating to amendments to Act
+
+The application, savings, and transitional provisions set out in [Schedule 1AA](#DLM6150838), which relate to amendments made to this Act after 1 January 2014, have effect for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 141A: inserted, on 7 June 2014, by [section 78](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109200) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
 
 <a id="DLM213536"></a>
 
@@ -2377,6 +2435,73 @@ The following enactments are repealed:
 
 - Section 143(1): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 143(2A): inserted, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+
+</details>
+
+<a id="DLM6150838"></a>
+
+## Schedule 1AA Application, savings, and transitional provisions relating to amendments made to this Act after 1 January 2014
+
+ss 8B, [141A](#DLM6150835)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 7 June 2014, by [section 79](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109202) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
+
+<a id="DLM6150839"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**2014 Act** means the [Credit Contracts and Consumer Finance Amendment Act 2014](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146302)
+
+**principal Act** means the Credit Contracts and Consumer Finance Act 2003.
+
+### Credit Contracts and Consumer Finance Amendment Act 2014
+
+<a id="DLM6150845"></a>
+
+#### 2 Minister may prepare Responsible Lending Code before commencement of Part 1A
+
+(1) The Minister may exercise or perform a power or duty under sections 9G to 9I (as inserted by the 2014 Act) before [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the 2014 Act comes into force.
+
+(2) Any consultation undertaken before [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the 2014 Act comes into force that is of the kind referred to in section 9G(2)(b) or (e) must be treated as the consultation required for the purposes of that section (even if the consultation occurs before the enactment of the 2014 Act).
+
+(3) The Minister must ensure that the Responsible Lending Code first comes into force no later than 12 months after the date on which the 2014 Act receives the Royal assent.
+
+<a id="DLM6150846"></a>
+
+#### 3 Application of amendments to existing agreements
+
+(1) Except as provided for in subclauses (2) and (3),—
+
+- (a) the amendments to the principal Act in the 2014 Act do not apply to existing agreements; and
+- (b) the principal Act and the [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), as in force immediately before the commencement of this clause, continue to apply for the purposes of those agreements.
+
+(2) The amendments referred to in subclause (1) apply in relation to existing agreements as follows:
+
+- (a) the amendments made by [section 20](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109020) of the 2014 Act (request disclosure) apply only in relation to requests made on or after the commencement of that section:
+- (b) the amendments made by [sections 18](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109018), [19](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109019), [44](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109059), and [47](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109062) of the 2014 Act (variation disclosure) apply only to variations that take effect on or after the commencement of those sections:
+- (c) the amendments made by [section 16](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109014) of the 2014 Act (continuing disclosure statements) apply only to continuing disclosure statements that are, or required to be, given or sent on or after the commencement of that section:
+- (d) the amendments made by [section 22](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109022) of the 2014 Act (disclosure of transfers) apply only to transfers that take effect on or after the commencement of that section:
+- (e) the amendments made by [sections 37 to 41](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109050) of the 2014 Act (hardship applications) apply only to applications made on or after the commencement of those sections:
+- (f) the lender responsibility principles (*see* section 9C(2) of the principal Act, as inserted by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the 2014 Act) apply only to the following:
+  - (i) a variation of a contract where the variation takes effect on or after the commencement of [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the 2014 Act:
+  - (ii) an application under [section 55](#DLM213108) of the principal Act made on or after the commencement of [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the 2014 Act.
+
+(3) If a provision of the principal Act as amended or inserted by the 2014 Act applies in relation to an existing agreement under subclause (2), [sections 93](#DLM213172) and [96](#DLM213176) of the principal Act (as amended by [sections 59](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) and [63](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the 2014 Act) apply to a breach of that provision in relation to the existing agreement if the breach occurs on or after the commencement of this clause.
+
+(4) In this clause, **existing agreement** means any credit contract, security agreement, lease, buy-back transaction, or other contract or arrangement—
+
+- (a) to which the principal Act or the [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) (as in force before this clause came into force) applies; and
+- (b) that was entered into before this clause came into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: not yet in force.
 
 </details>
 
@@ -2797,13 +2922,15 @@ This is a reprint of the Credit Contracts and Consumer Finance Act 2003 that inc
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance Amendment Act 2014](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146302) (2014 No 33)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
