@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 7 June 2014
 
 **Assent:** 29 September 2008
 
@@ -1769,9 +1769,12 @@ The person responsible for a reserve scheme must—
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-- (a) exempting any person or class of persons from the obligation to be a member of either an approved dispute resolution scheme or the reserve scheme, and prescribing the terms and conditions (if any) of the exemption:
+- (a) exempting any person or class of persons from the obligation to be a member of an approved dispute resolution scheme and prescribing the terms and conditions (if any) of the exemption:
+- (aa) providing rules for an interim dispute resolution scheme:
 - (b) prescribing the information or documents to be supplied to the Minister as part of an application under this Part:
 - (c) prescribing processes for applications for the approval of dispute resolution schemes:
+- (ca) prescribing matters for the purposes of [section 63(1)(g)(ii) and (s)](#DLM1109578):
+- (cb) prescribing provisions to be implied into rules about approved dispute resolution schemes:
 - (d) prescribing rules for a class of approved dispute resolution scheme or for all approved dispute resolution schemes in the event that approval of those schemes is withdrawn:
 - (e) prescribing the information that must be included in every annual report supplied in accordance with [section 68](#DLM1109583), which must include—
   - (i) information about any independent review that occurred within the previous 12 months; and
@@ -1783,6 +1786,19 @@ The person responsible for a reserve scheme must—
 
 - (a) the exemption is consistent with the purposes of this Act; and
 - (b) the costs of compliance with the obligation would be unreasonable or not justified by the benefits of compliance.
+
+(1B) The Minister must not recommend the making of regulations under subsection (1)(aa) unless the Minister—
+
+- (a) is satisfied that—
+  - (i) members of a scheme that has ceased, or will cease, to be an approved dispute resolution scheme would be, or are, unable to reasonably become members of another approved dispute resolution scheme; and
+  - (ii) the interim dispute resolution scheme will be consistent with the purpose of this Part (*see* [section 47](#DLM1109554)); and
+  - (iii) the interim dispute resolution scheme will be capable of providing a scheme for the purpose of this Part; and
+  - (iv) the rules of the interim dispute resolution scheme will comply with [section 63](#DLM1109578); and
+- (b) has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the establishment of an interim dispute resolution scheme.
+
+(1C) The Minister must not recommend the making of regulations under subsection (1)(ca) or (cb) unless the Minister has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the regulations.
+
+(1D) However, a failure to consult with the persons referred to in subsection (1B)(b) or (1C) does not affect the validity of the regulations.
 
 (2) The Minister may refuse to make a decision under this Part until the prescribed fee is paid.
 
@@ -1797,7 +1813,14 @@ The person responsible for a reserve scheme must—
 
 - Section 79(1): amended, on 1 July 2010, by [section 35(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1)(a): substituted, on 1 July 2010, by [section 35(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79(1)(a): amended, on 7 June 2014, by [section 43(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)(aa): inserted, on 7 June 2014, by [section 43(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)(ca): inserted, on 7 June 2014, by [section 43(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)(cb): inserted, on 7 June 2014, by [section 43(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1A): inserted, on 1 July 2010, by [section 35(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79(1B): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1C): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1D): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1944,6 +1967,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109801) (2014 No 34)
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 91(3)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125)
 
