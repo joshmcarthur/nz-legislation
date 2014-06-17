@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 17 June 2014
 
 **Assent:** 16 September 2008
 
@@ -624,7 +624,7 @@ The functions of the Registrar are to—
 (1) The following persons are not eligible to hold a licence:
 
 - (a) a person who has been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding the application for a licence:
-- (b) a person who has been convicted of an offence under [sections 14](../1986/121-fair-trading-act-1986.md#DLM96911), [17](../1986/121-fair-trading-act-1986.md#DLM96942) to 22, or [24](../1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986, within the 5 years preceding the application for a licence:
+- (b) a person who has been convicted of an offence under sections [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [14](../1986/121-fair-trading-act-1986.md#DLM96911), [17](../1986/121-fair-trading-act-1986.md#DLM96942) to 22, or [24](../1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986, within the 5 years preceding the application for a licence:
 - (c) a person whose licence or certificate of approval has been cancelled within the preceding 5 years or whose licence is suspended at the time of application under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md):
 - (d) a person—
   - (i) whose licence has, within the preceding 5 years, been cancelled under [section 54(c) to (h)](#DLM1152031); or
@@ -641,6 +641,7 @@ The functions of the Registrar are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 37(1)(b): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 37(1)(d): replaced, on 12 December 2012, by [section 4](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991112) of the Real Estate Agents Amendment Act 2012 (2012 No 112).
 
 </details>
@@ -2771,6 +2772,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
