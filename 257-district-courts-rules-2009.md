@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 17 June 2014
 
 Anand Satyanand, Governor-General
 
@@ -4180,7 +4180,7 @@ SR 1992/109 [rr 440](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (m) [section 32](../../../act/public/1992/124-gas-act-1992.md#DLM285787) of the Gas Act 1992:
 - (n) [section 126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the Health Act 1956:
 - (o) [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Land Transport Act 1998:
-- (p) [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971:
+- (p) *\[Revoked\]*
 - (q) [section 18(2)(c)](../../../act/public/1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955:
 - (r) [section 14(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263018) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (s) [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors’ Contracts Act 1969:
@@ -4205,6 +4205,7 @@ SR 1992/109 [r 452](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 6.1.1(ia): inserted, on 1 July 2013, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/195-district-courts-cultural-property-protection-in-armed-conflict-act-2012.md) of the District Courts (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/195).
+- Rule 6.1.1(p): revoked, on 17 June 2014, by [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Rule 6.1.1(t): substituted, on 1 December 2009, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) of the District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/312).
 - Rule 6.1.1(z): inserted, on 14 June 2012, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
 
@@ -5901,6 +5902,8 @@ SR 1992/109 [r 494](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Rule 12.17: revoked, on 14 June 2012, by [rule 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
 
 </details>
+
+*\[Revoked\]*
 
 ### Dismissal
 
@@ -20106,19 +20109,13 @@ Pursuant to section 122 of the District Courts Act 1947, His Excellency the Gove
 
 **Rules**
 
-<a id="DLM2997206"></a>
-
 #### 1 Title
 
 These rules are the [District Courts Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md).
 
-<a id="DLM2997207"></a>
-
 #### 2 Commencement
 
 These rules come into force on 24 May 2010.
-
-<a id="DLM2997209"></a>
 
 #### 5 Transitional provision
 
@@ -20136,8 +20133,6 @@ These rules come into force on 24 May 2010.
 - (a) the references to Schedule 2 in rule 4 and in Schedule 1 of these rules referred to Schedule 2 of the District Courts Rules 1992 (as in force immediately before their revocation); and
 - (b) the references in subclause (2) of this rule to the principal rules referred to the District Courts Rules 1992; and
 - (c) the references in Schedule 1 of these rules to rule 4.3 referred to rule 47 of the District Courts Rules 1992.
-
-<a id="DLM2997219"></a>
 
 ## Schedule 2 Dates on which steps taken for purposes of rule 5(3)
 
@@ -20170,6 +20165,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
 [District Courts (Civil Enforcement) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) (SR 2013/411)
 
