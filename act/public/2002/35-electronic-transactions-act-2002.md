@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Electronic Transactions Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2014-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2014
+**Version as at:** 17 June 2014
 
 **Assent:** 17 October 2002
 
@@ -39,7 +39,7 @@ This Act is the Electronic Transactions Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Electronic Transactions Act 2002 (except sections 14(3) and 36) brought into force, on 21 November 2003, by the [Electronic Transactions Act Commencement Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/289-electronic-transactions-act-commencement-order-2003.md) (SR 2003/289).
+- Section 2(1): this Act (except sections 14(3) and 36) brought into force, on 21 November 2003, by the [Electronic Transactions Act Commencement Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/289-electronic-transactions-act-commencement-order-2003.md) (SR 2003/289).
 
 </details>
 
@@ -600,12 +600,6 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 [Section 25F(4)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437129)
 
-<a id="DLM2409706"></a>
-
-###### Door to Door Sales Act 1967 (1967 No 126)
-
-[Section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md)
-
 <a id="DLM2409707"></a>
 
 ###### Fisheries Act 1996 (1996 No 88)
@@ -638,6 +632,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - Schedule Part 2 Criminal Justice Regulations 1985: repealed, on 21 November 2003, by [clause 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 - Schedule Part 2 Dental Act 1988: repealed, on 6 June 2008, by [clause 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Schedule Part 2 Dieticians Act 1950: repealed, on 6 June 2008, by [clause 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Door to Door Sales Act 1967 : repealed, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule Part 2 Health Act 1956: repealed, on 6 June 2008, by [clause 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Schedule Part 2 Human Tissue Act 1964: repealed, on 6 June 2008, by [clause 4(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Schedule Part 2 Medical Practitioners Act 1995: repealed, on 6 June 2008, by [clause 4(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
@@ -760,6 +755,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Electronic Transactions (Contract Formation) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/25-electronic-transactions-contract-formation-amendment-act-2014.md) (2014 No 25)
+
+Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
