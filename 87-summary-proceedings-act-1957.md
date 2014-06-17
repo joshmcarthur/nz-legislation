@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 17 June 2014
 
 **Assent:** 24 October 1957
 
@@ -93,7 +93,7 @@ Title
 - (a) *\[Repealed\]*
 - (b) [section 14](../1979/41-litter-act-1979.md#DLM33463) of the Litter Act 1979; or
 - (baa) [section 514](../2013/69-financial-markets-conduct-act-2013.md#DLM4091744) of the Financial Markets Conduct Act 2013; or
-- (ba) section 207Z of the Companies Act 1993; or
+- (ba) [section 207Z](../1993/105-companies-act-1993.md#DLM6042207) of the Companies Act 1993; or
 - (c) [section 32A](../1987/15-weights-and-measures-act-1987.md#DLM102942) of the Weights and Measures Act 1987; or
 - (ca) [section 57C](../1992/124-gas-act-1992.md#DLM2942857) of the Gas Act 1992; or
 - (d) [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
@@ -101,7 +101,7 @@ Title
 - (e) [section 159](../1993/95-biosecurity-act-1993.md#DLM316728) or [section 159A](../1993/95-biosecurity-act-1993.md#DLM316729) of the Biosecurity Act 1993; or
 - (f) [section 66](../1996/13-dog-control-act-1996.md#DLM375433) of the Dog Control Act 1996; or
 - (fa) [section 165B](../1992/122-electricity-act-1992.md#DLM2864910) of the Electricity Act 1992; or
-- (fb) *\[Repealed\]*
+- (fb) [section 40D](../1986/121-fair-trading-act-1986.md#DLM6156683) of the Fair Trading Act 1986; or
 - (g) [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998; or
 - (h) [section 260A](../1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996; or
 - (i) [section 162](../1999/142-animal-welfare-act-1999.md#DLM51911) of the Animal Welfare Act 1999; or
@@ -141,7 +141,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (e): replaced, on 7 May 1999, by [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) of the Biosecurity Amendment Act 1999 (1999 No 29).
 - Section 2(1) **infringement notice** paragraph (f): replaced, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (fa): replaced, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) **infringement notice** paragraph (fb): repealed, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (fb): replaced, on 17 June 2014, by [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **infringement notice** paragraph (g): replaced, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (h): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (i): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -3428,25 +3428,25 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister for Courts, make regulations for all or any of the following purposes:
 
 - (a) prescribing the criteria to be applied by the Minister for Courts in authorising agencies as recognised users:
-- (b) specifying classes of persons for the purposes of the definition of recognised user in section 92A:
+- (b) specifying classes of persons for the purposes of the definition of recognised user in [section 92A](#DLM4294431):
 - (c) prescribing the procedure, requirements, or other matters in relation to the cancellation of access codes, including the circumstances when access codes may be suspended immediately pending their proposed cancellation and when prior notice about the proposed cancellation and the opportunity for submissions in that respect are required to be given to the recognised user concerned:
 - (d) providing for the manner in which fine status responses are disclosed to recognised users:
 - (e) providing for the manner in which identifying particulars received from recognised users are processed:
 - (f) requiring recognised users to take all reasonable steps to ensure that a query subject's driver licence number (if any) or driver licence card number (if any), or both, are obtained from the query subject by or on behalf of the recognised user each time a fine status query is submitted:
 - (g) prescribing criteria for assessing whether the identifying particulars of a query subject in a fine status query correspond with those of a person shown in the fines enforcement records as having a default balance:
-- (h) prescribing criteria by which divergences in particulars are to be regarded, or are not to be regarded, as diverging particulars for the purposes of section 92G:
+- (h) prescribing criteria by which divergences in particulars are to be regarded, or are not to be regarded, as diverging particulars for the purposes of [section 92G](#DLM4294459):
 - (i) prescribing restrictions on the disclosure and use, by recognised users and subscribers, of the information contained in fine status responses, including, without limitation, restrictions on combining that information with other information:
 - (j) prescribing the manner in which the information contained in a fine status response may be disclosed by a recognised user who is a credit reporter to the subscriber who requested the information:
 - (k) prescribing the period for which fine status responses may be retained or used by recognised users and subscribers, and requiring the destruction of those responses on the expiry of specified periods:
-- (l) providing for the manner and timing of audits conducted under section 92H, and for the delivery of audit reports to the Privacy Commissioner and any other persons specified in the regulations:
+- (l) providing for the manner and timing of audits conducted under [section 92H](#DLM4294460), and for the delivery of audit reports to the Privacy Commissioner and any other persons specified in the regulations:
 - (m) prescribing, for audit purposes, the kinds of records that recognised users must keep in respect of fine status queries and fine status responses, and the manner in which, and the duration for which, those records must be kept:
-- (n) providing for a person's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that person comes within the definition of that term in section 92A:
+- (n) providing for a person's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that person comes within the definition of that term in [section 92A](#DLM4294431):
 - (o) prescribing the fees that are payable in respect of access codes allocated by the chief executive, fine status queries, or fine status responses.
 
 (2) Before the Minister for Courts recommends the making of regulations under subsection (1), the Minister must—
 
 - (a) consult the Privacy Commissioner; and
-- (b) be satisfied that the proposed regulations are consistent with the purpose stated in section 92B(1) and the legislative framework described in section 92B(2).
+- (b) be satisfied that the proposed regulations are consistent with the purpose stated in [section 92B(1)](#DLM4294454) and the legislative framework described in section 92B(2).
 
 (3) Subsection (1)(f) does not apply unless the definition of credit information in the credit reporting code of practice includes driver licence numbers and driver licence card numbers.
 
@@ -7532,14 +7532,6 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### Transitional provisions
 
-#### 348 Transitional provision in relation to sections 198 to 200 of Summary Proceedings Act 1957
-
-(1) Despite their repeal by section 337, sections 198 to 200 of the Summary Proceedings Act 1957 remain in force for the purposes of any enactment that incorporates or refers to any of those provisions.
-
-(2) Subsection (1) does not limit the application of the Interpretation Act 1999.
-
-(3) This section expires on the close of 30 June 2014.
-
 #### 349 Transitional provision relating to sections 200A to 200P of Summary Proceedings Act 1957
 
 (1) Despite the repeal of sections 200A to 200P of the Summary Proceedings Act 1957 by this Act,—
@@ -7568,6 +7560,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fair Trading Amendment Act 2013 (2013 No 143): [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
