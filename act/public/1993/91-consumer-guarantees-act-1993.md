@@ -9,19 +9,19 @@ assent: "1993-08-20"
 
 # Consumer Guarantees Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 17 June 2014
 
 **Assent:** 20 August 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 Title
 
@@ -107,9 +107,14 @@ given or made in connection with the supply of the goods or in connection with t
   - (ii) ships, aircraft, and vehicles:
   - (iii) animals, including fish:
   - (iv) minerals, trees, and crops, whether on, under, or attached to land or not:
-  - (v) electricity and gas:
+  - (v) non-reticulated gas:
   - (vi) to avoid doubt, water and computer software; but
 - (c) despite paragraph (b)(i), does not include a whole building, or part of a whole building, attached to land unless the building is a structure that is easily removable and is not designed for residential accommodation
+
+**line function services** has,—
+
+- (a) in relation to gas, the meaning set out in [section 2(1)](../1992/124-gas-act-1992.md#DLM285420) of the Gas Act 1992; and
+- (b) in relation to electricity, the meaning set out in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992
 
 **manufacturer** means a person that carries on the business of assembling, producing, or processing goods, and includes—
 
@@ -136,7 +141,8 @@ given or made in connection with the supply of the goods or in connection with t
   - (iii) a contract of insurance, including life assurance and life reassurance:
   - (iv) a contract between a bank and a customer of the bank:
   - (v) a contract for, or in relation to, the lending of money or granting of credit, or the making of arrangements for the lending of money or granting of credit, or the buying or discounting of a credit instrument, or the acceptance of deposits:
-  - (vi) a contract for, or in relation to, the supply of electricity, gas, telecommunications, or water, or the removal of waste water; but
+  - (vi) a contract for, or in relation to, the supply of telecommunications or water, or the removal of waste water:
+  - (vii) a contract relating to (but not for) the supply of gas or electricity, other than line function services; but
 - (c) does not include—
   - (i) any rights, benefits, privileges, or facilities that are, or are to be, provided, granted, or conferred by a supplier by simply paying or crediting any money to the consumer without the performance of any other task (other than one that is merely incidental to the making of the payment or credit); and
   - (ii) rights or benefits in the form of the supply of goods or the performance of work under a contract of service
@@ -155,11 +161,8 @@ given or made in connection with the supply of the goods or in connection with t
   - (i) where the rights of the supplier have been transferred by assignment or by operation of law, the person for the time being entitled to those rights:
   - (ii) a creditor within the meaning of the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) who has lent money on the security of goods supplied to a consumer, if the whole or part of the price of the goods is to be paid out of the proceeds of the loan and if the loan was arranged by a person who, in trade, supplied the goods:
   - (iii) a person who, in trade, assigns or procures the assignment of goods to a creditor within the meaning of the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) to enable the creditor to supply those goods, or goods of that kind, to the consumer:
-  - (iv) a person who, in trade, is acting as an agent for another, whether or not that other is supplying in trade; and
-- (c) for the avoidance of doubt in the following circumstances, means only,—
-  - (i) in the case of a supply of electricity as a good, the retailer of the electricity with whom the consumer has a contract; and
-  - (ii) in the case of a supply of electricity line function services, the distributor who owns or operates the line that is connected to the consumer's premises; and
-  - (iii) in the case of other services relating to electricity, the person who provides that service to the consumer
+  - (iv) a person (other than an auctioneer) who, in trade, is acting as an agent for another, whether or not that other is supplying in trade
+- (c) *\[Repealed\]*
 
 **supply**,—
 
@@ -173,16 +176,25 @@ given or made in connection with the supply of the goods or in connection with t
 - (a) goods shall be treated as supplied at the time when the consumer acquires the right to possess the goods:
 - (b) services shall be treated as supplied at the time when they are provided, granted, or conferred.
 
+(3) However, despite subsection (2), a guarantee under [section 6](#DLM312807) applies to the goods delivered to the consumer on and from the time at which the consumer receives the goods.
+
 1971 No 147 s 2; 1986 No 121 [s 2](../1986/121-fair-trading-act-1986.md#DLM96444); Trade Practices Act 1974 ss 4B, 74A(1), (3), (4) (Aust); Consumer Products Warranties Act 1977 s 2(h) (Saskatchewan)
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **goods**: substituted, on 8 July 2003, by [section 3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 2(1) **goods** paragraph (b)(v): replaced, on 17 June 2014, by [section 6(1)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787613) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 2(1) **line function services**: inserted, on 17 June 2014, by [section 6(2)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787613) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 2(1) **services**: substituted, on 8 July 2003, by [section 3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 2(1) **services** paragraph (b)(vi): replaced, on 17 June 2014, by [section 6(3)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787613) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 2(1) **services** paragraph (b)(vii): inserted, on 17 June 2014, by [section 6(3)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787613) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 2(1) **subsidiary**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) **supplier**: substituted, on 8 July 2003, by [section 3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
 - Section 2(1) **supplier** paragraph (b)(ii): substituted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) **supplier** paragraph (b)(iii): substituted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 2(1) **supplier** paragraph (b)(iv): replaced, on 17 June 2014, by [section 6(4)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787613) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 2(1) **supplier** paragraph (c): repealed, on 17 June 2014, by [section 6(5)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787613) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 2(3): inserted, on 17 June 2014, by [section 6(6)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787613) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 
 </details>
 
@@ -238,6 +250,30 @@ Consumer Products Warranties Act 1977 s 3 (Saskatchewan)
 
 </details>
 
+<a id="DLM6159810"></a>
+
+#### 5A Guarantee as to delivery
+
+(1) Where a supplier is responsible for delivering, or for arranging for the delivery of, goods to a consumer there is a guarantee that the goods will be received by the consumer—
+
+- (a) at a time, or within a period, agreed between the supplier and the consumer; or
+- (b) if no time or period has been agreed, within a reasonable time.
+
+(2) Where the delivery of the goods fails to comply with the guarantee under this section, [Part 2](#DLM312818) gives the consumer a right of redress against the supplier and, in that case, the consumer may,—
+
+- (a) if the failure is of a substantial character, reject the goods under [section 18(3)](#DLM312823); and
+- (b) in any case, obtain damages under [section 18(4)](#DLM312823) (other than damages relating to the remedies set out in section 18(2)), whether or not the consumer also rejects the goods.
+
+(3) For the purposes of this section, the reference in [section 20(1)(b)](#DLM312826) to an agent of the supplier must be treated as including any carrier or other person who undertakes to deliver the goods on behalf of the supplier.
+
+(4) A consumer’s rights of redress under [Part 2](#DLM312818) in relation to the guarantee under this section are limited to those specified in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 17 June 2014, by [section 7](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787621) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+
+</details>
+
 <a id="DLM312807"></a>
 
 #### 6 Guarantee as to acceptable quality
@@ -268,6 +304,7 @@ as a reasonable consumer fully acquainted with the state and condition of the go
 - (f) the nature of the goods:
 - (g) the price (where relevant):
 - (h) any statements made about the goods on any packaging or label on the goods:
+- (ha) the nature of the supplier and the context in which the supplier supplies the goods:
 - (i) any representation made about the goods by the supplier or the manufacturer:
 - (j) all other relevant circumstances of the supply of the goods.
 
@@ -283,6 +320,69 @@ as a reasonable consumer fully acquainted with the state and condition of the go
 (5) A reference in subsections (2) and (3) to a defect means any failure of the goods to comply with the guarantee of acceptable quality.
 
 Consumer Products Warranties Act 1977 ss 2(a), 34 (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(ha): inserted, on 17 June 2014, by [section 8](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787623) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+
+</details>
+
+<a id="DLM6159815"></a>
+
+#### 7A Guarantee of acceptable quality in supply of gas and electricity
+
+(1) There is a guarantee that the supply of gas by a gas retailer, and the supply of electricity by an electricity retailer, to a consumer is of an acceptable quality.
+
+(2) The guarantee of acceptable quality is a guarantee that—
+
+- (a) the supply of gas or electricity is as safe as a reasonable consumer would expect it to be; and
+- (b) the supply of gas or electricity to a place is as reliable as a reasonable consumer would expect a supply to that place to be; and
+- (c) the quality of the gas or electricity supplied is such that it can be consistently used for the things that a reasonable consumer would expect to use gas or electricity for.
+
+(3) When determining what a reasonable consumer would expect, it is assumed that the consumer has considered—
+
+- (a) that the supply of gas or electricity may be affected by emergencies, or other events or circumstances, outside the control of the retailer or any other person involved in the supply of gas or electricity; and
+- (b) that the supply of gas or electricity may be interrupted for safety, maintenance, or other technical reasons; and
+- (c) that the quality of gas or electricity supplied may fluctuate, but that fluctuations are acceptable only within tolerances permitted by gas and electricity safety regulations; and
+- (d) that the reliability and quality of the supply of gas or electricity may vary depending on the location of the place to which the gas or electricity is supplied; and
+- (e) that reliability and quality of supply may be related to price.
+
+(4) The supply of gas or electricity will not fail to comply with the guarantee of acceptable quality—
+
+- (a) if the gas or electricity has been used by the consumer in an unreasonable manner or to an unreasonable extent, and the supply of gas or electricity would have complied with the guarantee of acceptable quality if it had not been used in that manner or to that extent; or
+- (b) if, in a case where the quality and reliability of supply by a gas or electricity retailer to a particular consumer is likely to be significantly worse than the quality and reliability of supply that generally applies to gas or electricity supplied by the retailer,—
+  - (i) the retailer or the person supplying line function services has specifically explained to the consumer the ways in which the supply is likely to be significantly worse; and
+  - (ii) the consumer has accepted the supply on that basis, even if an otherwise reasonable consumer may not regard that supply as acceptable.
+
+(5) In this section and [section 7B](#DLM6159820),—
+
+**electricity retailer** means a retailer as defined in the [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200)
+
+**gas retailer** means a gas retailer as defined in the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411).
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 17 June 2014, by [section 9](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787625) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+
+</details>
+
+<a id="DLM6159820"></a>
+
+#### 7B Relationship of section 7A with rest of Act
+
+(1) For the purposes of this Act, except as described in this section, gas (other than non-reticulated gas) and electricity are not to be treated as being goods, and the supply of gas or electricity by retailers is not to be treated as the supply of a service.
+
+(2) If the supply of gas or electricity fails to comply with the guarantee of acceptable quality in [section 7A](#DLM6159815), in order that [Part 2](#DLM312818) may apply to give consumers a right of redress against gas retailers and electricity retailers, that Part must be applied as if gas and electricity were goods, and as if gas retailers and electricity retailers were the suppliers of those goods.
+
+(3) For the purpose of applying the provisions of [Part 5](#DLM312855) to the supply of gas and electricity to consumers, that Part must be applied as if gas and electricity were goods, and as if gas retailers and electricity retailers were the suppliers of those goods.
+
+(4) To avoid doubt, the guarantee provided by [section 7A](#DLM6159820) is the only guarantee provided under this Act that relates to the supply of gas (other than non-reticulated gas) or electricity by gas retailers and electricity retailers.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 17 June 2014, by [section 9](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787625) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+
+</details>
 
 <a id="DLM312809"></a>
 
@@ -860,10 +960,13 @@ Nothing in this Part limits or affects—
 
 (2) Nothing in this Act shall give any person a right of redress against a charitable organisation in any case where goods or services are supplied by the charitable organisation for the principal purpose of benefiting the person to whom the supply is made.
 
-(3) Nothing in this Act shall apply in cases where goods are supplied—
+(3) *\[Repealed\]*
 
-- (a) by auction; or
-- (b) by competitive tender.
+<details><summary>Amendment history</summary>
+
+- Section 41(3): repealed, on 17 June 2014, by [section 12](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787646) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+
+</details>
 
 <a id="DLM312858"></a>
 
@@ -881,10 +984,23 @@ Trade Practices Act 1974 s 74F(2), (3) (Aust)
 
 (1) Subject to this section and to [sections 40](#DLM312854), [41](#DLM312857), and [43A](#DLM312862), the provisions of this Act shall have effect notwithstanding any provision to the contrary in any agreement.
 
-(2) Nothing in subsection (1) shall apply to an agreement made between a supplier and a consumer who acquires, or holds himself or herself out as acquiring, under the agreement, goods or services for the purposes of a business provided either—
+(2) However, despite subsection (1), parties to an agreement may include a provision in their agreement to the effect that the provisions of this Act will not apply to that agreement, provided that—
 
-- (a) that the agreement is in writing; or
-- (b) where it is not possible to conclude an agreement in writing because the supplier is unaware of the acceptance by the consumer of the supplier's offer at the time of acceptance, that the supplier has clearly displayed the terms and conditions of the service at every place of the supplier's business.
+- (a) the agreement is in writing; and
+- (b) the goods or services are, or (in connection only with the guarantee of acceptable quality in [section 7A](#DLM6159815)) the gas or electricity is, supplied and acquired in trade; and
+- (c) all parties to the agreement—
+  - (i) are in trade; and
+  - (ii) agree to contract out of the provisions of this Act; and
+- (d) it is fair and reasonable that the parties are bound by the provision in the agreement.
+
+(2A) If, in any case, a court is required to decide what is fair and reasonable for the purposes of subsection (2)(d), the court must take account of all the circumstances of the agreement, including—
+
+- (a) the subject matter of the agreement; and
+- (b) the value of the goods, services, gas, or electricity (as relevant); and
+- (c) the respective bargaining power of the parties, including—
+  - (i) the extent to which a party was able to negotiate the terms of the agreement; and
+  - (ii) whether a party was required to either accept or reject the agreement on the terms and conditions presented by another party; and
+- (d) whether all or any of the parties received advice from, or were represented by, a lawyer, either at the time of the negotiations leading to the agreement or at any other relevant time.
 
 (3) [Section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 shall be read subject to the provisions of this section.
 
@@ -904,6 +1020,8 @@ Trade Practices Act 1974 s 74F(2), (3) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 43(1): amended, on 8 July 2003, by [section 5(1)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 43(2): replaced, on 17 June 2014, by [section 13](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787648) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 43(2A): inserted, on 17 June 2014, by [section 13](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787648) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 43(4): amended, on 8 July 2003, by [section 5(2)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
 
 </details>
@@ -964,6 +1082,45 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 - Section 46 heading: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 46(2): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 46(3): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+
+</details>
+
+<a id="DLM6159829"></a>
+
+#### 46A Indemnification of gas and electricity retailers
+
+(1) This section applies if—
+
+- (a) there has been a failure of the acceptable quality guarantee in [section 7A](#DLM6159815) in the supply of gas or electricity to a consumer by a retailer, as determined—
+  - (i) by the retailer; or
+  - (ii) if the retailer does not make a determination or if the retailer's determination is challenged, by the dispute resolution scheme following a complaint made under [section 43EA](../1992/124-gas-act-1992.md#DLM3372708) of the Gas Act 1992 or under [section 95](../2010/116-electricity-industry-act-2010.md#DLM2634495) of the Electricity Industry Act 2010 (as the case requires); or
+  - (iii) by a court or a Disputes Tribunal (if a court or a Disputes Tribunal makes a determination on the issue); and
+- (b) the failure of acceptable quality was wholly or partly the result of an event, circumstance, or condition associated with—
+  - (i) a gas pipeline or other equipment that was, at the time of the failure, the responsibility of a person then supplying line function services (a **responsible party**); or
+  - (ii) electricity lines or other equipment that was, at the time of the failure, the responsibility of a person (including Transpower (as defined in the [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200))) then supplying line function services (a **responsible party**); and
+- (c) the failure was not a result of a person involved in the supply complying with a rule or order with which it was legally obliged to comply; and
+- (d) the failure was not a result of action taken by Transpower in its capacity as system operator under the [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200); and
+- (e) the consumer obtains a remedy under [Part 2](#DLM312818) in relation to the failure against the gas or electricity retailer; and
+- (f) that remedy is a cost to the retailer (a **remedy cost**).
+
+(2) If this section applies, a retailer that has incurred remedy costs is entitled to be indemnified for those costs by the responsible party or responsible parties.
+
+(3) The amount of a responsible party's liability under the indemnity is limited to the proportion of the remedy costs that is attributable to the events, circumstances, or conditions associated with the gas pipelines, electricity lines, or other equipment that the responsible party was responsible for at the time of the failure.
+
+(4) However,—
+
+- (a) if a responsible party pays compensation to a consumer (**payment A**) in respect of a service provided directly by the responsible party to the consumer; and
+- (b) if the retailer incurs remedy costs in relation to that consumer for a failure of acceptable quality that arose from the same event, circumstance, or condition that led to the payment of payment A; then
+- (c) the amount that the retailer would otherwise recover from the responsible party in respect of that consumer must be reduced by the amount of payment A.
+
+(5) Disputes between gas or electricity retailers and responsible parties relating to the existence or allocation of liability under the indemnity may be dealt with by the dispute resolution scheme referred to,—
+
+- (a) in the case of gas, in [section 43E](../1992/124-gas-act-1992.md#DLM285948) of the Gas Act 1992; and
+- (b) in the case of electricity, in [section 95](../2010/116-electricity-industry-act-2010.md#DLM2634495) of the Electricity Industry Act 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 46A: inserted, on 17 June 2014, by [section 14](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787650) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 
 </details>
 
@@ -1102,7 +1259,7 @@ This is a reprint of the Consumer Guarantees Act 1993 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
