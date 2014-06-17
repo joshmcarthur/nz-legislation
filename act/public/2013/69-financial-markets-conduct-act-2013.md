@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 17 June 2014
 
 **Assent:** 13 September 2013
 
@@ -35,7 +35,7 @@ This Act is the Financial Markets Conduct Act 2013.
 
 #### 2 Commencement
 
-(1) [Section 351](#DLM4091513), [subpart 10 of Part 5](#DLM4091552), [subpart 7 of Part 6](#DLM4091656), and [subparts 1 to 7 of Part 9](#DLM4091803) come into force on the day after the date on which this Act receives the Royal assent.
+(1) [Section 351](#DLM4091513), [subpart 10](#DLM4091552) of Part 5, [subpart 7](#DLM4091656) of Part 6, and [subparts 1 to 7](#DLM4091803) of Part 9 come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
 
@@ -46,6 +46,7 @@ This Act is the Financial Markets Conduct Act 2013.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): Part 1, Part 2 (other than sections 23–27 and 34–37), those provisions of Part 6 not already in force (other than sections 388, 389, 422(a), 429(a) and (b), and subpart 6), Part 7, Part 8 (other than sections 470–473, 510 and 511), section 597 (but only for the purpose of the provisions of Schedule 4 that are coming into force under paragraph (h)), clauses 1, 2, 6, 8, 9, 10, 12–14, 15, 19, 21 (other than paragraph (b)), 25–29, 48 and 49 of Schedule 1, clauses 1–3, 13(2) and (3), 14, 51, 58, and 59 of Schedule 4 brought into force, on 1 April 2014, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
+- Section 2(2): sections 23 to 27 brought into force, on 17 June 2014, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
 
 </details>
 
@@ -549,7 +550,7 @@ This Act has the following additional purposes:
 
 **QFE adviser** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
-**qualified auditor** has the meaning set out in [section 461E](#DLM6027088)
+**qualified auditor** has the meaning set out in [section 461E](#DLM6027074)
 
 **quoted**, in relation to—
 
@@ -1951,7 +1952,7 @@ Corporations Act 2001 s 724(1) (Aust)
 (1) If this section applies, the offeror must do 1 of the following in respect of each applicant:
 
 - (a) ensure that the money received from the applicant in respect of the application for financial products is repaid; or
-- (b) in the case of [section 78](#DLM4091028) or [79(2)](#DLM4091030), (3), or (4), give the applicant—
+- (b) in the case of [section 78](#DLM4091028) or [79(2), (3), or (4)](#DLM4091030), give the applicant—
   - (i) a supplementary document or replacement PDS that corrects the deficiency or changes the terms of the offer; and
   - (ii) 1 month to confirm whether or not the applicant still wants to acquire the financial products; or
 - (c) in the case of [section 79(5)](#DLM4091030),—
@@ -2727,7 +2728,7 @@ SR 2009/230 Schedule 15 [cl 3(3)](https://github.com/joshmcarthur/nz-legislation
 
 (2) However, subsection (1)(c) to (e) do not apply to a restricted scheme (and any reference in this Act to a supervisor in relation to a registered scheme does not apply in relation to a restricted scheme (unless the context otherwise requires)).
 
-1960 No 99 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), (4); 2006 No 40 [ss 116F](../2006/40-kiwisaver-act-2006.md#DLM3708806), [116G](../2006/40-kiwisaver-act-2006.md#DLM3708809)
+1960 No 99 [s 3(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md); 2006 No 40 [ss 116F](../2006/40-kiwisaver-act-2006.md#DLM3708806), [116G](../2006/40-kiwisaver-act-2006.md#DLM3708809)
 
 <a id="DLM4091113"></a>
 
@@ -3802,7 +3803,7 @@ Corporations Act 2001 s 230 (Aust)
 (3) That person must be,—
 
 - (a) if the appointment is by the supervisor, a person who meets the requirements in [section 127(1)(c)](#DLM4091112) and (e):
-- (b) if the appointment is by the FMA, a person whom the FMA considers appropriate (but who need not be a person who meets the requirements in [section 127(1)(c)](#DLM4091112) and (e) or (in the case of an independent trustee) [section 131(1)(d)](#DLM4091116)).
+- (b) if the appointment is by the FMA, a person whom the FMA considers appropriate (but who need not be a person who meets the requirements in [section 127(1)(c) and (e)](#DLM4091112) or (in the case of an independent trustee) [section 131(1)(d)](#DLM4091116)).
 
 (4) However, the FMA may act under this section only if—
 
@@ -3811,7 +3812,7 @@ Corporations Act 2001 s 230 (Aust)
 - (c) the supervisor requests the FMA to act; or
 - (d) there is no supervisor.
 
-(5) If the FMA appoints a person who does not meet the requirements of [section 127(1)(c)](#DLM4091112) and (e) or [131(1)(d)](#DLM4091116), that person does not contravene [section 388](#DLM4091564), and the scheme does not fail to meet those registration requirements, as a result of that appointment.
+(5) If the FMA appoints a person who does not meet the requirements of [section 127(1)(c) and (e)](#DLM4091112) or [131(1)(d)](#DLM4091116), that person does not contravene [section 388](#DLM4091564), and the scheme does not fail to meet those registration requirements, as a result of that appointment.
 
 1960 No 99 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)
 
@@ -3854,7 +3855,7 @@ Corporations Act 2001 s 230 (Aust)
 (3) The temporary manager may be appointed to hold the office as a permanent manager, but in this case—
 
 - (a) if the person was appointed by the FMA, the person ceases to be appointed by the FMA for the purposes of [sections 186 to 188](#DLM4091194); and
-- (b) must meet the requirements in [section 127(1)(c)](#DLM4091112) and (e) or [131(1)(d)](#DLM4091116) (if applicable).
+- (b) must meet the requirements in [section 127(1)(c) and (e)](#DLM4091112) or [131(1)(d)](#DLM4091116) (if applicable).
 
 (4) The supervisor or trustees must, when acting under this section, comply with the prescribed requirements (if any).
 
@@ -4298,7 +4299,7 @@ This subpart applies in relation to debt securities offered under a regulated of
 
 (5) Each offence in subsection (3) is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
-1989 No 10 [s 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), (1A); 2006 No 40 [ss 174](../2006/40-kiwisaver-act-2006.md#DLM379404), [175](../2006/40-kiwisaver-act-2006.md#DLM379405)
+1989 No 10 [s 21(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 2006 No 40 [ss 174](../2006/40-kiwisaver-act-2006.md#DLM379404), [175](../2006/40-kiwisaver-act-2006.md#DLM379405)
 
 ### Miscellaneous
 
@@ -5303,7 +5304,7 @@ where—
 
 #### 277 Substantial product holders must disclose if subsequent movement of 1% or more in holdings
 
-(1) A substantial product holder in a listed issuer must disclose, in accordance with sections 280 and 281, any movement of 1% or more in the substantial holding.
+(1) A substantial product holder in a listed issuer must disclose, in accordance with [sections 280](#DLM4091407) and [281](#DLM4091408), any movement of 1% or more in the substantial holding.
 
 (2) There is a movement of 1% or more in a substantial holding if—
 
@@ -9023,7 +9024,7 @@ A declaration of contravention must state the following:
 
 In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
-- (a) the purposes stated in sections 3 and 4 and any other purpose stated in this Act that applies to the civil liability provision; and
+- (a) the purposes stated in [sections 3](#DLM4090585) and [4](#DLM4090586) and any other purpose stated in this Act that applies to the civil liability provision; and
 - (b) the nature and extent of the contravention or involvement in the contravention; and
 - (c) the nature and extent of any loss or damage suffered by any person, or gains made or losses avoided by the person in contravention or who was involved in the contravention, because of the contravention or involvement in the contravention; and
 - (d) whether or not a person has paid an amount of compensation, reparation, or restitution, or taken other steps to avoid or mitigate any actual or potential adverse effects of the contravention; and
@@ -9143,7 +9144,7 @@ A civil liability order under [section 497](#DLM4091725) may—
 
 (2) For the purposes of subsection (1)(a) and (b), **another person** does not include a director, an employee, or an agent of A.
 
-(3) Subsection (1)(b) does not apply to a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 (but *see* the defences in sections 500 and 501).
+(3) Subsection (1)(b) does not apply to a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 (but *see* the defences in [sections 500](#DLM4702261) and [501](#DLM4702265)).
 
 1986 No 121 [s 44(1) and (2)](../1986/121-fair-trading-act-1986.md#DLM97313)
 
@@ -10163,6 +10164,12 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 
 This section repealed on close of 14 September 2018. See s 547(3)
 
+2018-09-15
+
+[Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)
+
+See s. 547(4): Any regulations made under this section that are in force on the 5-year date are revoked on the close of that day. Scott M’s advice: revoke cls 2–30 of Schedule 1
+
 <details><summary>Amendment history</summary>
 
 - Section 547(1)(a): amended, on 1 April 2014, by [section 55(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -10487,8 +10494,8 @@ The breach of a term or condition of an exemption granted under this subpart is 
 
 - (f) declare, in relation to a managed investment product or if a declaration is made under paragraph (a) or (b) declaring that a security or financial product is a managed investment product, that a scheme is, or is to become, a managed investment scheme in relation to that managed investment product:
 - (g) if a declaration is made under paragraph (a), (b), or (f), declare that a person or type of person is, or is to become, the issuer or offeror of the relevant financial products:
-- (h) declare a person, service, or conduct to be not exempt under any exemption that would otherwise apply under section 389(2) (and accordingly the licensing requirement under this Act applies):
-- (i) declare a person, service, or conduct to be not exempt under any exemption or exclusion that would otherwise apply under section 238(1)(a) to (h) (in relation to either [subpart 5](#DLM4091392) or [6](#DLM4091434) of Part 5), or under [section 285](#DLM4091414), [287](#DLM4091418), or [309](#DLM4091456).
+- (h) declare a person, service, or conduct to be not exempt under any exemption that would otherwise apply under [section 389(2)](#DLM4702224) (and accordingly the licensing requirement under this Act applies):
+- (i) declare a person, service, or conduct to be not exempt under any exemption or exclusion that would otherwise apply under [section 238(1)(a) to (h)](#DLM4091305) (in relation to either [subpart 5](#DLM4091392) or [6](#DLM4091434) of Part 5), or under [section 285](#DLM4091414), [287](#DLM4091418), or [309](#DLM4091456).
 
 (2) A declaration may specify terms and conditions relating to—
 
@@ -11251,7 +11258,7 @@ If, under any of [clauses 3 to 8](#DLM4092370), an offer of financial products t
 - (a) results in a breach of the 20-investor limit if it results in the number of persons to whom the person sells financial products of the issuer exceeding 20 in any 12-month period:
 - (b) results in a breach of the $2 million limit if it results in the amount being raised by the person from selling financial products of the issuer exceeding $2 million in any 12-month period.
 
-(4) Subclause (1) does not apply to an offer for sale to which clause 31 or 34 applies.
+(4) Subclause (1) does not apply to an offer for sale to which [clause 31](#DLM4092442) or [34](#DLM4092449) applies.
 
 (5) In this clause,—
 
@@ -11266,7 +11273,7 @@ If, under any of [clauses 3 to 8](#DLM4092370), an offer of financial products t
   - (ii) some professional or other connection between the person making the offer and that person; or
   - (iii) statements or actions by that person that indicate that that person is interested in offers of that kind (for example, through that person's membership of or participation in an angel network); or
 - (b) has an annual gross income of at least $200,000 for each of the person’s 2 most recently completed income years before the relevant time; or
-- (c) is controlled by a person referred to in paragraph (b) (*see* [clause 48](#DLM4090981)).
+- (c) is controlled by a person referred to in paragraph (b) (*see* [clause 48](#DLM4092495)).
 
 <a id="DLM4092412"></a>
 
@@ -11436,7 +11443,7 @@ An offer of a renewal or variation of the terms or conditions of a financial pro
 
 #### 25 Purposes of clauses 26 to 29
 
-The purposes of clauses 26 to 29 are to—
+The purposes of [clauses 26 to 29](#DLM4092435) are to—
 
 - (a) provide for limited disclosure or other requirements (or both) to apply where, although full compliance with [Parts 3](#DLM4090967) and [4](#DLM4091073) of this Act is not necessary, some disclosure or other requirements are necessary or desirable in order to promote either or both of the main purposes of this Act specified in [section 3](#DLM4090585) or any of the additional purposes specified in [section 4](#DLM4090586); and
 - (b) prevent an exclusion from applying in inappropriate circumstances (having regard to whether the exclusion may cause significant detriment to investors).
@@ -11840,7 +11847,7 @@ A **government agency** is any of the following:
 
 #### 46 Other provisions relating to certificates
 
-(1) A certificate under clause 41 or 44 is effective only if the certificate—
+(1) A certificate under [clause 41](#DLM4092479) or [44](#DLM4092486) is effective only if the certificate—
 
 - (a) is in a separate written document; and
 - (b) is in the prescribed form (if any); and
@@ -12061,7 +12068,7 @@ Each register established under this schedule (the **register**) must be kept by
 
 (3) A search of the register may be carried out only by the following persons for the following purposes:
 
-- (a) a person, for a purpose referred to in [clause 2](#DLM4092500) or [5](#DLM4092505) or, in the case of a register kept under clause 8, a prescribed purpose:
+- (a) a person, for a purpose referred to in [clause 2](#DLM4092500) or [5](#DLM4092505) or, in the case of a register kept under [clause 8](#DLM4092509), a prescribed purpose:
 - (b) a person, for the purpose of advising another person in connection with any of the purposes referred to in this subclause:
 - (c) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual.
 
@@ -12360,7 +12367,7 @@ Nothing in this Part prevents an issuer from lodging a PDS in preparation for ma
 
 (1) Despite [clause 8](#DLM4702366), [Part 2](#DLM4090947) of this Act (and any other provision of this Act relating to the enforcement, application, or effect of that Part) applies to an offer of securities to which the former enactments apply.
 
-(2) However, conduct that contravenes, or leads to liability under, [sections 55A to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (in respect of an untrue statement) or [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act does not contravene sections 19 to 23 of this Act.
+(2) However, conduct that contravenes, or leads to liability under, [sections 55A to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (in respect of an untrue statement) or [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act does not contravene [sections 19 to 23](#DLM4090948) of this Act.
 
 (3) For the purpose of this section, conduct must be treated as contravening, or leading to liability under, [sections 55A to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act even if the conduct does not constitute an offence, or does not lead to any liability, because of the availability of a defence.
 
@@ -12636,11 +12643,11 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 2011 No 8 [s 64](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638474)
 
-2019-04-01
+OIC LI 2014/325 2016-12-01
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
-cl 27 repealed 2 years after it commences (which will be 1 April 2017, unless brought into force earlier by OIC).
+clause 27 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see cl 27(5) above
 
 <a id="DLM4702409"></a>
 
@@ -12677,11 +12684,11 @@ cl 27 repealed 2 years after it commences (which will be 1 April 2017, unless br
 
 (7) The FMA's discretion to set preconditions for requests to it includes (without limitation) a discretion to set preconditions that satisfy the FMA that it is appropriate for the schemes or funds to be amalgamated under this section rather than by means of another power or process.
 
-2019-04-01
+OIC LI 2014/325 2016-12-01
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
-cl 28 repealed 2 years after it commences (which will be 1 April 2017, unless brought into force earlier by OIC).
+clause 28 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see above cl 28(5)
 
 <a id="DLM4702410"></a>
 
@@ -13175,7 +13182,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615)
+Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): [clause 2](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615)
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521)
 
