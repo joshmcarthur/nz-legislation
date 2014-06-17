@@ -9,19 +9,19 @@ assent: "1979-11-14"
 
 # Carriage of Goods Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/43/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/43/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 17 June 2014
 
 **Assent:** 14 November 1979
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to restate and reform the law relating to the carriage of goods within New Zealand
 
@@ -85,11 +85,11 @@ In this Act, unless the context otherwise requires,—
   provided that, where the freight payable under a contract of carriage is computed or adjusted upon a specified unit of bulk, weight, or measurement, references in this Act to unit of goods or unit shall be deemed, for the purposes of the carriage of goods pursuant to that contract, to be references to that specified unit:
 
 - (b) in relation to goods contained in a container, means the container load of goods; and includes, where the container is provided by the contracting party, the container:
-- (d) in relation to goods loaded on a pallet, means the pallet load of goods; and includes, where the pallet is provided by the contracting party, the pallet:
-- (e) in relation to goods contained in a package that is not contained in a larger package or in a container, nor loaded on a pallet, means the package of goods:
-- (f) in relation to goods that are unitised for the purposes of carriage in any manner not referred to in any of the preceding paragraphs of this subsection, means the unit of goods as so unitised:
-- (g) in relation to goods (other than baggage) not referred to in any of the preceding paragraphs of this subsection, means each item of the goods:
-- (h) in relation to baggage, means each item of baggage.
+- (c) in relation to goods loaded on a pallet, means the pallet load of goods; and includes, where the pallet is provided by the contracting party, the pallet:
+- (d) in relation to goods contained in a package that is not contained in a larger package or in a container, nor loaded on a pallet, means the package of goods:
+- (e) in relation to goods that are unitised for the purposes of carriage in any manner not referred to in any of the preceding paragraphs of this subsection, means the unit of goods as so unitised:
+- (f) in relation to goods (other than baggage) not referred to in any of the preceding paragraphs of this subsection, means each item of the goods:
+- (g) in relation to baggage, means each item of baggage.
 
 (2) For the purpose of determining the limit of the liability of any carrier, the limit of liability prescribed by [section 15](#DLM34059) in respect of each unit of goods relates to the unit of goods as accepted for carriage by the actual carrier or, where the carriage is undertaken by more than 1 carrier, by the first actual carrier, whether or not that unit is subsequently packed, repacked, or unpacked, or otherwise aggregated with or segregated from any other goods, at any stage of the carriage.
 
@@ -366,7 +366,7 @@ Notwithstanding any of the other provisions of this Act, a carrier is not liable
 - (c) the joint liability of any actual carriers (where there are more than 1) to the contracting carrier; and
 - (d) the joint and several liability of every successive carrier under a contract to which [section 13](#DLM34055) applies,—
 
-is limited in amount in each case to the sum of $1,500 for each unit of goods lost or damaged or, in the case of a contract at declared value risk, the amount specified in the contract.
+is limited in amount in each case to the sum of $2,000 for each unit of goods lost or damaged or, in the case of a contract at declared value risk, the amount specified in the contract.
 
 (2) The limitation of amount for the time being specified in subsection (1) does not apply to—
 
@@ -378,7 +378,7 @@ is limited in amount in each case to the sum of $1,500 for each unit of goods lo
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): amended, on 1 December 1989, by section 2(1) of the Carriage of Goods Amendment Act 1989 (1989 No 100).
+- Section 15(1): amended, on 17 June 2014, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/147-carriage-of-goods-amendment-act-2013.md) of the Carriage of Goods Amendment Act 2013 (2013 No 147).
 
 </details>
 
@@ -645,7 +645,7 @@ Nothing in this Act shall limit or affect any of the provisions of the Explosive
 
 <a id="DLM2949610"></a>
 
-#### Shipping and Seamen Act 1962 (1952 No 49) (Reprinted 1965, Vol 3, p 1631)
+#### Shipping and Seamen Act 1952 (1952 No 49) (Reprinted 1965, Vol 3, p 1631)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -677,13 +677,15 @@ This is a reprint of the Carriage of Goods Act 1979 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Carriage of Goods Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/147-carriage-of-goods-amendment-act-2013.md) (2013 No 147)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
@@ -694,7 +696,5 @@ Postal Services Act 1998 (1998 No 2): [section 62(1)](../1998/2-postal-services-
 Maritime Transport Act 1994 (1994 No 104): [section 212(2)](../1994/104-maritime-transport-act-1994.md#DLM336933)
 
 Defence Act 1990 (1990 No 28): [section 105(1)](../1990/28-defence-act-1990.md#DLM206946)
-
-Carriage of Goods Amendment Act 1989 (1989 No 100)
 
 Carriage of Goods Amendment Act 1980 (1980 No 102)
