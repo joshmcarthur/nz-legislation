@@ -9,15 +9,15 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 17 June 2014
 
 **Assent:** 7 November 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -3883,10 +3883,10 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 - (g) all amounts payable to the Commissioner of Inland Revenue in accordance with [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 67](40-kiwisaver-act-2006.md#DLM379041) of the KiwiSaver Act 2006:
 - (h) all sums that, by any other enactment, are required to be paid in accordance with the priority established by this subsection.
 
-(3) After paying the claims referred to in subsection (2), the Assignee must next pay all sums, for which a buyer is a creditor in the bankruptcy under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971,—
+(3) After paying the claims referred to in subsection (2), the Assignee must next pay all sums, for which a buyer is a creditor in the bankruptcy under [section 36J](../1986/121-fair-trading-act-1986.md#DLM6156631) of the Fair Trading Act 1986,—
 
 - (a) paid by the buyer to a seller on account of the purchase price of goods; or
-- (b) to which the buyer is or becomes entitled to receive from a seller under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971.
+- (b) to which the buyer is or becomes entitled to receive from a seller under [section 36H](../1986/121-fair-trading-act-1986.md#DLM6156629) of the Fair Trading Act 1986.
 
 (4) After paying the claims referred to in subsection (3), the Assignee must next pay the amount of any costs referred to in [section 333(4)(c)](#DLM387576).
 
@@ -3904,6 +3904,8 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 - Section 274(2)(aa): inserted, on 7 January 2010, by [section 863](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 274(2)(d): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 274(3) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 274(3)(b) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 274(5)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 274(5)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 274(5)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3928,7 +3930,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 (3) To the extent that the claims to which subsection (1) applies are paid out of property referred to in paragraph (b) of that subsection, the amount so paid is an unsecured debt due by the bankrupt to the secured party.
 
-1993 No 105 Schedule 7 [cls 9](../1993/105-companies-act-1993.md#DLM323571), [10](../1993/105-companies-act-1993.md#DLM323576)
+1993 No 105 Schedule 7 [cls 9](../1993/105-companies-act-1993.md#DLM320105), [10](../1993/105-companies-act-1993.md#DLM320108)
 
 <a id="DLM387294"></a>
 
@@ -3954,7 +3956,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 - (b) **employee** means any person of any age employed by an employer to do any work for hire or reward under a contract of service (including a homeworker as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000):
 - (c) **holiday pay**, in relation to a person, means all sums payable to that person by the bankrupt under [subpart 1](../2003/129-holidays-act-2003.md#DLM236870) of Part 2 of the Holidays Act 2003, and includes all sums that by or under any other enactment or any award, agreement, or contract of service are payable to that person by the bankrupt as holiday pay.
 
-1967 No 54 [s 104(1A), (1B), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); 1993 No 105 Schedule 7 [cls 6](../1993/105-companies-act-1993.md#DLM323561), [6A](../1993/105-companies-act-1993.md#DLM323565), [12](../1993/105-companies-act-1993.md#DLM323578)
+1967 No 54 [s 104(1A), (1B), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); 1993 No 105 Schedule 7 [cls 6](../1993/105-companies-act-1993.md#DLM323561), 6A, 12
 
 <details><summary>Amendment history</summary>
 
@@ -3969,7 +3971,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 If a payment has been made to a person (**A**) on account of any preferential claim set out in [section 274](#DLM387286) out of money advanced by another person (**B**) for that purpose, then B has, in the bankruptcy, the same right of priority in respect of the money so advanced as A would have if the payment had not been made.
 
-1993 No 105 Schedule 7 [cl 7](../1993/105-companies-act-1993.md#DLM323568)
+1993 No 105 Schedule 7 cl 7
 
 <a id="DLM387501"></a>
 
@@ -3977,7 +3979,7 @@ If a payment has been made to a person (**A**) on account of any preferential cl
 
 If a landlord or other person has distrained on goods or effects of the bankrupt during the 20 working days before the adjudication, the preferential claims set out in [section 274](#DLM387286) are a first charge on the goods or effects so distrained, or the proceeds from their sale; but if any money is paid to a claimant under that charge, the landlord or other person has the same rights of priority as that claimant.
 
-1993 No 105 Schedule 7 [cl 11](../1993/105-companies-act-1993.md#DLM323577)
+1993 No 105 Schedule 7 cl 11
 
 <a id="DLM387502"></a>
 
@@ -6575,7 +6577,7 @@ OIC 2007/332 2007-12-03
 
 #### 445 Consequential amendments to other enactments
 
-The enactments specified in [Schedule 2](#DLM387877) are amended in the manner indicated in that schedule.
+The enactments specified in [Schedule 2](#DLM1448301) are amended in the manner indicated in that schedule.
 
 OIC SR 2007/332 2007-12-03
 
@@ -7107,23 +7109,23 @@ Definition of **disposition** in [section 8(3)](https://github.com/joshmcarthur/
 
 .
 
-[Section 448(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
+Section 448(1)(g): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
 
-[Section 651(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): omit “section 154(3) of the Insolvency Act 1967” and substitute “section 380(4)(c)(iii) of the Insolvency Act 2006”.
+Section 651(1)(b): omit “section 154(3) of the Insolvency Act 1967” and substitute “section 380(4)(c)(iii) of the Insolvency Act 2006”.
 
-[Section 819(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
+Section 819(1): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
 
-[Section 824(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
+Section 824(b): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
 
-[Rule 458D(1)(a)(vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 2: omit “294(2)” and substitute “296(5)”.
+Rule 458D(1)(a)(vi) of Schedule 2: omit “294(2)” and substitute “296(5)”.
 
-[Rule 458EA(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 2: omit “294(2)” and substitute “296(5)”.
+Rule 458EA(1)(b) of Schedule 2: omit “294(2)” and substitute “296(5)”.
 
-[Rule 458EA(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 2: omit “294(2)” and substitute “296(5)”.
+Rule 458EA(2)(b) of Schedule 2: omit “294(2)” and substitute “296(5)”.
 
-[Rule 458H(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 2: omit “294(2)” and substitute “296(5)”.
+Rule 458H(3)(b) of Schedule 2: omit “294(2)” and substitute “296(5)”.
 
-[Rule 458I(1)(a)(ii)(B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 2: omit “294(2)” and substitute “296(5)”.
+Rule 458I(1)(a)(ii)(B) of Schedule 2: omit “294(2)” and substitute “296(5)”.
 
 <a id="DLM1448327"></a>
 
@@ -7259,7 +7261,7 @@ Definition of **Official Assignee** in [section 2(1)](../1993/122-receiverships-
 
 [Section 136(1)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201289): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006”.
 
-Paragraph (b) of the definition of **insolvency** in [section 156L](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202004): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006” *.*
+Paragraph (b) of the definition of **insolvency** in [section 156L](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM3747436): omit “Insolvency Act 1967” and substitute “Insolvency Act 2006” *.*
 
 Heading to [section 156S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202036): omit “**Insolvency Act 1967**” and substitute “**Insolvency Act 2006**”.
 
@@ -7295,7 +7297,7 @@ Heading to [section 156S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DL
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1: omit the item relating to the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) and substitute:
+Part 2 of Schedule 1: omit the item relating to the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) and substitute:
 
 > |  |  |  |
 > | --- | --- | --- |
@@ -7406,13 +7408,9 @@ Heading to [section 156S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DL
 
 see section 2
 
-<a id="DLM2551990"></a>
-
 #### 1 Title
 
 This Act is the [Insolvency Amendment Act 2009](../2009/52-insolvency-amendment-act-2009.md#DLM1832117).
-
-<a id="DLM2551991"></a>
 
 #### 2 Commencement
 
@@ -7420,21 +7418,15 @@ This Act is the [Insolvency Amendment Act 2009](../2009/52-insolvency-amendment-
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
-<a id="DLM2551966"></a>
-
 ## Part 2 Transitional provisions and amendment to Privacy Act 1993
 
 ### Insolvent gifts
-
-<a id="DLM2551968"></a>
 
 #### 17 Amendments relating to insolvent gifts apply only to bankruptcies commenced after Act comes into force
 
 The principal Act applies to any bankruptcy that is commenced before the day after the date on which this Act receives the Royal assent as if sections 4 to 6 of this Act had not been enacted.
 
 ### Which debts are cancelled on discharge from no asset procedure
-
-<a id="DLM2551970"></a>
 
 #### 18 Amendments relating to cancellation of fraudulent debts under no asset procedure
 
@@ -7448,13 +7440,9 @@ The principal Act applies to any bankruptcy that is commenced before the day aft
 
 ### Public registers
 
-<a id="DLM2551972"></a>
-
 #### 19 Amendments relating to 4-year period for public registers apply to all debtors admitted to no asset procedure after Act comes into force
 
 The principal Act applies to any debtor who is admitted to the no asset procedure before the day after the date on which this Act receives the Royal assent as if sections 12, 13, 15, and 16 of this Act had not been enacted.
-
-<a id="DLM2551973"></a>
 
 #### 20 Amendments relating to retention of records if multiple insolvency events
 
@@ -7472,13 +7460,15 @@ This is a reprint of the Insolvency Act 2006 that incorporates all the amendment
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
 [Insolvency Amendment Act 2013](../2013/121-insolvency-amendment-act-2013.md#DLM5623300) (2013 No 121)
 
