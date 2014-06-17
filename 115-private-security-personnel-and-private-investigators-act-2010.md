@@ -9,15 +9,15 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 17 June 2014
 
 **Assent:** 20 September 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1044,7 +1044,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 - (f) has, within the preceding 7 years, been convicted of any—
   - (i) offence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md); or
   - (ii) offence under any of [sections 216H to 216J](../1961/43-crimes-act-1961.md#DLM329855) of the Crimes Act 1961; or
-  - (iii) offence under [section 10](../1986/121-fair-trading-act-1986.md#DLM96904), [11](../1986/121-fair-trading-act-1986.md#DLM96905), [13](../1986/121-fair-trading-act-1986.md#DLM96908), [16](../1986/121-fair-trading-act-1986.md#DLM96923), [19](../1986/121-fair-trading-act-1986.md#DLM96945), [21](../1986/121-fair-trading-act-1986.md#DLM96947), [24](../1986/121-fair-trading-act-1986.md#DLM96950), [47F](../1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986; or
+  - (iii) offence under [section 10](../1986/121-fair-trading-act-1986.md#DLM96904), [11](../1986/121-fair-trading-act-1986.md#DLM96905), [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [13](../1986/121-fair-trading-act-1986.md#DLM96908), [16](../1986/121-fair-trading-act-1986.md#DLM96923), [19](../1986/121-fair-trading-act-1986.md#DLM96945), [21](../1986/121-fair-trading-act-1986.md#DLM96947), [24](../1986/121-fair-trading-act-1986.md#DLM96950), [47F](../1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986; or
   - (iv) offence under [section 8](../1997/92-harassment-act-1997.md#DLM417733) or [25](../1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997; or
   - (v) offence against [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act; or
   - (vi) offence of dishonesty; or
@@ -1055,6 +1055,12 @@ The grounds of disqualification for an individual applicant for a licence, or an
 - (i) does not meet the requirements prescribed in regulations made under [section 114(1)(h)](#DLM1594649); or
 - (j) in the case of an applicant for a licence, has not, within the preceding 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates.
 
+<details><summary>Amendment history</summary>
+
+- Section 62(f)(iii): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
 ### Grounds of disqualification: Company
 
 <a id="DLM2840740"></a>
@@ -1064,7 +1070,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 (1) The grounds of disqualification for a company applicant for a licence are that—
 
 - (a) the company has, within the preceding 7 years, been convicted of any—
-  - (i) offence under [section 10](../1986/121-fair-trading-act-1986.md#DLM96904), [11](../1986/121-fair-trading-act-1986.md#DLM96905), [12](../1986/121-fair-trading-act-1986.md#DLM96906), [16](../1986/121-fair-trading-act-1986.md#DLM96923), [19](../1986/121-fair-trading-act-1986.md#DLM96945), [21](../1986/121-fair-trading-act-1986.md#DLM96947), [24](../1986/121-fair-trading-act-1986.md#DLM96950), [47F](../1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986; or
+  - (i) offence under [section 10](../1986/121-fair-trading-act-1986.md#DLM96904), [11](../1986/121-fair-trading-act-1986.md#DLM96905), [12](../1986/121-fair-trading-act-1986.md#DLM96906), [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [16](../1986/121-fair-trading-act-1986.md#DLM96923), [19](../1986/121-fair-trading-act-1986.md#DLM96945), [21](../1986/121-fair-trading-act-1986.md#DLM96947), [24](../1986/121-fair-trading-act-1986.md#DLM96950), [47F](../1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986; or
   - (ii) offence of dishonesty; or
   - (iii) offence against [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act; or
   - (iv) offence under this Act of operating while unlicensed or employing or engaging a person without a certificate of approval, or an offence under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md), or [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974; or
@@ -1075,6 +1081,12 @@ The grounds of disqualification for an individual applicant for a licence, or an
 - (f) every officer of the company is disqualified under [section 62(i) and (j)](#DLM2840738).
 
 (2) For the purposes of subsection (1)(e) and (f), [section 62](#DLM2840738) must be read as if the officer were the applicant for the licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1)(a)(i): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
 
 ### Waiver of ground of disqualification
 
@@ -2287,7 +2299,7 @@ Definition of **working dog** in [section 2](../1996/13-dog-control-act-1996.md#
 
 ## Schedule 3 Amendments to regulations
 
-s 121(2)
+[s 121(2)](#DLM1594656)
 
 <a id="DLM1594678"></a>
 
@@ -2325,13 +2337,15 @@ This is a reprint of the Private Security Personnel and Private Investigators Ac
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
 [Private Security Personnel and Private Investigators Amendment Act 2013](../2013/128-private-security-personnel-and-private-investigators-amendment-act-2013.md#DLM5623800) (2013 No 128)
 
