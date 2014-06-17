@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 17 June 2014
 
 **Assent:** 3 December 1985
 
@@ -741,18 +741,18 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 - (a) any goods that are part of the assets of the taxable activity carried on by the person that are present in New Zealand at the time the person ceases to be registered are treated as supplied by the person in the course of the taxable activity at a time immediately before the person ceases to be registered:
 - (b) any services that would be performed in New Zealand as part of the taxable activity carried on by the person at the time the person ceases to be registered are treated as performed by the person in the course of the taxable activity at a time immediately before the person ceases to be registered.
 
-(4) For the purposes of this Act, a credit agreement to which the [Door to Door Sales Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) of that Act to cancel the agreement within the period made available to the purchaser by that section.
+(4) For the purposes of this Act, a credit agreement to which subpart 2 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under [section 36M](../1986/121-fair-trading-act-1986.md#DLM6156641) of that Act to cancel the agreement within the period made available to the purchaser by that section.
 
-(5) For the purposes of this Act, any contract that is a layby sale to which the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
+(5) For the purposes of this Act, any contract that is a layby sale to which subpart 1 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
 
 provided that a supply of services shall, in respect of any such contract, be deemed to have taken place where—
 
-- (a) a layby sale is cancelled pursuant to the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md); and
+- (a) a layby sale is cancelled pursuant to [section 36F](../1986/121-fair-trading-act-1986.md#DLM6156626) or [36G](../1986/121-fair-trading-act-1986.md#DLM6156628) of the Fair Trading Act 1986; and
 - (b) the seller either—
-  - (i) retains any amount paid to the seller to recoup that seller's selling costs in respect of the layby sale; or
+  - (i) retains any amount paid to the seller to recoup that seller's cancellation charge in respect of the layby sale; or
   - (ii) recovers any amount (including, or in addition to, the amount referred to in subparagraph (i)) from the buyer,—
 
-  pursuant to [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971.
+  pursuant to [section 36H(b) and (c)](../1986/121-fair-trading-act-1986.md#DLM6156629) of the Fair Trading Act 1986.
 
 (6) For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
@@ -935,6 +935,11 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 86(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(3B): inserted, on 1 April 2014, by [section 121(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166118) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(4): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5)(a): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5)(b): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5)(b)(i): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 5(6AA): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 5(6A): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -1189,10 +1194,10 @@ This Act shall bind the Crown.
 
   provided that this paragraph shall not apply in any case where an invoice is issued, or any payment is made, in respect of that supply, on or before the last day for furnishing the return in relation to the taxable period during which, but for this proviso, that supply would have been made:
 
-- (b) where that supply is a supply to which [section 5(4)](#DLM81877) refers, on the day after the last day of the period during which the recipient may exercise the right under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) of the Door to Door Sales Act 1967 to cancel the agreement:
+- (b) where that supply is a supply to which [section 5(4)](#DLM81877) refers, on the day after the last day of the period during which the recipient may exercise the right under [section 36M](../1986/121-fair-trading-act-1986.md#DLM6156641) of the Fair Trading Act 1986 to cancel the agreement:
 - (c) where that supply is a supply to which [section 5(5)](#DLM81877) refers, at the time at which the property in the goods is transferred to the recipient:
 
-  provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md):
+  provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to [section 36F](../1986/121-fair-trading-act-1986.md#DLM6156626) or [36G](../1986/121-fair-trading-act-1986.md#DLM6156628) of the Fair Trading Act 1986:
 
 - (d) where that supply is deemed to be made pursuant to [section 5(8)](#DLM81877), when and to the extent that the amount of the money is dealt with as specified in that section:
 - (e) if the supply is made under [section 5(10)](#DLM81877),—
@@ -1247,6 +1252,8 @@ This Act shall bind the Crown.
 - Section 9(2)(a): amended, on 3 April 2006, by [section 286](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370723) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 9(2)(a)(iii): amended, on 1 January 2005, by [section 147](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232934) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 9(2)(a)(iv): added, on 1 January 2005, by [section 147](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232934) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)(b): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 9(2)(c) proviso: amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 9(2)(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(2)(e): replaced, on 17 July 2013, by [section 122](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166119) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 9(2)(g): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
@@ -1620,7 +1627,7 @@ amounts received − prizes
 
 **New Zealand fisheries waters** has the meaning set out in section 2 of the Fisheries Act 1996
 
-**pleasure craft** has the meaning set out in section 2 of the Maritime Transport Act 1994
+**pleasure craft** has the meaning set out in [section 2](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **sealed bag system** means a system under which a supplier—
 
@@ -5406,7 +5413,7 @@ provided further that this subsection shall not apply to any fee, charge, or oth
 
 (5) Each successive supply under the agreement that is deemed to take place on or after the rate change day is charged with tax at the original rate.
 
-(6) Despite [section 5(5)](#DLM81877), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) applies if—
+(6) Despite [section 5(5)](#DLM81877), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which subpart 1 of Part 4A of the Fair Trading Act 1986 applies if—
 
 - (a) the agreement is made before the day on which the increase in the rate of tax is announced; and
 - (b) after the rate change day, the goods are delivered to the buyer and the property in the goods is transferred to the buyer; and
@@ -5463,6 +5470,7 @@ provided further that this subsection shall not apply to any fee, charge, or oth
 
 - Section 78AA: inserted, on 7 September 2010, by [section 193](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186466) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78AA(5): amended (with effect on 7 September 2010), on 21 December 2010, by [section 23(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78AA(6): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 78AA(12): amended (with effect on 7 September 2010), on 21 December 2010, by [section 23(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -6799,6 +6807,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
