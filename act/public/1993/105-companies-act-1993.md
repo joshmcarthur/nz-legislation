@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 17 June 2014
 
 **Assent:** 28 September 1993
 
@@ -51,10 +51,6 @@ An Act to reform the law relating to companies, and, in particular,—
 
 **accounting period**, in relation to a company, means a year ending on a balance date of the company and, if as a result of the date of the registration of the company or a change of the balance date of the company, the period ending on that date is longer or shorter than a year, that longer or shorter period is an accounting period
 
-**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
-
-**applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
-
 **address for service** in relation to a company, means the company's address for service adopted in accordance with [section 192](#DLM320868)
 
 **annual meeting** means a meeting required to be held by [section 120](#DLM320614)
@@ -63,6 +59,10 @@ An Act to reform the law relating to companies, and, in particular,—
 
 - (a) means a report prepared under [section 208](#DLM321105); and
 - (b) does not include a concise annual report
+
+**applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **balance date**, in relation to a company or an overseas company, has the same meaning as in [section 41](../2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
 
@@ -209,8 +209,8 @@ the document may be delivered or that thing may be done to that District Registr
 (3) In this Act, a company is related to another company if—
 
 - (a) the other company is its holding company or subsidiary; or
-- (b) more than half of the issued shares of the company, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital, is held by the other company and companies related to that other company (whether directly or indirectly, but other than in a fiduciary capacity); or
-- (c) more than half of the issued shares, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital, of each of them is held by members of the other (whether directly or indirectly, but other than in a fiduciary capacity); or
+- (b) more than half of the issued shares of the company, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital, are held by the other company and companies related to that other company (whether directly or indirectly, but other than in a fiduciary capacity); or
+- (c) more than half of the issued shares, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital, of each of them are held by members of the other (whether directly or indirectly, but other than in a fiduciary capacity); or
 - (d) the businesses of the companies have been so carried on that the separate business of each company, or a substantial part of it, is not readily identifiable; or
 - (e) there is another company to which both companies are related;—
 
@@ -363,7 +363,7 @@ Corporations Act 1989 s 46 (Aust)
 
 #### 7 Control defined
 
-For the purposes of [section 5](#DLM319999), without limiting the circumstances in which the composition of a company's board is to be taken to be controlled by another company, the composition of the board is to be taken to be so **controlled** if the other company, by exercising a power exercisable (whether with or without the consent or concurrence of any other person) by it, can appoint or remove all the directors of the company, or such number of directors as together hold a majority of the voting rights at meetings of the board of the company, and for this purpose, the other company is to be taken as having power to make such an appointment if—
+For the purposes of [section 5](#DLM319999), without limiting the circumstances in which the composition of a company's board is to be taken to be controlled by another company, the composition of the board is to be taken to be so controlled if the other company, by exercising a power exercisable (whether with or without the consent or concurrence of any other person) by it, can appoint or remove all the directors of the company, or such number of directors as together hold a majority of the voting rights at meetings of the board of the company, and for this purpose, the other company is to be taken as having power to make such an appointment if—
 
 - (a) a person cannot be appointed as a director of the company without the exercise by the other company of such a power in the person's favour; or
 - (b) a person's appointment as a director of the company follows necessarily from the person being a director or other officer of the other company.
@@ -576,7 +576,7 @@ The registered name of a company must end with the word “Limited” or the wor
 
 - Section 22(2)(b): amended, on 5 December 2013, by [section 6(1)](../2013/111-companies-amendment-act-2013.md#DLM5620809) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 22(2)(c): amended, on 5 December 2013, by [section 6(2)](../2013/111-companies-amendment-act-2013.md#DLM5620809) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 23(3)(b): amended, on 1 July 1994, by section 2 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 22(3)(b): amended, on 1 July 1994, by section 2 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1537,7 +1537,7 @@ For the purposes of this Act, a share is **redeemable** if—
 - (a) that the redemption of the shares is in the best interests of the company; and
 - (b) the consideration for the redemption of the shares is fair and reasonable to the company.
 
-(3) The resolution must set out in full the grounds for the director's conclusions.
+(3) The resolution must set out in full the grounds for the directors’ conclusions.
 
 (4) The directors who vote in favour of a resolution required by subsection (2) must sign a certificate as to the matters set out in that subsection and may combine it with the certificate required by [section 70](#DLM320412) and any certificate required by [section 71](#DLM320413).
 
@@ -3809,7 +3809,7 @@ as the case may be, make an order requiring the company to supply the informatio
 - (a) the company does not have sufficient reason to refuse to supply the information; or
 - (b) the company has sufficient reason to refuse to supply the information but that other reasons exist that outweigh the refusal,—
 
-the court may make an order requiring the company to supply the information.
+make an order requiring the company to supply the information.
 
 (8) Where the court makes an order under subsection (7), it may specify the use that may be made of the information and the persons to whom it may be disclosed.
 
@@ -4080,7 +4080,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 (3) If the board fails to comply with subsection (2), every director commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
-1955 No 63 s 459(2); 1980 No 7(4)
+1955 No 63 s 459(2); 1980 No 43 s 7(4)
 
 <a id="DLM320866"></a>
 
@@ -4159,7 +4159,7 @@ direct that the records need not be made available for inspection or limit the i
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Subpart 1 heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -4218,7 +4218,7 @@ direct that the records need not be made available for inspection or limit the i
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Subpart 2 heading: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -5367,7 +5367,7 @@ Subject to the constitution of a company, the failure to send an annual report, 
 
 (7) For the purposes of this section, **prescribed** means prescribed by regulations made under this Act or by the Registrar by notice in the *Gazette* and different forms of annual return may be prescribed in respect of different classes of companies.
 
-(8) The Registrar may, on the application of any person, approve the use, by such company or companies as the Registrar may specify, of a form of annual return different from that prescribed, and may at any time, revoke, in whole or in part, any such approval.
+(8) The Registrar may, on the application of any person, approve the use, by such company or companies as the Registrar may specify, of a form of annual return different from that prescribed, and may at any time revoke, in whole or in part, any such approval.
 
 (9) An annual return in a form approved under subsection (8) must contain all the prescribed information.
 
@@ -9309,7 +9309,7 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 
 - (a) a liquidator is appointed under [section 241(2)(a)](#DLM321678), the shareholders must record in the special resolution appointing the liquidator the date on which, and the time at which, the special resolution was passed; or
 - (b) a liquidator is appointed under [section 241(2)(b)](#DLM321678), the board of the company must record in the instrument appointing the liquidator the date on which, and the time at which, the liquidator was appointed; or
-- (c) a liquidator is appointed under [section 241(2)(c)](#DLM321678), the court must record in the order appointing the liquidator the date on which, and the time at which, the order was made.
+- (c) a liquidator is appointed under [section 241(2)(c)](#DLM321678), the court must record in the order appointing the liquidator the date on which, and the time at which, the order was made; or
 - (d) a liquidator is appointed under [section 241(2)(d)](#DLM321678), the creditors must record in the resolution appointing the liquidator the date on which, and the time at which, the resolution was passed.
 
 (2) If any question arises as to whether on the date on which a liquidator was appointed an act was done or a transaction was entered into or effected before or after the time at which the liquidator was appointed, that act or transaction is, in the absence of proof to the contrary, deemed to have been done or entered into or effected, as the case may be, after that time.
@@ -9591,7 +9591,7 @@ as the case may be.
 (1) Subject to subsection (3), a creditor is not entitled to retain the benefit of any execution process, distress, or attachment over or against the property of a company unless the execution process, distress, or attachment is completed before—
 
 - (a) the passing of a special resolution under [section 241(2)(a)](#DLM321678) or a resolution under section 241(2)(d) appointing a liquidator of the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
-- (b) the passing of a resolution by the board of a company under [section 241(2)(b)](#DLM321678) appointing a liquidator or the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
+- (b) the passing of a resolution by the board of a company under [section 241(2)(b)](#DLM321678) appointing a liquidator of the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
 - (c) the making of an application to the court under [section 241(2)(c)](#DLM321678) to appoint a liquidator of the company.
 
 (2) Notwithstanding subsection (1),—
@@ -9908,7 +9908,7 @@ to do any of the things specified in subsection (3).
 - (a) to attend on the liquidator at such reasonable time or times and at such place as may be specified in the notice:
 - (b) to provide the liquidator with such information about the business, accounts, or affairs of the company as the liquidator requests:
 - (c) to be examined on oath or affirmation by the liquidator or by a barrister or solicitor acting on behalf of the liquidator on any matter relating to the business, accounts, or affairs of the company:
-- (d) assist in the liquidation to the best of the person's ability.
+- (d) to assist in the liquidation to the best of the person's ability.
 
 (3A) Without limiting subsection (3)(a), a person may be required to attend on the liquidator under that subsection at a meeting of creditors of the company.
 
@@ -13798,7 +13798,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 #### 396 Summary Proceedings Act 1957 amended
 
-*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314).*
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307).*
 
 <a id="DLM323286"></a>
 
@@ -13972,7 +13972,7 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 
 - (a) not less than 5 shareholders having the right to vote at the meeting; or
 - (b) a shareholder or shareholders representing not less than 10% of the total voting rights of all shareholders having the right to vote at the meeting; or
-- (c) by a shareholder or shareholders holding shares in the company that confer a right to vote at the meeting and on which the aggregate amount paid up is not less than 10% of the total amount paid up on all shares that confer that right; or
+- (c) a shareholder or shareholders holding shares in the company that confer a right to vote at the meeting and on which the aggregate amount paid up is not less than 10% of the total amount paid up on all shares that confer that right; or
 - (d) the chairperson of the meeting.
 
 (5) A poll may be demanded either before or after the vote is taken on a resolution.
@@ -14589,25 +14589,30 @@ A liquidator of a company has power to—
 - (g) all amounts payable to the Commissioner of Inland Revenue in accordance with [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 67](../2006/40-kiwisaver-act-2006.md#DLM379041) of the KiwiSaver Act 2006:
 - (h) all sums that, by any other enactment, are required to be paid in accordance with the priority established by this subclause.
 
-(3) After paying the claims referred to in subclause (2), the liquidator must next pay all sums, for which a buyer is a creditor in the liquidation of the company under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971,—
+(3) After paying the claims referred to in subclause (2), the liquidator must next pay all sums, for which a buyer is a creditor in the liquidation of the company under [section 36J](../1986/121-fair-trading-act-1986.md#DLM6156631) of the Fair Trading Act 1986,—
 
 - (a) paid by the buyer to a seller on account of the purchase price of goods; or
-- (b) to which the buyer is or becomes entitled to receive from a seller under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971.
+- (b) to which the buyer is or becomes entitled to receive from a seller under [section 36H](../1986/121-fair-trading-act-1986.md#DLM6156629) of the Fair Trading Act 1986.
 
 (4) After paying the claims referred to in subclause (3), the liquidator must next pay the amount of any costs referred to in [section 234(c)](#DLM321177).
 
 (5) After paying the claims referred to in subclause (4), the liquidator must next pay, to the extent that it remains unpaid to the Commissioner of Inland Revenue or to the Collector of Customs, as the case may require, the amount of—
 
 - (a) tax payable by the company in the manner required by [Part 3](../1985/141-goods-and-services-tax-act-1985.md#DLM83095) of the Goods and Services Tax Act 1985; and
-- (b) tax deductions made by the company under the PAYE rules of the Income Tax Act 2004; and
-- (c) non-resident withholding tax deducted by the company under the NRWT rules of the Income Tax Act 2004; and
-- (d) resident withholding tax deducted by the company under the RWT rules of the Income Tax Act 2004; and
+- (b) tax deductions made by the company under the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
+- (c) non-resident withholding tax deducted by the company under the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
+- (d) resident withholding tax deducted by the company under the RWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
 - (e) duty payable within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 1(2)(aa): inserted, on 6 January 2010, by [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 7 clause 1(2)(d): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Schedule 7 clause 1(3) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Schedule 7 clause 1(3)(b) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Schedule 7 clause 1(5)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 7 clause 1(5)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 7 clause 1(5)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -14629,7 +14634,7 @@ A liquidator of a company has power to—
 
 (3) To the extent that the claims to which subclause (1) applies are paid out of assets referred to in paragraph (b) of that subclause, the amount so paid is an unsecured debt due by the company to the secured party.
 
-(4) [Clause 9](#DLM323571) of this schedule, as was in force immediately before the commencement of the Personal Property Securities Act 1999, continues to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
+(4) Clause 9 of this schedule, as was in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continues to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
 
 <a id="DLM323554"></a>
 
@@ -14808,7 +14813,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Companies Amendment Act 2006 brought into force, on 1 November 2007, by the [Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297).
+- Section 2: this Act brought into force, on 1 November 2007, by the [Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297).
 
 </details>
 
@@ -14870,48 +14875,11 @@ This Act is the [Companies Amendment Act (No 2) 2006](../2006/62-companies-amend
 
 This Act amends the Companies Act 1993.
 
-#### 4 Interpretation
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies in respect of—
-
-- (a) accounting periods that have not ended at the commencement of that subsection; and
-- (b) accounting periods that commence after the commencement of that subsection.
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
 #### 5 Qualifications of directors
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) If, immediately before the commencement of this section, a person is a director of a company and is subject to an order or notice of a kind referred to in section 151(2)(eb) of the principal Act (as inserted by this section), the person is not disqualified from being a director of that company under that paragraph by reason of that order or notice.
-
-**Companies (Minority Buy-out Rights) Amendment Act 2008**
-
-2008-09-16
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Companies (Minority Buy-out Rights) Amendment Act 2008](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036513).
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-## Part 1 Amendments to Companies Act 1993
-
-#### 3 Principal Act amended
-
-This Part amends the Companies Act 1993.
-
-## Part 2 Transitional provision and consequential amendments to other enactments
-
-#### 11 Application of amendments in Part 1
-
-The amendments in Part 1 do not apply to any special resolution passed under section 106(1) of the Companies Act 1993 before this Act comes into force.
 
 **Financial Reporting (Amendments to Other Enactments) Act 2013**
 
@@ -14969,6 +14937,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
+
 [Companies Amendment Act 2013](../2013/111-companies-amendment-act-2013.md#DLM5620800) (2013 No 111)
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860)
@@ -15013,17 +14983,13 @@ Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 Limited Partnerships Act 2008 (2008 No 1): [section 119](../2008/1-limited-partnerships-act-2008.md#DLM1139294)
 
-[Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061143) (SR 2007/370).
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Property Law Act 2007 (2007 No 91): [sections 364(1)](../2007/91-property-law-act-2007.md#DLM969644), [370(2)](../2007/91-property-law-act-2007.md#DLM969650)
-
-[Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297)
 
 [Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140) (2007 No 48)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533)
-
-[Companies Amendment Act (No 2) 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435265) (SR 2007/108).
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660)
 
@@ -15049,8 +15015,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46): section 48(1)
 
-Takeovers Amendment Act 2002 (2002 No 45): [section 38](../2002/45-takeovers-amendment-act-2002.md#DLM163049)
-
 Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
@@ -15072,5 +15036,7 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](htt
 Income Tax Act 1994 (1994 No 164): section YB 1
 
 Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82)
+
+Companies Act 1993 Amendment Act 1994 (1994 No 6)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
