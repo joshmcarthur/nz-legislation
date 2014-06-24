@@ -9,15 +9,15 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 24 June 2014
 
 **Assent:** 10 June 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -4314,6 +4314,30 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 </details>
 
+<a id="DLM6167901"></a>
+
+#### 97AA Border information supplied using JBMS must be supplied in approved form and manner
+
+(1) This section applies to a requirement by or under this Act to supply any border information to the Ministry (for example, to the chief executive of the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) in enforcing this Act in respect of new organisms).
+
+(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+
+- (a) for complying with the requirement by using the JBMS; and
+- (b) for the time being generally approved in writing by the chief executive of the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
+
+(3) The approved form and manner referred to in subsection (2)—
+
+- (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
+- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+(4) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 97AA: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+
+</details>
+
 <a id="DLM384663"></a>
 
 #### 97B Enforcement of Act in respect of hazardous substances in place of work
@@ -5644,7 +5668,7 @@ The Governor-General may, by Order in Council,—
 
 #### 141 Procedure for making Orders in Council
 
-(1) Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under [section 9(1)](#DLM382998), [section 55(7)](#DLM384069), [section 140(1)(i), (j), (m), or (n),](#DLM385106) or [section 140A](#DLM385115)), the Minister shall—
+(1) Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under [section 9(1)](#DLM382998), [section 55(7)](#DLM384069), [section 140(1)(i), (j), (m), or (n)](#DLM385106), or [section 140A](#DLM385115)), the Minister shall—
 
 - (a) request the Authority to—
   - (i) do everything reasonably practicable on its part to advise all persons, who or which in its opinion may be affected by any Order in Council made in accordance with the recommendation, of the proposed terms of the Order in Council; and
@@ -9220,27 +9244,23 @@ Consultation on group standards completed in accordance with sections 53 to 61 o
 
 see section 2
 
-<a id="DLM2915406"></a>
-
 #### 1 Title
 
 This Act is the [Hazardous Substances and New Organisms Amendment Act 2010](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852876).
-
-<a id="DLM2915407"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
-<a id="DLM2915409"></a>
+#### 3 Principal Act amended
+
+This Act amends the Hazardous Substances and New Organisms Act 1996.
 
 #### 34 Transitional provision for applications
 
 (1) This section applies to an application under section 28, 34, 38A, or 40 of the principal Act received by the Authority before the commencement of this Act.
 
 (2) The application must be dealt with as if this Act had not been enacted.
-
-<a id="DLM2915410"></a>
 
 #### 35 Transitional provision for reassessment of hazardous substance
 
@@ -9251,13 +9271,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) The decision and proposal must be dealt with as if this Act had not been enacted.
 
-<a id="DLM2915411"></a>
-
 #### 36 Transitional provision for aerodromes
 
 Anything done, before the commencement of this Act, in enforcing the principal Act in relation to an aerodrome may be completed as if this Act had not been enacted.
-
-<a id="DLM2915412"></a>
 
 #### 37 Transitional provision for cost recovery
 
@@ -9267,8 +9283,6 @@ Anything done, before the commencement of this Act, in enforcing the principal A
 
 - (a) must be dealt with as if this Act had not been enacted, if they were incurred before the commencement of this Act; or
 - (b) may be recovered in accordance with the principal Act as amended by this Act, if they were incurred on or after the commencement of this Act, regardless of when the enforcement to which the costs relate occurred.
-
-<a id="DLM2915413"></a>
 
 #### 38 Transitional provision for filing charging document
 
@@ -9305,13 +9319,15 @@ This is a reprint of the Hazardous Substances and New Organisms Act 1996 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
