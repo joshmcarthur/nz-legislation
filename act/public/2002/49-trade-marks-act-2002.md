@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 24 June 2014
 
 **Assent:** 4 December 2002
 
@@ -3312,7 +3312,7 @@ The court may, on an application by any person, make an order that—
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of a Customs computerised entry processing system, by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the relevant Customs computerised entry processing system in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 (3) A Customs officer to whom a document is produced for inspection may do 1 or more of the following:
 
@@ -3323,6 +3323,8 @@ The court may, on an application by any person, make an order that—
 <details><summary>Amendment history</summary>
 
 - Section 155B: inserted, on 7 October 2011, by [section 23](../2011/71-trade-marks-amendment-act-2011.md#DLM2290110) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 155B(2)(d)(iv): amended, on 24 June 2014, by [section 38(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 155B(2)(d)(iv): amended, on 24 June 2014, by [section 38(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 
 </details>
 
@@ -3341,11 +3343,13 @@ The court may, on an application by any person, make an order that—
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of a Customs computerised entry processing system, by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the relevant Customs computerised entry processing system in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 <details><summary>Amendment history</summary>
 
 - Section 155C: inserted, on 7 October 2011, by [section 23](../2011/71-trade-marks-amendment-act-2011.md#DLM2290110) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 155C(2)(d)(iv): amended, on 24 June 2014, by [section 38(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 155C(2)(d)(iv): amended, on 24 June 2014, by [section 38(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 
 </details>
 
@@ -4500,7 +4504,7 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314).*
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
 
 **Reprints notes**
 
@@ -4517,6 +4521,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
