@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 24 June 2014
 
 **Assent:** 26 August 1993
 
@@ -733,6 +733,33 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 </details>
 
+<a id="DLM6173601"></a>
+
+#### 7E Border information supplied using JBMS must be supplied in approved form and manner
+
+(1) This section applies to a requirement by or under an Act to supply to the Ministry any border information (as defined in [section 41A(1)](#DLM4417002)) if the Act is—
+
+- (a) this Act; or
+- (b) an Act that is specified by regulations under [section 165A](#DLM4417036) to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](#DLM4417002).
+
+(2) Any person who uses the JBMS (which, in this section, has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](#DLM4417029) or [41H](#DLM4417034)) must supply the information in a form and manner—
+
+- (a) for complying with the requirement by using the JBMS; and
+- (b) for the time being generally approved in writing,—
+  - (i) if the Act is this Act, by the Director-General; or
+  - (ii) if the Act is one specified by regulations under [section 165A](#DLM4417036) to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](#DLM4417002), under that Act (as modified by this section) by the chief executive of the department of State responsible for the Act's administration.
+
+(3) The approved form and manner referred to in subsection (2)—
+
+- (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
+- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 7E: inserted, on 24 June 2014, by [section 4](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965810) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+
+</details>
+
 <a id="DLM315238"></a>
 
 ## Part 2 Functions, powers, and duties
@@ -1132,12 +1159,14 @@ An importer of risk goods must—
 - (c) an agent of an owner of the craft:
 - (d) an agent of an operator of the craft.
 
-**Form and manner of notices**
+**Form and manner of notices, and supporting documentation**
 
 (5) The person who is carrying out the duties must give notices under this section in the form and manner—
 
 - (a) approved by the Director-General; and
 - (b) available on an Internet site maintained by or on behalf of the Ministry.
+
+(5A) Notices under this section must be accompanied by any supporting documents (being documents each of which is genuine, not erroneous, and not misleading) the Director-General may require.
 
 **First notice**
 
@@ -1189,6 +1218,73 @@ An importer of risk goods must—
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 18 September 2012, by [section 18](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388210) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 17(5) heading: amended, on 24 June 2014, by [section 5(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965812) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 17(5A): inserted, on 24 June 2014, by [section 5(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965812) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+
+</details>
+
+<a id="DLM6173615"></a>
+
+#### 17A Inward cargo report
+
+**Craft and cargo to which section applies**
+
+(1) This section applies to cargo (whether or not all or any of the cargo is goods that are, may be, or are not, risk goods) on a craft if the craft is—
+
+- (a) en route to, or has arrived in, New Zealand (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), from a point outside New Zealand (as so defined); or
+- (b) carrying goods subject to the control of the Customs (as defined in [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) brought in that craft or any other craft from a point outside New Zealand (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+
+**Inward cargo report**
+
+(2) Every person responsible for the carriage of the cargo on the craft must give to the Director-General, before the prescribed deadline, a report on the cargo, unless a particular person of that kind is exempted from doing so because—
+
+- (a) that person has been advised by the Director-General that 1 or more other persons of that kind have already done so; or
+- (b) under this paragraph, and for another reason, the Director-General approves that person's being exempted from doing so.
+
+(3) The prescribed deadline may differ depending on the class or description of the craft, or on the class or description of the person responsible, or both, and may be earlier than the otherwise applicable prescribed deadline if—
+
+- (a) an emergency or an urgent situation has arisen; and
+- (b) the emergency or the urgent situation creates a risk of significant harm to human health, the environment, or the economy; and
+- (c) the earlier giving of the report is necessary to avoid or mitigate the risk.
+
+(4) This section does not limit, and is not limited by, [section 17(11)(b)(iii)](#DLM315271).
+
+**Persons who carry out duty to give report**
+
+(5) A person is, for this section's purposes, responsible for the carriage of cargo on a craft only if the person (whether or not the person owns, or has any proprietary interest of any kind in, all or any part of the cargo) is—
+
+- (a) the person in charge of the craft; or
+- (b) a cargo aggregator (as defined in subsection (11)) who, in the course of that cargo aggregator's business, has (in or outside New Zealand territory) arranged for the carriage of the cargo on the craft under a shared space, or other negotiated volume of cargo, arrangement with the craft's owner or operator.
+
+(6) The duty of the person in charge of the craft to give the report may be performed, on that person's behalf, by—
+
+- (a) an owner of the craft; or
+- (b) an operator of the craft; or
+- (c) an agent of an owner of the craft; or
+- (d) an agent of an operator of the craft.
+
+**Requirements for report**
+
+(7) The report must contain such information relating to the cargo (being information that is genuine, not erroneous in a material particular, and not misleading) as may be prescribed.
+
+(8) The report must be accompanied by such supporting documents (being documents each of which is genuine, not erroneous, and not misleading) as the Director-General may require.
+
+(9) The prescribed information relating to the cargo, or supporting documents required under subsection (8), or both, may differ depending on the class or description of the craft.
+
+**Form and manner in which report given**
+
+(10) The person who is carrying out the duty to give the report must ensure that it is given in an approved form and manner.
+
+**Cargo aggregator defined**
+
+(11) **Cargo aggregator**, in subsection (5)(b), means a person who, for reward, aggregates cargo (being cargo to be carried for different people) for carriage together on a craft—
+
+- (a) in bulk cargo containers, or otherwise; and
+- (b) under a shared space, or other negotiated volume of cargo, arrangement with the craft's owner or operator.
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 24 June 2014, by [section 6](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965813) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -2661,25 +2757,11 @@ the Director-General may approve the place as a transitional facility for the pu
 
 #### 41A Definitions
 
-In this section and [sections 41B to 41I](#DLM4417027), unless the context otherwise requires,—
+(1) In this section and [sections 41B to 41I](#DLM4417027), unless the context otherwise requires,—
 
 **access**, in relation to any information, means search, inspect, copy, process, analyse, manipulate, receive, or otherwise make use of the information in a way that is consistent with the purpose for which access has been allowed
 
 **agency** includes a government department or Crown entity
-
-**biosecurity-related border management function** means—
-
-- (a) any function, duty, or power imposed or conferred on the Ministry by or under this Part:
-- (b) any other function, duty, or power imposed or conferred on the Ministry by or under this Act that is necessary—
-  - (i) to achieve the purpose of this Part; or
-  - (ii) for the administration of this Part:
-- (c) any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
-  - (i) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
-  - (ii) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
-  - (iii) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
-  - (iv) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
-  - (v) the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446):
-  - (vi) any other Act that is specified by the Governor-General, by Order in Council made under [section 165A](#DLM4417036), to be an Act for the purposes of this definition
 
 **border information**—
 
@@ -2694,19 +2776,17 @@ In this section and [sections 41B to 41I](#DLM4417027), unless the context other
 
 **border protection purpose** means any lawful purpose relating to, or connected with, the performance or exercise of either or both of the following, as the case may be:
 
-- (a) a biosecurity-related border management function:
+- (a) a Ministry-related border management function:
 - (b) a customs-related border management function
 
 **chief executive** means the chief executive of the Customs
 
-**computer system**—
+**computer system** means the whole, or any part, of all or any of the 1 or more items described in the following paragraphs (each of which items includes all related input, output, processing, storage, software, or communication facilities, and stored data):
 
-- (a) means—
-  - (i) a computer; or
-  - (ii) 2 or more interconnected computers; or
-  - (iii) any communication links between computers or from computers to remote terminals or other devices; or
-  - (iv) 2 or more interconnected computers combined with any communication links between computers or from computers to remote terminals or other devices; and
-- (b) includes any part of the items described in paragraph (a) and all related input, output, processing, storage, software, or communication facilities, and stored information
+- (a) a computer:
+- (b) 2 or more interconnected computers:
+- (c) any communication links between computers or to remote terminals or another device:
+- (d) 2 or more interconnected computers combined with any communication links between computers or to remote terminals or any other device
 
 **Customs**—
 
@@ -2718,19 +2798,42 @@ In this section and [sections 41B to 41I](#DLM4417027), unless the context other
 - (a) to achieve the purpose of that Act; or
 - (b) for the administration of that Act
 
-**Joint Border Management System** or **JBMS** means an integrated border management computer system that—
-
-- (a) is designed for the collection, storage, and use of border information by the Ministry and the Customs; and
-- (b) is administered by, and under the control of, the Customs
+**Joint Border Management System** or **JBMS** has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **Ministry** includes—
 
 - (a) the Director-General; and
-- (b) any inspector appointed under [section 103](#DLM316059).
+- (b) any inspector appointed under [section 103](#DLM316059)
+
+**Ministry-related border management function** means—
+
+- (a) any function, duty, or power imposed or conferred on the Ministry by or under this Part:
+- (b) any other function, duty, or power imposed or conferred on the Ministry by or under this Act that is necessary—
+  - (i) to achieve the purpose of this Part; or
+  - (ii) for the administration of this Part:
+- (c) any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
+  - (i) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
+  - (ii) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+  - (iii) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
+  - (iv) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
+  - (v) the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446):
+  - (vi) any other Act that is specified by the Governor-General, by Order in Council made under [section 165A](#DLM4417036), to be an Act for the purposes of this definition.
+
+(2) For the purposes of the definition of computer system, a computer is interconnected with another computer if it can be lawfully used to provide access to that other computer—
+
+- (a) with or without access information; and
+- (b) whether or not either or both computers are currently turned on; and
+- (c) whether or not access is currently occurring.
 
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41A(1) **biosecurity-related border management function**: repealed, on 24 June 2014, by [section 7(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) **border protection purpose** paragraph (a): amended, on 24 June 2014, by [section 7(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) **computer system**: replaced, on 24 June 2014, by [section 7(3)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) **Joint Border Management System** or **JBMS**: replaced, on 24 June 2014, by [section 7(4)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) **Ministry-related border management function**: inserted, on 24 June 2014, by [section 7(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(2): inserted, on 24 June 2014, by [section 7(5)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -2835,13 +2938,13 @@ OIC
 
 [Biosecurity Act 1993](#DLM314622)
 
-applies to sections 41B to 41E only
+applies to sections 41B to 41E only \| This is overriden by s 41GAA(3) that will repeal on the same date the same sections and the cross heading above 41B and section 41F. Discussed with Doreen (MF 2/7/2014)
 
 2015-07-01
 
 [Biosecurity Act 1993](#DLM314622)
 
-or on a later date by OIC (applies to sections 41B to 41E only)
+or on a later date by OIC (applies to sections 41B to 41E only) \| This is overriden by s 41GAA(3) that will repeal on the same date the same sections and the cross heading above 41B and section 41F. Discussed with Doreen (MF 2/7/2014)
 
 <details><summary>Amendment history</summary>
 
@@ -2854,6 +2957,25 @@ or on a later date by OIC (applies to sections 41B to 41E only)
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+
+</details>
+
+<a id="DLM6173638"></a>
+
+#### 41GAA Application of sections 41G to 41I
+
+(1) [Sections 41G to 41I](#DLM4417033) apply to border information only on and after the date of expiry of the interim arrangements for information sharing (as that date of expiry is provided in [section 282I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+
+(2) The interim arrangements for information sharing are the arrangements under all or any of the following:
+
+- (a) [sections 282E to 282H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (and any agreements under [section 282H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) of the Customs and Excise Act 1996; and
+- (b) [sections 41B to 41E](#DLM4417027) (and any agreements under [section 41E](#DLM4417030)) of this Act.
+
+(3) On that date of expiry (as provided in [section 282I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), [sections 41B to 41F](#DLM4417027), and the cross-heading above section 41B, are repealed.
+
+<details><summary>Amendment history</summary>
+
+- Section 41GAA: inserted, on 24 June 2014, by [section 8](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965829) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -2897,7 +3019,7 @@ or on a later date by OIC (applies to sections 41B to 41E only)
 
 #### 41I Ministry may access border information
 
-(1) The Ministry may access any border information stored in the JBMS that is needed for, or relevant to, a biosecurity-related border management function.
+(1) The Ministry may access any border information stored in the JBMS that is needed for, or relevant to, a Ministry-related border management function.
 
 (2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
@@ -2915,6 +3037,7 @@ or on a later date by OIC (applies to sections 41B to 41E only)
 <details><summary>Amendment history</summary>
 
 - Section 41I: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41I(1): amended, on 24 June 2014, by [section 9](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965831) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -7550,8 +7673,11 @@ The Minister shall not recommend the making of an order under [section 137](#DLM
 - (d) the persons responsible for collecting the levy from those primarily responsible for paying it; and
 - (e) how the levy is to be spent, in consultation with those persons primarily responsible for paying the levy; and
 - (f) when and how the levy is to be paid; and
-- (g) the maximum rate of levy; and
-- (h) how the actual rate of the levy is to be set; and
+- (g) on the rate of levy,—
+  - (i) whether there is to be a single rate or 2 or more different rates; and
+  - (ii) if there are to be 2 or more different rates, the things to which the different rates apply; and
+  - (iii) the maximum for each rate; and
+- (h) how each actual rate of the levy is to be set (if, or insofar as, the order does not set each actual rate); and
 - (i) how the rates of the levy and variation of rates are to be notified; and
 - (j) whether or not the persons collecting the levy are entitled to recover the cost of levy collection and the estimated amount.
 
@@ -7564,6 +7690,8 @@ The Minister shall not recommend the making of an order under [section 137](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 140(1)(g): replaced, on 24 June 2014, by [section 10](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965832) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 140(1)(h): replaced, on 24 June 2014, by [section 10](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965832) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 140(2)(d): inserted, on 26 November 1997, by [section 93](../1997/89-biosecurity-amendment-act-1997.md#DLM416586) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
@@ -9092,7 +9220,7 @@ In proceedings under [section 154H](#DLM4759450), the court may, instead of or i
 
 (12) A person commits an offence against this Act who fails to comply with—
 
-- (a) any of [sections 17](#DLM315271), [34](#DLM315313), [36](#DLM315315), [51(3)](#DLM315359), [121(2)](#DLM316321), [121A(3)](#DLM316325), [132(9)](#DLM316359), and [141D(5)](#DLM316389):
+- (a) any of [sections 17](#DLM315271), [17A](#DLM6173615), [34](#DLM315313), [36](#DLM315315), [51(3)](#DLM315359), [121(2)](#DLM316321), [121A(3)](#DLM316325), [132(9)](#DLM316359), and [141D(5)](#DLM316389):
 - (b) a requirement imposed under [section 100Q(2)(a)](#DLM4758119) or [100ZG(2)(a)](#DLM4758153) by an auditor acting under an authorisation:
 - (c) regulations made under [section 165(1) or (2)](#DLM316753).
 
@@ -9136,6 +9264,31 @@ In proceedings under [section 154H](#DLM4759450), the court may, instead of or i
 <details><summary>Amendment history</summary>
 
 - Section 154N: inserted, on 18 September 2012, by [section 66](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388458) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154N(12)(a): amended, on 24 June 2014, by [section 11](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965833) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+
+</details>
+
+<a id="DLM6174905"></a>
+
+#### 154NA Section 154NA offence relating to failure to update information supplied in advance
+
+**Application**
+
+(1) This section applies to a person, and to information that the person supplies to the Director-General, the Ministry, or an official, if—
+
+- (a) the person supplies the information for the purposes of an enactment in or made under this Act, and before the deadline prescribed by or under this Act for doing so; and
+- (b) the information becomes erroneous, or misleading in a material particular, after it is supplied but before that deadline and before the person is notified of any decision made in response to the information.
+
+**Penalty: section 157(8) and (9)**
+
+(2) The person commits an offence against this Act if the person—
+
+- (a) knows, or ought reasonably to know, that the information has become erroneous or misleading in a material particular; and
+- (b) fails to take all reasonable steps to supply to the Director-General, the Ministry, or an official, as soon as is reasonably practicable, replacement information that is not erroneous, or misleading in a material particular.
+
+<details><summary>Amendment history</summary>
+
+- Section 154NA: inserted, on 24 June 2014, by [section 12](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965834) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -9307,6 +9460,16 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 (7) Every person who commits an offence against [section 154N(21)](#DLM4759461) is liable on conviction to a fine not exceeding $1,000.
 
+(8) Every person who commits an offence against [section 154NA(2)](#DLM6174905), and in doing so under section 154NA(2)(a) ought reasonably to have known that the information had become erroneous or misleading in a material particular, is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $1,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $5,000.
+
+(9) Every person who commits an offence against [section 154NA(2)](#DLM6174905), and in doing so under section 154NA(2)(a) knew that the information had become erroneous or misleading in a material particular, is liable on conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
 <details><summary>Amendment history</summary>
 
 - Section 157: replaced, on 26 November 1997, by [section 103](../1997/89-biosecurity-amendment-act-1997.md#DLM417005) of the Biosecurity Amendment Act 1997 (1997 No 89).
@@ -9323,6 +9486,8 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 157(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(7): amended, on 18 September 2012, by [section 67(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(7): amended, on 22 April 2010, by [section 5](../2009/66-biosecurity-amendment-act-2009.md#DLM2307015) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 157(8): inserted, on 24 June 2014, by [section 13](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965836) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 157(9): inserted, on 24 June 2014, by [section 13](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965836) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -10133,6 +10298,8 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for the purposes of [section 17(11)](#DLM315271).
 
+(1A) The Governor-General may from time to time, by Order in Council, make regulations for the purposes of [section 17A(2), (3), (7), and (9)](#DLM6173615).
+
 (2) The Governor-General may from time to time, by Order in Council, make regulations on any or all of the following matters relating to the giving of notice of goods' intended arrival in New Zealand:
 
 - (a) requiring that the notice be given to the Director-General:
@@ -10308,19 +10475,24 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 <details><summary>Amendment history</summary>
 
 - Section 165: replaced, on 18 September 2012, by [section 78](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388523) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 165(1A): inserted, on 24 June 2014, by [section 14](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965837) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 165(12A): inserted, on 15 February 2014, by [section 21(1)](../../../secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 
 </details>
 
 <a id="DLM4417036"></a>
 
-#### 165A Regulations relating to definition of biosecurity-related border management function in section 41A
+#### 165A Regulations relating to definition of Ministry-related border management function in section 41A(1)
 
-The Governor-General may, by Order in Council, make regulations specifying any Act to be an Act for the purposes of the definition of **biosecurity-related border management function** in [section 41A](#DLM4417002).
+The Governor-General may, by Order in Council, make regulations specifying any Act to be an Act for the purposes of the definition of **Ministry-related border management function** in [section 41A(1)](#DLM4417002).
 
 <details><summary>Amendment history</summary>
 
 - Section 165A: inserted, on 6 April 2012, by [section 5](../2012/26-biosecurity-amendment-act-2012.md#DLM4330644) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 165A heading: amended, on 24 June 2014, by [section 15(1)(a)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 165A heading: amended, on 24 June 2014, by [section 15(1)(b)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 165A: amended, on 24 June 2014, by [section 15(2)(a)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 165A: amended, on 24 June 2014, by [section 15(2)(b)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965838) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -11424,6 +11596,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965802) (2014 No 11)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
