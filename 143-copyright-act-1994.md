@@ -9,15 +9,15 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 24 June 2014
 
 **Assent:** 15 December 1994
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -950,12 +950,11 @@ Copyright in a typographical arrangement of a published edition expires at the e
 
 <details><summary>Amendment history</summary>
 
-- Section 27(1): amended, on 1 November 1999, pursuant to [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 27(1): brought into force, on 1 April 2001, by the [Copyright Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md#DLM13811) (SR 2000/245).
 - Section 27(1)(h): amended, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 27(1)(i): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 27(1A): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
 - Section 27(1B): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
-- Section 27(2): subsection (1) brought into force, on 1 April 2001, by the [Copyright Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md#DLM13811) (SR 2000/245).
 
 </details>
 
@@ -5941,7 +5940,7 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of a Customs computerised entry processing system, by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the relevant Customs computerised entry processing system in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 (3) A Customs officer to whom a document is produced for inspection may do 1 or more of the following:
 
@@ -5952,6 +5951,8 @@ to inspect that item.
 <details><summary>Amendment history</summary>
 
 - Section 144A: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 144A(2)(d)(iv): amended, on 24 June 2014, by [section 38(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 144A(2)(d)(iv): amended, on 24 June 2014, by [section 38(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 
 </details>
 
@@ -5970,11 +5971,13 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of a Customs computerised entry processing system, by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the relevant Customs computerised entry processing system in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 <details><summary>Amendment history</summary>
 
 - Section 144B: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 144B(2)(d)(iv): amended, on 24 June 2014, by [section 38(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 144B(2)(d)(iv): amended, on 24 June 2014, by [section 38(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 
 </details>
 
@@ -9241,13 +9244,15 @@ This is a reprint of the Copyright Act 1994 that incorporates all the amendments
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
 
 [Copyright (Parallel Importing of Films) Amendment Act 2013](../2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md#DLM5313601) (2013 No 86)
 
@@ -9306,8 +9311,6 @@ Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-200
 [Copyright Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md#DLM13811) (SR 2000/245)
 
 [Copyright Amendment Act 1999](../1999/124-copyright-amendment-act-1999.md#DLM44993) (1999 No 124)
-
-Interpretation Act 1999 (1999 No 85): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
 [Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426039) (1998 No 20)
 
