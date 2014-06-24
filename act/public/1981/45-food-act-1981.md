@@ -9,9 +9,9 @@ assent: "1981-10-14"
 
 # Food Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2014
+**Version as at:** 24 June 2014
 
 **Assent:** 14 October 1981
 
@@ -334,6 +334,30 @@ The Director-General must from time to time designate an employee as Director fo
 
 - Section 8(1): substituted, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 8(1A): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+
+</details>
+
+<a id="DLM6168300"></a>
+
+#### 8AAA Border information supplied using JBMS must be supplied in approved form and manner
+
+(1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
+
+(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+
+- (a) for complying with the requirement by using the JBMS; and
+- (b) for the time being generally approved in writing by the Director-General.
+
+(3) The approved form and manner referred to in subsection (2)—
+
+- (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
+- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+(4) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 8AAA: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -3461,6 +3485,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Food Act 2014 (2014 No 32): [section 420(1)](../2014/32-food-act-2014.md#DLM2996583)
+
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
