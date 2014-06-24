@@ -9,15 +9,15 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 24 June 2014
 
 **Assent:** 8 September 1999
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -269,8 +269,8 @@ and **homekill product** has a corresponding meaning
 
 **notice of recognition** means, as applicable,—
 
-- (a) a notice of recognition given to a recognised agency or a recognised person in accordance with [section 112(1)(b)](#DLM35711); or
-- (b) a notification given to a recognised class in accordance with [section 112(1)(c)(i)](#DLM35711)
+- (a) a notice of recognition given to a recognised agency or a recognised person in accordance with [section 112(1)(b)](#DLM4715480); or
+- (b) a notification given to a recognised class in accordance with [section 112(1)(c)(i)](#DLM4715480)
 
 **official assessor** means a person appointed as an official assessor under [section 79](#DLM35203)
 
@@ -327,17 +327,17 @@ but does not include hunters within the meaning of paragraph (b) of the definiti
 
 **recognised agency** means—
 
-- (a) a person who is recognised by the Director-General under [section 101](#DLM35253) or [102](#DLM35259); and
-- (b) a group of persons who are recognised by the Director-General under [section 102](#DLM35259)
+- (a) a person who is recognised by the Director-General under [section 101](#DLM4715467) or [102](#DLM4715468); and
+- (b) a group of persons who are recognised by the Director-General under [section 102](#DLM4715468)
 
-**recognised class** means a class of natural persons that is recognised by the Director-General under [section 105](#DLM35273)
+**recognised class** means a class of natural persons that is recognised by the Director-General under [section 105](#DLM4715471)
 
 **recognised person** means a natural person who—
 
-- (a) is recognised by the Director-General under [section 103](#DLM35263) or [104](#DLM35268); or
+- (a) is recognised by the Director-General under [section 103](#DLM4715469) or [104](#DLM4715470); or
 - (b) is a member of a recognised class, but only—
   - (i) to the extent that the person carries out the specified functions and activities for which the class is recognised; and
-  - (ii) while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with [section 112(1)(a)](#DLM35711)
+  - (ii) while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with [section 112(1)(a)](#DLM4715480)
 
 **recognised risk management programme verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities in relation to risk management programmes
 
@@ -376,7 +376,7 @@ and **recreational catch product** has a corresponding meaning
 
 **shellfish** has the same meaning as in the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-**specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with [section 112(2)(a)](#DLM35711) as functions and activities that—
+**specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with [section 112(2)(a)](#DLM4715480) as functions and activities that—
 
 - (a) a recognised agency is responsible for managing and carrying out; or
 - (b) a recognised person may carry out; or
@@ -473,6 +473,30 @@ Except where the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6: substituted, on 1 June 2005, by [section 6](../2005/26-animal-products-amendment-act-2005.md#DLM338062) of the Animal Products Amendment Act 2005 (2005 No 26).
+
+</details>
+
+<a id="DLM6167700"></a>
+
+#### 6A Border information supplied using JBMS must be supplied in approved form and manner
+
+(1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
+
+(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+
+- (a) for complying with the requirement by using the JBMS; and
+- (b) for the time being generally approved in writing by the Director-General.
+
+(3) The approved form and manner referred to in subsection (2)—
+
+- (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
+- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+(4) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -2433,7 +2457,7 @@ Where the Director-General determines to list an applicant as a homekill or recr
 
 (1) The Director-General may from time to time appoint official assessors for the purpose of carrying out such routine examinations of animal material and products as may be required for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act. Persons appointed under this subsection must be employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(2) The Minister may from time to time appoint as official assessors for the purposes of this Act persons employed in a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or within a Crown entity as defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), for the purpose of carrying out routine examinations of animal material and products for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act.
+(2) The Minister may from time to time appoint as official assessors for the purposes of this Act persons employed in a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or in a Crown entity as defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), for the purpose of carrying out routine examinations of animal material and products for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act.
 
 (3) An official assessor may be authorised, on his or her appointment, to exercise all of the powers and functions conferred on official assessors under this Act, or only those powers and functions specified in the assessor's instrument of appointment or subsequent written notice from the Director-General to the assessor.
 
@@ -4198,6 +4222,24 @@ they are to be treated as having been revoked with the close of 30 June in that 
 
 they are to be treated as having been revoked with the close of 31 December in the year after the year in which they were made, unless confirmed by an Act of Parliament passed on or before that day.
 
+2015-07-01
+
+[Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md)
+
+These regulations deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
+
+2016-07-01
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2015](../../../secondary-legislation/pco-drafted/2015/94-animal-products-fees-charges-and-levies-amendment-regulations-2015.md#DLM6466523)
+
+These regulations deemed revoked on close of 30 June 2016 unless confirmed prior to that date.
+
+2016-07-01
+
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md#DLM6466097)
+
+These regulations deemed revoked on close of 30 June 2016 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 125(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -4361,7 +4403,7 @@ they are to be treated as having been revoked with the close of 31 December in t
   - (i) the person providing the facilities is a game estate operator or the owner of the place where the animal is taken or landed as recreational catch; or
   - (ii) the facilities are provided for humane purposes; or
 - (bc) being a dual operator butcher, kills an animal that is homekill or recreational catch at any premises or place where regulated animal product is processed or traded; or
-- (c) sells or attempts to sell any animal material or product for human or animal consumption that was processed as homekill or recreational catch product and not in accordance with the requirements of [Parts 2 to 4](#DLM34308) (except as permitted by [sections 67(2)(b)(ii)](#DLM34880), [68(2)(b)(ii)](#DLM34884), and [69](#DLM34886); or
+- (c) sells or attempts to sell any animal material or product for human or animal consumption that was processed as homekill or recreational catch product and not in accordance with the requirements of [Parts 2 to 4](#DLM34308) (except as permitted by [sections 67(2)(b)(ii)](#DLM34880), [68(2)(b)(ii)](#DLM34884), and [69](#DLM34886)); or
 - (d) presents an animal to a homekill or recreational service provider for killing or processing as homekill when the person is not an owner of the animal who has been actively involved in the day-to-day maintenance of the animal, or of other animals of the same kind, for a period of at least 28 days immediately preceding the presentation of the animal.
 
 (3) *\[Repealed\]*
@@ -4465,7 +4507,7 @@ who is acting in the exercise or performance of a function, power, or duty under
 
 - (a) for operators of risk management programmes, the duties specified in—
   - (i) [section 16(1)(c)](#DLM34325) (ensuring operations under a programme are adequately implemented and resourced):
-  - (ii) [section 16(1)(d)](#DLM34325) (ensuring operations under programme are commensurate with capability and capacity of premises or place, facilities, equipment, and staff, etc):
+  - (ii) [section 16(1)(d)](#DLM34325) (ensuring operations under a programme are commensurate with capability and capacity of premises or place, facilities, equipment, and staff, etc):
   - (iii) [section 16(1)(e)](#DLM34325) (giving recognised agencies and recognised persons appropriate freedom and access for their functions and activities):
 - (b) for recognised persons, the duties specified in—
   - (i) [section 112H(c)](#DLM4715490) (maintaining impartiality and independence):
@@ -5340,13 +5382,15 @@ This is a reprint of the Animal Products Act 1999 that incorporates all the amen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
