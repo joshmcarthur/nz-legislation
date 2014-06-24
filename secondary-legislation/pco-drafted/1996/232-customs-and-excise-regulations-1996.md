@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2013
+**Version as at:** 24 June 2014
 
 Michael Hardie Boys, Governor General
 
@@ -22,7 +22,7 @@ At Wellington this 19th day of August 1996
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -164,9 +164,13 @@ Areas used for the following purposes are required pursuant to [section 10(f)](h
 
 #### 8 Application for Customs controlled area licence
 
-(1) An application for an area to be licensed as a Customs controlled area shall be in [form 1](#DLM221608) and shall contain the particulars specified in that form.
+<details><summary>Amendment history</summary>
 
-(2) The application shall be made at the office of the Customs that is nearest to the area in respect of which the licence is sought.
+- Regulation 8: revoked, on 24 June 2014, by [regulation 4](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089845) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM220052"></a>
 
@@ -214,16 +218,13 @@ No charges shall be made by the licensee of a Customs controlled area for the re
 
 #### 11A Application for CASE licence
 
-Every application for an area to be licensed as a CASE—
-
-- (a) must be in [form 2A](#DLM221616); and
-- (b) must be made at the Customs office that is nearest to the area in respect of which the licence is sought.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11A: inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 11A: revoked, on 24 June 2014, by [regulation 5](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089846) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220059"></a>
 
@@ -247,8 +248,8 @@ Every CASE licence granted under the Act must be in [form 2B](#DLM221620).
 
 (1) The notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must contain the information in [regulation 12A](#DLM220067) and—
 
-- (a) if the craft to which it relates is carrying cargo, the information in [regulation 12B(1)](#DLM220069); and
-- (b) if the craft to which it relates is a ship or boat carrying cargo, the information in [regulation 12B(2)](#DLM220069); and
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
 - (c) if the craft to which it relates is an aircraft, the information in [regulation 12C](#DLM220071); and
 - (d) if the craft to which it relates is a ship or a boat, the information in [regulation 12D(1)](#DLM220073); and
 - (e) if the craft to which it relates is a ship primarily involved in the transportation of passengers, the information in [regulation 12D(2)](#DLM220073).
@@ -258,6 +259,8 @@ Every CASE licence granted under the Act must be in [form 2B](#DLM221620).
 <details><summary>Amendment history</summary>
 
 - Regulation 12: substituted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12(1)(a): revoked, on 24 June 2014, by [regulation 6](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089847) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 12(1)(b): revoked, on 24 June 2014, by [regulation 6](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089847) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
 
@@ -282,29 +285,13 @@ The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthu
 
 #### 12B Content of advance notice of arrival: craft carrying cargo
 
-(1) The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all craft carrying cargo must contain the following information:
-
-- (a) a statement as to whether the cargo on the craft is arriving by air or by sea; and
-- (b) the name and voyage or flight number of the craft carrying the cargo; and
-- (c) the names of the parties involved in the transporting of the cargo; and
-- (d) details of the bill or airway bill issued in relation to the cargo; and
-- (e) a description of the cargo's attributes; and
-- (f) the place at which the cargo was first loaded for export, and if it was transhipped, the place or places at which it was transhipped; and
-- (g) the place at which the cargo is to be discharged, and if it is to be delivered elsewhere, the place of delivery; and
-- (h) the names and addresses of the consignors and consignees of the cargo, and any contact parties; and
-- (i) details of any packaging in which the cargo is packed; and
-- (j) the number of inward cargo reports intended to be given, and the names of the persons who will be giving them.
-
-(2) The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all ships and boats carrying cargo must contain the following information:
-
-- (a) details of the shipping containers in which the cargo is packed; and
-- (b) the place at which each container was packed and its point of final delivery.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12B: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12B: revoked, on 24 June 2014, by [regulation 7](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089848) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220071"></a>
 
@@ -371,45 +358,67 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 - (a) in the case of a ship, not less than 48 hours before the estimated time of arrival of the ship in New Zealand; and
 - (b) in the case of an aircraft, not less than 2 hours before the estimated time of arrival of the aircraft in New Zealand.
 
+<a id="DLM6167205"></a>
+
+#### 13AA Deadline prescribed for inward cargo report
+
+The deadline for an inward cargo report required by section 21A of the Act is,—
+
+- (a) in the case of a ship or boat, 48 hours before the estimated time of arrival of the craft in New Zealand; and
+- (b) in the case of an aircraft, 2 hours before the estimated time of arrival of the aircraft in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13AA: inserted, on 24 June 2014, by [regulation 8](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089849) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+
+</details>
+
 <a id="DLM220076"></a>
 
 #### 13A Inward cargo transaction fee
 
 (1) The following persons must pay an inward cargo transaction fee:
 
-- (a) every person who gives the Customs advance notice of the matters in [section 21(1)(a)(v) and (vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (which relate to cargo for discharge within New Zealand (whether commercial or non-commercial) and commercial cargo not intended for discharge within New Zealand):
+- (a) every person who gives the Customs an inward cargo report under section 21A of the Act:
 - (b) every person who lodges a document that the chief executive requires under [regulation 26(2)](#DLM220504) when—
   - (i) that document relates to goods on a craft being imported by 1 or more importers; and
   - (ii) in relation to any one importer's goods, no duty is payable or the total duty payable is less than $60.
 
 (2) The inward cargo transaction fee is,—
 
-- (a) if the advance notice or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $359.82; or
-- (b) if the advance notice or document described in subclause (1) relates to cargo or goods carried on an air-craft, $30.66.
+- (a) if the report or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $359.82; or
+- (b) if the report or document described in subclause (1) relates to cargo or goods carried on an air-craft, $30.66.
 
 (3) The inward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
-- (a) processing the information contained in an advance notice or document described in subclause (1):
-- (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo or goods to which an advance notice or document described in subclause (1) relates:
+- (a) processing the information contained in the report or document described in subclause (1):
+- (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo or goods to which the report or document described in subclause (1) relates:
 - (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
 
 (4) The inward cargo transaction fee is payable no later than the following date:
 
-- (a) if, on the last day of the month in which an advance notice or document described in subclause (1) is given to the Customs (**month A**) the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of $50 or more in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
+- (a) if, on the last day of the month in which the report or document described in subclause (1) is given to the Customs (**month A**) the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of $50 or more in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
 - (b) if, on the last day of month A the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of less than $50 in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the earlier of the 2 following dates:
   - (i) the 20th day of the month following the month in which the total of inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees incurred by the person becomes $50 or more:
   - (ii) the 20th day of the third month following month A.
 
-(5) An inward cargo transaction fee is not payable, or if already paid must be refunded, if the advance notice or document to which it relates is cancelled with the permission of a Customs officer.
+(5) An inward cargo transaction fee is not payable, or if already paid must be refunded, if the report or document to which it relates is cancelled with the permission of a Customs officer.
 
 (6) The inward cargo transaction fee is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 13A(1)(a): amended, on 24 June 2014, by [regulation 9(1)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(1)(b)(ii): amended, on 1 October 2010, by [regulation 4](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167617) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
+- Regulation 13A(2)(a): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(2)(a): amended, on 22 February 2013, by [regulation 5(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 13A(2)(b): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(2)(b): amended, on 1 August 2013, by [regulation 5(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 13A(3)(a): amended, on 24 June 2014, by [regulation 9(3)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 13A(3)(b): amended, on 24 June 2014, by [regulation 9(3)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 13A(4)(a): amended, on 24 June 2014, by [regulation 9(3)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 13A(5): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
 
@@ -452,9 +461,9 @@ Any person who is on, or about to embark onto, a craft described in [regulation 
 
 <a id="DLM220083"></a>
 
-#### 17A Delivery time of outward report of craft
+#### 17A Delivery time of advance notice of departure of craft
 
-An outward report must be delivered to the Customs under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act,—
+An advance notice of departure must be delivered to the Customs under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act,—
 
 - (a) in the case of a ship or boat, not less than 4 hours before the intended time of departure of the craft to which it relates; and
 - (b) in the case of an aircraft, not less than 30 minutes before the intended time of departure of the craft to which it relates.
@@ -462,6 +471,24 @@ An outward report must be delivered to the Customs under [section 34(a)](https:/
 <details><summary>Amendment history</summary>
 
 - Regulation 17A: inserted, on 1 December 2004, by [regulation 5](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295687) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 17A heading: amended, on 24 June 2014, by [regulation 10(1)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089852) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 17A: amended, on 24 June 2014, by [regulation 10(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089852) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+
+</details>
+
+<a id="DLM6167216"></a>
+
+#### 17B Deadline prescribed for outward cargo report
+
+The deadline for an outward cargo report required by section 37A of the Act is,—
+
+- (a) in the case of a ship or boat and cargo more than half of which, by volume, is not in bulk cargo containers, 48 hours after the time of departure from the point or place in New Zealand of the craft to which the report relates; and
+- (b) in the case of a ship or boat and cargo more than half of which, by volume, is in bulk cargo containers, 24 hours after the time of departure from the point or place in New Zealand of the craft to which the report relates; and
+- (c) in the case of an aircraft, 2 hours after the time of departure from the point or place in New Zealand of the craft to which the report relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17B: inserted, on 24 June 2014, by [regulation 11](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089853) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
 
@@ -583,8 +610,14 @@ The period within which imported goods must be claimed for the purposes of [sect
 
 An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been made for the purposes of the Act,—
 
-- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the Customs computerised entry processing system generates a lodgement number in respect of the receipt of that message; and
+- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS generates a lodgement number in respect of the receipt of that message; and
 - (b) in any other case, when the entry has been received by the Customs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(a): amended, on 24 June 2014, by [regulation 12](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089855) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+
+</details>
 
 <a id="DLM220098"></a>
 
@@ -592,12 +625,13 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been passed in accordance with the Act,—
 
-- (a) in the case of an entry for home consumption, when the Customs computerised entry processing system debits the importer's deferred payment account, or raises a cash account in respect of the duty payable; and
+- (a) in the case of an entry for home consumption, when the JBMS debits the importer's deferred payment account, or raises a cash account in respect of the duty payable; and
 - (b) in the case of an entry of goods deemed to have been made in accordance with [regulation 26](#DLM220504), when entry is deemed to have been made according to that regulation; and
 - (c) in any other case, when a delivery order message is generated by the Customs.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 24(a): amended, on 24 June 2014, by [regulation 13](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089856) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 24(c): substituted, on 1 December 2004, by [regulation 7](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295693) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
@@ -675,10 +709,17 @@ The following goods or classes of goods are exempt from the requirements of [sec
   - (iv) any wagons, trolleys, and wheeled pallets especially designed for the handling of bulk cargo containers:
   - (v) any lighters imported temporarily for the purpose of facilitating the loading and unloading of cargo:
   - (vi) any spools, bobbins, and similar articles that are used to convey or transport imported goods, and that are to be returned to the supplier of those goods:
+- (ha) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under section 48A(2) agreed to by the chief executive:
 - (i) any postal articles, on the condition that—
   - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
   - (ii) the goods are not subject to a licence or permit under any Act; and
   - (iii) the importer complies with any requirement of the chief executive for the lodgement of any document (not being an entry) in respect of those goods.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(ha): inserted, on 24 June 2014, by [regulation 14](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089857) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+
+</details>
 
 <a id="DLM220504"></a>
 
@@ -715,6 +756,23 @@ The following goods or classes of goods are exempt from the requirements of [sec
 #### 27 Manner of specifying volume of alcohol
 
 Where, in respect of an entry required by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of the alcohol in any beverage is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength stated by the manufacturer in the invoice, or on the label of the product concerned.
+
+<a id="DLM6167221"></a>
+
+#### 27A Deadline prescribed for transhipment requests
+
+The deadline for transhipment requests made under section 48A(2) of the Act to the Customs is,—
+
+- (a) in the case of cargo to be or being transhipped internationally,—
+  - (i) on a ship or boat, 24 hours before the estimated time of arrival in New Zealand of the craft on which the cargo is brought from a point outside New Zealand; and
+  - (ii) on an aircraft, 1 hour before the estimated time of arrival in New Zealand of the craft on which the cargo is brought from a point outside New Zealand; and
+- (b) in the case of cargo to be or being transhipped domestically on a craft, the close of the 20th day after the date on which the craft on which the cargo is brought from a point outside New Zealand arrives at the (Customs or other) place to which the craft proceeds directly on arriving within New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27A: inserted, on 24 June 2014, by [regulation 15](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089858) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+
+</details>
 
 <a id="DLM220508"></a>
 
@@ -798,6 +856,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
     - (B) on importation, were entered on a standard import entry; or
   - (iii) that have been sold, and are leaving for delivery outside New Zealand; or
   - (iv) that are leaving for sale outside New Zealand:
+- (ga) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under section 48A(2) agreed to by the chief executive:
 - (h) goods sent by parcel post for repair and return:
 - (i) goods of a type normally used for commercial or business purposes, such as laptops (including palmtop and notebook) computers and peripheral equipment (eg, portable printers), portable typewriters, cellular telephones, video and other photographic equipment carried by a passenger leaving New Zealand:
 - (j) any goods having an FOB value not exceeding $1,000 and not being—
@@ -810,6 +869,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 - Regulation 29(1)(ba): inserted, on 1 February 2013, by [regulation 6](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909410) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 29(1)(g): substituted, on 13 January 2011, by [regulation 4](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424507) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Regulation 29(1)(ga): inserted, on 24 June 2014, by [regulation 16](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089860) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 29(2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
@@ -822,9 +882,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 (2) The document is—
 
-- (a) a document that—
-  - (i) the chief executive requires to support an out-ward report under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; and
-  - (ii) relates to cargo on the craft in respect of which the outward report is made; or
+- (a) an outward cargo report required by section 37A of the Act; or
 - (b) a document of the kind referred to in [regulation 29(2)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
 
 (3) The outward cargo transaction fee is,—
@@ -852,6 +910,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 <details><summary>Amendment history</summary>
 
 - Regulation 29A: inserted, on 1 December 2004, by [regulation 6](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294613) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 29A(2)(a): replaced, on 24 June 2014, by [regulation 17](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089861) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 29A(3)(a): amended, on 1 August 2013, by [regulation 8(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Regulation 29A(3)(b): amended, on 1 August 2013, by [regulation 8(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 
@@ -3789,8 +3848,8 @@ is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter s
 
 (3) Notwithstanding subclause (2), this regulation shall not apply to—
 
-- (aa) any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
-- (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+- (aa) any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of the Excise and Excise-equivalent Duties Table (as defined by [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act); or
+- (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of the Excise and Excise-equivalent Duties Table (as defined by [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act); or
 - (a) any goods in respect of which a cause of forfeiture has arisen under the Act; or
 - (b) goods on which a determination under the [Dumping and Countervailing Duties Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) has been made, except with the permission of the Minister of Commerce.
 
@@ -3799,7 +3858,9 @@ is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter s
 - Regulation 70(1): amended, on 1 October 2010, by [regulation 6](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167619) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 - Regulation 70(2): amended, on 1 October 2010, by [regulation 6](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167619) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 - Regulation 70(3)(aa): inserted, on 8 June 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) of the Customs and Excise Amendment Act 2000 (2000 No 13)
+- Regulation 70(3)(aa): amended, on 24 June 2014, by [regulation 18](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089862) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 70(3)(ab): inserted, on 1 September 2007, by [regulation 4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) of the Customs and Excise Amendment Regulations 2007 (SR 2007/225).
+- Regulation 70(3)(ab): amended, on 24 June 2014, by [regulation 18](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089862) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
 
@@ -3842,44 +3903,23 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 
 ## Part 10 Customs computerised entry processing systems
 
+<details><summary>Amendment history</summary>
+
+- Part 10: revoked, on 24 June 2014, by [regulation 19](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089863) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+
+</details>
+
 <a id="DLM221275"></a>
 
 #### 74 Application for registration
 
-(1) An application to become a registered user of a Customs computerised entry processing system shall be in form 9, and shall contain the particulars specified in that form.
-
-(2) An applicant to become a registered user of a Customs computerised entry processing system must provide details of the hardware and software equipment to be used by him or her to transmit electronic messages.
-
-(3) An applicant to become a registered user of a Customs computerised entry processing system must provide personal identification of the following kinds:
-
-- (a) his or her birth certificate; and
-- (b) any of the following:
-  - (i) a passport:
-  - (ii) a New Zealand driver licence:
-  - (iii) a current electronic identity credential issued to the applicant (if applicable in terms of the [Electronic Identity Verification Act 2012](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777800)):
-  - (iv) any other form of official identification bearing a photo of the applicant that is acceptable to the chief executive as a comparable form of official identification.
-
-(4) If the applicant is making the application in a name that is different from that on his or her birth certificate, the applicant must provide—
-
-- (a) a marriage certificate; or
-- (b) a dissolution of marriage order; or
-- (c) a deed poll of change of name; or
-- (d) any other comparable evidence of identity that is acceptable to the chief executive as evidence of the identity of the applicant.
-
-(5) If any form of personal identification required by subclause (3), and if applicable subclause (4), is not written in English,—
-
-- (a) the applicant must provide an English translation of the personal identification; and
-- (b) the English translation provided must be certified by a translator nominated by the chief executive.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 74(2): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
-- Regulation 74(3): added, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
-- Regulation 74(3)(b): replaced, on 2 April 2013, by [section 76](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
-- Regulation 74(4): added, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
-- Regulation 74(5): added, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 74: revoked, on 24 June 2014, by [regulation 19](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089863) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221278"></a>
 
@@ -4184,83 +4224,13 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 ### 1 Application for Customs controlled area licence
 
-[Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
-
-**To** the New Zealand Customs Service at \[*nearest Customs port*\]
-
-- (1) Name of applicant: \[*full registered company name or partnership/sole trader/trust names to be shown*\]
-
-  Trading as (if applicable):
-
-- (2) *Omit this paragraph if it does not apply*.
-
-  Full name and address of each company director/partner/trustee:
-
-- (3) *Omit the categories in paragraphs (a) to (g) that do not apply. Consult Customs if you are unsure which purpose applies.*
-
-  Application is made for a Customs controlled area licence for the purposes of:
-
-  - (a) the manufacture of goods specified in Part A of the Excise and Excise-equivalent Duties Table (*manufacturing area*):
-  - (b) the deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods (*export warehouse*):
-  - (c) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (including the holding of the goods while they are awaiting examination) (*general goods*):
-  - (d) the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand:
-  - (e) the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft:
-  - (f) the storage, by or for one of the following, of wine manufactured in New Zealand, where that wine cannot be physically accommodated within the manufacturing area in which it was manufactured (*off-site storage area*):
-    - (i) the manufacturer of the wine:
-    - (ii) the first owner of the wine, if that person is not also the manufacturer of the wine:
-  - (g) the storage of imported goods, or goods manufactured in a manufacturing area, of a kind that are subject to duty, and on which such duty has not been paid, pending the sale of those goods to—
-    - (i) persons departing to or arriving from a country outside New Zealand (*duty-free shop*); or
-    - (ii) persons exercising an entitlement to the supply of goods free of duty under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or any other Act.
-- (4) Address of principal place of business of applicant:
-- (5) Other contact details of applicant
-
-  PO Box number:
-
-  Contact telephone numbers:
-
-  Email address:
-
-- (6) Address of other places at which the applicant carries on, or proposes to carry on, business: \[*specify nature of the business at each place*\]
-- (7) Legal description of the area to be licensed: \[*eg, Lot and DP number*\]
-- (8) Activity to be undertaken in the area to be licensed:
-- (9) Security measures that are in place at the area to be licensed: \[*eg, alarms, cameras, etc*\]
-- (10) Excisable goods to be manufactured or stored in the area to be licensed (if applicable): \[*eg, wine, beer, spirits, fuel, tobacco*\]
-- (11) Names and position held of key contact personnel of the applicant:
-
-###### Declaration
-
-I declare that the particulars contained in this application are true and correct.
-
-Date:
-
-Signature of applicant:
-
-Full name of signatory:
-
-Designation of signatory:
-
-###### General information
-
-- (1) This application should be accompanied by the following:
-  - (a) a letter supporting the application; and
-  - (b) a site plan; and
-  - (c) a copy of the certificate of incorporation of the company; and
-  - (d) photo ID of persons listed under paragraph 2 of this form.
-- (2) An annual licence fee is payable in accordance with the scale set out in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Regulations 1996.
-- (3) A security may be required as a condition of the procedure statement.
-
-###### Privacy Act 1993
-
-The personal information on this form will be used as part of the assessment of the licence application and may be entered into a New Zealand Customs Service database.
-
-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) provides rights of access to and correction of personal information. You may gain access to, and correct, this information through any office of the New Zealand Customs Service.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 1: substituted, on 23 June 2011, by [regulation 4](../2011/183-customs-and-excise-amendment-regulations-2011.md#DLM3741611) of the Customs and Excise Amendment Regulations 2011 (SR 2011/183).
-- Schedule 2 form 1: amended, on 1 September 2011, by [regulation 11](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922318) of the Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011 (SR 2011/276).
+- Schedule 2 form 1: revoked, on 24 June 2014, by [regulation 20](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089864) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221614"></a>
 
@@ -4286,51 +4256,9 @@ Signature:<br>Chief executive of the New Zealand Customs Service
 
 [r 11A(a)](#DLM220057)
 
-[Section 19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
-
-**To** the New Zealand Customs Service
-
-at \[*place*\]
-
-Application is made for a CASE licence for the area specified in this application, for the purpose of storing goods for export (temporarily or otherwise) until they are transported (either directly or via another area or areas) to the place of shipment, and shipped.
-
-- (1) Name of applicant:
-
-  Trading as \[*if applicable*\]:
-
-  \[*Note*:
-
-  - (a) *Registered company—full registered name and company regulation number to be shown; and*
-  - (b) *Partnership/sole trader—full names of all persons involved and trading name if applicable.*\]
-- (2) Address of applicant's principal place of business:
-- (3) Addresses of other places at which the applicant carries on, or proposes to carry on, business:
-
-  \[*Note:*
-
-  - (a) *State full address, postal address, and telephone number for each place of business; and*
-  - (b) *Indicate the nature of the business (or proposed business) at each place.*\]
-- (4) Legal description of area to be licensed as a CASE (Lot and DP number from Council area plan):
-
-  \[*Note: A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where goods subject to the control of the Customs will be stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors, and the nature of construction.*\]
-
-- (5) Specific activity to be undertaken in the area to be licensed and the hours of operation:
-- (6) Any particular security measures that will be applied to the area to be licensed:
-- (7) Details of procedures and records used to account for the consolidating, packaging, repacking, treating, or other handling and storage of goods subject to the control of the Customs \[*if applicable*\]:
-- (8) Details of any CASE licence that the applicant currently holds or has previously held:
-- (9) Details of any Customs-controlled area licence that the applicant currently holds or has previously held:
-- (10) Estimate of cargo volumes for the next 3 years in respect of the area to be licensed:
-- (11) Nature of cargo to be handled, and equipment for handling cargo in respect of the area to be licensed:
-- (12) Contact person nominated by the applicant for the purpose of discussing this application:
-
-I, \[*name*\], declare that the particulars contained in this application are true and correct.
-
-Signature of applicant:
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 2A: inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 2A: revoked, on 24 June 2014, by [regulation 21](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089865) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
 
@@ -4784,172 +4712,13 @@ Date:
 
 ### 9 Application for registration as user of Customs computerised entry processing system
 
-[Section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
-
-To apply for registration as a user of a Customs computerised entry processing system, give the details set out below.
-
-###### Applicant's details
-
-Surname:
-
-Previous name(s):
-
-First name(s):
-
-Other names by which you are known:
-
-Date of birth:
-
-Country of birth:
-
-Gender:
-
-Occupation:
-
-###### Identification details
-
-Your birth certificate and 1 other form of official identification bearing your photograph are required. *See also* “Important steps when lodging an application” in the “Important information” section.
-
-Identification types and identification numbers: \[*specify*\]
-
-###### Applicant's contact details
-
-###### Work and billing contact details
-
-Company name:
-
-Physical address:
-
-Postal address:
-
-Contact number(s):
-
-Email address:
-
-Internet site/web address:
-
-###### Home contact details
-
-Physical address:
-
-Postal address:
-
-Contact number(s):
-
-Email address:
-
-###### Reasons for registration
-
-Select whichever of the following reason(s) apply.
-
-- importing goods for your own use
-- exporting goods in your own name
-- entering excisable goods
-- reporting of craft
-- reporting of cargo
-
-Employed by or conducting business as—
-
-- an agent/broker dealing in imports
-- a company/entity that imports goods
-- an agent/broker dealing in exports
-- a company/entity that exports goods
-- an agent/broker entering excisable goods
-- a company/entity entering excisable goods
-
-###### Client code details
-
-If you are importing goods for your own use or exporting goods in your own name, or employed by or conducting business as a company/entity that imports or exports goods or a company/entity that is dealing in excisable goods, or reporting on craft or reporting on cargo (or carrying out more than 1 of those activities), state the client code(s) for all the entities in whose name you wish to lodge entries or reports: \[*client code(s)*\]
-
-If you are employed by or conducting business as an agent/a broker, state the name(s) or client code(s) of the agent/broker company (or companies) in whose name you wish to lodge entries or reports: \[*name(s) or client code(s)*\]
-
-###### Transmission details
-
-How do you or will you transmit entries or reports to Customs?
-
-- The Trade Single Window online lodgements Internet site operated by the New Zealand Customs Service and the Ministry for Primary Industries
-- Another online lodgements Internet site
-- A commercial software package: \[*name of software package*\]
-- A system developed for your company
-
-###### Criminal convictions
-
-**Note**: Information on criminal convictions does not have to be provided if you meet the eligibility criteria of the [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM280839). Information on these criteria is available on the Ministry of Justice Internet site.
-
-Do you have any criminal convictions? Yes/No
-
-If you answered “Yes”, please list what these are:
-
-Please provide any further information you think is relevant to your conviction(s):
-
-###### Declaration
-
-\*I, \[*full name, address*\], declare that the information I have provided is true, correct, and complete in every particular. I am aware of the provisions of [sections 131 to 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
-
-|  |
-| --- |
-| \*Include this paragraph unless the application is provided using the Trade Single Window. |
-
-\*I declare that the information provided in this form is true, correct, and complete in every particular. I am aware of the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) relating to registration, access, and use of the Trade Single Window system.
-
-|  |
-| --- |
-| \*Include this paragraph if the application is provided using the Trade Single Window. |
-
-**Note**: Making a declaration that is erroneous in a material particular is an offence under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). Making a false declaration may also be an offence under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), and the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576).
-
-\*Date:
-
-\*Signature of applicant:
-
-|  |
-| --- |
-| \*Include the date and signature unless the application is provided using the Trade Single Window. |
-
-###### Important information
-
-###### Important steps when lodging an application
-
-As provided by [regulation 74(3) and (4)](#DLM221275) of the Customs and Excise Regulations 1996, your application must be supported by—
-
-- your birth certificate, together with a translation into English certified by a Customs-nominated translator if that certificate is not written in English; and
-- if you use a married name, or have legally changed your name for any other reason, a copy of your marriage certificate or other legal evidence of the name change, together with a translation into English certified by a Customs-nominated translator if that certificate or other evidence is not written in English; and
-- your passport or New Zealand driver licence or any other form of official identification bearing your photo that Customs may approve.
-
-\*This application and the required identification must be physically produced to a Customs officer, either at a Customs office or at some other agreed location.
-
-|  |
-| --- |
-| \*Include this paragraph unless the application is provided using the Trade Single Window. |
-
-\*This application and the required identification must be provided using the Trade Single Window. The New Zealand Customs Service may, in its discretion, subsequently ask you to physically produce any identification to a Customs officer, either at a Customs office or at some other agreed location.
-
-|  |
-| --- |
-| \*Include this paragraph if the application is provided using the Trade Single Window. |
-
-Customs will advise you as to whether your application is granted or refused and of any conditions to which registration is subject.
-
-###### Privacy statement
-
-The information that is being collected on this form will enable the New Zealand Customs Service to—
-
-- conduct a security check on you; and
-- decide whether or not to register you as a user of the Customs computerised entry processing system to enter goods, report cargo, or report craft; and
-- verify the correctness of entries, cargo reports, and craft reports you may lodge; and
-- contact you as may be required.
-
-The New Zealand Customs Service and the Ministry for Primary Industries may also collect and use information in this form for border management and border-related risk management purposes under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
-
-The information in this form will be stored on a secure database managed by the New Zealand Customs Service and Ministry for Primary Industries.
-
-Under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), you have the right to request access to, and correction of, any personal information you have provided or that the New Zealand Customs Service or the Ministry for Primary Industries holds on you. Information may be withheld from you for the reasons (for refusal of requests) listed in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993. You may request access and correction through any office of the New Zealand Customs Service or any office of the Ministry for Primary Industries.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 9: replaced, on 1 February 2013, by [regulation 7](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909411) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
+- Schedule 2 form 9: revoked, on 24 June 2014, by [regulation 22](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089866) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221657"></a>
 
@@ -8018,7 +7787,6 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 <details><summary>Amendment history</summary>
 
 - Schedule 4: amended, on 1 January 2007, by [regulation 6](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414441) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
--
 
 </details>
 
@@ -12564,7 +12332,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 August 1996.
 
@@ -12592,6 +12360,10 @@ These regulations are the [Customs and Excise (Rules of Origin—Product-specifi
 #### 2 Commencement
 
 These regulations come into force on 1 September 2011.
+
+#### 3 Principal regulations amended
+
+These regulations amend the Customs and Excise Regulations 1996.
 
 #### 13 Transitional provision
 
@@ -12629,6 +12401,10 @@ These regulations are the [Customs and Excise (Rules of Origin for Australian Go
 
 These regulations come into force on 30 April 2012.
 
+#### 3 Principal regulations amended
+
+These regulations amend the Customs and Excise Regulations 1996.
+
 #### 7 Transitional provision
 
 A claim for tariff preference must be determined as if these regulations (other than this regulation) had not been made if the claim is made—
@@ -12662,6 +12438,10 @@ These regulations are the [Customs and Excise (Excise Duty—Time for Entry and 
 
 These regulations come into force on 1 July 2012.
 
+#### 3 Principal regulations
+
+These regulations amend the Customs and Excise Regulations 1996 (the **principal regulations**).
+
 #### 7 Transitional provision
 
 Regulations 52 and 57 of the principal regulations, as in force immediately before 1 July 2012, continue in force in respect of any goods removed from a Customs controlled area before 1 July 2012.
@@ -12678,13 +12458,15 @@ This is a reprint of the Customs and Excise Regulations 1996 that incorporates a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089837) (LI 2014/157)
 
 [Customs and Excise (Rules of Origin for ANZTEC Goods) Amendment Regulations 2013](../2013/451-customs-and-excise-rules-of-origin-for-anztec-goods-amendment-regulations-2013.md#DLM5717100) (SR 2013/451)
 
@@ -12693,8 +12475,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Customs and Excise (Customs Appeal Authority Fee) Amendment Regulations 2013](../2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md#DLM5183200) (SR 2013/211)
 
 [Customs and Excise Amendment Regulations 2013](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992434) (SR 2013/7)
-
-Electronic Identity Verification Act 2012 (2012 No 123): [section 76](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777925)
 
 [Customs and Excise Amendment Regulations (No 2) 2012](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909400) (SR 2012/402)
 
@@ -12709,8 +12489,6 @@ Customs and Excise Amendment Act 2012 (2012 No 25): [section 29](https://github.
 [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353)](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051730)
 
 [Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922321) (SR 2011/276)
-
-[Customs and Excise Amendment Regulations 2011](../2011/183-customs-and-excise-amendment-regulations-2011.md#DLM3741604) (SR 2011/183)
 
 [Customs and Excise Amendment Regulations (No 3) 2010](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424500) (SR 2010/465)
 
