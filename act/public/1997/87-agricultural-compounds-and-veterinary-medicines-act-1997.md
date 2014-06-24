@@ -9,15 +9,15 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 24 June 2014
 
 **Assent:** 21 November 1997
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -40,7 +40,7 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Agricultural Compounds and Veterinary Medicines Act 1997 brought into force, on 2 July 2001, by the [Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27741) (SR 2001/100).
+- Section 1(2): this Act brought into force, on 2 July 2001, by the [Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27741) (SR 2001/100).
 
 </details>
 
@@ -205,7 +205,7 @@ for the purposes of this Act.
 
 - Section 2(1) **accredited person**: repealed, on 18 October 2007, by [section 4(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **ACVM officer**: inserted, on 18 October 2007, by [section 4(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) **agricultural compound**: substituted, on 18 October 2007, by [section 4(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) **agricultural compound**: replaced, on 18 October 2007, by [section 4(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **authorised person**: repealed, on 18 October 2007, by [section 4(4)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **authorised place**: amended, on 18 October 2007, by [section 4(4)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **code of practice**: repealed, on 18 October 2007, by [section 4(4)(c)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -241,7 +241,7 @@ This Act binds the Crown.
 The purpose of this Act is to—
 
 - (a) prevent or manage risks associated with the use of agricultural compounds, being—
-  - (ai) risks to public health; and
+  - (ia) risks to public health; and
   - (i) risks to trade in primary produce; and
   - (ii) risks to animal welfare; and
   - (iii) risks to agricultural security:
@@ -250,7 +250,7 @@ The purpose of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 4(a)(ai): inserted, on 18 October 2007, by [section 5](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970092) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 4(a)(ia): inserted, on 18 October 2007, by [section 5](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970092) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -272,7 +272,7 @@ The purpose of this Act is to—
 
 (4) The Director-General may also issue notices that set out the technical detail of how compliance with conditions imposed by regulations can be achieved.
 
-(5) This Act, by its subject matter, has a relationship with other Acts such as the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), and the [Hazardous Substances and New Organisms Act 1986](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221). Generally, the outcomes for which this Act regulates are those set under the other related Acts. For example:
+(5) This Act, by its subject matter, has a relationship with other Acts such as the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), and the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221). Generally, the outcomes for which this Act regulates are those set under the other related Acts. For example:
 
 - (a) maximum residue limits for food products are set under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); while
 - (b) this Act assesses and controls agricultural compounds to ensure the Food Act residue limit is not breached.
@@ -280,6 +280,30 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 18 October 2007, by [section 6](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970093) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+</details>
+
+<a id="DLM6167400"></a>
+
+#### 4B Border information supplied using JBMS must be supplied in approved form and manner
+
+(1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
+
+(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+
+- (a) for complying with the requirement by using the JBMS; and
+- (b) for the time being generally approved in writing by the Director-General.
+
+(3) The approved form and manner referred to in subsection (2)—
+
+- (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
+- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+(4) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -335,10 +359,10 @@ No person may cause or permit any agricultural compound which is imported into N
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 15 November 2000, by [section 3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 6: replaced, on 15 November 2000, by [section 3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 6(1): amended, on 18 October 2007, by [section 8(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 6(2): amended, on 18 October 2007, by [section 8(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 6(3)(iii): substituted, on 18 October 2007, by [section 8(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6(3)(iii): replaced, on 18 October 2007, by [section 8(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 6(3)(iv): repealed, on 18 October 2007, by [section 8(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -351,7 +375,7 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 
 <details><summary>Amendment history</summary>
 
-- Section 7: substituted, on 15 November 2000, by [section 3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 7: replaced, on 15 November 2000, by [section 3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 7: amended, on 18 October 2007, by [section 9](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970097) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -392,7 +416,7 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 (1) No person may sell within New Zealand, or use, any agricultural compound unless that agricultural compound—
 
 - (a) is a registered trade name product; or
-- (b) is exempt from registration under [section 8A](#DLM1100239); or
+- (b) is exempt from registration under [section 8A](#DLM1100239).
 
 (2) No person may manufacture in New Zealand any agricultural compound unless that agricultural compound—
 
@@ -408,7 +432,7 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 
 <details><summary>Amendment history</summary>
 
-- Section 8: substituted, on 18 October 2007, by [section 11](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970100) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 8: replaced, on 18 October 2007, by [section 11](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970100) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -550,7 +574,7 @@ the Director-General must make all reasonable efforts to contact and notify imme
 <details><summary>Amendment history</summary>
 
 - Section 12(2): amended, on 30 October 2003, by [section 3(1)](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215838) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
-- Section 12(4): substituted, on 30 October 2003, by [section 3(2)](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215838) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 12(4): replaced, on 30 October 2003, by [section 3(2)](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215838) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
 
 </details>
 
@@ -611,9 +635,9 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1)(b): substituted, on 18 October 2007, by [section 13](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970106) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 15(2): substituted, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
-- Section 15(3): added, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(1)(b): replaced, on 18 October 2007, by [section 13](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970106) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 15(2): replaced, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(3): inserted, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
 - Section 15(3)(b)(i): amended, on 7 July 2010, by [section 4](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567562) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
 
 </details>
@@ -686,7 +710,7 @@ The only risks and benefits relevant to a decision under [section 21](#DLM415087
 
 <details><summary>Amendment history</summary>
 
-- Section 19(a): substituted, on 18 October 2007, by [section 14(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970107) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 19(a): replaced, on 18 October 2007, by [section 14(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970107) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 19(ab): inserted, on 18 October 2007, by [section 14(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970107) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 19(e): amended, on 18 October 2007, by [section 14(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970107) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
@@ -760,7 +784,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 - Section 22(1)(b): amended, on 31 August 2012, by [section 5](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453040) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 22(2)(b): amended, on 18 October 2007, by [section 15(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970108) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 22(3): substituted, on 18 October 2007, by [section 15(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970108) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 22(3): replaced, on 18 October 2007, by [section 15(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970108) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -796,14 +820,14 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1)(f): substituted, on 18 October 2007, by [section 16(1)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(1)(f): replaced, on 18 October 2007, by [section 16(1)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 23(1)(ja): inserted, on 18 October 2007, by [section 16(2)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 23(1)(ja): amended, on 31 August 2012, by [section 6](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453041) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 23(1)(jb): inserted, on 18 October 2007, by [section 16(2)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 23(1)(k): amended, on 18 October 2007, by [section 16(3)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 23(1)(l): amended, on 18 October 2007, by [section 16(3)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(4): added, on 18 October 2007, by [section 16(4)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(5): added, on 18 October 2007, by [section 16(4)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(4): inserted, on 18 October 2007, by [section 16(4)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(5): inserted, on 18 October 2007, by [section 16(4)](#DLM970109) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -869,7 +893,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 <details><summary>Amendment history</summary>
 
 - Section 25(1): amended, on 18 October 2007, by [section 18(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 25(3): added, on 18 October 2007, by [section 18(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 25(3): inserted, on 18 October 2007, by [section 18(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -917,7 +941,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 18 October 2007, by [section 20](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970113) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 27(2): substituted, on 15 November 2000, by [section 4(1)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 27(2): replaced, on 15 November 2000, by [section 4(1)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 27(5): amended, on 15 November 2000, by [section 4(2)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 
 </details>
@@ -940,7 +964,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <details><summary>Amendment history</summary>
 
-- Section 28: substituted, on 18 October 2007, by [section 21(1)](#DLM970114) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 28: replaced, on 18 October 2007, by [section 21(1)](#DLM970114) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 28(1)(a)(iii): replaced, on 31 August 2012, by [section 8](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453043) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 
 </details>
@@ -1345,7 +1369,7 @@ and the provisions of that Act apply accordingly.
 
 - (a) must notify the application in accordance with [sections 13](#DLM415077) and [14](#DLM415078), unless the application has been notified in accordance with those sections; and
 - (b) may require additional information under [section 11](#DLM415073) in relation to the application; and
-- (c) must investigate an application made under [section 9](#DLM415071) having regard to all relevant matters, including matters under [sections 19 to 21](#DLM415085) and the Minister’s reasons for giving the direction under [section 39](#DLM415111);
+- (c) must investigate an application made under [section 9](#DLM415071) having regard to all relevant matters, including matters under [sections 19 to 21](#DLM415085) and the Minister’s reasons for giving the direction under [section 39](#DLM415111); and
 - (d) must investigate an application made under [section 26](#DLM415093) having regard to all relevant matters, including matters under [section 27](#DLM415094) and the Minister’s reasons for giving the direction under [section 39](#DLM415111).
 
 (2) The provisions of [sections 17 to 23](#DLM415083) apply with all necessary modifications to an inquiry into an application made under [section 9](#DLM415071) as if the conduct of the inquiry were the consideration of that application.
@@ -2580,9 +2604,9 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - Section 55(1)(dd): inserted, on 18 October 2007, by [section 30(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(1)(de): inserted, on 18 October 2007, by [section 30(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(1)(i): amended, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(j): added, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(k): added, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(l): added, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)(j): inserted, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)(k): inserted, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)(l): inserted, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(1A): inserted, on 18 October 2007, by [section 30(4)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(2)(a): repealed, on 18 October 2007, by [section 30(5)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(2)(b): repealed, on 18 October 2007, by [section 30(5)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -2621,7 +2645,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 <details><summary>Amendment history</summary>
 
 - Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 56(1)(a): substituted, on 18 October 2007, by [section 31(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970138) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 56(1)(a): replaced, on 18 October 2007, by [section 31(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970138) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 56(1A): inserted, on 18 October 2007, by [section 31(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970138) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 56(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -2639,7 +2663,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 18 October 2007, by [section 32](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970139) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 57: replaced, on 18 October 2007, by [section 32](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970139) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -2762,7 +2786,7 @@ No action or proceedings may be brought against any ACVM officer, recognised age
 
 <details><summary>Amendment history</summary>
 
-- Section 63: substituted, on 18 October 2007, by [section 37](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970146) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 63: replaced, on 18 October 2007, by [section 37](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970146) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 63 heading: amended, on 31 August 2012, by [section 15(1)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453114) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 63: amended, on 31 August 2012, by [section 15(2)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453114) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 
@@ -2791,7 +2815,7 @@ No action or proceedings may be brought against any ACVM officer, recognised age
 
 <details><summary>Amendment history</summary>
 
-- Section 64(1): substituted, on 18 October 2007, by [section 38(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 64(1): replaced, on 18 October 2007, by [section 38(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(1A): inserted, on 18 October 2007, by [section 38(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(2): amended, on 18 October 2007, by [section 38(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(3): replaced, on 1 October 2012, by [section 183](../2012/24-search-and-surveillance-act-2012.md#DLM2136904) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -2811,7 +2835,7 @@ No action or proceedings may be brought against any ACVM officer, recognised age
 
 <details><summary>Amendment history</summary>
 
-- Section 65: substituted, on 18 October 2007, by [section 39](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970149) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 65: replaced, on 18 October 2007, by [section 39](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970149) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -3199,7 +3223,7 @@ The registration of any trade name product under [section 21](#DLM415087) or [se
 
 #### 78 Consultation before making of Orders in Council
 
-(1) Before making any recommendation for the purpose of making any Order in Council under [section 75](#DLM415171) [section 81D](#DLM1102999), or [section 81E](#DLM1103801), the Director-General must—
+(1) Before making any recommendation for the purpose of making any Order in Council under [section 75](#DLM415171), [section 81D](#DLM1102999), or [section 81E](#DLM1103801), the Director-General must—
 
 - (a) do everything reasonably practicable on his or her part to consult with the organisations for the time being considered by the Director-General to represent the interests of persons involved in the importation, manufacture, sale, or use of the agricultural compound or compounds who will or may be affected by any Order in Council made in accordance with the recommendation, of the proposed terms of the Order in Council; and
 - (b) advise the Minister of the results of any such consultation,—
@@ -3277,7 +3301,7 @@ Where any mistake exists in the register or in any other document made or issued
 
 <details><summary>Amendment history</summary>
 
-- Section 81: substituted, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 81: replaced, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -4404,13 +4428,15 @@ This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 199
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
