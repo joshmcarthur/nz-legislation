@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2014-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 26 June 2014
 
 Anand Satyanand, Governor-General
 
@@ -167,6 +167,52 @@ SR 2011/15 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 <details><summary>Amendment history</summary>
 
 - Regulation 7: replaced, on 30 March 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/43-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2012 (SR 2012/43).
+
+</details>
+
+<a id="DLM6170100"></a>
+
+## Part 1A Employment and Work Readiness Assistance Programme payments
+
+<details><summary>Amendment history</summary>
+
+- Part 1A: inserted, on 26 June 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/168-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/168).
+
+</details>
+
+<a id="DLM6170101"></a>
+
+#### 7A Interpretation
+
+In this Part, **Employment and Work Readiness Assistance Programme** means the Employment and Work Readiness Assistance Programme established and approved by the Minister for Social Development under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 on 6 March 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 26 June 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/168-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/168).
+
+</details>
+
+<a id="DLM6170103"></a>
+
+#### 7B Application
+
+The exemption in [regulation 7C](#DLM6170104) applies only for the first 12 months after the payment is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 26 June 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/168-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/168).
+
+</details>
+
+<a id="DLM6170104"></a>
+
+#### 7C Payments declared not to be cash assets
+
+Any lump sum payment made under the Employment and Work Readiness Assistance Programme is not cash assets for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7C: inserted, on 26 June 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/168-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/168).
 
 </details>
 
@@ -984,6 +1030,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/168-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) (LI 2014/168)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/38-social-security-income-and-cash-assets-exemptions-amendment-regulations-2014.md) (LI 2014/38)
 
