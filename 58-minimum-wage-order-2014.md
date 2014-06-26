@@ -10,7 +10,9 @@ gazetted: "2014-02-27"
 
 # Minimum Wage Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/58/en/2014-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/58/en/2014-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 June 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 24th day of February 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 4](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74414), [4A](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174301), and [4B](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174309) of the Minimum Wage Act 1983, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Labour after complying with [section 5(2)](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74416) of that Act, makes the following order.
 
@@ -98,9 +106,19 @@ The following rates are the minimum rates of wages payable to an adult worker:
 - (b) for an adult worker paid by the day,—
   - (i) $114 per day; and
   - (ii) $14.25 per hour for each hour exceeding 8 hours worked by a worker on a day:
-- (c) in all other cases,—
+- (c) for an adult worker paid by the week,—
   - (i) $570 per week; and
-  - (ii) $14.25 per hour for each hour exceeding 40 hours worked by a worker in a week.
+  - (ii) $14.25 per hour for each hour exceeding 40 hours worked by a worker in a week:
+- (d) in all other cases,—
+  - (i) $1,140 per fortnight; and
+  - (ii) $14.25 per hour for each hour exceeding 80 hours worked by a worker in a fortnight.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(c): amended, on 26 June 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) of the Minimum Wage Amendment Order 2014 (LI 2014/173).
+- Clause 4(d): inserted, on 26 June 2014, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) of the Minimum Wage Amendment Order 2014 (LI 2014/173).
+
+</details>
 
 <a id="DLM5935029"></a>
 
@@ -112,9 +130,19 @@ The following rates are the minimum rates of wages payable to a starting-out wor
 - (b) for a starting-out worker paid by the day,—
   - (i) $91.20 per day; and
   - (ii) $11.40 per hour for each hour exceeding 8 hours worked by a starting-out worker on a day:
-- (c) in all other cases,—
+- (c) for a starting-out worker paid by the week,—
   - (i) $456 per week; and
-  - (ii) $11.40 per hour for each hour exceeding 40 hours worked by a starting-out worker in a week.
+  - (ii) $11.40 per hour for each hour exceeding 40 hours worked by a starting-out worker in a week:
+- (d) in all other cases,—
+  - (i) $912 per fortnight; and
+  - (ii) $11.40 per hour for each hour exceeding 80 hours worked by a starting-out worker in a fortnight.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(c): amended, on 26 June 2014, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) of the Minimum Wage Amendment Order 2014 (LI 2014/173).
+- Clause 5(d): inserted, on 26 June 2014, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) of the Minimum Wage Amendment Order 2014 (LI 2014/173).
+
+</details>
 
 <a id="DLM5935030"></a>
 
@@ -126,9 +154,19 @@ The following rates are the minimum rates of wages payable to a trainee:
 - (b) for a trainee paid by the day,—
   - (i) $91.20 per day; and
   - (ii) $11.40 per hour for each hour exceeding 8 hours worked by a trainee on a day:
-- (c) in all other cases,—
+- (c) for a trainee paid by the week,—
   - (i) $456 per week; and
-  - (ii) $11.40 per hour for each hour exceeding 40 hours worked by a trainee in a week.
+  - (ii) $11.40 per hour for each hour exceeding 40 hours worked by a trainee in a week:
+- (d) in all other cases,—
+  - (i) $912 per fortnight; and
+  - (ii) $11.40 per hour for each hour exceeding 80 hours worked by a trainee in a fortnight.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(c): amended, on 26 June 2014, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) of the Minimum Wage Amendment Order 2014 (LI 2014/173).
+- Clause 6(d): inserted, on 26 June 2014, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) of the Minimum Wage Amendment Order 2014 (LI 2014/173).
+
+</details>
 
 <a id="DLM5935031"></a>
 
@@ -142,21 +180,24 @@ The [Minimum Wage Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislat
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5935033"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 April 2014, revokes and replaces the [Minimum Wage Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/95-minimum-wage-order-no-2-2013.md).
-
-The order increases the minimum rates of pay for adult workers, starting-out workers, and trainees. The new minimum hourly rates of pay are as follows:
-
-- $14.25 per hour for adult workers (increased from $13.75 per hour); and
-- $11.40 per hour for starting-out workers and trainees (increased from $11 per hour).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 February 2014.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Minimum Wage Order 2014 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Minimum Wage Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) (LI 2014/173).
