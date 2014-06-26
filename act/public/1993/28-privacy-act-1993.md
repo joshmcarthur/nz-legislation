@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2014-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2014-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2014
+**Version as at:** 26 June 2014
 
 **Assent:** 17 May 1993
 
@@ -4214,9 +4214,11 @@ Documents held by local authorities and containing authorities for the carrying 
 | **Name of agreement** | **Public service(s) to be facilitated by agreement** | **Internet address where copy of agreement can be accessed** | **Lead agency for agreement** | **Description of personal information or type of personal information to be shared under agreement** |
 | --- | --- | --- | --- | --- |
 | Supply of Adult Passport Information for the Purpose of Locating Overseas-Based Student Loan Borrowers who are in Default of their Repayment Obligations and Child Support Liable Parents Living Overseas who are in Default of their Repayment and Contact Obligations Information Sharing Agreement | - (a) Inland Revenue collecting student loan debt (inclusive of core assessment, penalties, and interest):<br>- (b) Inland Revenue collecting child support liable parent debt (inclusive of core assessments and penalties):<br>- (c) Inland Revenue advising overseas-based borrowers of their student loan obligations and entitlements, and requiring compliance with those obligations:<br>- (d) Inland Revenue advising liable parents living overseas of their child support payment obligations and entitlements, and requiring compliance with those obligations. | http://www.ird.govt.nz | Inland Revenue | - (a) first name(s)<br>- (b) surname<br>- (c) date of birth<br>- (d) passport number<br>- (e) personal telephone number<br>- (f) work telephone number<br>- (g) mobile telephone number<br>- (h) home address<br>- (i) passport delivery address<br>- (j) email address |
+| Inland Revenue–New Zealand Police Serious Crimes Information Sharing Agreement | The maintenance of public safety.<br>Law enforcement and crime prevention, in particular, the prevention, detection, and investigation of serious crime and the provision of evidence of serious crime. | http://www.ird.govt.nz | Inland Revenue | - (a) tax information:<br>- (b) financial transaction information:<br>- (c) financial relationship information:<br>- (d) domestic relationship information:<br>- (e) information about assets:<br>- (f) employment information:<br>- (g) person records:<br>- (h) social assistance information:<br>- (i) personal information about an identifiable individual’s associates. |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 26 June 2014, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) of the Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014 (LI 2014/184).
 - Schedule 2A: amended, on 3 October 2013, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) of the Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374).
 
 </details>
@@ -4756,6 +4758,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014 (LI 2014/184): [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md)
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
