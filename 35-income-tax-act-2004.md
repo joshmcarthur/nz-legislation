@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 June 2014
 
 **Assent:** 7 May 2004
 
@@ -3161,11 +3161,11 @@ accounting period , amount , attributed repatriation , CFC , Commissioner , comp
 
 **Amendment of assessments**
 
-(2) Section [113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) requires the Commissioner to amend assessments if given notice of the recovery.
+(2) [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, the dividend withholding payment rules, or under [section LE 2](#DLM266378) (Credits in respect of dividends to non-resident investors), as applicable.
 
 **Refunds**
 
-(3) If the Commissioner is given notice of the recovery, the Commissioner must refund any relevant—
+(3) If the Commissioner has been notified of the recovery and has amended an assessment as described in subsection (2), the Commissioner must refund any relevant—
 
 - (a) income tax, dividend withholding payment, or dividend withholding payment penalty tax of the shareholder; and
 - (b) non-resident withholding tax or resident withholding tax of the company.
@@ -3176,18 +3176,24 @@ accounting period , amount , attributed repatriation , CFC , Commissioner , comp
 
 **Adjustments to accounts**
 
-(5) A credit or debit (as applicable) arises as at the date of recovery, and must be recorded in—
+(5) If the Commissioner has been notified of the recovery and has amended an assessment as described in subsection (2), a credit or debit (as applicable) arises as at the date of recovery, and must be recorded in—
 
 - (a) the imputation credit account of the company; or
 - (b) if the shareholder is an imputation credit account company or dividend withholding payment account company, the imputation credit account or dividend withholding payment account of the shareholder.
 
-assessment , Commissioner , company , dividend , dividend withholding payment , dividend withholding payment account , dividend withholding payment account company , dividend withholding payment credit , dividend withholding payment penalty tax , imputation credit , imputation credit account , imputation credit account company , income tax , non-resident withholding tax , notice , resident withholding tax , shareholder
+assessment , Commissioner , company , dividend , dividend withholding payment , dividend withholding payment account , dividend withholding payment account company , dividend withholding payment rules , dividend withholding payment credit , dividend withholding payment penalty tax , imputation credit , imputation credit account , imputation credit account company , imputation rules , income tax , non-resident withholding tax , notice , NRWT rules , resident withholding tax , RWT rules , shareholder
 
 1994 No 164 s CF 2(8)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “113B” for “113A”.
+- Section CD 29(2): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 197(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 29(3): amended (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 197(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 29(5): amended (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 197(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 29 list of defined terms **dividend withholding payment rules**: inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 197(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 29 list of defined terms **imputation rules**: inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 197(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 29 list of defined terms **NRWT rules**: inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 197(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 29 list of defined terms **RWT rules**: inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 197(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -12784,13 +12790,14 @@ deduction , general permission , investor , portfolio calculation period , portf
 
 **Link with subpart DA**
 
-(3) This section overrides the exempt income limitation. The general permission must still be satisfied and the other general limitations still apply.
+(3) This section supplements the general permission and overrides the exempt income limitation. The other general limitations still apply.
 
 company , conduit tax relief company , deduction , dividend , exempt income , exempt income limitation , general limitation , general permission , non-resident , shareholder
 
 <details><summary>Amendment history</summary>
 
 - Section DB 44 was inserted, as from 1 October 2005, by section [180](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326824) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section DB 44(3): replaced (with effect on 1 October 2005 and applying for expenditure incurred on and after 1 October 2005), on 30 June 2014, by [section 198(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736316) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -20668,7 +20675,7 @@ The following property is not **depreciable property**:
 
 - (a) land, although buildings, fixtures, and the improvements listed in schedule [16](#DLM277685) (Depreciable land improvements) are depreciable property if they are described by section [EE 6(1)](#DLM254674):
 - (b) trading stock:
-- (c) livestock to which subpart [EB](#DLM253816) (Valuation of trading stock (including dealer's livestock)) applies:
+- (c) livestock to which [subpart EC](#DLM253873) (Valuation of livestock) applies:
 - (d) financial arrangements:
 - (e) excepted financial arrangements other than depreciable intangible property:
 - (f) property that will not decline in value, as far as its owner is concerned, because, when they dispose of it, they have a right to be compensated for any decline in its value:
@@ -20684,6 +20691,7 @@ deduction , depreciable property , dispose , excepted financial arrangement , fi
 <details><summary>Amendment history</summary>
 
 - Paragraphs (a) to (i) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Section EE 7(c): amended (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 199(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736317) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(e): replaced (with effect on 1 April 2005, applying for the 2005–06 and later income years), on 17 July 2013, by [section 158(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256433) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -23181,7 +23189,7 @@ income tax liability , interest , pay , payment , tax year
 
 **Election treated as continuing**
 
-(6) A person who has made an election is treated as making the same election for all later income years, unless—
+(6) An election made by a person under subsection (2) applies for the income year referred to in subsection (1)(c) and all later income years, unless—
 
 - (a) the Commissioner agrees in writing to allow the person to revoke the election; or
 - (b) the person's net income for the relevant income year would be more than $100,000 if their only income in the income year were foreign source income.
@@ -23224,6 +23232,12 @@ income tax liability , interest , pay , payment , tax year
 annual income tax balance date , assessable income , attributed CFC income , attributing interest , Commissioner , company , deduction , derived from New Zealand , dividend , exempt income , FIF income , financial arrangements rules , foreign expenditure , foreign source income , income , income year , net income , resident in New Zealand , return of income , tax year
 
 1994 No 164 s EP 1
+
+<details><summary>Amendment history</summary>
+
+- Section EG 1(6): amended (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 200(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736318) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM255944"></a>
 
@@ -29930,8 +29944,12 @@ associated person , CFC , control interest , direct control interest , foreign c
 
 - (a) any of the shares in the foreign company:
 - (b) any of the shareholder decision-making rights for the company:
-- (c) a right to receive, or to control the application of, any of the income of the company for the accounting period in which the time falls:
-- (d) a right to receive, or to control the application of, any of the value of the net assets of the company, if they are distributed.
+- (c) a right to—
+  - (i) receive any income of the company for the accounting period in which the time falls; or
+  - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
+- (d) a right to—
+  - (i) receive any of the value of the net assets of the company, if they are distributed; or
+  - (ii) have the net value of the assets, if they are distributed, dealt with in their interest or on their behalf.
 
 **Percentage of total is counted**
 
@@ -29959,7 +29977,9 @@ accounting period , available subscribed capital , control interest category , d
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Section EX 5(1)(c): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 201(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 5(1)(d): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 201(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Subsection (4) was amended, as from 1 October 2005, by section [195](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326890) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting “of shareholder decision-making rights” after the word “definition”.
 - Section EX 5(5)(c): amended (with effect on 25 February 2008), on 6 October 2009, by [section 790](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826829) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -30082,8 +30102,12 @@ CFC , direct income interest , income interest , indirect income interest
 
 - (a) any of the shares in the foreign company:
 - (b) any of the shareholder decision-making rights for the company:
-- (c) a right to receive, or to control the application of, any of the income of the company for the accounting period in which the time falls:
-- (d) a right to receive, or to control the application of, any of the value of the net assets of the company, if they are distributed.
+- (c) a right to—
+  - (i) receive any income of the company for the accounting period in which the time falls; or
+  - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
+- (d) a right to—
+  - (i) receive any of the value of the net assets of the company, if they are distributed; or
+  - (ii) have the net value of the assets, if they are distributed, dealt with in their interest or on their behalf.
 
 **Percentage of total is counted**
 
@@ -30115,7 +30139,9 @@ accounting period , available subscribed capital , CFC , debentures , direct inc
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Section EX 9(1)(c): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 202(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736320) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 9(1)(d): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 202(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736320) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 9(6)(c): amended (with effect on 25 February 2008), on 6 October 2009, by [section 791](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -31889,7 +31915,9 @@ accounting period , amount , attributed CFC income , attributing interest , bran
 
 (6) **Costs** is the total for the income year of—
 
-- (a) all expenditure, if any, that the person incurs in acquiring or increasing the interest:
+- (a) all expenditure, if any, that—
+  - (i) the person incurs in acquiring or increasing the interest:
+  - (ii) another person incurs on behalf of the person referred to in subparagraph (i) in relation to the interest:
 - (b) income tax on the income of the FIF—
   - (i) for which the person is liable under the laws of a country or territory outside New Zealand; and
   - (ii) paid by the person in the income year.
@@ -31921,6 +31949,7 @@ amount , attributing interest , calculation method , close of trading spot excha
 - Section EX 44(4): amended (with effect from 1 April 2007), on 19 December 2007, by [section 87(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44(5): substituted (with effect on 1 April 2007), on 6 October 2009, by [section 795](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401795) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (6) was amended, as from 1 April 2006, by section [97(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369421) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of “costs” with application as from the income year corresponding to the 2006–07 tax year.
+- Section EX 44(6)(a): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by [section 203(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736321) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Subsections (6B) and (6C) were inserted, as from 1 April 2007, by section [69(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section [69(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Section EX 44(6B)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 87(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (7) was substituted, as from 1 April 2007, by section [69(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section [69(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
@@ -63366,9 +63395,9 @@ where—
   - (i) it is capable of being used for breeding; or
   - (ii) it is expected to be capable of being used for breeding when it reaches maturity
 
-**hire purchase agreement** —
+**hire purchase agreement**—
 
-- (a) means an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid; and
+- (a) an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments; and
 - (b) means an agreement for the purchase of goods by instalment payments, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid; and
 - (c) includes an agreement to sell goods at retail under which—
   - (i) the buyer grants security over the goods to the seller for some or all of the purchase price; and
@@ -67285,6 +67314,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **gifting settlor**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(20)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **group of companies**: amended, on 19 December 2007, by [section 182(21)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **GST ratio**: inserted, on 1 October 2007, by [section 191(26)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 **hire purchase agreement** paragraph (a): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2005 to 22 November 2013, and relating to the application of the Goods and Services Tax Act 1985 to hire purchase agreements, and relying on the definition of **hire purchase agreement** as it was before this amendment), on 30 June 2014, by [section 204(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736322) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section OB 1 **IFRS 4**: inserted (with effect on 1 April 2006), on 6 October 2009, by [section 844(14)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **IFRS**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(22)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **IFRS taxpayer method**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(22)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -82384,6 +82414,8 @@ This is an eprint of the Income Tax Act 2004 that incorporates all the amendment
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 197–204](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 141](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198442), [142](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747979)
 
