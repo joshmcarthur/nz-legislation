@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2014
+**Version as at:** 30 June 2014
 
 **Assent:** 1 November 2007
 
@@ -1103,6 +1103,34 @@ amount , associated person , dispose , income , land
 
 2004 No 35 s [CB 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM6187205"></a>
+
+#### CB 15B When land acquired
+
+**General rule**
+
+(1) For the purposes of this subpart, a person acquires an estate, interest, or option that is land (the **land**) on the date that begins a period in which the person has an estate or interest in, or an option to acquire, the land, alone or jointly or in common with another person.
+
+**First exception: acquisition of land by company to be formed**
+
+(2) If a person, on behalf of a company to be formed, enters an agreement under which the company will have land, the company is treated, for the purposes of this subpart in relation to the land, as existing from when the person enters the agreement.
+
+**Second exception: further land from exercise of option**
+
+(3) If a person who has an estate or interest in land has subsequently, as a consequence of the person's exercise of an option, another estate or interest (the **other land interest**) in the same land, the person is treated for the purposes of this subpart as having the other land interest from the time of the exercise of the option.
+
+**Relationship with subparts FB and FC**
+
+(4) Subsections (1) to (3) are overridden, for a transaction, by a provision in [subpart FB](#DLM1516327) or [FC](#DLM1516372) (which relate to transfers of property) providing for the timing of the transaction.
+
+company , estate , interest, land
+
+<details><summary>Amendment history</summary>
+
+- Section CB 15B: inserted (with effect on 22 November 2013 and applying for disposals of land occurring on or after that date), on 30 June 2014, by [section 7(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047301) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 ### Exclusions for residential land
 
 <a id="DLM1512444"></a>
@@ -1390,6 +1418,7 @@ amount , dispose , income , standing timber
 (1) This section applies when—
 
 - (a) the income from the disposal by a person (the **entity**) of the share is excluded income under [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares); and
+- (ab) the share is not in a listed PIE; and
 - (b) a dividend from the share is—
   - (i) declared before the disposal; and
   - (ii) paid to a holder of the share who, after the disposal, becomes entitled to the dividend; and
@@ -1413,15 +1442,17 @@ amount , dispose , income , standing timber
 
 (4) The result of the formula must be a positive amount.
 
-amount , company , dividend , excluded income , fully imputed , ICA company , income , pay , portfolio investment entity , share
+amount , company , dividend , excluded income , fully imputed , ICA company , income , listed PIE , pay , portfolio investment entity , share
 
 2007 No 97 [s CB 26](#DLM1512473)
 
 <details><summary>Amendment history</summary>
 
 - Section CB 26: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 8(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400118) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CB 26(1)(ab): inserted, on 30 June 2014, by [section 8(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047304) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CB 26(1)(b)(ii): amended (with effect on 1 April 2012), on 17 July 2013, by [section 4](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256201) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CB 26(1)(c): inserted (with effect on 1 April 2012), on 17 July 2013, by [section 4](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256201) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CB 26 list of defined terms **listed PIE**: inserted, on 30 June 2014, by [section 8(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047304) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -1733,7 +1764,7 @@ amount , association , income , income year , member
 
 <details><summary>Amendment history</summary>
 
-- Section CB 33(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 33(2) heading: substituted (with effect on 1 April 2008 and ), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 33(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -1971,10 +2002,12 @@ amount , general permission , income , land , leasehold estate , pay
 
 **When this section applies**
 
-(1) This section applies when a person (the **payee**) derives an amount as consideration for the agreement by the payee to the surrender or termination of a right (the **land right**) that is a leasehold estate or licence to use land, and the payee is—
+(1) This section applies when—
 
-- (a) the person who owns the estate in land from which the land right is granted:
-- (b) the person who owns the land right.
+- (a) a person (the **payee**) is the owner of—
+  - (i) an estate in land from which is granted a right (the **land right**) that is a leasehold estate not including a perpetual right of renewal, or is a licence to use land:
+  - (ii) the land right; and
+- (b) derives an amount as consideration for the agreement by the payee to the surrender or termination of the land right.
 
 **Income**
 
@@ -1989,6 +2022,7 @@ amount , general permission , income , land , leasehold estate , own
 <details><summary>Amendment history</summary>
 
 - Section CC 1C: inserted (with effect on 1 April 2013 and applying to an amount that is derived on or after that date), on 17 July 2013, by [section 7(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256203) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CC 1C(1): replaced (with effect on 1 April 2013 and applying to an amount derived on or after that date), on 30 June 2014, by [section 11(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047305) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -3658,11 +3692,11 @@ accounting period , amount , amount of tax , attributed repatriation , CFC , Com
 
 **Amendment of assessments**
 
-(2) [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the Tax Administration Act 1994 requires the Commissioner to amend assessments if given notice of the recovery.
+(2) [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, the FDP rules, or under subpart LP (Tax credits for supplementary dividends), as applicable.
 
 **Refunds**
 
-(3) If the Commissioner is given notice of the recovery, the Commissioner must refund any relevant—
+(3) If the Commissioner has been notified of the recovery and has amended an assessment as described in subsection (2), the Commissioner must refund any relevant—
 
 - (a) income tax, FDP, or FDP penalty tax of the shareholder; and
 - (b) non-resident withholding tax (NRWT) or resident withholding tax (RWT) of the company.
@@ -3673,18 +3707,25 @@ accounting period , amount , amount of tax , attributed repatriation , CFC , Com
 
 **Adjustments to accounts**
 
-(5) A credit or debit (as applicable) arises as at the date of recovery, and must be recorded in—
+(5) If the Commissioner has been notified of the recovery and has amended an assessment as described in subsection (2), a credit or debit (as applicable) arises as at the date of recovery, and must be recorded in—
 
 - (a) the imputation credit account of the company; or
 - (b) if the shareholder is an imputation credit account (ICA) company or foreign dividend payment account (FDPA) company, the imputation credit account or FDP account of the shareholder.
 
-assessment , Commissioner , company , dividend , FDP , FDP account , FDP credit , FDP penalty tax , FDPA company , ICA company , imputation credit , imputation credit account , income tax , notice , NRWT , RWT , shareholder
+assessment , Commissioner , company , dividend , FDP , FDP account , FDP credit , FDP penalty tax , FDP rules , FDPA company , ICA company , imputation credit , imputation credit account , imputation rules , income tax , notice , NRWT , NRWT rules , RWT , RWT rules , shareholder
 
 2004 No 35 s [CD 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 40(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40(4): amended (with effect on 1 April 2013), on 17 July 2013, by [section 9](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165812) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CD 40(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40 list of defined terms **FDP rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40 list of defined terms **imputation rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40 list of defined terms **NRWT rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40 list of defined terms **RWT rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -5015,9 +5056,210 @@ amount , depreciation recovery income , income
 - (c) a liability is cancelled to the extent to which the person is released from it by a deed or agreement of composition with the person’s creditors:
 - (d) a liability is cancelled to the extent to which it is irrecoverable or unenforceable through lapse of time.
 
+**Relationship with sections CG 2B to CG 2E**
+
+(5) [Sections CG 2B to CG 2E](#DLM6187233) override this section.
+
 amount , deduction , dividend , income , income year , New Zealand , pay
 
 2004 No 35 s [CG 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CG 2(5) heading: inserted (with effect on 22 November 2013), on 30 June 2014, by [section 17](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735833) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CG 2(5): inserted (with effect on 22 November 2013), on 30 June 2014, by [section 17](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735833) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6187233"></a>
+
+#### CG 2B Remitted amounts on discharge from bankruptcy
+
+**When this section applies**
+
+(1) This section applies when a person to whom [section CG 2(1)](#DLM1512832) applies is discharged from bankruptcy.
+
+**Income**
+
+(2) An amount to which the remission or cancellation applies is income of the person, but only to the extent of the lesser of—
+
+- (a) the total of the amounts to which the remission or cancellation applies; and
+- (b) either—
+  - (i) the amount of the person's loss balance at the end of the tax year corresponding to the income year immediately before the income year in which the discharge occurs (the **preceding tax year loss balance**), if the Commissioner has not claimed a provable debt referred to in [section 231(1)](../2006/55-insolvency-act-2006.md#DLM387207) of the Insolvency Act 2006 in relation to the person; or
+  - (ii) the amount calculated using the following formula, if the Commissioner has claimed a provable debt referred to in [section 231(1)](../2006/55-insolvency-act-2006.md#DLM387207) of the Insolvency Act 2006 in relation to the person:
+
+    |  |
+    | --- |
+    | loss balance − debt adjustment. |
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **loss balance** is the amount of the person's preceding tax year loss balance:
+- (b) **debt adjustment** is the amount of the adjustment made by the Commissioner to the person's loss balance under [section 177C](../1994/166-tax-administration-act-1994.md#DLM358357) of the Tax Administration Act 1994.
+
+**Timing of income**
+
+(4) The income is treated as derived on the first day of the income year in which the person is discharged from bankruptcy.
+
+**Relationship with section CG 2**
+
+(5) This section overrides [section CG 2](#DLM1512832).
+
+amount , Commissioner , deduction , income , income year , loss balance , tax loss component , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section CG 2B: inserted (with effect on 1 April 2014 and applying to discharges from bankruptcy on or after that date), on 30 June 2014, by [section 18(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735834) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6187250"></a>
+
+#### CG 2C Remitted and other amounts: companies in liquidation
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a company that is part of a group of companies (**company A**) is allowed a deduction for an amount that it is liable to pay; and
+- (b) company A's liability for the amount is later remitted or cancelled, wholly or partly; and
+- (c) company A includes some or all of the amount of the deduction in the calculation of a net loss for a tax year; and
+- (d) the net loss is a tax loss component included in a tax loss of company A for a tax year under [section IA 2(2) or (3)](#DLM1517687) (Tax losses); and
+- (e) after the inclusion of the amount of the deduction in its net loss, company A makes some or all of the tax loss available to another company in the group (**company B**) to subtract from its net income for a tax year; and
+- (f) after making the tax loss available to company B, and at a time when company A and company B are in the same group of companies, company A is liquidated, struck off, or otherwise removed from the register of companies.
+
+**Income of profit company**
+
+(2) An amount equal to the amount remitted or cancelled is income of company B.
+
+**Timing of income**
+
+(3) Company B is treated as deriving the income on the date on which company A is liquidated, struck off, or otherwise removed from the register of companies.
+
+**No application to financial arrangements**
+
+(4) This section does not apply to a liability that is a financial arrangement, whether or not the liability has been remitted or cancelled.
+
+**Relationship with other provisions**
+
+(5) This section—
+
+- (a) overrides [section CG 2](#DLM1512832):
+- (b) is modified by [section FM 5(4)](#DLM1516634) (Liability when company leaves consolidated group):
+- (c) does not apply to a company to which [section FO 4](#DLM1516785) (Rights and obligations of amalgamating companies) applies, except to the extent to which paragraph (d) applies in relation to the company:
+- (d) is modified by [section FO 5](#DLM1516787) (Amalgamations and remitted liabilities) in relation to the treatment of liabilities assumed by an amalgamated company in an amalgamation:
+- (e) is overridden by [sections IC 11](#DLM1517744) and [IC 12](#DLM1517746) (which relate to the tax losses of certain group companies) but only to the extent to which sections IC 11 and IC 12 apply to reduce a tax loss component arising in an earlier tax year that would otherwise be subject to this section.
+
+amount , company , deduction , financial arrangement , group of companies , income , liquidation , net income , net loss , pay , tax loss , tax loss component , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section CG 2C: inserted (with effect on 22 November 2013 and applying when an event, listed in the following paragraphs, occurs after this date: (a) company A is removed from the register of companies; (b) company C is insolvent and leaves the group of companies; (c) company D leaves the group of companies), on 30 June 2014, by [section 18(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735834) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6187273"></a>
+
+#### CG 2D Remitted and other amounts: companies leaving groups
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a company that is part of a group of companies (**company C**) is allowed a deduction for an amount that it is liable to pay; and
+- (b) company C includes some or all of the amount of the deduction in the calculation of a net loss for a tax year; and
+- (c) the net loss is a tax loss component included in a tax loss of company C for the tax year under [section IA 2(2) or (3)](#DLM1517687) (Tax losses); and
+- (d) after the inclusion of the amount of the deduction in the calculation of its net loss, company C makes some or all of the tax loss available to another company in the group (**company D**) to subtract from its net income for a tax year; and
+- (e) after the tax loss is made available to company D,—
+  - (i) either company C or company D, or both, leave the group; and
+  - (ii) at the date of the departure, company C is in liquidation, receivership, or does not satisfy the solvency test set out in [section 4](../1993/105-companies-act-1993.md#DLM319998) of the Companies Act 1993; and
+- (f) the liability referred to in paragraph (a) remains unpaid at the date on which either company C or company D, or both, leaves the group.
+
+**Income of profit company**
+
+(2) An amount equal to the amount of the unpaid liability referred to in subsection (1)(f) is income of company D.
+
+**Timing of income**
+
+(3) Company D is treated as deriving the income immediately before the date on which either company C or company D, or both, leaves the group.
+
+**When subsection (5) applies**
+
+(4) Subsection (5) applies for the purposes of subsection (1)(e)(ii) when—
+
+- (a) a transaction results in an amount being received by a creditor of company C within a period of 2 years before either company C or company D, or both, leaves the group; and
+- (b) the payment of the amount reduces, in whole or in part, the liability of company C so that company C satisfies the solvency test set out in [section 4](../1993/105-companies-act-1993.md#DLM319998) of the Companies Act 1993.
+
+**Commissioner's discretion**
+
+(5) The Commissioner may treat company C as not satisfying the solvency test set out in [section 4](../1993/105-companies-act-1993.md#DLM319998) of the Companies Act 1993 if the Commissioner considers—
+
+- (a) the amount is paid when company C is insolvent; and
+- (b) the payment has allowed the creditor to receive more towards the satisfaction of a debt owed by company C than the creditor would receive or would be likely to receive if company C were placed in liquidation on the day on which company C or company D, or both, leaves the group.
+
+**No application to financial arrangements**
+
+(6) This section does not apply to a liability that is a financial arrangement, whether or not the liability has been remitted or cancelled.
+
+**Relationship with other provisions**
+
+(7) This section—
+
+- (a) overrides [section CG 2](#DLM1512832):
+- (b) is modified by [section FM 5(4)](#DLM1516634) (Liability when company leaves consolidated group):
+- (c) is overridden by [sections IC 11](#DLM1517744) and [IC 12](#DLM1517746) (which relate to the tax losses of certain group companies) but only to the extent to which sections IC 11 and IC 12 apply to reduce a tax loss component arising in an earlier tax year that would otherwise be subject to this section.
+
+amount , arrangement , Commissioner , company , deduction , financial arrangement , group of companies , income , liquidation , net income , net loss , pay , tax loss , tax loss component , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section CG 2D: inserted (with effect on 22 November 2013 and applying when an event, listed in the following paragraphs, occurs after this date: (a) company A is removed from the register of companies; (b) company C is insolvent and leaves the group of companies; (c) company D leaves the group of companies), on 30 June 2014, by [section 18(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735834) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6187275"></a>
+
+#### CG 2E Remitted and other amounts: income apportionment
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) an amount of income is treated as having been derived by a company under [section CG 2C](#DLM6187250) or [CG 2D](#DLM6187273); and
+- (b) in relation to the income, some or all of a tax loss of a company that is part of a group of companies has been made available to more than 1 company in the group.
+
+**Apportionment**
+
+(2) The company that is treated as deriving the income may choose to apportion the income among other companies in the group.
+
+**Limited amount**
+
+(3) The amount of the income referred to in subsection (2) must be no more than the total tax loss referred to in [section CG 2C(1)(e)](#DLM6187250) or [CG 2D(1)(d)](#DLM6187273), as applicable, for all previous tax years.
+
+**Default apportionment**
+
+(4) If the company that is treated as deriving the income does not make an apportionment under subsection (2), the income must be divided equally among the companies in the group.
+
+**Companies in group**
+
+(5) For the purposes of subsections (2) and (4),—
+
+- (a) the company that made the tax loss available is treated as excluded from the group:
+- (b) the company must be part of the group of companies at the date on which [section CG 2C(3)](#DLM6187250) or [CG 2D(3)](#DLM6187273) applies.
+
+**Application to consolidated groups**
+
+(6) This section does not apply to a company that is part of a consolidated group of companies, for which, *see* [section FM 5(3) to (5)](#DLM1516634) (Liability when company leaves consolidated group).
+
+amount , company , consolidated group , group of companies , income , tax loss , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section CG 2E: inserted (with effect on 22 November 2013 and applying when an event, listed in the following paragraphs, occurs after this date: (a) company A is removed from the register of companies; (b) company C is insolvent and leaves the group of companies; (c) company D leaves the group of companies), on 30 June 2014, by [section 18(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735834) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1512834"></a>
 
@@ -5176,6 +5418,44 @@ amount , business , deduction , depreciation loss , income , income year , tradi
 amount , deduction , dispose , income , income year , motor vehicle , pay , temporary building
 
 2004 No 35 s [FC 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM6191701"></a>
+
+#### CG 7B Disposals or applications after earlier deductions
+
+**When this section applies**
+
+(1) This section applies when a person—
+
+- (a) has a deduction under [section DB 19](#DLM1513616), [DB 37](#DLM1513672), or [DB 40BA](#DLM6193279) (which relate to expenditure on abortive or failed applications) for expenditure; and
+- (b) acquires property (the **application property**) as a result of the expenditure; and
+- (c) disposes of the application property for consideration or uses the application property in the lodging of a patent application with a complete specification or in obtaining the grant of a resource consent or plant variety rights.
+
+**Income: affecting cost in section EE 25, base value in section EE 57**
+
+(2) The person has income of the amount described in—
+
+- (a) subsection (3), if the application property is disposed of for consideration, in the income year of the disposal; or
+- (b) subsection (4), if the application property is used in the lodging of a patent application with a complete specification or in obtaining the grant of a resource consent or plant variety rights, in the income year of the lodgment or grant.
+
+**Lesser of total deductions and consideration from disposal**
+
+(3) The amount is—
+
+- (a) the amount of the consideration derived for the disposal that is not income under another provision of this Act, if that amount is less than the total amount of deductions referred to in subsection (1)(a); or
+- (b) the total amount of deductions referred to in subsection (1)(a), if paragraph (a) does not apply.
+
+**Deductions in acquiring property**
+
+(4) The amount is the total amount of deductions referred to in subsection (1)(a) for expenditure incurred in acquiring the application property.
+
+deduction , dispose , income , plant variety rights
+
+<details><summary>Amendment history</summary>
+
+- Section CG 7B: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 19(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735844) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM3019315"></a>
 
@@ -6149,6 +6429,10 @@ amount , IFRS 4 , income , income year , insurer , life insurer , outstanding cl
 
 (3) This section is overridden by [section CX 43](#DLM1513434) (Farm-out arrangements for mining operations).
 
+**Relationship with section CZ 32**
+
+(4) [Section CZ 32](#DLM6193251) (Treatment of certain petroleum storage facilities) overrides subsection (2).
+
 consideration , dispose , exploratory material , income , petroleum miner , petroleum mining asset
 
 2004 No 35 s [CT 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -6156,6 +6440,8 @@ consideration , dispose , exploratory material , income , petroleum miner , petr
 <details><summary>Amendment history</summary>
 
 - Section CT 1(3): amended, on 1 April 2014, by [section 11](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198133) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CT 1(4) heading: inserted, on 30 June 2014, by [section 20](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735847) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CT 1(4): inserted, on 30 June 2014, by [section 20](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735847) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -6337,7 +6623,10 @@ permit area , petroleum , removal or restoration operations
 
 **Exclusion**
 
-(2) **Petroleum mining asset** does not include land.
+(2) **Petroleum mining asset** does not include—
+
+- (a) land:
+- (b) an underground gas storage facility as that term is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991.
 
 **Activities: inclusions**
 
@@ -6362,6 +6651,12 @@ permit area , petroleum , removal or restoration operations
 land , permit area , petroleum , petroleum miner , petroleum mining asset , petroleum permit , removal or restoration operations
 
 2004 No 35 s [CT 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CT 7(2): replaced, on 30 June 2014, by [section 21](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735848) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1512975"></a>
 
@@ -6903,15 +7198,17 @@ amount , Commissioner , exempt income , foreign-sourced amount , income , income
 
 <a id="DLM1513123"></a>
 
-#### CV 17 Non-resident film renters
+#### CV 17 Non-exempt charities: taxation of tax-exempt accumulation
+
+An amount of income of a person under [section HR 12](#DLM6200551) (Non-exempt charities: taxation of tax-exempt accumulation) is income of the person for the income year that contains the day 1 year after the day of final decision.
+
+day of final decision , person , income , income year, year
 
 <details><summary>Amendment history</summary>
 
-- Section CV 17: repealed, on 2 November 2012, by [section 14](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985831) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CV 17: replaced (with effect on 14 April 2014), on 30 June 2014, by [section 22](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735850) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM5490846"></a>
 
@@ -6937,13 +7234,21 @@ amount, income
 
 **Income**
 
-(2) For the income year to which the LE 1(4B) income relates, the person derives an amount of income equal to the amount of the tax credit for the imputation credit under [section LE 8B](#DLM6037608) (Dividends from certain FIF interests).
+(2) For the income year to which the LE 1(4B) income relates, the person derives an amount of income equal to the amount of the tax credit for the imputation credit under [section LE 8B](#DLM6037608) (Dividend from certain FIF interests) except if the LE 1(4B) income relates to FIF income or loss calculated under—
 
-assessable income , imputation credit , income , income year , tax credit
+- (a) the comparative value method; or
+- (b) the deemed rate of return method.
+
+assessable income , comparative value method , deemed rate of return method , FIF income , FIF loss , imputation credit , income , income year , tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section CV 19: inserted, on 1 April 2014, by [section 16](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198165) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CV 19(2): replaced (with effect on 1 April 2014), on 30 June 2014, by [section 23(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CV 19 list of defined terms **comparative value method**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 23(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CV 19 list of defined terms **deemed rate of return method**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 23(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CV 19 list of defined terms **FIF income**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 23(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CV 19 list of defined terms **FIF loss**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 23(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -7693,6 +7998,40 @@ amount , employee , employer , exempt income , overtime , pay
 
 </details>
 
+<a id="DLM6191734"></a>
+
+#### CW 17CC Payments for distinctive work clothing
+
+**Exempt income**
+
+(1) An amount that an employer pays to or on behalf of an employee for distinctive work clothing for the employee is exempt income of the employee.
+
+**Distinctive work clothing**
+
+(2) For the purposes of this section, **distinctive work clothing** has the meaning set out in [section CX 30](#DLM1513395) (Distinctive work clothing).
+
+**Certain plain clothes included**
+
+(3) Despite subsection (2), for the purposes of subsection (4), the wearing of distinctive work clothing by an employee includes the wearing of plain clothes that would normally be worn for private purposes if—
+
+- (a) their employer provides a uniform to employees; and
+- (b) despite the provision of a uniform, the employer requires the employee to wear plain clothes in the performance of their employment duties; and
+- (c) as at 1 July 2013, the employer's general terms and conditions of employment or service provided for allowances for plain clothes to be paid to employees; and
+- (d) historically, the plain clothes allowance was part of a larger amount paid at the time by the employer to employees in relation to the provision of plain clothes, the balance being a taxable amount that was at a later period classified as remuneration for employees then receiving the plain clothes allowance under the employer's general terms and conditions; and
+- (e) the terms and conditions referred to in paragraph (c) continue to provide for the payment of the plain clothes allowance.
+
+**Exempt amount**
+
+(4) The amount that the employer pays to or on behalf of the employee as an allowance for the plain clothes is exempt income of the employee.
+
+amount , distinctive work clothing , employee , employer , employment , exempt income , pay
+
+<details><summary>Amendment history</summary>
+
+- Section CW 17CC: inserted (with effect on 1 July 2013), on 30 June 2014, by [section 27](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735880) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 <a id="DLM1513185"></a>
 
 #### CW 18 Allowance for additional transport costs
@@ -8264,7 +8603,7 @@ exempt income
 
 **Exclusion: amounts received in trust**
 
-(3) Subsection (2) does not apply to an amount of income that a public authority derives as a trustee.
+(3) Subsection (2) does not apply to an amount of income that a public authority derives as a trustee, other than an amount distributed as beneficiary income to a beneficiary who derives the amount as exempt income.
 
 **Exclusion: superannuation schemes**
 
@@ -8292,6 +8631,7 @@ amount , Crown Research Institute , exempt income , income , mixed-ownership ent
 
 <details><summary>Amendment history</summary>
 
+- Section CW 38(3): amended, on 30 June 2014, by [section 28](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735893) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -8312,7 +8652,7 @@ amount , Crown Research Institute , exempt income , income , mixed-ownership ent
 
 **Exclusion: amounts received in trust**
 
-(3) Subsection (2) does not apply to an amount of income that a local authority derives as a trustee.
+(3) Subsection (2) does not apply to an amount of income that a local authority derives as a trustee, other than an amount distributed as beneficiary income to a beneficiary who derives the amount as exempt income.
 
 **Exclusion: certain amounts from commercial undertakings**
 
@@ -8334,6 +8674,7 @@ amount , council-controlled organisation , exempt income , income , local author
 
 <details><summary>Amendment history</summary>
 
+- Section CW 39(3): amended, on 30 June 2014, by [section 29](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735894) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 39(4)(c)(i): substituted, on 1 April 2008, by [section 330](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172400) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -8380,6 +8721,9 @@ amount , charitable purpose , council-controlled organisation , exempt income , 
 
 (1) The following are exempt income:
 
+- (aa) an amount of income derived by a person who is removed from the register of charitable entities (the **register**) under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367), if it is derived in the period starting with the day they are registered on the register and ending with the earlier of the following days:
+  - (i) the day on which the person does not comply with the person's rules contained in the register:
+  - (ii) the day of final decision:
 - (a) an amount of income derived by a trustee in trust for charitable purposes:
 - (b) an amount of income derived by a society or institution established and maintained exclusively for charitable purposes and not carried on for the private pecuniary profit of any individual.
 
@@ -8407,18 +8751,25 @@ amount , charitable purpose , council-controlled organisation , exempt income , 
   - (i) has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367); and
   - (ii) intends to complete the process of preparing an application described in subparagraph (i); and
   - (iii) has not been notified by the Commissioner that the entity is not a tax charity:
-- (c) a trustee or trustee of a trust, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) is unavailable.
+- (c) a trustee or trustee of a trust, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) is unavailable:
+- (d) a person who is removed from the register, in the period starting with the day they are registered on the register and ending with the earlier of the following days:
+  - (i) the day on which the person does not comply with the person's rules contained in the register:
+  - (ii) the day of final decision.
 
-amount , business , charitable purpose , council-controlled organisation , exempt income , income , local authority, tax charity, trustee
+amount , business , charitable purpose , council-controlled organisation , day of final decision , exempt income , income , local authority, tax charity, trustee
 
 2004 No 35 s [CW 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CW 41(1)(aa): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by [section 30(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41(2): amended, on 1 July 2008, by [section 20(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(4): substituted, on 1 April 2008, by [section 331](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172401) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 41(5) heading: added, on 1 July 2008, by [section 20(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(5): added, on 1 July 2008, by [section 20(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(5)(c): amended (with effect on 14 April 2014), on 30 June 2014, by [section 30(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 41(5)(d): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by [section 30(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 41 list of defined terms **day of final decision**: inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by [section 30(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41 list of defined terms **registered as a charitable entity**: repealed, on 1 July 2008, by [section 20(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41 list of defined terms **tax charity**: inserted, on 1 July 2008, by [section 20(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -8461,7 +8812,7 @@ Subsections (3) to (8) expand on this subsection.
 
 **Control over business**
 
-(5) For the purposes of subsection (1)(c) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
+(5) For the purposes of subsection (1)(c) and [section CW 42B(2)(c) and (4)](#DLM6191758) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
 
 - (a) they are, in any way, whether directly or indirectly, able to determine, or materially influence the determination of,—
   - (i) the nature or extent of a relevant benefit or advantage; or
@@ -8474,14 +8825,14 @@ Subsections (3) to (8) expand on this subsection.
 
 **Control: settlor asset disposed of to trust**
 
-(6) For the purposes of subsection (5), a person is treated as a settlor of a trust, and as gaining a benefit or advantage in the carrying on of a business of the trust, if—
+(6) For the purposes of subsection (5) and [section CW 42B(2)(c) and (4)](#DLM6191758), a person is treated as a settlor of a trust, and as gaining a benefit or advantage in the carrying on of a business of the trust, if—
 
 - (a) they have disposed of an asset to the trust, and the asset is used by the trust in the carrying on of the business; and
 - (b) they retain or reserve an interest in the asset, or the asset will revert to them.
 
 **No control**
 
-(7) For the purposes of subsection (1)(c), a person is not treated as having some control over the business merely because—
+(7) For the purposes of subsection (1)(c) and [section CW 42B(2)(c) and (5)](#DLM6191758), a person is not treated as having some control over the business merely because—
 
 - (a) they provide professional services to the trust or company by which the business is carried on; and
 - (b) their ability to determine, or materially influence the determination of, the nature or extent of a relevent benefit or advantage arises because they—
@@ -8492,7 +8843,7 @@ Subsections (3) to (8) expand on this subsection.
 
 **Benefit or advantage**
 
-(8) For the purposes of subsection (1)(c), a benefit or advantage to a person—
+(8) For the purposes of subsection (1)(c) and [section CW 42B(2)(c) and (6)](#DLM6191758), a benefit or advantage to a person—
 
 - (a) may or may not be something that is convertible into money:
 - (b) unless excluded under paragraph (d), includes deriving an amount that would be income of the person under 1 or more of the following provisions:
@@ -8520,11 +8871,61 @@ amount , associated person , business , charitable purpose , company , council-c
 
 - Section CW 42(1)(b): amended, on 1 July 2008, by [section 21(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328052) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 42(2): substituted, on 1 April 2008, by [section 332](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172402) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 42(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400192) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 42(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400192) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 42(8): amended (with effect on 1 April 2008), on 6 October 2009, by [section 48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400192) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 42(5): amended (with effect on 14 April 2014), on 30 June 2014, by [section 31(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735896) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42(6): amended (with effect on 14 April 2014), on 30 June 2014, by [section 31(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735896) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42(7): amended (with effect on 14 April 2014), on 30 June 2014, by [section 31(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735896) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42(8): amended (with effect on 14 April 2014), on 30 June 2014, by [section 31(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735896) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(9): amended (with effect on 1 April 2008), on 6 October 2009, by [section 48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400192) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 42 list of defined terms **tax charity**: inserted, on 1 July 2008, by [section 21(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328052) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
+
+<a id="DLM6191758"></a>
+
+#### CW 42B Community housing trusts and companies
+
+**Exempt income**
+
+(1) An amount of income derived by a community housing entity is exempt income.
+
+**Definition**
+
+(2) In this section and [section LD 3](#DLM1518022) (Meaning of charitable or other public benefit gift), **community housing entity** means a trust and its trustees, or a company (as applicable, the **entity**), whose activities are predominantly the provision of housing (the **activities**), and—
+
+- (aa) the trust and its trustee or the company, as the case may be, are a registered community housing provider under the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427); and
+- (a) the activities are not carried on for the private pecuniary profit of any individual; and
+- (b) all profit is retained by the entity, or distributed or applied to—
+  - (i) community housing entities that meet the requirements to derive exempt income under this section:
+  - (ii) beneficiaries or clients of the entity:
+  - (iii) tax charities:
+  - (iv) persons to whom distributions would be in accordance with charitable purposes; and
+- (c) no person with some control over the activities is able to direct or divert, to their own benefit or advantage, an amount derived from the activities.
+
+**Definition: exception**
+
+(3) Despite subsection (2), **community housing entity** does not include a trust and its trustees, or a company (as applicable, the **entity**) if—
+
+- (a) less than 85% of the beneficiaries or clients of the entity are, at the time of first becoming beneficiaries or clients, persons, or classes of persons, described in regulations made under [section 225D](../1994/166-tax-administration-act-1994.md#DLM6186600) of the Tax Administration Act 1994 (the **regulations**):
+- (b) the provision of housing to beneficiaries or clients who, at the time of first becoming beneficiaries or clients, are persons, or classes of persons, described in the regulations (the **regulated people**) is substantially different from the provision of housing to beneficiaries and clients who, at the time of first becoming beneficiaries or clients, are not regulated people.
+
+**Control over activities**
+
+(4) For the purposes of subsection (2)(c), for an income year, a person is treated as having some control over the activities, and as being able to direct or divert amounts from the activities to their own benefit or advantage if, in the tax year, they are described in [section CW 42(5)(a) and (b) and (6)](#DLM1513271) (Charities: business income).
+
+**No control**
+
+(5) For the purposes of subsection (2)(c), a person described in [section CW 42(7)(a) and (b)](#DLM1513271) is not treated as having some control merely because of the factors in [section CW 42(7)(a) and (b)](#DLM1513271).
+
+**Benefit or advantage**
+
+(6) For the purposes of subsection (2)(c), a benefit or advantage to a person includes a benefit or advantage included under [section CW 42(8)](#DLM1513271).
+
+amount , charitable purpose , community housing entity , exempt income , income , income year , tax charity
+
+<details><summary>Amendment history</summary>
+
+- Section CW 42B: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 32(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735897) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42B(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 32(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735897) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -8610,15 +9011,26 @@ Commissioner , dividend , employee , employer , exempt income , interest , pay ,
 
 #### CW 46 Bodies promoting amateur games and sports
 
-An amount of income derived by a club, society, or association is exempt income if—
+An amount of income derived by a club, society, association, or trustee or trustees of a trust (the **promoter**) is exempt income if—
 
-- (a) the club, society, or association is established mainly to promote an amateur game or sport; and
+- (a) the promoter is established mainly to promote an amateur game or sport; and
 - (b) the game or sport is conducted for the recreation or entertainment of the general public; and
-- (c) no part of the funds of the club, society, or association is used or is available to be used for the private pecuniary profit of a member, proprietor, shareholder, or associate of any of them.
+- (c) no part of the funds of the promoter is used or is available to be used for the private pecuniary profit of a member, proprietor, shareholder, beneficiary, or associate of any of them.
 
-amount , associated person , exempt income , income
+amount , associated person , beneficiary , exempt income , income , trustee
 
 2004 No 35 s [CW 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 46: amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 30 June 2014, by [section 33(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145412) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 46(a): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 30 June 2014, by [section 33(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145412) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 46(c): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 30 June 2014, by [section 33(3)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145412) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 46(c): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 30 June 2014, by [section 33(3)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145412) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 46 list of defined terms **beneficiary**: inserted (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 30 June 2014, by [section 33(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145412) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 46 list of defined terms **trustee**: inserted (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 30 June 2014, by [section 33(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145412) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1513281"></a>
 
@@ -9159,7 +9571,7 @@ amount , exempt income , income , income tax
 (1) The following are exempt income of KiwiRail Holdings Limited and any company in which it directly or indirectly owns 100% of the shares (**wholly-owned subsidiary**):
 
 - (a) an amount derived from the Railways vesting:
-- (b) an amount derived by KiwiRail Holdings Limited or a wholly-owned subsidiary in relation to––
+- (b) an amount derived by KiwiRail Holdings Limited or a wholly-owned subsidiary in relation to—
   - (i) a disposal or grant of land, if that land is owned on 31 December 2012 by the Crown or New Zealand Railways Corporation:
   - (ii) the termination or variation of a lease granted by the Crown or New Zealand Railways Corporation over land, if that land is owned on 31 December 2012 by the Crown or New Zealand Railways Corporation.
 
@@ -11431,14 +11843,16 @@ amount , business , deduction , dispose , geothermal energy proving period , geo
 
 (2) Income satisfying subsection (1) is exempt income to the extent that the income is—
 
-- (a) accommodation as defined in [section CE 1(2)](#DLM1512779) (Amounts derived in connection with employment):
+- (a) accommodation:
 - (b) less than or equal to $3,200 in total, if the income is in a form other than accommodation.
 
-assessable income , employee , employer , exempt income , fringe benefit , income
+accommodation , assessable income , employee , employer , exempt income , fringe benefit , income
 
 <details><summary>Amendment history</summary>
 
 - Section CZ 23: inserted (with effect on 4 September 2010), on 24 May 2011, by [section 4](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691713) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section CZ 23(2)(a): amended (with effect on 4 September 2010), on 30 June 2014, by [section 36(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047325) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CZ 23 list of defined terms **accommodation**: inserted (with effect on 4 September 2010), on 30 June 2014, by [section 36(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047325) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -11586,7 +12000,7 @@ land
 
 **When this section applies**
 
-(1) This section applies when––
+(1) This section applies when—
 
 - (a) a person acquires a debt before the introduction of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Bill (the **introduction day**); and
 - (b) the debt exists on the first day of the 2014–15 income year and a base price adjustment under [section EW 31](#DLM1515304) (Base price adjustment formula) is not calculated for the debt in the 2014–15 income year or an earlier income year; and
@@ -11628,6 +12042,159 @@ amount , deduction , income , income tax liability , income year , mineral miner
 <details><summary>Amendment history</summary>
 
 - Section CZ 28: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 31(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198191) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6193211"></a>
+
+#### CZ 29 Accommodation expenditure: Canterbury earthquake relief
+
+**When this section applies**
+
+(1) This section applies for the purposes of section CW 16B (Accommodation expenditure: out-of-town secondments and projects) when—
+
+- (a) the employment duties of an employee require them to work on a project of limited duration for rebuilding or recovery, including the repair and reconstruction of land, infrastructure, and other property in greater Christchurch as a result of the Canterbury earthquakes; and
+- (b) the distant workplace is a workplace in greater Christchurch.
+
+**Exempt income**
+
+(2) The value provided or expenditure incurred by the employer of the employee for or in relation to the accommodation is exempt income of the employee.
+
+(3) Despite paragraph (c)(iii) of the definition of **project of limited duration** and section CW 16C(2)(d) (Time periods for certain accommodation expenditure), for the purposes of this section, the 3-year limit is ignored and is replaced by the following:
+
+- (a) 5 years, if the employee starts work at the distant workplace in the period commencing on 4 September 2010 and ending on 31 March 2015:
+- (b) 4 years, if the employee starts work at the distant workplace in the period commencing on 1 April 2015 and ending on 31 March 2016:
+- (c) 3 years, if the employee starts work at the distant workplace in the period commencing on 1 April 2016 and ending on 31 March 2017:
+- (d) 3 years, if the employee starts work at the distant workplace in the period commencing on 1 April 2017 and ending on 31 March 2018:
+- (e) 3 years, if the employee starts work at the distant workplace in the period commencing on 1 April 2018 and ending on 31 March 2019.
+
+**Project periods: basis of time limits**
+
+(4) For the purposes of this section and section CW 16C,—
+
+- (a) in subsection (3)(a), the time limit is determined by whether the actual period of continuous work of the employee at the distant workplace is for a period of no more than 5 years:
+- (b) in subsection (3)(b) to (e), the time limits apply based on the employer's expectation of the employee's involvement in the project.
+
+**Definitions for this section**
+
+(5) In this section, **Canterbury earthquakes**, **greater Christchurch**, **rebuilding**, and **recovery** have the meanings given in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011.
+
+**Relationship with section CZ 30**
+
+(6) [Section CZ 30](#DLM6193227) does not apply to modify the application of this section.
+
+**Related provisions**
+
+(7) For the purposes of this section, the commencement and application provisions in [sections 2](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735809) and [24](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735853) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 are treated as—
+
+- (a) commencing on 4 September 2010:
+- (b) applying for the person's income year that includes 4 September 2010 and for all later income years.
+
+accommodation , amount , Canterbury earthquakes distant workplace employee , employer , exempt income , greater Christchurch , land , pay period of continuous work, project of limited duration, rebuilding , recovery
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 29: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 37(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736006) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6193227"></a>
+
+#### CZ 30 Transitional provision: application of certain accommodation provisions
+
+**When this section applies**
+
+(1) This section applies for the purposes of sections CE 1B, CW 16B to CW 16F, and CW 17CB (which relate to expenditure on accommodation and work-related meals) when an employer provides accommodation or incurs expenditure that meets the requirements of those provisions in the period that starts on 1 January 2011 or 1 April 2011, as applicable, and ends on 31 March 2015.
+
+**Transitional period: accommodation**
+
+(2) Despite the commencement and application provisions in the [Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735803) relating to the accommodation provisions, the employer may choose to apply those provisions to the expenditure incurred in the period, but only if they have not, before 6 December 2012, taken a tax position that the accommodation expenditure is taxable.
+
+**Transitional period: work-related meals**
+
+(3) Despite the commencement and application provisions in the [Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735803) relating to the work-related meal provisions, the employer may choose to apply those provisions to expenditure incurred in the period on work-related meals, but only if they have not already taken a tax position that the expenditure is taxable.
+
+**Basis of time limits for and after transitional period**
+
+(4) For the purposes of this section and section CW 16C, and for the period referred to in subsection (1), a time limit may be either—
+
+- (a) the actual period of continuous work of the employee at the distant workplace; or
+- (b) a time limit based on the employer's expectation of the employee's involvement in an out-of-town secondment or project of limited duration.
+
+**Related provisions**
+
+(5) For the purposes of this section, the commencement and application provisions in [sections 2](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735809), [15](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735825), [24](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735853), and [26](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735877) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 are treated as—
+
+- (a) commencing on 1 January 2011 for the accommodation provisions, and 1 April 2011 for the work-related meal provisions:
+- (b) applying for the person's income year that includes 1 January 2011 or 1 April 2011, as applicable, and for all later income years.
+
+accommodation distant workplace, employee , employer out-of-town secondment, period of continuous work, project of limited duration, tax
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 30: inserted (with effect on 1 January 2011 and applying for a person's income year that includes that date and for later income years), on 30 June 2014, by [section 38(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736014) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6193241"></a>
+
+#### CZ 31 Accommodation expenditure: New Zealand Defence Force
+
+**When this section applies**
+
+(1) This section applies for the period that starts on 6 December 2012 and ends on 31 March 2015 for the purposes of [section CE 1(1B)](#DLM1512779) (Amounts derived in connection with employment) when—
+
+- (a) accommodation is provided to a person who is a member of the Defence Force by the Navy, Army, or Air Force, as those terms are defined in the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972); and
+- (b) the accommodation is provided in relation to the employment or service of the person.
+
+**Market value**
+
+(2) The value is an amount equal to the rent paid by the person for the accommodation.
+
+accommodation , amount , employment
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 31: inserted (with effect on 6 December 2012), on 30 June 2014, by [section 39](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736017) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6193251"></a>
+
+#### CZ 32 Treatment of certain petroleum storage facilities
+
+**When this section applies**
+
+(1) This section applies for an income year when a petroleum miner disposes of an underground gas storage facility in relation to which they have been allowed a deduction under [section DT 5](#DLM1514054) (Petroleum development expenditure) for expenditure incurred before the date of enactment of the [Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735803).
+
+**Income**
+
+(2) Despite [section CT 1(2)](#DLM1512956) (Disposal of exploratory material or petroleum mining asset), the miner has an amount of income from the disposal of the storage facility for the income year calculated using the formula—
+
+|  |  |  |
+| --- | --- | --- |
+| past expenditure | × | amount on disposal. |
+| total expenditure |  |  |
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **past expenditure** is the total amount of expenditure that the miner incurs in relation to the storage facility for which they have been allowed a deduction under [section DT 5](#DLM1514054):
+- (b) **total expenditure** is the sum of—
+  - (i) the amount of expenditure that the miner incurs in relation to the storage facility after the date of enactment of the [Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735803) for which a deduction is allowed; and
+  - (ii) the amount of past expenditure referred to in paragraph (a):
+- (c) **amount on disposal** is the total amount that the miner derives on the disposal of the storage facility.
+
+**Transitional provision for certain facilities**
+
+(4) Despite [section CT 7(2)](#DLM1512971) (Meaning of petroleum mining asset), an underground gas storage facility covered by petroleum mining permit number 52278 is a petroleum mining asset to the extent to which the expenditure incurred by the permit holder relates to activities specified in the work programme set out in schedule 3 of the permit. Permit number 52278 includes a replacement or supplementary permit to the extent to which it covers activities specified in the work programme in schedule 3 of permit 52278.
+
+amount , deduction , income year , petroleum miner , petroleum mining asset , petroleum mining permit
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 32: inserted, on 30 June 2014, by [section 40](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736020) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -12403,19 +12970,29 @@ capital limitation , deduction , general limitation , general permission , lease
 
 <a id="DLM1513616"></a>
 
-#### DB 19 Expenses of failed or withdrawn application for resource consent
+#### DB 19 Expenses in application for resource consent
+
+**When this section applies**
+
+(1) This section applies when a person who incurs expenditure for the purpose of applying for the grant of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)—
+
+- (a) does not obtain the grant because the application is not lodged or is withdrawn, or because the grant is refused:
+- (b) obtains the grant but does not use the resource consent before it lapses or is surrendered.
 
 **Deduction**
 
-(1) A person who applies for the grant of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and is refused the grant or withdraws the application is allowed a deduction for expenditure—
+(1B) The person is allowed a deduction for the expenditure—
 
-- (a) that the person incurs in relation to the application; and
-- (b) that would have been part of the cost of depreciable property, or otherwise a deduction, if the application had been granted; and
+- (a) that the person incurs in relation to the application or intended application; and
+- (b) that would have been part of the cost of depreciable property, or otherwise a deduction, if the application or intended application had been granted or if the resource consent had been used; and
 - (c) for which the person is not allowed a deduction under another provision.
 
 **Timing of deduction**
 
-(2) The deduction is allocated to the income year in which the grant is refused or the application is withdrawn.
+(2) The deduction is allocated to the income year in which—
+
+- (a) the person decides not to lodge the application, withdraws the application, or is refused the grant; or
+- (b) the resource consent lapses or is surrendered.
 
 **Link with subpart DA**
 
@@ -12424,6 +13001,17 @@ capital limitation , deduction , general limitation , general permission , lease
 accounting year , capital limitation , deduction , general limitation , general permission , income year
 
 2004 No 35 s [DB 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 19 heading: replaced (with effect on 1 April 2014), on 30 June 2014, by [section 43(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 19(1) heading: replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 19(1): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 19(1B) heading: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 19(1B): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 19(2): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1513618"></a>
 
@@ -12479,7 +13067,7 @@ amount , capital limitation , deduction , depreciable intangible property , esta
 
 (1) This section applies when—
 
-- (a) a person (the **payer**) incurs an amount of expenditure as consideration for the agreement by another person (the **payee**) to the surrender or termination of a right (the **land right**) that is a leasehold estate or licence to use land; and
+- (a) a person (the **payer**) incurs an amount of expenditure as consideration for the agreement by another person (the **payee**) to the surrender or termination of a right (the **land right**) that is a leasehold estate not including a perpetual right of renewal or is a licence to use land; and
 - (b) the payer is a person who owns the land right or a person who owns the estate in land from which the land right is granted; and
 - (c) the payee is a person who owns the estate in land from which the land right is granted or a person who owns the land right.
 
@@ -12496,6 +13084,7 @@ amount , capital limitation , deduction , estate , general limitation , general 
 <details><summary>Amendment history</summary>
 
 - Section DB 20C: inserted (with effect on 1 April 2013 and applying to an amount that is incurred on or after that date), on 17 July 2013, by [section 27(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256221) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 20C(1)(a): amended (with effect on 1 April 2013 and applying to an amount incurred on or after that date), on 30 June 2014, by [section 45(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047327) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -12836,7 +13425,7 @@ amount , capital limitation , deduction , dispose , general limitation , general
 
 (1) A person is denied a deduction in an income year for a bad debt, except to the extent to which—
 
-- (a) the debt is a debt––
+- (a) the debt is a debt—
   - (i) written off as bad in the income year:
   - (ii) for which the debtor is released from making all remaining payments under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) excluding [Part 5](../2006/55-insolvency-act-2006.md#DLM387545), [subparts 1](../2006/55-insolvency-act-2006.md#DLM387546) and [2](../2006/55-insolvency-act-2006.md#DLM387562) of that Act, or under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or under the laws of a country or territory other than New Zealand, and the person is required to calculate a base price adjustment by [section EW 29](#DLM1515300) (When calculation of base price adjustment required) for the debt for the income year:
   - (iii) for which the debtor is a company that is released from making all remaining payments by a deed or agreement of composition, and the person is required to calculate a base price adjustment by [section EW 29](#DLM1515300) for the debt for the income year; and
@@ -12887,7 +13476,7 @@ amount , capital limitation , deduction , dispose , general limitation , general
 
 **Definition of items in formula**
 
-(4E) In the formula,––
+(4E) In the formula,—
 
 - (a) **consideration paid to the person** is the consideration paid to the person under the relevant limited-recourse arrangement in relation to the debt:
 - (b) **consideration paid by the person** is the consideration paid by the person under the relevant limited-recourse arrangement in relation to the debt.
@@ -13154,19 +13743,19 @@ capital limitation , deduction , general limitation , general permission , incom
 
 <a id="DLM1513672"></a>
 
-#### DB 37 Expenses of failed or withdrawn patent application
+#### DB 37 Expenses in application for patent
 
 **Deduction**
 
-(1) A person who applies for the grant of a patent and is refused the grant or withdraws the application is allowed a deduction for expenditure—
+(1) A person who incurs expenditure for the purpose of applying for the grant of a patent and does not obtain the grant because the application is not lodged or is withdrawn, or because the grant is refused, is allowed a deduction for the expenditure—
 
-- (a) that the person incurs in relation to the application; and
-- (b) that would have been part of the cost of fixed life intangible property if the application had been granted; and
+- (a) that the person incurs in relation to the application or intended application; and
+- (b) that would have been part of the cost of fixed life intangible property, or otherwise a deduction, if the application or intended application had been granted; and
 - (c) for which the person is not allowed a deduction under another provision.
 
 **Timing of deduction**
 
-(2) The deduction is allocated to the income year in which the grant is refused or the application is withdrawn.
+(2) The deduction is allocated to the income year in which the person decides not to lodge the application, withdraws the application, or is refused the grant.
 
 **Link with subpart DA**
 
@@ -13175,6 +13764,14 @@ capital limitation , deduction , general limitation , general permission , incom
 capital limitation , deduction , fixed life intangible property , general limitation , general permission , income year
 
 2004 No 35 s [DB 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 37 heading: replaced (with effect on 1 April 2014), on 30 June 2014, by [section 47(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736028) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 37(1): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 47(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736028) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 37(2): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 47(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736028) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1513674"></a>
 
@@ -13265,6 +13862,34 @@ total cost − total amounts of depreciation loss.
 amount , capital limitation , deduction , depreciation loss , general limitation , general permission , patent right
 
 2004 No 35 s [DB 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM6193279"></a>
+
+#### DB 40BA Expenses in application for plant variety rights
+
+**Deduction**
+
+(1) A person who incurs expenditure for the purpose of applying for the grant of plant variety rights and does not obtain the grant because the application is not lodged or is withdrawn, or because the grant is refused, is allowed a deduction for the expenditure—
+
+- (a) that the person incurs in relation to the application or intended application; and
+- (b) that would have been part of the cost of fixed life intangible property, or otherwise a deduction, if the application or intended application had been granted; and
+- (c) for which the person is not allowed a deduction under another provision.
+
+**Timing of deduction**
+
+(2) The deduction is allocated to the income year in which the person decides not to lodge the application, withdraws the application, or is refused the grant of plant variety rights.
+
+**Link with subpart DA**
+
+(3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+capital limitation , deduction , fixed life intangible property , general limitation , general permission , income year , plant variety rights
+
+<details><summary>Amendment history</summary>
+
+- Section DB 40BA: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 48](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736029) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 ### Unsuccessful software development
 
@@ -13863,35 +14488,24 @@ amount , deduction , foreign investment PIE , general permission , income , loss
 
 ### Exempt income
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 30 June 2009 and applying for a person and income years beginning on or after 1 July 2009, except if the person meets the following requirements: applying for a person and the 2015–16 and later income years if the person takes a tax position, for an income year beginning on or after 1 July 2009, inconsistent with section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014, and in a tax return filed before 22 November 2013), on 30 June 2014, pursuant to [section 49(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047328) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 <a id="DLM1513741"></a>
 
 #### DB 55 Expenditure incurred in deriving exempt dividend
 
-**Deduction**
-
-(1) A company that derives a dividend that is exempt income of the company under [section CW 9](#DLM1513146) (Dividend derived from foreign company) is allowed a deduction of the amount of the expenditure incurred by the company in deriving the dividend.
-
-**Definition of items in formula**
-
-(2) *\[Repealed\]*
-
-**Link with subpart DA**
-
-(3) This section overrides the exempt income limitation. The general permission must still be satisfied and the other general limitations still apply.
-
-company , deduction , dividend , exempt income , exempt income limitation , general limitation , general permission , non-resident , shareholder
-
-2004 No 35 s [DB 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section DB 55(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 79(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 55(1): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 79(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 55(2) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 79(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 55(2): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 79(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 55 list of defined terms **CTR company**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 79(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- DB 55: repealed (with effect on 30 June 2009 and applying for a person and income years beginning on or after 1 July 2009, except if the person meets the following requirements: applying for a person and the 2015–16 and later income years if the person takes a tax position, for an income year beginning on or after 1 July 2009, inconsistent with section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014, and in a tax return filed before 22 November 2013), on 30 June 2014, by [section 49(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047328) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- DB 55(3): replaced (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 30 June 2014, by [section 49(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047328) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
+
+*\[Repealed\]*
 
 ### Use of motor vehicle under certain arrangements
 
@@ -14114,6 +14728,81 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 </details>
 
+### Miscellaneous company administration costs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 50(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736033) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6193293"></a>
+
+#### DB 63 Expenses in paying dividends
+
+**Deduction**
+
+(1) A company is allowed a deduction for expenditure incurred in—
+
+- (a) authorising, allocating, or processing the payment of a dividend:
+- (b) resolving a dispute concerning a matter referred to in paragraph (a).
+
+**Link with subpart DA**
+
+(2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
+
+capital limitation , company , deduction , dividend , general limitation , general permission
+
+<details><summary>Amendment history</summary>
+
+- Section DB 63: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 50(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736033) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6193295"></a>
+
+#### DB 63B Periodic company registration fees
+
+**Deduction**
+
+(1) A listed company is allowed a deduction for expenditure incurred as periodic fees of a recognised exchange for maintaining the registration of the company on the exchange.
+
+**Link with subpart DA**
+
+(2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
+
+capital limitation , company , deduction , general limitation , general permission , listed company , recognised exchange
+
+<details><summary>Amendment history</summary>
+
+- Section DB 63B: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 50(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736033) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6193297"></a>
+
+#### DB 63C Meetings of shareholders
+
+**Deduction**
+
+(1) A company is allowed a deduction for expenditure incurred in holding an annual meeting of the shareholders of the company to consider the affairs of the company.
+
+**No deduction**
+
+(2) A company is denied a deduction for expenditure incurred in holding a special or extraordinary meeting of the shareholders of the company.
+
+**Link with subpart DA**
+
+(3) Subsection (1) supplements the general permission and overrides the capital limitation. Subsection (2) overrides the general permission. The other general limitations still apply.
+
+capital limitation , company , deduction , general limitation , general permission , shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section DB 63C: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 50(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736033) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 ### Capital contributions
 
 <details><summary>Amendment history</summary>
@@ -14136,7 +14825,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 **Deductions**
 
-(2) For the purposes of quantifying the amount of depreciation loss under [subpart EE](#DLM1514489) (Depreciation) in relation to the capital contribution property or the amount of deduction under [subpart DO](#DLM1513913) (Farming and aquacultural business expenditure) in relation to expenditure for the capital contribution property,––
+(2) For the purposes of quantifying the amount of depreciation loss under [subpart EE](#DLM1514489) (Depreciation) in relation to the capital contribution property or the amount of deduction under [subpart DO](#DLM1513913) (Farming and aquacultural business expenditure) in relation to expenditure for the capital contribution property,—
 
 - (a) the capital contribution property's adjusted tax value, base value, cost, or value, as applicable, is reduced by the amount of the capital contribution, under [subpart EE](#DLM1514489):
 - (b) the relevant expenditure for the capital contribution property is reduced by the amount of the capital contribution, under [subpart DO](#DLM1513913).
@@ -15840,16 +16529,19 @@ amount , asset , company , deduction , financial arrangement , interest , intere
 
 #### DG 6 Associated persons: company rule modified
 
-Despite [section YB 3(1)](#DLM1523003), for the purposes of this subpart, a company and a person other than a company are associated persons if—
+Despite [section YB 3(1)](#DLM1523003) (Company and person other than company), for the purposes of this subpart, a company and a person other than a company are associated persons if—
 
-- (a) the person has a voting interest in the company of 5% or more; or
+- (a) *\[Repealed\]*
 - (b) the person's share in the company gives them a right to use the asset.
 
-asset , associated person , company , share , voting interest
+asset , associated person , company , share
 
 <details><summary>Amendment history</summary>
 
 - Section DG 6: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 6: amended (with effect on 1 April 2013), on 30 June 2014, by [section 53(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736043) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 6(a): repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 30 June 2014, by [section 53(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736043) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 6 list of defined terms **voting interest**: repealed (with effect on 1 April 2013), on 30 June 2014, by [section 53(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736043) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -15944,10 +16636,11 @@ amount , asset , capital limitation , deduction , depreciation loss , depreciati
 
 (3) In the formula,—
 
-- (a) **expenditure** is the total expenditure or loss that is incurred by the person for an income year in relation to the asset, and that would be deductible in the absence of this subpart, other than expenditure that is—
-  - (i) related solely to the income-earning use of the asset as described in [section DG 7](#DLM5494520); or
-  - (ii) related solely to the private use of the asset:
-- (b) **income-earning days** is the total number of days in the income year for which the person derives income from the use of the asset, other than exempt income under [section CW 8B(3)](#DLM5490851) (Certain amounts derived from use of assets), including any days on which—
+- (a) **expenditure** is the total expenditure or loss that is incurred by the person for an income year in relation to the asset, other than expenditure that is related solely to—
+  - (i) the income-earning use of the asset as described in [section DG 7](#DLM5494520):
+  - (ii) the private use of the asset:
+  - (iii) the capital use of the asset:
+- (b) **income-earning days** is the total number of days in the income year for which the person derives income from the use of the asset, other than exempt income, including any days on which—
   - (i) the use made of the asset is use described in [section DG 4(3) to (5)](#DLM5494500):
   - (ii) the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
   - (iii) a fringe benefit tax liability arises:
@@ -15968,6 +16661,8 @@ amount , asset , deduction , exempt income , fringe benefit tax , income , incom
 <details><summary>Amendment history</summary>
 
 - Section DG 9: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 9(3)(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by [section 54(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 9(3)(b): amended (with effect on 1 April 2013 and applying for 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by [section 54(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -16081,8 +16776,20 @@ amount , asset , associated person , company , deduction , group of companies , 
 
 (8) For the purposes of this subpart, **asset value** means the value of the asset at the end of an income year, using—
 
-- (a) for land, including an improvement to land, the amount given by the later of either its most recent capital value or annual value (as set by the relevant local authority), or its cost on acquisition (or market value, if the transaction involves an associated person):
+- (a) for land, including an improvement to land, the amount given under subsection (8B):
 - (b) for other property, its adjusted tax value.
+
+**Asset value for land, including improvements to land**
+
+(8B) For the purposes of subsection (8)(a), the asset value is the following amount, as applicable:
+
+- (a) the amount given by the later of either—
+  - (i) its most recent capital value or annual value as set by the relevant local authority; or
+  - (ii) its cost on acquisition or, if the transaction involves an associated person, its market value:
+- (b) if the land or improvement to land is a leasehold estate in land, the market value of the leasehold estate which the person may establish by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year:
+- (c) if different activities are carried out on the land on a single certificate of title within the meaning of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the value applying under paragraph (a) or (b), as applicable, adjusted as follows:
+  - (i) by multiplying the value by the percentage that the area of land that is the portion of the land used in relation to the asset to which this subpart applies bears to the total land area described in the certificate of title:
+  - (ii) by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year, of the portion of land used in relation to the asset to which this subpart applies.
 
 **Meaning of debt value**
 
@@ -16097,13 +16804,17 @@ amount , asset , associated person , company , deduction , group of companies , 
 
 Holiday Home Ltd holds a holiday home with a rateable value of $200,000. The company has debt of $40,000, with associated interest expenditure of $4,000. Since the debt value is less than the asset value, all the interest expenditure must be apportioned (section DG 11(3)).
 
-Boat Ltd has a charter boat whose cost is \$60,000. The company has debt of \$100,000, with associated interest expenditure of \$10,000. Since the debt value is more than the asset value, the company must apportion interest expenditure of \$6,000 (section DG 11(4)–(6)). The formula is \$10,000 × (\$60,000/\$100,000) = \$6,000.
+Boat Ltd has a charter boat whose adjusted tax value is \$60,000. The company has debt of \$100,000, with associated interest expenditure of \$10,000. Since the debt value is more than the asset value, the company must apportion interest expenditure of \$6,000 (section DG 11(4)–(6)). The formula is \$10,000 × (\$60,000/\$100,000) = \$6,000.
 
 adjusted tax value , amount , asset , asset value , associated person , close company , cost , debt value , deduction , income , income year , interest , interest expenditure , land , market value , net asset balance , pay
 
 <details><summary>Amendment history</summary>
 
 - Section DG 11: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 11(8)(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by [section 55(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047331) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11(8B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by [section 55(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047331) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11(8B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by [section 55(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047331) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11 example: amended (with effect on 1 April 2013), on 30 June 2014, by [section 59](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736045) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -16352,8 +17063,20 @@ amount , asset , company , deduction , income , income year
 
 - (a) a person incurs expenditure for which they are allowed a deduction that is limited under [section DG 7](#DLM5494520), [DG 8](#DLM5494522), or [DG 11](#DLM5494531), as applicable, for an income year; and
 - (b) the amount of income derived for the income year from the use of an asset, other than an amount of exempt income, is less than 2% of—
-  - (i) for land, including an improvement to land, the amount given by the later of either its most recent capital value or annual value, as set by the relevant local authority, or its cost on acquisition or market value, if the transaction involves an associated person:
+  - (i) for land, including an improvement to land, the amount given under subsection (1B):
   - (ii) for other property to which this subpart applies, its adjusted tax value.
+
+**Amount for land, including improvements to land**
+
+(1B) For the purposes of subsection (1)(b)(i), the amount is the following amount, as applicable:
+
+- (a) the amount given by the later of either—
+  - (i) its most recent capital value or annual value as set by the relevant local authority; or
+  - (ii) its cost on acquisition or, if the transaction involves an associated person, its market value:
+- (b) if the land or improvement to land is a leasehold estate in land, the market value of the leasehold estate which the person may establish by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year:
+- (c) if different activities are carried out on the land on a single certificate of title within the meaning of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the value applying under paragraph (a) or (b), as applicable, adjusted as follows:
+  - (i) by multiplying the value by the percentage that the area of land that is the portion of the land used in relation to the asset to which this subpart applies bears to the total land area described in the certificate of title:
+  - (ii) by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year, of the portion of land used in relation to the asset to which this subpart applies.
 
 **Quarantined amount**
 
@@ -16386,13 +17109,17 @@ expenditure − asset income.
 
 **Example**
 
-David has a city apartment with a rateable value of $300,000. He rents out the apartment and also uses it privately. He receives market rate rental of $4,000 from non-associates, and $6,000 from associates. David's total allowable expenditure, under sections DG 7, DG 8, and DG 11, is $15,000. Since David's income from non-associates is less than 2% of the apartment's rateable value, the excess expenditure of $5,000 is denied as a deduction. The amount denied may be allocated to a later income year under section DG 17.
+David has a city apartment with a rateable value of $300,000. He rents out the apartment and also uses it privately. He receives market rate rental of $4,000 from non-associates, and $6,000 from associates. David's total allowable expenditure, under sections DG 7, DG 8, and DG 11, is $15,000. The income from associates is exempt under section CW 8B, and is ignored. David therefore has asset income of $4,000 and deductions of $15,000, giving rise to an excess of expenditure over income of $11,000. Since David's income from non-associates is less than 2% of the apartment's rateable value, the excess expenditure of $11,000 is denied as a deduction. The amount denied may be allocated to a later income year under section DG 17.
 
 adjusted tax value , amount , asset , associated person , cost , deduction , exempt income , income , income year , land , market value
 
 <details><summary>Amendment history</summary>
 
 - Section DG 16: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 16(1)(b)(i): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by [section 56(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047332) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 16(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), by [section 56(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047332) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 16(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), by [section 56(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047332) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 16 example: amended (with effect on 1 April 2013), on 30 June 2014, by [section 59](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736045) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -16420,7 +17147,7 @@ asset income − expenditure.
 
 (3) In the formula,—
 
-- (a) **asset income** is the total amount of income derived for the current year from the use of the asset:
+- (a) **asset income** is the total amount of income, other than an amount of exempt income, derived for the current year from the use of the asset:
 - (b) **expenditure** is the total amount of deductions that the person is allowed in relation to the asset for the current year under [sections DG 7](#DLM5494520), [DG 8](#DLM5494522), and [DG 11](#DLM5494531), as applicable, and after any necessary apportionment.
 
 **Outstanding profit balance**
@@ -16443,13 +17170,15 @@ asset income − expenditure.
 
 **Example, continued from section DG 16**
 
-In the following income year, David derives $10,000 from renting his city apartment at market rates to a non-associate. David's total allowable expenditure, under sections DG 7, DG 8, and DG 11, is $8,000. He also has expenditure of $5,000 quarantined from the previous income year. David is able to deduct $2,000 of that quarantined expenditure. The remaining $3,000 continues to be quarantined and may be allowed as a deduction for a later income year.
+In the following income year, David derives $10,000 from renting his city apartment at market rates to a non-associate. David's total allowable expenditure, under sections DG 7, DG 8, and DG 11, is $8,000. He also has expenditure of $11,000 quarantined from the previous income year. David is able to deduct $2,000 of that quarantined expenditure. The remaining $9,000 continues to be quarantined and may be allowed as a deduction for a later income year.
 
 amount , asset , deduction , income , income year
 
 <details><summary>Amendment history</summary>
 
 - Section DG 17: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 17(3)(a): amended, on 30 June 2014 (applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), by [section 57(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047333) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 17 example: amended (with effect on 1 April 2013), on 30 June 2014, by [section 59](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736045) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -16511,13 +17240,14 @@ expenditure − outstanding profit balance.
 
 **Example**
 
-Aircraft Ltd owns an aircraft to which the rules in this subpart apply; the income derived from the asset in the current year is less than 2% of the cost of the aircraft. The company has calculated an outstanding profit balance of $12,000 after the application of section DG 16. Aircraft is 100% owned by Parent Ltd, which has apportioned interest expenditure of $5,000 calculated under section DG 12. Parent has 2 equal shareholders, Alisa who has apportioned interest expenditure of $8,000, and Hamish who has apportioned interest expenditure of $1,000, both calculated under section DG 14. Parent must apply section DG 18 first, and is not required to quarantine any of its interest expenditure; the outstanding profit balance is reduced to $7,000 ($12,000 − $5,000). Alisa’s and Hamish’s share of the outstanding profit balance is $3,500 each ($7,500 × 50%). Alisa must quarantine $4,500 of interest expenditure ($8,000 − $3,500); Hamish is not required to quarantine any interest expenditure.
+Aircraft Ltd owns an aircraft to which the rules in this subpart apply; the income derived from the asset in the current year is less than 2% of the cost of the aircraft. The company has calculated an outstanding profit balance of $12,000 after the application of section DG 16. Aircraft is 100% owned by Parent Ltd, which has apportioned interest expenditure of $5,000 calculated under section DG 12. Parent has 2 equal shareholders, Alisa who has apportioned interest expenditure of $8,000, and Hamish who has apportioned interest expenditure of $1,000, both calculated under section DG 14. Parent must apply section DG 18 first, and is not required to quarantine any of its interest expenditure; the outstanding profit balance is reduced to $7,000 ($12,000 − $5,000). Alisa’s and Hamish’s share of the outstanding profit balance is $3,500 each ($7,000 × 50%). Alisa must quarantine $4,500 of interest expenditure ($8,000 − $3,500); Hamish is not required to quarantine any interest expenditure.
 
 amount , asset , company , deduction , group of companies , income year , net asset balance , shareholder , voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section DG 18: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 18 example: amended (with effect on 1 April 2013), on 30 June 2014, by [section 59](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736045) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -16566,13 +17296,16 @@ outstanding profit balance − expenditure.
 
 **Example, continued from section DG 18**
 
-In the following income year, Aircraft has calculated an outstanding profit balance of $16,000 after the application of section DG 18. Section DG 19 does not apply to Parent or Alisa because they have no previously quarantined interest expenditure. However, the section does apply to Hamish because he has $4,500 of quarantined interest expenditure from the previous year. Hamish’s current year apportioned interest expenditure is $7,000, calculated under section DG 14, and his share of the outstanding profit balance is $8,000 ($16,000 × 50%). Hamish is allowed a deduction for $1,000 of previously quarantined expenditure ($8,000 − $7,000). His remaining quarantined expenditure is $3,500 ($4,500 − $1,000).
+In the following income year, Aircraft Ltd has calculated an outstanding profit balance of $16,000. Section DG 19 does not apply to Parent Ltd or Hamish because they have no previously quarantined interest expenditure. However, the section does apply to Alisa because she has $4,500 of quarantined interest expenditure from the previous year. Because Parent Ltd does not have any current year expenditure, Alisa's share of the outstanding profit balance of Parent Ltd is $8,000 ($16,000 × 50%).
+
+Alisa's current year apportioned interest expenditure is $7,000, calculated under section DG 14. Alisa is allowed a deduction for all her current year expenditure and also a deduction for $1,000 of previously quarantined expenditure ($8,000 − $7,000). Her remaining quarantined expenditure is $3,500 ($4,500 − $1,000).
 
 amount , company , deduction , income year , net asset balance , shareholder
 
 <details><summary>Amendment history</summary>
 
 - Section DG 19: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 19 example: replaced (with effect on 1 April 2013), on 30 June 2014, by [section 59](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736045) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -17226,7 +17959,9 @@ amount , business , capital limitation , deduction , diminished value , general 
 
 (4) For expenditure to which subsections (6) and (7) do not apply for the income year, the amount of the deduction under subsection (2) is calculated using the formula—
 
-rate × diminished value.
+|  |
+| --- |
+| rate × diminished value. |
 
 **Definition of items in formula**
 
@@ -17261,7 +17996,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 <details><summary>Amendment history</summary>
 
-- Section DO 5(4) formula: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 33(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165932) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 5(4) formula: replaced (with effect on 1 April 2014 and applying for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year), on 30 June 2014, by [section 60(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736046) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -19027,13 +19762,15 @@ controlled foreign company , New Zealand , petroleum miner , petroleum mining op
 
 **Link with subpart DA**
 
-(2) This section supplements the general permission. The general limitations still apply.
+(2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-deduction , general limitation , general permission , mineral miner , mining exploration expenditure , mining prospecting expenditure
+capital limitation , deduction , general limitation , general permission , mineral miner , mining exploration expenditure , mining prospecting expenditure
 
 <details><summary>Amendment history</summary>
 
 - Section DU 1: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DU 1(2): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 62(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DU 1 list of defined terms **capital limitation**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 62(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -19350,13 +20087,14 @@ land , listed industrial mineral , mineral miner , mining exploration expenditur
 
 - (a) is incurred in operations carried on by a mineral miner in a mining permit area; and
 - (b) is incurred after the start of commercial production from the mining permit area; and
-- (c) does not create an asset that has an estimated useful life of more than 1 year.
+- (c) does not create, or contribute to the creation of, an asset that has an estimated useful life of more than 1 year.
 
 associated mining operations , commercial production , estimated useful life , income , land , listed industrial mineral , mineral miner , mining development expenditure , mining operations , New Zealand , operational expenditure , permit area , residual expenditure
 
 <details><summary>Amendment history</summary>
 
 - Section DU 11: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DU 11(4)(c): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 63(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -21185,7 +21923,7 @@ deduction , general limitation , general permission , income , income year , los
 
 <a id="DLM5498070"></a>
 
-#### DZ 21 Expenditure on certain assets before 31 March 2013
+#### DZ 21 Transfer in 2013–14 income year of assets to which subpart DG applies
 
 **When this section applies**
 
@@ -21197,21 +21935,42 @@ deduction , general limitation , general permission , income , income year , los
   - (ii) 1 or more of the shareholders of a shareholder in proportion to their shareholding; and
 - (c) the company chooses to apply this section.
 
-**Depreciation recovery income and adjusted tax value**
+**Disposal by transferor**
 
-(2) For the purposes of [sections CG 1](#DLM1512830) (Amount of depreciation recovery income), [EE 1(3)](#DLM1514491) (What this subpart does), [EE 21 to EE 24](#DLM1514561), and [EE 55 to EE 60](#DLM1514698) (which relate to depreciation), the transfer is treated as if it were a disposal and acquisition for an amount equal to the adjusted tax value of the asset on the date of the transfer.
+(2) For the purposes of [section CG 1](#DLM1512830) (Amount of depreciation recovery income) and subpart EE (Depreciation),—
+
+- (a) the company is treated as disposing of the asset for an amount equal to the adjusted tax value of the asset on the day of the transfer; and
+- (b) the shareholder is treated as having—
+  - (i) acquired the asset on the date on which the company acquired it for an amount equal to the amount the company paid to acquire it; and
+  - (ii) used the asset for the purposes for which the company used it; and
+  - (iii) used the depreciation method used by the company in relation to the asset; and
+  - (iv) been allowed a deduction for an amount of depreciation loss that the company has been allowed since the company's acquisition of the asset.
+
+**Allocation to shareholders**
+
+(3) For the purposes of subsection (2), if more than 1 shareholder referred to in subsection (1)(b) acquires the asset, their share of the cost of the asset and the amount of depreciation loss is based on the proportion of their voting interests in the company.
 
 **Example**
 
 **Example**
 
-BoatCo has a boat on 31 March 2013 which meets the various requirements set out in subpart DG. All the shares in BoatCo are owned by Michelle. The boat has a market value of $75,000, and an adjusted tax value of $55,000. BoatCo transfers the boat to Michelle without payment (which is treated as a dividend of $75,000). For depreciation purposes, BoatCo is treated as disposing of the boat for $55,000, and Michelle is treated as acquiring it for $55,000.
+On 31 March 2013, Boat Co has a boat with an acquisition cost of $85,000. The boat meets the various requirements set out in subpart DG. All the shares in BoatCo are owned by Michelle. The boat has a market value of $75,000, and an adjusted tax value of $55,000. BoatCo transfers the boat to Michelle without payment (which is treated as a dividend of $75,000). For depreciation purposes, BoatCo is treated as disposing of the boat for $55,000, and Michelle is treated as acquiring it for $85,000, and having been allowed a deduction of $30,000 for depreciation loss in past income years.
 
-adjusted tax value , amount , asset , company , income year , shareholder
+adjusted tax value , amount , asset , company , deduction , depreciation loss , income year , pay , shareholder , voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section DZ 21: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 37](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256319) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DZ 21 heading: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years but not applying in relation to an asset when a shareholder who acquires the asset disposes of it before the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill), on 30 June 2014, by [section 58(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21(2) heading: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years but not applying in relation to an asset when a shareholder who acquires the asset disposes of it before the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill), on 30 June 2014, by [section 58(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21(2): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years but not applying in relation to an asset when a shareholder who acquires the asset disposes of it before the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill), on 30 June 2014, by [section 58(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21(3) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years but not applying in relation to an asset when a shareholder who acquires the asset disposes of it before the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill), on 30 June 2014, by [section 58(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21(3): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years but not applying in relation to an asset when a shareholder who acquires the asset disposes of it before the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill), on 30 June 2014, by [section 58(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21 example: amended (with effect on 1 April 2013), on 30 June 2014, by [section 59](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736045) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21 list of defined terms **deduction**: inserted (with effect on 1 April 2013), on 30 June 2014, by [section 58(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21 list of defined terms **depreciation loss**: inserted (with effect on 1 April 2013), on 30 June 2014, by [section 58(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21 list of defined terms **pay**: inserted (with effect on 1 April 2013), on 30 June 2014, by [section 58(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DZ 21 list of defined terms **voting interest**: inserted (with effect on 1 April 2013), on 30 June 2014, by [section 58(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736044) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -22236,11 +22995,11 @@ business , Commissioner , company , income year , net income , resident in New Z
 
 **When this section does not apply**
 
-(2) This section does not apply to the transfer of livestock if,––
+(2) This section does not apply to the transfer of livestock if,—
 
 - (a) the transferor and the transferee would not be associated if the transferee or an associate were not the descendants in relation to the transferor or an associate of the transferor; and
 - (b) the transfer is at market value and the transfer’s consideration is wholly on arm’s length commercial terms and conditions, ignoring terms and conditions relating to financing; and
-- (c) for the transferor and associates of the transferor, but excluding their descended associates,––
+- (c) for the transferor and associates of the transferor, but excluding their descended associates,—
   - (i) all of their specified livestock in the income year of the transfer have been disposed of; and
   - (ii) they do not derive income from the disposal of specified livestock that are part of a farming business in the next 4 income years.
 
@@ -22254,7 +23013,7 @@ business , Commissioner , company , income year , net income , resident in New Z
 
 **Formula**
 
-(5) The formula, for the purposes of subsections (1) and (4), is––
+(5) The formula, for the purposes of subsections (1) and (4), is—
 
 hypothetical end herd scheme amount − minimum herd scheme amount.
 
@@ -22272,7 +23031,7 @@ hypothetical end herd scheme amount − minimum herd scheme amount.
 (7) In this section,—
 
 - (a) **descendant** means the son, daughter, or grandchild of the transferor or of an associate of the transferor:
-- (b) **descended associate** means––
+- (b) **descended associate** means—
   - (i) an associate (the **associate**) of the transferor that would not be associated if the associate or another associate were not descendants in relation to the transferor or another associate of the transferor:
   - (ii) an associate (the **associate**) of the transferor that carries on a farming business separately from the transferor, and would not be associated if the associate or another associate were not relatives in relation to the transferor or another associate of the transferor.
 
@@ -22306,7 +23065,7 @@ amount , associated , class , descendant , descended associate , herd scheme , i
 
 **Different tax year: transferee later**
 
-(5) If the transferee acquires the relevant livestock in a tax year (the **later tax year**) later than the tax year in which the transferor disposes of it, then––
+(5) If the transferee acquires the relevant livestock in a tax year (the **later tax year**) later than the tax year in which the transferor disposes of it, then—
 
 - (a) the transfer is treated as a disposal and acquisition at the value of the relevant livestock under the herd scheme at the end of the transferor's corresponding income year:
 - (b) for the purposes of the transferee's opening value under [section EC 16](#DLM1514379), the transferee is treated as owning and valuing the relevant livestock under the herd scheme on the last day of the transferee's income year corresponding to the tax year before the later tax year.
@@ -22420,7 +23179,7 @@ Commissioner , cost price , herd scheme , income year , national standard cost s
 
 **First exception: election after 18 August 2011 for fattening business**
 
-(2) Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year after the 2011–12 income year, if––
+(2) Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year after the 2011–12 income year, if—
 
 - (a) the person gives a notice of election as described in subsection (1)(a); and
 - (b) the person gives, on or after 18 August 2011, a later notice of election to use another valuation method for the relevant type of specified livestock (the **livestock**); and
@@ -22433,7 +23192,7 @@ Commissioner , cost price , herd scheme , income year , national standard cost s
 
 **A definition and a formula**
 
-(4) **Class closing animal balance** means the number of animals of a class calculated using the formula––
+(4) **Class closing animal balance** means the number of animals of a class calculated using the formula—
 
 |  |
 | --- |
@@ -22441,7 +23200,7 @@ Commissioner , cost price , herd scheme , income year , national standard cost s
 
 **Definition of items in formula**
 
-(5) In the formula,––
+(5) In the formula,—
 
 - (a) **last year's class amount** is the animals of the relevant class that the person valued under the herd scheme at the end of the year before the current year:
 - (b) **associated class transfers** is the amount, if positive, calculated under [section EC 4B(5)](#DLM5498089), for the relevant class, that are transferred in the current year to the person to the extent to which section EC 4B(4) applies to the type of animals transferred.
@@ -24092,7 +24851,7 @@ The following property is not **depreciable property**:
 
 - (a) land other than depreciable intangible property, although buildings, fixtures, and the improvements listed in [schedule 13](#DLM1523346) (Depreciable land improvements) are depreciable property if they are described by [section EE 6(1)](#DLM1514508):
 - (b) trading stock:
-- (c) livestock to which [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) applies:
+- (c) livestock to which [subpart EC](#DLM1514340) (Valuation of livestock) applies:
 - (d) financial arrangements:
 - (e) excepted financial arrangements other than depreciable intangible property:
 - (f) property that will not decline in value, as far as its owner is concerned, because, when they dispose of it, they have a right to be compensated for any decline in its value:
@@ -24108,6 +24867,7 @@ building , deduction , depreciable intangible property , depreciable property , 
 <details><summary>Amendment history</summary>
 
 - Section EE 7(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 46(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EE 7(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 65(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736050) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(e): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 46(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 7 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 7 list of defined terms **depreciable intangible property**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 46(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -24687,13 +25447,19 @@ acquire , dispose , pool , property
 
 (3) In the formula,—
 
-- (a) **cost** is the cost to the person of the plant variety rights application:
+- (a) **cost** is the cost to the person of the plant variety rights application, including an amount incurred for the purpose of lodging an earlier application and giving rise under [section CG 7B](#DLM6191701) (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the plant variety rights application:
 - (b) **months of ownership** is the number of whole calendar months for which the person owns the plant variety rights application:
 - (c) **depreciation months** is the total of the number of months of ownership under paragraph (b) and the number of months in the term for which the plant variety rights are granted in relation to the plant variety rights application.
 
 amount , deduction , depreciation , income year , plant variety rights
 
 2004 No 35 s [EE 24B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 25(3)(a): replaced (with effect on 1 April 2014), on 30 June 2014 (applying for 2014–15 and later income years), by [section 66(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736051) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 ### Depreciation rates
 
@@ -26158,6 +26924,7 @@ deduction
 - (a) expenditure is excluded from it if it is expenditure for which a person has been allowed a deduction for an amount of depreciation loss they have had under [section EE 38(3)](#DLM1514633) or [EE 48(2)](#DLM1514660) or the corresponding provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the Income Tax Act 1994; and
 - (b) expenditure is not excluded from it if it is expenditure for which a person has been allowed a deduction for an amount of depreciation loss they have had under any other provision of this subpart or the corresponding provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the Income Tax Act 1994; and
 - (c) expenditure is excluded from it if it is expenditure for which a person has been allowed a deduction under any other subpart or the corresponding provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the Income Tax Act 1994; and
+- (cb) expenditure is included in it if the item is a patent application, a patent, plant variety rights, or a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the expenditure has given rise under [section CG 7B](#DLM6191701) (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the item; and
 - (d) expenditure—
   - (i) is not excluded from it if it is described in [section EZ 22(2)(a)](#DLM1516058); and
   - (ii) is excluded from it if it is described in [section EZ 22(2)(b)](#DLM1516058).
@@ -26165,6 +26932,12 @@ deduction
 amount , deduction , depreciation loss
 
 2004 No 35 s [EE 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 57(3)(cb): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 67(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736052) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1514710"></a>
 
@@ -26825,7 +27598,7 @@ Commissioner , deduction , income year , pay
 
 **Election treated as continuing**
 
-(6) A person who has made an election is treated as making the same election for all later income years, unless—
+(6) An election made by a person under subsection (2) applies for the income year referred to in subsection (1)(c) and all later income years, unless—
 
 - (a) the Commissioner agrees in writing to allow the person to revoke the election; or
 - (b) the person’s net income for the relevant income year would be more than $100,000 if their only income in the income year were foreign source income.
@@ -26871,6 +27644,7 @@ annual income tax balance date , assessable income , attributed CFC income , att
 
 <details><summary>Amendment history</summary>
 
+- Section EG 1(6): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 69(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736057) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EG 1(10) **foreign source income**: amended, on 21 December 2010, by [section 55(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EG 1 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 55(2)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EG 1 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 55(2)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -28942,15 +29716,25 @@ income , income year , patent right
   - (i) ending before, or including, the end of the spreading period; and
   - (ii) after the balance year.
 
+**Effect for deduction of early termination of leasehold estate or licence**
+
+(5B) If an amount of a deduction would be allocated to a spreading period of a land right under subsection (3) for a person (the **affected person**) in the absence of this subsection, the amount is allocated to an income year (the **balance year**) ending before the end of the spreading period, if—
+
+- (a) the affected person holds the estate in land from which the land right is granted; and
+- (b) the land right is surrendered or terminated in the balance year.
+
 **Relationship between subsections**
 
-(6) Subsections (4) and (5) override subsection (3).
+(6) Subsections (4), (5), and (5B) override subsection (3).
 
 amount, associated , deduction , estate , income , income year , land , leasehold estate , own
 
 <details><summary>Amendment history</summary>
 
 - Section EI 4B: inserted (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 17 July 2013, by [section 48(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256329) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EI 4B(5B) heading: inserted (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 30 June 2014, by [section 70(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047337) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 4B(5B): inserted (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 30 June 2014, by [section 70(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047337) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 4B(6): replaced (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 30 June 2014, by [section 70(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047337) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -29954,24 +30738,26 @@ commercial production , income year , listed industrial mineral , mineral miner 
 
 **Definition of item in formula**
 
-(3) In the formula, **assumed life**, for an amount of expenditure and an income year, is the period that the mineral miner chooses that—
+(3) In the formula, **assumed life**, for an amount of expenditure and an income year, is the period that is the lesser of the following periods:
 
-- (a) is not less than the period that—
+- (a) the period that—
   - (i) the mineral miner uses for accounting purposes as the amortisation period for the mining permit area; or
   - (ii) for a mineral miner that is not required to use an amortisation period for their accounts, the mineral miner estimates is a reasonable period for the commercial production of a listed industrial mineral from the mining permit area; and
-- (b) is not more than 25 years from the later of—
+- (b) the period that is not more than 25 years from the later of—
   - (i) the date on which commercial production from the mining permit area starts; and
   - (ii) the date on which the mineral miner incurs the expenditure relating to the mining permit area.
 
 **Reassessment of life of mine**
 
-(4) A mineral miner must reassess the assumed life of the mine for the purposes of this section and [sections DU 11](#DLM1514127) (Meaning of mining development expenditure) and [EJ 20C](#DLM6036012). A reassessment must be made at the end of an income year that falls within the period, and applies from the start of the next income year for all remaining income years in the period in relation to all outstanding expenditure for which no deduction has yet been allowed.
+(4) A mineral miner must reassess the assumed life of the mine for the purposes of this section and [sections DU 11](#DLM1514127) (Meaning of mining development expenditure) and [EJ 20C](#DLM6036012). A reassessment must be made at the end of each income year that falls within the period, and applies from the start of the next income year for all remaining income years in the period in relation to all outstanding expenditure for which no deduction has yet been allowed.
 
 commercial production , deduction , income year , listed industrial mineral , mineral miner , permit area , straight-line rate
 
 <details><summary>Amendment history</summary>
 
 - Section EJ 20D: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 50](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747922) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EJ 20D(3): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 73(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047338) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EJ 20D(4): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by [section 73(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047338) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -30007,7 +30793,7 @@ commercial production , deduction , income year , listed industrial mineral , mi
 
 (4) In the formula,—
 
-- (a) **reserve expenditure** is the total mining development expenditure for the permit area for the income year and earlier income years to which this section applies:
+- (a) **reserve expenditure** is the total amount of the mineral miner's expenditure described in [section DU 6(1)(a)](#DLM1514106) for the permit area for the income year and earlier income years to which this section applies:
 - (b) **previous expenditure** is the total expenditure for the permit area that has been allocated to an earlier income year to which this section applied:
 - (c) **reserve depletion for the year** is the amount of a listed industrial mineral produced from the permit area for the income year:
 - (d) **proven and probable reserves** is the amount of the proven ore reserves and probable ore reserves of the listed industrial mineral for the permit area as set out in the reserve statement for the area, provided the reserve statement is prepared in accordance with a classification code recognised for the purposes of estimating reserves and resources under the [Crown Minerals (Minerals other than Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120012).
@@ -30027,11 +30813,13 @@ commercial production , deduction , income year , listed industrial mineral , mi
 
 (7) Despite subsection (2), a mineral miner may make an election to apply this section in relation to an existing permit area for the 2014–15 income year. The election is irrevocable and applies to expenditure incurred by the mineral miner in the permit area for the income year and later income years.
 
-amount , associated mining operations , commercial production , Commissioner , deduction , financial statements , general permission , IFRS , income , income year , listed industrial mineral , mineral miner , mining development expenditure , mining operations , permit area , return of income
+amount , associated mining operations , commercial production , Commissioner , deduction , financial statements , general permission , IFRS , income , income year , listed industrial mineral , mineral miner , mining operations , permit area , return of income
 
 <details><summary>Amendment history</summary>
 
 - Section EJ 20E: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 50](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747922) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EJ 20E(4)(a): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 74(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047339) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EJ 20E list of defined terms **mining development expenditure**: repealed (with effect on 1 April 2014), on 30 June 2014, by [section 74(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047339) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -30786,18 +31574,18 @@ business , Commissioner , environmental restoration account , income tax , incom
 
 **Application of this subpart**
 
-(1) This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and [sections EM 5 to EM 7](#DLM5502532)), and their hedges hedge––
+(1) This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and [sections EM 5 to EM 7](#DLM5502532)), and their hedges hedge—
 
-- (a) Australian non-attributing shares for which––
+- (a) Australian non-attributing shares for which—
   - (i) amounts derived from disposal would be either excluded income of the person under [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares), or the person's capital receipt; and
   - (ii) the person determines the market value for each of a number of periods making up the income year:
-- (b) attributing interests in a FIF for which the person––
+- (b) attributing interests in a FIF for which the person—
   - (i) calculates FIF income using the fair dividend rate method; and
   - (ii) uses [section EX 53](#DLM1515604) (Fair dividend rate method for unit-valuing funds and others by choice).
 
 **Specific rules**
 
-(2) In this subpart,––
+(2) In this subpart,—
 
 - (a) [section EM 2](#DLM5502526) provides rules for who this subpart applies to:
 - (b) [section EM 3](#DLM5502528) provides rules for what hedges this subpart applies to:
@@ -30825,12 +31613,12 @@ attributing interests , Australian non-attributing shares , eligible hedge , exc
 
 **Who does this subpart apply to?**
 
-(1) This subpart applies to a person if [section EM 1](#DLM5502524) applies to the person, to the extent to which the person––
+(1) This subpart applies to a person if [section EM 1](#DLM5502524) applies to the person, to the extent to which the person—
 
 - (a) is listed in schedule 29, [part A](#DLM2904600) or [B](#DLM2904601) (Portfolio investment entities: listed investors), but is not a life insurer:
 - (b) is a separate identifiable fund forming part of a life insurer that holds investment subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund:
 - (c) is a fund that is equivalent to an investor class described in [section HM 22(1)](#DLM2888750) (Exceptions for certain funds):
-- (d) is a group investment fund, superannuation fund, or unit trust in which––
+- (d) is a group investment fund, superannuation fund, or unit trust in which—
   - (i) 20 or more people hold an investor interest, and each person who holds an investor interest has 20% or less of the total investor interests for the fund or trust:
   - (ii) a person described in paragraph (a) or (b) (a **listed person**) or a person whose only income is charitable income (a **charitable person**) holds an investor interest, and each person who is not a listed person or a charitable person holds an investor interest of 20% or less of the total investor interests for the fund or trust.
 
@@ -30854,7 +31642,7 @@ associated person , exempt income , group investment fund , income , investor cl
 
 #### EM 3 What hedges does this subpart apply to?
 
-This subpart applies to a person's hedge (an **eligible hedge**) if [section EM 1](#DLM5502524) applies to the hedge, and the hedge––
+This subpart applies to a person's hedge (an **eligible hedge**) if [section EM 1](#DLM5502524) applies to the hedge, and the hedge—
 
 - (a) is a contract to conditionally or unconditionally acquire or dispose of foreign exchange in return for New Zealand currency, or is a swap with one leg denominated in a foreign currency and the other leg denominated in New Zealand currency; and
 - (b) is not an option; and
@@ -30880,7 +31668,7 @@ associated person , eligible hedge , hedge , IFRS
 
 **Elections: specific**
 
-(2) For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made––
+(2) For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made—
 
 - (a) when the hedge is first entered into; and
 - (b) when a hedge of the hedge is first entered into.
@@ -30923,7 +31711,7 @@ eligible hedge , fair dividend rate hedge portion , income
 
 **First formula**
 
-(4) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is––
+(4) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
 
 |  |
 | --- |
@@ -30932,10 +31720,10 @@ eligible hedge , fair dividend rate hedge portion , income
 
 **Definition of items in formula**
 
-(5) In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and––
+(5) In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and—
 
 - (a) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges:
-- (b) **proxied currency assets** is,––
+- (b) **proxied currency assets** is,—
   - (i) unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that are denominated in a currency (the **proxied currency**) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
   - (ii) zero, if the person has hedges denominated in the proxied currency:
   - (iii) zero, if the person has a hedge, denominated in a currency other than the proxied currency or the calculation currency, that acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and that other currency:
@@ -30944,7 +31732,7 @@ eligible hedge , fair dividend rate hedge portion , income
 
 **Second formula**
 
-(6) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is––
+(6) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
 
 |  |  |  |
 | --- | --- | --- |
@@ -30953,7 +31741,7 @@ eligible hedge , fair dividend rate hedge portion , income
 
 **Definition of items in formula**
 
-(7) In the formula in subsection (6), all items are expressed in New Zealand currency, and––
+(7) In the formula in subsection (6), all items are expressed in New Zealand currency, and—
 
 - (a) **non-eligible currency assets** is the total market value of a person's assets that:
   - (i) are denominated in a foreign currency; and
@@ -30975,7 +31763,7 @@ eligible hedge , fair dividend rate hedge portion , income
 
 **Definition of items in formula**
 
-(10) In the formula in subsection (9), all items are expressed in New Zealand currency, and––
+(10) In the formula in subsection (9), all items are expressed in New Zealand currency, and—
 
 - (a) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524):
 - (b) **FDR hedges amount** is the amount of foreign currency hedged by a person’s fair dividend rate hedge portions, but excluding the portion for the calculation hedge:
@@ -31003,7 +31791,7 @@ eligible hedge , fair dividend rate hedge portion , hedge , income
 
 **Formula**
 
-(2) The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is––
+(2) The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is—
 
 |  |  |  |
 | --- | --- | --- |
@@ -31012,7 +31800,7 @@ eligible hedge , fair dividend rate hedge portion , hedge , income
 
 **Definition of items in formula**
 
-(3) In the formula,––
+(3) In the formula,—
 
 - (a) **FDR portions' value** is the market value of a person's fair dividend rate hedge portions at the start of a relevant valuation period in New Zealand currency:
 - (b) **valuation period** is the number of days in whichever of the following periods is relevant:
@@ -31038,7 +31826,7 @@ amount , fair dividend rate hedge portion , income , income year
 
 **First formula**
 
-(2) The formula for calculating the person's quarterly FDR hedging ratio is––
+(2) The formula for calculating the person's quarterly FDR hedging ratio is—
 
 |  |
 | --- |
@@ -31047,14 +31835,14 @@ amount , fair dividend rate hedge portion , income , income year
 
 **Definition of items in formula**
 
-(3) In the formula in subsection (2), all items are expressed in New Zealand currency, and––
+(3) In the formula in subsection (2), all items are expressed in New Zealand currency, and—
 
 - (a) **FDR hedges amount** is the total amount of foreign currency that is hedged by a person’s fair dividend rate hedge portions:
 - (b) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524).
 
 **Second formula**
 
-(4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite [section EM 5](#DLM5502532), the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula––
+(4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite [section EM 5](#DLM5502532), the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula—
 
 |  |  |
 | --- | --- |
@@ -31063,7 +31851,7 @@ amount , fair dividend rate hedge portion , income , income year
 
 **Definition of items in second formula**
 
-(5) In the formula in subsection (4),––
+(5) In the formula in subsection (4),—
 
 - (a) **FDR hedge portion** is the fair dividend rate hedge portion of the relevant eligible hedge:
 - (b) **quarterly FDR hedging ratio** is the person's quarterly FDR hedging ratio for the relevant quarter.
@@ -31084,9 +31872,9 @@ eligible hedge , fair dividend rate hedge portion , hedge , income year , person
 
 #### EM 8 Some definitions
 
-In this subpart,––
+In this subpart,—
 
-**Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights––
+**Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights—
 
 - (a) are a share in a company resident in Australia at all times in the year when the person holds a right in the company; and
 - (b) are not an attributing interest, because of the application of [section EX 31](#DLM1515516) (Exemption for ASX-listed Australian companies)
@@ -31095,12 +31883,12 @@ In this subpart,––
 
 **fair dividend rate hedge portion** means the percentage portion of the hedging of the foreign currency exchange rate movements in the value of a person's assets for an eligible hedge under this subpart
 
-**hedge**––
+**hedge**—
 
 - (a) means 1 or more related financial arrangements that a person enters into with the sole purpose and net effect of offsetting exposure to foreign currency exchange rate movements in the value of their assets, and **hedging** is the effect of holding a hedge for that purpose; and
 - (b) includes, in a hedge described in paragraph (a), a hedge of that hedge
 
-**investor interest** means––
+**investor interest** means—
 
 - (a) if the relevant entity is a company, a shareholding that gives the holder an entitlement to a distribution of the proceeds from the entity's investments; or
 - (b) if the relevant entity is not a company, an interest that, under the rules of the entity, gives the holder an entitlement to a proportion of the funds available for distribution of the proceeds from the entity's investments, and that distribution is the same as if the entity were a company and the holder were a shareholder in that company
@@ -31452,19 +32240,22 @@ excepted financial arrangement , financial arrangement
 
 <a id="DLM1515249"></a>
 
-#### EW 8 Some short-term agreements for sale and purchase acquired in business: election to treat as financial arrangements
-
-**Who this section applies to**
-
-(1) This section applies to a person carrying on a business of acquiring short-term agreements for sale and purchase for the purpose of collecting amounts owing, under the agreements, at the time of acquisition.
+#### EW 8 Election to treat certain excepted financial arrangements as financial arrangements
 
 **Election**
 
-(2) The person may choose to treat all such acquired short-term agreements for sale and purchase as financial arrangements.
+(1) A person may choose to treat as financial arrangements all the excepted financial arrangements to which the person is a party that are described in any of [section EW 5(21) to (25)](#DLM1515242) if the expenditure under the agreements satisfies the general permission and is not denied by a general limitation as a deduction for the person.
+
+**Election for class of short-term agreements**
+
+(2) A person may choose to treat as financial arrangements a class of short-term agreements for sale and purchase if the expenditure under the agreements satisfies the general permission and is not denied by a general limitation as a deduction for the person. The person must identify the class by—
+
+- (a) the currency that applies to the agreements:
+- (b) the term of the agreements.
 
 **How election made**
 
-(3) The person makes an election by returning income derived or expenditure incurred under the acquired arrangements under the financial arrangements rules in their return of income.
+(3) The person makes an election by returning income derived or expenditure incurred under the chosen arrangements under the financial arrangements rules in their return of income.
 
 **How election revoked**
 
@@ -31480,12 +32271,16 @@ Commissioner , excepted financial arrangement , financial arrangement , financia
 
 <details><summary>Amendment history</summary>
 
-- Section EW 8 heading: replaced (with effect on 27 September 2012), on 17 July 2013, by [section 50(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EW 8(1) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EW 8(1): replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EW 8(2) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EW 8(2): replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EW 8(3): amended (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EW 8 heading: replaced (with effect on 27 September 2012), on 30 June 2014, by [section 75(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(1) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(1) heading: replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement referred to in section 75(5)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 and chooses under section 75(5)(b) of that Act to continue taking the tax position), on 30 June 2014, by [section 75(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(1): replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(1): replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement referred to in section 75(5)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 and chooses under section 75(5)(b) of that Act to continue taking the tax position), on 30 June 2014, by [section 75(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(2) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(2) heading: replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement referred to in section 75(5)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 and chooses under section 75(5)(b) of that Act to continue taking the tax position), on 30 June 2014, by [section 75(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(2): replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(2): replaced (with effect on 17 July 2013 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement referred to in section 75(5)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 and chooses under section 75(5)(b) of that Act to continue taking the tax position), on 30 June 2014, by [section 75(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 8(3): amended (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by section 75(2) and (4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014: (i) in a return of income received by the Commissioner before 14 April 2014; (ii) under a determination or binding ruling made by the Commissioner before 14 April 2014; and chooses after 14 April 2014 to continue taking the tax position), on 30 June 2014, by [section 75(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047340) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 8(5): amended (with effect on 1 April 2008), on 17 July 2013, by [section 50(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -31774,6 +32569,7 @@ fair value method , financial arrangement , financial statements , IFRS
 - (ab) borrowing costs are not capitalised under NZIAS 23:
 - (ac) if the financial arrangement is an interest-free loan, no amount is allocated to equity or to profit or loss when the loan is initially entered into, and no interest is allocated subsequent to the initial entry:
 - (ad) if the financial arrangement is a loan with a fair value (the **loan initial value**) when the loan is initially entered into that, because of the loan's interest rate, is less than the face value (the **consideration initial value**) at that time, then no amount is allocated to equity or to profit or loss, to the extent to which the amount relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value. Also, no interest is allocated subsequent to the initial entry on account of a movement in the fair value of the loan, to the extent to which the movement relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value:
+- (ae) if the financial arrangement is a foreign ASAP, or is an IFRS designated FX hedge for a foreign ASAP, [sections EW 32](#DLM1515313) and [EW 33B](#DLM6198532) apply to value, for IFRS rules, the relevant property or service. Section EW 33B also provides rules for subsequently adjusting the treatment of the relevant hedge:
 - (b) even though an amount arising from the use of the fair value method may be allocated to equity reserves under IFRSs, the amount must be allocated to an income year for tax purposes.
 
 **Fair value method not used for certain financial arrangements**
@@ -31781,9 +32577,7 @@ fair value method , financial arrangement , financial statements , IFRS
 (2B) A person must not use the fair value method for a financial arrangement if—
 
 - (a) the financial arrangement is treated under IFRSs by the person as a hedge of another financial arrangement; and
-- (b) the person uses for the other financial arrangement a method that is neither of the following:
-  - (i) the IFRS financial reporting method:
-  - (ii) the method required under *Determination G29: Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and expenditure*.
+- (b) the person uses for the other financial arrangement a method that is not the IFRS financial reporting method.
 
 **Meaning of impaired credit adjustment**
 
@@ -31792,7 +32586,7 @@ fair value method , financial arrangement , financial statements , IFRS
 - (a) for a financial arrangement accounted for under the fair value method, the movement in fair value through the decline in credit quality of the arrangement:
 - (b) for a financial arrangement not accounted for under the fair value method, credit impairment adjustments made under IFRSs.
 
-amount , derivative instrument , fair value method , IFRS , impaired credit adjustment , income year , NZIAS 23 , tax
+amount , derivative instrument , fair value method , foreign ASAP , FX hedge , IFRS , impaired credit adjustment , income year , NZIAS 23 , tax
 
 2004 No 35 [s EW 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -31803,10 +32597,13 @@ amount , derivative instrument , fair value method , IFRS , impaired credit adju
 - Section EW 15D(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2)(ac): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 51(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198247) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EW 15D(2)(ad): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 51(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198247) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EW 15D(2)(ae): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 76(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736060) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15D(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15D(2B)(b): substituted (with effect on 1 April 2008), on 29 August 2011, by [section 32](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388821) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 15D(2B)(b): replaced (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 76(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736060) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15D list of defined terms **derivative instrument**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 76(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736060) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15D list of defined terms **FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 76(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736060) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15D list of defined terms **NZIAS 23**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 135(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178484) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -31892,6 +32689,7 @@ amount , company , derivative instrument , financial arrangement , financial arr
 
 - (a) a person has entered into a financial arrangement in the ordinary course of their business and the person is not in the business of dealing in relation to the financial arrangement; and
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
+- (bb) the financial arrangement is not a foreign ASAP; and
 - (c) the financial arrangement—
   - (i) is not treated under IFRSs by the person as a hedge; or
   - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
@@ -31918,13 +32716,14 @@ amount , company , derivative instrument , financial arrangement , financial arr
 
 (3) *\[Repealed\]*
 
-amount , associated person , business , Commissioner , company , derivative instrument , financial arrangement , financial arrangements rules , group of companies , IFRS , notify , NZIAS 39 , return of income
+amount , associated person , business , Commissioner , company , derivative instrument , financial arrangement , financial arrangements rules , foreign ASAP , group of companies , IFRS , notify , NZIAS 39 , return of income
 
 2004 No 35 [s EW 15E(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EW 15F: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15F(1)(bb): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 77(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736061) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15F(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 137(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by [section 37](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546330) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15F(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by [section 37](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546330) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -31934,6 +32733,7 @@ amount , associated person , business , Commissioner , company , derivative inst
 - Section EW 15F(3) heading: repealed (with effect on 1 October 2008), on 6 October 2009, pursuant to [section 137(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(3): repealed (with effect on 1 October 2008), on 6 October 2009, by [section 137(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms **associated person**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 137(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 77(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736061) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15F list of defined terms **NZIAS 39**: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -31948,6 +32748,7 @@ amount , associated person , business , Commissioner , company , derivative inst
 
 - (a) a person has entered into a financial arrangement in the ordinary course of their business and the person is not in the business of dealing in relation to the financial arrangement; and
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
+- (bb) the financial arrangement is not a foreign ASAP; and
 - (c) the financial arrangement—
   - (i) is not treated under IFRSs by the person as a hedge; or
   - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
@@ -31983,13 +32784,14 @@ amount , associated person , business , Commissioner , company , derivative inst
 - (a) the person or the consolidated group allocates an amount to equity reserves under IFRSs for the financial arrangement; and
 - (b) a member of the consolidated group, under subsection (2)(b), does not allocate to the income year an amount for a financial arrangement.
 
-amount , business , Commissioner , company , derivative instrument , fair value method , financial arrangement , group of companies , IFRS , notify , return of income , wholly-owned group
+amount , business , Commissioner , company , derivative instrument , fair value method , financial arrangement , foreign ASAP , group of companies , IFRS , notify , return of income , wholly-owned group
 
 2004 No 35 [s EW 15E(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EW 15G: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15G(1)(bb): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 78(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736062) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15G(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 138(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by [section 38](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546331) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15G(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by [section 38](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546331) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -31999,6 +32801,7 @@ amount , business , Commissioner , company , derivative instrument , fair value 
 - Section EW 15G(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 138(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 138(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 138(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 78(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736062) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15G list of defined terms **wholly-owned group**: added (with effect on 1 April 2008), on 6 October 2009, by [section 138(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400318) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -32014,7 +32817,7 @@ amount , business , Commissioner , company , derivative instrument , fair value 
 - (a) *Determination G5C: Mandatory conversion convertible notes:*
 - (b) *Determination G22: Optional conversion convertible notes denominated in New Zealand dollars convertible at the option of the holder:*
 - (c) *Determination G22A: Optional convertible notes denominated in New Zealand dollars:*
-- (d) *Determination G29: Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and* *expenditure*. However, when applying *Determination G29*, *Determination G9C*, and not *Determination G9A*, must be used:
+- (d) *\[Repealed\]*
 - (e) a method other than those set out in paragraphs (a) to (d) if the alternative—
   - (i) has regard to the purposes of the financial arrangements rules under [section EW 1(3)](#DLM1515231); and
   - (ii) is for a financial arrangement similar to 1 to which the methods set out in paragraphs (a) to (d) may apply; and
@@ -32031,7 +32834,7 @@ amount , financial arrangement , financial arrangements rules , income year
 <details><summary>Amendment history</summary>
 
 - Section EW 15H: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15H(1)(d): amended (with effect on 1 April 2009), on 6 October 2009, by [section 139(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178485) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15H(1)(d): repealed (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 79(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736063) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -32048,7 +32851,8 @@ amount , financial arrangement , financial arrangements rules , income year
   - (i) includes in part an excepted financial arrangement; or
   - (ii) is treated by the person or its issuer, all or in part, as an equity instrument under IFRSs; or
   - (iib) is, under NZIAS 17 and in the person's financial statements, classified as an operating lease; or
-  - (iii) is an agreement for the sale and purchase of property or services.
+  - (iii) is a foreign ASAP that is life financial reinsurance; or
+  - (iv) is an agreement for the sale and purchase of property or services that is not a foreign ASAP.
 
 **Methods**
 
@@ -32066,7 +32870,7 @@ amount , financial arrangement , financial arrangements rules , income year
 
 (3) For the purposes of this section, **equity instrument** has the same meaning as in NZIAS 32.
 
-agreement for the sale and purchase of property or services , amount , Commissioner , equity instrument , excepted financial arrangement , financial arrangement , financial arrangements rules , IFRS , income year , issue , NZIAS 17 , NZIAS 32
+agreement for the sale and purchase of property or services , amount , Commissioner , equity instrument , excepted financial arrangement , financial arrangement , financial arrangements rules , foreign ASAP , IFRS , income year , issue , life financial reinsurance , NZIAS 17 , NZIAS 32
 
 2004 No 35 [s EW 15B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -32074,6 +32878,10 @@ agreement for the sale and purchase of property or services , amount , Commissio
 
 - Section EW 15I: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15I(1)(b)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 140(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400319) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15I(1)(b)(iii): replaced (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15I(1)(b)(iv): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15I list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15I list of defined terms **life financial reinsurance**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 80(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736064) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15I list of defined terms **NZIAS 17**: added (with effect on 1 April 2008), on 6 October 2009, by [section 140(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400319) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15I list of defined terms **NZIAS 32**: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -32791,7 +33599,7 @@ amount , consideration , deduction , dividend , financial arrangement , IFRS , i
 
 <a id="DLM1515313"></a>
 
-#### EW 32 Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease
+#### EW 32 Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease
 
 **When this section applies**
 
@@ -32799,7 +33607,23 @@ amount , consideration , deduction , dividend , financial arrangement , IFRS , i
 
 **Value of property or services**
 
-(2) The value of the property or services is determined by applying subsections (3) to (6) in numerical order until a subsection applies.
+(2) The value of the property or services is determined by applying, as modified by [sections EW 33B](#DLM6198532), [EW 33C](#DLM6198534), and [EW 34](#DLM1515317) (which relate to certain agreements), subsections (2B) to (6) in numerical order until a subsection applies.
+
+**IFRS foreign ASAPs**
+
+(2B) If the person uses IFRSs to prepare financial statements or to report for financial arrangements, and the relevant financial arrangement is a foreign ASAP, the value of the property or services is the value under IFRS rules, modified on account of FX hedges as provided by [section EW 33B](#DLM6198532).
+
+**Future or discounted value: foreign ASAPs**
+
+(2C) If the relevant financial arrangement is a foreign ASAP, the value of the property or services is the value of the amounts paid or payable under the foreign ASAP for the property or services, but ignoring amounts that are expressly provided in the agreement as paid or payable on account of the future value, or the discounted value, or a combination of both the future and discounted values, on the rights date, of amounts paid or payable. [Section EW 33B](#DLM6198532) may apply in relation to FX hedges, and [section EW 33C](#DLM6198534) applies.
+
+**Future or discounted value: foreign ASAPs subject to 12 month ASAP**
+
+(2D) If the relevant financial arrangement is a foreign ASAP that is a 12 month ASAP, the value of the property or services is the future value, or the discounted value, or a combination of both the future and discounted values, on the rights date, of the amounts paid or payable under the 12 month ASAP for the property or services. [Section EW 33B](#DLM6198532) may apply in relation to FX hedges, and [section EW 33C](#DLM6198534) applies.
+
+**Express value: foreign ASAPs not subject to 12 month ASAP**
+
+(2E) If the relevant financial arrangement is a foreign ASAP that is not a 12 month ASAP, the value of the property or services is the value expressly provided in the agreement as paid or payable for the property or services. [Section EW 33B](#DLM6198532) may apply in relation to FX hedges, and [section EW 33C](#DLM6198534) applies.
 
 **Lowest price**
 
@@ -32824,9 +33648,35 @@ amount , consideration , deduction , dividend , financial arrangement , IFRS , i
 
 (7) This section does not apply if the agreement, option, or lease has lapsed or does not proceed.
 
-agreement for the sale and purchase of property or services , amount , Commissioner , consideration , finance lease , financial arrangement , hire purchase agreement , pay , property , right , specified option
+**Relationship with subject matter**
+
+(8) [Sections EZ 75](#DLM6199527) and [EZ 76](#DLM6199529) (which relate to some ASAPs before the 2014–15 income year) override this section.
+
+12 month ASAP , agreement for the sale and purchase of property or services , amount , Commissioner , consideration , finance lease , financial arrangement , foreign ASAP , FX hedge , hire purchase agreement , IFRS , pay , property , right , rights date , specified option
 
 2004 No 35 s [EW 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 32 heading: amended (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2): amended (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2B) heading: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2B): inserted (with effect on 1 April 2011), on 30 June 2014 (applying for a financial arrangement entered into by a person— (a) in the 2014–15 income year and later income years, unless paragraph (b) applies: (b) in an income year (the first income year) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2C) heading: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2C): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2D) heading: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2D): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2E) heading: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(2E): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(8) heading: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 81(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32(8): inserted (with effect on 1 April 2008), on 30 June 2014, by [section 81(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32 list of defined terms **12 month ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32 list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32 list of defined terms **FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32 list of defined terms **IFRS**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32 list of defined terms **rights date**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1515315"></a>
 
@@ -32843,6 +33693,78 @@ agreement for the sale and purchase of property or services , amount , Commissio
 consideration , finance lease , hire purchase agreement , hire purchase asset , pay , personal property lease asset , lessor
 
 2004 No 35 s [EW 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM6198532"></a>
+
+#### EW 33B Foreign ASAPs: designated FX hedges
+
+**When this section applies**
+
+(1) This section applies when, for a person's financial arrangement, [section EW 32(2B)](#DLM1515313) applies, and—
+
+- (a) the financial arrangement is a foreign ASAP that relates to:
+  - (i) property that is or will be depreciable property or revenue account property; or
+  - (ii) services, the sale or purchase of which, as relevant for the person, gives rise to assessable income or deductions under this Act outside of the financial arrangements rules; and
+- (b) the person holds an IFRS designated FX hedge in relation to the financial arrangement.
+
+**When this section applies**
+
+(2) This section applies when, for a person's financial arrangement, [section EW 32(2C), (2D), or (2E)](#DLM1515313) applies, and—
+
+- (a) the financial arrangement is a foreign ASAP that relates to:
+  - (i) property that is or will be depreciable property or revenue account property; or
+  - (ii) services, the sale or purchase of which, as relevant for the person, gives rise to assessable income or deductions under this Act outside of the financial arrangements rules; and
+- (b) the person has made, at the time of filing a return of income for the income year in which they enter into the financial arrangement or at the time of filing a return of income for an earlier income year, an irrevocable election in writing to apply this section to all financial arrangements for property and services described in paragraph (a)(i) and (ii); and
+- (c) the person holds a non-IFRS designated FX hedge in relation to the financial arrangement.
+
+**Value: IFRS**
+
+(3) For a financial arrangement described in subsection (1) the value under [section EW 32](#DLM1515313) of the relevant property or services is modified by the amount attributed under IFRS rules to that value on account of the relevant IFRS designated FX hedge.
+
+**Value: non-IFRS**
+
+(4) For a financial arrangement described in subsection (2) the value under [section EW 32](#DLM1515313) of the relevant property or services is modified by the amount that would be the base price adjustment for the relevant non-IFRS designated FX hedge in the absence of this section.
+
+**FX hedge amounts attributed to value: No double-counting, no separate spreading or base price adjustment**
+
+(5) When applying a spreading method to, or calculating a base price adjustment for, amounts under an IFRS designated FX hedge or a non-IFRS designated FX hedge, to the extent to which an amount is attributed to the value of the property or services under this section, that amount is excluded from the spreading method or base price adjustment.
+
+**Relationship with subject matter**
+
+(6) Sections EZ 75 and EZ 76 (which relate to some ASAPs before the 2014–15 income year) override this section.
+
+depreciable property , financial arrangement , foreign ASAP , IFRS , IFRS designated FX hedge , non-IFRS designated FX hedge , revenue account property , spreading method
+
+<details><summary>Amendment history</summary>
+
+- Section EW 33B: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 82(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736066) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6198534"></a>
+
+#### EW 33C Consideration in foreign currency: some agreements for sale and purchase
+
+**When this section applies**
+
+(1) This section applies when the consideration paid or payable under a financial arrangement to which [section EW 32(2C), (2D), or (2E)](#DLM1515313) applies is in a foreign currency.
+
+**Spot rates**
+
+(2) The spot rate on the date an amount of consideration is paid or payable is used to convert to New Zealand dollars for consideration in a foreign currency.
+
+(3) If no spot rate is available for an amount under the financial arrangement, because the amount is deferred into an income year after a person's current income year and that deferral is for a day after the person is required to file a return of income for the current income year, then the person may use for the amount—
+
+- (a) the spot rate at the end of the current income year; or
+- (b) the spot rate on the date an amount of consideration is paid or payable, if it is paid or payable within 93 days of the end of the current income year.
+
+amount , consideration , financial arrangement , income year , New Zealand , person , return of income
+
+<details><summary>Amendment history</summary>
+
+- Section EW 33C: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 82(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736066) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1515317"></a>
 
@@ -32882,15 +33804,22 @@ Commissioner , consideration , financial arrangement , income year , New Zealand
 
 **When this section applies**
 
-(1) This section applies when the value of property acquired or disposed of under a financial arrangement, or the consideration for it, is relevant in determining a person’s income or deductions under any provision of this Act that is not a financial arrangements rule.
+(1) This section applies when the value of property or services acquired or disposed of under a financial arrangement, or the consideration for it, is relevant in determining a person’s income or deductions under any provision of this Act that is not a financial arrangements rule.
 
 **Value**
 
-(2) The person is treated as having acquired or disposed of the property for a value determined by applying [section EW 32(2)](#DLM1515313).
+(2) The person is treated as having acquired or disposed of the property or services for a value determined by applying [section EW 32(2)](#DLM1515313).
 
 consideration , deduction , financial arrangement , financial arrangements rules , income , property
 
 2004 No 35 s [EW 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 35(1): amended (with effect on 1 April 2008), on 30 June 2014, by [section 83(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736071) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 35(2): amended (with effect on 1 April 2008), on 30 June 2014, by [section 83(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736071) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 ### Consideration treated as paid to person
 
@@ -34035,8 +34964,12 @@ associated person , CFC , control interest , direct control interest , foreign c
 
 - (a) any of the shares in the foreign company:
 - (b) any of the shareholder decision-making rights for the company:
-- (c) a right to receive, or to control the application of, any of the income of the company for the accounting period in which the time falls:
-- (d) a right to receive, or to control the application of, any of the value of the net assets of the company, if they are distributed.
+- (c) a right to—
+  - (i) receive any income of the company for the accounting period in which the time falls; or
+  - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
+- (d) a right to—
+  - (i) receive any of the value of the net assets of the company, if they are distributed; or
+  - (ii) have the net value of the assets, if they are distributed, dealt with in their interest or on their behalf.
 
 **Percentage of total is counted**
 
@@ -34064,6 +34997,8 @@ accounting period , available subscribed capital , control interest category , d
 
 <details><summary>Amendment history</summary>
 
+- Section EX 5(1)(c): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 84(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736072) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 5(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 84(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736072) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 5(5)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 150](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178493) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -34198,8 +35133,12 @@ CFC , control interest category , direct control interest , direct income intere
 
 - (a) any of the shares in the foreign company:
 - (b) any of the shareholder decision-making rights for the company:
-- (c) a right to receive, or to control the application of, any of the income of the company for the accounting period in which the time falls:
-- (d) a right to receive, or to control the application of, any of the value of the net assets of the company, if they are distributed.
+- (c) a right to—
+  - (i) receive any income of the company for the accounting period in which the time falls; or
+  - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
+- (d) a right to—
+  - (i) receive any of the value of the net assets of the company, if they are distributed; or
+  - (ii) have the net value of the assets, if they are distributed, dealt with in their interest or on their behalf.
 
 **Percentage of total is counted**
 
@@ -34231,6 +35170,8 @@ accounting period , available subscribed capital , CFC debentures direct income 
 
 <details><summary>Amendment history</summary>
 
+- Section EX 9(1)(c): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 85(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736073) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 9(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 85(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736073) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 9(6)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 151](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178494) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -34589,11 +35530,13 @@ amount , attributed CFC loss , income interest
 
 (1) **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in [section EX 21](#DLM1515470) using the formula—
 
-gross + arrangement.
+|  |
+| --- |
+| gross + arrangement − apportioned funding income. |
 
 **Definition of items in formula**
 
-(2) The items in the formula in subsection (1) are defined in subsections (3) and (4).
+(2) The items in the formula in subsection (1) are defined in subsections (3) to (4B).
 
 **Gross**
 
@@ -34607,7 +35550,7 @@ gross + arrangement.
   - (v) [section EX 37B](#DLM1699205):
   - (vi) [section EX 39](#DLM1515539):
 - (b) a dividend that is paid by a company resident in New Zealand to the extent to which the dividend is not fully imputed:
-- (c) an amount that is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity:
+- (c) an amount that is a deductible foreign equity distribution or a distribution for fixed-rate equity and is not a distribution from an associated non-attributing active CFC:
 - (d) a royalty of a type referred to in subsection (5):
 - (e) rent of a type referred to in subsection (6):
 - (f) income from a business of insurance or from being an insurer:
@@ -34639,6 +35582,38 @@ gross + arrangement.
   - (i) that is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
   - (ii) that is not entered in the ordinary course of a business of the CFC:
   - (iii) to the extent to which the income is from a hedging relationship, of a type referred to in NZIAS 39, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
+
+**Apportioned funding income**
+
+(4B) **Apportioned funding income** is,—
+
+- (a) if the CFC is an entity carrying on a business of banking or insurance or is directly or indirectly controlled by such an entity, zero:
+- (b) if paragraph (a) does not apply, the amount calculated using the formula—
+
+  |  |
+  | --- |
+  | funding income × funding fraction × (1 − asset fraction). |
+
+**Definition of items in formula**
+
+(4C) The items in the formula in subsection (4B)(b) are defined in subsections (4D) to (4F).
+
+**Funding income**
+
+(4D) **Funding income** is the total of the amounts in the accounting period that are included in the items gross and arrangement and relate to a financial arrangement—
+
+- (a) that provides funds for the CFC; and
+- (b) for which there is no reasonable expectation, when the CFC enters the financial arrangement or when the terms of the financial arrangement are changed, that the CFC will have from the financial arrangement amounts that would be income for the CFC exceeding in total the amounts that would be deductions for the CFC, during—
+  - (i) the period in which the CFC is party to the financial arrangement:
+  - (ii) a period predictable in advance during which the CFC is a party to the financial arrangement.
+
+**Funding fraction**
+
+(4E) **Funding fraction** is the amount given by [section EX 20C(6)](#DLM2547215) for the CFC.
+
+**Asset fraction**
+
+(4F) **Asset fraction** is the amount given by [section EX 20C(8)](#DLM2547215) for the CFC.
 
 **Attributable CFC amount: royalties**
 
@@ -34770,7 +35745,10 @@ accounting period , agreement for the sale or purchase of property or services ,
 <details><summary>Amendment history</summary>
 
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 156(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1916800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(1) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(2): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(3)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(3)(f): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 41(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691316) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20B(3)(m)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(3)(n): amended, on 29 August 2011, by [section 36(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819622) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -34778,6 +35756,16 @@ accounting period , agreement for the sale or purchase of property or services ,
 - Section EX 20B(3)(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4B) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4B): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4C) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4C): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4D) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4D): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4E) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4E): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4F) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4F): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 157(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400357) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(5)(d)(i): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(5)(d)(ii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -34820,21 +35808,14 @@ accounting period , agreement for the sale or purchase of property or services ,
 
 |  |
 | --- |
-| attributable CFC – apportioned funding income<br>– apportioned funding costs – other deductions. |
+| attributable CFC − apportioned funding costs − other deductions. |
 
 **Definition of items in formula**
 
 (3) In the formula in subsection (2),—
 
 - (a) **attributable CFC** is the CFC's attributable CFC amount for the accounting period:
-- (b) **apportioned funding income** is,—
-  - (i) if the CFC is an entity carrying on a business of banking or insurance or is directly or indirectly controlled by such an entity, zero:
-  - (ii) if subparagraph (i) does not apply, the amount calculated using the formula—
-
-  |  |
-  | --- |
-  | funding income × funding fraction × (1 – asset fraction): |
-
+- (b) *\[Repealed\]*
 - (c) **apportioned funding costs** is the amount calculated using the formula—
 
   |  |
@@ -34845,16 +35826,11 @@ accounting period , agreement for the sale or purchase of property or services ,
 
 **Definition of items in formula**
 
-(4) The items in the formulas in subsection (3)(b)(ii) and (c) are defined in subsections (5), (6), (8), (10), and (11).
+(4) The items in the formula in subsection (3)(c) are defined in subsections (6), (10), and (11).
 
 **Funding income**
 
-(5) **Funding income** is the total of the amounts in the accounting period that are included in the item **attributable CFC** and relate to a financial arrangement—
-
-- (a) that provides funds for the CFC; and
-- (b) for which there is no reasonable expectation, when the CFC enters the financial arrangement or when the terms of the financial arrangement are changed, that the CFC will have from the financial arrangement amounts that would be income for the CFC exceeding in total the amounts that would be deductions for the CFC, during—
-  - (i) the period that the CFC is a party to the financial arrangement:
-  - (ii) a period predictable in advance during which the CFC is a party to the financial arrangement.
+(5) *\[Repealed\]*
 
 **Funding fraction**
 
@@ -34866,7 +35842,7 @@ accounting period , agreement for the sale or purchase of property or services ,
 
   |  |
   | --- |
-  | funding – group funding |
+  | funding − group funding |
   | funding. |
 
 **Definition of items in formula**
@@ -34876,9 +35852,9 @@ accounting period , agreement for the sale or purchase of property or services ,
 - (a) **funding** is the total of amounts, each of which is the outstanding balance for—
   - (i) a financial arrangement to which the CFC is a party and which provides funds for the CFC:
   - (ii) a fixed rate foreign equity, or share giving a right to a deductible foreign equity distribution, issued by the CFC and held by a company that is a New Zealand resident, a CFC, or a FIF for which the interest holder uses the attributable FIF income method:
-- (b) **group funding** is the lesser of the item **funding** and the total of amounts, each of which is the outstanding balance for a financial arrangement—
-  - (i) under which the CFC provides funds to another CFC associated with the CFC under [section YB 2](#DLM1523001) (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under [section YB 2](#DLM1523001)); and
-  - (ii) that produces for the CFC an amount included in the item **arrangement** under [section EX 20B(4)](#DLM2547211).
+- (b) **group funding** is the lesser of the item funding and the total of amounts, each of which is the outstanding balance for a financial arrangement, a fixed-rate foreign equity, or a share giving a right to a deductible foreign equity distribution,—
+  - (i) under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
+  - (ii) that produces for the CFC an amount that is included in the item arrangement under section EX 20B(4) or is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity.
 
 **Asset fraction**
 
@@ -34940,19 +35916,20 @@ accounting period , attributable CFC amount , CFC , deductible foreign equity di
 <details><summary>Amendment history</summary>
 
 - Section EX 20C: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 156(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1916800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 20C(2) formula: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(2) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 87(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047346) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(3) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(3): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(3)(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 87(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047346) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(4) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(4): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(5) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(5): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(4): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 87(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047346) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20C(5) heading: repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, pursuant to [section 87(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047346) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20C(5): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 87(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047346) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(6) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(6): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7)(a)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 42(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(7)(b)(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 42(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(7)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 87(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047346) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(8) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(8): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(9) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -35020,9 +35997,9 @@ accounting period , attributable CFC amount , CFC , deductible foreign equity di
 (7) **Group funding** is—
 
 - (a) if paragraph (b) does not apply, zero; or
-- (b) if the interest holder chooses to rely on this paragraph and the item **total CFC's assets** is greater than the item **total CFC's debts**, the lesser of the item **total CFC's debts** and the total amount of outstanding balances for financial arrangements—
-  - (i) under which the CFC provides funds to another CFC that is associated with the CFC under [section YB 2](#DLM1523001) (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under [section YB 2](#DLM1523001); and
-  - (ii) which produce for the CFC an amount included in the item **arrangement** under [section EX 20B(4)](#DLM2547211).
+- (b) if the interest holder chooses to rely on this paragraph and the item **total CFC's assets** is greater than the item **total CFC's debts**, the lesser of the item **total CFC's debts** and the total of amounts, each of which is the outstanding balance for a financial arrangement, a fixed-rate foreign equity, or a share giving a right to a deductible foreign equity distribution,—
+  - (i) under which the CFC provides funds to another CFC associated with the CFC under [section YB 2](#DLM1523001) (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
+  - (ii) that produces for the CFC an amount that is included in the item arrangement under [section EX 20B(4)](#DLM2547211) or is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity.
 
 **Total CFC's assets**
 
@@ -35068,8 +36045,7 @@ accounting period , attributable FIF income method , CFC , deductible foreign eq
 - Section EX 20D(1): amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(6)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 21(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(6)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 21(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20D(7)(b)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 21(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20D(7)(b)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 25(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516228) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20D(7)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 88(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047349) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20D(9) heading: amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(9): amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(10) heading: amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -35472,7 +36448,7 @@ absolute value , accounting period , adjusted tax value , amount , annual gross 
 
 **Single test for each CFC**
 
-(4) In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in [section EX 21D](#DLM2550753) or [EX 21E](#DLM2550756), an interest holder must not use the result of a test applied to a test group that includes a CFC if the person uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
+(4) In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in [section EX 21D](#DLM2550753) or [EX 21E](#DLM2550756), an interest holder must not use the result of a test applied to a test group that includes a CFC if the person, or a member of a wholly-owned group to which the person belongs, uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
 
 accounting period , CFC , group of companies , non-attributing active CFC
 
@@ -35482,6 +36458,7 @@ accounting period , CFC , group of companies , non-attributing active CFC
 - Section EX 21B(1): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 44(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 21B(4) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 24(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324029) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21B(4): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 24(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324029) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21B(4): amended (with effect on 1 July 2009), on 30 June 2014, by [section 89](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736082) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21B list of defined terms **group of companies**: inserted (with effect on 30 June 2009), on 2 November 2012, by [section 44(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -35586,8 +36563,12 @@ accounting period , annual gross income , associated , attributable CFC amount ,
 
 (1) A person (the **interest holder**) with an interest in a CFC may choose to apply this section for the CFC as a member of a group (a **test group**) if the group consists of companies—
 
-- (a) each subject to the laws of the same country or territory and having a taxed CFC connection with the country or territory; and
-- (b) in each of which the interest holder holds an income interest of more than 50%; and
+- (a) each of which is subject to the laws of the same country or territory and—
+  - (i) has a taxed CFC connection with the country or territory:
+  - (ii) would be a non-attributing active CFC if not treated as part of a test group and would have a taxed CFC connection with the country or territory in the absence of paragraph (c) of the definition of **taxed CFC connection**; and
+- (b) in each of which an income interest of more than 50% is held by—
+  - (i) the interest holder:
+  - (ii) companies that are all members of a wholly-owned group of companies that includes the interest holder; and
 - (c) each of which is required to use the same currency under [section EX 21(4)](#DLM1515470); and
 - (d) that are consolidated for the purposes of this section—
   - (i) using like tax treatments for like transactions and for other events in similar circumstances; and
@@ -35656,17 +36637,22 @@ accounting period , annual gross income , associated , attributable CFC amount ,
 - (a) the amount of the item “attributable adjustments” in subsection (7):
 - (b) expenditure or loss that is included in the calculation of the attributable CFC amount under [section EX 20B](#DLM2547211):
 - (c) income derived from a company that would meet the requirements of subsection (1)(a) to (c) for a member of a test group with the CFC:
+- (cb) income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (1)(a)(ii):
 - (d) income from a supply that meets the requirements of [section GB 15B](#DLM2566600) (Supplies affecting default test for non-attributing active CFC).
 
-accounting period , annual gross income , associated non-attributing active CFC , attributable CFC amount , CFC , company , group of companies , income , interest , non-attributing active CFC , resident in New Zealand , royalty , taxed CFC connection
+accounting period , annual gross income , associated non-attributing active CFC , attributable CFC amount , CFC , company , fixed establishment , group of companies , income , interest , non-attributing active CFC , resident in New Zealand , royalty , taxed CFC connection , wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 162(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21D(1)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 26(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324030) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21D(1)(a): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 90(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047350) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D(1)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 90(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047350) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D(7): amended (with effect on 30 June 2009), on 7 September 2010, by [section 44](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546333) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 21D(7)(b): amended (with effect on 30 June 2009), on 7 December 2009, by [section 27(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516229) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21D(9)(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 90(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047350) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D list of defined terms **fixed establishment**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 90(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047350) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D list of defined terms **taxed CFC connection**: inserted (with effect on 1 July 2009), on 7 May 2012, by [section 26(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324030) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21D list of defined terms **wholly-owned group companies**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 90(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047350) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -35683,8 +36669,12 @@ accounting period , annual gross income , associated non-attributing active CFC 
 (2) The interest holder may choose to apply this section for the CFC as a member of a group (a **test group**) if—
 
 - (a) the group consists of companies required under the applicable accounting standard to consolidate, whether or not with companies that are not in the group; and
-- (b) each company is subject to the laws of the same country or territory and has a taxed CFC connection with the country or territory; and
-- (c) the interest holder holds an income interest of more than 50% in each company; and
+- (b) each company is subject to the laws of the same country or territory and—
+  - (i) has a taxed CFC connection with the country or territory:
+  - (ii) would be a non-attributing active CFC if not treated as part of a test group and would have a taxed CFC connection with the country or territory in the absence of paragraph (c) of the definition of **taxed CFC connection**; and
+- (c) an income interest of more than 50% is held in each company by—
+  - (i) the interest holder:
+  - (ii) companies that are all members of a wholly-owned group of companies that includes the interest holder; and
 - (d) each company has the same functional currency; and
 - (e) there are audited and consolidated financial statements that—
   - (i) include the accounts of the companies in the group, whether or not with accounts of companies that are not in the group; and
@@ -35695,7 +36685,7 @@ accounting period , annual gross income , associated non-attributing active CFC 
 (3) A CFC is a non-attributing active CFC under [section EX 21B(2)(b)](#DLM2550747) for an accounting period and an interest holder if, under subsection (4),—
 
 - (a) the amount calculated using the formula in subsection (5) is less than 0.05; and
-- (b) the amount calculated using the numerator in the formula in subsection (5) is equal to or more than zero; and
+- (b) *\[Repealed\]*
 - (c) the amount calculated using the denominator in the formula in subsection (5) is more than zero.
 
 **Application of formula**
@@ -35720,7 +36710,8 @@ accounting period , annual gross income , associated non-attributing active CFC 
   - (ii) converted between currencies under the applicable accounting standard, but ignoring exchange differences arising on a monetary item that forms part of a net investment of the CFC in a foreign operation; and
 - (g) amounts determined for a test group are—
   - (i) converted from the functional currency of the CFC to the presentation currency of the consolidated accounts for the test group using the average conversion rate for the accounting period; and
-  - (ii) otherwise converted between currencies under the applicable accounting standard.
+  - (ii) otherwise converted between currencies under the applicable accounting standard; and
+- (h) a numerator that is a negative number is treated as being zero.
 
 **Formula**
 
@@ -35747,7 +36738,10 @@ accounting period , annual gross income , associated non-attributing active CFC 
 - (f) income or loss from a financial asset, other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, in the form of—
   - (i) a change in the reported fair value of the asset:
   - (ii) a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
-  - (iii) a foreign exchange gain or loss on the asset:
+  - (iii) *\[Repealed\]*
+- (fb) a foreign exchange gain or loss on—
+  - (i) a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+  - (ii) a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 - (g) income or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
   - (i) if the instrument is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
   - (ii) if the instrument is not entered in the ordinary course of a business of the CFC:
@@ -35773,7 +36767,7 @@ accounting period , annual gross income , associated non-attributing active CFC 
 - (a) a dividend that is not included in the attributable CFC amount for the accounting period under [section EX 20B(3)(a) to (c)](#DLM2547211):
 - (b) a royalty that would be included in the attributable CFC amount for the accounting period but for [section EX 20B(5)(a) to (d)](#DLM2547211):
 - (c) rent that would be included in the attributable CFC amount for the accounting period but for [section EX 20B(7)(a) to (c)](#DLM2547211):
-- (cb) gain or loss from a financial asset that is a financial arrangement or agreement referred to in [section EX 20B(12)](#DLM2547211):
+- (cb) gain or loss from a financial asset or financial liability that is a financial arrangement or agreement referred to in [section EX 20B(12)](#DLM2547211):
 - (d) the cost of revenue account property producing an amount (the **included amount**) included in the attributable CFC amount under [section EX 20B(3)(k)](#DLM2547211) to the extent, not exceeding the included amount, to which—
   - (i) the cost would be a deduction of the CFC in the accounting period if the CFC were a resident of New Zealand; and
   - (ii) the deduction would exceed the amount of any income arising under [subpart CH](#DLM1512844) (Adjustments) relating to the deduction.
@@ -35790,7 +36784,10 @@ accounting period , annual gross income , associated non-attributing active CFC 
 - (c) a gain or loss on a financial asset, other than a derivative as defined in NZIAS 39 or a share not on revenue account, in the form of—
   - (i) a change in the reported fair value of the asset:
   - (ii) a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
-  - (iii) a foreign exchange gain or loss on the asset:
+  - (iii) *\[Repealed\]*
+- (cb) a foreign exchange gain or loss on—
+  - (i) a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+  - (ii) a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 - (d) a gain or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
   - (i) if the derivative instrument is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
   - (ii) if the derivative instrument is not entered in the ordinary course of a business of the CFC:
@@ -35817,6 +36814,7 @@ accounting period , annual gross income , associated non-attributing active CFC 
   - (i) a change in the reported fair value of the share:
   - (ii) income or loss on the derecognition, as defined in NZIAS 39, of the share:
   - (iii) a foreign exchange gain or loss on the share:
+- (db) income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (2)(b)(ii):
 - (e) income derived from another CFC that—
   - (i) is subject to the laws of the country or territory under which the CFC is liable to income tax on the CFC's income because of the CFC's domicile, residence, place of incorporation, or centre of management; and
   - (ii) is liable to tax on its income in that country or territory because of its domicile, residence, place of incorporation, or centre of management; and
@@ -35840,24 +36838,38 @@ accounting period , annual gross income , associated non-attributing active CFC 
   - (ii) preparation of the accounts with an intent to mislead:
   - (iii) incompetence of the auditor.
 
-accounting period , associated non-attributing active CFC , attributable CFC amount , CFC , company , dividend , financial arrangement , finance lease , former generally accepted accounting practice without IFRS , group of companies , IFRS , income , life insurance policy , non-attributing active CFC , operating lease , premium , revenue account property , royalty , taxed CFC connection
+accounting period , associated non-attributing active CFC , attributable CFC amount , CFC , company , dividend , finance lease , financial arrangement , financial asset , financial liability , fixed establishment , former generally accepted accounting practice without IFRS , group of companies , IFRS , income , life insurance policy , non-attributing active CFC , operating lease , premium , revenue account property , royalty , taxed CFC connection , wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
 - Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 162(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21E(2)(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 27(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(2)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 91(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(2)(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(3)(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(4)(g)(ii): amended (with effect on 30 June 2009), by [section 91(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(4)(h): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)(f)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)(fb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(7)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(7)(g)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(8)(e): added, on 29 August 2011, by [section 38](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819624) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 21E(9)(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 27(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(9)(cb): amended (with effect on 1 July 2009), on 30 June 2014, by [section 91(8)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)(a)(i): amended, on 1 April 2014, by [section 94(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(10)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 27(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(10)(c)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(9)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(10)(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(10)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)(e): amended, on 1 April 2014, by [section 94(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)(db): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(11)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(12)(f): amended, on 1 April 2014, by [section 94(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(12)(g): amended, on 1 April 2014, by [section 94(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E list of defined terms **financial asset**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 91(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E list of defined terms **financial liability**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 91(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E list of defined terms **fixed establishment**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 91(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 94(5)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E list of defined terms **taxed CFC connection**: inserted (with effect on 1 July 2009), on 7 May 2012, by [section 27(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E list of defined terms **wholly-owned group of companies**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 91(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -35883,7 +36895,8 @@ accounting period , associated non-attributing active CFC , attributable CFC amo
   - (iii) treated as being resident in Australia under all agreements between the government of Australia and the governments of other countries or territories that would be a double tax agreement if between the government of New Zealand and the government of the other country or territory; and
 - (b) the CFC's liability for income tax has not been reduced by—
   - (i) an exemption from income tax for income derived from business activities carried on outside Australia:
-  - (ii) a special allowance, relief, or exemption with respect to offshore banking units.
+  - (ii) a special allowance, relief, or exemption with respect to offshore banking units; and
+- (c) the CFC is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company.
 
 **No attributed CFC income or loss**
 
@@ -35898,6 +36911,8 @@ accounting period , attributed CFC income , attributed CFC loss , CFC , double t
 <details><summary>Amendment history</summary>
 
 - Section EX 22: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 163(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400374) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 22(1)(b)(ii): amended (with effect on 1 April 2014), on 30 June 2014, by [section 92(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047354) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 22(1)(c): inserted (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), on 30 June 2014, by [section 92(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047354) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -36339,10 +37354,11 @@ A person's rights in a FIF in an income year are not an attributing interest if,
 - (b) at all times in the year, the FIF is—
   - (i) resident in Australia; and
   - (ii) under Australian law, subject to income tax on its income or treated as part of the head company of a consolidated group subject to income tax on its income; and
-  - (iii) treated as being resident in Australia under all agreements between the Government of Australia and the governments of other territories that would be a double tax agreement if between the Government of New Zealand and the government of the other country or territory; and
+  - (iii) treated as being resident in Australia under all agreements between the Government of Australia and the governments of other countries or territories that would be a double tax agreement if between the Government of New Zealand and the government of the other country or territory; and
 - (c) the FIF's liability for income tax for the income year is not reduced by—
   - (i) an exemption from income tax for income derived from business activities carried on outside Australia:
   - (ii) a special allowance, relief, or exemption with respect to offshore banking units; and
+- (cb) the FIF is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company; and
 - (d) at all times in the year, the person is none of the following:
   - (i) a portfolio investment entity:
   - (ii) a superannuation scheme:
@@ -36356,6 +37372,8 @@ attributing interest , direct income interest , double tax agreement , FIF , gro
 
 - Section EX 35: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 29(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324033) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 35(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 46(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691327) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 35(b)(iii): amended (with effect on 1 April 2014), on 30 June 2014, by [section 93(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736086) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 35(cb): inserted (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), on 30 June 2014, by [section 93(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736086) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -36741,7 +37759,7 @@ amount , FIF income , life insurance policy , New Zealand resident , year
 
 **Commissioner’s determination overriding subsection (10)(a) to (d)**
 
-(11) Subsection (10)(a) to (d) does not apply to a share if the Commissioner determines under [section 91AAO](../1994/166-tax-administration-act-1994.md#DLM353676) of the Tax Administration Act 1994 that the share is an interest for which the fair dividend rate is available.
+(11) Subsection (10)(a) to (d) does not apply to a share if the Commissioner determines under [section 91AAO](../1994/166-tax-administration-act-1994.md#DLM353676) of the Tax Administration Act 1994 that the share is an interest for which the fair dividend rate method is available.
 
 **Meaning of gifting settlor**
 
@@ -36785,6 +37803,7 @@ accounting period , accounting profits method , amount , attributable FIF income
 - Section EX 46(10)(cb)(i): amended (with effect on 1 April 2009), on 7 December 2009, by [section 30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 173(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(11) heading: amended, on 1 April 2008, by [section 392(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(11): amended (with effect on 1 April 2008), on 30 June 2014, by [section 94](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736087) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 46(11): amended, on 1 April 2008, by [section 392(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12) heading: added, on 1 April 2008, by [section 392(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12): added, on 1 April 2008, by [section 392(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -36942,7 +37961,7 @@ net attributable FIF income or loss × income interest.
 
 **Calculation of additional FIF income or loss**
 
-(6) If the FIF itself has an income interest, calculated under subsection (4), in a foreign company for the accounting period, the person has additional FIF income or loss calculated using the formula—
+(6) If the FIF has an income interest in a foreign company for the accounting period and, as a result, the person has an indirect income interest (an **indirect attributing interest**) in the foreign company that would be an attributing interest for the person if held as a direct income interest, the person has additional FIF income or loss calculated using the formula—
 
 interest × FIF’s FIF income or loss.
 
@@ -36951,7 +37970,7 @@ interest × FIF’s FIF income or loss.
 (7) In the formula in subsection (6),—
 
 - (a) **interest** is the person’s income interest in the FIF for the period:
-- (b) **FIF’s FIF income or loss** is the FIF’s FIF income or loss calculated under the rules in [section EX 58(4) and (5)](#DLM1515684), as if—
+- (b) **FIF's FIF income or loss** is the FIF's FIF income or loss for the period from foreign companies in which the person has an indirect attributing interest, calculated under the rules in [section EX 58(4) and (5)](#DLM1515684) as if—
   - (i) the FIF were the CFC referred to; and
   - (ii) the FIF’s interest in the foreign company were an attributing interest, despite any application of [section EX 34](#DLM1515528).
 
@@ -37020,6 +38039,8 @@ accounting period , attributable FIF income method , amount , attributed CFC inc
 - Section EX 50(4C)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by [section 52(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256333) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 50(5)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(5)(c): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(6): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 95(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736088) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 50(7)(b): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 95(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736088) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 50(7B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(7B): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(7B)(a)(i): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 48(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691328) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -37072,7 +38093,9 @@ accounting period , attributable FIF income method , amount , attributed CFC inc
 
 (6) **Costs** is the total for the income year of—
 
-- (a) all expenditure, if any, that the person incurs in acquiring or increasing the interest:
+- (a) all expenditure, if any, that—
+  - (i) the person incurs in acquiring or increasing the interest:
+  - (ii) another person incurs on behalf of the person referred to in subparagraph (i) in relation to the interest:
 - (b) income tax on the income of the FIF—
   - (i) for which the person is liable under the laws of a country or territory outside New Zealand; and
   - (ii) paid by the person in the income year.
@@ -37093,6 +38116,7 @@ amount , attributing interest , calculation method , comparative value method , 
 
 - Section EX 51(4): amended, on 1 April 2008, by [section 393](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172530) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 51(5): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 176(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400390) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(6)(a): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 96(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736089) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 51(7) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 176(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400390) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 51(7): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 36(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324041) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 51(8) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 176(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400390) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -37796,6 +38820,7 @@ amount , attributing interest , calculation method , close of trading spot excha
 (1) This section applies when—
 
 - (a) a person has an income interest of 10% or more in a CFC for an accounting period under [sections EX 14 to EX 17](#DLM1515448); and
+- (ab) as a result of an income interest of the CFC in a FIF, the person has an indirect income interest (an **indirect attributing interest**) in the FIF that would be an attributing interest for the person if held as a direct income interest; and
 - (b) because [section EX 21(33)](#DLM1515470) applies, FIF income and FIF loss is not taken into account in calculating the net attributable CFC income or loss of the CFC for the period for the person.
 
 **Calculation of FIF income or loss**
@@ -37809,15 +38834,15 @@ income interest × CFC’s FIF income or loss.
 (3) In the formula,—
 
 - (a) **income interest** is the person’s income interest in the CFC for the period under [sections EX 8 to EX 13](#DLM1515428):
-- (b) **CFC’s FIF income or loss** is the CFC’s FIF income or loss for the period calculated under subsections (4) and (5).
+- (b) **CFC's FIF income or loss** is the CFC's FIF income or loss for the period, calculated under subsections (4) and (5), from FIFs in which the person has an indirect attributing interest.
 
 **Application of FIF rules to choice of method**
 
 (4) The person must—
 
 - (a) choose, under [sections EX 44 to EX 48](#DLM1515554), the calculation method for calculating the CFC’s FIF income or loss; and
-- (b) otherwise apply the calculation rules in [sections EX 44 to EX 61](#DLM1515554) as if the person directly held the attributing interest; and
-- (c) apply the FIF loss ring-fencing rules in [section DN 8](#DLM1513911) (Ring-fencing cap on deduction: attributable FIF income method) as if the person directly held the attributing interest.
+- (b) otherwise apply the calculation rules in [section EX 44 to EX 61](#DLM1515554) to the CFC and the CFC's interest in the FIF; and
+- (c) apply the FIF loss ring-fencing rules in [section DN 8](#DLM1513911) (Ring-fencing cap on deduction: attributable FIF income method) to the CFC and the CFC's interest in the FIF.
 
 **Exceptions**
 
@@ -37831,15 +38856,18 @@ income interest × CFC’s FIF income or loss.
 
 (7) The CFC's FIF income or loss does not include income from an income interest of less than 10% in a FIF if the CFC meets the requirements of a determination made by the Commissioner under [section 91AAQ](../1994/166-tax-administration-act-1994.md#DLM2468355) of the Tax Administration Act 1994.
 
-accounting period , amount , attributing interest , calculation method , CFC , company , FIF , FIF income , FIF loss , FIF rules , grey list , income interest , income year , loss
+accounting period , amount , attributing interest , calculation method , CFC , company , direct income interest , FIF , FIF income , FIF loss , FIF rules , grey list , income interest , income year , loss
 
 2004 No 35 s [EX 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EX 58(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 180(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400396) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(1)(ab): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 97(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736090) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 58(1)(b): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 39(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324044) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 58(4)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 39(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324044) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 58(3)(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by [section 97(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736090) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(4)(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by [section 97(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736090) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(4)(c): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by [section 97(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736090) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 58(5) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 39(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324044) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 58(5): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 49(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691329) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 58(6) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 180(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400396) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -37847,6 +38875,7 @@ accounting period , amount , attributing interest , calculation method , CFC , c
 - Section EX 58(7) heading: added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 42(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819626) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 58(7): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 42(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819626) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 58 list of defined terms **branch equivalent income**: repealed (with effect on 1 July 2009), on 7 May 2012, by [section 39(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324044) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 58 list of defined terms **direct income interest**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 97(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736090) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -41530,8 +42559,8 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 - (a) **limited replacement cost** is the lesser of the following:
   - (i) the amount by which the cost of the affected class exceeds the total expenditure in acquiring, before the replacement item, other replacement property linked with the affected class:
   - (ii) the amount of the expenditure on the replacement item:
-- (b) **excess** is the excess recovery for the affected property:
-- (c) **affected cost** is the total cost for the person of the affected property.
+- (b) **excess** is the excess recovery for the affected class:
+- (c) **affected cost** is the total cost for the person of the affected class.
 
 **Effect of acquiring item of replacement property if suspended recovery income from affected property in pool**
 
@@ -41618,6 +42647,8 @@ adjusted tax value , amount , assessable income , building , commercial building
 - Section EZ 23B(4): amended (with effect on 4 September 2010), on 27 February 2014, by [section 64(3)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(4)(a): amended (with effect on 4 September 2010), on 27 February 2014, by [section 64(3)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(5)(a)(i): amended (with effect on 4 September 2010), on 27 February 2014, by [section 64(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(5)(b): amended (with effect on 4 September 2010), on 30 June 2014, by [section 98(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145414) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 23B(5)(c): amended (with effect on 4 September 2010), on 30 June 2014, by [section 98(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145414) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EZ 23B(6): amended (with effect on 4 September 2010), on 27 February 2014, by [section 64(5)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(6)(a): amended (with effect on 4 September 2010), on 27 February 2014, by [section 64(5)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(6)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by [section 64(5)(c)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -42274,20 +43305,24 @@ amount , base premium for the 1998–99 premium year , discount payment date , i
 
 (2) The amount of the item **apportioned funding income** for the CFC is the sum of—
 
-- (a) an amount calculated using the formula in [section EX 20C(3)(b)(ii)](#DLM2547215) (Net attributable CFC income or loss) with—
+- (a) an amount calculated using the formula in [section EX 20B(4B)(b)](#DLM2547211) (Net attributable CFC income or loss) with—
   - (i) a value for the item **funding income** that is the amount of funding income relating to the old funding arrangements of the CFC; and
   - (ii) a value for the item **asset fraction** that is the amount of the item **cost fraction** calculated under [section EX 20D(10)](#DLM2547223):
-- (b) an amount calculated using the formula in [section EX 20C(3)(b)(ii)](#DLM2547215) with a value for the item **funding income** that is the amount of funding income relating to financial arrangements of the CFC that are not old funding arrangements.
+- (b) an amount calculated using the formula in [section EX 20B(4B)(b)](#DLM2547211) with a value for the item **funding income** that is the amount of funding income relating to financial arrangements of the CFC that are not old funding arrangements.
 
-**Relationship with section EX 20C**
+**Relationship with section EX 20B**
 
-(3) This section overrides [section EX 20C(3)(b)(ii)](#DLM2547215).
+(3) This section overrides [section EX 20B(4B)(b)](#DLM2547211).
 
 CFC , financial arrangement
 
 <details><summary>Amendment history</summary>
 
 - Section EZ 32D: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 64(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691352) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 32D(2)(a): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 99(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 32D(2)(b): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 99(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 32D(3) heading: amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 99(2)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 32D(3): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 99(2)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736091) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -43775,7 +44810,7 @@ actuarial reserves , amount , dispose , early life regime application day , inco
 
 **Financial arrangements: consideration**
 
-(3) KiwiRail Holdings Limited is treated as––
+(3) KiwiRail Holdings Limited is treated as—
 
 - (a) paying an amount of consideration, for a Railways asset that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012:
 - (b) being paid an amount of consideration, for a Railways liability that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012.
@@ -43827,7 +44862,7 @@ amount , company , deduction , income , public authority , Railways assets and l
 
 **Unexpired portion**
 
-(2) For the purposes of subsection (1), the **unexpired portion** is the unexpired portion that New Zealand Railways Corporation would have had by applying [section EA 3(4) to (7)](#DLM1514272) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating––
+(2) For the purposes of subsection (1), the **unexpired portion** is the unexpired portion that New Zealand Railways Corporation would have had by applying [section EA 3(4) to (7)](#DLM1514272) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating—
 
 - (a) 30 December 2012 as the end of an income year; and
 - (b) New Zealand Railways Corporation as a taxpayer with a deduction for the expenditure, if that expenditure is described in [section EA 3(1)](#DLM1514272).
@@ -43868,12 +44903,12 @@ deduction , income year , personal property lease payment , Railways assets and 
 
 #### EZ 68 Definitions
 
-In [sections EZ 64 to EZ 67](#DLM5505261),––
+In [sections EZ 64 to EZ 67](#DLM5505261),—
 
-**asset**––
+**asset**—
 
 - (a) means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
-- (b) includes––
+- (b) includes—
   - (i) land, including legal and equitable rights of occupation of land or buildings:
   - (ii) buildings, vehicles, plant equipment, machinery, fixtures and fittings, and legal and equitable rights in them:
   - (iii) choses in action and money:
@@ -43911,7 +44946,7 @@ asset , land , legal and equitable rights , liabilities , New Zealand , Railways
 
 **When this section applies**
 
-(1) This section applies when––
+(1) This section applies when—
 
 - (a) [section EW 15D(2)(ac) or (ad)](#DLM1629852) (IFRS financial reporting method) modifies an IFRS rule so that the person does not allocate interest for a financial arrangement for the 2014–15 income year; and
 - (b) the person has allocated, for the financial arrangement for the 2013–14 income year, an amount that the person would not be allowed to allocate if [section EW 15D(2)(ac) and (ad)](#DLM1629852) applied for the 2013–14 income year.
@@ -43925,6 +44960,99 @@ financial arrangement , IFRS , income year
 <details><summary>Amendment history</summary>
 
 - Section EZ 69: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 67(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198266) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6199527"></a>
+
+#### EZ 75 Consideration for property or services: IFRS foreign ASAPs before 2014–15 income year
+
+**When this section applies**
+
+(1) This section applies when a person uses IFRSs to prepare financial statements and to report for financial arrangements, and—
+
+- (a) the person has a financial arrangement that is a foreign ASAP (the **financial arrangement**) for which [section EW 32](#DLM1515313) (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease) applies to value the relevant property or services; and
+- (b) the person enters into the financial arrangement before the end of the 2013–14 income year; and
+- (c) for the financial arrangement, the person has filed returns of income in accordance with this section for the 2013–14 income year and every earlier income year.
+
+**Treatment**
+
+(2) The person, applying [sections 81](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) and [82](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736066) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may—
+
+- (a) treat [sections EW 32](#DLM1515313) and [EW 33B](#DLM6198532) (Foreign ASAPs: designated FX hedges) as applying to the financial arrangement for the 2013–14 income year and every earlier income year; or
+- (b) treat [section EW 32](#DLM1515313) as applying, but excluding [section EW 33B](#DLM6198532). The value of the relevant property or services under IFRS rules is modified by excluding an amount attributed under IFRS rules from the value on account of FX hedges.
+
+**Treatment: modification for spot rate revaluation**
+
+(3) Despite subsection (2), a treatment under that subsection may be modified to allow the addition and subtraction, from the value of the property or services, of amounts arising from spot rate revaluation of payments already made at the time the property or services are recognised under IFRS rules.
+
+amount , financial arrangement , foreign ASAP , FX hedge , IFRS , income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 75: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 100](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736092) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6199529"></a>
+
+#### EZ 76 Consideration for property or services: non-IFRS foreign ASAPs before 2014–15 income year
+
+**When this section applies**
+
+(1) This section applies when a person does not use IFRSs to prepare financial statements and to report for financial arrangements, and—
+
+- (a) the person has a financial arrangement that is a foreign ASAP (the **financial arrangement**) for which [section EW 32](#DLM1515313) applies to value the relevant property or services; and
+- (b) the person enters into the financial arrangement before the end of the 2013–14 income year; and
+- (c) for the financial arrangement, the person has filed returns of income in accordance with this section for the 2013–14 income year and every earlier income year.
+
+**Treatment**
+
+(2) The person, applying [sections 81](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) and [82](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736066) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may treat [sections EW 32](#DLM1515313) and [EW 33C](#DLM6198534) (which relate to certain financial arrangements) as applying to the financial arrangement for the 2013–14 income year and every earlier income year. [Section EW 33B](#DLM6198532) (Foreign ASAPs: designated FX hedges) is excluded.
+
+amount , financial arrangement , foreign ASAP , FX hedge , IFRS , income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 76: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 100](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736092) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6199555"></a>
+
+#### EZ 77 Substituting debentures repeal: transitional rules
+
+**When this section applies**
+
+(1) This section applies if a person has a substituting debenture when the application of [section 102](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736100) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (the **repealing Act**) repeals [section FA 2(5)](#DLM1516258) and a financial arrangement arises.
+
+**Substituting debenture: last day**
+
+(2) On 31 March 2015—
+
+- (a) the substituting debenture is treated as cancelled; and
+- (b) an amount equal to the debenture's outstanding principal and outstanding accrued interest is treated as paid to the holder, for the cancellation, by the debenture's issuer.
+
+**Financial arrangement: first day**
+
+(3) On 1 April 2015, the debenture's issuer and holder are treated as entering into the financial arrangement on the same terms and conditions as the debenture described in subsection (2), except that the amount of principal treated as advanced to the issuer is an amount equal to the amount described in subsection (2)(b).
+
+**Subsections (2) and (3) modified**
+
+(4) If the repeal of [section FA 2(5)](#DLM1516258) arises because a debenture that a person is party to fails to meet a requirement described in [section 102(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736100) of the repealing Act, then—
+
+- (a) subsection (2) is modified to apply on the last day of the tax year immediately before the tax year that corresponds to the income year in which the failure to meet a requirement occurs; and
+- (b) subsection (3) is modified to apply on the first day of the tax year that corresponds to the income year in which the failure to meet a requirement occurs.
+
+**Continuity**
+
+(5) A change in voting interest or market value interest that arises from the application of [section 102](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736100) of the repealing Act is ignored for the purposes of the continuity provisions.
+
+consideration , continuity provisions , financial arrangement , financial arrangements rules , income year , market value interest , substituting debenture , voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 77: inserted, on 30 June 2014, by [section 101](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736097) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -44982,13 +46110,14 @@ amount , business , herd scheme , income year , settlement of relationship prope
 
 #### FB 15 Specified livestock valued under herd scheme
 
-If specified livestock is transferred on a settlement of relationship property and the specified livestock is valued under the herd scheme by the transferor, then [sections EC 4B](#DLM5498089) and [EC 4C](#DLM5498096) apply.
+If specified livestock is transferred on a settlement of relationship property and the specified livestock is valued under the herd scheme by the transferor, then [sections EC 4B](#DLM5498089) and [EC 4C](#DLM5498096) (which relate to livestock) apply.
 
 herd scheme , settlement of relationship property , specified livestock
 
 <details><summary>Amendment history</summary>
 
 - Section FB 15: replaced (with effect on 28 March 2012), on 17 July 2013, by [section 55](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256359) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FB 15: amended, on 30 June 2014, by [section 103](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736101) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -45311,11 +46440,17 @@ close relative , net income , settlement of relationship property , tax-base pro
 (3) If the land is transferred to a person who disposes of it within 10 years of its acquisition by the deceased person, and the person derives income under any of [sections CB 9 to CB 11](#DLM1512421) and [CB 14](#DLM1512437), the cost of land to the person is—
 
 - (a) the cost of the land incurred by the deceased person; and
-- (b) all other expenditure incurred by both the person and the deceased person that relate to the land for which no deduction has been allowed.
+- (b) all other expenditure incurred by the person, the deceased person, or the administrator or executor of the deceased person, as applicable, for which no deduction has been allowed.
 
 close relative , deduction , dispose , income , land , year
 
 2004 No 35 s [FI 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FC 5(3)(b): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 104(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736102) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1516389"></a>
 
@@ -45612,7 +46747,7 @@ excess debt entity , income year , natural person , New Zealand , New Zealand ba
 
 |  |
 | --- |
-| net – attributed + net interest + depreciation + amortisation. |
+| net − attributed + net interest + depreciation + amortisation. |
 
 **Definition of items in formula**
 
@@ -45814,7 +46949,7 @@ amount , company , deduction , excess debt entity , excess debt outbound company
 
 |  |  |  |
 | --- | --- | --- |
-| net interest | × | NZ group ratio – threshold ratio |
+| net interest | × | NZ group ratio − threshold ratio |
 | NZ group ratio. |  |  |
 
 **Definition of items in formula**
@@ -46356,7 +47491,7 @@ amount , Commissioner , deduction , excess debt entity , generally accepted acco
 
 |  |
 | --- |
-| 0.06 × (risk-weighted exposures <br>– deductions from equity value). |
+| 0.06 × (risk-weighted exposures <br>− deductions from equity value). |
 
 **Definition of items in formula**
 
@@ -47742,7 +48877,7 @@ assessment , Commissioner , company , consolidated group , income tax liability 
 
 **Company leaving consolidated group**
 
-(1) In an income year in which a company leaves a consolidated group, the company’s liability under [section FM 3(5)](#DLM1516630) is removed if all the following paragraphs apply:
+(1) If a company leaves a consolidated group, the company’s liability under [section FM 3(5)](#DLM1516630) is removed if all the following paragraphs apply:
 
 - (a) if the assessment is made after the later of—
   - (i) the date on which the company is treated as leaving the consolidated group; or
@@ -47754,9 +48889,40 @@ assessment , Commissioner , company , consolidated group , income tax liability 
 
 (2) For the purposes of subsection (1)(c), the Commissioner must notify the company and the consolidated group if the discretion has been exercised.
 
-amount , assessment , Commissioner , company , consolidated group , income tax , income year , notify
+**When subsection (4) applies**
+
+(3) Subsection (4) applies when—
+
+- (a) a company in a consolidated group is treated as deriving an amount of income under [section CG 2C](#DLM6187250) or [CG 2D](#DLM6187273) (which relate to the treatment of remitted amounts when certain companies are liquidated or leave groups of companies); and
+- (b) the company—
+  - (i) for the purposes of [section CG 2C](#DLM6187250), is company A and is liquidated while still part of the consolidated group:
+  - (ii) for the purposes of [section CG 2D](#DLM6187273), is either company C or company D, and leaves the consolidated group.
+
+**Income of consolidated group**
+
+(4) The amount of income that the company is treated as deriving under [section CG 2C](#DLM6187250) or [CG 2D](#DLM6187273), as applicable, is treated as derived by the consolidated group.
+
+**Treatment of unpaid liabilities**
+
+(5) In the application of subsection (4), to the extent to which an unpaid liability was previously taken into account in determining whether an amount is income under [section CG 2C](#DLM6187250) or [CG 2D](#DLM6187273), the amount is not included in determining income under subsection (2).
+
+amount , assessment , Commissioner , company , consolidated group , income , income tax , income year , notify , pay
 
 2004 No 35 s [HB 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FM 5(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 117(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5(3) heading: inserted (with effect on 22 November 2013), on 30 June 2014, by [section 117(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5(3): inserted (with effect on 22 November 2013), on 30 June 2014, by [section 117(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5(4) heading: inserted (with effect on 22 November 2013), on 30 June 2014, by [section 117(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5(4): inserted (with effect on 22 November 2013), on 30 June 2014, by [section 117(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5(5) heading: inserted (with effect on 22 November 2013), on 30 June 2014, by [section 117(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5(5): inserted (with effect on 22 November 2013), on 30 June 2014, by [section 117(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5 list of defined terms **income**: inserted, on 30 June 2014, by [section 117(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FM 5 list of defined terms **pay**: inserted, on 30 June 2014, by [section 117(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736119) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1516636"></a>
 
@@ -49217,11 +50383,30 @@ amalgamated company , amalgamating company , amalgamation , amalgamation rules ,
 
 #### FO 5 Amalgamations and remitted liabilities
 
-[Sections CG 2](#DLM1512832) (Remitted amounts) and [DB 47](#DLM1513719) (Payments for remitted amounts) do not apply merely because an amalgamated company succeeds to a liability of an amalgamating company on an amalgamation.
+**Treatment of liabilities generally**
+
+(1) [Sections CG 2](#DLM1512832), [CG 2C](#DLM6187250) (which relate to remitted amounts) and [DB 47](#DLM1513719) (Payments for remitted amounts) do not apply merely because an amalgamated company succeeds to a liability of an amalgamating company on an amalgamation.
+
+**Treatment of liabilities on liquidation**
+
+(2) Despite subsection (1), when an amalgamating company to which [section CG 2C](#DLM6187250) applies has liabilities that are required to be assumed under [section FO 4(2)(b)](#DLM1516785), section CG 2C applies—
+
+- (a) to the amalgamated company as if it were company A; and
+- (b) in the same way to the amalgamated company that is an amalgamating company in a subsequent amalgamation; and
+- (c) from the date of the amalgamation or a subsequent amalgamation to the date on which the liabilities are met.
 
 amalgamated company , amalgamating company , amalgamation , amount
 
 2004 No 35 s [FE 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FO 5(1) heading: inserted (with effect on 22 November 2013), on 30 June 2014, by [section 118(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047362) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FO 5(1): amended (with effect on 22 November 2013), on 30 June 2014, by [section 118(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047362) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FO 5(2) heading: inserted (with effect on 22 November 2014), on 30 June 2014, by [section 118(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047362) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FO 5(2): inserted (with effect on 22 November 2014), on 30 June 2014, by [section 118(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047362) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 ### Treatment of shares, income, expenditure, and bad debts
 
@@ -51215,8 +52400,8 @@ arrangement , Commissioner , deduction , depreciation loss
 (1) This section applies when—
 
 - (a) a share in an imputation credit account (ICA) company or another company has been subject to an arrangement, including an arrangement directly or indirectly altering rights attached to the share; and
-- (b) the arrangement allows the ICA company to meet the requirements of [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
-- (c) a purpose of the arrangement is to defeat the intent and application of [section OB 41](#DLM1518791).
+- (b) the arrangement allows the ICA company to meet the requirements of [section OA 8(2), (7), and (8)](#DLM1518664) (Shareholder continuity requirements for memorandum accounts); and
+- (c) a purpose of the arrangement is to defeat the intent and application of [section OA 8(2), (7), and (8)](#DLM1518664).
 
 **Company treated as not meeting requirements**
 
@@ -51225,6 +52410,13 @@ arrangement , Commissioner , deduction , depreciation loss
 arrangement , company , imputation credit account , share
 
 2004 No 35 s [GC 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 34(1)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 119(1)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736120) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section GB 34(1)(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 119(1)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736120) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1516997"></a>
 
@@ -53203,11 +54395,20 @@ Commissioner , company , income year , notice , qualifying company , return of i
 
 **When revocation takes effect**
 
-(2) The revocation of an election takes effect at the start of the income year that the board nominates in the notice of revocation. If the board has not nominated an income year, the revocation takes effect at the start of the income year in which the notice of revocation is provided.
+(2) The revocation of an election takes effect at the later of—
+
+- (a) the start of the income year that the board nominates in the notice of registration; or
+- (b) the start of the income year in which the notice of revocation is received by the Commissioner.
 
 Commissioner , director , income year , notice
 
 2004 No 35 s [HG 3(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 31(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 121(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736121) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1517212"></a>
 
@@ -53973,7 +55174,7 @@ investments − distributions + income <br>− deductions − disallowed amount.
 
 |  |  |
 | --- | --- |
-| dividend – | FIF amount. |
+| dividend − | FIF amount. |
 
 **Definition of items in formula**
 
@@ -54967,7 +56168,7 @@ Commissioner , exempt income , foreign-sourced amount , foreign trust , income y
 (3B) Despite subsection (2), an employer is not a settlor for the purposes of the trust rules in relation to a payment made by them to the trustee of an employee share purchase agreement if—
 
 - (a) some or all of the payment is used by the trustee to acquire shares under the terms of the employee share purchase agreement; and
-- (b) an amount that is less than or equal to the payment used by the trustee would be income of an employee under [section CE 1(d)](#DLM1512779).
+- (b) an amount that is less than or equal to the payment used by the trustee would be income of an employee under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment).
 
 **Contributions to foreign superannuation scheme**
 
@@ -54992,6 +56193,7 @@ amount , assessable income , Commissioner , consolidation rules , employee , emp
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 264(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27(3B)(b): amended (with effect on 1 April 2008), on 30 June 2014, by [section 122](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736122) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section HC 27(3C) heading: inserted, on 1 April 2014, by [section 84](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198284) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27(3C): inserted, on 1 April 2014, by [section 84](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198284) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -55123,7 +56325,7 @@ agent , amount , charitable trust , Commissioner , complying trust , financial a
 
 (4) If an election under subsection (2) is not made, the trust is treated as follows:
 
-- (a) as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the date of the election:
+- (a) as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the election expiry date:
 - (b) as a non-complying trust to the extent to which a distribution consists of an amount derived by the trustee on or after the election expiry date.
 
 **Election expiry date**
@@ -55146,6 +56348,12 @@ amount , complying trust , distribution , election expiry date , foreign trust ,
 
 2004 No 35 s [HH 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section HC 30(4)(a): amended (with effect on 1 April 2008), on 30 June 2014, by [section 123](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736123) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 ### Valuation of property, trading stock, and financial arrangements
 
 <a id="DLM1517346"></a>
@@ -55156,8 +56364,12 @@ amount , complying trust , distribution , election expiry date , foreign trust ,
 
 (1) This section applies if, through a change in circumstances, an amount derived by a trustee of a trust on a day in an income year is assessable income when it would not have been assessable income had it been derived before that day. Examples of a change in circumstances are—
 
-- (a) a non-resident settlor becomes resident in New Zealand, *see* [section HC 30](#DLM1517338):
-- (b) a charitable trust loses its charitable status, *see* [section HC 13](#DLM1517283).
+- (a) a non-resident settlor becomes resident in New Zealand, *see* [section HC 30](#DLM1517338).
+- (b) *\[Repealed\]*
+
+**When this section does not apply**
+
+(1B) This section does not apply if the relevant change in circumstances is a charitable trust failing to meet the requirements to derive exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to charities). Instead, *see* [sections HR 11](#DLM6200526) and [HR 12](#DLM6200551) (which relate to non-exempt charities).
 
 **Person able to make choice**
 
@@ -55199,7 +56411,9 @@ amount , assessable income , business , charitable trust , consideration , depre
 <details><summary>Amendment history</summary>
 
 - Section HC 31(1)(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HC 31(1)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HC 31(1)(b): repealed (with effect on 14 April 2014), on 30 June 2014, by [section 124(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736124) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 31(1B) heading: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 124(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736124) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 31(1B): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 124(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736124) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -56438,10 +57652,11 @@ company , Maori authority , trustee
 
 **When election takes effect**
 
-(3) The election takes effect on the first day of—
+(3) The election takes effect on—
 
-- (a) the income year in which the person’s notice is given; or
-- (b) the next income year, if the person nominates that date in the notice.
+- (a) the first day of the income year in which the person's notice is given; or
+- (b) the first day of the next income year, if the person nominates that date in the notice; or
+- (c) the day on which the person does not comply with the person's rules contained in the register of charities under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367), if the person nominates that date in the notice.
 
 **When election no longer effective**
 
@@ -56453,6 +57668,12 @@ company , Maori authority , trustee
 Commissioner , income year , Maori authority , notice , notify
 
 2004 No 35 s [HI 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HF 11(3): replaced, on 30 June 2014, by [section 126](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047367) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1185054"></a>
 
@@ -56935,7 +58156,7 @@ investments − distributions + income <br>− deductions − disallowed amount.
 
 |  |  |
 | --- | --- |
-| dividend – | FIF amount. |
+| dividend − | FIF amount. |
 
 **Definition of items in formula**
 
@@ -57632,7 +58853,7 @@ amount , deduction , income year , limited partner
 - (f) [section CX 56C](#DLM2891827) (Distributions to investors by listed PIEs):
 - (g) [section CX 57](#DLM1513479) (Credits for investment fees):
 - (h) [section DB 53](#DLM1513736) (Attributed PIE losses of certain investors):
-- (i) [section DB 54](#DLM1513738) (Treatment of credits for investment fees):
+- (i) [section DB 54](#DLM1513738) (No deductions for fees relating to interests in multi-rate PIEs):
 - (ib) [section DB 54B](#DLM3996903) (Expenditure incurred by foreign investment PIEs):
 - (j) [sections DV 2](#DLM1514135), [DV 4](#DLM1514144), and [DV 5](#DLM1514147) (which relate to transfers of expenditure to a master superannuation fund that is a PIE).
 
@@ -57688,6 +58909,7 @@ amount , investor , investor class , multi-rate PIE , PIE , portfolio investment
 <details><summary>Amendment history</summary>
 
 - Section HM 1: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 1(2)(i): amended, on 30 June 2014, by [section 127](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736126) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section HM 1(2)(ib): inserted, on 29 August 2011, by [section 51(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819635) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 1(2B) heading: inserted, on 29 August 2011, by [section 51(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819635) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 1(2B): inserted, on 29 August 2011, by [section 51(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819635) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -61386,6 +62608,97 @@ arrangement , company , consideration , dispose , financial institution , financ
 
 </details>
 
+### Non-exempt charities: cessation of tax-exempt status
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 128](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736127) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6200526"></a>
+
+#### HR 11 Non-exempt charities: initial tax base
+
+**When this section applies**
+
+(1) This section applies on and after the day that a person ceases to meet the requirements to derive exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to charities) (the **date of cessation**).
+
+**Establishing cost of property**
+
+(2) For the purposes of this Act, for the person, the cost of premises, plant, equipment, and trading stock is the value that would be used at the date of cessation under this Act if [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) never applied.
+
+**Consideration for financial arrangements**
+
+(3) For the purposes of this Act, the consideration for a financial arrangement of the person is the value calculated using the following formula:
+
+|  |
+| --- |
+| consideration paid to person + expenditure<br>− consideration paid by person − income. |
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **consideration paid to person** is the consideration that is paid to the person before the date of cessation:
+- (b) **expenditure** is the expenditure that would have been incurred under the financial arrangements rules before the date of cessation:
+- (c) **consideration paid by person** is the consideration that is paid by the person before the date of cessation:
+- (d) **income** is the income that would have been derived under the financial arrangements rules before the date of cessation.
+
+**Prepayments**
+
+(5) For the purposes of this Act, the person is treated as having the unexpired portion of expenditure under [section EA 3](#DLM1514272) (Prepayments) and the unpaid amount under [section EA 4](#DLM1514274) (Deferred payment of employment income) that the person would have had if [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) never applied. The unexpired portion is available for deduction under [sections DB 50](#DLM1513728) and [DB 51](#DLM1513730) (which relate to deductions) in the income year that contains the date of cessation.
+
+**Information**
+
+(6) For the purpose of applying this section, the person may use information from their annual returns contained on the register of charitable entities under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367), if they have no other information that is more readily available.
+
+charitable purposes , consideration , financial arrangement , financial arrangements rules , income , tax charity , trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section HR 11: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 128](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736127) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6200551"></a>
+
+#### HR 12 Non-exempt charities: taxation of tax-exempt accumulation
+
+**When this section applies**
+
+(1) This section applies on and after the day of final decision (the **end date**).
+
+**When this section does not apply**
+
+(2) This section does not apply if the person—
+
+- (a) meets, on the day before the end date, the requirements to derive exempt income under a provision in [subpart CW](#DLM1513125) excluding [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to charities):
+- (b) is re-registered on the register of charitable entities (the **register**) under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) within 1 year of the end date.
+
+**Taxation of tax-exempt accumulation**
+
+(3) The person has an amount of income, derived on the day that is a year after the end date, equal to the greater of zero or the value of net assets that the person held on the end date, but ignoring—
+
+- (a) assets distributed or applied in the year after the end date, for charitable purposes; and
+- (b) assets distributed or applied in the year after the end date, in accordance with the person's rules contained on the register; and
+- (c) assets received from the Crown—
+  - (i) to settle a Treaty of Waitangi claim:
+  - (ii) in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463); and
+- (d) assets, other than money, gifted or left to the person when the person met the requirements to derive exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271).
+
+**Meaning of net assets**
+
+(4) In this section, **net assets** means the assets of the person held on the end date, less the liabilities of the person on the end date.
+
+day of final decision , exempt income , income , net assets
+
+<details><summary>Amendment history</summary>
+
+- Section HR 12: inserted (with effect on 14 April 2014 and applying: (a) on and after 1 April 2015, unless paragraph (b) applies; (b) on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because section 32(1)(f) of the Charities Act 2005 applies), on 30 June 2014, by [section 129(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736132) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 <a id="DLM1517678"></a>
 
 ### Subpart HZ Terminating provisions
@@ -63937,7 +65250,7 @@ available tax loss , income year , life insurer , net income , policyholder base
 
 **Wholly-owned groups choosing to use tax losses**
 
-(3) If a company that is part of a wholly-owned group of companies has a tax loss for a tax year, the wholly-owned group may use the amount of the tax loss to pay the penalty imposed on the company, notifying the Commissioner by the due date for the payment of the penalty.
+(3) If a company that is part of a wholly-owned group of companies has a tax loss for a tax year, the wholly-owned group may use the amount of the tax loss to pay the penalty imposed on the company or on another company in the group, notifying the Commissioner by the due date for the payment of the penalty.
 
 **Time of use**
 
@@ -63957,6 +65270,12 @@ available tax loss , income year , life insurer , net income , policyholder base
 amount , Commissioner , company , income tax liability , notify , pay , shortfall penalty , tax , tax loss , tax year , wholly-owned group of companies
 
 2004 No 35 s [IG 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IW 1(3): amended (with effect on 1 April 2008), on 30 June 2014, by [section 130](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736136) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1517852"></a>
 
@@ -65146,23 +66465,30 @@ absentee , company , income tax , Maori authority , public authority , trustee
 (2) The following are the entities referred to in subsection (1)(a):
 
 - (a) a society, institution, association, organisation, or trust that is not carried on for the private pecuniary profit of an individual, and whose funds are applied wholly or mainly to charitable, benevolent, philanthropic, or cultural purposes within New Zealand:
+- (ab) an entity that, but for this paragraph, no longer meets the requirements of this subsection, but only for the period starting on the day it fails to meet those requirements and ending on the later of—
+  - (i) the day the entity is removed from the register of charitable entities under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
+  - (ii) the day on which all reasonably contemplated administrative appeals and Court proceedings, including appeal rights, are finalised or exhausted in relation to the person's charitable status.
+- (ac) a community housing entity, if the gift is made in a tax year that the entity meets the requirements to derive exempt income under [section CW 42B](#DLM6191758) (Community housing trusts and companies):
 - (b) a public institution maintained exclusively for any 1 or more of the purposes within New Zealand set out in paragraph (a):
 - (bb) a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (bc) a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (c) a fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a), by a society, institution, association, organisation, or trust that is not carried on for the private pecuniary profit of an individual:
 - (d) a public fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a).
 
-charitable or other public benefit gift , charitable purpose , New Zealand , pay
+charitable or other public benefit gift , charitable purpose , community housing entity , New Zealand , pay
 
 2004 No 35 s [KC 5(1)(aa)–(cp), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section LD 3(1)(a): amended, on 27 February 2014, by [section 103](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747949) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section LD 3(2)(ab): inserted, on 30 June 2014, by [section 131(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section LD 3(2)(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 131(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3(2)(bb): inserted, on 1 July 2008, by [section 31](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328064) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LD 3(2)(bc): inserted, on 1 July 2008, by [section 31](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328064) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LD 3 list of defined terms **charitable or other public benefit**: repealed (with effect on 1 April 2008), on 2 November 2012, by [section 115(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985889) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LD 3 list of defined terms **charitable or other public benefit gift**: inserted (with effect on 1 April 2008), on 2 November 2012, by [section 115(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985889) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LD 3 list of defined terms **community housing entity**: inserted, on 30 June 2014, by [section 131(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3 list of defined terms **gift**: repealed (with effect on 1 April 2008), on 2 November 2012, by [section 115(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985889) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -66429,7 +67755,7 @@ amount , assessable income , attributing interest , FIF , FIF income , foreign i
 
 #### LJ 3 Meaning of foreign income tax
 
-For the purposes of this Part, **foreign income tax** means an amount of income tax of a foreign country.
+For the purposes of this Part, **foreign income tax** means an amount of income tax of a foreign country or territory.
 
 amount , income tax
 
@@ -66438,6 +67764,7 @@ amount , income tax
 <details><summary>Amendment history</summary>
 
 - Section LJ 3: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 337](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178634) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 3: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 132(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736138) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -66474,7 +67801,7 @@ amount , assessable income
 
 - (a) **segment** is the amount of the segment of foreign-sourced income for the income year:
 - (b) **person's deductions** is the amount of the person's deduction for the tax year corresponding to the income year that is attributable to the segment of foreign-sourced income:
-- (c) **person's net income** is the person's net income for the tax year corresponding to the income year under [section BD 4(1) to (3)](#DLM1512373) (Net income and net loss):
+- (c) **person's net income** is the person's net income for the tax year corresponding to the income year under [section BC 4(1) to (3)](#DLM1512339) (Net income and net loss):
 - (d) **notional liability** is the person's notional income tax liability for the income year under subsection (5).
 
 **When subsection (4B) applies**
@@ -66522,6 +67849,7 @@ amount , deduction , income tax , income tax liability , loss balance , net inco
 - Section LJ 5(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 101(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388841) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(3) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 101(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388841) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(3): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 101(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388841) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LJ 5(3)(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 133(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736139) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LJ 5(4) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 101(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388841) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 101(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388841) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4B) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 101(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388841) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -68064,6 +69392,12 @@ amount , income , income year , interest , land , mineral miner , mining develop
 
 ### Underlying foreign tax credits
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 June 2014, by [section 134](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736140) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 <a id="DLM1518362"></a>
 
 #### LZ 1 Low tax jurisdiction companies
@@ -68077,6 +69411,12 @@ amount , income , income year , interest , land , mineral miner , mining develop
 *\[Repealed\]*
 
 ### Credits for certain non-resident investment companies
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 June 2014, by [section 134](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736140) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1518366"></a>
 
@@ -68528,7 +69868,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 **Amounts of depreciation loss on sale of building**
 
-(5C) For the purposes of subsection (1), in relation to a building from the sale of which the person derives assessable income, an amount of depreciation loss allowed in the 2002–03 or earlier income year is not included in family scheme income. However, this subsection does not apply to an amount of depreciation loss of a business that under [section MB 4](#DLM1518465) is treated as having no net income for the purposes of calculating family scheme income.
+(5C) For the purposes of subsection (1), in relation to a building from the sale of which the person derives assessable income, an amount of depreciation loss allowed in the 2002–03 or earlier income year is not included in family scheme income. However, this subsection does not apply to an amount of depreciation loss of a business or investment activity that under [section MB 3](#DLM1518463) is treated as having no net income for the purposes of calculating family scheme income.
 
 **Refunds from main income equalisation accounts**
 
@@ -68560,6 +69900,7 @@ amount , assessable income , business , Commissioner , deduction , depreciation 
 - Section MB 1(5B): inserted, on 1 April 2008, by [section 456(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172764) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5C) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 84(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1(5C): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 84(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1(5C): amended (with effect on 1 April 2011), on 30 June 2014, by [section 135](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736141) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section MB 1(5D) heading: inserted, on 1 April 2011, by [section 111(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(5D): inserted, on 1 April 2011, by [section 111(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(6) heading: repealed, on 1 April 2011, pursuant to [section 111(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -68678,7 +70019,7 @@ business , deduction , family scheme income , income , income year , investment 
 
 (6) In the formula in subsection (5),—
 
-- (a) **dependent child interest** is the total percentage voting interests for the company held, on the last day of the company's income year, by––
+- (a) **dependent child interest** is the total percentage voting interests for the company held, on the last day of the company's income year, by—
   - (i) the person's dependent children:
   - (ii) dependent children of the person's spouse, civil union partner, or de facto partner:
 - (b) **relevant major shareholders** is the total number of the following people who are major shareholders of the company on the last day of the company's income year:
@@ -68845,7 +70186,7 @@ amount , beneficiary income , company , dividend , exempt income , family scheme
 (2) The person's family scheme income for the income year includes an amount equal to the total for the person and the income year of amounts, each of which is—
 
 - (a) the amount by which the employment income of the person would be greater in the absence of a benefit referred to in subsection (1)(a):
-- (b) the value, including fringe benefit tax, of a fringe benefit provided to the person under a short-term charge facility referred to in subsection (1)(b), if the total value of such fringe benefits, not including fringe benefit tax, provided in the income year is more than the lesser for the income year of—
+- (b) the value, including fringe benefit tax, of a benefit provided to the person under a short-term charge facility referred to in subsection (1)(b), if the total value of such benefits, not including fringe benefit tax, provided in the income year is more than the lesser for the income year of—
   - (i) 5% of the employee's salary or wages:
   - (ii) $1,200.
 
@@ -68854,6 +70195,8 @@ amount , employee , employer , employment , employment income , family scheme in
 <details><summary>Amendment history</summary>
 
 - Section MB 7B: inserted, on 1 April 2014, by [section 76](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256381) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section MB 7B(2)(b): amended (with effect on 1 April 2014), on 30 June 2014, by [section 136(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736142) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section MB 7B(2)(b): amended (with effect on 1 April 2014), on 30 June 2014, by [section 136(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736142) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -86653,7 +87996,8 @@ amount , pay , resident passive income , RWT rules
 - (g) interest paid to an intermediary—
   - (i) by a client in relation to the operation of a tax pooling account; or
   - (ii) by the Commissioner under [section RP 18](#DLM1520539) (Deposits in tax pooling accounts):
-- (h) interest payable under [section 120D](../1994/166-tax-administration-act-1994.md#DLM355139) or [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994.
+- (h) interest payable under [section 120D](../1994/166-tax-administration-act-1994.md#DLM355139) or [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994:
+- (i) interest arising because [section EI 2](#DLM1515059) (Interest from inflation-indexed instruments) applies to an inflation-indexed instrument.
 
 **Inclusions in interest**
 
@@ -86697,7 +88041,7 @@ amount , pay , resident passive income , RWT rules
 
 (8) The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income. There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-amount , attributed repatriation , beneficiary , beneficiary income , building society , combined imputation and FDP ratio , Commissioner , company , dividend , excluded income , exempt income , exempt interest , friendly society , FDP ratio , group investment fund , group of companies , imputation ratio , interest , New Zealand , non-cash dividend , non-resident , non-resident passive income , pay , portfolio investment entity , replacement payment , resident passive income , RWT , RWT exemption certificate , RWT proxy , RWT substitution payment , share , share-lending arrangement , source in New Zealand , tax pooling account , taxable Maori authority distribution , trustee , unit trust , withdrawable share
+amount , attributed repatriation , beneficiary , beneficiary income , building society , combined imputation and FDP ratio , Commissioner , company , dividend , excluded income , exempt income , exempt interest , friendly society , FDP ratio , group investment fund , group of companies , imputation ratio inflation-indexed instrument, interest , New Zealand , non-cash dividend , non-resident , non-resident passive income , pay , portfolio investment entity , replacement payment , resident passive income , RWT , RWT exemption certificate , RWT proxy , RWT substitution payment , share , share-lending arrangement , source in New Zealand , tax pooling account , taxable Maori authority distribution , trustee , unit trust , withdrawable share
 
 2004 No 35 s [NF 1(2), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -86706,6 +88050,8 @@ amount , attributed repatriation , beneficiary , beneficiary income , building s
 - Section RE 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 525(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178713) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2(1)(c): amended, on 1 April 2008, by [section 542(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(3)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 525(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178713) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RE 2(3)(h): amended, on 30 June 2014, by [section 140(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736146) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section RE 2(3)(i): inserted, on 30 June 2014, by [section 140(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736146) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2(5)(a)(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 127(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324148) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 44(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2(5)(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 146(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691368) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -86725,6 +88071,7 @@ amount , attributed repatriation , beneficiary , beneficiary income , building s
 - Section RE 2 list of defined terms **FDP ratio**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms **group investment fund**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms **imputation ratio**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 140(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736146) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2 list of defined terms **non-cash dividend**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms **portfolio investment entity**: inserted (with effect from 1 April 2008), on 29 May 2008, by [section 44(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2 list of defined terms **resident in New Zealand**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 525(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178713) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87171,8 +88518,8 @@ amount , amount of tax , Commissioner , company , dividend , FDP credit , foreig
 
 |  |  |  |
 | --- | --- | --- |
-| (tax rate × dividend paid) | − | tax paid or credit attached. |
-| 1 − tax rate |  |  |
+| tax rate × dividend paid | − | tax paid or credit attached. |
+| (1 − tax rate) |  |  |
 
 **Definition of items in formula**
 
@@ -87197,6 +88544,7 @@ amount , amount of tax , bonus issue in lieu , Commissioner , company , FDP cred
 
 - Section RE 14 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by [section 147(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 14(1): replaced (with effect on 1 October 2012), on 2 November 2012, by [section 147(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RE 14(2) formula: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 141(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736147) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 14(3)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 14 list of defined terms **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 147(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -87354,6 +88702,55 @@ amount , amount of tax , dividend , pay , resident passive income , RWT proxy
 
 - Section RE 18(2)(a) **tax rate**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 116(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955179) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 18(2)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM6201310"></a>
+
+#### RE 18B Capital value increase under inflation-indexed instruments: RWT cap
+
+(1) For an interest payment under an inflation-indexed instrument, the payer is obliged, in addition to withholding under [section RE 12](#DLM1520225), to withhold and pay to the Commissioner the lesser of the following amounts of tax:
+
+- (a) the net amount of the interest payment (the **current coupon payment**) remaining after the withholding of RWT under [section RE 12](#DLM1520225):
+- (b) the amount given by the formula in subsection (2).
+
+**Formula for subsection (1)(b)**
+
+(2) The formula for the purposes of subsection (1)(b) is:
+
+|  |
+| --- |
+| CV increase × tax rate. |
+
+**Definition of items in formula in subsection (2)**
+
+(3) In the formula in subsection (2),—
+
+- (a) **CV increase** is the amount calculated under the formula in subsection (4), if it is positive:
+- (b) **tax rate** is the basic rate set out in [schedule 1](#DLM1523192), part D, clause 3 or 4 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+
+**Formula for subsection (3)(a)**
+
+(4) The formula for the purposes of subsection (3)(a) is:
+
+|  |
+| --- |
+| CV current coupon payment<br>− CV previous coupon payment. |
+
+**Definition of items in formula in subsection (4)**
+
+(5) In the formula in subsection (4),—
+
+- (a) **CV current coupon payment** is an amount that is or will be payable for the money lent under the instrument, to the extent to which the amount has accrued at the time of the current coupon payment and the amount is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand:
+- (b) **CV previous coupon payment** is—
+  - (i) an amount that is or will be payable for the money lent under the instrument, to the extent to which the amount has accrued at the time of the interest payment before the current coupon payment and the amount is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand; or
+  - (ii) the face value of the instrument, if there has been no interest payment before the current coupon payment.
+
+amount inflation-indexed instrument, interest , money lent , pay
+
+<details><summary>Amendment history</summary>
+
+- Section RE 18B: inserted, on 30 June 2014, by [section 142](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736149) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -87747,12 +89144,19 @@ amount , non-resident passive income , NRWT rules , pay
 - (c) an investment society dividend when the non-resident is not engaged in business in New Zealand through a fixed establishment in New Zealand:
 - (d) interest when the non-resident is not engaged in business in New Zealand through a fixed establishment in New Zealand.
 
+**Inclusion: Capital value increase under inflation-indexed instruments**
+
+(1B) **Non-resident passive income** includes an amount, arising at the time of a relevant coupon payment (the **current coupon payment**) equal to the amount given by the formula in [section RE 18B(4)](#DLM6201310) (Capital value increase under inflation-indexed instruments: RWT cap) in relation to the current coupon payment, if that current coupon payment is—
+
+- (a) non-resident passive income under subsection (1); and
+- (b) in relation to an inflation-indexed instrument.
+
 **Exclusions**
 
 (2) The following amounts derived by a non-resident are excluded from non-resident passive income:
 
 - (a) an amount of exempt income:
-- (b) *\[Repealed\]*
+- (b) interest arising because [section EI 2](#DLM1515059) (Interest from inflation-indexed instruments) applies to an inflation-indexed instrument:
 - (c) an amount of excluded income under [sections CX 56B](#DLM2891825) and [CX 56C](#DLM2891827) (which relate to attributed PIE income), as applicable.
 
 **When subsection (4) applies**
@@ -87787,7 +89191,7 @@ amount , non-resident passive income , NRWT rules , pay
 
 (8) For interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994, NRWT withheld by the Commissioner is treated as paid on the date it is withheld. [Sections 50](../1994/166-tax-administration-act-1994.md#DLM351552), [55](../1994/166-tax-administration-act-1994.md#DLM351587), [100](../1994/166-tax-administration-act-1994.md#DLM354615), and [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of that Act do not apply to the Commissioner and that interest, but the other provisions of the NRWT rules do apply.
 
-amount , amount of tax , associated person , business , Commissioner , company , dividend , excluded income , exempt income , filing taxpayer , financial arrangements rules , fixed establishment , income , income tax liability , interest , investment society dividend , life insurer , New Zealand , non-resident , non-resident passive income , NRWT , NRWT rules , pay , resident in New Zealand , royalty , schedular income , schedular income tax liability , source in New Zealand, tax year
+amount , amount of tax , associated person , business , Commissioner , company , dividend , excluded income , exempt income , filing taxpayer , financial arrangements rules , fixed establishment , income , income tax liability inflation-indexed instrument, interest , investment society dividend , life insurer , New Zealand , non-resident , non-resident passive income , NRWT , NRWT rules , pay , resident in New Zealand , royalty , schedular income , schedular income tax liability , source in New Zealand, tax year
 
 2004 No 35 ss [NG 1(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -87795,13 +89199,16 @@ amount , amount of tax , associated person , business , Commissioner , company ,
 
 - Section RF 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 531(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(1): amended, on 21 December 2010, by [section 130(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RF 2(2)(b): repealed, on 2 November 2012, by [section 149](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985919) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RF 2(1B) heading: inserted, on 30 June 2014, by [section 143(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736154) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section RF 2(1B): inserted, on 30 June 2014, by [section 143(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736154) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section RF 2(2)(b): replaced, on 30 June 2014, by [section 143(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736154) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RF 2(2)(c): added (with effect on 1 April 2008), on 6 October 2009, by [section 531(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 130(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2(2)(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 531(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 531(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 130(3)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2 list of defined terms **excluded income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 531(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2 list of defined terms **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 143(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736154) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RF 2 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 130(3)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -90611,6 +92018,16 @@ amount of tax , Commissioner , imputation credit , income year , life insurer , 
 
 In this Act, unless the context requires otherwise,—
 
+**12 month ASAP**—
+
+- (a) means an agreement for the sale and purchase of property or services (ASAP) for which an amount paid or payable for property or services is pre-paid (the **prepayment**) by reference to the rights date, and the prepayment is paid 12 months or more before the rights date, except if the prepayment is only—
+  - (i) a payment for progress made on either making or constructing property, or providing services:
+  - (ii) a deposit for property or services paid within the first 3 months of the ASAP that, when aggregated with all other deposits paid within those first 3 months, totals 10% or less of the amount paid or payable for property or services; and
+- (b) means an ASAP for which an amount paid or payable for property or services is delayed (the **deferment**) and the deferment is paid 12 months or more after the rights date, except if the deferment is only—
+  - (i) an earnout amount based on business performance after the sale and purchase of property or services:
+  - (ii) an adjustment to the amount paid or payable for the property or service under a warranty:
+  - (iii) an adjustment to the amount paid or payable for the property or service on account of working capital
+
 **1973 version provisions**
 
 **1988 version provisions**
@@ -91065,6 +92482,8 @@ In this Act, unless the context requires otherwise,—
 
 **cancellation**, for a company and for a share, means the acquisition, redemption, or other cancellation of the whole share by the company, including on the liquidation of a company, and when a stapled debt security ceases to be a share
 
+**Canterbury earthquakes** is defined in [section CZ 29(5)](#DLM6193211) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
+
 **capital contribution**—
 
 - (a) in [sections CG 8](#DLM3019315), [DB 64](#DLM3019326), and [EE 48](#DLM1514660) (which relate to capital contributions), means an amount that—
@@ -91075,7 +92494,7 @@ In this Act, unless the context requires otherwise,—
   - (v) if the agreement is a contract of insurance, indemnity, or compensation, is paid in relation to an interruption or impairment of business activities:
 - (b) is defined in [section HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
-**capital contribution property** means, for a recipient of an amount,––
+**capital contribution property** means, for a recipient of an amount,—
 
 - (a) depreciable property owned or to be acquired by the recipient:
 - (b) an improvement for which expenditure is or would be deductible for the recipient under [section DO 4](#DLM1513921), [DO 11](#DLM1513965), [DO 12](#DLM1513968), or [DO 13](#DLM1513973) (which relate to farming, horticultural, aquacultural, and forestry improvements):
@@ -91122,6 +92541,9 @@ In this Act, unless the context requires otherwise,—
 - (a) means, for a quarter or an income year, an association, fund, institution, organisation, society, or trust to which [section LD 3(2)](#DLM1518022) (Meaning of charitable or other public benefit gift) or [schedule 32](#DLM1523393) (Recipients of charitable or other public benefit gifts) applies—
   - (i) in the quarter; or
   - (ii) in the income year, if fringe benefit tax is payable on an income year basis under [section RD 60](#DLM1520129) (Close company option); and
+- (ab) includes a person who has been removed from the register of charitable entities (the **register**) under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367), but only for the period starting on the day the person is registered on the register and ending on the earlier of the last day of the following periods:
+  - (i) the quarter, or income year if [section RD 60](#DLM1520129) (Close company option) applies, in which the person does not comply with their rules contained in the register:
+  - (ii) the quarter, or income year if [section RD 60](#DLM1520129) applies, in which the day of final decision falls; and
 - (b) does not include a local authority, a public authority, or a university
 
 **charitable purpose** includes every charitable purpose, whether it relates to the relief of poverty, the advancement of education or religion, or any other matter beneficial to the community, and—
@@ -91255,6 +92677,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) means the British Commonwealth of Nations; and
 - (b) includes every territory for whose international relations the Government of any country of the Commonwealth is responsible
+
+**community housing entity** is defined in [section CW 42B](#DLM6191758) (Community housing trusts and companies)
 
 **community trust** is defined in [section 4](../1999/54-community-trusts-act-1999.md#DLM25289) of the Community Trusts Act 1999
 
@@ -91552,6 +92976,11 @@ In this Act, unless the context requires otherwise,—
 - (c) is defined in [section EH 79](#DLM1515040) (Other definitions) for the purposes of the thinning operations income equalisation scheme
 
 **day** is defined in [section RD 30(2)](#DLM1520017) (Private use of motor vehicle: 24-hour period) for the purposes of [section RD 29](#DLM1520008) (Private use of motor vehicle: formulas)
+
+**day of final decision** means the later of—
+
+- (a) the day the relevant person is removed from the register of charitable entities under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
+- (b) the day on which all reasonably contemplated administrative appeals and court proceedings, including appeal rights, are finalised or exhausted in relation to the person's charitable status
 
 **de facto partner** means a person who is party to a de facto relationship
 
@@ -92262,6 +93691,8 @@ In this Act, unless the context requires otherwise,—
 - (e) has interests in financial arrangements only for the sole purpose of carrying out the company's or trustees' operations described in paragraph (d)(i) or (ii); and
 - (f) has financial statements that are prepared using IFRSs and are audited
 
+**financial liability** has the same meaning as in NZIAS 32
+
 **financial risk** is defined in [section EY 12](#DLM1515800) (Meaning of life reinsurance)
 
 **financial statements** is defined in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013, but the references in that definition to an entity and to a reporting entity are to be read as references to a person
@@ -92364,6 +93795,8 @@ In this Act, unless the context requires otherwise,—
 **flat-owning company** is defined in [section CD 31(2)](#DLM1512643) (Flat-owning companies) for the purposes of that section, [section HA 6](#DLM1517141) (Corporate requirements), and the definition of **look-through company**
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
+**foreign ASAP** means a financial arrangement that is an agreement for the sale and purchase of property or services and, at the time the ASAP is entered into 50% or more of the consideration in New Zealand dollars is in a foreign currency, measured using spot rates at that time
 
 **foreign attributed income** means a company’s income for the income year that is—
 
@@ -92521,6 +93954,8 @@ In this Act, unless the context requires otherwise,—
 
 **futures contract** means a forward contract traded on a recognised futures exchange
 
+**FX hedge** means a financial arrangement that is a hedge of foreign exchange risk
+
 **gaming-machine gambling** means class 4 gambling, as defined in [section 30](../2003/51-gambling-act-2003.md#DLM208267) of the Gambling Act 2003, that utilises or involves a gaming machine
 
 **gaming-machine operator’s licence** means a class 4 operator’s licence as defined in [section 4](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
@@ -92601,6 +94036,8 @@ In this Act, unless the context requires otherwise,—
   - (iii) includes the term that the liability of the borrower may be wholly or partly remitted; or
 - (b) that is made by the Rural Banking and Finance Corporation of New Zealand as an irrigation suspensory loan and designated as such; or
 - (c) that is made by the Rural Banking and Finance Corporation of New Zealand as a West Coast drainage suspensory loan and designated as such
+
+**greater Christchurch** is defined in [section CZ 29(5)](#DLM6193211) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
 
 **grey list** means the list of countries in [schedule 24, part A](#DLM1523376) (International tax rules: grey list countries)
 
@@ -92695,7 +94132,7 @@ In this Act, unless the context requires otherwise,—
 **hire purchase agreement**—
 
 - (a) means—
-  - (i) an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid:
+  - (i) an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments:
   - (ii) an agreement for the purchase of goods by instalment payments, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid; and
 - (b) includes an agreement to sell goods at retail under which—
   - (i) the buyer grants security over the goods to the seller for some or all of the purchase price; and
@@ -92703,7 +94140,7 @@ In this Act, unless the context requires otherwise,—
 - (c) includes a sale and loan arrangement under which—
   - (i) a person lends money on the security of goods that have been bought or are to be bought at retail if some or all of the purchase price is paid out of the proceeds of the loan; and
   - (ii) the loan is made by the seller or by a third party, arranged by the seller, who is engaged in the business of lending money or who habitually lends money in the course of the third party’s business, in which case the arrangement is a hire purchase agreement made at the time the loan is made; and
-- (d) does not include an agreement under which property in the goods passes absolutely to the person who agrees to purchase them at the time of the agreement or on or at any time before delivery of the goods, unless the agreement is of a kind described in paragraph (a) or (b); and
+- (d) does not include an agreement under which property in the goods passes absolutely to the person who agrees to purchase them at the time of the agreement or on or at any time before delivery of the goods, unless the agreement is of a kind described in paragraph (a)(i) or (a)(ii); and
 - (e) does not include an agreement made otherwise than at retail; and
 - (f) does not include an agreement to the extent to which the property that is the subject of the agreement is livestock or bloodstock
 
@@ -92746,6 +94183,8 @@ In this Act, unless the context requires otherwise,—
 **IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and as amended from time to time or an equivalent standard issued in its place
 
 **IFRS 4** means the IFRS, numbered NZ IFRS 4, that relates to insurance contracts
+
+**IFRS designated FX hedge** means a FX hedge that is designated, under IFRS rules, as a hedge for a foreign ASAP for which [section EW 32(2B)](#DLM1515313) (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease) applies
 
 **IFRSE** means an International Financial Reporting Standard approved by the International Accounting Standards Board, as amended from time to time
 
@@ -92846,6 +94285,8 @@ In this Act, unless the context requires otherwise,—
 **indirect income interest** is defined in [section EX 10](#DLM1515434) (Indirect income interests)
 
 **industry research co-operative**
+
+**inflation-indexed instrument** means an instrument under which a person lends money and an amount payable for the money lent is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand
 
 **initial period** is defined in [section FZ 3(4)](#DLM1516848) (Income of lessor under specified lease) for the purposes of that section
 
@@ -92969,7 +94410,7 @@ In this Act, unless the context requires otherwise,—
 
 **investor class**, for a portfolio investment entity, is defined in [section HM 5](#DLM2888712) (What is an investor class?)
 
-**investor interest**,––
+**investor interest**,—
 
 - (a) for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity's investments:
 - (b) is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
@@ -93530,6 +94971,8 @@ In this Act, unless the context requires otherwise,—
 
 **Minister** means the Minister of Finance
 
+**minister of religion** is defined in section CE 1E(6) (Exception: accommodation provided to ministers of religion) for the purposes of that section
+
 **minor** is defined in [section HC 35(3)](#DLM1517360) (Beneficiary income of minors) for the purposes of that section and [sections HC 36](#DLM1517363), [HC 37](#DLM1517375), [LE 4](#DLM1518036), and [LF 2](#DLM1518068) (which relate to beneficiary minors)
 
 **mixed-ownership enterprise** means an entity specified in schedule 36, [part B](#DLM4581500) (Government enterprises)
@@ -93599,7 +95042,9 @@ In this Act, unless the context requires otherwise,—
 - (j) an ecosystem:
 - (k) a right to or interest in an item referred to in any of the preceding paragraphs
 
-**net asset balance** is defined in [section DG 11(7)](#DLM5494531) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
+**net asset balance** is defined in [section DG 11(7)](#DLM5494531) (Interest expenditure: close companies) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
+
+**net assets** is defined in [section HR 12](#DLM6200551) (Non-exempt charities: taxation of tax-exempt accumulation) for the purposes of that section
 
 **net attributable CFC income**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under [section EX 20C(1)(a)](#DLM2547215) (Net attributable CFC income or loss)
 
@@ -93735,6 +95180,12 @@ In this Act, unless the context requires otherwise,—
   - (iii) the Commissioner is prohibited from sending them an income statement for a tax year; or
 - (b) a person whose only income having a source in New Zealand is schedular payments derived in the person's capacity as a non-resident entertainer and who chooses not to file a return for the relevant tax year; or
 - (c) a person who, in the relevant tax year, derives only non-resident passive income to which [section RB 3](#DLM1519791) (Schedular income tax liability for filing taxpayers for non-resident passive income) applies
+
+**non-IFRS designated FX hedge** means a forward contract for the sale or purchase of foreign currency—
+
+- (a) for which a person uses *Determination G14B: forward contracts for foreign exchange and commodities: an expected value approach* under the financial arrangements rules; and
+- (b) entered into by the person after the start of the first income year for which an election described in [section EW 33B(2)(b)](#DLM6198532) (Foreign ASAPs: designated FX hedges) applies; and
+- (c) entered into by the person for the sole purpose of hedging the foreign exchange risk of a foreign ASAP for which [section EW 32(2C), (2D), or (2E)](#DLM1515313) applies, and the person enters into the foreign ASAP after the start of the first income year for which an election described in [section EW 33B(2)(b)](#DLM6198532) applies
 
 **non-integral fee** means a fee or transaction cost that, for the purposes of financial reporting under IFRSs, is not an integral part of the effective interest rate of a financial arrangement
 
@@ -94556,6 +96007,10 @@ In this Act, unless the context requires otherwise,—
 
 **ratio instalment date** means an instalment date of a person who uses a GST ratio for a tax year, and is an instalment date for a payment in relation to which no amount of use of money interest or penalties apply other than a late payment penalty or a shortfall penalty
 
+**real property** includes a permit as defined in the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535)
+
+**rebuilding** is defined in [section CZ 29(5)](#DLM6193211) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
+
 **recognised exchange**, at any time,—
 
 - (a) means a recognised exchange market in New Zealand or anywhere else in the world that at the time has the features described in paragraphs (c) to (e); and
@@ -94570,12 +96025,14 @@ In this Act, unless the context requires otherwise,—
   - (v) any significant barriers to entry to the market; and
   - (vi) any discrimination on the basis of quantity bought and sold unless based on the risks involved, the transaction costs, or economies of scale
 
-**recognised seasonal employment scheme** means the recognised seasonal employer policy published by the Department of Labour under [section 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987
+**recognised seasonal employment scheme** means the recognised seasonal employer scheme described in immigration instructions certified under [section 22(1)](../2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009
 
 **recourse property** is defined in—
 
 - (a) [section HB 11(12)](#DLM3678210) (Limitation on deductions by persons with interests in look-through companies) for the purposes of that section:
 - (b) [section HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+
+**recovery** is defined in [section CZ 29(5)](#DLM6193211) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
 
 **redemption payment** means the amount by which a payment made on the redemption of a commercial bill by the person who issued it is more than the money lent to the person, **issue**, in this definition, having the meaning given to it by [section 2](../1908/15-bills-of-exchange-act-1908.md#DLM137816) of the Bills of Exchange Act 1908
 
@@ -94803,6 +96260,8 @@ In this Act, unless the context requires otherwise,—
 **right in the specified property** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
 **right to take timber** includes an easement or licence or right of taking profits or produce from the land to the extent to which the easement, licence, or right relates to timber
+
+**rights date** means, for an agreement for the sale and purchase of property or services, the date on which the first right in the property is transferred or the services are provided
 
 **ring-fenced tax loss** means an amount referred to in [section IA 7](#DLM1517705) (Restrictions relating to ring-fenced tax losses)
 
@@ -95734,6 +97193,7 @@ In this Act, unless the context requires otherwise,—
 
 <details><summary>Amendment history</summary>
 
+- Section YA 1 **12 month ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **1973 version provisions**: repealed, on 1 April 2010, by [section 557(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **1988 version provisions**: repealed, on 1 April 2010, by [section 557(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **1990 version provisions**: repealed, on 1 April 2010, by [section 557(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95791,6 +97251,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **Canterbury earthquakes**: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 144(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **capital contribution**: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 96(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **capital contribution** paragraph (a)(i): amended (with effect on 1 October 2010), on 2 November 2012, by [section 154(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **capital contribution** paragraph (a)(iii): replaced (with effect on 1 April 2013), on 17 July 2013, by [section 98(8)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -95801,6 +97262,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **charitable or other public benefit gift**: amended (with effect on 1 April 2008), on 7 September 2010, by [section 117(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **charitable or other public benefit gift**: amended, on 6 January 2010, by [section 557(26)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by [section 550(7)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **charitable organisation** paragraph (ab): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years, and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that section 144(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 applies for the relevant income year), on 30 June 2014, by [section 144(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **charitable purpose** paragraph (b)(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **child**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -95813,6 +97275,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **commercial building**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **commercial fit-out**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **commercial production**: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **community housing entity**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(7)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **company** paragraph (ab): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -95853,6 +97316,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **CTRA**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **current accounting year**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(38)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **day of final decision**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(8)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **debt value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(12)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **deductible foreign equity distribution**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(40)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95953,6 +97417,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **financial institution special purpose vehicle**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 117(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **financial institution special purpose vehicle** paragraph (c): substituted, on 21 December 2010, by [section 132(17)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **financial institution special purpose vehicle** paragraph (d)(ii): amended, on 21 December 2010, by [section 132(17)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **financial liability**: inserted, on 30 June 2014, by [section 144(14)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **financial risk**: inserted, on 1 July 2010, by [section 557(72)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **financially independent** paragraph (c): amended, on 15 July 2013, by [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -95969,6 +97434,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fixed-rate share** paragraph (i): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **flat-owning company**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(14)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section YA 1 **foreign ASAP**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 144(16)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **foreign attributed income** paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(19)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign attributed loss offsets**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(20)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign corporate limited partnership**: inserted, on 1 April 2008, by [section 23(6)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -95998,6 +97464,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(21)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2013, by [section 154(18)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **FX hedge**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 144(18)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 117(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by [section 23(7)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -96007,6 +97474,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **grandparenting income year**: inserted, on 1 April 2011, by [section 132(19)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **grandparenting start day**: inserted, on 1 July 2010, by [section 557(87)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **greater Christchurch**: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 144(19)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **grey list company**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(88)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **grey list dividend**: repealed (with effect on 30 June 2008), on 6 October 2009, by [section 557(89)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **group life master policy**: inserted, on 1 July 2010, by [section 557(90)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -96014,6 +97482,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **guarantor**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(20)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **guarantor**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(19)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **hedge** and **hedging**: inserted, on 17 July 2013, by [section 98(19)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **hire purchase agreement** paragraph (a)(i): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2008 to the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill, and relating to the application of the Goods and Services Tax Act 1985 to hire purchase agreements, and relying on the provisions of the definition of **hire purchase agreement** as it was before the amendment made by section 144(20) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014), on 30 June 2014, by [section 144(20)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **hire purchase agreement** paragraph (d): amended, on 30 June 2014, by [section 144(21)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **holding company** paragraph (b): repealed, on 1 April 2014, by [section 127(12)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **home**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -96026,6 +97496,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **IFRS**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(22)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **IFRSE**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(94)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **income derived from New Zealand**: repealed, on 21 December 2010, by [section 132(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -96044,6 +97515,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **income-tested benefit** paragraph (i): inserted, on 20 August 2012, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section YA 1 **independent living**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(21)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 144(23)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -96152,6 +97624,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **mining rehabilitation expenditure**: inserted, on 1 April 2014, by [section 127(33)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mining share**: repealed, on 1 April 2014, by [section 127(34)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mining venture**: repealed, on 1 April 2014, by [section 127(35)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **minister of religion**: inserted (with effect on 1 July 2013), on 30 June 2014, by [section 144(27)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **monthly instalment plan**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **mortality profit**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -96159,6 +97632,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **multi-rate PIE**: inserted, on 1 April 2010, by [section 557(121)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **multi-rate PIE** paragraph (e): repealed, on 1 July 2010, by [section 557(122)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net asset balance**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(26)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **net asset balance**: amended, on 30 June 2014, by [section 144(28)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **net assets**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(29)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable FIF income**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(26)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -96187,6 +97662,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-creditable dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(129)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-filing taxpayer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(130)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-filing taxpayer** paragraph (b): amended, on 21 December 2010, by [section 132(29)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **non-IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(30)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by [section 550(33)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-Kyoto greenhouse gas unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(131)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-Kyoto greenhouse gas unit** paragraph (a): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(18)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -96364,7 +97840,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **Railways assets and liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(36)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **Railways liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(37)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **Railways vesting**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(38)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 **recognised seasonal employment scheme**: inserted, on 6 October 2009, by [section 557(174)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **real property**: inserted, on 30 June 2014, by [section 144(37)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **rebuilding**: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 144(38)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **recognised seasonal employment scheme**: replaced (with effect at 2 am on 29 November 2010), on 30 June 2014, by [section 144(39)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **recovery**: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 144(41)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **recourse property**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(33)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **recourse property**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(32)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **redundancy payment**: repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(6)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -96411,6 +97890,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **revenue account property** paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(24)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **revenue account property** paragraph (c): amended (with effect on 1 January 2009), on 29 August 2011, by [section 130(14)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **revenue account property** paragraph (d): added (with effect on 1 January 2009), on 29 August 2011, by [section 130(14)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **rights date**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(42)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **RMBS special purpose vehicle**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 117(25)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **RSCT**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **RSCT rules**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -96941,7 +98421,7 @@ settlor
 (2) This section does not apply if the person—
 
 - (a) holds the power as a provider of professional services; and
-- (b) is a member of an approved organisation, as that term is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, for such providers of professional services; and
+- (b) is subject to a professional code of conduct, and disciplinary process intended to enforce compliance with the code, of an approved organisation as that term is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, for such providers of professional services; and
 - (c) has not benefited from the trust; and
 - (d) is not eligible to benefit from the trust.
 
@@ -96954,6 +98434,7 @@ associated person , trustee
 - Section YB 11(1): replaced (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 99(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256406) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 11(2) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 99(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256406) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 11(2): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 99(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256406) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 11(2)(b): replaced (with effect on 1 April 2010 and applying for the purposes of (a) provisions other than the land provisions, for the 2010–11 and later income years; (b) the land provisions other than section CB 11, for land acquired on or after 6 October 2009; (c) section CB 11, for land on which improvements are begun on or after 6 October 2009), on 30 June 2014, by [section 145(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047377) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -97969,7 +99450,7 @@ arrangement , company , continuity provision , dividend , excluded preference sh
 
 **Loss balance, credit account, and restructuring continuity**
 
-(2) Starting from when New Zealand Railways Corporation is first treated as having a notional single person under [section YC 5](#DLM1523074), KiwiRail Holdings Limited is treated as––
+(2) Starting from when New Zealand Railways Corporation is first treated as having a notional single person under [section YC 5](#DLM1523074), KiwiRail Holdings Limited is treated as—
 
 - (a) existing and having the same notional single person under [section YC 5](#DLM1523074) that KiwiRail Holdings Limited has immediately after the Railways vesting:
 - (b) holding the ownership interests in other companies that New Zealand Railways Corporation held before the Railways vesting.
@@ -97984,7 +99465,7 @@ arrangement , company , continuity provision , dividend , excluded preference sh
 
 **Definitions**
 
-(5) In this section,––
+(5) In this section,—
 
 **ownership interest** has the same meaning as in [section YC 18(6)](#DLM1523118)
 
@@ -100491,10 +101972,16 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 | 7 | the copyright in software, the right to use the copyright in software, or the right to use software |
 | 8 | the right to use a trademark |
 | 9 | management rights and licence rights created under the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) |
-| 10 | a consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to do something that otherwise would contravene sections 12 to 15 of that Act (other than a consent for a reclamation), being a consent granted in or after the 1996–97 tax year |
+| 10 | a consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to do something that otherwise would contravene [sections 12 to 15B](../1991/69-resource-management-act-1991.md#DLM231949) of that Act (other than a consent for a reclamation), being a consent granted in or after—<br>- (a) the 1996–97 tax year, if the consent relates to [sections 12 to 15](../1991/69-resource-management-act-1991.md#DLM231949) of that Act; or<br>- (b) the 2014–15 income year, if the consent relates to [sections 15A](../1991/69-resource-management-act-1991.md#DLM231983) and [15B](../1991/69-resource-management-act-1991.md#DLM231985) of that Act |
 | 11 | the copyright in a sound recording, if the copyright was produced or purchased by the taxpayer on or after 1 July 1997, and copies of the recording have been sold or offered for sale to the public |
 | 12 | plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or similar rights given similar protection under the laws of a country or territory other than New Zealand |
 | 13 | a right to use plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or a similar right under the laws of a country or territory other than New Zealand |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 item 10: replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 147(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736220) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1523350"></a>
 
@@ -100730,6 +102217,9 @@ expenditure related to the acquisition of land
 
 <details><summary>Amendment history</summary>
 
+- Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by [section 148(1)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736222) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by [section 148(1)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736222) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by [section 148(1)(c)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736222) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 104(1)(a)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166096) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 104(1)(b)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166096) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 104(1)(c)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166096) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -120237,7 +121727,7 @@ This Act is the [Taxation (Annual Rates, Foreign Superannuation, and Remedial Ma
 
 (18) Sections 10, 42, 47, and 57 come into force on the first day of the first financial quarter beginning after this Act receives the Royal assent.
 
-(19) Sections 6, 7, 8, 9, 11, 12, 13, 14, 16, 18, 19, 21, 22, 23, 24, 25, 26, 27, 31, 32, 33, 36, 40, 41, 43, 45, 46, 50, 51, 52, 53, 54, 55, 56, 67, 69, 70, 72(2) and (3), 73(2) and (3), 77, 78, 81, 83, 84, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 114, 115, , 118, 127(2), (3), (5), (7), (8), (9), (10), (11), (12), (14), (15), (17), (18), (19), (20), (21), (22), (23), (24), (25), (26), (27), (28), (29), (30), (31), (11632), (33), (34), (35), (36), (37), (42), (43), (44), (45), (46), (47), (48), (49), (52), (53), and (55), 129, 130, 137, 140(1), 141, 143, and 144(b) come into force on 1 April 2014.
+(19) Sections 6, 7, 8, 9, 11, 12, 13, 14, 16, 18, 19, 21, 22, 23, 24, 25, 26, 27, 31, 32, 33, 36, 40, 41, 43, 45, 46, 50, 51, 52, 53, 54, 55, 56, 67, 69, 70, 72(2) and (3), 73(2) and (3), 77, 78, 81, 83, 84, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 114, 115, 116, 118, 127(2), (3), (5), (7), (8), (9), (10), (11), (12), (14), (15), (17), (18), (19), (20), (21), (22), (23), (24), (25), (26), (27), (28), (29), (30), (31), (11632), (33), (34), (35), (36), (37), (42), (43), (44), (45), (46), (47), (48), (49), (52), (53), and (55), 129, 130, 137, 140(1), 141, 143, and 144(b) come into force on 1 April 2014.
 
 (20) Sections 44, 66, and 68 come into force on 1 April 2016.
 
@@ -120361,6 +121851,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [Part 2](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735812)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [Part 2](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198113)
 
