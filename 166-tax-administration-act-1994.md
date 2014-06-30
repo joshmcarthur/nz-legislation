@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 June 2014
 
 **Assent:** 20 December 1994
 
@@ -368,6 +368,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **incremental late payment penalty** means a late payment penalty imposed under [section 139B(2)(b)](#DLM356138)
 
+**inflation-indexed instrument** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **information holder** is defined in [section 20B(1)](#DLM350419) for the purposes of [sections 20B to 20F](#DLM350419)
 
 **information requisition** is defined in [section 21(8)](#DLM350437) for the purposes of that section
@@ -426,6 +428,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (a) the return of income furnished by the taxpayer or the other particulars supplied together with the return of income, being the return and the other particulars from and by reference to which the assessment has been made, is deficient or, as the case may be, are deficient or insufficient; or
 - (b) the assessment has been made, under [section 106](#DLM354673), in the absence of the return of income or the particulars from or by reference to which, had that return of income or those particulars been furnished to the Commissioner, the assessment would have been made; or
 - (c) *\[Repealed\]*
+
+**non-resident seasonal worker** has the meaning given in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **notice** means a notice to which, as appropriate, [section 14](#DLM350156) or [14B](#DLM350165) or [14C](#DLM350165) applies
 
@@ -542,6 +546,12 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **reject**, for the purposes of [Parts 4A](#DLM353135) and [8A](#DLM355922), means to reject something in whole or in part
 
 **relative** is defined in [section 173M(5)](#DLM357961) for the purpose of that section
+
+**relief company** means, in relation to a taxpayer, a company in which—
+
+- (a) the taxpayer owns 50% or more of the shares:
+- (b) the taxpayer and 1 other person jointly own 50% or more of the shares:
+- (c) the taxpayer is a shareholder-employee, and the company satisfies paragraphs (a) and (c) of the definition of **close company** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **relinquishment**, in [section 91](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -908,6 +918,7 @@ under the tax law
 - Section 3(1) **incremental late payment penalty**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by [section 3(26)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **incremental late payment penalty**: amended, on 19 December 2007, by [section 188(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **incremental tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(27)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 151(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **information holder**: inserted, on 21 June 2005, by [section 120(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **initial late payment penalty**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(28)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **initial late payment penalty**: amended, on 19 December 2007, by [section 188(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -937,6 +948,7 @@ under the tax law
 - Section 3(1) **New Zealand tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by[section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **non-qualifying objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(35)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **non-qualifying objection** paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **non-resident seasonal worker**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 151(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **notice**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **notice of proposed adjustment**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(36)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **notice of proposed adjustment**: amended, on 26 November 1998 (applying on and after 1 April 1999), by [section 25(1)](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433490) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
@@ -991,6 +1003,7 @@ under the tax law
 - Section 3(1) **registration Act to which the property is subject**: repealed, on 25 November 2003, by [section 103(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) **reject**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(50)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **relative**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(5)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) **relief company**: inserted, on 30 June 2014, by [section 151(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **relinquishment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **resident foreign trustee**: inserted, on 1 October 2006, by [section 210(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **resident foreign trustee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1088,7 +1101,6 @@ under the tax law
 - Section 3(1) **tax position** paragraph (o): added, on 3 April 2006, by [section 210(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **tax position** paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax recovery agreement**: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) **tax return**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax shortfall**: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 68(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **tax to pay**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **taxation law**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -3595,7 +3607,10 @@ that person shall prepare and provide to the recipients an RWT withholding certi
 - (d) the rate for the resident passive income—
   - (i) found by dividing the total amount of RWT withheld by the amount of resident passive income:
   - (ii) at which RWT would have been withheld if the resident passive income had been paid or derived at the end of the relevant tax year:
-  - (iii) at which RWT was withheld during the relevant tax year, together with, if more than 1 RWT rate applied for the resident passive income, the amount to which each rate applied and the amount withheld at each rate.
+  - (iii) at which RWT was withheld during the relevant tax year, together with, if more than 1 RWT rate applied for the resident passive income, the amount to which each rate applied and the amount withheld at each rate; and
+- (e) if, for an inflation-indexed instrument, the recipient derives an interest payment for which RWT is capped by the application of [section RE 18B(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520267) of the Income Tax Act 2007,—
+  - (i) a statement to that effect; and
+  - (ii) a statement that the recipient may be required to file a return of income.
 
 (6A) *\[Repealed\]*
 
@@ -3643,6 +3658,8 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 25(6)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(c): amended (with effect on 1 April 2008), on 7 September 2010, by [section 130(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)(d): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 and later tax years), by [section 130(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186456) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(6)(d)(iii): amended, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 25(6)(e): inserted, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 25(6A): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4589,7 +4606,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - (f) has a loss balance; or
 - (g) has carried forward to the income year a tax credit under [section LE 3](../2007/97-income-tax-act-2007.md#DLM1518034) of the Income Tax Act 2007; or
 - (h) held an RWT exemption certificate under [section 32E](#DLM1258114) at any time in the tax year; or
-- (i) *\[Repealed\]*
+- (i) for an inflation-indexed instrument, derives an interest payment for which RWT is capped by the application of [section RE 18B(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520267) of the Income Tax Act 2007.
 - (j) *\[Repealed\]*
 - (k) *\[Repealed\]*
 - (kb) *\[Repealed\]*
@@ -4697,7 +4714,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(g): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(h): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(i): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 33A(2)(i): replaced, on 30 June 2014, by [section 154(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736240) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 33A(2)(j): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(k): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6127,7 +6144,7 @@ Every person who at any time is required to make a payment of RWT shall, at the 
 - (d) whether the resident passive income is interest, a dividend treated as interest, or a dividend to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies; and
 - (e) the date on which the RWT was withheld, or if more than 1 amount is withheld, the year in which the amounts were withheld; and
 - (f) the amount of resident passive income and the amount of RWT withheld; and
-- (g) *\[Repealed\]*
+- (g) if, for an inflation-indexed instrument, the recipient derives an interest payment for which RWT is capped by the application of [section RE 18B(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520267) of the Income Tax Act 2007, a statement to that effect; and
 - (h) further information that the Commissioner considers relevant.
 
 (2A) If the person has paid interest, a dividend treated as interest, or a dividend to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies to another person (the **recipient**) and has not withheld RWT because the person holds an RWT exemption certificate, the Commissioner may require the following information:
@@ -6177,7 +6194,7 @@ that person shall provide to the Commissioner the information required to be pro
 - Section 51(2)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(g): repealed (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 and later tax years), by [section 137(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186459) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 51(2)(g): replaced, on 30 June 2014, by [section 156](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736242) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 51(2A): inserted, on 17 October 2002 (applying to resident withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(2A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2A)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -7892,7 +7909,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 - (a) a registered bank within the meaning of that term in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989; or
 - (b) a building society, in respect of any deposits with the building society; or
 - (c) the Public Service Investment Society Limited; or
-- (d) a credit union within the meaning of that term in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61359) of the Friendly Societies and Credit Unions Act 1982.
+- (d) a credit union within the meaning of that term in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982.
 
 (3) The Commissioner must pay every instalment of tax credit into the account.
 
@@ -8427,11 +8444,12 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 #### 81A Disclosure of information under approved information sharing agreement
 
-Despite [section 81](#DLM352409), the Commissioner may supply personal information about an identifiable individual under an information sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that is for the time being in force.
+Despite [section 81](#DLM352409), the Commissioner may supply personal information about an identifiable individual under an information sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that is for the time being in force. The information sharing agreement may extend a restricted information sharing provision in this Act, as contemplated by the Privacy Act 1993, without further authority than this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 27 February 2013, by [section 4](../2013/2-tax-administration-amendment-act-2013.md#DLM5020507) of the Tax Administration Amendment Act 2013 (2013 No 2).
+- Section 81A: amended (with effect on 27 February 2013), on 30 June 2014, by [section 157](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145416) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -12486,7 +12504,7 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 (2) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) shall apply, so far as may be, with respect to every assessment made under this section as if—
 
 - (a) the term **tax already assessed** in [section 113](#DLM354948) included FBT already assessed under this section; and
-- (b) the term **taxpayer** in [sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) included a person who is chargeable with FBT.
+- (b) the term **taxpayer** in [sections 111](#DLM354936) and [113](#DLM354948) included a person who is chargeable with FBT.
 
 (3) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
 
@@ -12500,6 +12518,7 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 - Section 93(1): amended, on 1 October 1996, by [section 15(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392967) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 93(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 93(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 93(2)(b): amended (with effect on 1 October 1996), on 30 June 2014, by [section 159](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736246) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 93(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 93(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 93(3): amended, on 1 October 1996, by [section 15(2)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392967) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -12556,8 +12575,8 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 (2) [Sections 108 to 111](#DLM354691), [113](#DLM354948), and [114](#DLM354955) shall apply, so far as may be, with respect to every assessment made under this section as if—
 
 - (a) the term **tax already assessed**, in [section 113](#DLM354948), included qualifying company election tax and any late payment penalty already assessed under this section; and
-- (b) the term **taxpayer**, in [sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948), included a company which is chargeable with qualifying company election tax; and
-- (c) the term **income tax** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term  **income** in section 108(2).
+- (b) the term **taxpayer**, in [sections 111](#DLM354936) and [113](#DLM354948), included a company which is chargeable with qualifying company election tax; and
+- (c) the term **amount assessed** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term  **income** in section 108(2).
 
 (3) An assessment made under subsection (1) is subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act applies accordingly.
 
@@ -12569,7 +12588,9 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 - Section 94(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 94(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 94(2)(a): amended, on 25 November 2003 (applying to late payment penalties that arise with respect to 1997–98 and subsequent income years), by [section 123(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232901) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 94(2)(b): amended (with effect on 1 October 1996), on 30 June 2014, by [section 160(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736247) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 94(2)(c): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 453 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 94(2)(c): amended (with effect on 1 October 1996), on 30 June 2014, by [section 160(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736247) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 94(2)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 94(3): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -12633,7 +12654,7 @@ by the partnership or the other group of persons, as the case may be.
 (2) [Sections 109 to 111](#DLM354925), [113](#DLM354948), and [114](#DLM354955) shall apply, so far as may be, with respect to every assessment made under this section as if—
 
 - (a) the term **tax already assessed** used in [section 113](#DLM354948) included withdrawal tax already assessed under this section; and
-- (b) the term **taxpayer** used in [sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) included a person who is chargeable with withdrawal tax.
+- (b) the term **taxpayer** used in [sections 111](#DLM354936) and [113](#DLM354948) included a person who is chargeable with withdrawal tax.
 
 (3) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
 
@@ -12644,6 +12665,7 @@ by the partnership or the other group of persons, as the case may be.
 - Section 95(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 95(1): amended, on 1 October 1996, by [section 18(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392970) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 95(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 95(2)(b): amended (with effect on 1 October 1996), on 30 June 2014, by [section 161](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736248) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 95(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 95(3): amended, on 1 October 1996, by [section 18(2)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392970) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 95(3): amended, on 1 October 1996, by [section 18(2)(b)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392970) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -12673,7 +12695,7 @@ by the partnership or the other group of persons, as the case may be.
 
 (3) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) shall apply with respect to every assessment under this section as if—
 
-- (a) in those sections, the term **taxpayer** included a company chargeable with imputation penalty tax; and
+- (a) in [sections 111](#DLM354936) and [113](#DLM354948), the term **taxpayer** included a company chargeable with imputation penalty tax; and
 - (b) in [section 113](#DLM354948), the term **tax already assessed** included any imputation penalty tax already assessed under this section.
 
 (4) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB1](../2007/97-income-tax-act-2007.md#DLM1512320)of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
@@ -12684,6 +12706,7 @@ by the partnership or the other group of persons, as the case may be.
 
 - Section 97(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 97(2): amended, on 1 October 1996, by [section 20(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392972) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 97(3)(a): amended (with effect on 1 October 1996), on 30 June 2014, by [section 162](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736249) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 97(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 97(4): amended, on 1 October 1996, by [section 20(2)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392972) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 97(4): amended, on 1 October 1996, by [section 20(2)(b)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392972) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -12701,7 +12724,7 @@ by the partnership or the other group of persons, as the case may be.
 
 (3) [Sections 109](#DLM354925), [111](#DLM354936) and [113](#DLM354948) apply to an assessment made under this section as if—
 
-- (a) the references to **taxpayer** in those sections included a Maori authority chargeable with Maori authority distribution penalty tax; and
+- (a) the references to **taxpayer** in [sections 111](#DLM354936) and [113](#DLM354948) included a Maori authority chargeable with Maori authority distribution penalty tax; and
 - (b) the reference to **tax already assessed** in [section 113](#DLM354948) included Maori authority distribution penalty tax already assessed under this section.
 
 (4) An assessment made under this section is subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 7](#DLM354985) of this Act applies accordingly.
@@ -12709,6 +12732,7 @@ by the partnership or the other group of persons, as the case may be.
 <details><summary>Amendment history</summary>
 
 - Section 97B: inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 108(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186726) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 97B(3)(a): amended (with effect on 26 March 2003), on 30 June 2014, by [section 163](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736250) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 97B(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -12721,7 +12745,7 @@ by the partnership or the other group of persons, as the case may be.
 
 (2) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) shall apply, so far as may be, with respect to every assessment made under subsection (1) of this section as if—
 
-- (a) in those sections, the term **taxpayer** included a person who is chargeable with ESCT; and
+- (a) in [sections 111](#DLM354936) and [113](#DLM354948), the term **taxpayer** included a person who is chargeable with ESCT; and
 - (b) in [section 113](#DLM354948), the term **tax already assessed** included ESCT already assessed under subsection (1) of this section.
 
 (3) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
@@ -12736,6 +12760,7 @@ by the partnership or the other group of persons, as the case may be.
 - Section 98(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(1): amended, on 1 October 1996, by [section 21(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392973) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 98(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 98(2)(a): amended (with effect on 1 October 1996), on 30 June 2014, by [section 164](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736251) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 98(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -12755,7 +12780,7 @@ by the partnership or the other group of persons, as the case may be.
 
 (3) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) shall apply, so far as may be, with respect to an assessment made under subsection (1) of this section as if—
 
-- (a) in those sections, the term **taxpayer** included a person who is chargeable with RSCT; and
+- (a) in [sections 111](#DLM354936) and [113](#DLM354948), the term **taxpayer** included a person who is chargeable with RSCT; and
 - (b) in [section 113](#DLM354948), the term **tax already assessed** included RSCT already assessed under subsection (1) of this section.
 
 (4) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
@@ -12765,6 +12790,7 @@ by the partnership or the other group of persons, as the case may be.
 - Section 98B: inserted (with effect on 1 April 2007), on 19 December 2007, by [section 231(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 98B(1): substituted, on 1 April 2008, by [section 231(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 98B(3)(a): substituted, on 1 April 2008, by [section 231(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 98B(3)(a): amended (with effect on 1 April 2007), on 30 June 2014, by [section 165](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736252) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 98B(3)(b): substituted, on 1 April 2008, by [section 231(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 98B(4): amended, on 1 April 2008, by [section 231(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -12778,8 +12804,8 @@ by the partnership or the other group of persons, as the case may be.
 
 (2) [Sections 108 to 111](#DLM354691), [113](#DLM354948), and [114](#DLM354955) shall apply, so far as may be, with respect to every assessment made under subsection (1) of this section, as if—
 
-- (a) the term **income tax for any year** in [section 108(1)](#DLM354691) included an amount assessed under subsection (1) of this section and the term  **income** in [section 108(2)](#DLM354691) included an amount of resident passive income; and
-- (b) the term **taxpayer** in [sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) included a person who is assessed or is liable to be assessed under subsection (1) of this section; and
+- (a) the term **amount assessed** in [section 108(1)](#DLM354691) included an amount assessed under subsection (1) of this section and the term  **income** in [section 108(2)](#DLM354691) included an amount of resident passive income; and
+- (b) the term **taxpayer** in [sections 111](#DLM354936) and [113](#DLM354948) included a person who is assessed or is liable to be assessed under subsection (1) of this section; and
 - (c) the term **tax already assessed** in [section 113](#DLM354948) included an amount already assessed under subsection (1) of this section.
 
 (3) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Parts 7](#DLM354985) and [8A](#DLM355922) of this Act shall apply accordingly.
@@ -12791,8 +12817,10 @@ by the partnership or the other group of persons, as the case may be.
 - Section 99 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 99(1): amended, on 1 October 1996, by [section 22(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392974) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 99(2)(a): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 456 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 99(2)(a): amended (with effect on 1 October 1996), on 30 June 2014, by [section 166(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736253) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 99(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 99(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 99(2)(b): amended (with effect on 1 October 1996), on 30 June 2014, by [section 166(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736253) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 99(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 99(3): amended, on 1 October 1996, by [section 22(2)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392974) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 99(3): amended, on 1 October 1996, by [section 22(2)(b)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392974) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -12811,7 +12839,7 @@ by the partnership or the other group of persons, as the case may be.
 (3) [Sections 109 to 111](#DLM354925), [113](#DLM354948), and [114](#DLM354955) shall apply, so far as may be, with respect to every assessment made under subsection (1) or subsection (2) of this section, as if—
 
 - (a) the term **tax already assessed** used in [section 113](#DLM354948) included NRWT already assessed under subsection (1) of this section or, as the case may be, an amount already assessed under subsection (2) of this section; and
-- (b) the term **taxpayer** used in [sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) included a person who is chargeable with NRWT or, as the case may be, a person who is assessed or is liable to be assessed under subsection (2) of this section.
+- (b) the term **taxpayer** used in [sections 111](#DLM354936) and [113](#DLM354948) included a person who is chargeable with NRWT or, as the case may be, a person who is assessed or is liable to be assessed under subsection (2) of this section.
 
 (4) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
 
@@ -12826,6 +12854,7 @@ by the partnership or the other group of persons, as the case may be.
 - Section 100(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 100(2): amended (with effect on 1 October 1996), on 25 November 2003, by [section 124](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232902) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 100(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 100(3)(b): amended (with effect on 1 October 1996), on 30 June 2014, by [section 167](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736254) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 100(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 100(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 100(4): amended, on 1 October 1996, by [section 23(2)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392975) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -12842,7 +12871,7 @@ by the partnership or the other group of persons, as the case may be.
 
 (2) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) shall apply, so far as may be, with respect to every assessment made under this section as if—
 
-- (a) in those sections, the term **taxpayer** included a company which is chargeable with further income tax; and
+- (a) in [sections 111](#DLM354936) and [113](#DLM354948), the term **taxpayer** included a company which is chargeable with further income tax; and
 - (b) in [section 113](#DLM354948), the term **tax already assessed** included the further income tax already assessed under this section.
 
 (3) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax and [Part 8A](#DLM355922) of this Act shall apply, so far as may be, to a challenge to an assessment made under this section as if the terms **income tax** and **tax** in that Part included the further income tax for which a company may be chargeable under [sections OB 65 to OB 67](../2007/97-income-tax-act-2007.md#DLM1518870) of the Income Tax Act 2007.
@@ -12854,6 +12883,7 @@ by the partnership or the other group of persons, as the case may be.
 - Section 101(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 101(1): amended, on 1 October 1996, by [section 24(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392976) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 101(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 101(2)(a): amended (with effect on 1 October 1996), on 30 June 2014, by [section 168](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736255) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 101(3): substituted, on 23 September 1997, by [section 77](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412900) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 101(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -12867,7 +12897,7 @@ by the partnership or the other group of persons, as the case may be.
 
 (2) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) apply, so far as may be, with respect to every assessment made under this section as if—
 
-- (a) in those sections, the term **taxpayer** included a company which is chargeable with imputation additional tax; and
+- (a) in [sections 111](#DLM354936) and [113](#DLM354948), the term **taxpayer** included a company which is chargeable with imputation additional tax; and
 - (b) in [section 113](#DLM354948), the term **tax already assessed** included the imputation additional tax already assessed under this section.
 
 (3) An assessment made under this section is subject to challenge in the same manner as an assessment of income tax and [Part 8A](#DLM355922) of this Act shall apply, so far as may be, to a challenge to an assessment made under this section as if the terms **income tax** and **tax** in that Part included the imputation additional tax for which a company may be chargeable under [section OB 72](../2007/97-income-tax-act-2007.md#DLM1518894) of the Income Tax Act 2007.
@@ -12877,6 +12907,7 @@ by the partnership or the other group of persons, as the case may be.
 - Section 101B: inserted (with effect on 16 November 2004), on 21 June 2005, by [section 143](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356077) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 101B heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 101B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 101B(2)(a): amended (with effect on 16 November 2004), on 30 June 2014, by [section 169](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736256) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 101B(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 101B(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 101B(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -16116,7 +16147,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 (1D) A taxpayer does not take an unacceptable tax position to the extent to which they have taken their position because they have relied on a Commissioner's official opinion.
 
-(2) A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax and the tax shortfall arising from the taxpayer's tax position is more than both—
+(2) A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, but ignoring the effect of [section RA 2](../2007/97-income-tax-act-2007.md#DLM1519728) of that Act, and the tax shortfall arising from the taxpayer's tax position is more than both—
 
 - (a) $50,000:
 - (b) 1% of the taxpayer's total tax figure for the relevant return period.
@@ -16167,6 +16198,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Section 141B(1C): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1D): inserted, on 7 September 2010 (applying if the relevant Commissioner's official opinion was given by the Commissioner on or after 7 September 2010), by [section 171(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546424) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 141B(2): substituted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 252(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(2): amended (with effect on 1 April 2008 and applying for tax positions taken on or after 1 April 2008), on 30 June 2014, by [section 170(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736257) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 141B(3): amended (with effect on 1 April 1997), on 23 September 1997, by [section 94(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141B(3): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 141B(3)(a): amended, on 23 September 1997, by [section 94(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -16311,7 +16343,7 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 
 (2) For the purpose of subsection (1)(b), an arrangement is treated as being offered, sold, issued or promoted to 10 or more persons if 10 or more persons claim tax-related benefits as a result of the arrangement.
 
-(3) An arrangement is treated as being offered, sold, issued or promoted to all shareholders of a loss-attributing qualifying company and partners of a partnership if the arrangement is offered, sold, issued or promoted to the loss-attributing qualifying company or partnership respectively.
+(3) An arrangement is treated as being offered, sold, issued or promoted to all owners of an effective look-through interest for a look-through company (the **LTC**) and partners of a partnership if the arrangement is offered, sold, issued or promoted to the LTC or partnership respectively.
 
 (4) The amount of the promoter penalty is the greater of nil and the sum of tax shortfalls resulting from taking an abusive tax position on the arrangement, for which the promoter would have been liable if the promoter had—
 
@@ -16330,7 +16362,8 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 
 - Section 141EB: inserted, on 26 March 2003 (applying to arrangements entered into on and after 26 March 2003), by [section 128(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186770) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141EB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 141EB(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 141EB(3): amended (with effect on 1 April 2011 and applying for income years starting on or after 1 April 2011), on 30 June 2014, by [section 171(1)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736259) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 141EB(3): amended (with effect on 1 April 2011 and applying for income years starting on or after 1 April 2011), on 30 June 2014, by [section 171(1)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736259) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 141EB(4)(b): amended (with effect on 26 March 2003), on 25 November 2003 (applying to arrangements entered into on and after 26 March 2003), by [section 129(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232907) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
@@ -16525,31 +16558,13 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 
 #### 141FD Shareholders of loss-attributing qualifying companies
 
-(1) This section applies to a shortfall penalty under [Part 9](#DLM356110) that arises because—
-
-- (a) a loss-attributing qualifying company attributes a tax loss to a person who, on any day in the income year for which the company had the tax loss, is a shareholder of the loss-attributing qualifying company; and
-- (b) the tax loss is subsequently reduced because—
-  - (i) deductions claimed by the loss-attributing qualifying company for the income year are disallowed:
-  - (ii) the gross income of the loss-attributing qualifying company for the income year is increased.
-
-(2) The shortfall penalty that would be imposed on the loss-attributing qualifying company in the absence of this section may not be imposed on the loss-attributing qualifying company.
-
-(3) A shortfall penalty may be imposed on the shareholder in relation to the amount of a deduction of the shareholder for the amount of the tax loss attributed to them.
-
-(4) No shortfall penalty under [Part 9](#DLM356110) relating to the reduction of the attributed net loss of the company may be imposed on the shareholder other than the shortfall penalty permitted by subsection (3).
-
 <details><summary>Amendment history</summary>
 
-- Section 141FD: inserted, on 21 December 2004 (applying with respect to a shortfall penalty that is imposed in relation to a return period beginning on or after 1 April 2005), by [section 129(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326422) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 141FD heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FD(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FD(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FD(1)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FD(1)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FD(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FD(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FD: repealed (with effect on 1 April 2011 and applying for income years starting on or after 1 April 2011), on 30 June 2014, by [section 172(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736260) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM356604"></a>
 
@@ -16823,10 +16838,11 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 #### 142A New due date for payment of tax that is not a penalty
 
-(1) This section applies if the Commissioner makes for a taxpayer—
+(1) This section applies if the Commissioner makes for a taxpayer, other than by an assessment (an **electronic default assessment**) made in the absence of a return and to which [section 106(2)](#DLM354673) applies,—
 
-- (a) an assessment (the **new assessment**) of tax for which the taxpayer has not been assessed earlier:
+- (a) an assessment (the **new assessment**) of tax for the taxpayer, if the taxpayer has not been assessed earlier for the tax, except by an electronic default assessment:
 - (b) an amended assessment (the **increased assessment**)—
+  - (ia) to which paragraph (a) does not apply; and
   - (i) of an amount of tax exceeding the amount for which the taxpayer is liable immediately before the increased assessment; and
   - (ii) made less than 30 days before, or on or after, the due date for the tax for which the taxpayer is liable immediately before the increased assessment.
 
@@ -16842,7 +16858,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 (3) Subsection (2) does not apply—
 
 - (a) to any provisional tax that remains unpaid on an instalment date; or
-- (ab) if the assessment referred to in subsection (1)(a) is a default assessment; or
+- (ab) *\[Repealed\]*
 - (b) if the Commissioner has notified the taxpayer before the due date for the payment of the tax that subsection (2) will not apply in respect of the tax as calculated by the taxpayer, or in respect of an amount of tax estimated by the taxpayer; or
 - (c) if the Commissioner considers that setting a new due date may prejudice the Commissioner's ability to recover the tax or increased tax.
 
@@ -16854,10 +16870,13 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 - Section 142A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 142A(1): substituted, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(1): amended (with effect on 6 October 2009), on 30 June 2014, by [section 173(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 142A(1)(a): replaced (with effect on 6 October 2009), on 30 June 2014, by [section 173(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 142A(1)(b)(ia): inserted (with effect on 6 October 2009), on 30 June 2014, by [section 173(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(1B): repealed, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(2): substituted, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(3): amended, on 1 April 2008, by [section 261(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(3)(ab): inserted, on 6 October 2009, by [section 685](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178962) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 142A(3)(ab): repealed (with effect on 6 October 2009), on 30 June 2014, by [section 173(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(3)(b): amended, on 1 April 2008, by [section 261(2)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(4): repealed, on 1 April 2008, by [section 261(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -18978,9 +18997,12 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (a) recovery is an inefficient use of the Commissioner's resources; or
 - (b) recovery would place a taxpayer, being a natural person, in serious hardship.
 
+(3) Despite subsection (2)(b), the Commissioner may take steps preparatory to, or necessary to, bankrupt the taxpayer, including debt proceedings in the District Court or the High Court.
+
 <details><summary>Amendment history</summary>
 
 - Section 176: substituted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 176(3): inserted, on 30 June 2014, by [section 177](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736266) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -18990,10 +19012,10 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 (1) A taxpayer, or a person on a taxpayer's behalf, applies for financial relief by either—
 
-- (a) making a claim stating why recovery of outstanding tax would place the taxpayer in serious hardship; or
+- (a) making a claim stating why recovery of the taxpayer's outstanding tax or a relief company's outstanding tax would place the taxpayer, being a natural person, in serious hardship; or
 - (b) requesting to enter into an instalment arrangement with the Commissioner by telephone or in writing.
 
-(1B) For the purposes of subsection (1)(a), when assessing whether recovery would place the taxpayer in serious hardship, the Commissioner must consider the taxpayer's financial position at the date on which the application for financial relief is made.
+(1B) For the purposes of this section, the Commissioner must consider the taxpayer's financial position at the date on which the application for financial relief is made.
 
 (2) The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)(a) by notice.
 
@@ -19011,40 +19033,39 @@ even if other GST liabilities of the person in respect of the GST return period 
 <details><summary>Amendment history</summary>
 
 - Section 177: substituted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 177(1B): inserted, on 2 November 2012, by [section 203](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986008) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 177(1)(a): amended, on 30 June 2014, by [section 178(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736267) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177(1B): replaced, on 30 June 2014, by [section 178(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736267) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
 <a id="DLM358350"></a>
 
-#### 177A Definition of serious hardship
+#### 177A How to apply serious hardship provisions
 
-(1) In this section and [sections 176](#DLM358332), [177](#DLM358340), [177B](#DLM358355) and [177C](#DLM358357), **serious hardship**, in relation to a taxpayer, being a natural person,—
+(1) Subsections (2), (3), and (4) provide the rules for the Commissioner to decide (the **decision**) whether,—
 
-- (a) includes significant financial difficulties that arise because of—
-  - (i) the taxpayer's inability to meet minimum living expenses according to normal community standards; or
-  - (ii) the cost of medical treatment for an illness or injury of the taxpayer or the taxpayer's dependant; or
-  - (iii) a serious illness suffered by the taxpayer or the taxpayer's dependant; or
-  - (iv) the cost of education for the taxpayer's dependant; and
-- (b) does not include significant financial difficulties that arise because—
-  - (i) the taxpayer is obligated to pay tax; or
-  - (ii) the taxpayer may become bankrupt; or
-  - (iii) the taxpayer's, or the taxpayer's dependant's, social activities and entertainment may be limited; or
-  - (iv) the taxpayer is unable to afford goods or services that are expensive or of a high quality or standard according to normal community standards.
+- (a) for the purposes of [section 176](#DLM358332), recovery of outstanding tax would place a taxpayer, being a natural person, in serious hardship:
+- (b) for the purposes of [section 177](#DLM358340), the Commissioner may accept the taxpayer's request for financial relief on the basis of a claim that recovery of the taxpayer's outstanding tax or a relief company's outstanding tax would place the taxpayer, being a natural person, in serious hardship:
+- (c) for the purposes of [section 177B](#DLM358355), an instalment arrangement entered into by a taxpayer or a relief company would place the taxpayer, being a natural person, in serious hardship:
+- (d) for the purposes of [section 177C](#DLM358357), recovery of the outstanding tax would place the taxpayer, being a natural person, in serious hardship.
 
-(2) The Commissioner may take into account whether the recovery of outstanding tax would place—
+(2) The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the application under [section 177](#DLM358340) (the **application**), likely have significant financial difficulties because, after the application,—
 
-- (a) a shareholder who owns, or 2 shareholders who jointly own, 50% or more of the shares in a company in serious hardship; or
-- (b) a shareholder-employee of a close company in serious hardship.
+- (a) the taxpayer or their dependant has a serious illness:
+- (b) the taxpayer would likely be unable to meet—
+  - (i) minimum living expenses estimated according to normal community standards of cost and quality:
+  - (ii) the cost of medical treatment for an illness or injury of the taxpayer, or of their dependant:
+  - (iii) the cost of education for their dependant:
+- (c) other factors that the Commissioner thinks relevant would likely arise.
 
-(3) For the purpose of subsection (2), **close company** means a company that satisfies paragraphs (a) and (c) of the definition of close company in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+(3) Compliance with, and non-compliance with, tax obligations must not be considered by the Commissioner when making a decision under this section.
+
+(4) The Commissioner must use only financial information that the Commissioner has at the date on which the decision is made.
 
 <details><summary>Amendment history</summary>
 
-- Section 177A: inserted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 177A(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 177A(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 177A: replaced, on 30 June 2014, by [section 179](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736268) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -19052,7 +19073,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 #### 177B Instalment arrangements
 
-(1) The Commissioner must not enter into an instalment arrangement with a taxpayer to the extent that the arrangement would place the taxpayer in serious hardship.
+(1) The Commissioner must not enter into an instalment arrangement with a taxpayer or a relief company to the extent that the arrangement would place the taxpayer, being a natural person, in serious hardship.
 
 (2) The Commissioner may decline to enter into an instalment arrangement if—
 
@@ -19077,6 +19098,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 <details><summary>Amendment history</summary>
 
 - Section 177B: inserted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 177B(1): amended, on 30 June 2014, by [section 180](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736270) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177B(7): added (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 693(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401689) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -19086,6 +19108,8 @@ even if other GST liabilities of the person in respect of the GST return period 
 #### 177C Write-off of tax by Commissioner
 
 (1) The Commissioner may write off outstanding tax that cannot be recovered.
+
+(1BA) The Commissioner may use, as a ground for deciding whether or not to write off the outstanding tax of a taxpayer or of a relief company, the basis that recovery of the outstanding tax would place the taxpayer, being a natural person, in serious hardship. The Commissioner is not required to write off the outstanding tax if the ground exists.
 
 (1B) The Commissioner may write off an amount of outstanding tax to the extent to which the amount—
 
@@ -19126,10 +19150,10 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 (7) The Commissioner may reverse a write-off if—
 
-- (a) outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off—
+- (a) outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off is a natural person who—
   - (i) declares bankruptcy within a year of the outstanding tax being written off; or
   - (ii) is subject to bankruptcy proceedings brought by a creditor within a year of the outstanding tax being written off; or
-- (b) outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off is a company which, within a year of the outstanding tax being written off, is, or is in the course of being, liquidated; or
+- (b) outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off is a relief company which, within a year of the outstanding tax being written off, is, or is in the course of being, liquidated; or
 - (c) the outstanding tax was written off due to false or misleading information provided by the taxpayer.
 
 (8) If the Commissioner enters into an instalment arrangement that provides for some outstanding tax to be written off, the Commissioner may not reverse the write-off even if, during the term of the instalment arrangement, the taxpayer does not meet the instalment arrangement's terms.
@@ -19137,6 +19161,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 <details><summary>Amendment history</summary>
 
 - Section 177C: inserted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 177C(1BA): inserted, on 30 June 2014, by [section 181(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736271) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by [section 100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -19145,6 +19170,8 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(6): substituted, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by [section 135(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326429) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(7)(a): amended, on 30 June 2014, by [section 181(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736271) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177C(7)(b): amended, on 30 June 2014, by [section 181(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736271) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -20532,6 +20559,27 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 </details>
 
+<a id="DLM6186600"></a>
+
+#### 225D Regulations: community housing trusts and companies
+
+(1) The Governor-General may, from time to time, by Order in Council make regulations, on the combined recommendation of the Minister of Revenue and the Minister for Housing, specifying persons or classes of person, using all, some, or a combination of all or some, of the factors listed in subsection (2), that are counted as beneficiaries or clients, as the case may be, of entities for the purposes of section CW 42B(3)(a) of the Income Tax Act 2007.
+
+(2) The factors that may be used to specify persons or classes of persons for the purposes of subsection (1) are—
+
+- (a) geographic location of persons in New Zealand:
+- (b) the composition of households persons live in:
+- (c) the income of persons or households relative to a maximum set by taking into account the lower quartile of household income based on household economic survey data published by Statistics New Zealand (the **income maximum**) and adjusting the income maximum by any appropriate economic factor, geographic, household composition, or otherwise:
+- (d) assets of persons relative to a maximum.
+
+(3) Regulations made under this section are treated as coming into force on a day specified for that purpose in the Order in Council, but that day must not be earlier than 14 April 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 225D: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 183](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736283) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
 <a id="DLM359321"></a>
 
 #### 226 Power to extend time for doing anything under Act
@@ -21588,6 +21636,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [section 151–183](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 133–139](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430)
 
