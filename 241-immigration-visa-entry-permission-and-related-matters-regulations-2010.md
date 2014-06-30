@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2014-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2014
+**Version as at:** 30 June 2014
 
 Anand Satyanand, Governor-General
 
@@ -594,6 +594,7 @@ The following people are not required to apply for or obtain a transit visa befo
   - (iii) members of, or any person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the Antarctica Act 1960) or any person to whom section 5 of that Act applies:
   - (iv) members of a visiting force (including members of the civilian component of the visiting force) and crew members of any craft transporting a visiting force:
   - (v) residents of Hong Kong travelling on Hong Kong Special Administrative Region or British National (Overseas) passports:
+  - (va) residents of Macau travelling on Macau Special Administrative Region passports:
   - (vi) permanent residents of Taiwan travelling on Taiwanese passports:
   - (vii) people who are travelling on a United Nations laissez passer that was issued by the Secretariat of the United Nations pursuant to either the United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946 or the United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947:
   - (viii) citizens of the countries specified in paragraph 8(1) to (54) of [Schedule 2](#DLM3148162).
@@ -601,6 +602,7 @@ The following people are not required to apply for or obtain a transit visa befo
 <details><summary>Amendment history</summary>
 
 - Regulation 16(d): substituted, at 2 am on 29 November 2010, by [regulation 17](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324704) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 16(d)(va): inserted, on 30 June 2014, by [regulation 4](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095707) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014 (LI 2014/176).
 
 </details>
 
@@ -1345,6 +1347,21 @@ Residents of Hong Kong travelling on Hong Kong Special Administrative Region or 
 - (a) the person concerned is seeking a temporary visa that is current for no more than 3 months; and
 - (b) the purpose of the visit does not include medical consultation or treatment.
 
+<a id="DLM6175104"></a>
+
+#### 5A
+
+Residents of Macau travelling on Macau Special Administrative Region passports, but only if—
+
+- (a) the person concerned is seeking a temporary visa that is current for no more than 3 months; and
+- (b) the purpose of the visit does not include medical consultation or treatment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5A: inserted, on 30 June 2014, by [regulation 5](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095708) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014 (LI 2014/176).
+
+</details>
+
 <a id="DLM3148168"></a>
 
 #### 6
@@ -1640,6 +1657,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2014](../2014/176-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6095700) (LI 2014/176)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975241) (LI 2014/79)
 
