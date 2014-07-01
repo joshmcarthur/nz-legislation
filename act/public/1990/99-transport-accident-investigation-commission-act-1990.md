@@ -9,15 +9,15 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 1 July 2014
 
 **Assent:** 8 August 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -228,16 +228,15 @@ The principal purpose of the Commission shall be to determine the circumstances 
 
 #### 6A Extra information to be included in statement of intent
 
-(1) The Commission must include the following information in its statement of intent under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004:
+(1) The Commission must include, in its statement of intent under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004, policies and priorities in exercising its discretion with respect to the investigation of accidents and incidents.
 
-- (a) any new borrowings or financial leases or similar liabilities the Commission intends to incur during that year; and
-- (b) policies and priorities in exercising its discretion with respect to the investigation of accidents and incidents.
-
-(2) The Minister may direct the Commission to amend any provision that is included in the statement of intent under subsection (1)(a), and [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of the Crown Entities Act 2004 applies accordingly.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6A(1): replaced, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 6A(2): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -245,7 +244,7 @@ The principal purpose of the Commission shall be to determine the circumstances 
 
 #### 7 Further provisions applying in relation to Commission
 
-The provisions of the [Schedule](#DLM222201) shall apply in relation to the Commission and its proceedings, members, employees, and committees.
+The provisions of the [Schedule](#DLM3695405) shall apply in relation to the Commission and its proceedings, members, employees, and committees.
 
 <a id="DLM219795"></a>
 
@@ -1280,7 +1279,7 @@ The Chief Commissioner may delegate the Chief Commissioner's power to issue a wa
 
 #### 28
 
-[Sections 74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of the Crown Entities Act 2004 apply to a delegation under [clause 27](#DLM222264), with all necessary modifications.
+[Sections 74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of the Crown Entities Act 2004 apply to a delegation under [clause 27](#DLM3695442), with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
@@ -1425,15 +1424,17 @@ This is a reprint of the Transport Accident Investigation Commission Act 1990 th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 4 Amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
