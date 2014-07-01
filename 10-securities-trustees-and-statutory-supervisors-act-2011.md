@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Securities Trustees and Statutory Supervisors Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/10/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/10/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 18 April 2011
 
@@ -379,7 +379,7 @@ A licence must state the following information:
 - (b) every director and senior manager of the applicant is of good character:
 - (c) in the case of an applicant for a licence that covers a security, the applicant—
   - (i) is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400); or
-  - (ii) complies with [section 13(a) and (b)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of that Act:
+  - (ii) complies with [section 13(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of that Act:
 - (d) in the case of an applicant for a licence that covers a retirement village, the applicant complies with [section 13(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
 (3) Before making a decision under subsection (1), the FMA must assess the following matters:
@@ -402,6 +402,12 @@ A licence must state the following information:
 **director** has the meaning given in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993, but also includes, in the case of a body corporate that is not a company, a person (including a delegate) who occupies a position comparable to that of a director
 
 **senior manager**, in relation to an applicant, means a person (including a delegate) who is not a director but occupies a position that allows the person to exercise significant influence over the management or administration of the applicant (for example, a chief executive or a chief financial officer).
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(c)(ii): amended, on 1 July 2014, by [section 47](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109874) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM2651184"></a>
 
@@ -1711,7 +1717,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
+Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34): [section 47](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109874)
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
