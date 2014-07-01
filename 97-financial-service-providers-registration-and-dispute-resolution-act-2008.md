@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 29 September 2008
 
@@ -45,7 +45,7 @@ This Act is the Financial Service Providers (Registration and Dispute Resolution
 - Section 2(1)(a): Part 2 (except subpart 1) and section 48 brought into force, on 16 August 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149927) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 2(1)(b): subpart 1 of Part 2 brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 2(1)(b): subpart 1 of Part 2 brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
-- Section 2(1): substituted, on 1 July 2010, by [section 5](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053609) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 2(1): replaced, on 1 July 2010, by [section 5](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053609) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -53,23 +53,41 @@ This Act is the Financial Service Providers (Registration and Dispute Resolution
 
 ## Part 1 Preliminary provisions
 
+<a id="DLM6197300"></a>
+
+#### 2A Purposes of this Act
+
+The purposes of this Act are—
+
+- (a) to promote the confident and informed participation of businesses, investors, and consumers in the financial markets; and
+- (b) to promote and facilitate the development of fair, efficient, and transparent financial markets.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 July 2014, by [section 4](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109809) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
 <a id="DLM1109433"></a>
 
 #### 3 Overview
 
 (1) This Act requires financial service providers to be registered.
 
-(2) In order to be registered, financial service providers are generally required to be members of a dispute resolution scheme if they provide financial services to retail clients.
+(2) Financial service providers are generally required to be members of a dispute resolution scheme if they provide financial services to retail clients.
 
-(3) The Act sets out how a dispute resolution scheme may be approved by the Minister, why the approval might be withdrawn, and how a dispute resolution scheme may be appointed as the reserve scheme.
+(3) The Act sets out how a dispute resolution scheme may be approved by the Minister and why the approval might be withdrawn.
 
-(4) The Act provides that the reserve scheme is to act as the default dispute resolution scheme and is to be capable of resolving disputes relating to all types of financial service providers.
+(4) *\[Repealed\]*
 
 (5) This section is intended as a guide only.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(2): substituted, on 1 July 2010, by [section 6](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053610) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 3(2): replaced, on 1 July 2010, by [section 6](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053610) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 3(2): amended, on 1 July 2014, by [section 5(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109811) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 3(3): amended, on 1 July 2014, by [section 5(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109811) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 3(4): repealed, on 1 July 2014, by [section 5(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109811) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -78,8 +96,6 @@ This Act is the Financial Service Providers (Registration and Dispute Resolution
 #### 4 Interpretation
 
 In this Act, unless the context otherwise requires,—
-
-**affiliated entity** means an affiliated entity that has been identified in an Order in Council in accordance with [section 23(3)](#DLM1585422)
 
 **annual confirmation** means the annual confirmation relating to a registered provider supplied to the Registrar under [section 28](#DLM1109531)
 
@@ -112,9 +128,11 @@ In this Act, unless the context otherwise requires,—
 
 - (a) has the meaning given by [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003; but
 - (b) does not include—
-  - (i) contracts specified in [section 15(1)(a)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753) or (b) of that Act:
-  - (ii) contracts to be treated as credit sales and consumer credit contracts under [section 16](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212754) of that Act:
-  - (iii) contracts under which no interest charges as defined in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of that Act are payable
+  - (i) contracts specified in [section 15(1)(a) or (b)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753) of that Act:
+  - (ii) *\[Repealed\]*
+  - (iii) contracts under which no interest charges, and no credit fees, as defined in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of that Act are payable
+
+**creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
 
 **director** has the meaning given by [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993, but also includes, in relation to a body that is not a company, a person who occupies a position comparable to that of a director (such as a trustee or a partner)
 
@@ -144,6 +162,8 @@ In this Act, unless the context otherwise requires,—
 
 **financial service provider** means a person who provides or offers to provide a financial service
 
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
 **in the business of providing a financial service** has the meaning given by [section 6](#DLM1585417)
 
 **incorporated law firm** has the meaning given by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
@@ -151,6 +171,8 @@ In this Act, unless the context otherwise requires,—
 **insurer** means a person by whom or on whose behalf the risk or part of the risk to which any contract of insurance relates is accepted
 
 **lawyer** has the meaning given by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
+
+**levy** means a levy prescribed by regulations made under [section 68](../2011/5-financial-markets-authority-act-2011.md#DLM3231763) of the Financial Markets Authority Act 2011
 
 **licensed** means licensed, registered, authorised, or otherwise approved by a licensing authority
 
@@ -191,10 +213,6 @@ In this Act, unless the context otherwise requires,—
 
 **related company** has the meaning given by [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
-**reserve scheme** has the meaning given by [section 71](#DLM1109587)
-
-**responsible financial service provider** is a person declared to be a responsible financial service provider under [section 23(1)](#DLM1585422)
-
 **retail client** has the meaning set out in [section 49](#DLM1633910)
 
 **senior manager** means, in relation to a financial service provider, a person who is not a director but occupies a position that allows the person to exercise significant influence over the management or administration of that provider (for example, a chief executive or a chief financial officer)
@@ -205,21 +223,29 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **affiliated entity**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **broker**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **broking service**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **chartered accountant**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **contract of insurance**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **conveyancing practitioner**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **credit contract** paragraph (b)(ii): repealed, on 1 July 2014, by [section 6(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 **credit contract** paragraph (b)(iii): amended, on 1 July 2014, by [section 6(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 **creditor**: inserted, on 1 July 2014, by [section 6(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **financial adviser service**: amended, on 1 July 2010, by [section 7(4)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **FMA**: inserted, on 1 July 2014, by [section 6(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **incorporated law firm**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **insurance business**: repealed, on 1 July 2010, by [section 7(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **insurer**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **levy**: inserted, on 1 July 2014, by [section 6(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **licensed**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 **licensed service**: substituted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **licensed service**: replaced, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **licensing enactment**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **person**: amended, on 1 July 2010, by [section 7(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **reserve scheme**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 **responsible financial service provider**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **retail client**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 **wholesale client**: added, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **wholesale client**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -257,10 +283,10 @@ In this Act, **financial service** means any of the following financial services
 
 - Section 5(ab): inserted, on 1 July 2010, by [section 8(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ab): amended, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(i): substituted, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(i): replaced, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ia): inserted, on 1 July 2010, by [section 8(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ia)(ia): inserted, on 1 October 2011, by [section 61(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
-- Section 5(m): substituted, on 1 July 2010, by [section 8(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(m): replaced, on 1 July 2010, by [section 8(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053639) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -284,7 +310,7 @@ In this Act, **in the business of providing a financial service** means carrying
 - (d) the statutory entities listed in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
 - (e) a person engaged in terminating the business of a financial service provider after that provider has been deregistered:
 - (f) a non-profit organisation in respect of free financial services:
-- (g) an affiliated entity:
+- (g) *\[Repealed\]*
 - (h) an executor, administrator, or trustee in respect of services provided in the administration of an estate or a trustee in respect of services provided to beneficiaries of a family trust:
 - (i) a nominated representative (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)) while acting in that capacity:
 - (j) an employer while providing services to enable employees of the employer to obtain rights or benefits under a registered superannuation scheme (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) or a KiwiSaver scheme (as defined in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006), being a scheme in which that employer participates for the benefit of its employees:
@@ -296,7 +322,8 @@ In this Act, **in the business of providing a financial service** means carrying
 
 <details><summary>Amendment history</summary>
 
-- Section 7: substituted, on 1 July 2010, by [section 9](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053640) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 7: replaced, on 1 July 2010, by [section 9](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053640) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 7(2)(g): repealed, on 1 July 2014, by [section 8](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109823) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -352,20 +379,24 @@ The purpose of this Part is to—
 
 <a id="DLM1109506"></a>
 
-### Subpart 1 No holding out or being in business of providing financial service unless registered
+### Subpart 1 No holding out or being in business of providing financial service unless registered and member of approved dispute resolution scheme
 
 <details><summary>Amendment history</summary>
 
 - Subpart 1: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Subpart 1: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Subpart 1 heading: amended, on 1 July 2014, by [section 9](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109824) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
 <a id="DLM1109507"></a>
 
-#### 11 No being in business of providing financial service unless registered
+#### 11 No being in business of providing financial service unless registered and member of approved dispute resolution scheme
 
-(1) A person to whom this Act applies must not be in the business of providing a financial service unless that person is registered for that service under this Part.
+(1) A person to whom this Act applies must not be in the business of providing a financial service unless that person—
+
+- (a) is registered for that service under this Part; and
+- (b) is, if required by section 48, a member of an approved dispute resolution scheme.
 
 (2) Every person who knowingly breaches subsection (1) commits an offence and is liable on conviction,—
 
@@ -376,19 +407,24 @@ The purpose of this Part is to—
 
 - Section 11: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 11: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
-- Section 11(1): amended, on 1 July 2010, by [section 11](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053644) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 11 heading: amended, on 1 July 2014, by [section 10(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109825) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 11(1): replaced, on 1 July 2014, by [section 10(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109825) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM1109508"></a>
 
-#### 12 No holding out that in business of providing financial service unless registered
+#### 12 No holding out that in business of providing financial service unless registered and member of approved dispute resolution scheme
 
 (1) A person to whom this Act applies must not—
 
-- (a) hold out that the person is registered under this Act unless that person is registered under this Part; or
-- (b) hold out that the person is registered in respect of a particular service or entitled, qualified, able, or willing to be in the business of providing a financial service unless that person is registered for that service under this Part.
+- (a) hold out that the person is registered under this Act unless that person—
+  - (i) is registered under this Part; and
+  - (ii) is, if required by [section 48](#DLM1585427), a member of an approved dispute resolution scheme; or
+- (b) hold out that the person is registered in respect of a particular service or entitled, qualified, able, or willing to be in the business of providing a financial service unless that person—
+  - (i) is registered for that service under this Part; and
+  - (ii) is, if required by [section 48](#DLM1585427), a member of an approved dispute resolution scheme.
 
 (2) Every person who knowingly breaches subsection (1) commits an offence and is liable on conviction,—
 
@@ -399,7 +435,8 @@ The purpose of this Part is to—
 
 - Section 12: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 12: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
-- Section 12(1): substituted, on 1 July 2010, by [section 12](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053645) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 12 heading: amended, on 1 July 2014, by [section 11(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109826) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 12(1): replaced, on 1 July 2014, by [section 11(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109826) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -415,12 +452,13 @@ The purpose of this Part is to—
 A person is qualified to be registered as a financial service provider if—
 
 - (a) the person is not disqualified under [section 14](#DLM1109511); and
-- (b) the person is a member of an approved dispute resolution scheme, or the reserve scheme, if required by [section 48](#DLM1585427); and
+- (b) *\[Repealed\]*
 - (c) if a licensing enactment requires the person to be a licensed provider, the person is, or will be (on and from commencing to be in the relevant business), a licensed provider.
 
 <details><summary>Amendment history</summary>
 
-- Section 13(c): substituted, on 1 July 2010, by [section 13](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053646) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 13(b): repealed, on 1 July 2014, by [section 12](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109827) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 13(c): replaced, on 1 July 2010, by [section 13](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053646) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -440,10 +478,18 @@ A person is qualified to be registered as a financial service provider if—
 - (c) a person subject to a management banning order under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or subject to an order under [section 108](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213193) of the Credit Contracts and Consumer Finance Act 2003:
 - (d) a person who has been convicted of an offence against [section 11](#DLM1109507), [12](#DLM1109508), or [41](#DLM1109550) within the past 5 years:
 - (e) a person who has been convicted of an offence under [sections 217 to 266](../1961/43-crimes-act-1961.md#DLM329886) of the Crimes Act 1961 within the past 5 years:
-- (f) a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism:
+- (ea) a person who has been convicted within the past 5 years, in a country other than New Zealand, of an offence that is substantially similar to an offence specified in paragraph (e):
+- (f) a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism, whether in New Zealand or elsewhere:
 - (g) a person who is subject to a confiscation order under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
 
 (3) A member of a local authority must be treated as if he or she is not disqualified.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2)(ea): inserted, on 1 July 2014, by [section 13(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109828) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 14(2)(f): amended, on 1 July 2014, by [section 13(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109828) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 ### Application for registration as financial service provider
 
@@ -455,7 +501,7 @@ A person is qualified to be registered as a financial service provider if—
 
 - (a) state the following (as relevant to the applicant):
   - (i) the name and business address of the applicant:
-  - (ii) the name and business address of the approved dispute resolution scheme or the reserve scheme of which the applicant is a member:
+  - (ii) *\[Repealed\]*
   - (iii) whether the application relates to a licensed service, and if so, which particular licensed service; and
 - (b) be in the form (if any) required by the Registrar; and
 - (c) confirm that the applicant is not disqualified under [section 14](#DLM1109511); and
@@ -466,9 +512,74 @@ A person is qualified to be registered as a financial service provider if—
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1)(a)(ii): repealed, on 1 July 2014, by [section 14](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109829) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 15(1)(e): amended, on 1 July 2010, by [section 14(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053647) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 15(2): amended, on 1 May 2014, by [section 91(3)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 15(2): amended, on 1 July 2010, by [section 14(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053647) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+
+</details>
+
+<a id="DLM6197829"></a>
+
+#### 15A Purpose of FMA's powers relating to registration
+
+The purpose of [section 15B](#DLM6197831) is to prevent a person (**A**) from being registered as a financial service provider if such registration has, will have, or is likely to have the effect of—
+
+- (a) creating, or causing the creation of, a false or misleading appearance with respect to the extent to which A—
+  - (i) provides, or will provide, financial services in New Zealand; or
+  - (ii) provides, or will provide, financial services from a place of business in New Zealand; or
+  - (iii) is, or will be, regulated by New Zealand law in relation to a financial service; or
+- (b) otherwise damaging the integrity or reputation of—
+  - (i) New Zealand's financial markets; or
+  - (ii) New Zealand's law or regulatory arrangements for regulating those markets.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 1 July 2014, by [section 15](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109830) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+<a id="DLM6197831"></a>
+
+#### 15B FMA may prevent registration of financial service provider
+
+(1) On receipt of an application under [section 15](#DLM1109513), the Registrar may, if the Registrar considers it necessary or desirable after having regard to [section 15A](#DLM6197829), refer the application to the FMA and the FMA may, but is not required to, consider the application.
+
+(2) If the FMA decides to consider the application, the FMA must, after taking into account [section 15A](#DLM6197829), consider whether preventing the applicant from being registered under [section 16(1)](#DLM1109514) is necessary or desirable.
+
+(3) If, in the FMA's view, the applicant should be prevented from being registered under [section 16(1)](#DLM1109514), the FMA must—
+
+- (a) comply with subsection (4); and
+- (b) if, having considered any submission received under subsection (4), the FMA remains of the view that the applicant should be prevented from being registered, direct the Registrar to reject the application in accordance with [section 16(2)](#DLM1109514); and
+- (c) give its reasons for that direction.
+
+(4) Before giving a direction under subsection (3)(b), the FMA must—
+
+- (a) give the applicant—
+  - (i) written notice of its intention to give the direction; and
+  - (ii) the reasons why it intends to give that direction; and
+  - (iii) a date (being not less than 10 working days after the date of the notice referred to in subparagraph (i)) by which the applicant may make written submissions to the FMA in relation to its proposed direction; and
+- (b) consider any submissions received in accordance with paragraph (a)(iii).
+
+(5) The Registrar must comply with a direction given under subsection (3)(b).
+
+(6) A provider who is not satisfied with a direction given under this section may appeal to the High Court under [section 42](#DLM1109551).
+
+<details><summary>Amendment history</summary>
+
+- Section 15B: inserted, on 1 July 2014, by [section 15](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109830) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+<a id="DLM6197832"></a>
+
+#### 15C FMA may prevent registration regardless of whether applicant is otherwise qualified to be registered
+
+The FMA may give a direction under [section 15B](#DLM6197831) in relation to an applicant regardless of whether the applicant is qualified for registration under [section 13](#DLM1109510).
+
+<details><summary>Amendment history</summary>
+
+- Section 15C: inserted, on 1 July 2014, by [section 15](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109830) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -480,17 +591,27 @@ A person is qualified to be registered as a financial service provider if—
 
 - (a) enter the following details on the register (as relevant to the provider):
   - (i) the name and business address of the provider:
-  - (ii) the name and business address of the approved dispute resolution scheme or the reserve scheme of which the provider is a member:
+  - (ii) *\[Repealed\]*
   - (iia) the type or types of financial service for which the provider is registered:
   - (iii) if the provider is a licensed provider in relation to a particular licensed service, that fact and the name and business address of the relevant licensing authority:
   - (iv) any other information prescribed in regulations; and
+- (aa) notify the provider of the Registrar's decision; and
+- (ab) require the provider to notify the Registrar, within 10 working days from receiving notification under paragraph (aa), of the name and business address of, and of the provider's membership number in, the approved dispute resolution scheme of which the provider is a member (if the provider is required, by [section 48](#DLM1585427), to be a member of a scheme); and
 - (b) allocate a due date for the provider’s annual confirmation, notify the provider of that date, and notify that date on the register.
 
-(2) If the Registrar does not accept that an applicant is qualified to be registered as a financial service provider, the Registrar must notify the applicant and any relevant licensing authority of the Registrar’s decision.
+(2) If the Registrar does not accept that an applicant is qualified to be registered as a financial service provider, or if directed by the FMA to reject the application, the Registrar must notify the applicant and any relevant licensing authority of the Registrar’s decision or the FMA's direction, as the case may be.
+
+(3) Subsection (1) does not apply if the FMA has directed the Registrar to reject the application.
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(a)(ii): repealed, on 1 July 2014, by [section 16(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109835) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 16(1)(a)(iia): inserted, on 1 July 2010, by [section 15](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053648) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 16(1)(aa): inserted, on 1 July 2014, by [section 16(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109835) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(1)(ab): inserted, on 1 July 2014, by [section 16(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109835) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(2): amended, on 1 July 2014, by [section 16(3)(a)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109835) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(2): amended, on 1 July 2014, by [section 16(3)(b)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109835) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(3): inserted, on 1 July 2014, by [section 16(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109835) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -505,11 +626,16 @@ A person is qualified to be registered as a financial service provider if—
 - (a) a financial service provider, if—
   - (i) the provider knows that the provider is no longer qualified for registration in accordance with [section 13](#DLM1109510); or
   - (ii) the provider is in a business of providing a financial service for which the provider is not registered; or
-  - (iii) the provider knows that any details on the register are no longer correct:
+  - (iii) the provider knows that any details on the register are no longer accurate, including information relating to the provider's membership of an approved dispute resolution scheme:
 - (b) the licensing authority, if the licensing authority knows that a financial service provider has ceased to be licensed:
-- (c) the person responsible for an approved dispute resolution scheme or the reserve scheme of which a financial service provider was a member, if the person knows that the provider is no longer a member of that scheme.
+- (c) the person responsible for an approved dispute resolution scheme of which a financial service provider was a member, if the person knows that the provider is no longer a member of that scheme, in which case the person responsible must also notify the Registrar of the following matters:
+  - (i) whether that provider’s membership was terminated under [section 63(1)(ba)](#DLM1109578); and
+  - (ii) whether any remedial action imposed on that provider by the scheme has not been carried out; and
+  - (iii) whether there is any unresolved complaint about that provider.
 
-(2) The time within which a person must notify the Registrar under subsection (1) is 10 working days from the date the person comes to know about the change.
+(1A) To avoid doubt, the notification obligations in subsection (1)(c) apply in relation to an approved dispute resolution scheme or a reserve scheme that has been discontinued (whether as a result of approval being withdrawn or for any other reason).
+
+(2) The time within which a person must notify the Registrar under subsection (1) is 10 working days from the date the person comes to know about the change or, in the case of an approved dispute resolution scheme or a reserve scheme that has been discontinued, within 10 working days of that discontinuance.
 
 (3) A financial service provider who breaches subsection (1)(a) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -517,8 +643,12 @@ A person is qualified to be registered as a financial service provider if—
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1)(a): substituted, on 1 July 2010, by [section 16](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053653) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 17(1)(b): substituted, on 1 July 2010, by [section 16](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053653) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 17(1)(a): replaced, on 1 July 2010, by [section 16](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053653) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 17(1)(a)(iii): replaced, on 1 July 2014, by [section 17(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109836) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 17(1)(b): replaced, on 1 July 2010, by [section 16](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053653) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 17(1)(c): replaced, on 1 July 2014, by [section 17(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109836) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 17(1A): inserted, on 1 July 2014, by [section 17(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109836) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 17(2): amended, on 1 July 2014, by [section 17(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109836) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 17(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 17(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -533,9 +663,14 @@ A person is qualified to be registered as a financial service provider if—
 (1) The Registrar must deregister a financial service provider after a notice period in accordance with [sections 19](#DLM1109519) and [20](#DLM1109520), if the Registrar is satisfied that the provider—
 
 - (a) is no longer qualified to be registered in accordance with [section 13](#DLM1109510); or
+- (aa) has failed to notify the Registrar of the name, business address, and membership number, as required by [section 16(1)(ab)](#DLM1109514); or
 - (b) is not in the business of providing a financial service (at any time after the expiry of 3 months after registration); or
 - (c) has been registered because of a false or misleading representation or omission; or
 - (d) has proffered an application fee or annual confirmation fee or levy that has subsequently been dishonoured, declined, or reversed.
+
+(1A) The Registrar may, if the Registrar considers it necessary or desirable after taking into account [section 18A](#DLM6197864), refer consideration of whether a financial service provider should be deregistered to the FMA for the FMA's direction.
+
+(1B) The Registrar must deregister a financial service provider if the FMA gives a direction under [section 18B(3)(c)(i)](#DLM6197866).
 
 (2) The Registrar must deregister a financial service provider if the provider so requests in writing, with effect from any future date requested. The Registrar must notify any relevant licensing authority of this deregistration.
 
@@ -543,8 +678,76 @@ A person is qualified to be registered as a financial service provider if—
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1)(b): substituted, on 1 July 2010, by [section 17(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053654) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 18(1)(aa): inserted, on 1 July 2014, by [section 18(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109837) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 18(1)(b): replaced, on 1 July 2010, by [section 17(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053654) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 18(1)(d): amended, on 1 July 2010, by [section 17(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053654) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 18(1A): inserted, on 1 July 2014, by [section 18(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109837) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 18(1B): inserted, on 1 July 2014, by [section 18(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109837) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+<a id="DLM6197864"></a>
+
+#### 18A Purpose of FMA's powers relating to deregistration
+
+The purpose of [section 18B](#DLM6197866) is to provide for the deregistration of a person (**A**) if A's registration has, will have, or is likely to have the effect of—
+
+- (a) creating, or causing the creation of, a false or misleading appearance with respect to the extent to which A—
+  - (i) provides, or will provide, financial services in New Zealand; or
+  - (ii) provides, or will provide, financial services from a place of business in New Zealand; or
+  - (iii) is, or will be, regulated by New Zealand law in relation to a financial service; or
+- (b) otherwise damaging the integrity or reputation of—
+  - (i) New Zealand's financial markets; or
+  - (ii) New Zealand's law or regulatory arrangements for regulating those markets.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 1 July 2014, by [section 19](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109838) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+<a id="DLM6197866"></a>
+
+#### 18B Consideration of deregistration of financial service provider by FMA
+
+(1) The FMA—
+
+- (a) may, but is not required to, consider a referral under [section 18(1A)](#DLM1109518); and
+- (b) may otherwise consider giving a direction under this section at its own discretion (if a referral has not been made).
+
+(2) If the FMA decides to consider the referral or otherwise decides to consider giving a direction under this section, the FMA must, after taking into account [section 18A](#DLM6197864), consider whether it is necessary or desirable for a financial service provider to be deregistered.
+
+(3) If, after acting under subsection (2), the FMA decides to give a direction to the Registrar under this section to deregister the financial service provider, the FMA must—
+
+- (a) give the financial service provider—
+  - (i) written notice of its intention to give the direction; and
+  - (ii) the reasons why it intends to give the direction; and
+  - (iii) a date (being not less than 20 working days after the date of the notice referred to in subparagraph (i)) by which the applicant may make written submissions to the FMA in relation to its proposed direction; and
+- (b) consider any submissions received in accordance with paragraph (a)(iii); and
+- (c) either,—
+  - (i) if the FMA remains of the view that the financial service provider should be deregistered, direct the Registrar to deregister the provider; or
+  - (ii) if the FMA decides that the provider should not be deregistered, advise the Registrar accordingly; and
+- (d) give its reasons for the direction or advice, as the case may be.
+
+(4) A provider who is not satisfied with a direction given under this section may appeal to the High Court under [section 42](#DLM1109551).
+
+(5) [Sections 19](#DLM1109519) and [20](#DLM1109520) do not apply if a financial service provider is deregistered as a result of a direction given under subsection (3)(c)(i).
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 1 July 2014, by [section 19](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109838) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+<a id="DLM6197867"></a>
+
+#### 18C FMA may direct deregistration regardless of whether section 18(1) applies
+
+The FMA may give a direction under [section 18B](#DLM6197866) in relation to a person regardless of whether any of paragraphs (a) to (d) of [section 18(1)](#DLM1109518) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 1 July 2014, by [section 19](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109838) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -605,19 +808,23 @@ If the Registrar deregisters a financial service provider, the Registrar must no
 
 ### Responsible financial service provider
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2014, by [section 20](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109843) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
 <a id="DLM1585422"></a>
 
 #### 23 Responsible financial service provider
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare (with or without conditions) that an entity is a responsible financial service provider.
+<details><summary>Amendment history</summary>
 
-(2) The Minister may make a recommendation under subsection (1) only if—
+- Section 23: repealed, on 1 July 2014, by [section 20](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109843) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
-- (a) the entity has applied to the Minister to be declared a responsible financial service provider; and
-- (b) the entity has affiliated entities who each would qualify to be registered as a financial service provider under [section 13](#DLM1109510); and
-- (c) the Minister is satisfied that declaring the entity to be a responsible financial service provider is consistent with the purposes of this Act.
+</details>
 
-(3) The Order in Council must identify the affiliated entities of the responsible financial service provider.
+*\[Repealed\]*
 
 <a id="DLM1109525"></a>
 
@@ -656,7 +863,7 @@ The purposes of the register are—
   - (i) identify registered financial service providers; and
   - (ii) access information about—
     - (A) the name and business address of a registered financial service provider; and
-    - (B) the approved dispute resolution scheme or the reserve scheme of which a registered financial service provider is a member (if required by [section 48](#DLM1585427)); and
+    - (B) the approved dispute resolution scheme of which a registered financial service provider is a member (if required by [section 48](#DLM1585427)); and
     - (BA) the type or types of financial service for which a financial service provider is registered; and
     - (C) whether a registered financial service provider provides a licensed service; and
 - (b) to assist any person in the exercise of the person’s powers or the performance of the person’s functions under this Act or any other enactment; and
@@ -664,6 +871,7 @@ The purposes of the register are—
 
 <details><summary>Amendment history</summary>
 
+- Section 26(a)(ii)(B): amended, on 1 July 2014, by [section 21](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109844) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 26(a)(ii)(BA): inserted, on 1 July 2010, by [section 19](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053657) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -672,19 +880,29 @@ The purposes of the register are—
 
 #### 27 Contents of register
 
-The register must contain the following information about each registered person (to the extent that the information is relevant):
+(1) The register must contain the following information about each registered person (to the extent that the information is relevant):
 
 - (a) the registered financial service provider’s name and business address:
-- (b) the name and business address of the approved dispute resolution scheme or the reserve scheme of which the registered financial service provider is a member:
+- (b) the name and business address of the approved dispute resolution scheme of which the registered financial service provider is a member:
 - (ba) the type or types of financial service for which the registered financial service provider is registered:
 - (c) in relation to a licensed provider,—
   - (i) the relevant licensed service:
   - (ii) the name and business address of the relevant licensing authority:
 - (d) any other information prescribed in regulations.
 
+(2) In addition to the information referred to in subsection (1), the Registrar may, if the Registrar thinks it is appropriate, insert a note of warning in the register in relation to a registered person if—
+
+- (a) a request for information has been made by the Registrar under this Act in relation to that person; or
+- (b) the Registrar or the FMA is considering any matters relating to the deregistration of that person under this Act.
+
+(3) The Registrar must remove a note of warning inserted under subsection (2) if the Registrar is satisfied that the reasons for inserting it no longer apply.
+
 <details><summary>Amendment history</summary>
 
-- Section 27(ba): inserted, on 1 July 2010, by [section 20](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053658) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 27(1)(b): amended, on 1 July 2014, by [section 22(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109845) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 27(1)(ba): inserted, on 1 July 2010, by [section 20](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053658) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 27(2): inserted, on 1 July 2014, by [section 22(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109845) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 27(3): inserted, on 1 July 2014, by [section 22(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109845) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -722,7 +940,7 @@ The Registrar must amend the register if—
 
 <details><summary>Amendment history</summary>
 
-- Section 29(e): substituted, on 1 July 2010, by [section 22](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053660) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 29(e): replaced, on 1 July 2010, by [section 22](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053660) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -741,7 +959,13 @@ The Registrar may refuse to accept a document received by the Registrar under th
 
 #### 31 Searches of register
 
-The register may be searched only by reference to the criteria specified in [section 27(a) to (d)](#DLM1109530) and any other criteria prescribed in regulations.
+The register may be searched only by reference to the criteria specified in [section 27(1)(a) to (d)](#DLM1109530) and any other criteria prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 1 July 2014, by [section 23](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109846) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1109536"></a>
 
@@ -781,9 +1005,15 @@ A person who searches a public register for personal information for a purpose t
 - (a) a licensing authority identified in [Schedule 2](#DLM1585437):
 - (b) the New Zealand Police:
 - (c) the person responsible for an approved dispute resolution scheme:
-- (d) the person responsible for the reserve scheme:
+- (d) the Commerce Commission:
 - (e) a prescribed agency that carries out supervisory or enforcement functions relating to money laundering or terrorist financing:
 - (f) a prescribed overseas agency that is the equivalent of the Registrar or of a body referred to in paragraphs (a) to (c), but only where there is a written agreement between the overseas agency and the Minister about sharing the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(4)(d): replaced, on 1 July 2014, by [section 24](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109847) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 ### Registrar of Financial Service Providers
 
@@ -829,11 +1059,22 @@ A person who searches a public register for personal information for a purpose t
 - (a) is in the business of providing a financial service in breach of [section 11](#DLM1109507); or
 - (b) is holding out or has held out that the person is in the business of providing a financial service in breach of [section 12](#DLM1109508); or
 - (c) is qualified or has been qualified to be registered in accordance with [section 13](#DLM1109510); or
+- (ca) is ordinarily resident in New Zealand; or
+- (cb) has a place of business in New Zealand; or
+- (cc) is in the business of providing a financial service; or
 - (d) has made a false or misleading representation or omission in breach of [section 41](#DLM1109550).
 
 (2) The steps referred to in subsection (1) are the following:
 
 - (a) requiring a person to produce for inspection relevant documents within that person’s possession or control:
+- (aa) ascertaining whether information provided to the Registrar is correct:
+- (ab) requiring a person, in relation to information provided to the Registrar, to—
+  - (i) confirm that the information is correct; or
+  - (ii) correct the information:
+- (ac) specifying—
+  - (i) a particular form in which the confirmation or correction referred to in paragraph (ab) must be provided; and
+  - (ii) a date by which the confirmation or correction must be provided; and
+  - (iii) whether the confirmation or correction must be verified by the production of original documents or certified copies of original documents or by a statutory declaration:
 - (b) inspecting and taking copies of relevant documents:
 - (c) taking possession of relevant documents and retaining them for a reasonable time for the purpose of taking copies.
 
@@ -843,7 +1084,7 @@ A person who searches a public register for personal information for a purpose t
 
 (5) A person must not obstruct or hinder the exercise of a power conferred by subsection (1).
 
-(6) If a registered financial service provider does not comply with a requirement under subsection (2)(a) within 20 working days from the date the requirement was notified to the provider, the Registrar may assume that the provider is no longer in the business of providing a financial service and [sections 18](#DLM1109518) to 20 apply.
+(6) If a registered financial service provider does not comply with a requirement under subsection (2)(a) to (ab) (including compliance with the specifications in subsection (2)(ac)) within 20 working days from the date the requirement was notified to the provider, the Registrar may assume that the provider is no longer in the business of providing a financial service and [sections 18 to 20](#DLM1109518) apply.
 
 (7) A person who knowingly fails to comply with a requirement under subsection (2) commits an offence and is liable on conviction,—
 
@@ -860,15 +1101,28 @@ A person who searches a public register for personal information for a purpose t
 - (a) is in the business of providing a financial service or a particular financial service; or
 - (b) is holding out or has held out that the person is in the business of providing a financial service in breach of [section 12](#DLM1109508); or
 - (c) is qualified or has been qualified to be registered in accordance with [section 13](#DLM1109510); or
+- (ca) is ordinarily resident in New Zealand; or
+- (cb) has a place of business in New Zealand; or
+- (cc) is in the business of providing a financial service; or
 - (d) has made a false or misleading representation or omission in breach of [section 41](#DLM1109550).
 
 1993 No 105 [s 365](../1993/105-companies-act-1993.md#DLM323213)
 
 <details><summary>Amendment history</summary>
 
+- Section 37(1)(ca): inserted, on 1 July 2014, by [section 25(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(1)(cb): inserted, on 1 July 2014, by [section 25(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(1)(cc): inserted, on 1 July 2014, by [section 25(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(2)(aa): inserted, on 1 July 2014, by [section 25(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(2)(ab): inserted, on 1 July 2014, by [section 25(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(2)(ac): inserted, on 1 July 2014, by [section 25(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(6): amended, on 1 July 2014, by [section 25(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 37(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(9)(a): amended, on 1 July 2010, by [section 23](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053661) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 37(9)(ca): inserted, on 1 July 2014, by [section 25(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(9)(cb): inserted, on 1 July 2014, by [section 25(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(9)(cc): inserted, on 1 July 2014, by [section 25(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -950,7 +1204,7 @@ If any financial service provider that is not an individual commits an offence a
 
 <a id="DLM1109551"></a>
 
-#### 42 Appeals from Registrar’s decisions
+#### 42 Appeals from Registrar’s decisions and FMA directions
 
 (1) A financial service provider who is not satisfied with any of the following decisions of the Registrar may appeal to the High Court:
 
@@ -958,19 +1212,39 @@ If any financial service provider that is not an individual commits an offence a
 - (b) a deregistration under [section 18](#DLM1109518):
 - (c) a decision of the Registrar or a person authorised by the Registrar under [section 37](#DLM1109544).
 
-(2) The time within which an appeal under subsection (1) may be made is 20 working days after the date of notification of the decision, or within any further time that the court allows.
+(1A) A financial service provider who is not satisfied with any direction given by the FMA under [section 15B](#DLM6197831) or [18B](#DLM6197866) may appeal to the High Court.
+
+(2) The time within which an appeal under subsection (1) may be made is 20 working days after the date of notification of the decision or direction, or within any further time that the court allows.
 
 (3) On appeal, the court may do any of the following:
 
-- (a) confirm, modify, or reverse the decision or any part of it:
-- (b) exercise any of the powers that could have been exercised by the Registrar in relation to the matter to which the appeal relates:
-- (c) refer the decision back to the Registrar with directions to reconsider the whole or a specified part of the act or decision.
+- (a) confirm, modify, or reverse the decision or direction or any part of it:
+- (b) exercise any of the powers that could have been exercised by the Registrar or the FMA in relation to the matter to which the appeal relates:
+- (c) refer the decision or direction back to the Registrar or the FMA (as the case may be) with directions to reconsider the whole or a specified part of the decision or direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 42 heading: amended, on 1 July 2014, by [section 26(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109849) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(1A): inserted, on 1 July 2014, by [section 26(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109849) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(2): amended, on 1 July 2014, by [section 26(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109849) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(3)(a): amended, on 1 July 2014, by [section 26(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109849) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(3)(b): amended, on 1 July 2014, by [section 26(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109849) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(3)(c): replaced, on 1 July 2014, by [section 26(5)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109849) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1585423"></a>
 
-#### 43 Decisions continue in effect until appeal
+#### 43 Decisions or directions continue in effect until appeal
 
-Unless the High Court orders otherwise, a decision appealed against under [section 42](#DLM1109551) continues in effect.
+Unless the High Court orders otherwise, a decision or direction appealed against under [section 42](#DLM1109551) continues in effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 43 heading: amended, on 1 July 2014, by [section 27(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109850) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 43: amended, on 1 July 2014, by [section 27(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109850) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1109552"></a>
 
@@ -1065,9 +1339,9 @@ The purpose of this Part is to promote confidence in financial service providers
 
 #### 48 Financial service provider must be member of dispute resolution scheme
 
-(1) Every financial service provider must be a member of either an approved dispute resolution scheme, or the reserve scheme, in respect of a financial service provided to a retail client.
+(1) Every financial service provider must be a member of an approved dispute resolution scheme in respect of a financial service provided to a retail client.
 
-(2) A **member**, in relation to an approved dispute resolution scheme or the reserve scheme, is a financial service provider who may be the subject of a complaint to that scheme.
+(2) A **member**, in relation to an approved dispute resolution scheme, is a financial service provider who may be the subject of a complaint to that scheme.
 
 (3) However, this obligation does not apply—
 
@@ -1078,8 +1352,10 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1): amended, on 1 July 2014, by [section 28(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109851) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 48(1): amended, on 1 July 2010, by [section 26(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053664) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 48(3): added, on 1 July 2010, by [section 26(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053664) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 48(2): amended, on 1 July 2014, by [section 28(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109851) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 48(3): inserted, on 1 July 2010, by [section 26(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053664) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -1118,7 +1394,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49: substituted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49: replaced, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -1217,7 +1493,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 #### 49F Members of dispute resolution scheme must comply with rules and binding resolutions
 
-(1) A member of an approved dispute resolution scheme or the reserve scheme must comply with the rules of the scheme.
+(1) A member of an approved dispute resolution scheme must comply with the rules of the scheme.
 
 (2) On the application of the person responsible for the scheme, a District Court may make an order requiring a member of the scheme to do either or both of the following:
 
@@ -1231,6 +1507,7 @@ The purpose of this Part is to promote confidence in financial service providers
 <details><summary>Amendment history</summary>
 
 - Section 49F: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49F(1): amended, on 1 July 2014, by [section 29](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109852) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1238,13 +1515,14 @@ The purpose of this Part is to promote confidence in financial service providers
 
 #### 49G Offence to fail to comply with District Court order
 
-(1) A member of an approved dispute resolution scheme or the reserve scheme who, knowing that the member is subject to an order made under [section 49F](#DLM3080336), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $200,000.
+(1) A member of an approved dispute resolution scheme who, knowing that the member is subject to an order made under [section 49F](#DLM3080336), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
 (2) Nothing in this section applies to an order or part of an order of a District Court referred to in section [49F(4)](#DLM3080336).
 
 <details><summary>Amendment history</summary>
 
 - Section 49G: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49G(1): amended, on 1 July 2014, by [section 30](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109853) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 49G(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1257,7 +1535,18 @@ The purpose of this Part is to promote confidence in financial service providers
 
 #### 50 Meaning of approved dispute resolution scheme
 
-A dispute resolution scheme is an **approved dispute resolution scheme** if it has been approved by the Minister in accordance with this Part and that approval has not been withdrawn.
+(1) A dispute resolution scheme is an **approved dispute resolution scheme** if it has been approved by the Minister in accordance with this Part and that approval has not been withdrawn.
+
+(2) If an interim dispute resolution scheme is appointed under [section 79AA](#DLM6198373), references in this Act to an approved dispute resolution scheme are to be read as including references to the interim dispute resolution scheme.
+
+(3) However, nothing in [sections 51 to 61](#DLM1109562) applies in relation to the interim dispute resolution scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): inserted, on 1 July 2014, by [section 31](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109854) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 50(3): inserted, on 1 July 2014, by [section 31](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109854) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 ### Approval of dispute resolution schemes
 
@@ -1285,6 +1574,7 @@ A dispute resolution scheme is an **approved dispute resolution scheme** if it h
 - (b) whether the applicant has undertaken reasonable consultation on the scheme with members or potential members of the scheme, and persons (or their representatives) likely to be substantially affected by the scheme:
 - (c) whether the applicant has adequate funding to enable it to operate the scheme according to the scheme’s purpose and in accordance with the rules about the scheme:
 - (d) whether the applicant’s directors and senior managers are competent to manage a dispute resolution scheme:
+- (da) whether the scheme will accept all types of financial service providers as members and, if not, whether there are other approved dispute resolution schemes that cover all types of financial service providers:
 - (e) whether the scheme is capable of resolving disputes about the types of financial services provided by the members or potential members of the scheme:
 - (f) the amounts of money that complaints lodged with the scheme may be about, and whether those amounts are reasonable and appropriate:
 - (g) whether the rules about the scheme are adequate and comply with—
@@ -1304,6 +1594,12 @@ A dispute resolution scheme is an **approved dispute resolution scheme** if it h
 - (d) accountability:
 - (e) efficiency:
 - (f) effectiveness.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1)(da): inserted, on 1 July 2014, by [section 32](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109855) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1109564"></a>
 
@@ -1343,12 +1639,13 @@ An applicant whose application has been rejected may at any time reapply under [
 
 - (a) there has been a breach of a prescribed requirement:
 - (b) there has been a failure to comply with the rules about the scheme:
+- (ba) the rules about the scheme do not, or no longer, comply with the requirements of [section 63](#DLM1109578):
 - (c) the person responsible for the scheme has not maintained or published a list of current members as required by [section 62](#DLM1109576):
 - (d) the person responsible for the scheme has not published the rules as required by [section 64](#DLM1109579):
 - (e) the person responsible for the scheme has not supplied the Minister with any of the following:
   - (i) an annual report as required by [section 68](#DLM1109583):
   - (ii) any further information requested by the Minister under [section 69](#DLM1585430):
-  - (iii) an independent review as required by the rule described in [section 63(q)](#DLM1109578):
+  - (iii) an independent review as required by the rule described in [section 63(1)(q)](#DLM1109578):
 - (f) the person responsible for the scheme has not notified the Minister in accordance with [section 65](#DLM1109580) before changing the rules about the scheme:
 - (g) the person responsible for the scheme has not complied with [section 67](#DLM1585429):
 - (h) the scheme no longer satisfies the principles in [section 52(2)](#DLM1109563).
@@ -1357,7 +1654,22 @@ An applicant whose application has been rejected may at any time reapply under [
 
 (3) The Minister must withdraw the approval of an approved dispute resolution scheme if the person responsible for the scheme so requests, with effect from any future date requested.
 
+(3A) However, despite subsection (3), the Minister is not required to withdraw approval unless the person responsible for the scheme has, at the time of the request,—
+
+- (a) given the Minister—
+  - (i) 3 months' notice of the date on which the proposed withdrawal of approval is to take place; or
+  - (ii) any lesser notice period agreed to by the Minister; and
+- (b) informed the Minister of adequate arrangements that it has made, or will make, to facilitate the transfer of members of the existing scheme to another approved dispute resolution scheme or schemes.
+
 (4) For the purposes of this section and [sections 57](#DLM1109570) and [58](#DLM1109571), **notice period** means 20 working days from the date of the Minister’s notification under section 57(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 56(1)(ba): inserted, on 1 July 2014, by [section 33(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109856) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 56(1)(e)(iii): amended, on 1 July 2014, by [section 33(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109856) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 56(3A): inserted, on 1 July 2014, by [section 33(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109856) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1109570"></a>
 
@@ -1375,6 +1687,22 @@ An applicant whose application has been rejected may at any time reapply under [
 
 - (a) notify all members of the Minister's intention to withdraw the scheme's approval; or
 - (b) provide the Minister with a list of the names and business addresses of current members so that the Minister can, if the Minister wishes, notify all members of the Minister's intention to withdraw the scheme's approval.
+
+(4) The Minister's notice may also require the person responsible for the scheme to do 1 or more of the following:
+
+- (a) notify members of the scheme of adequate arrangements that have been, or will be, made to facilitate the transfer of members of the scheme to another approved dispute resolution scheme or schemes:
+- (b) make clear to those members that those members may—
+  - (i) apply to join another approved dispute resolution scheme or schemes in accordance with those arrangements; or
+  - (ii) apply to join any other approved dispute resolution scheme:
+- (c) remind each of its members of the member's obligation—
+  - (i) to continue to be a member of an approved dispute resolution scheme, as required by [section 48](#DLM1585427); and
+  - (ii) to notify the Registrar that the member has transferred to another approved dispute resolution scheme, and details of that scheme, as required by [section 17](#DLM1109516).
+
+<details><summary>Amendment history</summary>
+
+- Section 57(4): inserted, on 1 July 2014, by [section 34](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109857) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1109571"></a>
 
@@ -1408,7 +1736,18 @@ The Minister must, as soon as practicable after withdrawing the approval of a di
 
 #### 61 Effect of withdrawal of approval on members of dispute resolution scheme
 
-On the date that a dispute resolution scheme’s approval is withdrawn, members of the scheme become members of the reserve scheme.
+When a dispute resolution scheme's approval is withdrawn, each member of the scheme—
+
+- (a) ceases to be a member of that scheme; and
+- (b) must ensure that—
+  - (i) the member's obligations under [section 17](#DLM1109516) are complied with; and
+  - (ii) the member continues to comply with [section 48](#DLM1585427).
+
+<details><summary>Amendment history</summary>
+
+- Section 61: replaced, on 1 July 2014, by [section 35](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109858) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 ### List of members of approved dispute resolution scheme
 
@@ -1424,30 +1763,56 @@ The person responsible for an approved dispute resolution scheme must maintain a
 
 #### 63 Rules about approved dispute resolution scheme
 
-The person responsible for an approved dispute resolution scheme must issue rules about that scheme, and those rules must provide for, or set out, the following:
+(1) The person responsible for an approved dispute resolution scheme must issue rules about that scheme, and those rules must provide for, or set out, the following:
 
-- (a) which types of financial service providers may be members of the scheme (all providers of that type must be eligible):
+- (a) which types of financial service providers may be members of the scheme:
+- (aa) that the types of financial service providers referred to in paragraph (a) must be accepted as members of the scheme, unless—
+  - (i) refused membership for a reason set out in paragraph (ba); or
+  - (ii) a provider is not eligible for registration under this Act:
 - (b) how financial service providers become members of the scheme and how membership is terminated:
+- (ba) that membership may be refused or terminated because of an applicant's, or a member's,—
+  - (i) material or persistent breach of a scheme's rules:
+  - (ii) failure to take remedial action imposed on that provider by a scheme (whether or not that scheme still exists):
+  - (iii) failure to pay a scheme's membership fee:
+  - (iv) failure to continue to be a type of financial service provider that may be a member of the scheme:
 - (c) that consumers and businesses that have no more than 19 full-time equivalent employees may make complaints for resolution by the scheme:
 - (d) how complaints about a member may be made for resolution by the scheme:
 - (e) a period after which the scheme, if asked by a complainant, must investigate a complaint that has been made directly to a member:
 - (f) that complaints about members must be investigated in a way that is consistent with the rules of natural justice:
-- (g) that the scheme has jurisdiction in respect of a breach of contract, statutory obligation, or industry code, or any other matter provided for in the rules:
+- (g) that the scheme has jurisdiction in respect of—
+  - (i) a breach of contract, a statutory obligation, or an industry code; and
+  - (ii) any other prescribed matters; and
+  - (iii) any other matter provided for in the rules:
 - (h) that any information may be considered in relation to a complaint and any inquiry made that is fair and reasonable in the circumstances:
 - (i) the remedial action that the scheme can impose on a member to resolve a complaint (for example, a requirement to change systems or to compensate a complainant up to a certain amount stated in the rules):
 - (j) how remedial action may be enforced against the scheme’s members, including after members have left the scheme:
-- (k) that a financial service provider who has not taken remedial action imposed on that provider by another approved dispute resolution scheme or the reserve scheme cannot join the scheme:
+- (k) *\[Repealed\]*
 - (l) that the scheme will not charge a fee to any complainant to investigate or resolve a complaint:
 - (m) that a resolution of a complaint about a member of the scheme is binding on the member concerned:
 - (n) that a resolution of a complaint about a member of the scheme is binding on the complainant concerned, if the complainant accepts the resolution:
 - (o) that the complainant may take alternative court action against the member at any time, including if the complainant rejects the resolution:
 - (p) that the scheme may cease investigating and resolving a complaint if the complainant takes alternative court action against the member:
 - (q) that an independent review of the scheme must occur at least once every 5 years after the date of the scheme’s approval and must be supplied to the Minister within 3 months of completion:
-- (r) that the person responsible for the scheme and the scheme’s members must inform the people referred to in paragraph (c) about the scheme.
+- (r) that the person responsible for the scheme and the scheme’s members must inform the people referred to in paragraph (c) about the scheme:
+- (s) any other prescribed matters.
+
+(2) The compensation referred to in subsection (1)(i) that the scheme can impose on a member must be able to include, in the case of a complaint relating to a repossession under Part 3A of the Credit Contracts and Consumer Finance Act 2003, compensation for non-financial loss, stress, humiliation, and inconvenience up to a certain amount stated in the rules.
+
+(3) The rules about an approved dispute resolution scheme must be treated as containing any provision that is implied into those rules by regulations made under this Act.
+
+(4) A rule about an approved dispute resolution scheme has no effect to the extent that it is inconsistent with any provision implied into the rules by those regulations.
 
 <details><summary>Amendment history</summary>
 
-- Section 63(g): substituted, on 1 July 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 63(1)(a): amended, on 1 July 2014, by [section 36(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)(aa): inserted, on 1 July 2014, by [section 36(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)(ba): inserted, on 1 July 2014, by [section 36(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)(g): replaced, on 1 July 2014, by [section 36(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)(k): repealed, on 1 July 2014, by [section 36(5)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)(s): inserted, on 1 July 2014, by [section 36(6)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(2): inserted, on 1 July 2014, by [section 36(7)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(3): inserted, on 1 July 2014, by [section 36(7)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(4): inserted, on 1 July 2014, by [section 36(7)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1470,7 +1835,7 @@ The person responsible for an approved dispute resolution scheme must notify the
 
 #### 66 Minister's consideration of change of rules
 
-(1) After receiving a notification under [section 65](#DLM1109580), the Minister may notify the person responsible for a scheme that the Minister—
+(1) After receiving a notification under [section 65](#DLM1109580), the Minister must notify the person responsible for a scheme that the Minister—
 
 - (a) approves the change; or
 - (b) considers the proposed change is not adequate and does not comply with—
@@ -1479,23 +1844,42 @@ The person responsible for an approved dispute resolution scheme must notify the
 
 (2) If subsection (1)(b) applies, the rule change must not be made.
 
-(3) If the Minister does not notify the person responsible for the scheme in accordance with subsection (1) within 45 working days of the notification of the change of rules, the change is treated as having been approved by the Minister.
+(3) The Minister must comply with subsection (1) within 45 working days of the notification of the change of rules unless the Minister, within those 45 working days,—
+
+- (a) requests further information from the person responsible for the scheme (in which case, the Minister must comply with subsection (1) within 45 working days after receipt of that further information); or
+- (b) advises the person responsible for the scheme that a period of more than 45 working days is required to consider the change (in which case, the Minister must specify the time within which he or she will comply with subsection (1)).
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 1 July 2014, by [section 37(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109861) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 66(3): replaced, on 1 July 2014, by [section 37(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109861) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1585429"></a>
 
 #### 67 Duty to co-operate and communicate information in certain circumstances
 
-The person responsible for an approved dispute resolution scheme must—
+(1) The person responsible for an approved dispute resolution scheme must—
 
-- (a) co-operate with other approved dispute resolution schemes and with the reserve scheme if a complaint involves members of those other schemes (disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
+- (a) co-operate with other approved dispute resolution schemes if a complaint involves members of those other schemes (disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
 - (b) co-operate with the Registrar, including by communicating information to the Registrar in accordance with [sections 17](#DLM1109516) and [34](#DLM1109539); and
 - (c) if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority:
-- (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Financial Markets Authority.
+- (ca) if there is a series of material complaints about a particular creditor under a consumer credit contract or class of such creditors, communicate that fact to the Commerce Commission:
+- (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the FMA.
+
+(2) In subsection (1)(ca), **consumer credit contract**—
+
+- (a) has the same meaning as in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003; and
+- (b) includes a credit contract to which Part 3A of that Act applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 67(d): added, on 1 July 2010, by [section 29](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053680) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 67(d): amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 67(1)(a): amended, on 1 July 2014, by [section 38(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109862) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 67(1)(ca): inserted, on 1 July 2014, by [section 38(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109862) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 67(1)(d): inserted, on 1 July 2010, by [section 29](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053680) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 67(1)(d): amended, on 1 July 2014, by [section 38(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109862) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 67(2): inserted, on 1 July 2014, by [section 38(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109862) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1531,145 +1915,103 @@ The person responsible for an approved dispute resolution scheme must make copie
 
 ### Subpart 3 Reserve scheme
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
 <a id="DLM1109587"></a>
 
 #### 71 Reserve scheme
 
-The reserve scheme is a dispute resolution scheme that has been appointed by Order in Council under [section 72](#DLM1109589) to fulfil the functions of the reserve scheme.
+<details><summary>Amendment history</summary>
+
+- Section 71: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+*\[Repealed\]*
 
 ### Appointment of reserve scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1109589"></a>
 
 #### 72 Appointment of reserve scheme
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
-
-- (a) appoint a dispute resolution scheme to fulfil the functions of the reserve scheme (with or without conditions) for a term recommended by the Minister; and
-- (b) prescribe rules about the functions of the reserve scheme; and
-- (c) prescribe rules about the funding of the reserve scheme (*see* [section 72A](#DLM3080358)).
-
-(2) Rules made under subsection (1)(b) must provide for equivalent matters to those required by [section 63](#DLM1109578) to be provided for, or set out, in the rules of an approved dispute resolution scheme.
-
-(3) The Minister may make a recommendation only if—
-
-- (a) the person responsible for the scheme consents in writing to the scheme being appointed to fulfil the functions of the reserve scheme in accordance with the rules made under subsection (1)(b); and
-- (b) the Minister is satisfied that the person responsible for the scheme and the scheme itself are capable of resolving disputes relating to all types of providers of all types of financial services; and
-- (c) the Minister is satisfied that the scheme is a formally constituted dispute resolution body with demonstrable experience; and
-- (d) the Minister is satisfied that the person responsible for the scheme and the scheme itself are capable of fulfilling the functions of the reserve scheme in accordance with the rules made under subsection (1)(b).
-
-(4) The Minister may recommend an Order in Council described in subsection (1)(a) only after consultation with—
-
-- (a) the Minister of Finance; and
-- (b) the Minister of Commerce.
-
-(5) The Minister may recommend an Order in Council described in subsection (1)(b) only after consultation with—
-
-- (a) the Minister of Finance; and
-- (b) the Minister of Commerce; and
-- (c) any persons (or their representatives) that the Minister considers are likely to be substantially affected by the recommendation.
-
-(6) A failure to comply with subsection (5)(c) does not affect the validity of an Order in Council made under subsection (1).
-
-(7) Conditions that may be imposed by an Order in Council may relate to any or all of the following:
-
-- (a) the governance arrangements relating to the reserve scheme:
-- (b) other prescribed matters that relate to the principles listed in [section 52(2)](#DLM1109563).
-
-(8) The Minister's first recommendation for an Order in Council referred to in subsection (1) must be made within 2 years of this section coming into force.
-
 <details><summary>Amendment history</summary>
 
-- Section 72(1)(b): amended, on 1 July 2010, by [section 30](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053681) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 72(1)(c): added, on 1 July 2010, by [section 30](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053681) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 72: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3080358"></a>
 
 #### 72A Reserve scheme: rules about fees and charges
 
-(1) Rules made under [section 72(1)(c)](#DLM1109589) may—
-
-- (a) provide for an applicant for membership, or for renewal of membership, to pay a fee in respect of the application:
-- (b) require members to pay a membership fee:
-- (c) if a complaint is made about a member, require the member to pay a charge in respect of the complaint in circumstances provided in the rules:
-- (d) exempt a person or class of persons from liability to pay a fee or charge in whole or in part:
-- (e) provide for the refund or waiver of a fee or charge, in whole or in part, for a person or class of persons:
-- (f) provide for the termination of the membership of a member who fails to pay a fee or charge within the period provided in the rules.
-
-(2) The charge under subsection (1)(c) may be—
-
-- (a) a fixed amount; or
-- (b) an amount calculated by reference to the costs of investigating and determining the complaint; or
-- (c) a combination of the amounts referred to in paragraphs (a) and (b).
-
-(3) Rules for the purposes of this section may make different provision for different classes of financial service provider.
-
 <details><summary>Amendment history</summary>
 
-- Section 72A: inserted, on 1 July 2010, by [section 31](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053682) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 72A: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1109590"></a>
 
 #### 73 Revocation of appointment as reserve scheme
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, revoke an appointment made under [section 72(1)(a)](#DLM1109589).
+<details><summary>Amendment history</summary>
 
-(2) The Minister may make a recommendation only for any or all of the following reasons:
+- Section 73: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
-- (a) there has been a failure to fulfil the functions of the reserve scheme as required by rules made under [section 72(1)(b)](#DLM1109589):
-- (b) there has been a breach of a condition of appointment:
-- (c) the person responsible for the reserve scheme requests that the scheme's appointment as the reserve scheme be revoked.
+</details>
 
-(3) The Minister may make a recommendation for the reasons set out in subsection (2)(a) or (b) only after consultation with—
-
-- (a) the Minister of Finance; and
-- (b) the Minister of Commerce.
-
-(4) At the same time as making a recommendation under subsection (1), the Minister must recommend that the Governor-General appoint another dispute resolution scheme to fulfil the functions of the reserve scheme under [section 72(1)(a)](#DLM1109589) for a term recommended by the Minister.
+*\[Repealed\]*
 
 <a id="DLM1109591"></a>
 
 #### 74 Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)(a) or (b)
 
-(1) The Minister must notify the person responsible for the reserve scheme that the Minister intends, under [section 73(2)(a) or (b)](#DLM1109590), to recommend a revocation of the reserve scheme’s appointment.
+<details><summary>Amendment history</summary>
 
-(2) The Minister’s notice must set out—
+- Section 74: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
-- (a) that the Minister intends, under [section 73(2)(a) or (b)](#DLM1109590), to recommend a revocation of the reserve scheme’s appointment; and
-- (b) the reasons why the Minister considers that [section 73(2)(a) or (b)](#DLM1109590) apply; and
-- (c) that there is a notice period during which the person responsible for the reserve scheme may object, under [section 75](#DLM1109592), to the intended recommendation.
+</details>
 
-(3) For the purposes of this section and [section 75](#DLM1109592), **notice period** means 20 working days from the date of the Minister’s notification under subsection (1).
+*\[Repealed\]*
 
 <a id="DLM1109592"></a>
 
 #### 75 Objection to intended recommendation for revocation
 
-(1) During the notice period, the person responsible for the reserve scheme may object (with reasons) to the Minster’s intention, under [section 73(2)(a) or (b)](#DLM1109590), to recommend a revocation of the reserve scheme’s appointment.
+<details><summary>Amendment history</summary>
 
-(2) If the Minister has received an objection under subsection (1) within the notice period, the Minister must consider the objection and must not proceed with a recommendation for a revocation of the reserve scheme’s appointment under [section 73(2)(a) or (b)](#DLM1109590) unless the Minister is satisfied that section 73(2)(a) or (b) apply.
+- Section 75: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1585431"></a>
 
 #### 76 Duty to co-operate and communicate information in certain circumstances
 
-The person responsible for a reserve scheme must—
-
-- (a) co-operate with approved dispute resolution schemes if a complaint involves members of those schemes (disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
-- (b) co-operate with the Registrar, including by communicating information to the Registrar in accordance with [sections 17](#DLM1109516) and [34](#DLM1109539); and
-- (c) if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority:
-- (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Financial Markets Authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 76(d): added, on 1 July 2010, by [section 32](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053684) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 76(d): amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 76: repealed, on 1 July 2014, by [section 39](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109864) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Levy to fund reserve scheme
 
@@ -1695,27 +2037,38 @@ The person responsible for a reserve scheme must—
 
 ### Subpart 4 Miscellaneous
 
-### Publication of details relating to approved dispute resolution schemes and reserve scheme
+### Publication of details relating to approved dispute resolution schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2014, by [section 40](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109865) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 <a id="DLM1585433"></a>
 
-#### 78 Publication of details relating to approved dispute resolution schemes and reserve scheme
+#### 78 Publication of details relating to approved dispute resolution schemes
 
 (1) The chief executive—
 
-- (a) must ensure that the details described in subsection (2) are available for inspection by the public, free of charge, at the head office of the Ministry (during ordinary office hours), and on an Internet site that is publicly available (at all reasonable times):
+- (a) must ensure that the names of approved dispute resolution schemes and the name and business address of the person responsible for each scheme are available for inspection by the public, free of charge, at the head office of the Ministry (during ordinary office hours), and on an Internet site that is publicly available (at all reasonable times):
 - (b) may make copies of the details available in any other way that the chief executive considers appropriate in the circumstances.
 
-(2) The details are—
+(2) *\[Repealed\]*
 
-- (a) the names of approved dispute resolution schemes and the name and business address of the person responsible for each scheme; and
-- (b) the name of the reserve scheme and the name and business address of the person responsible for the reserve scheme.
+<details><summary>Amendment history</summary>
+
+- Section 78 heading: amended, on 1 July 2014, by [section 41(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109866) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 78(1)(a): replaced, on 1 July 2014, by [section 41(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109866) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 78(2): repealed, on 1 July 2014, by [section 41(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109866) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
 
 ### Levy
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2010, by [section 34](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053686) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Heading: repealed, on 1 July 2014, by [section 42](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109867) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1723,43 +2076,13 @@ The person responsible for a reserve scheme must—
 
 #### 78A Levy
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring registered financial service providers (or a prescribed class of financial service providers) to pay a levy to the Minister.
-
-(2) The purpose of the levy is to meet, in whole or in part, the costs of—
-
-- (a) the Ministry's functions under this Part (including the costs of collecting the levy); and
-- (b) the reserve scheme (to the extent that these are not met by fees and charges imposed in rules made under [section 72(1)(c)](#DLM1109589)).
-
-(3) Regulations under this section may—
-
-- (a) specify an amount payable as the levy or a method of calculating or ascertaining the levy (which may be based on the estimated costs):
-- (b) include or provide for including in the levy any shortfall in recovering the actual costs:
-- (c) refund or provide for refunds of any over-recovery of those actual costs:
-- (d) specify the financial year or part financial year to which the levy applies, and apply the levy to that financial year and each subsequent financial year until the levy is revoked or repealed:
-- (e) for the first financial year to which the levy applies, include in the levy costs from 1 January 2009:
-- (f) require payment of a levy for a financial year or part financial year irrespective of the fact that the regulations may be made after that financial year has commenced:
-- (g) provide for the collection and payment of the levy, including the time by which the levy must be paid:
-- (h) exempt a person or class of persons from liability to pay the levy, in whole or in part:
-- (i) provide for a waiver or refund of the levy, in whole or in part, for a person or class of persons:
-- (j) provide for interest to be paid if a person fails to pay the levy by the due date.
-
-(4) Regulations under this section may make different provision for different classes of registered financial service providers including, without limitation, for—
-
-- (a) members of the reserve scheme:
-- (b) members of approved dispute resolution schemes:
-- (c) those who provide different types of financial service.
-
-(5) The levy is recoverable as a debt due to the Crown.
-
-(6) Before making a recommendation under subsection (1), the Minister must consult with persons or representatives of persons that the Minister considers are likely to be substantially affected by the proposed regulations.
-
-(7) A failure to comply with subsection (6) does not affect the validity of the regulations.
-
 <details><summary>Amendment history</summary>
 
-- Section 78A: inserted, on 1 July 2010, by [section 34](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053686) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 78A: repealed, on 1 July 2014, by [section 42](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109867) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Regulations under this Part
 
@@ -1812,7 +2135,7 @@ The person responsible for a reserve scheme must—
 <details><summary>Amendment history</summary>
 
 - Section 79(1): amended, on 1 July 2010, by [section 35(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 79(1)(a): substituted, on 1 July 2010, by [section 35(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79(1)(a): replaced, on 1 July 2010, by [section 35(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1)(a): amended, on 7 June 2014, by [section 43(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)(aa): inserted, on 7 June 2014, by [section 43(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)(ca): inserted, on 7 June 2014, by [section 43(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
@@ -1821,6 +2144,25 @@ The person responsible for a reserve scheme must—
 - Section 79(1B): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1C): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1D): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+</details>
+
+<a id="DLM6198373"></a>
+
+#### 79AA Appointment of interim dispute resolution scheme
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) appoint a dispute resolution scheme to fulfil the functions of the interim dispute resolution scheme (with or without conditions) for a term recommended by the Minister:
+- (b) revoke an appointment made under paragraph (a).
+
+(2) The Minister may recommend an Order in Council for the purpose described in subsection (1)(a) only after complying with [section 79(1B)](#DLM1109605).
+
+(3) The Minister may recommend an Order in Council for the purpose described in subsection (1)(b) if the Minister is satisfied that the scheme is no longer required.
+
+<details><summary>Amendment history</summary>
+
+- Section 79AA: inserted, on 1 July 2014, by [section 44](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109869) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1836,14 +2178,14 @@ The person responsible for a reserve scheme must—
 
 #### 79A Pecuniary order for contravening wholesale certification requirement
 
-(1) The High Court may, on application by the Financial Markets Authority, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 49B](#DLM3080332).
+(1) The High Court may, on application by the FMA, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 49B](#DLM3080332).
 
 (2) The amount of the pecuniary penalty must not, in respect of each act or omission, exceed $100,000 in the case of an individual or $300,000 in the case of an entity.
 
 (3) In setting the amount of the pecuniary penalty, the court must take into account all of the following matters:
 
 - (a) the nature and extent of the contravention:
-- (b) the nature and extent of any loss or damage suffered by a person as a result of the contravention, including the effect on a person of the loss of the opportunity to make a complaint to an approved dispute resolution scheme or the reserve scheme:
+- (b) the nature and extent of any loss or damage suffered by a person as a result of the contravention, including the effect on a person of the loss of the opportunity to make a complaint to an approved dispute resolution scheme:
 - (c) the circumstances in which the contravention took place (including whether the contravention was intentional, inadvertent, or caused by negligence):
 - (d) whether the person has previously been found by the court in proceedings under this Act to have engaged in similar conduct.
 
@@ -1854,7 +2196,8 @@ The person responsible for a reserve scheme must—
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 1 July 2010, by [section 36](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053690) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 79A(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 79A(1): amended, on 1 July 2014, by [section 45(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109871) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79A(3)(b): amended, on 1 July 2014, by [section 45(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109871) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1864,7 +2207,7 @@ The person responsible for a reserve scheme must—
 
 (1) If the court orders a person to pay a pecuniary penalty under [section 79A](#DLM3080382) in respect of the contravention of a wholesale certification requirement, the court may, in addition, order a person to pay compensation to any person who has suffered, or is likely to suffer, loss or damage as a result of the contravention (the **aggrieved person**).
 
-(2) An application for orders under this section may be made by the Financial Markets Authority or any aggrieved person.
+(2) An application for orders under this section may be made by the FMA or any aggrieved person.
 
 (3) The application must be made within 1 year of the date of the pecuniary penalty order.
 
@@ -1875,7 +2218,7 @@ The person responsible for a reserve scheme must—
 <details><summary>Amendment history</summary>
 
 - Section 79B: inserted, on 1 July 2010, by [section 36](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053690) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 79B(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 79B(2): amended, on 1 July 2014, by [section 46](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109872) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
 
@@ -1978,7 +2321,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 61](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293)
 
-Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
+Financial Markets Authority Act 2011 (2011 No 5): [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 242](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005143)
 
