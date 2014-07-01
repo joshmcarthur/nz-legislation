@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 29 September 1989
 
@@ -11156,23 +11156,46 @@ The chief executive of the Commission—
   - (ii) must include a summary of the nature and scope of the Commission's proposed operations; and
   - (iii) may cover both financial and non-financial matters; and
 - (b) a general description of the Commission's proposed strategies and activities for giving effect to, or achieving, the things referred to in paragraph (a), including a list of the intended principal activities of the Commission and how they relate to the things referred to in paragraph (a); and
-- (c) a description of how the statement of forecast service performance in the statement of intent links to the things referred to in paragraph (a); and
+- (c) *\[Repealed\]*
 - (d) a general description of the manner in which the Commission proposes to operate and, in particular,—
   - (i) which other persons or bodies engaged in similar or related work it proposes to liaise with, and how it proposes to liaise with those other persons or bodies; and
   - (ii) what capability it needs to do its work, and how it will develop that capability; and
-  - (iii) how it proposes to manage its risks; and
-- (e) for each of the financial years to which the statement of intent relates, performance measures and targets by which the Commission's performance, and progress towards delivering the things referred to in paragraph (a) may be judged.
+  - (iii) how it proposes to manage its risks.
+- (e) *\[Repealed\]*
 
-(2) The Commission need not include in its statement of intent the information required in [section 141(1)(b), (e), and (f)](../2004/115-crown-entities-act-2004.md#DLM330542) of the Crown Entities Act 2004.
+(2) The Commission need not include in its statement of intent the information required in [section 141(1) and (2)(a) to (c)](../2004/115-crown-entities-act-2004.md#DLM330542) of the Crown Entities Act 2004.
 
-(3) The grouping of outputs in the statement of forecast service performance in the statement of intent must be done so that, in the case of outputs funded by appropriation, a group of outputs does not contain outputs funded from more than 1 appropriation in the Estimates.
+(3) *\[Repealed\]*
 
-(4) The Minister may, in relation to the Commission, exercise his or her powers under [section 147(1)](../2004/115-crown-entities-act-2004.md#DLM330548) of the Crown Entities Act 2004 as if that section included a reference to subsection (1)(a) and (e); and that section applies accordingly.
+(4) The Minister may, in relation to the Commission, exercise his or her powers under [section 147(1)](../2004/115-crown-entities-act-2004.md#DLM330548) of the Crown Entities Act 2004 as if that section included a reference to subsection (1)(a); and that section applies accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 159KE: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 159KE(1)(a)(i): amended, on 1 January 2008, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159KE(1)(c): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(1)(d)(iii): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(1)(e): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(2): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(3): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(4): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6178409"></a>
+
+#### 159KEA Statement of performance expectations
+
+(1) The statement of performance expectations that the Commission is required to provide to its responsible Minister under [section 149I](../2004/115-crown-entities-act-2004.md#DLM6176681) of the Crown Entities Act 2004—
+
+- (a) must be consistent with the tertiary education strategy; and
+- (b) may relate to more than 1 financial year.
+
+(2) The grouping of outputs in the statement of performance expectations must be done so that, in the case of outputs funded by appropriation, a group of outputs does not contain outputs funded from more than 1 appropriation in the Estimates.
+
+<details><summary>Amendment history</summary>
+
+- Section 159KEA: inserted, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -18465,16 +18488,13 @@ It is the duty of the Board in managing the affairs of the Service—
 
 #### 283C Contents of statement of intent
 
-In addition to the information required under [section 141](../2004/115-crown-entities-act-2004.md#DLM330542) of the Crown Entities Act 2004, every statement of intent must specify—
-
-- (a) the services that the Board is to provide; and
-- (b) the persons for whom or which the services are to be provided.
-
 <details><summary>Amendment history</summary>
 
-- Section 283C: replaced, on 20 May 2010, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 283C: repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186620"></a>
 
@@ -23729,7 +23749,7 @@ Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [sections
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
-Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
+Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 [Education Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) (2013 No 34)
 
