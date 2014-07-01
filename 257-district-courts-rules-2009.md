@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 1 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Rules 2009: revoked, on 1 July 2014, by [rule 22.1](../2014/179-district-courts-rules-2014.md#DLM6129833) of the District Courts Rules 2014 (LI 2014/179).
+
+</details>
 
 Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 11](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the Admiralty Act 1973, [section 16](../../../act/public/1996/99-arbitration-act-1996.md#DLM405706) of the Arbitration Act 1996, [section 42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the Harassment Act 1997, [section 81](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163488) of the Construction Contracts Act 2002, and [section 213](../../../act/public/2002/84-local-government-act-2002.md#DLM173888) of the Local Government Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and (in relation to jurisdiction conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), or the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058)) with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
 
@@ -20165,6 +20171,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Courts Rules 2014 (LI 2014/179): [rule 22.1](../2014/179-district-courts-rules-2014.md#DLM6129833)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../../../act/public/2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
