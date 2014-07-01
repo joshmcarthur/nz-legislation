@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 July 2014
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -19,7 +19,7 @@ assent: "2001-09-19"
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -282,7 +282,7 @@ This Act binds the Crown.
 - (a) for the purposes of determining incapacity, means incapacity determined under [section 103](#DLM101458) or [section 105](#DLM101462), as the case may require; and
 - (b) includes absence from employment in order to get treatment for personal injury covered by this Act, if the treatment—
   - (i) is necessary for the injury; and
-  - (ii) is treatment of a type that the claimant is entitled to under [Part 1](#DLM104542) of Schedule 1
+  - (ii) is treatment of a type that the claimant is entitled to under [Part 1](#DLM2508246) of Schedule 1
 
 **individual rehabilitation plan**—
 
@@ -521,7 +521,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) under any of [clauses 32](#DLM104829), [47](#DLM104891), [66](#DLM105430), [70](#DLM105446), and [71](#DLM105447) of Schedule 1; or
 - (b) under [sections 131](#DLM101814), [210](#DLM102812), [224](#DLM102846), [Part 10](#DLM104120), or [Part 11](#DLM104145)
 
-**weekly earnings**, in relation to an earner, means the weekly earnings of that earner determined in accordance with [Part 2](#DLM104822) of Schedule 1
+**weekly earnings**, in relation to an earner, means the weekly earnings of that earner determined in accordance with [Part 2](#DLM2508252) of Schedule 1
 
 **Work Account** means the Account described in [section 167](#DLM101870)
 
@@ -1338,7 +1338,7 @@ This Part uses and defines the following key terms:
   - (iii) is driven by the employer or, at the direction of the employer, by another employee of the employer or of a related or associated employer; or
 - (d) while he or she is travelling, by the most direct practicable route, between his or her place of employment and another place for the purposes of getting treatment for a work-related personal injury, if the treatment—
   - (i) is necessary for the injury; and
-  - (ii) is treatment of a type that the claimant is entitled to under [Part 1](#DLM104542) of Schedule 1.
+  - (ii) is treatment of a type that the claimant is entitled to under [Part 1](#DLM2508246) of Schedule 1.
 
 (2) In subsection (1)(d), **most direct practicable route** does not include those parts of a route that deviate unreasonably from, or interrupt, a journey for purposes unrelated to the employment or the treatment.
 
@@ -2250,7 +2250,7 @@ A claimant who has suffered personal injury for which he or she has cover—
 
 #### 74 Limits on treatment providers in decisions on acute treatment
 
-(1) A treatment provider to whom a claimant presents for treatment may exercise the clinical judgment described in section 7(b) as to the urgency of the need for the treatment only if he or she is a treatment provider of a type appropriately qualified to make a clinical judgment of that kind.
+(1) A treatment provider to whom a claimant presents for treatment may exercise the clinical judgment described in [section 7(b)](#DLM100602) as to the urgency of the need for the treatment only if he or she is a treatment provider of a type appropriately qualified to make a clinical judgment of that kind.
 
 (2) A treatment provider qualified as required by subsection (1) who makes a clinical judgment that treatment requires an acute admission must ensure that the treatment is provided by—
 
@@ -3005,7 +3005,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 (2) On regaining entitlement to weekly compensation, the claimant is entitled to it at the higher of the following rates:
 
 - (a) the rate of compensation to which the claimant was entitled when he or she lost the entitlement, adjusted for the intervening period in the manner provided in [section 115](#DLM101478); or
-- (b) the rate of compensation to which the claimant is entitled under [Part 2](#DLM104822) of Schedule 1, calculated at the time that he or she regains the entitlement.
+- (b) the rate of compensation to which the claimant is entitled under [Part 2](#DLM2508252) of Schedule 1, calculated at the time that he or she regains the entitlement.
 
 1998 No 114 s 92
 
@@ -3185,7 +3185,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 
 #### 120 Disentitlement for conviction for murder
 
-(1) The Corporation must not provide any entitlement under [Part 4](#DLM105425) of Schedule 1 to a claimant if the claimant—
+(1) The Corporation must not provide any entitlement under [Part 4](#DLM2508269) of Schedule 1 to a claimant if the claimant—
 
 - (a) is entitled to the entitlement because of the death of another person; and
 - (b) has been convicted in New Zealand or another country of the murder of the other person.
@@ -3194,7 +3194,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 
 (3) The suspension lasts until the proceedings in respect of the charge are finally determined or the charge is withdrawn.
 
-(4) An entitlement provided to a claimant under [Part 4](#DLM105425) of Schedule 1 becomes a debt due to the Corporation, and may be recovered in any court of competent jurisdiction, if—
+(4) An entitlement provided to a claimant under [Part 4](#DLM2508269) of Schedule 1 becomes a debt due to the Corporation, and may be recovered in any court of competent jurisdiction, if—
 
 - (a) the Corporation has provided the entitlement because of the death of another person; and
 - (b) the claimant has been convicted by a court in New Zealand or another country of the murder of the other person.
@@ -3216,9 +3216,9 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 
 #### 121 Disentitlement during imprisonment
 
-(1) The Corporation must not provide any entitlements under [Part 2](#DLM104822) or [Part 4](#DLM105425) of Schedule 1 to a claimant in respect of any period during which the claimant is a prisoner in any prison.
+(1) The Corporation must not provide any entitlements under [Part 2](#DLM2508252) or [Part 4](#DLM2508269) of Schedule 1 to a claimant in respect of any period during which the claimant is a prisoner in any prison.
 
-(2) The Corporation is not required to undertake any assessments or make any payments under [Part 3](#DLM105409) of Schedule 1 to a claimant while the claimant is a prisoner in any prison.
+(2) The Corporation is not required to undertake any assessments or make any payments under [Part 3](#DLM2508268) of Schedule 1 to a claimant while the claimant is a prisoner in any prison.
 
 (3) In this section, **prisoner** and **prison** have the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
 
@@ -3295,7 +3295,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 - (c) [sections 4](../1935/34-native-housing-act-1935.md#DLM219060) and [5](../1935/34-native-housing-act-1935.md#DLM219062) of the Maori Housing Act 1935; or
 - (d) [sections 84F to 84M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; or
 - (e) [sections 87(2)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312228), 88AE(1)(a), [103](../1957/87-summary-proceedings-act-1957.md#DLM312591), [104](../1957/87-summary-proceedings-act-1957.md#DLM312596), [105](../1957/87-summary-proceedings-act-1957.md#DLM312606), [106](../1957/87-summary-proceedings-act-1957.md#DLM312616), [106A](../1957/87-summary-proceedings-act-1957.md#DLM312620), and [106B](../1957/87-summary-proceedings-act-1957.md#DLM312627) of the Summary Proceedings Act 1957; or
-- (f) [section 27Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or [sections 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+- (f) section 27Y of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or [sections 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
 - (g) [sections 105](../1980/94-family-proceedings-act-1980.md#DLM41253), [110](../1980/94-family-proceedings-act-1980.md#DLM41263), [118](../1980/94-family-proceedings-act-1980.md#DLM41281), and [121](../1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991); or
 - (h) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
 - (i) [subparts 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180098), [2](../2011/62-student-loan-scheme-act-2011.md#DLM3180161), and [5](../2011/62-student-loan-scheme-act-2011.md#DLM3180259) of Part 2 or [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011; or
@@ -3352,7 +3352,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 
 #### 126 Corporation to pay amount to claimant's estate
 
-(1) This section applies to any entitlement (other than lump sum compensation under [Part 3](#DLM105409) of Schedule 1) that is a payment that the Corporation—
+(1) This section applies to any entitlement (other than lump sum compensation under [Part 3](#DLM2508268) of Schedule 1) that is a payment that the Corporation—
 
 - (a) is liable to make to a claimant, but that has accrued and is unpaid at the date of the claimant's death; or
 - (b) would have been liable to make to the claimant, if he or she had lodged a claim for it.
@@ -5117,7 +5117,7 @@ by allowing accredited employers (after consulting their employees or their empl
 - (a) the date on which the right to receive weekly compensation will start, which may be the date on which the agreement is made or any later date; and
 - (b) the period for which the agreement has effect; and
 - (c) the details of the weekly compensation to be provided under the agreement; and
-- (d) those provisions of [Parts 2](#DLM104822) and [4](#DLM105425) of Schedule 1 that are to apply and those provisions that do not apply; and
+- (d) those provisions of [Parts 2](#DLM2508252) and [4](#DLM2508269) of Schedule 1 that are to apply and those provisions that do not apply; and
 - (e) the levy payable and the time at which it becomes payable; and
 - (f) any other agreed terms.
 
@@ -5145,7 +5145,7 @@ by allowing accredited employers (after consulting their employees or their empl
 - (a) the amount specified in an agreement made under [section 209](#DLM102811) that is in force at the time the incapacity commences; or
 - (b) the amount calculated under [Schedule 1](#DLM104541), if no agreement under [section 209](#DLM102811) exists at the time the incapacity commences.
 
-(3) A person who purchases weekly compensation under [section 209](#DLM102811) for loss of earnings as a self-employed person is entitled to receive weekly compensation for loss of earnings as a self-employed person in accordance with the agreement under that section, and [Parts 2](#DLM104822) and [4](#DLM105425) of Schedule 1 apply only to the extent provided in the agreement.
+(3) A person who purchases weekly compensation under [section 209](#DLM102811) for loss of earnings as a self-employed person is entitled to receive weekly compensation for loss of earnings as a self-employed person in accordance with the agreement under that section, and [Parts 2](#DLM2508252) and [4](#DLM2508269) of Schedule 1 apply only to the extent provided in the agreement.
 
 1998 No 114 s 302C
 
@@ -5571,7 +5571,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 #### 224 Compensation for persons who purchase weekly compensation
 
-(1) A person who has purchased the right to receive weekly compensation under [section 223](#DLM102844) is entitled to weekly compensation for loss of potential earning capacity as if that person had earnings at the rate specified in the relevant agreement between the person and the Corporation, and [Part 4](#DLM100999) and [Parts 2](#DLM104822) and [4](#DLM105425) of Schedule 1 apply accordingly, if the person—
+(1) A person who has purchased the right to receive weekly compensation under [section 223](#DLM102844) is entitled to weekly compensation for loss of potential earning capacity as if that person had earnings at the rate specified in the relevant agreement between the person and the Corporation, and [Part 4](#DLM100999) and [Parts 2](#DLM2508252) and [4](#DLM2508269) of Schedule 1 apply accordingly, if the person—
 
 - (a) suffers incapacity resulting from personal injury during the period for which the right to receive weekly compensation is applicable; and
 - (b) has cover in relation to the personal injury under [Part 2](#DLM106374).
@@ -6528,7 +6528,19 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 - (a) revoke any existing service agreement; and
 - (b) be signed by the Minister and the Corporation no later than 30 June in the year before the first year to which it relates; and
-- (c) relate, at least, to the year after the year in which it is signed and to the next 2 following years.
+- (c) relate, at least, to the year after the year in which it is signed.
+
+(3A) A service agreement entered into under this section must—
+
+- (a) contain the information that is required in a statement of performance expectations under [section 149E(1) and (2)](../2004/115-crown-entities-act-2004.md#DLM6176677) of the Crown Entities Act 2004; and
+- (b) comply with generally accepted accounting practice (as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989); and
+- (c) set out—
+  - (i) assumptions to be relied on by the Corporation in relation to assessing the cost of capital:
+  - (ii) matters relating to the provision of services by the Corporation (including provision through its Crown entity subsidiaries on a commercial basis), including pricing information, forecasts of revenue and expenditure, and how the revenue and expenditure will be allocated among the Accounts:
+  - (iii) the Corporation's functions and duties in relation to the management of each Account:
+  - (iv) procedures, conditions, restrictions, or other provisions to be complied with by the Corporation in the performance of functions or duties in relation to the management of each Account:
+  - (v) the Corporation's investment statement, being a statement of policies, standards, and procedures that must include a statement relating to ethical investment for avoiding prejudice to New Zealand's reputation as a responsible member of the world community; and
+- (d) be published, as soon as practicable after it is signed in accordance with subsection (3), on an Internet site maintained by or on behalf of the Corporation.
 
 (4) A service agreement entered into under this section may set out—
 
@@ -6540,16 +6552,22 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 - (f) desired outcomes and objectives in relation to the management of the funds managed by the Corporation:
 - (g) reporting requirements of the Corporation either in relation to the Accounts or in relation to the Corporation's functions and powers or in relation to both.
 
-(5) The Minister must, within 10 working days after entering into a service agreement with the Corporation, present a copy of the service agreement to the House of Representatives.
+(5) The Minister must present a copy of the service agreement to the House of Representatives—
 
-(6) A service agreement is an output agreement for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) in respect of any outputs covered by the agreement and [section 170(2), (4), and (5)](../2004/115-crown-entities-act-2004.md#DLM330577) of the Crown Entities Act 2004 applies to a service agreement, with any necessary modifications.
+- (a) in the same document as the Corporation's annual report for the previous financial year (*see* [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004); or
+- (b) in any other document presented on or before the date on which the annual report described in paragraph (a) is presented.
+
+(6) A service agreement entered into under this section must be treated, for the purposes of [section 49](../2004/115-crown-entities-act-2004.md#DLM329978) of the Crown Entities Act 2004, as if it were a statement of performance expectations, and the Corporation need not prepare a separate statement of performance expectations under that Act.
 
 1998 No 114 s 340
 
 <details><summary>Amendment history</summary>
 
 - Section 271(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 271(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 271(3)(c): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 271(3A): inserted, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 271(5): replaced, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 271(6): replaced, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -6559,17 +6577,17 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (1) The Corporation must prepare a statement of intent in accordance with this section and [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004.
 
-(2) In addition to the matters set out in [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542) and [142](../2004/115-crown-entities-act-2004.md#DLM330543) of the Crown Entities Act 2004, the statement of intent must set out—
+(2) In addition to the matters set out in [section 141](../2004/115-crown-entities-act-2004.md#DLM330542) of the Crown Entities Act 2004, the statement of intent must set out—
 
 - (a) matters relating to the relationship between the Corporation and any Crown entity subsidiary:
 - (b) matters relating to the nature and extent of the use of other providers of services (including providers that are Crown entity subsidiaries):
 - (c) the extent to which the Corporation may form and register Crown entity subsidiaries:
 - (d) matters relating to the allocation of any returns generated by any Crown entity subsidiary:
-- (e) assumptions to be relied on by the Corporation in relation to assessing the cost of capital:
-- (f) matters relating to the provision of services by the Corporation (including provision through its Crown entity subsidiaries on a commercial basis), including pricing information, forecasts of revenue and expenditure, and how the revenue and expenditure will be allocated among the Accounts:
-- (g) the Corporation's functions and duties in relation to the management of each Account:
-- (h) procedures, conditions, restrictions, or other provisions to be complied with by the Corporation in the performance of functions or duties in relation to the management of each Account:
-- (i) the Corporation's investment statement, being a statement of policies, standards, and procedures that must include a statement relating to ethical investment for avoiding prejudice to New Zealand's reputation as a responsible member of the world community:
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
+- (h) *\[Repealed\]*
+- (i) *\[Repealed\]*
 - (j) any other matters contemplated by any other provision of this Act.
 
 1998 No 114 s 341
@@ -6577,12 +6595,17 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 <details><summary>Amendment history</summary>
 
 - Section 272(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 272(2): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 272(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 272(2)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 272(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 272(2)(c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 272(2)(d): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 272(2)(f): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 272(2)(e): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 272(2)(f): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 272(2)(g): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 272(2)(h): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 272(2)(i): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -7683,7 +7706,7 @@ A person who commits an offence against this Act or any regulations made under i
 
 #### 323 Regulations relating to claims for noise-induced hearing loss caused by work-related gradual process
 
-(1) For the purposes of [Part 3](#DLM105409), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
+(1) For the purposes of [Part 3](#DLM100959), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) prescribing the conditions under which the Corporation is to apply the pure tone audiometry test or any other appropriate test, under [section 61](#DLM100990), to assess the percentage of binaural hearing loss that is a personal injury caused by noise exposure within a person's employment:
 - (b) prescribing any other matters relating to the tests.
@@ -7811,9 +7834,9 @@ A person who commits an offence against this Act or any regulations made under i
 
 #### 326 Regulations relating to lump sum compensation
 
-(1) For the purposes of [Part 3](#DLM105409) of Schedule 1, the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations specifying when a claimant's condition is to be regarded as stabilised for the purposes of [clause 57](#DLM105415) of Schedule 1.
+(1) For the purposes of [Part 3](#DLM2508268) of Schedule 1, the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations specifying when a claimant's condition is to be regarded as stabilised for the purposes of [clause 57](#DLM105415) of Schedule 1.
 
-(2) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for the purposes of [Part 3](#DLM105409) of Schedule 1 to give effect to those provisions, including regulations that—
+(2) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for the purposes of [Part 3](#DLM2508268) of Schedule 1 to give effect to those provisions, including regulations that—
 
 - (a) refer to, or incorporate by reference, in whole or in part, the American Medical Association Guides to the Evaluation of Permanent Impairment:
 - (b) refer to, or incorporate by reference, guides, frameworks, or other standards:
@@ -8311,7 +8334,7 @@ This Part does not apply to claims for cover or entitlement in respect of person
 
 #### 354 Processing of claims
 
-[Part 3](#DLM105409) applies to all claims received on or after 1 April 2002 for cover and entitlements in respect of personal injury suffered before that date.
+[Part 3](#DLM100959) applies to all claims received on or after 1 April 2002 for cover and entitlements in respect of personal injury suffered before that date.
 
 <a id="DLM104159"></a>
 
@@ -8456,7 +8479,7 @@ A person does not have cover for personal injury caused by a work-related gradua
 
 (2) [Sections 381 to 387](#DLM104199) provide for entitlements for the spouse or partner, children, and other dependants of such a person, if the personal injury for which the person has cover is death or is physical injuries from which he or she dies.
 
-(3) The provision of entitlements arising from cover accepted under any of [sections 355 to 360](#DLM104159) is subject to [Part 4](#DLM105425) and Schedule 1, unless the effect of any of [sections 364 to 391](#DLM104172) is to the contrary.
+(3) The provision of entitlements arising from cover accepted under any of [sections 355 to 360](#DLM104159) is subject to [Part 4](#DLM100999) and [Schedule 1](#DLM104541), unless the effect of any of [sections 364 to 391](#DLM104172) is to the contrary.
 
 1998 No 114 s 426
 
@@ -8564,7 +8587,7 @@ Schedule 1 of the Accident Insurance Act 1998 continues to apply to treatment if
 
 (3) The weekly payment payable to the person is the greater of—
 
-- (a) the weekly compensation calculated under [Part 2](#DLM104822) of Schedule 1; or
+- (a) the weekly compensation calculated under [Part 2](#DLM2508252) of Schedule 1; or
 - (b) the weekly amount payable under [section 365(3)](#DLM104174).
 
 (4) No compensation is payable under this section or [section 365](#DLM104174) unless—
@@ -8806,7 +8829,7 @@ On or after 1 April 2002, a funeral grant is payable under [clause 64](#DLM10542
 
 (1) This section applies if, immediately before 1 April 2002, any spouse or partner, child, or other dependant of a deceased person was entitled to compensation under section 445(1) and (2) or clauses 67 to 75 of Schedule 1 of the Accident Insurance Act 1998.
 
-(2) The compensation continues to be payable and to be paid as if it had been calculated under [Part 4](#DLM105425) of Schedule 1.
+(2) The compensation continues to be payable and to be paid as if it had been calculated under [Part 4](#DLM2508269) of Schedule 1.
 
 (3) Compensation payable to a surviving spouse or partner ceases on the date it would cease if [clauses 66 to 69](#DLM105430) of Schedule 1 applied to the spouse or partner.
 
@@ -12797,7 +12820,7 @@ This is a reprint of the Accident Compensation Act 2001 that incorporates all th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -12809,7 +12832,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
-Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
+Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 [Accident Compensation Amendment Act 2013](../2013/44-accident-compensation-amendment-act-2013.md#DLM5300200) (2013 No 44)
 
