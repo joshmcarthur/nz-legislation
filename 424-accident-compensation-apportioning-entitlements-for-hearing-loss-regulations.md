@@ -10,7 +10,9 @@ gazetted: "2010-11-25"
 
 # Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/424/en/2010-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/424/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 22nd day of November 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 324](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103487) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, given on the recommendation of the Minister, makes the following regulations.
 
@@ -48,6 +56,8 @@ These regulations prescribe the costs that the Corporation is liable to pay for 
 
 In these regulations,—
 
+**claimant** means a person aged 18 years or over
+
 **covered hearing loss** means hearing loss covered as a personal injury
 
 **devices** means—
@@ -55,6 +65,12 @@ In these regulations,—
 - (a) hearing aids:
 - (b) accessories for hearing aids, including, but not limited to, remote controls:
 - (c) consumables, excluding batteries, for the items in paragraphs (a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **claimant**: inserted, on 1 July 2014, by [regulation 4](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103938) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
 
 <a id="DLM3344602"></a>
 
@@ -65,12 +81,44 @@ In these regulations,—
 - (a) completes a full audiological assessment using pure tone audiogram and speech audiometry; and
 - (b) provides a report to the Corporation.
 
-(2) The cost that the Corporation is liable to pay is $155.00.
+(2) The cost that the Corporation is liable to pay is $157.76.
 
 (3) The cost is payable for—
 
 - (a) the first assessment and report; and
 - (b) subsequent assessments and reports if they occur at intervals of at least 6 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): amended, on 1 July 2014, by [regulation 5](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103941) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
+
+<a id="DLM6190705"></a>
+
+#### 5A Device consultations
+
+(1) This regulation applies when—
+
+- (a) an audiologist does an assessment and report under [regulation 5](#DLM3344602); and
+- (b) the claimant has covered hearing loss; and
+- (c) the claimant has the Corporation's prior approval to the application of this regulation; and
+- (d) the claimant has not yet chosen to receive new or replacement devices; and
+- (e) the claimant consults an audiologist for the purposes of considering a range of devices suitable to his or her needs and budget.
+
+(2) The maximum cost that the Corporation is liable to pay for 1 device consultation is $100.00.
+
+(3) The cost to which the claimant is entitled is payable for a maximum of 2 device consultations.
+
+(4) However, the Corporation is only liable to pay for the second device consultation if that consultation occurs with an audiologist who was not involved in the first device consultation.
+
+(5) The cost is payable at intervals of at least 6 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 July 2014, by [regulation 6](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103942) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
 
 <a id="DLM3344633"></a>
 
@@ -85,9 +133,15 @@ In these regulations,—
 - (e) an audiologist provides follow-up services and incurs expenses for handling and management; and
 - (f) at the end of the trial period, the claimant chooses not to receive devices.
 
-(2) The cost that the Corporation is liable to pay is $120.00.
+(2) The cost that the Corporation is liable to pay is $122.14.
 
 (3) The cost is payable at intervals of at least 6 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): amended, on 1 July 2014, by [regulation 7](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103944) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
 
 <a id="DLM3344614"></a>
 
@@ -102,12 +156,18 @@ In these regulations,—
 - (e) an audiologist provides follow-up services and incurs expenses for handling and management; and
 - (f) at the end of the trial period, the claimant chooses to receive devices.
 
-(2) The maximum cost that the Corporation is liable to pay for devices for each ear with covered hearing loss is prescribed in table 1 in the [Schedule](#DLM3344608).
+(2) The maximum cost that the Corporation is liable to pay for devices for each ear with covered hearing loss is prescribed in the [Schedule](#DLM3344608).
 
 (3) The cost to which the claimant is entitled is payable—
 
 - (a) when the devices are first fitted; and
 - (b) at intervals of at least 6 years subsequently.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): amended, on 1 July 2014, by [regulation 8](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103945) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
 
 <a id="DLM3344616"></a>
 
@@ -122,9 +182,9 @@ In these regulations,—
 - (e) an audiologist provides follow-up services and incurs expenses for handling and management; and
 - (f) at the end of the trial period, the claimant chooses to receive devices.
 
-(2) The cost that the Corporation is liable to pay for a fitting for both ears is prescribed in table 2 in the [Schedule](#DLM3344608).
+(2) The cost that the Corporation is liable to pay for a fitting for both ears is $1,120.00.
 
-(3) The cost that the Corporation is liable to pay for a fitting for 1 ear is prescribed in table 3 in the [Schedule](#DLM3344608).
+(3) The cost that the Corporation is liable to pay for a fitting for 1 ear is $816.00.
 
 (4) The costs described in subclauses (2) and (3) are payable—
 
@@ -133,7 +193,15 @@ In these regulations,—
 
 (5) Within 1 year of a fitting under subclause (3), the claimant is entitled to 1 fitting for the other ear.
 
-(6) The cost that the Corporation is liable to pay for the fitting described in subclause (5) is $300.00.
+(6) The cost that the Corporation is liable to pay for the fitting described in subclause (5) is $305.34.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): replaced, on 1 July 2014, by [regulation 9(1)](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103946) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+- Regulation 8(3): replaced, on 1 July 2014, by [regulation 9(1)](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103946) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+- Regulation 8(6): amended, on 1 July 2014, by [regulation 9(2)](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103946) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
 
 <a id="DLM3344634"></a>
 
@@ -147,9 +215,15 @@ In these regulations,—
 - (d) at the end of the trial period, the claimant chooses to receive devices; and
 - (e) one of the devices requires a service that is carried out at an audiologist's office.
 
-(2) The maximum cost that the Corporation is liable to pay for 1 service is $50.00.
+(2) The maximum cost that the Corporation is liable to pay for 1 service is $50.89.
 
 (3) The cost to which the claimant is entitled is payable for a maximum of 2 services per year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2): amended, on 1 July 2014, by [regulation 10](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103947) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
 
 <a id="DLM3344635"></a>
 
@@ -163,9 +237,42 @@ In these regulations,—
 - (d) at the end of the trial period, the claimant chooses to receive devices; and
 - (e) one of the devices requires a repair that cannot be carried out at an audiologist's office.
 
-(2) The maximum cost that the Corporation is liable to pay for 1 repair is $200.00.
+(2) The maximum cost that the Corporation is liable to pay for 1 or more repairs of the device is $203.56.
 
-(3) The cost to which the claimant is entitled is payable for a maximum of 1 repair every 2 years from the end of the warranty period on the device.
+(3) The cost to which the claimant is entitled is payable for every 2 years from the end of the warranty period on the device.
+
+(4) In this regulation, **repair** does not include the provision of, or fitting of, a replacement ear mould.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2): replaced, on 1 July 2014, by [regulation 11](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103948) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+- Regulation 10(3): replaced, on 1 July 2014, by [regulation 11](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103948) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+- Regulation 10(4): inserted, on 1 July 2014, by [regulation 11](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103948) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
+
+<a id="DLM6192608"></a>
+
+#### 10A Replacement ear moulds
+
+(1) This regulation applies when—
+
+- (a) an audiologist does an assessment and report under [regulation 5](#DLM3344602); and
+- (b) the claimant has covered hearing loss; and
+- (c) an audiologist has fitted devices for 1 or both ears that include an ear mould.
+
+(2) The maximum cost that the Corporation is liable to pay—
+
+- (a) for each replacement ear mould is $36.40; and
+- (b) for the fitting of a replacement ear mould for 1 or both ears is $54.78.
+
+(3) The cost to which the claimant is entitled is payable from the date that is 1 year after the fitting of the device under [regulation 8](#DLM3344616).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 July 2014, by [regulation 12](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103950) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
+
+</details>
 
 <a id="DLM3344636"></a>
 
@@ -187,89 +294,43 @@ All costs referred to in these regulations are exclusive of goods and services t
 
 <a id="DLM3344608"></a>
 
-## Schedule Tables of percentage hearing loss and costs
+## Schedule Maximum cost that Corporation is liable to pay for devices for each ear with covered hearing loss
 
-[rr 7](#DLM3344614), [8](#DLM3344616)
+[r 7(2)](#DLM3344614)
 
-<a id="DLM3344638"></a>
+<details><summary>Amendment history</summary>
 
-##### Table 1
+- Schedule: replaced, on 1 July 2014, by [regulation 13](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103916) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014 (LI 2014/153).
 
-<a id="DLM3344639"></a>
-
-###### Maximum devices costs
+</details>
 
 |  |  |
 | --- | --- |
 | **Covered hearing loss as percentage of total hearing loss** | **Cost ($)** |
-| 0.1 – 9.9 | 150.00 |
-| 10.0 – 19.9 | 300.00 |
-| 20.0 – 29.9 | 450.00 |
-| 30.0 – 39.9 | 600.00 |
-| 40.0 – 49.9 | 750.00 |
-| 50.0 – 59.9 | 900.00 |
-| 60.0 – 69.9 | 1,050.00 |
-| 70.0 – 79.9 | 1,200.00 |
-| 80.0 – 89.9 | 1,350.00 |
-| 90.0 – 100 | 1,500.00 |
-
-<a id="DLM3344641"></a>
-
-##### Table 2
-
-<a id="DLM3344642"></a>
-
-###### Fitting costs for both ears
-
-|  |  |
-| --- | --- |
-| **Covered hearing loss as percentage of total hearing loss** | **Cost ($)** |
-| 0.1 – 9.9 | 120.00 |
-| 10.0 – 19.9 | 240.00 |
-| 20.0 – 29.9 | 360.00 |
-| 30.0 – 39.9 | 480.00 |
-| 40.0 – 49.9 | 600.00 |
-| 50.0 – 59.9 | 720.00 |
-| 60.0 – 69.9 | 840.00 |
-| 70.0 – 79.9 | 960.00 |
-| 80.0 – 89.9 | 1,080.00 |
-| 90.0 – 100 | 1,200.00 |
-
-<a id="DLM3344644"></a>
-
-##### Table 3
-
-<a id="DLM3344645"></a>
-
-###### Fitting costs for 1 ear
-
-| **Covered hearing loss as percentage of total hearing loss** | **Cost ($)** |
-| --- | --- |
-| 0.1– 9.9 | 90.00 |
-| 10.0 – 19.9 | 180.00 |
-| 20.0 – 29.9 | 270.00 |
-| 30.0 – 39.9 | 360.00 |
-| 40.0 – 49.9 | 450.00 |
-| 50.0 – 59.9 | 540.00 |
-| 60.0 – 69.9 | 630.00 |
-| 70.0 – 79.9 | 720.00 |
-| 80.0 – 89.9 | 810.00 |
-| 90.0 – 100 | 900.00 |
+| 0.1–29.9 | 458.00 |
+| 30.0–59.9 | 916.00 |
+| 60.0–100 | 1,527.00 |
 
 Rebecca Kitteridge, <br>Clerk of the Executive Council.
 
-<a id="DLM3344648"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations prescribe the costs that the Accident Compensation Corporation is liable to pay for covered hearing loss.
-
-The regulations come into force on 1 January 2011.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 25 November 2010.
 
-These regulations are administered by the Department of Labour.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Accident Compensation (Apportioning Entitlements for Hearing Loss) Amendment Regulations 2014](../2014/153-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md#DLM6103930) (LI 2014/153)
