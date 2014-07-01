@@ -9,11 +9,19 @@ assent: "2014-06-06"
 
 # Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/34/en/2014-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/34/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2014
 
 **Assent:** 6 June 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,6 +43,12 @@ This Act is the Financial Service Providers (Registration and Dispute Resolution
 
 (4) In this section, **provision** includes any item, or any part of an item, in the [Schedule](#DLM6109876).
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): this Act (other than sections 3, 7, and 43) brought into force, on 1 July 2014, by the [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/202-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6152316) (LI 2014/202).
+
+</details>
+
 <a id="DLM6109808"></a>
 
 #### 3 Principal Act
@@ -55,7 +69,7 @@ All of the Act, except for s3 & s43 (already in force), and s7 (see below)
 
 2015-06-06
 
-[Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+[Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014](#DLM6109801)
 
 Section 7, which may be brought into force by OIC
 
@@ -744,12 +758,20 @@ In [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 In [section 16(2)(c)(ii)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651179), delete “and (b)”.
 
-**Legislative history**
+**Reprints notes**
 
-2014-05-13 Divided from Credit Contracts and Consumer Finance Amendment Bill (Bill 104–2) as Bill 104–3B
+### 1 General
 
-2014-05-27 Third reading
+This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-06-06 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/202-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6152316) (LI 2014/202)
