@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 29 June 1974
 
@@ -66,6 +66,8 @@ The purpose of this Act is to—
 
 In this Act, unless the context otherwise requires,—
 
+**annual financial statements** means annual financial statements under [section 154](../2004/115-crown-entities-act-2004.md#DLM330556) of the Crown Entities Act 2004
+
 **approved securities** means—
 
 - (a) the bonds, stock, debentures, funds, or other securities of the Government of New Zealand; or
@@ -98,6 +100,8 @@ In this Act, unless the context otherwise requires,—
 
 **statement of intent** means a statement of intent under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004
 
+**statement of performance expectations** means a statement of performance expectations under [section 149C](../2004/115-crown-entities-act-2004.md#DLM6176675) of the Crown Entities Act 2004
+
 **subsidiary**, in relation to the Corporation, means a body that would under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) be a subsidiary of the Corporation if the Corporation were a company within the meaning of that Act
 
 **vesting day**,—
@@ -109,6 +113,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **annual financial statements**: inserted, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **appointed member**: repealed, on 8 August 1991, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 2 **committee**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **Corporation**: replaced, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
@@ -127,6 +132,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **State Services Commissioner**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 **statement of intent**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 **statement of intent**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **statement of performance expectations**: inserted, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **subsidiary**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 **vesting day**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
@@ -225,18 +231,20 @@ The Corporation's objectives are—
 
 (1) To enable the Corporation to achieve the objective stated in [section 3B(a)](#DLM412017) and to prepare or review its statements of intent, the Minister must, at least 3 months before the commencement of each financial year of the Corporation, give it written notice of the Crown's social objectives for the provision of housing and services related to housing by the Corporation.
 
-(2) Each of the Corporation's statements of intent must state—
+(2) Each of the Corporation's statements of performance expectations must state—
 
 - (a) the objectives most recently notified by the Minister; and
 - (b) the steps that the group comprising the Corporation and any Crown entity subsidiaries proposes to take in the financial year concerned and the next 2 financial years to achieve those objectives.
 
-(3) Nothing in subsections (1) and (2) limits or affects [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542) and [142](../2004/115-crown-entities-act-2004.md#DLM330543) of the Crown Entities Act 2004 or [section 20](#DLM412089).
+(3) Nothing in subsections (1) and (2) limits or affects [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542) and [149E](../2004/115-crown-entities-act-2004.md#DLM6176677) of the Crown Entities Act 2004 or [section 20](#DLM412089).
 
 <details><summary>Amendment history</summary>
 
 - Section 3C: inserted, on 1 July 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 3C(1): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 3C(2): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 3C(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3C(3): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 3C(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -835,42 +843,13 @@ provided that in the case of any land administered by the Land Settlement Board 
 
 #### 30 Borrowing powers of Corporation and subsidiaries
 
-(1) The Corporation may do any of the things stated in subsection (2) only—
-
-- (a) with the agreement of the Minister of Finance; and
-- (b) in compliance with any conditions subject to which the agreement was given.
-
-(2) The things referred to in subsection (1) are—
-
-- (a) issue securities for the purpose of providing funds for carrying on its business under this Act, or as consideration for mortgages of land or other securities transferred to it:
-- (b) *\[Repealed\]*
-- (c) grant securities over, or otherwise charge, any of its real or personal property.
-
-(3) A subsidiary of the Corporation may do any of the things stated in subsection (4) only—
-
-- (a) with the agreement of the Minister of Finance; and
-- (b) in compliance with any conditions subject to which the agreement was given.
-
-(4) The things referred to in subsection (3) are—
-
-- (a) *\[Repealed\]*
-- (b) issue securities for the purpose of providing funds for carrying on its business, or as consideration for mortgages of land or other securities transferred to it:
-- (c) grant securities over, or otherwise charge, any of its real or personal property.
-
-(5) The Corporation may seek the Minister of Finance's agreement for the purposes of subsection (1) or subsection (3)—
-
-- (a) when it submits a statement of intent or modified statement of intent to the Minister under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004; or
-- (b) when the Minister gives it a notice, or enters an agreement with it, under [section 20](#DLM412089); or
-- (c) at any other time.
-
 <details><summary>Amendment history</summary>
 
-- Section 30: replaced, on 1 July 2001, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 30(2)(b): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 30(4)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 30(5)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30: repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM412256"></a>
 
@@ -878,9 +857,9 @@ provided that in the case of any land administered by the Land Settlement Board 
 
 So far as concerns any lender or holder,—
 
-- (a) all money borrowed by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been borrowed in accordance with [section 30](#DLM412252); and
-- (b) all securities and charges issued, granted, or varied by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been issued, granted, or varied in accordance with [section 30](#DLM412252) or [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the Crown Entities Act 2004; and
-- (c) the following must for all purposes be treated as having been undertaken in accordance with [section 30](#DLM412252) or [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the Crown Entities Act 2004:
+- (a) all money borrowed by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been borrowed in accordance with [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the Crown Entities Act 2004; and
+- (b) all securities and charges issued, granted, or varied by the Corporation or a Crown entity subsidiary must for all purposes be treated as having been issued, granted, or varied in accordance with [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the Crown Entities Act 2004; and
+- (c) the following must for all purposes be treated as having been undertaken in accordance with [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330560) of Part 4 of the Crown Entities Act 2004:
   - (i) all actions taken by the Corporation or a Crown entity subsidiary in the course of any borrowing or proposed borrowing:
   - (ii) all actions taken by the Corporation or a Crown entity subsidiary in the course of the issue, granting, or variation or proposed issue, granting, or variation of any securities or charge; and
 - (d) the lender or holder does not have to inquire whether, or to what extent, authority has been given under that Act.
@@ -888,8 +867,11 @@ So far as concerns any lender or holder,—
 <details><summary>Amendment history</summary>
 
 - Section 30AA: inserted, on 1 July 2001, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 30AA(a): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 30AA(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(b): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 30AA(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 30AA(c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 30AA(c)(i): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 30AA(c)(ii): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1030,12 +1012,13 @@ So far as concerns any lender or holder,—
 
 (1) The Corporation must pay its surplus for each financial year into a Crown bank account, unless the Minister authorises the Corporation to keep all or any part of it.
 
-(2) In subsection (1), **surplus** means surplus capital, and any operating net surplus, after any provision the Minister thinks proper has been made for any matters that, in the Minister's opinion (reached in the light of the Corporation's statement of intent) are necessary for the efficient and effective conduct of the Corporation's operations.
+(2) In subsection (1), **surplus** means surplus capital, and any operating net surplus, after any provision the Minister thinks proper has been made for any matters that, in the Minister's opinion (reached in the light of the Corporation's statement of performance expectations and annual financial statements) are necessary for the efficient and effective conduct of the Corporation's operations.
 
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 July 2001, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 40(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162792) of the Public Finance Act 1989 (1989 No 44).
+- Section 40(2): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -2610,7 +2593,7 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
-Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
+Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -2630,13 +2613,13 @@ Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
-Housing Corporation Amendment Act 2001 (2001 No 37)
+[Housing Corporation Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) (2001 No 37)
 
 Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
 
 Housing Corporation Amendment Act 1992 (1992 No 78)
 
-Housing Corporation Amendment Act 1991 (1991 No 91)
+[Housing Corporation Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) (1991 No 91)
 
 State Sector Amendment Act (No 2) 1989 (1989 No 136): [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)
 
@@ -2646,4 +2629,4 @@ Trustee Amendment Act 1988 (1988 No 119): [section 16(1)](https://github.com/jos
 
 Housing Corporation Amendment Act 1987 (1987 No 68)
 
-Housing Corporation Act Commencement Order 1974 (SR 1974/245)
+[Housing Corporation Act Commencement Order 1974](../../../secondary-legislation/pco-drafted/1974/245-housing-corporation-act-commencement-order-1974.md#DLM45141) (SR 1974/245)
