@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 1 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -56,6 +56,7 @@ These regulations come into force on 20 November 2009.
   - (i) the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077):
   - (ii) the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
   - (iii) the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
+  - (iiia) the [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md#DLM1102100):
   - (iv) the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300):
   - (v) the [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136500); or
 - (b) matters under [Part 6](../2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012 (access to court documents).
@@ -63,6 +64,7 @@ These regulations come into force on 20 November 2009.
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 1 July 2013, by [regulation 4](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201047) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Regulation 3(2)(a)(iiia): inserted, on 1 July 2014, by [regulation 4](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113740) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 
 </details>
 
@@ -76,9 +78,9 @@ In these regulations, unless the context otherwise requires,—
 
 **DCR** means District Courts rule
 
-**District Courts Rules** means the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+**District Courts Rules** means the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566)
 
-**document** has the meaning given in [DCR 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+**document** has the meaning given in [DCR 1.4(1)](../2014/179-district-courts-rules-2014.md#DLM4891280)
 
 **estimated hearing fee** means the fee payable under item 11 of the fees table in respect of the estimated hearing time
 
@@ -88,7 +90,7 @@ In these regulations, unless the context otherwise requires,—
 
 **initiating document** means,—
 
-- (a) in the case of a proceeding commenced by notice of claim, the notice of claim in form 2 filed under [DCR 2.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md); and
+- (a) *\[Revoked\]*
 - (b) in the case of an appeal or a cross-appeal, the notice of appeal or other document by which the appeal or cross-appeal is instituted; and
 - (c) in every other case, the first document (other than a caveat or an application for directions as to service) filed in the proceeding by the plaintiff that gives to the court and to the opposite party (if any) particulars of the claim made or of other relief sought by the plaintiff
 
@@ -96,11 +98,27 @@ In these regulations, unless the context otherwise requires,—
 
 **scheduling fee** means the fee (if any) payable under item 10 of the fees table in respect of an application or proceeding
 
-**working day** has the meaning given in [DCR 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+**working day** has the meaning given in [DCR 1.4(1)](../2014/179-district-courts-rules-2014.md#DLM4891280).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 1 July 2013, by [regulation 5](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201049) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Regulation 3A **District Courts Rules**: amended, on 1 July 2014, by [regulation 5(1)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113741) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Regulation 3A **document**: amended, on 1 July 2014, by [regulation 5(2)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113741) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Regulation 3A **initiating document** paragraph (a): revoked, on 1 July 2014, by [regulation 5(4)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113741) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Regulation 3A **working day**: amended, on 1 July 2014, by [regulation 5(3)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113741) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+
+</details>
+
+<a id="DLM6194711"></a>
+
+#### 3B Transitional provisions
+
+Transitional provisions relating to the amendments made by the [District Courts Fees Amendment Regulations 2014](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113733) are set out in [Schedule 2](#DLM6194739).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 1 July 2014, by [regulation 6](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113746) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 
 </details>
 
@@ -145,11 +163,12 @@ In these regulations, unless the context otherwise requires,—
 - (c) the hearing of every interlocutory application; and
 - (d) the hearing of land valuation proceedings.
 
-(2) However, the fee for item 11 does not apply to a short trial (as allocated under [DCR 2.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) following the filing of a notice of pursuit of claim or counterclaim.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 July 2013, by [regulation 7](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201053) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Regulation 4A(2): revoked, on 1 July 2014, by [regulation 7](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113748) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 
 </details>
 
@@ -324,6 +343,47 @@ If the actual hearing time is less than the estimated hearing time, the Registra
 
 </details>
 
+<a id="DLM6194715"></a>
+
+#### 10E Prepayment of judicial settlement conference fee
+
+The plaintiff, applicant, or appellant (as applicable) must pay the fee for a judicial settlement conference no later than—
+
+- (a) 15 working days after the Registrar confirms the date of the judicial settlement conference to all parties to the proceeding; or
+- (b) if the Registrar confirms the date less than 15 working days before the judicial settlement conference, the date specified by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10E: inserted, on 1 July 2014, by [regulation 8](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113749) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+
+</details>
+
+<a id="DLM6194716"></a>
+
+#### 10F Failure to prepay judicial settlement conference fee
+
+(1) If the fee for the judicial settlement conference is not paid in accordance with [regulation 10E](#DLM6194715), the Registrar may vacate the scheduled judicial settlement conference.
+
+(2) If the Registrar vacates a judicial settlement conference under subclause (1), the Registrar must promptly notify the parties.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10F: inserted, on 1 July 2014, by [regulation 8](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113749) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+
+</details>
+
+<a id="DLM6194717"></a>
+
+#### 10G Refund of prepaid fee for judicial settlement conference that does not take place
+
+If a judicial settlement conference does not take place, the Registrar must refund any prepaid judicial settlement conference fee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10G: inserted, on 1 July 2014, by [regulation 8](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113749) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+
+</details>
+
 <a id="DLM2438165"></a>
 
 #### 11 GST included
@@ -357,13 +417,13 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 <a id="DLM2438104"></a>
 
-## Schedule Fees payable in respect of proceedings in District Courts
+## Schedule 1 Fees payable in respect of proceedings in District Courts
 
 [r 4(1)](#DLM2438129)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 1 July 2013, by [regulation 10](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201030) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1: replaced, on 1 July 2013, by [regulation 10](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201030) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 
 </details>
 
@@ -373,34 +433,33 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  | 2 |  | Filing a claim, an objection, an application, or other proceedings under [section 21](../../../act/public/1948/50-land-valuation-court-act-1948.md#DLM249290) of the Land Valuation Proceedings Act 1948 |  | 50 |
 |  |  |  |  |  |  |
 | *Interlocutory applications* |  | 3 | Filing an interlocutory application (including an application for summary judgment and a review of a Registrar's decision unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 19A and 19B),— |  |  |
-|  |  |  | - (a) in the case of an application made under [rule 5.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules (as applied by [DCR 3.37.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) |  | no fee |
+|  |  |  | - (a) in the case of an application made under [DCR 5.44](../2014/179-district-courts-rules-2014.md#DLM4874248) |  | no fee |
 |  |  |  | - (b) in the case of an application to vary, discharge, or suspend an attachment order made under [section 84M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | no fee |
 |  |  |  | - (ba) in the case of an application under [rule 16](../2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500331) (review of Registrar's decision on application to register Australian judgment) of the Trans-Tasman Proceedings Regulations and Rules 2013 |  | no fee |
 |  |  |  | - (c) in any other case |  | 250 |
-|  |  | 4 | Filing an application under [DCR 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding |  | 180 |
+|  |  | 4 | Filing an application under [DCR 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding |  | 180 |
 |  |  |  |  |  |  |
 | *Statements of defence and other documents in response* |  | 5 | Filing— |  |  |
 |  |  |  | - (a) a statement of defence |  | 75 |
 |  |  |  | - (b) an amended statement of defence |  | 75 |
 |  |  |  | - (c) an amended statement of claim |  | 75 |
-|  |  |  | - (d) an amended notice of claim |  | 75 |
+|  |  |  | - (d) *\[Revoked\]* |  |  |
 |  |  |  | - (e) an appearance |  | 75 |
 |  |  | 6 | Filing a counterclaim (which may include in the same document, for no additional fee, a statement of defence) |  | 200 |
 |  |  | 7 | Filing the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment |  | 90 |
 |  |  |  |  |  |  |
-| *Other filing fees* |  | 8 | Filing— |  |  |
-|  |  |  | - (a) a notice of pursuit of claim in [form 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules under [DCR 2.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) |  | 900 |
-|  |  |  | - (b) a notice of pursuit of counterclaim in [form 6CC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules under [DCR 2.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) |  | 900 |
-|  |  |  | **Note:** The fee for item 8 includes the claim allocation process and the short trial ([DCR 2.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) or the judicial settlement conference ([DCR 2.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) |  |  |
-|  |  | 9 | Filing— |  |  |
-|  |  |  | - (a) an application for judgment in [form 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
-|  |  |  | - (b) an application for judgment (for counterclaim) in [form 6CCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
+| *Other filing fees* |  | 8 | *\[Revoked\]* |  |  |
+|  | 9 |  | Filing an application for— |  |  |
+|  |  |  | - (a) default judgment (the fee for this item also covers sealing of the judgment) |  | 90 |
+|  |  |  | - (b) judgment as admission of facts (the fee for this item also covers sealing of the judgment) |  | 90 |
+|  |  |  | - (c) judgment for costs following a discontinuance of a statement of claim or counterclaim (the fee for this item also covers sealing of the judgment) |  | 90 |
 |  |  |  |  |  |  |
 | *Scheduling* |  | 10 | For scheduling the hearing date for an application or a proceeding,— |  |  |
 |  |  |  | - (a) in the case of an interlocutory application |  | no fee |
 |  |  |  | - (b) in the case of an appeal to the District Court |  | no fee |
 |  |  |  | - (c) in the case of a limited licence application under [section 103](../../../act/public/1998/110-land-transport-act-1998.md#DLM435075) of the Land Transport Act 1998 |  | no fee |
 |  |  |  | - (d) in any other case |  | 900 |
+|  |  | 10A | Judicial settlement conference |  | 900 |
 |  |  |  |  |  |  |
 | *Hearings (see regulation 4A)* |  | 11 | Hearing fee for each half-day or part of a half-day after the first half-day |  | 900 |
 |  |  |  |  |  |  |
@@ -417,7 +476,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  | 13H |  | Requesting service by an authorised process server of a copy of an application and notification of the time and place for the hearing of that application that is required to be served under [section 84OA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 50 |
 |  | 13I |  | Filing an application for 1 of the following, or more than 1 if applied for at the same time and in respect of the same execution address:<br>- (a) a warrant to seize property:<br>- (b) a warrant for recovery of chattels:<br>- (c) a warrant for recovery of land (including filing a possession order under [section 106](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95929) of the Residential Tenancies Act 1986) |  | 200 |
 |  | 13J |  | Obtaining a warrant to seize property for the value of chattels under [section 104(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | no fee |
-|  | 14 |  | Filing an application under [DCR 15.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for an order that any party be examined, for each party |  | 180 |
+|  | 14 |  | Filing an application under [DCR 19.3](../2014/179-district-courts-rules-2014.md#DLM6129743) for an order that any party be examined, for each party |  | 180 |
 |  |  | 15 | Filing an application for an interim charging order or a final charging order |  | 250 |
 |  |  | 16 | Filing an affidavit in support of garnishee summons |  | 250 |
 |  |  | 16A | Filing a new address for service where service is by an authorised process server, or where execution of a warrant pursuant to [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 is by a bailiff or constable (provided that a maximum of 1 fee only may be added to the judgment debt) |  | 50 |
@@ -442,35 +501,65 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  |  |  | - (a) for the first copy provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) where paragraph (a) does not apply |  | 10 |
 |  |  |  |  |  |  |
-| *Searching and accessing court records* |  | 24 | Searching or inspecting the formal court record kept in an office of a court ([DCR 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md))— |  |  |
+| *Searching and accessing court records* |  | 24 | Searching or inspecting the formal court record kept in an office of a court ([DCR 3.3](../2014/179-district-courts-rules-2014.md#DLM4891493))— |  |  |
 |  |  |  | - (a) for the first name or case searched |  | 30 |
 |  |  |  | - (b) for each additional name or case searched |  | 5 |
-|  |  | 25 | Requesting access to a document under [DCR 3.15.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), or applying under [DCR 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for permission to access documents, a court file, or the formal court record,— |  |  |
+|  |  | 25 | Requesting access to a document under [DCR 3.5(4)](../2014/179-district-courts-rules-2014.md#DLM4891495), or applying under [DCR 3.9](../2014/179-district-courts-rules-2014.md#DLM4891501) for permission to access documents, a court file, or the formal court record,— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 24 in respect of the document, court file, or formal court record |  | no fee |
 |  |  |  | - (b) in any other case |  | 30 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule item 3: amended, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
-- Schedule item 3(ba): inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
-- Schedule item 10(b): replaced, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
-- Schedule item 10(c): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
-- Schedule item 10(d): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
-- Schedule item 13A: inserted, on 14 April 2014, by [regulation 11(1)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13B: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13C: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13D: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13E: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13F: inserted, on 14 April 2014, by [regulation 11(3)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13G: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13H: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13I: inserted, on 14 April 2014, by [regulation 11(5)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 13J: inserted, on 14 April 2014, by [regulation 11(6)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 16A: inserted, on 14 April 2014, by [regulation 11(7)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
-- Schedule item 19A: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
-- Schedule item 19B: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 3: amended, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 3(a): amended, on 1 July 2014, by [regulation 9(1)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 3(ba): inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 4: amended, on 1 July 2014, by [regulation 9(2)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 5(d): revoked, on 1 July 2014, by [regulation 9(3)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 8: revoked, on 1 July 2014, by [regulation 9(4)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 9: replaced, on 1 July 2014, by [regulation 10](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113723) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 10(b): replaced, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
+- Schedule 1 item 10(c): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
+- Schedule 1 item 10(d): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
+- Schedule 1 item 10A: inserted, on 1 July 2014, by [regulation 10](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113723) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 13A: inserted, on 14 April 2014, by [regulation 11(1)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13B: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13C: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13D: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13E: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13F: inserted, on 14 April 2014, by [regulation 11(3)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13G: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13H: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13I: inserted, on 14 April 2014, by [regulation 11(5)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13J: inserted, on 14 April 2014, by [regulation 11(6)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 14: amended, on 1 July 2014, by [regulation 9(5)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 16A: inserted, on 14 April 2014, by [regulation 11(7)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 19A: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 19B: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 24: amended, on 1 July 2014, by [regulation 9(6)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 25: amended, on 1 July 2014, by [regulation 9(7)(a)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 25: amended, on 1 July 2014, by [regulation 9(7)(b)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 
 </details>
+
+<a id="DLM6194739"></a>
+
+## Schedule 2 Transitional provisions relating to District Courts Rules 2014
+
+[r 3B](#DLM6194711)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 July 2014, by [regulation 11](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113727) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+
+</details>
+
+- (1) If, under [Schedule 1](../2014/179-district-courts-rules-2014.md#DLM6115744) of the District Courts Rules 2014, the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (the **2009 rules**) continue to apply to a proceeding, the [District Courts Fees Regulations 2009](#DLM2438152) (as in force immediately before 1 July 2014) continue to apply to that proceeding, but only while the 2009 rules continue to apply to that proceeding.
+- (2) However,—
+  - (a) if a notice of pursuit of claim or a notice of pursuit of counterclaim is filed on or after 1 July 2014, no filing fee is payable under the 2009 rules:
+  - (b) if a notice of pursuit of claim or a notice of pursuit of counterclaim was filed before 1 July 2014 but as at 1 July 2014 a judicial settlement conference or a short trial has not taken place, then no fee is payable for whichever of the following is the first to occur on or after 1 July 2014:
+    - (i) a judicial settlement conference:
+    - (ii) a short trial:
+  - (c) no filing fee is payable in respect of any of the items listed in [clause 5(3)](../2014/179-district-courts-rules-2014.md#DLM6115744) of Schedule 1 of the District Courts Rules 2014.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -493,6 +582,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Fees Amendment Regulations 2014](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113733) (LI 2014/178)
 
 [District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499810) (SR 2013/348)
 
