@@ -10,7 +10,9 @@ gazetted: "2011-08-25"
 
 # District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/286/en/2011-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/286/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 22nd day of August 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 122(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 and [section 29](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231098) and [Schedule 2](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3232238) of the Financial Markets Authority Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011: revoked, on 1 July 2014, pursuant to [rule 22.1](../2014/179-district-courts-rules-2014.md#DLM6129833) of the District Court Rules 2014 (LI 2014/179).
+
+</details>
+
+Pursuant to [section 122(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [section 29](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231098) and [Schedule 2](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3232238) of the [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231004), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
 
@@ -225,8 +239,26 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 These rules, which come into force on 1 September 2011, amend the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) in order to provide a form of search warrant to be used where the warrant is issued under [section 29](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231098) of the Financial Markets Authority Act 2011 by a District Court Judge.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 25 August 2011.
 
-These rules are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+District Court Rules 2014 (LI 2014/179): [rule 22.1](../2014/179-district-courts-rules-2014.md#DLM6129833)
