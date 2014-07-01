@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 July 2014
 
 **Former title:** Superannuation Act 1956
 
@@ -1016,9 +1016,9 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 <a id="DLM446332"></a>
 
-#### 15N Statement of intent
+#### 15N Forecast financial statements
 
-The statement of intent of the Authority prepared each financial year under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004 must include (in addition to any other requirements)—
+The forecast financial statements of the Authority prepared each financial year under [section 149G](../2004/115-crown-entities-act-2004.md#DLM6176679) of the Crown Entities Act 2004 must include (in addition to any other requirements)—
 
 - (a) a statement of the board's expectations about the performance of the Fund over the next financial year, in sufficient detail to enable meaningful assessment against those expectations after the end of that financial year; and
 - (b) a statement of the key risks to the performance of the Fund over the coming year and the actions being taken by the board to manage those risks; and
@@ -1027,6 +1027,8 @@ The statement of intent of the Authority prepared each financial year under [Par
 <details><summary>Amendment history</summary>
 
 - Section 15N: inserted, on 2 October 2001, by [section 7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 15N heading: replaced, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 15N: amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 15N: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -8507,7 +8509,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 (1A) The annual report must also include (in addition to any other requirements)—
 
 - (a) a statement of responsibility for the financial statements of the Fund, signed by the chairperson of the board and the chief executive of the Authority (if any); and
-- (b) an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Authority's expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
+- (b) an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Authority's expectations about the performance of the Fund that were set out in the forecast financial statements relating to that financial year; and
 - (c) a statement of the investment policies, standards, and procedures for the Fund established by the Authority under [section 15L](#DLM446328); and
 - (d) a statement, signed by the chairperson of the board and the chief executive of the Authority (if any), certifying whether or not the investment policies, standards, and procedures for the Fund have been complied with throughout that financial year; and
 - (e) a schedule of—
@@ -8528,6 +8530,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 - Section 93B(1)(b): repealed, on 2 October 2001, by [section 17(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98873) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 93B(1A): inserted, on 2 October 2001, by [section 17(2)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98873) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 93B(1A)(a): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 93B(1A)(b): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 93B(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 93B(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -11960,6 +11963,8 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
