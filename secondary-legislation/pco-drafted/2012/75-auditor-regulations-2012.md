@@ -10,9 +10,9 @@ gazetted: "2012-04-26"
 
 # Auditor Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 July 2014
 
 Jerry Mateparae, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 84](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231527) of the Auditor Regulation Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -50,7 +50,7 @@ These regulations come into force on 1 May 2012.
 
 (1) In these regulations, unless the context otherwise requires, **Act** means the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554).
 
-(2) Any term that is defined in the [Act](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554) and used, but not defined, in these regulations has the same meaning as in the Act.
+(2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
 <a id="DLM4413408"></a>
 
@@ -129,7 +129,7 @@ Every accredited body and the FMA must notify the Registrar, in accordance with 
 
 #### 10 Conditions of accreditation
 
-In addition to the conditions specified in [section 49(2)(a)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231485) and (b) of the Act, a person may be accredited as an accredited body subject to—
+In addition to the conditions specified in [section 49(2)(a) and (b)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231485) of the Act, a person may be accredited as an accredited body subject to—
 
 - (a) conditions relating to the accredited body's ongoing compliance with any minimum standards for accreditation prescribed by the FMA under [section 32(1)(e)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231466) of the Act:
 - (b) conditions relating to the resources, financial position, and financial stability of the accredited body:
@@ -139,7 +139,7 @@ In addition to the conditions specified in [section 49(2)(a)](../../../act/publi
 
 #### 11 Contents of annual report of accredited bodies
 
-In addition to the information specified in [section 51(2)(b)(i)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230580) and (ii) of the Act, the annual report of an accredited body must contain—
+In addition to the information specified in [section 51(2)(b)(i) and (ii)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230580) of the Act, the annual report of an accredited body must contain—
 
 - (a) the most recent audited financial statements of the accredited body; and
 - (b) an assessment by the accredited body of—
@@ -195,60 +195,65 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 ### Transitional provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 July 2014, by [regulation 19](#DLM4413425).
+
+</details>
+
 <a id="DLM4413422"></a>
 
 #### 16 Certain auditors treated as holding licence
 
-(1) This regulation applies to a person who, under [section 85](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231530) of the Act, is treated as holding a licence issued by the Institute under [section 11](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231440) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of [section 85(3)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231530) of the Act, the person must provide to the Registrar the following information:
+- Regulation 16: revoked, on 1 July 2014, by [regulation 19](#DLM4413425).
 
-- (a) the full name and business address of the person (including email and Internet site address, if any):
-- (b) a letter from the New Zealand Institute of Chartered Accountants stating that the person is a chartered accountant (within the meaning of [section 19](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996):
-- (c) information identifying an issuer audit in the 2 years immediately before 1 May 2012 in respect of which the person acted as the auditor:
-- (d) a declaration by the person, made in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), that the person meets transitional requirements prescribed by the FMA under [section 32(1)(g)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231466) of the Act.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4413423"></a>
 
 #### 17 Certain overseas auditors treated as holding licence
 
-(1) This regulation applies to a person who, under [section 86](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231531) of the Act, is treated as holding a licence issued by the FMA under [section 12](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231442) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of [section 86(3)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231531) of the Act, the person must provide to the Registrar the following information:
+- Regulation 17: revoked, on 1 July 2014, by [regulation 19](#DLM4413425).
 
-- (a) the full name and business address of the person (including email address and Internet site address, if any):
-- (b) the country, state, or territory outside New Zealand in which the person is ordinarily resident:
-- (c) the country, state, or territory outside New Zealand in which the person is eligible to act as an auditor:
-- (d) if the person is a person referred to in [section 199(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993,—
-  - (i) the association of accountants constituted outside New Zealand, and approved by the Registrar under that section, of which the person is a member, fellow, or associate:
-  - (ii) a letter from that association of accountants confirming that the person is a member, fellow, or associate of the association and that the person is eligible to act as an auditor in the country, state, or territory in which the association is constituted:
-- (e) a declaration by the person, made in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), that the person meets transitional requirements prescribed by the FMA under [section 32(1)(g)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231466) of the Act:
-- (f) information identifying an issuer audit in the 2 years immediately before 1 May 2012 in respect of which the person acted as the auditor.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4413424"></a>
 
 #### 18 Certain audit firms treated as registered
 
-(1) This regulation applies to an audit firm that, under [section 87](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616770) of the Act, is treated as being a registered audit firm.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of [section 87(6)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3616770) of the Act, the audit firm must provide to the Registrar the following information:
+- Regulation 18: revoked, on 1 July 2014, by [regulation 19](#DLM4413425).
 
-- (a) the full name and business address of the firm (including email address and Internet site address):
-- (b) the names of all the partners and employees of the firm that are licensed auditors:
-- (c) information identifying an issuer audit in the 2 years immediately before 1 May 2012 in respect of which the firm was appointed or engaged to act as the auditor:
-- (d) a declaration by a partner of the firm who is a licensed auditor, made in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), that the firm meets transitional requirements prescribed by the FMA under [section 32(1)(g)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231466) of the Act.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4413425"></a>
 
 #### 19 Revocation of transitional provisions
-
-This regulation, [regulations 16 to 18](#DLM4413422), and the cross-heading above regulation 16 are revoked on 1 July 2014.
 
 2014-07-01
 
 [Auditor Regulations 2012](#DLM4413400)
 
 This regulation, regulations 16 to 18, and the cross-heading above regulation 16 are revoked on 1 July 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: revoked, on 1 July 2014, by regulation 19.
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4413426"></a>
 
@@ -322,3 +327,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111): [Part 1](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999745)
+
+Auditor Regulations 2012 (SR 2012/75): [regulation 19](#DLM4413425)
