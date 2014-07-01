@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2014-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 February 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 8 August 1990
 
@@ -4366,22 +4366,20 @@ Subject to this Act, the Authority shall, in the course of performing its functi
 
 <a id="DLM217423"></a>
 
-#### 72F Extra information to be included in statement of intent
+#### 72F Restriction applying to statement of intent
 
-(1) The Authority must include the following information in its statement of intent prepared under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004:
+(1) *\[Repealed\]*
 
-- (a) a statement of any new borrowings or financial leases, or similar liabilities the Authority intends to incur during that year; and
-- (b) a statement of the Authority's best estimate of—
-  - (i) both the various impacts the outputs described in the statement of intent will have for, and the consequences of those outputs for, a safe civil aviation system in New Zealand during the year to which the statement of intent relates; and
-  - (ii) the impacts of those outputs on, and consequences of those outputs for, a safe civil aviation system in New Zealand for later years.
-
-(2) The Minister may direct the Authority to amend any provision that is included in the statement of intent under this section, and [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of the Crown Entities Act 2004 applies accordingly.
+(2) *\[Repealed\]*
 
 (3) No provision specifying any liabilities the Authority intends to incur may be included in a statement of intent without the concurrence of the Minister of Finance.
 
 <details><summary>Amendment history</summary>
 
 - Section 72F: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 72F heading: replaced, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 72F(1): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 72F(2): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -8575,7 +8573,7 @@ For the purposes of applying the [Government Superannuation Fund Act 1956](../19
 
 #### 36
 
-The Director or the General Manager may from time to time appoint consultants, agents, specialists, and advisory committees to advise it or him or her in relation to the exercise of its or his or her functions and powers, and to exercise such functions and powers as may be delegated under this Act to such persons or committees.
+The Director or the General Manager may from time to time appoint consultants, agents, specialists, and advisory committees to advise him or her in relation to the exercise of his or her functions and powers, and to exercise such functions and powers as may be delegated under this Act to such persons or committees.
 
 <details><summary>Amendment history</summary>
 
@@ -12732,6 +12730,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(1)](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
