@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 27 September 2008
 
@@ -131,7 +131,7 @@ In this Act, unless the context otherwise requires,—
   - (i) refers to a broker or broking service or is reasonably likely to induce persons to seek a broking service; and
   - (ii) is authorised or instigated by, or on behalf of, a broker or prepared with the co-operation of, or by arrangement with, a broker
 
-**approved dispute resolution scheme** has the same meaning as in [section 4](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the FSP Act, but also includes the reserve scheme within the meaning of [section 71](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109587) of the FSP Act
+**approved dispute resolution scheme** has the same meaning as in [section 4](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the FSP Act
 
 **approved rating agency** means a rating agency nominated or approved under the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or [section 62](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794840) of the Insurance (Prudential Supervision) Act 2010
 
@@ -420,6 +420,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **acting through**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **advertisement**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **approved dispute resolution scheme**: substituted, on 1 July 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **approved dispute resolution scheme**: amended, on 1 July 2014, by [section 47](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109874) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 5 **approved rating agency**: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5 **approved rating agency**: amended, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 5 **associated entity**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -5772,7 +5773,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
+Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34): [section 47](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109874)
+
+Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 11–61](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561135)
 
