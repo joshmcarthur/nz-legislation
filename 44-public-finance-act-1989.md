@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 26 July 1989
 
@@ -126,7 +126,7 @@ Title
 
 **borrowing expenses** means any interest or other financing expenses in respect of any loan or under any public security
 
-**Budget** means the Minister's statement in moving the second reading of the first Appropriation Bill for a financial year
+**Budget** means the Minister's statement in moving the second reading of the main Appropriation Bill for a financial year
 
 **capital expenditure** means the costs of assets acquired or developed (including tangible, intangible, or financial assets and any ownership interest in entities, but excluding inventories)
 
@@ -200,7 +200,7 @@ Title
 
 **Estimates** means a statement in any form that—
 
-- (a) describes and supports the appropriations being sought in the first Appropriation Bill that relates to a financial year; and
+- (a) describes and supports the appropriations being sought in the main Appropriation Bill for a financial year; and
 - (b) contains the information referred to in [section 14](#DLM161614)
 
 **expenses** means expenses measured in accordance with generally accepted accounting practice; and includes costs
@@ -226,8 +226,6 @@ Title
 
 **host department**, in relation to a departmental agency, has the meaning given in [section 27A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
-**impact** means the contribution made to an outcome by a specified set of outputs, or actions, or both
-
 **intelligence and security department** means—
 
 - (a) the New Zealand Security Intelligence Service; or
@@ -245,11 +243,13 @@ Title
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
+**main Appropriation Bill**, in respect of a financial year, means the first Appropriation Bill that relates to that financial year, and **main Appropriation Act** has a corresponding meaning
+
 **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
 **mixed ownership model company** has the meaning set out in [section 45P](#DLM4576341)
 
-**multi-class output expense appropriation** has the meaning given to it by [section 7(3)(b)](#DLM161267)
+**multi-category appropriation** means an appropriation described in [section 7A(1)(g)](#DLM6183316)
 
 **non-departmental**,—
 
@@ -263,13 +263,8 @@ Title
 **other expenses** means any expenses incurred by the Crown, a department, or an Office of Parliament that are other than—
 
 - (a) output expenses; or
-- (b) benefits or other unrequited expenses; or
+- (b) benefits or related expenses; or
 - (c) borrowing expenses
-
-**outcome**—
-
-- (a) means a state or condition of society, the economy, or the environment; and
-- (b) includes a change in that state or condition
 
 **output expenses**—
 
@@ -283,7 +278,7 @@ Title
 
 **permanent legislative authority**,—
 
-- (a) in relation to incurring expenses or capital expenditure, means an express authority given by or under an Act other than an Appropriation Act to incur expenses or capital expenditure without further appropriation (*see*, for example, [section 65H(2)](#DLM162916), which relates to certain finance expenses, and [section 9](../1975/9-ombudsmen-act-1975.md#DLM431112) of the Ombudsmen Act 1975, which relates to salaries and allowances of Ombudsmen); and
+- (a) in relation to incurring expenses or capital expenditure, means an express authority given by or under an Act other than an Appropriation Act to incur expenses or capital expenditure without further appropriation (*see*, for example, [section 65ZH](#DLM6185120), which relates to certain finance expenses, and [section 9](../1975/9-ombudsmen-act-1975.md#DLM431112) of the Ombudsmen Act 1975, which relates to salaries and allowances of Ombudsmen); and
 - (b) in relation to spending public money, means an express authority given by or under an Act to spend public money without further authority (*see*, for example, [section 6](#DLM161265))
 
 **principles of responsible fiscal management** has the meaning given to it by [section 26G(1)](#DLM161668)
@@ -334,7 +329,7 @@ Title
 
 **trust money** means trust money within the meaning of [section 66(1)](#DLM162982)
 
-**type**, in relation to an appropriation, means any of the types of appropriations specified in [section 7(1)](#DLM161267)
+**type**, in relation to an appropriation, means any of the types of appropriations specified in [section 7A(1)](#DLM6183316)
 
 **Vote** means an appropriation or a grouping of appropriations that is—
 
@@ -372,6 +367,7 @@ Title
 - Section 2(1) **borrow money**: inserted, on 25 January 2005, by [section 5(2)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **borrowing expenses**: amended, on 12 December 2000, by [section 3](../2000/78-public-finance-amendment-act-2000.md#DLM78331) of the Public Finance Amendment Act 2000 (2000 No 78).
 - Section 2(1) **Budget**: inserted, on 25 January 2005, by [section 5(3)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **Budget**: amended, on 1 July 2014, by [section 58(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **capital contribution**: repealed, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **capital expenditure**: inserted, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **carrying amount**: inserted, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -397,28 +393,33 @@ Title
 - Section 2(1) **Departmental Bank Account**: substituted, on 25 January 2005, by [section 5(10)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **derivative transaction**: inserted, on 25 January 2005, by [section 5(11)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Estimates**: substituted, on 25 January 2005, by [section 5(12)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **Estimates** paragraph (a): amended, on 1 July 2014, by [section 58(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **forecast financial statements**: inserted, on 25 January 2005, by [section 5(13)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Government reporting entity**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **host department**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 2(1) **impact**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **impact**: repealed, on 1 July 2014, by [section 58(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **intelligence and security department**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **lend money**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **liability**: substituted, on 25 January 2005, by [section 5(15)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **main Appropriation Bill**: inserted, on 1 July 2014, by [section 58(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Minister**: substituted, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
 - Section 2(1) **mixed ownership model company**: inserted, on 30 June 2012, by [section 5](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538214) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 2(1) **Mode B**: repealed, on 25 January 2005, by [section 5(16)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Mode C**: repealed, on 25 January 2005, by [section 5(16)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **multi-class output expense appropriation**: inserted, on 25 January 2005, by [section 5(17)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **multi-category appropriation**: inserted, on 1 July 2014, by [section 58(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **multi-class output expense appropriation**: repealed, on 1 July 2014, by [section 58(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **non-departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Office of Parliament**: amended, on 25 January 2005, by [section 5(18)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Office of Parliament**: amended, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Section 2(1) **other expenses**: substituted, on 25 January 2005, by [section 5(19)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **outcome**: substituted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **other expenses** paragraph (b): replaced, on 1 July 2014, by [section 58(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **outcome**: repealed, on 1 July 2014, by [section 58(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **output expenses**: inserted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **outputs**: substituted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **permanent legislative authority**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **permanent legislative authority**: amended, on 1 July 2014, by [section 58(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **principles of responsible fiscal management**: inserted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **public money**: amended, on 18 July 2013, by [section 5(7)(a)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **public money**: amended, on 18 July 2013, by [section 5(7)(b)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -433,6 +434,7 @@ Title
 - Section 2(1) **Supplementary Estimates**: substituted, on 25 January 2005, by [section 5(25)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **trading revenue**: repealed, on 25 January 2005, by [section 5(26)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **type**: inserted, on 25 January 2005, by [section 5(27)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **type**: amended, on 1 July 2014, by [section 58(7)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Vote**: substituted, on 25 January 2005, by [section 5(28)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **working day**: added, on 25 January 2005, by [section 5(29)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -649,36 +651,57 @@ Public money may be spent, without further authority than this section, for the 
 
 <a id="DLM161267"></a>
 
-#### 7 Separate appropriation required for types of expenses and capital expenditure
+#### 7 Expenses and capital expenditure must be allocated to appropriation type
 
-(1) A separate appropriation must be made for—
-
-- (a) each category of output expenses; and
-- (b) each category of benefits or other unrequited expenses; and
-- (c) each category of borrowing expenses; and
-- (d) each category of other expenses; and
-- (e) each category of capital expenditure; and
-- (f) expenses and capital expenditure to be incurred by each intelligence and security department.
-
-(2) All expenses or capital expenditure to be incurred in any financial year must be allocated to one of the types of appropriation set out in subsection (1) within a Vote specified in an Appropriation Act.
-
-(3) An output expense appropriation referred to in subsection (1)(a) must consist of—
-
-- (a) a class of outputs to be supplied—
-  - (i) by a department; or
-  - (ii) to or on behalf of the Crown (other than by a department); or
-- (b) if the Minister approves, more than 1 class of outputs (a **multi-class output expense appropriation**) to be supplied—
-  - (i) by a department; or
-  - (ii) to or on behalf of the Crown (other than by a department).
-
-(4) However, if subsection (3)(b) applies, the Estimates or other supporting information that must be presented with the Appropriation Bill in which the multi-class output expense appropriation is sought must,—
-
-- (a) to the extent required by [section 14](#DLM161614) or, as the case may be, [section 15](#DLM161617), relate to each class of outputs in that appropriation; and
-- (b) explain why those classes of outputs have been grouped under that one appropriation.
+All expenses and capital expenditure to be incurred in any financial year must be allocated to one of the appropriation types set out in [section 7A(1)](#DLM6183316) within a Vote specified in an Appropriation Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 7: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 7: replaced, on 1 July 2014, by [section 59](../2013/50-public-finance-amendment-act-2013.md#DLM5328562) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6183316"></a>
+
+#### 7A Appropriation types
+
+(1) An appropriation must be an appropriation for—
+
+- (a) 1 category of output expenses; or
+- (b) 1 category of benefits or related expenses; or
+- (c) 1 category of borrowing expenses; or
+- (d) 1 category of other expenses; or
+- (e) 1 category of capital expenditure; or
+- (f) expenses and capital expenditure to be incurred by an intelligence and security department; or
+- (g) 2 or more categories of 1 or more of the following:
+  - (i) output expenses:
+  - (ii) other expenses:
+  - (iii) non-departmental capital expenditure.
+
+(2) For the purposes of this section,—
+
+- (a) a category of output expenses must not include both departmental and non-departmental expenses; and
+- (b) a category of other expenses must not include both departmental and non-departmental expenses; and
+- (c) a category of capital expenditure must not include both departmental and non-departmental capital expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 1 July 2014, by [section 59](../2013/50-public-finance-amendment-act-2013.md#DLM5328562) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6183317"></a>
+
+#### 7B Requirements for multi-category appropriations
+
+A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
+
+- (a) must be approved by the Minister; and
+- (b) must include only categories of expenses or non-departmental capital expenditure that contribute to a single overarching purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 1 July 2014, by [section 59](../2013/50-public-finance-amendment-act-2013.md#DLM5328562) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -735,12 +758,13 @@ The authority to incur expenses or capital expenditure provided by an appropriat
 
 (2) For the purposes of subsection (1),—
 
-- (a) the scope of a multi-class output expense appropriation is the scope of each of the individual classes of outputs included in that appropriation; and
+- (a) the scope of a multi-category appropriation is the scope of each of the individual categories of expenses or non-departmental capital expenditure included in that appropriation; and
 - (b) any variation made by the Minister of the terms and conditions of a capital injection to any entity referred to in [section 27(3)(a) to (f)](#DLM162017) does not change the scope or purpose of that capital injection.
 
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 9(2)(a): replaced, on 1 July 2014, by [section 60](../2013/50-public-finance-amendment-act-2013.md#DLM5328566) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -804,13 +828,54 @@ The authority to incur expenses or capital expenditure provided by an appropriat
 
 <a id="DLM161601"></a>
 
-#### 12 Timing of first Appropriation Bill for financial year
+#### 12 Timing of main Appropriation Bill for financial year
 
-Except as otherwise provided by a resolution of the House of Representatives, the first Appropriation Bill that relates to a financial year must be introduced into the House of Representatives before the end of the first month after the start of that financial year.
+Except as otherwise provided by a resolution of the House of Representatives, the main Appropriation Bill for a financial year must be introduced into the House of Representatives before the end of the first month after the start of that financial year.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 12 heading: amended, on 1 July 2014, by [section 61(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328567) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 12: amended, on 1 July 2014, by [section 61(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328567) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+### Requirements for capital injections
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2014, by [section 62](../2013/50-public-finance-amendment-act-2013.md#DLM5328568) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6183328"></a>
+
+#### 12A Capital injections must be authorised
+
+(1) The Crown must not make a capital injection to a department (other than an intelligence and security department) or an Office of Parliament unless the capital injection is authorised under an Appropriation Act.
+
+(2) The authority to make the capital injection—
+
+- (a) is limited by the amount specified for the capital injection by that Appropriation Act; and
+- (b) must not be exceeded, except as provided for in [section 25A](#DLM6184504).
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 1 July 2014, by [section 62](../2013/50-public-finance-amendment-act-2013.md#DLM5328568) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6183329"></a>
+
+#### 12B Authority to make capital injections under Imprest Supply Act
+
+(1) The authority given by an Imprest Supply Act to make a capital injection in a financial year in advance of authorisation under an Appropriation Act must be treated as an authority under an Appropriation Act for the purposes of [sections 12A](#DLM6183328) and [26CA](#DLM6184510).
+
+(2) However, subsection (1) does not apply unless the capital injection is authorised under an Appropriation Act before the end of the financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 12B: inserted, on 1 July 2014, by [section 62](../2013/50-public-finance-amendment-act-2013.md#DLM5328568) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -824,16 +889,19 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 <a id="DLM161607"></a>
 
-#### 13 Estimates and other supporting information must be presented with first Appropriation Bill
+#### 13 Estimates and supporting information must be presented with main Appropriation Bill
 
 (1) The Minister must present to the House of Representatives the Estimates immediately after he or she has delivered the Budget, or at any time prior to that time on the same day.
 
-(2) The Minister must also present to the House of Representatives the other supporting information referred to in [section 15](#DLM161617) at the same time he or she presents the Estimates under subsection (1), unless that other supporting information is already contained in the Estimates.
+(2) The Minister must also present to the House of Representatives the supporting information referred to in [sections 15 to 15F](#DLM161617) at the same time he or she presents the Estimates under subsection (1), unless that supporting information is already contained in the Estimates.
 
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 13 heading: replaced, on 1 July 2014, by [section 63(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328572) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 13(1): amended, on 25 February 2012, by [section 4](../2012/17-public-finance-amendment-act-2012.md#DLM4014907) of the Public Finance Amendment Act 2012 (2012 No 17).
+- Section 13(2): amended, on 1 July 2014, by [section 63(2)(a)](../2013/50-public-finance-amendment-act-2013.md#DLM5328572) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 13(2): amended, on 1 July 2014, by [section 63(2)(b)](../2013/50-public-finance-amendment-act-2013.md#DLM5328572) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -841,70 +909,222 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 #### 14 Content of Estimates
 
-(1) The Estimates must state,—
+(1) The Estimates must state, for each appropriation sought in the main Appropriation Bill for a financial year and each appropriation authorised for that financial year by an Appropriation Act,—
 
-- (a) for each appropriation being sought in the first Appropriation Bill for a financial year,—
-  - (i) the Vote to which the appropriation relates; and
-  - (ii) the Minister responsible for the appropriation; and
-  - (iii) the department that will administer the Vote containing the appropriation; and
-  - (iv) the type of the appropriation (in terms of [section 7](#DLM161267)); and
-  - (v) the amount of each expense or capital expenditure authorised by the appropriation (in terms of [section 8](#DLM161271)); and
-  - (vi) the scope of the appropriation (in terms of [section 9](#DLM161275)); and
-  - (vii) the period of the appropriation, but only if the period is more than 1 financial year (in terms of [section 10](#DLM161293)); and
-- (b) for each department, the responsible Minister for the department; and
-- (c) for each department other than an intelligence and security department, the projected balance of net assets for the department at the end of the financial year (in terms of [section 23(1)(c)](#DLM161640)).
+- (a) the Vote to which the appropriation relates; and
+- (b) the appropriation Minister; and
+- (c) the appropriation administrator; and
+- (d) the type of the appropriation (in terms of [section 7A(1)](#DLM6183316)); and
+- (e) in the case of a multi-category appropriation, the overarching purpose of the appropriation (in terms of [section 7B(b)](#DLM6183317)); and
+- (f) the amount authorised by the appropriation (in terms of [section 8](#DLM161271)); and
+- (g) the scope of the appropriation (in terms of [section 9](#DLM161275)); and
+- (h) the period of the appropriation (in terms of [section 10](#DLM161293)), but only if the period is more than 1 financial year.
 
-(2) The Minister may, in addition to the information referred to in this section, include in the Estimates any further information that the Minister considers necessary or desirable.
+(2) The Estimates must state, for each appropriation authorised by a permanent legislative authority against which it is proposed to incur expenses or capital expenditure in the financial year to which the Estimates relate,—
+
+- (a) the authority for the appropriation; and
+- (b) the information specified in subsection (1)(a) to (h), other than subsection (1)(f); and
+- (c) the amount forecast to be incurred under the appropriation.
+
+(3) The Estimates must state,—
+
+- (a) for each department, the responsible Minister for the department; and
+- (b) for each department other than an intelligence and security department, the amount of capital injections authorised to be made to the department for the financial year to which the Estimates relate.
+
+(4) The Minister may, in addition to the information referred to in this section, include in the Estimates any further information that the Minister considers necessary or desirable.
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 14: replaced, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM161617"></a>
 
-#### 15 Other supporting information for first Appropriation Bill
+#### 15 Main Appropriation Bill: supporting information relating to Votes
 
-(1) The other supporting information for the first Appropriation Bill must, for each appropriation, include—
+(1) The supporting information for the main Appropriation Bill must include, for the total in each Vote of each type of appropriation,—
 
-- (a) a concise explanation of each appropriation (including the intended impacts, outcomes, or objectives of the appropriation); and
-- (b) the performance measures and forecast standards to be achieved for each class of outputs; and
-- (c) the forecast expenses to be incurred for each class of outputs within a multi-class output expense appropriation; and
-- (d) comparative voted and estimated actual expenses or capital expenditure for each appropriation for the previous financial year.
+- (a) voted departmental and non-departmental expenses or capital expenditure for the financial year to which the Appropriation Bill relates; and
+- (b) comparative voted and estimated actual expenses or capital expenditure for the previous financial year; and
+- (c) comparative actual expenses or capital expenditure for each of the 4 financial years that preceded the previous financial year; and
+- (d) projected expenses or capital expenditure for each of the 3 financial years following the financial year to which the Appropriation Bill relates.
 
-(2) The other supporting information must, for each Vote, include—
+(2) However, if the Vote has been restructured 1 or more times since the beginning of the period in respect of which supporting information is required under subsection (1), then the comparative information required under that subsection must, to the extent practicable, be prepared as if the restructuring had occurred before the beginning of that period.
 
-- (a) comparative voted and estimated actual expenses or capital expenditure for the previous financial year, and comparative actual expenses or capital expenditure for each of the 4 financial years that preceded the previous financial year, for the total of each of the types of appropriation set out in [section 7(1)](#DLM161267); and
-- (b) a summary of the financial activity relating to the Vote for the financial year to which the Appropriation Bill relates, and comparative budgeted and estimated actual figures for the previous financial year.
+(3) For the purposes of subsection (2), a Vote has been **restructured** if—
 
-(3) The other supporting information must also include, for each category of expense or capital expenditure that is proposed to be incurred in accordance with an appropriation by an Act (other than an Appropriation Act),—
-
-- (a) the information required, under subsection (1) and [section 14](#DLM161614) for each appropriation (except that the reference in section 14(1)(a)(v) to the amount of each expense or capital expenditure authorised by the appropriation must be read as a reference to the amount of each expense or capital expenditure forecast to be incurred under the appropriation); and
-- (b) the authority for that expense or capital expenditure.
-
-(4) The Minister may, in addition to the information referred to in this section, present any further information that the Minister considers necessary or desirable.
-
-(5) Subsections (1)(a) and (b) and (2)(b) do not apply to an appropriation made in accordance with [section 7(1)(f)](#DLM161267).
+- (a) it has been combined with, or separated from, any other Vote; or
+- (b) an appropriation, or a category within a multi-category appropriation, has been moved into the Vote from, or moved out of the Vote into, any other Vote; or
+- (c) a category of expenses or non-departmental capital expenditure has been moved into or out of a multi-category appropriation within the Vote.
 
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 15: replaced, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184211"></a>
+
+#### 15A Main Appropriation Bill: supporting information relating to appropriations
+
+(1) The supporting information for the main Appropriation Bill for a financial year must include the information specified in subsections (2) and (3), including any information required by [section 15B](#DLM6184212), for—
+
+- (a) each appropriation sought in the Bill; and
+- (b) each appropriation authorised for that financial year by an Appropriation Act; and
+- (c) each appropriation authorised by a permanent legislative authority against which it is proposed to incur expenses or capital expenditure in that financial year.
+
+(2) The following information is required for each appropriation:
+
+- (a) a concise explanation of what the appropriation is intended to achieve; and
+- (b) comparative voted and estimated actual expenses or capital expenditure for the previous financial year; and
+- (c) 1 of the following:
+  - (i) the end-of-year performance information details described in [section 15C](#DLM6184215):
+  - (ii) if the Minister has, under [section 15D](#DLM6184216), granted an exemption from the end-of-year performance information requirements, the Minister’s reasons for granting the exemption.
+
+(3) The following additional information is required for each category of a multi-category appropriation:
+
+- (a) a concise explanation of what the category is intended to achieve; and
+- (b) projected expenses or non-departmental capital expenditure to be incurred for the category; and
+- (c) comparative projected and estimated actual expenses or non-departmental capital expenditure for the category for the previous financial year.
+
+(4) However,—
+
+- (a) in the case of an appropriation for expenses and capital expenditure to be incurred by an intelligence and security department, subsection (2)(a) and (c) do not apply; and
+- (b) in the case of an appropriation for borrowing expenses, subsection (2)(c) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184212"></a>
+
+#### 15B Comparative information requirements if no directly corresponding appropriation or category
+
+(1) This section applies if—
+
+- (a) [section 15A](#DLM6184211) requires the supporting information for the main Appropriation Bill for a financial year to include, for an appropriation or a category within a multi-category appropriation, comparative information for the previous financial year; and
+- (b) that appropriation or category (the **new appropriation or category**) does not directly correspond to an appropriation or category for the previous financial year.
+
+(2) The comparative information for the new appropriation or category must include all comparable expenses or capital expenditure.
+
+(3) The comparative information for the new appropriation or category must also, to the extent practicable,—
+
+- (a) identify each previous appropriation or category that includes comparable expenses or capital expenditure; and
+- (b) identify the amount of comparable expenses or capital expenditure for that previous appropriation or category.
+
+(4) In this section, **comparable expenses or capital expenditure**, in relation to a new appropriation or category, means voted or projected (as applicable) and estimated actual expenses or capital expenditure for a previous appropriation or category that would, if the new appropriation or category had been authorised for the previous financial year, have been within the scope of the new appropriation or category.
+
+<details><summary>Amendment history</summary>
+
+- Section 15B: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184215"></a>
+
+#### 15C End-of-year performance information requirements
+
+(1) The end-of-year performance information details for an appropriation (*see* [section 15A(2)(c)(i)](#DLM6184211)) are—
+
+- (a) a concise explanation of how performance against the appropriation will be assessed; and
+- (b) in the case of a multi-category appropriation, a concise explanation of how performance against each category of the appropriation will be assessed; and
+- (c) who, in accordance with subsection (2), will provide information at the end of the financial year on what has been achieved with the appropriation; and
+- (d) the document in which the end-of-year performance information will be presented to the House of Representatives.
+
+(2) End-of-year performance information on an appropriation must be provided,—
+
+- (a) for a multi-category appropriation, by the appropriation administrator; and
+- (b) for an appropriation described in subsection (3), by the appropriation Minister; and
+- (c) for any other appropriation, by a department, a departmental agency, an Office of Parliament, or a Crown entity.
+
+(3) Subsection (2)(b) applies in respect of an appropriation for non-departmental expenses, or non-departmental capital expenditure, from which resources will be provided to a person or an entity other than a department, a departmental agency, an Office of Parliament, or a Crown entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 15C: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184216"></a>
+
+#### 15D Exemptions from end-of-year performance information requirements for certain categories of expenses and capital expenditure
+
+(1) The Minister may grant an exemption from the end-of-year performance information requirements in respect of an appropriation for departmental output expenses, or a category of departmental output expenses within a multi-category appropriation, if the Minister is satisfied that the appropriation or category relates exclusively to outputs supplied by a department to 1 or more other departments.
+
+(2) The Minister may grant an exemption from the end-of-year performance information requirements in respect of an appropriation for non-departmental expenses or non-departmental capital expenditure, or a category of non-departmental expenses or non-departmental capital expenditure within a multi-category appropriation, if the Minister is satisfied that—
+
+- (a) the appropriation or category is one from which resources will be provided to a person or an entity other than a department, a departmental agency, an Office of Parliament, or a Crown entity; and
+- (b) 1 of the following applies:
+  - (i) key performance information relevant to the appropriation or category will be otherwise readily available to the House of Representatives:
+  - (ii) end-of-year performance information for the appropriation or category is not likely to be informative in the light of the nature of the transaction or causal event giving rise to the expenses or capital expenditure:
+  - (iii) the amount of the annual appropriation (or its annual average equivalent if the appropriation is a multi-year or permanent appropriation) or the projected amount of the expenses or non-departmental capital expenditure in the category (or its annual average equivalent if the category is part of a multi-year or permanent appropriation) is less than $5 million for expenses or less than $15 million for capital expenditure.
+
+(3) An exemption under this section may be granted for 1 or more financial years or until further notice.
+
+(4) The Minister’s reasons for granting an exemption must be included in the supporting information for an Appropriation Bill (*see* [section 15A(2)(c)(ii)](#DLM6184211)).
+
+(5) In subsection (2)(b)(iii),—
+
+**multi-year appropriation** means an appropriation authorised to apply for more than 1 financial year (*see* [section 10](#DLM161293))
+
+**permanent appropriation** means an appropriation authorised by a permanent legislative authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 15D: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184221"></a>
+
+#### 15E Main Appropriation Bill: supporting information relating to capital injections
+
+(1) The supporting information for the main Appropriation Bill must include, for each capital injection authorised for the financial year to which the Appropriation Bill relates,—
+
+- (a) the department to which the capital injection is to be made; and
+- (b) a concise explanation of what the capital injection is to be used for; and
+- (c) the amount of the capital injection.
+
+(2) Subsection (1) does not apply to a capital injection to an intelligence and security department.
+
+<details><summary>Amendment history</summary>
+
+- Section 15E: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184222"></a>
+
+#### 15F Minister may present further supporting information
+
+The Minister may, in addition to the information referred to in [sections 15 to 15E](#DLM161617), include in the supporting information for the main Appropriation Bill any further information that the Minister considers necessary or desirable.
+
+<details><summary>Amendment history</summary>
+
+- Section 15F: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM161621"></a>
 
-#### 16 Supplementary Estimates must be presented with Supplementary Appropriation Bill
+#### 16 Supplementary Estimates and supporting information must be presented with Supplementary Appropriation Bill
 
-The Minister must present to the House of Representatives the Supplementary Estimates on the day of the introduction of an Appropriation Bill that is other than—
+(1) The Minister must present to the House of Representatives the Supplementary Estimates on the day of the introduction of an Appropriation Bill that is other than—
 
-- (a) the first Appropriation Bill for a financial year; or
+- (a) the main Appropriation Bill for a financial year; or
 - (b) an Appropriation Bill that deals only with matters that relate to a previous financial year.
+
+(2) The Minister must also present to the House of Representatives the supporting information referred to in [sections 17A](#DLM6184244) and [17B](#DLM6184251) at the same time that he or she presents the Supplementary Estimates under subsection (1), unless that supporting information is already contained in the Supplementary Estimates.
 
 <details><summary>Amendment history</summary>
 
 - Section 16: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 16 heading: amended, on 1 July 2014, by [section 65(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328589) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 16(1)(a): amended, on 1 July 2014, by [section 65(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328589) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 16(2): inserted, on 1 July 2014, by [section 65(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328589) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -912,18 +1132,80 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 #### 17 Content of Supplementary Estimates
 
-(1) The Supplementary Estimates must,—
+(1) The Supplementary Estimates for a financial year must include—
 
-- (a) if information about an appropriation or department was provided in the Estimates or previous Supplementary Estimates for the same financial year, state any changes to the information about that appropriation or department that—
-  - (i) is required under [section 14](#DLM161614); and
-  - (ii) is contained in those Estimates; or
-- (b) if information about an appropriation or department was not provided in the Estimates or previous Supplementary Estimates for the same financial year, state the information about that appropriation or department that is required under [section 14](#DLM161614).
+- (a) the information specified in [section 14(1)](#DLM161614) for—
+  - (i) each appropriation authorised for that financial year by an Appropriation Act; and
+  - (ii) each appropriation sought in an Appropriation Bill relating to that financial year; and
+- (b) the information specified in [section 14(2)](#DLM161614) for each appropriation authorised by a permanent legislative authority against which it is proposed to incur expenses or capital expenditure in that financial year.
 
-(2) If subsection (1)(b) applies, the Minister must also present the information about the appropriation that is required under [section 15(1)(a) to (c)](#DLM161617).
+(2) The Supplementary Estimates must state,—
+
+- (a) for each department, the responsible Minister for the department; and
+- (b) for each department other than an intelligence and security department, the amount of capital injections authorised to be made to the department for the financial year.
+
+(3) The Minister may, in addition to the information referred to in this section, include in the Supplementary Estimates any further information that the Minister considers necessary or desirable.
 
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 17: replaced, on 1 July 2014, by [section 66](../2013/50-public-finance-amendment-act-2013.md#DLM5328590) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184244"></a>
+
+#### 17A Supplementary Appropriation Bill: supporting information relating to appropriations
+
+(1) The supporting information for a supplementary Appropriation Bill must include,—
+
+- (a) for each new appropriation, the information (excluding comparative information) specified in [section 15A](#DLM6184211); and
+- (b) for each existing appropriation, any change to the information (excluding comparative information) specified in [section 15A](#DLM6184211) that was most recently included in the supporting information for an Appropriation Act in respect of the appropriation.
+
+(2) In this section,—
+
+**comparative information** means the information specified in [section 15A(2)(b) and (3)(c)](#DLM6184211)
+
+**existing appropriation**, in relation to a supplementary Appropriation Bill for a financial year, means an appropriation for which the information specified in [section 15A](#DLM6184211) is included in the supporting information for an Appropriation Act relating to that financial year
+
+**new appropriation**, in relation to a supplementary Appropriation Bill for a financial year, means—
+
+- (a) an appropriation—
+  - (i) that is sought in that Bill; and
+  - (ii) for which the information specified in [section 15A](#DLM6184211) is not included in the supporting information for any Appropriation Act relating to that financial year; or
+- (b) an appropriation—
+  - (i) that is authorised by a permanent legislative authority to incur expenses or capital expenditure; and
+  - (ii) against which it is proposed to incur expenses or capital expenditure in that financial year; and
+  - (iii) for which the information specified in [section 15A](#DLM6184211) is not included in the supporting information for any Appropriation Act relating to that financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 1 July 2014, by [section 66](../2013/50-public-finance-amendment-act-2013.md#DLM5328590) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184251"></a>
+
+#### 17B Supplementary Appropriation Bill: supporting information relating to capital injections
+
+(1) The supporting information for a supplementary Appropriation Bill must include,—
+
+- (a) for each new capital injection, the information specified in [section 15E](#DLM6184221); and
+- (b) for each existing capital injection, any change to the information specified in [section 15E](#DLM6184221) that is included in the supporting information for an Appropriation Act relating to that financial year.
+
+(2) In this section,—
+
+**existing capital injection**, in relation to a supplementary Appropriation Bill and a financial year, means a capital injection for which the information specified in [section 15E](#DLM6184221) is included in the supporting information for an Appropriation Act relating to that financial year
+
+**new capital injection**, in relation to a supplementary Appropriation Bill and a financial year, means a capital injection—
+
+- (a) that is authorised for that financial year; and
+- (b) for which the information specified in [section 15E](#DLM6184221) is not included in the supporting information for any Appropriation Act relating to that financial year.
+
+(3) This section does not apply to a capital injection to an intelligence and security department.
+
+<details><summary>Amendment history</summary>
+
+- Section 17B: inserted, on 1 July 2014, by [section 66](../2013/50-public-finance-amendment-act-2013.md#DLM5328590) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -933,9 +1215,10 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 (1) This section applies if the Minister proposes to significantly change the format or content of—
 
-- (a) the Estimates; or
-- (b) the other supporting information referred to in [section 15](#DLM161617); or
-- (c) the Supplementary Estimates.
+- (a) the Estimates (*see* [section 14](#DLM161614)); or
+- (b) the supporting information for a main Appropriation Bill (*see* [sections 15 to 15E](#DLM161617)); or
+- (c) the Supplementary Estimates (*see* [section 17](#DLM161624)); or
+- (d) the supporting information for a supplementary Appropriation Bill (*see* [sections 17A](#DLM6184244) and [17B](#DLM6184251)).
 
 (2) Before giving effect to the proposal, the Minister must—
 
@@ -947,6 +1230,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 18(1): replaced, on 1 July 2014, by [section 67](../2013/50-public-finance-amendment-act-2013.md#DLM5328604) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -956,9 +1240,10 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 (1) The Secretary may request a department, a departmental agency, or an entity referred to in [section 27(3)(a) to (f)](#DLM162017), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
 
-- (a) the Estimates; and
-- (b) the other supporting information referred to in [section 15](#DLM161617); and
-- (c) the Supplementary Estimates.
+- (a) the Estimates; or
+- (b) the supporting information for a main Appropriation Bill (*see* [sections 15 to 15E](#DLM161617)); or
+- (c) the Supplementary Estimates (*see* [section 17](#DLM161624)); or
+- (d) the supporting information for a supplementary Appropriation Bill (*see* [sections 17A](#DLM6184244) and [17B](#DLM6184251)).
 
 (2) A request under subsection (1)—
 
@@ -967,8 +1252,8 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 (3) If a date is specified under subsection (2)(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives—
 
-- (a) the Estimates or other supporting information referred to in [section 15](#DLM161617); and
-- (b) the Supplementary Estimates.
+- (a) the Estimates and the supporting information for a main Appropriation Bill (*see* [section 13](#DLM161607)); and
+- (b) the Supplementary Estimates and the supporting information for a supplementary Appropriation Bill (*see* [section 16](#DLM161621)).
 
 (4) A department, departmental agency, or entity to whom the request is made must comply with the request.
 
@@ -976,7 +1261,85 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 - Section 19: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 19(1): amended, on 18 July 2013, by [section 12(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326061) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(1)(a): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(1)(b): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(1)(c): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(1)(d): inserted, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(3)(a): replaced, on 1 July 2014, by [section 68(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(3)(b): replaced, on 1 July 2014, by [section 68(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(4): amended, on 18 July 2013, by [section 12(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326061) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+### Reporting on appropriations: end-of-year performance information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184287"></a>
+
+#### 19A Provision of end-of-year performance information other than by Ministers
+
+(1) This section applies to the department, departmental agency, Office of Parliament, or Crown entity (**performance reporter**) most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
+
+(2) As soon as practicable after the end of each financial year, the performance reporter must prepare the information that is required by [section 19C](#DLM6184290).
+
+(3) Not later than 15 working days after the performance reporter receives an audit report on the information under [section 45D](#DLM162497) of this Act or [section 156](../2004/115-crown-entities-act-2004.md#DLM330558) of the Crown Entities Act 2004 (as applicable),—
+
+- (a) the performance reporter must, unless the performance reporter is the appropriation administrator, provide the information and the audit report to the appropriation administrator; and
+- (b) the appropriation administrator must provide the information and the audit report to the appropriation Minister; and
+- (c) the appropriation Minister must ensure that the information and the audit report are presented to the House of Representatives in the document most recently specified for that purpose in the supporting information for an Appropriation Act.
+
+(4) If Parliament is not in session, subsection (3)(c) does not apply, but the appropriation Minister must ensure that, as soon as possible after the commencement of the next session of Parliament, the information and the audit report are presented to the House of Representatives in the document most recently specified for that purpose in the supporting information for an Appropriation Act.
+
+(5) The performance reporter must ensure that the information is published as soon as practicable after the information is presented to the House of Representatives, or, if subsection (4) applies, not later than 15 working days after receiving the audit report.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184289"></a>
+
+#### 19B Provision of end-of-year performance information by Ministers
+
+(1) This section applies to the appropriation Minister most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
+
+(2) Within 4 months after the end of the financial year, the appropriation Minister must—
+
+- (a) prepare the information that is required by [section 19C](#DLM6184290); and
+- (b) ensure that the information is presented to the House of Representatives in the document most recently specified for that purpose in the supporting information for an Appropriation Act.
+
+(3) If Parliament is not in session, subsection (2)(b) does not apply, but the appropriation Minister must ensure that, as soon as possible after the commencement of the next session of Parliament, the information is presented to the House of Representatives in the document most recently specified for that purpose in the supporting information for an Appropriation Act.
+
+(4) The appropriation Minister must ensure that the information is published as soon as practicable after the information is presented to the House of Representatives, or, if subsection (3) applies, not later than 4 months after the end of the financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 19B: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184290"></a>
+
+#### 19C Requirements for end-of-year performance information
+
+(1) The end-of-year performance information for an appropriation must include the following:
+
+- (a) an assessment of what has been achieved with the appropriation in the financial year; and
+- (b) a comparison of the actual expenses or capital expenditure incurred in relation to the appropriation in the financial year with the expenses or capital expenditure that were appropriated or forecast to be incurred.
+
+(2) In the case of a multi-category appropriation, subsection (1)(a) and (b) must be read as if the references in those paragraphs to an appropriation included a reference to each category of expenses or capital expenditure within that appropriation.
+
+(3) The end-of-year performance information for an appropriation must be prepared in accordance with generally accepted accounting practice, to the extent that the information is of a form or nature for which provision is made in financial reporting standards that form part of generally accepted accounting practice.
+
+<details><summary>Amendment history</summary>
+
+- Section 19C: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1030,15 +1393,18 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 (1) Except as agreed between the Minister and the responsible Minister for a department, the department must not retain any operating surplus that results from its activities.
 
-(2) The reported net asset holding of a department may increase as a result of a remeasurement without further authority than this section.
+(2) *\[Repealed\]*
 
-(3) The amount of net asset holding in a department must not exceed the most recent projected balance of net assets for that department at the end of the financial year, as set out in an Appropriation Act in accordance with [section 23(1)(c)](#DLM161640).
+(3) *\[Repealed\]*
 
-(4) Subsection (3) is subject to subsections (1) and (2).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 22: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 22(2): repealed, on 1 July 2014, by [section 70](../2013/50-public-finance-amendment-act-2013.md#DLM5328612) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 22(3): repealed, on 1 July 2014, by [section 70](../2013/50-public-finance-amendment-act-2013.md#DLM5328612) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 22(4): repealed, on 1 July 2014, by [section 70](../2013/50-public-finance-amendment-act-2013.md#DLM5328612) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1046,36 +1412,26 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 #### 23 Net assets of departments must be confirmed
 
-(1) Each Appropriation Bill that is introduced before the end of the financial year to which the Bill relates must include a schedule that shows for each department (other than an intelligence and security department)—
-
-- (a) either of the following:
-  - (i) the most recently audited amount of net assets; or
-  - (ii) the most recently projected amount of net assets at the start of that financial year to which the appropriations sought in that Bill apply; and
-- (b) projected movements in net assets during that financial year; and
-- (c) the projected balance of net assets at the end of that financial year.
-
-(2) The projected movements in net assets referred to in subsection (1)(b) must include as separate items—
-
-- (a) any projected capital injections and withdrawals; and
-- (b) any surpluses projected to be retained in accordance with [section 22(1)](#DLM161638).
-
 <details><summary>Amendment history</summary>
 
-- Section 23: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 23: repealed, on 1 July 2014, by [section 71](../2013/50-public-finance-amendment-act-2013.md#DLM5328613) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM161643"></a>
 
 #### 24 Movements within departmental statement of financial position
 
-(1) A department may, without further appropriation than this section, use the proceeds of the sale or disposal of any of its assets, together with any working capital held by it, to purchase or develop assets.
+(1) A department other than an intelligence and security department may, without further appropriation than this section, use the proceeds of the sale or disposal of any of its assets, together with any working capital held by it, to purchase or develop assets.
 
 (2) A department may, without further authority than this section, use the proceeds of the sale or disposal of its assets, together with any working capital held by it, to pay its liabilities.
 
 <details><summary>Amendment history</summary>
 
 - Section 24: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 24(1): amended, on 1 July 2014, by [section 72](../2013/50-public-finance-amendment-act-2013.md#DLM5328614) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1108,13 +1464,34 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 </details>
 
+<a id="DLM6184504"></a>
+
+#### 25A Capital injections may be made in emergencies
+
+(1) The Minister may approve a capital injection to meet an emergency or disaster described in [section 25(1)](#DLM161646).
+
+(2) A capital injection approved under subsection (1) may be made despite not being authorised under an Appropriation Act and despite [section 12A](#DLM6183328).
+
+(3) A statement about any capital injection made under subsection (2) in any financial year that has not been authorised in an Appropriation Act (other than a capital injection to an intelligence and security department) must be included in—
+
+- (a) the annual financial statements of the Government; and
+- (b) an Appropriation Bill for confirmation by Parliament.
+
+(4) Subsection (3) does not limit the validity of any capital injection made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 1 July 2014, by [section 73](../2013/50-public-finance-amendment-act-2013.md#DLM5328615) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
 <a id="DLM161649"></a>
 
 #### 26 Minister may determine terms and conditions of capital injections
 
 (1) The Minister, after consultation with the Minister responsible for an entity, may—
 
-- (a) determine the terms and conditions under which any capital injection authorised by an appropriation under [section 7(1)(e)](#DLM161267) or any other authority is to be made to that entity; and
+- (a) determine the terms and conditions under which any capital injection authorised by an appropriation under [section 7A(1)(e)](#DLM6183316) or any other authority is to be made to that entity; and
 - (b) vary those terms and conditions at any time.
 
 (2) However, subsection (1)(b) does not apply in respect of a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986.
@@ -1122,6 +1499,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26(1)(a): amended, on 1 July 2014, by [section 74](../2013/50-public-finance-amendment-act-2013.md#DLM5328617) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1188,23 +1566,50 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 </details>
 
+<a id="DLM6184510"></a>
+
+#### 26CA Capital injections made without authority or approval require validation by Parliament
+
+(1) The making of a capital injection without authority under an Appropriation Act or approval under [section 25A](#DLM6184504) is unlawful, unless it is validated by Parliament in an Appropriation Act.
+
+(2) The Minister must, on the introduction of any Appropriation Bill that seeks validation by Parliament of any capital injection made without authority under an Appropriation Act or approval under [section 25A](#DLM6184504), present to the House of Representatives a report that sets out—
+
+- (a) the amount of each capital injection so made; and
+- (b) an explanation by the responsible Minister for the department to which the capital injection was made.
+
+(3) This section does not apply to a capital injection to an intelligence and security department.
+
+<details><summary>Amendment history</summary>
+
+- Section 26CA: inserted, on 1 July 2014, by [section 75](../2013/50-public-finance-amendment-act-2013.md#DLM5328618) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
 <a id="DLM161658"></a>
 
-#### 26D Reporting requirements in relation to expenses or capital expenditure incurred in excess of, or without, appropriation
+#### 26D Reporting requirements in relation to expenses or capital expenditure incurred in excess of, or without, appropriation and capital injections made in excess of, or without, authorisation
 
-(1) This section applies to any expenses or capital expenditure—
+(1) This section applies to—
 
-- (a) that has been incurred without appropriation; or
-- (b) that has been incurred in excess of an existing appropriation.
+- (a) any expenses that have, or capital expenditure that has, been incurred—
+  - (i) without appropriation or other authority; or
+  - (ii) in excess of an existing appropriation or other authority; and
+- (b) any capital injection (other than a capital injection to an intelligence and security department) that has been made—
+  - (i) without authority under an Appropriation Act or approval under [section 25A](#DLM6184504); or
+  - (ii) in excess of an existing authority under an Appropriation Act or an existing approval under [section 25A](#DLM6184504).
 
-(2) A statement that relates to any expenses or capital expenditure to which this section applies must be included in—
+(2) A statement that relates to any expenses, capital expenditure, or capital injection to which this section applies must be included in—
 
 - (a) the annual financial statements of the Government for the financial year; and
-- (b) the annual financial statements of the administering department for the financial year in accordance with [section 45B(2)(d)](#DLM162492).
+- (b) the annual report of the administering department for the financial year in accordance with [section 45A(c) and (e)](#DLM162489).
 
 <details><summary>Amendment history</summary>
 
 - Section 26D: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26D heading: amended, on 1 July 2014, by [section 76(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328620) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 26D(1): replaced, on 1 July 2014, by [section 76(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328620) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 26D(2): amended, on 1 July 2014, by [section 76(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328620) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 26D(2)(b): replaced, on 1 July 2014, by [section 76(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328620) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1224,21 +1629,25 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 - (a) an estimate of expenses and capital expenditure to be incurred for—
   - (i) each proposed appropriation; and
-  - (ii) each class of outputs within an appropriation; and
-- (b) the projected balance of net assets (in terms of [section 23(1)(c)](#DLM161640)); and
-- (c) the revenue of the Office (including the revenue associated with each proposed expenses appropriation and each output class).
+  - (ii) each proposed category of expenses or non-departmental capital expenditure within a multi-category appropriation; and
+- (b) the revenue of the Office (including the revenue associated with each proposed expenses appropriation and each proposed category of expenses within a multi-category appropriation).
 
-(2) The House of Representatives, after considering the information provided under subsection (1), may for each Office of Parliament commend to the Governor-General, by way of an address, the estimates for each of the matters set out in subsection (1)(a) to (c).
+(2) Before an authorisation for a capital injection to be made to an Office of Parliament may be included in an Appropriation Bill for a financial year, the chief executive of the Office concerned must submit to the House of Representatives the amount of the proposed capital injection.
 
-(3) The House of Representatives may, in that address, request that the estimates referred to in subsection (2) be included as a Vote in an Appropriation Bill for that year.
+(3) The House of Representatives, after considering the information provided under subsections (1) and (2), may for each Office of Parliament commend to the Governor-General, by way of an address,—
 
-(4) If that Vote is included in an Appropriation Bill for that year, this Part applies, with all necessary modifications, as if references to a department were references to an Office of Parliament.
+- (a) the estimates referred to in subsection (1)(a); and
+- (b) the capital injection referred to in subsection (2).
 
-(5) An alteration to a Vote administered by an Office of Parliament during a financial year is subject to the provisions of this section.
+(4) The House of Representatives may, in that address, request that the estimates be included as a Vote, and the capital injection be authorised, in an Appropriation Bill for that year.
+
+(5) If the Vote or authorisation is included in an Appropriation Bill for that year, this Part applies, with all necessary modifications, as if references to a department were references to an Office of Parliament.
+
+(6) An alteration to the Vote or authorisation during that year is subject to the provisions of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 26E: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26E: replaced, on 1 July 2014, by section 77 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1898,8 +2307,8 @@ The Minister may arrange for the following to be published in advance of their b
 - (b) include the forecast financial statements prepared under [section 26Q](#DLM161692), for comparison with the actual financial statements; and
 - (c) include, in addition to those financial statements required by generally accepted accounting practice,—
   - (i) a statement of borrowings that reflects the borrowing activities for that year, including budgeted figures for that year and comparative actual figures for the previous financial year:
-  - (ii) a statement of unappropriated expenses and capital expenditure:
-  - (iii) a statement of emergency expenses and capital expenditure incurred under [section 25](#DLM161646):
+  - (ii) a statement of unappropriated expenses and capital expenditure and unauthorised capital injections (excluding any capital injection to an intelligence and security department):
+  - (iii) a statement of emergency expenses and capital expenditure incurred under [section 25](#DLM161646) and emergency capital injections (excluding any capital injection to an intelligence and security department) made under [section 25A](#DLM6184504):
   - (iv) a statement of trust money administered by departments and Offices of Parliament:
   - (v) any additional information and explanations needed to fairly reflect the consolidated financial operations of the Government reporting entity for the financial year and its consolidated financial position at the end of that year.
 
@@ -1919,6 +2328,8 @@ The Minister may arrange for the following to be published in advance of their b
 <details><summary>Amendment history</summary>
 
 - Section 27: substituted, on 25 January 2005, by [section 9](../2004/113-public-finance-amendment-act-2004.md#DLM328407) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 27(2)(c)(ii): replaced, on 1 July 2014, by [section 78](../2013/50-public-finance-amendment-act-2013.md#DLM5328623) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 27(2)(c)(iii): replaced, on 1 July 2014, by [section 78](../2013/50-public-finance-amendment-act-2013.md#DLM5328623) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(ab): inserted, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(b): replaced, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(ba): inserted, on 30 June 2012, by [section 8](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538221) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -2111,31 +2522,13 @@ For the purposes of this Act, the Government reporting entity is a public entity
 
 #### 32A Additional reports in relation to non-departmental appropriations
 
-(1) This section applies if, in any financial year, an Appropriation Act—
-
-- (a) lists an appropriation or a class of outputs within an appropriation for which expenses or capital expenditure are to be incurred other than by departments or Offices of Parliament; and
-- (b) states that the appropriation or class of outputs is, in whole or part, subject to this section.
-
-(2) The Minister responsible for each appropriation or class of outputs must, within 3 months of the end of that financial year, prepare and present to the House of Representatives a report that complies with subsection (3).
-
-(3) The report must include—
-
-- (a) a statement of service performance prepared in accordance with generally accepted accounting practice in relation to that appropriation or class of outputs that compares the service performance that was achieved with the service performance that was forecast to be achieved; or
-- (b) if the type and scope of the appropriation is such that a statement of service performance is inappropriate, a statement of the results produced or achieved in relation to that appropriation that compares those results with the results that were forecast to be produced or achieved from the expenses or capital expenditure.
-
-(4) The report must also compare the actual expenses or capital expenditure incurred in relation to that appropriation or class of outputs with the expenses or capital expenditure that were appropriated or forecast to be incurred.
-
-(5) Despite subsection (3), the report does not need to include a statement of service performance in relation to a part of an appropriation or a class of outputs on which another entity is required to report in its statement of service performance if an Appropriation Act that lists the appropriation or class of outputs so provides.
-
-(6) The Minister responsible for the appropriation or class of outputs must arrange for the report to be published if he or she is requested to do so by the Minister.
-
-1989 No 44 [s 32A](#DLM162073)
-
 <details><summary>Amendment history</summary>
 
-- Section 32A: substituted, on 25 January 2005, by [section 15](../2004/113-public-finance-amendment-act-2004.md#DLM328418) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 32A: repealed, on 1 July 2014, by [section 79](../2013/50-public-finance-amendment-act-2013.md#DLM5328624) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162077"></a>
 
@@ -2260,107 +2653,135 @@ The chief executive of a department is responsible for—
 
 </details>
 
-### Reporting requirements—Information on future operating intentions
+### Reporting requirements: information on strategic intentions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Heading: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162408"></a>
 
-#### 38 Departments must provide information on future operating intentions
+#### 38 Departments must provide information on strategic intentions
 
-(1) A department must, before the start of each financial year and not later than the date specified by its responsible Minister, provide information on the department's future operating intentions.
+(1) A department must provide to its responsible Minister—
 
-(2) The information must relate to the forthcoming financial year and, for the purposes of [section 40](#DLM162418), to at least the next 2 financial years.
+- (a) information on the department’s strategic intentions that complies with this section and [section 40](#DLM162418); and
+- (b) a statement of responsibility for the information, signed by the department’s chief executive.
 
-(3) However, if the Government has announced that the department is to be disestablished or significantly restructured during the period referred to in subsection (2), the department may, with the agreement of its responsible Minister and the Minister, provide information under subsection (1) for a lesser period.
+(2) The information—
 
-(4) The department must provide the information to its responsible Minister who must forward a copy of it to,—
+- (a) must relate to the forthcoming financial year and at least the following 3 financial years; and
+- (b) may also relate to the remainder of the current financial year.
 
-- (a) in the case of an intelligence and security department, the members of the Intelligence and Security Committee established under the [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) as soon as practicable after the introduction of the first Appropriation Bill that relates to the financial year; or
-- (b) in the case of any other department, the Minister in time for him or her to present the information, as required by [section 39](#DLM162412).
+(3) The information must identify the period to which it relates.
+
+(4) The department must provide the information—
+
+- (a) at least once in every 3-year period, unless the Minister has granted an extension of time under [section 41](#DLM162420); and
+- (b) in the case of a new department, as soon as practicable, but not later than 6 months, after the date on which the department is established; and
+- (c) if there has been a significant change in the nature or scope of the department's functions, as soon as practicable, but not later than 6 months, after that change.
+
+(5) Despite subsection (4)(a), the department must comply with subsection (1) as soon as practicable if the information most recently provided by the department under this section—
+
+- (a) becomes out of date because of a material change in the department's strategic intentions; or
+- (b) is otherwise false or misleading in a material particular.
 
 <details><summary>Amendment history</summary>
 
-- Section 38: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 38: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184530"></a>
+
+#### 38A Responsible Minister may require department to provide information on strategic intentions at any time
+
+(1) A department's responsible Minister may, if that Minister considers it necessary or desirable, require the department to provide new information on strategic intentions at any time.
+
+(2) Information on strategic intentions provided under this section must comply with [sections 38](#DLM162408) and [40](#DLM162418).
+
+(3) The responsible Minister may require the information to relate to the remainder of the current financial year in addition to the forthcoming financial year and at least the following 3 financial years.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162412"></a>
 
-#### 39 Obligation to present and publish information on future operating intentions
+#### 39 Obligation to publish and present information on strategic intentions
 
-(1) The Minister must present the information for each department (other than an intelligence and security department) to the House of Representatives immediately after he or she has delivered the Budget for the financial year to which the information relates, or at any time prior to that time on the same day.
+(1) A department must, as soon as practicable after providing information on its strategic intentions to its responsible Minister, publish the information on an Internet site maintained by or on behalf of the department.
 
-(2) The information presented under subsection (1) must—
+(2) However, the department must not publish the information—
 
-- (a) be taken to have been presented by the responsible Minister concerned; and
-- (b) be accompanied by—
-  - (i) a statement signed by the responsible Minister stating that the information is consistent with the policies and performance expectations of the Government; and
-  - (ii) if [section 38(3)](#DLM162408) applies, the explanation of the responsible Minister as to why the information was not presented for the period referred to in section 38(2).
+- (a) in the period of 3 months before the Minister delivers the Budget for the first full financial year to which the information relates; or
+- (b) if the Minister gives less than 3 months' notice of the day on which he or she will deliver that Budget, in the period commencing on the day on which the Minister gives that notice and ending when the Minister delivers the Budget.
 
-(3) As soon as practicable after the information is presented under subsection (1), the department concerned must publish the information in accordance with the manner (if any)—
+(3) In the case of information provided by an intelligence and security department, the responsible Minister must forward a copy of the information, as soon as practicable after receiving it, to the members of the Intelligence and Security Committee established under the [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md).
 
-- (a) prescribed by regulations made under this Act; or
-- (b) specified in instructions issued under this Act.
+(4) In the case of information provided by any other department, the responsible Minister (or the Minister referred to in subsection (6), if applicable) must present the information to the House of Representatives—
+
+- (a) in the same document as the department's annual report for the financial year before the first full financial year to which the information relates; or
+- (b) in any other document, in which case the information must be presented as soon as practicable after the responsible Minister receives it and not later than the date on which the annual report described in paragraph (a) is presented.
+
+(5) However, the responsible Minister (or the Minister referred to in subsection (6), if applicable) must not present the information to the House of Representatives in the period described in subsection (2).
+
+(6) A Minister other than the responsible Minister may present the information to the House of Representatives if—
+
+- (a) the information is presented in a document that includes other information; and
+- (b) that other Minister is responsible for presenting that other information.
+
+(7) Information presented to the House of Representatives under subsection (4) must be accompanied by a statement signed by the responsible Minister stating,—
+
+- (a) in the case of the Office of the Clerk of the House of Representatives or the Parliamentary Service, that the information is consistent with the policies and performance expectations of the responsible Minister; or
+- (b) in the case of any other department, that the information is consistent with the policies and performance expectations of the Government.
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 39(1): amended, on 25 February 2012, by [section 7](../2012/17-public-finance-amendment-act-2012.md#DLM4014910) of the Public Finance Amendment Act 2012 (2012 No 17).
+- Section 39: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162418"></a>
 
-#### 40 Requirements for information on future operating intentions
+#### 40 Requirements for information on strategic intentions
 
-The information required under [section 38](#DLM162408) must set out and explain for the period to which it relates—
+(1) The information required under [section 38](#DLM162408) must, for the period to which it relates, set out the strategic objectives that the department intends to achieve or contribute to (**strategic intentions**).
 
-- (a) the nature and scope of the department's functions and intended operations; and
-- (b) the specific impacts, outcomes, or objectives that the department seeks to achieve or to contribute to through its operations; and
-- (c) how the department intends to—
-  - (i) perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives; and
-  - (ii) effectively manage those functions and operations within a changeable operating environment; and
-- (d) the main measures and standards that the department intends to use to assess and report on matters relating to the department's future performance, including, without limitation, the following matters:
-  - (i) the impacts, outcomes, or objectives achieved or contributed to by the department (including possible unintended impacts or negative outcomes):
-  - (ii) the cost-effectiveness of the interventions that the department delivers or administers:
-  - (iii) the department's organisational health and capability to perform its functions and conduct its operations effectively; and
-- (e) any other matters that—
-  - (i) are reasonably necessary to achieve an understanding of the department's operating intentions and direction; or
+(2) The information must also, for the period to which it relates,—
+
+- (a) explain the nature and scope of the department's functions and intended operations; and
+- (b) identify any departmental agencies hosted by the department; and
+- (c) explain how the department intends to manage its functions and operations to meet its strategic intentions; and
+- (d) set out and explain any other matters that—
+  - (i) are reasonably necessary to achieve an understanding of the department's strategic intentions and capability; or
   - (ii) may be specified by the Minister or the responsible Minister for the purposes of subparagraph (i).
 
 <details><summary>Amendment history</summary>
 
-- Section 40: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 40: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162420"></a>
 
-#### 41 Extra information required for first financial year
+#### 41 Minister may grant extension of time for, or waive, requirement to provide information on strategic intentions
 
-(1) The information required under [section 38](#DLM162408) must include, for the first financial year of the period to which it relates,—
+(1) If a department is likely to have a significant change in the nature or scope of its functions, the Minister may grant the department an extension, of up to 1 year, of the period specified in [section 38(4)(a)](#DLM162408).
 
-- (a) forecast financial statements for the department that have been prepared in accordance with generally accepted accounting practice; and
-- (b) a statement of all significant assumptions underlying the forecast financial statements; and
-- (c) any other information or explanations needed to fairly reflect the department's forecast financial operations and financial position; and
-- (d) comparative budgeted and estimated actual figures for the previous financial year for the forecast financial statements; and
-- (e) a statement of forecast service performance that—
-  - (i) describes each class of outputs the department proposes to supply during the financial year; and
-  - (ii) includes measures and forecast standards of output delivery for each class of outputs; and
-  - (iii) identifies the expected revenue to be earned and the proposed output expenses to be incurred for each class of outputs; and
-  - (iv) has been prepared in accordance with generally accepted accounting practice; and
-- (f) any other measures and standards necessary to assess the department's performance at the end of the financial year.
+(2) However, the Minister must not grant an extension unless the Minister is satisfied that the extension will enable the department to improve the quality of the information on strategic intentions that the department provides to its responsible Minister.
 
-(2) The information for each class of outputs that is included in a statement of forecast service performance in accordance with subsection (1)(e) must be agreed by the Minister responsible for the appropriation that includes that class of outputs.
+(3) If a department is likely to be disestablished, the Minister may grant the department a waiver of the requirements in [section 38](#DLM162408).
+
+(4) As soon as practicable after granting an extension or a waiver, the Minister must present to the House of Representatives notice of the extension or waiver and the Minister's reasons for granting it.
 
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 41: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2476,23 +2897,13 @@ The information required under [section 38](#DLM162408) must set out and explain
 
 #### 42 Information on future operating intentions must include statement of responsibility
 
-(1) The information required under [section 38](#DLM162408) must also include a statement of responsibility that is—
-
-- (a) signed by the department's chief executive; and
-- (b) countersigned by the department's chief financial officer.
-
-(2) The statement of responsibility must comprise—
-
-- (a) a statement of the chief executive's responsibility for the information; and
-- (b) a statement that certifies that the information is consistent with—
-  - (i) existing appropriations; and
-  - (ii) the appropriations set out in the first Appropriation Bill that relates to the financial year in question.
-
 <details><summary>Amendment history</summary>
 
-- Section 42: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 42: repealed, on 1 July 2014, by [section 81](../2013/50-public-finance-amendment-act-2013.md#DLM5328633) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 ### Reporting requirements—Annual reports
 
@@ -2582,27 +2993,29 @@ The information required under [section 38](#DLM162408) must set out and explain
 
 <a id="DLM162486"></a>
 
-#### 45 Contents of departmental annual report
+#### 45 Contents of annual report of department
 
-(1) A department's annual report must contain the following information in respect of the financial year to which it relates:
+(1) The annual report of a department must provide the information that is necessary to enable an informed assessment to be made of the department's performance during the financial year, including how well the department is managing the resources it controls.
 
-- (a) information on operations that complies with subsection (2); and
-- (b) a statement of service performance in accordance with [section 45A](#DLM162489); and
-- (c) the annual financial statements for the department in accordance with [section 45B](#DLM162492); and
-- (d) the statement of responsibility in accordance with [section 45C](#DLM162495); and
-- (e) the audit report provided under [section 45D](#DLM162497); and
-- (f) any other matters that relate to or affect the department's operations that the department is required, has undertaken, or wishes to report on in its annual report.
+(2) The annual report of a department must contain the following information in respect of the financial year to which it relates:
 
-(2) The annual report must provide the information that is necessary to enable an informed assessment to be made of the department's performance during the financial year (including an assessment against the intentions, measures, and standards set out at the start of the financial year in the information on the department's future operating intentions in accordance with [sections 40](#DLM162418) and [41](#DLM162420)).
+- (a) an assessment of the department's operations (excluding operations on which any departmental agency hosted by the department is required to report under [section 43A](#DLM5467966)); and
+- (b) an assessment of the department's progress in relation to its strategic intentions; and
+- (c) information about the department's management of its organisational health and capability; and
+- (d) statements of expenses and capital expenditure for the department that comply with [section 45A](#DLM162489); and
+- (e) annual financial statements for the department that comply with [section 45B](#DLM162492); and
+- (f) a statement of responsibility that complies with [section 45C](#DLM162495); and
+- (g) any other matters that relate to or affect the department's operations that the department is required, has undertaken, or wishes to report on in its annual report.
 
-(2A) However, a department's annual report need not include information that any departmental agency hosted by the department is required to include in its annual report under [section 45AA](#DLM5467980).
+(3) The annual report of a department must also contain, in respect of the financial year after the financial year to which the annual report relates, forecast financial statements for the department that comply with [section 45BA](#DLM6184551).
 
-(3) The annual report must be dated and signed on behalf of the department by its chief executive.
+(4) The annual report of a department must identify any departmental agencies hosted by the department.
+
+(5) The annual report must be dated and signed on behalf of the department by its chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Section 45: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 45(2A): inserted, on 18 July 2013, by [section 26](../2013/50-public-finance-amendment-act-2013.md#DLM5326088) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45: replaced, on 1 July 2014, by [section 82](../2013/50-public-finance-amendment-act-2013.md#DLM5328634) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2613,7 +3026,7 @@ The information required under [section 38](#DLM162408) must set out and explain
 (1) The annual report of a departmental agency must contain the following information in respect of the financial year to which it relates:
 
 - (a) an assessment of the departmental agency's operations; and
-- (b) an assessment of the departmental agency's progress in relation to any of the host department's future operating intentions that are relevant to the departmental agency; and
+- (b) an assessment of the departmental agency's progress in relation to any of the host department's strategic intentions that are relevant to the departmental agency; and
 - (c) information about the departmental agency's management of its organisational health and capability; and
 - (d) any other matters that relate to or affect the departmental agency's operations that the departmental agency is required, has undertaken, or wishes to report on in its annual report.
 
@@ -2624,24 +3037,27 @@ The information required under [section 38](#DLM162408) must set out and explain
 <details><summary>Amendment history</summary>
 
 - Section 45AA: inserted, on 18 July 2013, by [section 27](../2013/50-public-finance-amendment-act-2013.md#DLM5326089) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45AA(1)(b): amended, on 1 July 2014, by [section 83](../2013/50-public-finance-amendment-act-2013.md#DLM5328636) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162489"></a>
 
-#### 45A Statement of service performance
+#### 45A Statements of expenses and capital expenditure
 
-A department's statement of service performance must—
+A department's annual report must include—
 
-- (a) be prepared in accordance with generally accepted accounting practice; and
-- (b) describe each class of outputs supplied by the department during the financial year; and
-- (c) include, for each class of outputs,—
-  - (i) the standards of delivery performance achieved by the department, as compared with the forecast standards included in the department's statement of forecast service performance at the start of the financial year; and
-  - (ii) the actual revenue earned and output expenses incurred, as compared with the expected revenues and proposed output expenses included in the department's statement of forecast service performance at the start of the financial year.
+- (a) a statement of the budgeted and actual expenses and capital expenditure incurred against—
+  - (i) each appropriation administered by the department; and
+  - (ii) each category of expenses or non-departmental capital expenditure included in a multi-category appropriation administered by the department; and
+- (b) for each appropriation administered by the department, details of the document in which the end-of-year performance information for the appropriation for the previous financial year (if required) is presented to the House of Representatives; and
+- (c) a statement of expenses and capital expenditure incurred without appropriation or other authority, or in excess of an existing appropriation or other authority, in relation to the activities of, or appropriations administered by, the department, together with an explanation of the reasons for the unappropriated expenses and capital expenditure; and
+- (d) a statement of the amount of any capital injection authorised, under an Appropriation Act, to be made to the department compared with the actual amount of any capital injection made to the department; and
+- (e) a statement of any capital injection made to the department without authority, or in excess of an existing authority, under an Appropriation Act, together with an explanation of the reasons for the unauthorised capital injection.
 
 <details><summary>Amendment history</summary>
 
-- Section 45A: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45A: replaced, on 1 July 2014, by [section 84](../2013/50-public-finance-amendment-act-2013.md#DLM5328637) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2654,15 +3070,33 @@ A department's statement of service performance must—
 (2) In addition to the financial statements required by generally accepted accounting practice, a department's annual financial statements must include—
 
 - (a) any other information or explanations needed to fairly reflect the department's financial operations and financial position; and
-- (b) the forecast financial statements prepared at the start of the financial year, for comparison with the actual financial statements; and
-- (c) a statement of actual expenses and capital expenditure incurred against—
-  - (i) each appropriation administered by the department; and
-  - (ii) each class of outputs included in each output expense appropriation; and
-- (d) a statement of unappropriated expenses and capital expenditure incurred in relation to the activities of, or appropriations administered by, the department, together with an explanation of the reasons for the unappropriated expenses and capital expenditure.
+- (b) the forecast financial statements prepared at the start of the financial year, for comparison with the actual financial statements.
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 45B: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45B(2)(b): amended, on 1 July 2014, by [section 85(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45B(2)(c): repealed, on 1 July 2014, by [section 85(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45B(2)(d): repealed, on 1 July 2014, by [section 85(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6184551"></a>
+
+#### 45BA Forecast financial statements
+
+(1) A department's forecast financial statements must be prepared in accordance with generally accepted accounting practice.
+
+(2) In addition to what is required by generally accepted accounting practice, a department's forecast financial statements must include—
+
+- (a) a statement of all significant assumptions underlying the forecast financial statements; and
+- (b) any other information or explanations needed to fairly reflect the forecast financial operations and financial position of the department.
+
+<details><summary>Amendment history</summary>
+
+- Section 45BA: inserted, on 1 July 2014, by [section 86](../2013/50-public-finance-amendment-act-2013.md#DLM5328640) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2670,20 +3104,26 @@ A department's statement of service performance must—
 
 #### 45C Statement of responsibility
 
-(1) The statement of responsibility must include—
+(1) A statement of responsibility relating to the annual report of a department must include—
 
-- (a) a statement of the responsibility of the department's chief executive for the preparation of the financial statements and statement of service performance, and for the judgments made in them; and
-- (b) a statement of the responsibility of the department's chief executive for establishing a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting; and
-- (c) a statement that, in the opinion of the department's chief executive, the financial statements and statement of service performance fairly reflect the financial position and operations of the department for the reporting period.
+- (a) a statement of the responsibility of the department's chief executive for the preparation of the financial statements, and statements of expenses and capital expenditure, and for the judgements expressed in them; and
+- (b) a statement of the responsibility of the department's chief executive for having in place a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting; and
+- (c) a statement of the responsibility of the department's chief executive for ensuring that end-of-year performance information on each appropriation administered by the department is provided in accordance with [sections 19A to 19C](#DLM6184287), whether or not that information is included in the annual report; and
+- (d) a statement of the responsibility of the department's chief executive for the accuracy of any end-of-year performance information prepared by the department (*see* [section 19A](#DLM6184287)), whether or not that information is included in the annual report; and
+- (e) a statement that, in the opinion of the department's chief executive,—
+  - (i) the financial statements fairly reflect the financial position and operations of the department for the reporting period; and
+  - (ii) the forecast financial statements fairly reflect the forecast financial position and operations of the department for the financial year to which the forecast financial statements relate.
 
-(2) The statement of responsibility must be—
+(2) A statement of responsibility for the annual report of a departmental agency must include—
 
-- (a) signed by the department's chief executive; and
-- (b) countersigned by the department's chief financial officer.
+- (a) a statement that, in the opinion of the chief executive of the departmental agency, the annual report fairly reflects the operations, progress, and organisational health and capability of the departmental agency; and
+- (b) a statement of the responsibility of the departmental agency's chief executive for the accuracy of any end-of-year performance information prepared by the departmental agency (*see*  [section 19A](#DLM6184287)), whether or not that information is included in the annual report.
+
+(3) A statement of responsibility must be signed by the chief executive of the department or departmental agency (as applicable).
 
 <details><summary>Amendment history</summary>
 
-- Section 45C: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45C: replaced, on 1 July 2014, by [section 87](../2013/50-public-finance-amendment-act-2013.md#DLM5328642) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2693,17 +3133,23 @@ A department's statement of service performance must—
 
 (1) A department must forward to the Auditor-General—
 
-- (a) its annual financial statements, statement of service performance, and any other information that the Auditor-General has agreed, or is required, to audit within 2 months after the end of each financial year; and
+- (a) its annual financial statements, statements of expenses and capital expenditure, and any other information that the Auditor-General has agreed, or is required, to audit within 2 months after the end of each financial year; and
 - (b) its annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
+
+(1A) The department or departmental agency most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year must, within 2 months after the end of that financial year, forward that information to the Auditor-General.
 
 (2) The Auditor-General must—
 
-- (a) audit the statements referred to in subsection (1)(a); and
-- (b) provide an audit report on them to the department within 3 months after the end of each financial year.
+- (a) audit the statements referred to in subsection (1)(a) and the information referred to in subsections (1)(a) and (1A); and
+- (b) provide an audit report on them to the department or departmental agency (as the case may be) within 3 months after the end of each financial year.
 
 <details><summary>Amendment history</summary>
 
 - Section 45D: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45D(1)(a): amended, on 1 July 2014, by [section 88(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45D(1A): inserted, on 1 July 2014, by [section 88(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45D(2)(a): amended, on 1 July 2014, by [section 88(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45D(2)(b): amended, on 1 July 2014, by [section 88(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2721,24 +3167,29 @@ A department's statement of service performance must—
 
 (1) This Part applies to an intelligence and security department, subject to subsection (2) and with the following (and any other necessary) modifications:
 
-- (a) [section 40](#DLM162418) must be read as if section 40(e)(ii) did not include a reference to the Minister; and
-- (b) [sections 41](#DLM162420) and [45B(1) and (2)(a) and (b)](#DLM162492) must be read as if those sections referred to the forecast or actual financial statements, prepared in accordance with generally accepted accounting practice, that, in the opinion of the responsible Minister, will fairly reflect the department's forecast or actual financial operations and financial position for that financial year; and
+- (a) [section 40](#DLM162418) must be read as if [section 40(2)(d)(ii)](#DLM162418) did not include a reference to the Minister; and
+- (b) [sections 45B](#DLM162492) and [45BA](#DLM6184551) must be read as if those sections referred to the forecast or actual financial statements, prepared in accordance with generally accepted accounting practice, that, in the opinion of the responsible Minister, will fairly reflect the department's forecast or actual financial operations and financial position for that financial year; and
 - (c) [section 4J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969 or, as the case may be, [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 is substituted (subject to all necessary modifications) for [sections 43](#DLM162464) and [44](#DLM162468), except that—
   - (i) the report presented to the House of Representatives under [section 4J(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969 or [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 must include a statement that provides a record of the total of the actual expenses and capital expenditure incurred by the department for that year against the department's appropriation for that financial year (that statement being a substitute for the financial statements submitted to the responsible Minister and the Intelligence and Security Committee); and
-  - (ii) the department must publish the report as soon as practicable after it has been presented to the House of Representatives; and
-- (d) [sections 45C](#DLM162495) and [45D](#DLM162497) must be read as if the references to a statement of service performance were omitted.
+  - (ii) the department must publish the report as soon as practicable after it has been presented to the House of Representatives.
+- (d) *\[Repealed\]*
 
-(2) The following provisions do not apply to an intelligence and security department:
+(2) [Section 39](#DLM162412) (which requires information provided by a department on its strategic intentions to be presented to the House of Representatives and to be published) does not apply to an intelligence and security department.
 
-- (a) [section 39](#DLM162412) (which requires information provided by a department on its future operating intentions to be presented to the House of Representatives and to be published):
-- (b) [section 41(1)(e)](#DLM162420) (which requires the information on future operating intentions to include a statement of forecast service performance):
-- (c) [section 41(2)](#DLM162420) (which provides that the information included in a statement of forecast service performance must be agreed by the Minister responsible for the appropriation):
-- (d) [section 45(1)(b)](#DLM162486) (which requires a department's annual report to contain a statement of service performance):
-- (e) [section 45A](#DLM162489) (which relates to the statement of service performance).
+(3) However, subsection (2) does not affect the obligations of the responsible Minister of an intelligence and security department under [section 39(3)](#DLM162412).
+
+(4) [Section 45A(d) and (e)](#DLM162489) (which requires statements of expenses and capital expenditure to include statements relating to capital injections) does not apply to an intelligence and security department.
 
 <details><summary>Amendment history</summary>
 
 - Section 45E: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45E(1)(a): amended, on 1 July 2014, by [section 89(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(1)(b): amended, on 1 July 2014, by [section 89(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(1)(c)(ii): amended, on 1 July 2014, by [section 89(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(1)(d): repealed, on 1 July 2014, by [section 89(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(2): replaced, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(3): inserted, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(4): inserted, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2749,15 +3200,15 @@ A department's statement of service performance must—
 (1) This Part applies to an Office of Parliament, subject to subsection (2) and with the following (and any other necessary) modifications:
 
 - (a) references to a department must be read as references to an Office of Parliament; and
-- (b) references to the Auditor-General must be read as references to an auditor appointed by the House of Representatives to audit the financial statements and statements of service performance of Offices of Parliament; and
-- (c) [section 38](#DLM162408) must be read in the manner indicated in [section 45G](#DLM162704); and
-- (d) [section 40(e)](#DLM162418) must be read as if an Office of Parliament were not required to comply with the requirement for the report on future operating intentions to set out and explain any other matters that may be specified by the Minister or responsible Minister, but were instead required to have regard to those matters in the preparation of that report.
+- (b) references to the Auditor-General must be read as references to an auditor appointed by the House of Representatives to audit the financial statements, statements of expenses and capital expenditure, and end-of-year performance information of Offices of Parliament; and
+- (c) [section 40(2)(d)](#DLM162418) must be read as if an Office of Parliament were not required to comply with the requirement for the information on strategic intentions to set out and explain any other matters that may be specified by the Minister or responsible Minister, but were instead required to have regard to those matters in the preparation of that information; and
+- (d) [section 41](#DLM162420) must be read as if the references in that section to the Minister were references to the Speaker.
 
-(2) [Section 39(2)(b)](#DLM162412) (which requires the information on future operating intentions to be accompanied by a statement that the information is consistent with the policy and performance expectations of the Government) does not apply to an Office of Parliament.
+(2) [Section 39(7)(b)](#DLM162412) (which requires the information on strategic intentions to be accompanied by a statement that the information is consistent with the policy and performance expectations of the Government) does not apply to an Office of Parliament.
 
 <details><summary>Amendment history</summary>
 
-- Section 45F: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45F: replaced, on 1 July 2014, by [section 90](../2013/50-public-finance-amendment-act-2013.md#DLM5328646) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2765,24 +3216,13 @@ A department's statement of service performance must—
 
 #### 45G This Part modified for purpose of applying Part to Offices of Parliament
 
-(1) For the purposes of [section 45F(1)(c)](#DLM162702), this Part must be read as if, for [section 38(1)](#DLM162408), there were substituted the following subsection:
-
-> (1) An Office of Parliament must,—
->
-> - (a) before the start of each financial year and not later than the date on which the Office submits to the House of Representatives the information required under section 26E(1), prepare and provide to the Speaker and the House of Representatives draft information about its future operating intentions; and
-> - (b) before the start of each financial year,—
->   - (i) have regard to any comments on the draft information that it receives from the Speaker or a committee of the House of Representatives that considered the matter; and
->   - (ii) prepare final information about its future operating intentions after complying with subparagraph (i).
-
-(2) For the purposes of [section 45F(1)(c)](#DLM162702), this Part must be read as if, for [section 38(4)](#DLM162408), there were substituted the following subsection:
-
-> (4) An Office of Parliament must provide the final information to the Speaker, who must arrange for the final information to be presented to the House of Representatives, as required by section 39.
-
 <details><summary>Amendment history</summary>
 
-- Section 45G: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45G: repealed, on 1 July 2014, by [section 91](../2013/50-public-finance-amendment-act-2013.md#DLM5328648) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162706"></a>
 
@@ -2838,7 +3278,7 @@ A department's statement of service performance must—
 
 (2) Despite subsection (1), an entity that administers an appropriation must, after the end of that financial year, provide the following statements and report as if they were an annual report:
 
-- (a) the statements of expenses and capital expenditure required by [section 45B(2)(c) and (d)](#DLM162492); and
+- (a) the statements and details required by [section 45A](#DLM162489); and
 - (b) an audit report on those statements.
 
 (3) An entity that is exempted under subsection (1) must, after the end of the entity's first full financial year, provide an annual report that covers the period from the date on which the entity is established until the end of the entity's first full financial year.
@@ -2850,6 +3290,7 @@ A department's statement of service performance must—
 <details><summary>Amendment history</summary>
 
 - Section 45I: replaced, on 18 July 2013, by [section 29](../2013/50-public-finance-amendment-act-2013.md#DLM5326092) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45I(2)(a): replaced, on 1 July 2014, by [section 92](../2013/50-public-finance-amendment-act-2013.md#DLM5328649) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2917,7 +3358,7 @@ A department's statement of service performance must—
 
 (2) The Minister may exempt the entity from whom operations are transferred from the requirement to include in its final report—
 
-- (a) a statement of service performance; and
+- (a) a statement of performance; and
 - (b) a full report on its operations.
 
 (3) The Minister may grant an exemption under subsection (2)—
@@ -2930,6 +3371,7 @@ A department's statement of service performance must—
 <details><summary>Amendment history</summary>
 
 - Section 45L: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45L(2)(a): amended, on 1 July 2014, by [section 93](../2013/50-public-finance-amendment-act-2013.md#DLM5328650) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2954,16 +3396,19 @@ A department's statement of service performance must—
 - (b) [sections 154 to 156](../2004/115-crown-entities-act-2004.md#DLM330556) (which relate to annual financial statements, statements of responsibility, and audit reports):
 - (c) [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) (which relates to bank accounts):
 - (d) if there is a tick in a column of the table in [Schedule 4](#DLM163544) of this Act alongside the name or description of the organisation, the section indicated in the heading of that column:
-- (e) if [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of intent) applies to the organisation under paragraph (d), [sections 138](../2004/115-crown-entities-act-2004.md#DLM330539) and [141 to 149](../2004/115-crown-entities-act-2004.md#DLM330542) of that Act (which also relate to statements of intent):
-- (f) if [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 (which is the obligation to prepare, present, and publish an annual report) applies to the organisation under paragraph (d), [sections 151](../2004/115-crown-entities-act-2004.md#DLM330553) (other than subsection (1)(b)), [152](../2004/115-crown-entities-act-2004.md#DLM330554), and [154 to 157](../2004/115-crown-entities-act-2004.md#DLM330556) of that Act (which also relate to annual reports).
+- (e) if [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of intent) applies to the organisation under paragraph (d), [sections 138](../2004/115-crown-entities-act-2004.md#DLM330539), [139A](../2004/115-crown-entities-act-2004.md#DLM6176626), [139](../2004/115-crown-entities-act-2004.md#DLM330540), [141](../2004/115-crown-entities-act-2004.md#DLM330542), and [144 to 149A](../2004/115-crown-entities-act-2004.md#DLM330545) of that Act (which also relate to statements of intent):
+- (f) if [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 (which is the obligation to prepare, present, and publish an annual report) applies to the organisation under paragraph (d), [sections 151](../2004/115-crown-entities-act-2004.md#DLM330553) (other than subsection (1)(b)), [152](../2004/115-crown-entities-act-2004.md#DLM330554), and [154 to 157A](../2004/115-crown-entities-act-2004.md#DLM330556) of that Act (which also relate to annual reports).
 
-(2) The responsible Minister for a Schedule 4 organisation that is required, under subsection (1)(d), to produce a statement of service performance under [section 153](../2004/115-crown-entities-act-2004.md#DLM330555) of the Crown Entities Act 2004 must present that statement to the House of Representatives with the annual financial statements required under subsection (1)(b).
+(2) The responsible Minister for a Schedule 4 organisation that is required, under subsection (1)(d), to produce a statement of performance under [section 153](../2004/115-crown-entities-act-2004.md#DLM330555) of the Crown Entities Act 2004 must present that statement to the House of Representatives with the annual financial statements required under subsection (1)(b).
 
 (3) If a Schedule 4 organisation is established or regulated under an Act, the provisions applied by this section apply to the organisation subject to any express negation or modification of the provision in that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 45M: replaced, on 18 July 2013, by [section 30](../2013/50-public-finance-amendment-act-2013.md#DLM5326098) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45M(1)(e): amended, on 1 July 2014, by [section 94(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45M(1)(f): amended, on 1 July 2014, by [section 94(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45M(2): amended, on 1 July 2014, by [section 94(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2971,7 +3416,7 @@ A department's statement of service performance must—
 
 #### 45N Exemptions from certain sections of Crown Entities Act 2004 for Schedule 4 organisations
 
-(1) The Minister may exempt a Schedule 4 organisation, for 1 or more financial years or until further notice, from any of the requirements in [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542), [151](../2004/115-crown-entities-act-2004.md#DLM330553), and [152](../2004/115-crown-entities-act-2004.md#DLM330554) of the Crown Entities Act 2004, other than the requirements in section 151(1)(c) to (e).
+(1) The Minister may exempt a Schedule 4 organisation, for 1 or more financial years or until further notice, from any of the requirements in [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542), [149E](../2004/115-crown-entities-act-2004.md#DLM6176677), [151](../2004/115-crown-entities-act-2004.md#DLM330553), and [152](../2004/115-crown-entities-act-2004.md#DLM330554) of the Crown Entities Act 2004, other than the requirements in section 151(1)(c) to (e).
 
 (2) If the Minister considers that it is necessary or desirable to grant an exemption under this section, the Minister may grant the exemption—
 
@@ -2981,6 +3426,7 @@ A department's statement of service performance must—
 <details><summary>Amendment history</summary>
 
 - Section 45N: replaced, on 18 July 2013, by [section 30](../2013/50-public-finance-amendment-act-2013.md#DLM5326098) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45N(1): amended, on 1 July 2014, by [section 95](../2013/50-public-finance-amendment-act-2013.md#DLM5328652) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -3033,11 +3479,11 @@ A department's statement of service performance must—
 - (k) [section 114](../2004/115-crown-entities-act-2004.md#DLM330363) (which relates to government directions):
 - (l) [section 118](../2004/115-crown-entities-act-2004.md#DLM330368) (which is the obligation to be a good employer):
 - (m) [sections 132 to 135](../2004/115-crown-entities-act-2004.md#DLM330500) (miscellaneous provisions):
-- (n) [sections 136 to 157](../2004/115-crown-entities-act-2004.md#DLM330506) (which relate to reporting obligations):
+- (n) [sections 136 to 157A](../2004/115-crown-entities-act-2004.md#DLM330506) (which relate to reporting obligations):
 - (o) [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) (which relates to bank accounts):
 - (p) if there is a tick in a column of the table in [Schedule 4A](#DLM5466801) of this Act alongside the name of the company, the section indicated in the heading of that column.
 
-(2) In the case of a Schedule 4A company that is not 100% Crown-owned, subsection (1)(n) does not prevent the shareholders from agreeing on a process for minority shareholders to be involved in the process of preparing, reviewing, or amending the statement of intent or statement of performance expectations referred to in [sections 136 to 157](../2004/115-crown-entities-act-2004.md#DLM330506) of the Crown Entities Act 2004, but only if the agreed process is not inconsistent with those sections.
+(2) In the case of a Schedule 4A company that is not 100% Crown-owned, subsection (1)(n) does not prevent the shareholders from agreeing on a process for minority shareholders to be involved in the process of preparing, reviewing, or amending the statement of intent or statement of performance expectations referred to in [sections 136 to 157A](../2004/115-crown-entities-act-2004.md#DLM330506) of the Crown Entities Act 2004, but only if the agreed process is not inconsistent with those sections.
 
 (3) For the purposes of subsections (1) and (2), a Schedule 4A company is **100% Crown-owned** if Ministers of the Crown, on behalf of the Crown, hold 100% of the issued ordinary shares in the capital of the company.
 
@@ -3048,6 +3494,8 @@ A department's statement of service performance must—
 <details><summary>Amendment history</summary>
 
 - Section 45OA: inserted, on 18 July 2013, by [section 31](../2013/50-public-finance-amendment-act-2013.md#DLM5326302) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45OA(1)(n): amended, on 1 July 2014, by [section 96](../2013/50-public-finance-amendment-act-2013.md#DLM5328653) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45OA(2): amended, on 1 July 2014, by [section 96](../2013/50-public-finance-amendment-act-2013.md#DLM5328653) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -3648,30 +4096,13 @@ The power conferred on the Minister under [section 47](#DLM162733) includes the 
 
 #### 61 Expenses in respect of money borrowed by the Crown
 
-(1) Any expenses incurred in connection with any of the following matters may be incurred without further appropriation, and must be paid without further authority, than this section:
-
-- (a) negotiating the borrowing of money by the Crown; or
-- (b) undertaking the borrowing; or
-- (c) managing the borrowing; or
-- (d) servicing the borrowing; or
-- (e) converting the borrowing; or
-- (f) repaying the borrowing.
-
-(2) Subsection (1) does not apply to expenses incurred in connection with money borrowed by the Crown under—
-
-- (a) hire purchase agreements or agreements that are of the same or a substantially similar nature; and
-- (b) finance lease arrangements or arrangements that are of the same or a substantially similar nature.
-
-(3) In this section, **expenses** includes—
-
-- (a) duties, taxes, premiums, bonuses, fees, interests, and commissions; and
-- (b) any expenses incurred on personnel and equipment necessary for the performance of functions set out in subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 61: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 61: repealed, on 1 July 2014, by [section 97](../2013/50-public-finance-amendment-act-2013.md#DLM5328654) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162782"></a>
 
@@ -3837,12 +4268,12 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
   - (ii) must be paid from a Crown Bank Account; and
 - (b) all borrowing expenses incurred under a public security may be incurred without further appropriation, and must be paid without further authority, than this section.
 
-(2) In this section and [section 65E](#DLM162906), **public security** does not include a guarantee or indemnity given under [section 65ZD](#DLM162971), the [Crown Retail Deposit Guarantee Scheme Act 2009](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335717), or [section 125I](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM3913759) of the Weathertight Homes Resolution Services Act 2006.
+(2) In this section and [section 65ZH](#DLM6185120), **public security** does not include a guarantee or an indemnity on behalf of or in the name of the Crown given under this Act or any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 65D: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 65D(2): amended, on 23 July 2011, by [section 8(2)](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389770) of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 65D(2): replaced, on 1 July 2014, by [section 98](../2013/50-public-finance-amendment-act-2013.md#DLM5328655) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -3850,23 +4281,13 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
 
 #### 65E Expenses in respect of securities
 
-(1) Any expenses incurred in connection with any of the following functions may be incurred without further appropriation, and must be paid without further authority, than this section:
-
-- (a) issuing a public security in respect of the Crown; or
-- (b) executing the public security; or
-- (c) redeeming the public security; or
-- (d) varying the public security.
-
-(2) In this section, **expenses** includes—
-
-- (a) duties, taxes, premiums, bonuses, fees, and commissions; and
-- (b) any expenses incurred on personnel and equipment necessary for the performance of functions set out in subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 65E: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65E: repealed, on 1 July 2014, by [section 99](../2013/50-public-finance-amendment-act-2013.md#DLM5328657) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162908"></a>
 
@@ -3929,16 +4350,12 @@ Except as expressly authorised by any Act, the Crown must not enter (either dire
 - (a) must be paid without further authority than this section; and
 - (b) must be paid from a Crown Bank Account or, if the Minister directs, a Departmental Bank Account.
 
-(2) Any expenses incurred in connection with any of the following matters may be incurred without further appropriation, and must be paid without further authority, than this section:
-
-- (a) negotiating a derivative transaction; or
-- (b) managing the derivative transaction; or
-- (c) servicing the derivative transaction; or
-- (d) making payments under the derivative transaction.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 65H: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65H(2): repealed, on 1 July 2014, by [section 100](../2013/50-public-finance-amendment-act-2013.md#DLM5328658) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -3993,25 +4410,13 @@ Except as expressly authorised by any Act, the Crown must not enter (either dire
 
 #### 65J Payment of expenses relating to investment
 
-(1) All costs, charges, and expenses incurred in connection with any of the matters specified in subsection (2)—
-
-- (a) may be incurred without further appropriation, and must be paid without further authority, than this section; and
-- (b) must be paid from a Crown Bank Account or, if the Minister directs, a Departmental Bank Account.
-
-(2) The matters are—
-
-- (a) negotiating an investment referred to in [section 65I](#DLM162921); or
-- (b) placing the investment; or
-- (c) managing the investment; or
-- (d) servicing the investment; or
-- (e) converting the investment.
-
 <details><summary>Amendment history</summary>
 
-- Section 65J: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 65J(1)(b): amended, on 7 July 2010, by [section 4](../2010/78-public-finance-amendment-act-2010.md#DLM3043505) of the Public Finance Amendment Act 2010 (2010 No 78).
+- Section 65J: repealed, on 1 July 2014, by [section 101](../2013/50-public-finance-amendment-act-2013.md#DLM5328659) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 ### Limits on lending by the Crown
 
@@ -4501,6 +4906,57 @@ Any money paid by the Crown under a guarantee or indemnity given under [section 
 <details><summary>Amendment history</summary>
 
 - Section 65ZG: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+<a id="DLM6185119"></a>
+
+### Subpart 7 Permanent legislative authority for payment of certain expenses
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7: inserted, on 1 July 2014, by [section 102](../2013/50-public-finance-amendment-act-2013.md#DLM5328660) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM6185120"></a>
+
+#### 65ZH Permanent legislative authority for payment of certain expenses
+
+(1) Any expenses incurred in connection with any of the following matters may be incurred without further appropriation, and must be paid without further authority, than this section:
+
+**Expenses in respect of money borrowed by the Crown**
+
+- (a) negotiating the borrowing of money by the Crown:
+- (b) undertaking, managing, servicing, converting, or repaying borrowing described in paragraph (a):
+
+**Expenses in respect of securities**
+
+- (c) issuing a public security in respect of the Crown:
+- (d) executing, redeeming, or varying a public security described in paragraph (c):
+
+**Expenses relating to derivative transactions of the Crown**
+
+- (e) negotiating a derivative transaction of the Crown:
+- (f) managing, servicing, or making payments under a derivative transaction described in paragraph (e):
+
+**Expenses relating to investment**
+
+- (g) negotiating an investment referred to in [section 65I](#DLM162921):
+- (h) placing, managing, servicing, or converting an investment referred to in [section 65I](#DLM162921).
+
+(2) In this section, **expenses**—
+
+- (a) includes—
+  - (i) duties, taxes, premiums, bonuses, fees, interests, and commissions; and
+  - (ii) any expenses incurred on personnel and equipment necessary in connection with the matters set out in subsection (1); but
+- (b) does not include expenses incurred in connection with—
+  - (i) money borrowed by the Crown under a hire purchase agreement, a finance lease agreement, or any agreement that is of the same nature as or a substantially similar nature to either of those agreements; or
+  - (ii) a guarantee or an indemnity on behalf of or in the name of the Crown given under this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZH: inserted, on 1 July 2014, by [section 102](../2013/50-public-finance-amendment-act-2013.md#DLM5328660) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -5418,7 +5874,7 @@ This Part is repealed 4 years after the commencement date.
 
 **Note**: A tick alongside the name of an organisation means that the section of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears above the tick applies to that organisation.
 
-| **Name or description of organisation** | **SOI**<br>**139** | **Annual report**<br>**150** | **SSP**<br>**153** | **Securities**<br>**161** | **Borrowing**<br>**162** | **Guarantees**<br>**163** | **Derivatives**<br>**164** | **Surplus**<br>**165** |
+| **Name or description of organisation** | **SOI**<br>**139** | **Annual report**<br>**150** | **SP**<br>**153** | **Securities**<br>**161** | **Borrowing**<br>**162** | **Guarantees**<br>**163** | **Derivatives**<br>**164** | **Surplus**<br>**165** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
 | Asia New Zealand Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
@@ -5440,6 +5896,7 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 July 2014, by [section 103](../2013/50-public-finance-amendment-act-2013.md#DLM5328664) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 4: amended, on 28 November 2013, by [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 4: amended, on 18 July 2013, by [section 55](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 4: amended, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674103) of the Public Finance (The Network for Learning Limited) Order 2012 (SR 2012/222).
@@ -5630,7 +6087,7 @@ Game Animal Council Act 2013 (2013 No 98): [section 41(1)](../2013/98-game-anima
 
 [Public Finance (Fiscal Responsibility) Amendment Act 2013](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681500) (2013 No 67)
 
-Public Finance Amendment Act 2013 (2013 No 50): [Part 1](../2013/50-public-finance-amendment-act-2013.md#DLM5328666)
+[Public Finance Amendment Act 2013](../2013/50-public-finance-amendment-act-2013.md#DLM5326004) (2013 No 50)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
@@ -5652,13 +6109,9 @@ State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8(1)–(4)](..
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50): [section 8](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389770)
-
 [Public Finance (Dispute Resolution Services Limited) Order 2011](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823411) (SR 2011/230)
 
 [Public Finance (Health Benefits Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md#DLM3109710) (SR 2010/212)
-
-[Public Finance Amendment Act 2010](../2010/78-public-finance-amendment-act-2010.md#DLM3043500) (2010 No 78)
 
 [Public Finance (Learning State Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md#DLM2967309) (SR 2010/133)
 
@@ -5682,11 +6135,7 @@ Sentencing Council Act 2007 (2007 No 25): [section 12](https://github.com/joshmc
 
 [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268) (2004 No 113)
 
-Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
-
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Housing Corporation Amendment Act 1992 (1992 No 78): section 16(1)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
@@ -5699,10 +6148,6 @@ Local Government Amendment Act (No 3) 1996 (1996 No 83): [section 15(1)](../1996
 Public Finance Amendment Act 1994 (1994 No 18)
 
 [Public Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888) (1992 No 142)
-
-Housing Corporation Amendment Act 1992 (1992 No 78): section 16(1)
-
-Public Finance Amendment Act (No 2) 1991 (1991 No 99)
 
 Public Finance Amendment Act 1991 (1991 No 6)
 
