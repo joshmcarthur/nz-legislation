@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 July 2014
 
 C W M Norrie, Governor-General
 
@@ -896,8 +896,8 @@ The journeys for which refunds are available to people entitled to, or granted, 
 - (a) in respect of travel by a public transport service, a refund of the cost of the ticket:
 - (b) in respect of travel by a scheduled air service, the lesser of—
   - (i) the cost of the ticket; or
-  - (ii) 22.5 cents per km:
-- (c) in respect of travel by private vehicle, 22.5 cents per km.
+  - (ii) 27.1 cents per km:
+- (c) in respect of travel by private vehicle, 27.1 cents per km.
 
 (2) A person granted an escorted travel concession is entitled, in respect of a journey by a public transport service, to a refund of the cost of—
 
@@ -914,6 +914,8 @@ The journeys for which refunds are available to people entitled to, or granted, 
 <details><summary>Amendment history</summary>
 
 - Regulation 43D: inserted, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+- Regulation 43D(1)(b)(ii): amended, on 1 July 2014, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/208-war-pensions-amendment-regulations-no-2-2014.md) of the War Pensions Amendment Regulations (No 2) 2014 (LI 2014/208).
+- Regulation 43D(1)(c): amended, on 1 July 2014, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/208-war-pensions-amendment-regulations-no-2-2014.md) of the War Pensions Amendment Regulations (No 2) 2014 (LI 2014/208).
 
 </details>
 
@@ -1089,7 +1091,7 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 (1) Where any child to whom these regulations apply is a full-time student at a university college there may be paid on behalf of that student tuition fees for a course approved by the Secretary of Education.
 
-(2) All fees under this regulation shall be awarded by the Secretary of Education  in his or her discretion.
+(2) All fees under this regulation shall be awarded by the Secretary of Education in his or her discretion.
 
 <details><summary>Amendment history</summary>
 
@@ -1521,7 +1523,7 @@ Date of notification in *Gazette*: 2 February 1956.
 
 ### 1 General
 
-This is a reprint of the War Pensions Regulations 1956 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the War Pensions Regulations 1956 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -1532,6 +1534,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[War Pensions Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/208-war-pensions-amendment-regulations-no-2-2014.md) (LI 2014/208)
 
 [War Pensions Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/59-war-pensions-amendment-regulations-2014.md) (LI 2014/59)
 
