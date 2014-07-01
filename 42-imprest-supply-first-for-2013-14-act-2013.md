@@ -9,19 +9,25 @@ assent: "2013-06-28"
 
 # Imprest Supply (First for 2013/14) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/42/en/2013-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/42/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 August 2013
+**Version as at:** 1 July 2014
 
 **Assent:** 28 June 2013
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2013/14) Act 2013: repealed, on 1 July 2014, by [section 3(2)](#DLM5267796).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -140,7 +146,7 @@ This is a reprint of the Imprest Supply (First for 2013/14) Act 2013 that incorp
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -148,4 +154,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Imprest Supply (First for 2013/14) Act 2013 (2013 No 42): [section 3(1)](#DLM5267796)
+Imprest Supply (First for 2013/14) Act 2013 (2013 No 42): [section 3](#DLM5267796)
