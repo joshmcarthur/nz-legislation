@@ -10,9 +10,9 @@ gazetted: "2012-06-14"
 
 # Road User Charges Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 July 2014
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 11th day of June 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -68,6 +68,13 @@ These regulations come into force on 1 August 2012.
 
 **leading trailer** means a semi-trailer fitted with a fifth wheel to tow another semi-trailer as part of a B-train
 
+**motor caravan**—
+
+- (a) means a motor vehicle that—
+  - (i) has more than one-half of the vehicle floor area permanently fitted out for accommodation by the inclusion of sleeping and cooking facilities; and
+  - (ii) is registered as a motor caravan on the register of motor vehicles maintained under [section 234](../../../act/public/1998/110-land-transport-act-1998.md#DLM3703808) of the Land Transport Act 1998; but
+- (b) does not include a combination vehicle
+
 **oscillating axle** means an axle fitted to a RUC vehicle that—
 
 - (a) has 4 wheels, consisting of 2 pairs of wheels, attached to it; and
@@ -103,10 +110,11 @@ These regulations come into force on 1 August 2012.
 - (a) a veteran motor vehicle or vintage motor vehicle; and
 - (b) not used for any commercial purpose.
 
-(2) Terms or expressions used and not defined in these regulations but defined in the [Act](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800) have, in these regulations, the same meaning as in the Act.
+(2) Terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **motor caravan**: inserted, on 1 July 2014, by [regulation 4](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088250) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
 - Regulation 3(1) **single large-tyred axle**: inserted, on 1 July 2013, by [regulation 4](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178907) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Regulation 3(1) **veteran motor vehicle**: inserted, on 1 July 2013, by [regulation 4](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178907) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Regulation 3(1) **vintage motor vehicle**: inserted, on 1 July 2013, by [regulation 4](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178907) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
@@ -120,9 +128,9 @@ These regulations come into force on 1 August 2012.
 
 #### 4 RUC vehicle types and RUC weight bands
 
-(1) For the purposes of the [Act](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800), the RUC vehicle types and RUC weight bands for a RUC vehicle (except type H vehicles) are the types and weight bands specified in [Part 1](#DLM4506417) of the Schedule.
+(1) For the purposes of the Act, the RUC vehicle types and RUC weight bands for a RUC vehicle (except type H vehicles) are the types and weight bands specified in [Part 1](#DLM4506417) of the Schedule.
 
-(2) For the purposes of the [Act](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800), the RUC vehicle types and RUC weight bands for type H vehicles are the types and weight bands specified in [Part 2](#DLM4506419) of the Schedule.
+(2) For the purposes of the Act, the RUC vehicle types and RUC weight bands for type H vehicles are the types and weight bands specified in [Part 2](#DLM4506419) of the Schedule.
 
 (3) However, despite subclause (2), a type H vehicle that is carrying, rather than towing, a RUC vehicle that ordinarily forms part of the relevant combination vehicle—
 
@@ -407,8 +415,10 @@ The following information must be included on an additional licence:
 | 1 | RUC weight of not more than 3 500 kg<br>RUC weight of more than 3 500 kg but not more than 6 000 kg<br>RUC weight of more than 6 000 kg but not more than 9 000 kg<br>RUC weight of more than 9 000 kg | Powered vehicle with 2 axles (except type 2 or 299 RUC vehicles) |
 | 2 | RUC weight of not more than 6 000 kg<br>RUC weight of more than 6 000 kg but not more than 9 000 kg<br>RUC weight of more than 9 000 kg but not more than 12 000 kg<br>RUC weight of more than 12 000 kg | Powered vehicle with 1 single-tyred spaced axle and 1 twin-tyred spaced axle |
 | 311 | RUC weight of not more than 18 000 kg<br>RUC weight of more than 18 000 kg | Powered passenger service vehicle with 3 axles |
-| 6 | RUC weight of not more than 12 000 kg<br>RUC weight of more than 12 000 kg but not more than 18 000 kg<br>RUC weight of more than 18 000 kg | Powered vehicle with 3 axles (except type 308, 309, 311, or 399 RUC vehicles) |
-| 14 | Any RUC weight | Powered vehicle with 4 axles (except type 408 or 499 RUC vehicles) |
+| 6 | RUC weight of not more than 12 000 kg<br>RUC weight of more than 12 000 kg but not more than 18 000 kg<br>RUC weight of more than 18 000 kg | Powered vehicle with 3 axles (except type 308, 309, 311, 399, or 413 RUC vehicles) |
+| 413 | RUC weight of more than 18 000 kg | Motor caravan with 3 axles |
+| 414 | Any RUC weight | Motor caravan with 4 axles |
+| 14 | Any RUC weight | Powered vehicle with 4 axles (except type 408, 414, or 499 RUC vehicles) |
 | 19 | Any RUC weight | Powered vehicle with 5 or more axles (except type 599 RUC vehicles) |
 | *Towing vehicle part of 8 or 9 axle combination* |  |  |
 | 308 | Any RUC weight | Towing vehicle with 3 axles that is part of a combination vehicle with a total of at least 8 axles |
@@ -440,6 +450,9 @@ The following information must be included on an additional licence:
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 1: amended, on 1 July 2014, by [regulation 5(1)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule Part 1: amended, on 1 July 2014, by [regulation 5(2)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule Part 1: amended, on 1 July 2014, by [regulation 5(3)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
 - Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(a)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(b)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(c)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
@@ -480,8 +493,8 @@ The following information must be included on an additional licence:
 | H87 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 48 000 kg |
 | H88 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg |
 | H89 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 53 000 kg but not more than 58 000 kg |
-| H38 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 48 000 kg |
-| H39 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg |
+| H75 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 48 000 kg |
+| H76 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 48 000 kg but not more than 53 000 kg |
 | *Towing vehicles part of 9 axle combinations* |  |
 | H91 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle and with a permit weight of not more than 50 000 kg |
 | H92 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 50 000 kg but not more than 54 000 kg |
@@ -505,6 +518,7 @@ The following information must be included on an additional licence:
 | H15 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg |
 | H36 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 55 000 kg |
 | H37 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg |
+| H38 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 60 000 kg but not more than 63 000 kg |
 | *Towing vehicles part of 11 axle combinations* |  |
 | H17 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55 000 kg |
 | H18 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55 000 kg but not more than 60 000 kg |
@@ -512,6 +526,8 @@ The following information must be included on an additional licence:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 July 2014, by [regulation 5(4)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule 1 Part 2: amended, on 1 July 2014, by [regulation 5(5)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
 - Schedule Part 2: amended, on 1 July 2013, by [regulation 8(2)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Schedule Part 2: amended, on 1 July 2013, by [regulation 8(3)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Schedule Part 2: amended, on 1 July 2013, by [regulation 8(4)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
@@ -538,53 +554,26 @@ The following information must be included on an additional licence:
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 June 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Road User Charges Regulations 2012. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Road User Charges Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Road User Charges Amendment Regulations 2014](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088242) (LI 2014/145)
 
 [Road User Charges Amendment Regulations 2013](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178900) (SR 2013/133)
