@@ -9,15 +9,15 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 July 2014
 
 **Assent:** 17 November 1994
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -5558,7 +5558,7 @@ the means required by the Authority, its employees, the Director, or their respe
   - (ii) every current holder of a maritime document or marine protection document; and
   - (iii) every person who holds a document recognised under this Act as a maritime document or marine protection document:
 - (g) a list of the conventions and the parties to each of those conventions:
-- (h) the current performance agreement:
+- (h) *\[Repealed\]*
 - (i) the current service charter.
 
 (3) Documents kept at the Registry shall be made available by the Authority, in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), for inspection by the public free of charge.
@@ -5569,6 +5569,7 @@ the means required by the Authority, its employees, the Director, or their respe
 
 <details><summary>Amendment history</summary>
 
+- Section 189(2)(h): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 189(4): added, on 15 December 2005, by [section 7](../2005/59-maritime-transport-amendment-act-2005.md#DLM348428) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 
 </details>
@@ -10778,23 +10779,20 @@ Subject to this Act, the Authority shall, in the course of performing its functi
 
 <a id="DLM338830"></a>
 
-#### 436 Extra information to be included in statement of intent
+#### 436 Restriction applying to statement of intent
 
-(1) The Authority must include the following information in its statement of intent prepared under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004:
+(1) *\[Repealed\]*
 
-- (a) a statement of any new borrowings or financial leases, or similar liabilities the Authority intends to incur during that year; and
-- (b) a statement of the Authority’s best estimate of—
-  - (i) both the various impacts the outputs described in the statement of intent will have, and the consequences of those outputs, for a safe maritime system in New Zealand during the year to which the statement of intent relates; and
-  - (ii) the impacts of those outputs on, and consequences of those outputs for, a safe maritime system in New Zealand for later years; and
-- (c) a statement of the Authority’s assessment of the impact and consequences that the outputs will have for New Zealand’s preparedness to respond to marine oil pollution.
-
-(2) The Minister may direct the Authority to amend any provision that is included in the statement of intent under this section, and [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of the Crown Entities Act 2004 applies accordingly.
+(2) *\[Repealed\]*
 
 (3) No provision specifying any liabilities the Authority intends to incur may be included in a statement of intent without the concurrence of the Minister of Finance.
 
 <details><summary>Amendment history</summary>
 
 - Section 436: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 436 heading: replaced, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 436(1): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 436(2): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -12612,7 +12610,7 @@ Notwithstanding [clause 16](#DLM339547), any money received under that clause by
 
 #### Ship Registration Act 1992 (1992 No 89)
 
-*Amendment(s) incorporated in the [Act(s)](../1992/89-ship-registration-act-1992.md#DLM276686)*.
+*Amendment(s) incorporated in the [Act(s)](../1992/89-ship-registration-act-1992.md#DLM2700511)*.
 
 <a id="DLM2334141"></a>
 
@@ -14252,7 +14250,7 @@ This is a reprint of the Maritime Transport Act 1994 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -14263,6 +14261,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442) (2013 No 84)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
