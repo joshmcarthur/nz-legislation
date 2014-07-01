@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2014-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 20 February 2012
 
@@ -2991,7 +2991,13 @@ Any person who wishes to claim privilege concerning any thing seized or sought t
 
 #### 74 Annual reporting of search powers
 
-Every annual report prepared by the Director-General for the purposes of [section 39](../1989/44-public-finance-act-1989.md#DLM162412) of the Public Finance Act 1989 or any other applicable enactment requiring an annual report to be presented to Parliament, for the period covered by the report, must state the number of occasions on which entry powers (other than searches by consent) were exercised without a warrant.
+Every annual report prepared by the Director-General for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 or any other applicable enactment requiring an annual report to be presented to Parliament, for the period covered by the report, must state the number of occasions on which entry powers (other than searches by consent) were exercised without a warrant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 74: amended, on 1 July 2014, by [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
 
 <a id="DLM3752716"></a>
 
@@ -3608,6 +3614,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
