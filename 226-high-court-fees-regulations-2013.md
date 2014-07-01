@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 1 July 2014
 
 Jerry Mateparae, Governor-General
 
@@ -503,9 +503,9 @@ The following regulations are revoked:
 |  |  |  |  |  |  |
 | *Interlocutory applications* |  | 7 | Filing an exempt interlocutory application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
 |  | 8 |  | Filing an application on notice for summary judgment ([HCR 12.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | no fee |
-|  | 9 |  | Filing any other interlocutory application (unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 35(b), 47, 64A, and 64B as follows: |  |  |
+|  | 9 |  | Filing any other interlocutory application (unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 35(b), 64A, and 64B) as follows: |  |  |
 |  |  |  | - (a) application without notice |  | 200 |
-|  |  |  | - (b) application on notice relating to a proceeding to which item 2 or 3 applies |  | 200 |
+|  |  |  | - (b) application on notice relating to a proceeding to which item 2, 3, 46, or 48 applies |  | 200 |
 |  |  |  | - (c) any other application on notice |  | 500 |
 |  |  |  |  |  |  |
 | *Statements of defence and other documents in response* |  | 10 | Filing a statement of defence,— |  |  |
@@ -565,9 +565,8 @@ The following regulations are revoked:
 |  |  | 45 | Supplying a copy of a will,— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 44 in respect of the will |  | no fee |
 |  |  |  | - (b) in any other case |  | 20 |
-|  |  |  |  |  |  |
 | *Bankruptcy* |  | 46 | Filing a request for issue of a bankruptcy notice ([HCR 24.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 200 |
-|  | 47 |  | Filing an application to set aside a bankruptcy notice |  | 200 |
+|  |  | 47 | *\[Revoked\]* |  |  |
 |  |  | 48 | Filing a creditor’s application for adjudication ([HCR 24.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 500 |
 |  |  | 49 | Filing a notice of opposition to application for adjudication ([HCR 24.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 110 |
 |  |  | 50 | Sealing an order for bankruptcy |  | 50 |
@@ -622,9 +621,12 @@ The following regulations are revoked:
 <details><summary>Amendment history</summary>
 
 - Schedule note: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 9: amended, on 1 July 2014, by [regulation 4(1)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
 - Schedule item 9: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 9(b): amended, on 1 July 2014, by [regulation 4(2)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
 - Schedule item 17(c): amended, on 16 September 2013, by [regulation 5(1)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
 - Schedule item 19: amended, on 16 September 2013, by [regulation 5(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Schedule item 47: revoked, on 1 July 2014, by [regulation 4(3)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
 - Schedule item 64A: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
 - Schedule item 64B: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
 
@@ -651,6 +653,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Fees Amendment Regulations 2014](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107900) (LI 2014/181)
 
 [District Courts Amendment Act 2011 Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md) (SR 2013/410)
 
