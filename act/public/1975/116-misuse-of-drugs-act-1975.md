@@ -9,15 +9,15 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 July 2014
 
 **Assent:** 10 October 1975
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -79,6 +79,20 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **Minister** means the Minister of Health
 
+**nurse practitioner** means a health practitioner—
+
+- (a) who is, or is deemed to be, registered with the Nursing Council as a practitioner of the profession of nursing; and
+- (b) for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
+
+**Nursing Council** means the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003
+
+**optometrist** means a person—
+
+- (a) who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board as a practitioner of optometry; and
+- (b) for whom the Optometrists and Dispensing Opticians Board has authorised a scope of practice that includes prescribing medicines
+
+**Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003
+
 **pharmacist** means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by [section 114(5)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy
 
 **precursor substance** means any substance specified or described in [Part 1](#DLM436772) or [Part 2](#DLM436776) or [Part 3](#DLM436780) of Schedule 4
@@ -131,6 +145,10 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **designated prescriber**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **nurse practitioner**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) **Nursing Council**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) **optometrist**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) **Optometrists and Dispensing Opticians Board**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **pharmacist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **precursor substance**: inserted, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1) **precursor substance**: amended, on 22 June 2005, by [section 3(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356230) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
@@ -519,20 +537,20 @@ provided that, where any person is convicted of an offence against subsection (1
 
 #### 8 Exemptions from sections 6 and 7
 
-(1) In subsection (2), references to a medical practitioner, dentist, veterinarian, midwife, designated prescriber, or pharmacist mean a medical practitioner, dentist, veterinarian, midwife, designated prescriber, or pharmacist, acting as such in the course of his or her practice or employment, and references to the supply of controlled drugs include an offer to supply controlled drugs.
+(1) In subsection (2), references to a medical practitioner, dentist, veterinarian, midwife, nurse practitioner, optometrist, designated prescriber, or pharmacist mean a medical practitioner, dentist, veterinarian, midwife, nurse practitioner, optometrist, designated prescriber, or pharmacist, acting as such in the course of his or her practice or employment, and references to the supply of controlled drugs include an offer to supply controlled drugs.
 
 (2) Notwithstanding anything in [section 6](#DLM436222) or [section 7](#DLM436239), but subject to [sections 22 to 25](#DLM436453) and any prohibitions, limitations, restrictions, or conditions, imposed thereby or thereunder or by or pursuant to any regulations under this Act,—
 
 - (a) any medical practitioner, dentist or veterinarian may prescribe, produce, manufacture, supply, or administer controlled drugs:
-- (aa) any midwife may prescribe, supply, or administer the controlled drug pethidine (as described in [Schedule 2](#DLM436586)):
+- (aa) *\[Repealed\]*
 - (b) any pharmacist or any person with the authority and under the immediate supervision of a pharmacist may produce, manufacture, or supply controlled drugs—
   - (i) listed in the pharmaceutical schedule within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) for the purposes of a person eligible for a subsidy for the supply of controlled drugs; or
   - (ii) for the purposes of the hospital in which he or she is employed; or
-  - (iii) pursuant to a prescription or order issued by a medical practitioner, dentist, designated prescriber, or veterinarian:
-- (ba) any pharmacist or any person with the authority and under the immediate supervision of a pharmacist may produce, manufacture, or supply pethidine (as so described) pursuant to a prescription or order issued by a midwife:
+  - (iii) pursuant to a prescription or order issued by a medical practitioner, dentist, nurse practitioner, optometrist, midwife, designated prescriber, or veterinarian:
+- (ba) *\[Repealed\]*
 - (c) any person for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to himself in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
 - (d) any person having the care of a patient for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to that patient in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
-- (da) any person having the care of a patient for whom pethidine (as so described) is supplied by a midwife, or prescribed by a midwife and lawfully supplied, may administer that drug to that patient in accordance with the advice of the midwife who supplied or prescribed it:
+- (da) *\[Repealed\]*
 - (e) any person having the care of an animal for which a controlled drug is supplied by a veterinarian, or prescribed by a veterinarian and lawfully supplied, may administer that drug to that animal in accordance with the advice of the veterinarian who supplied or prescribed it:
 - (f) any district health board established by or under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) or other corporate body, and any individual person being the manager or person licensed to carry on a hospital or any other institution, having the care of patients for whom controlled drugs are lawfully prescribed or supplied, may possess those drugs for the purposes of the treatment of those patients:
 - (g) any person in the service of the Crown or any Medical Officer of Health or any pharmacist approved by a Medical Officer of Health may procure and possess a controlled drug for the purposes of and in connection with his official duties:
@@ -541,13 +559,13 @@ provided that, where any person is convicted of an offence against subsection (1
 - (j) any person who is licensed or otherwise permitted under this Act to cultivate a prohibited plant may possess any controlled drug derived from that plant in the manner and for the purposes expressed or implied in that authority:
 - (k) any person who is permitted by or under this Act to possess a controlled drug may procure that drug from a person lawfully entitled to supply it, and may supply or use that drug in the manner and for the purposes expressed or implied in that authority:
 - (l) a person may, while entering or leaving New Zealand, possess a controlled drug required for treating the medical condition of the person or any other person in his or her care or control, if the quantity of drug is no greater than that required for treating the medical condition for 1 month, and the drug was—
-  - (i) lawfully supplied to the person by a medical practitioner, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist in New Zealand; or
-  - (ii) prescribed by a medical practitioner, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist, and lawfully supplied to the person in New Zealand; or
+  - (i) lawfully supplied to the person by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist in New Zealand; or
+  - (ii) prescribed by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist, and lawfully supplied to the person in New Zealand; or
   - (iii) lawfully supplied to the person overseas and supplied for the purpose of treating a medical condition.
 
 (2A) Despite [sections 6](#DLM436222) and [7](#DLM436239), but subject to [sections 22 to 25](#DLM436453) and any prohibitions, limitations, restrictions, or conditions imposed under those sections or any regulations made under this Act,—
 
-- (a) a designated prescriber or any midwife who is authorised by regulations made under this Act to prescribe controlled drugs of any specified class or description, may prescribe, supply, or administer such drugs:
+- (a) a designated prescriber, nurse practitioner, optometrist, or midwife who is authorised by regulations made under this Act to prescribe controlled drugs of any specified class or description, may prescribe, supply, or administer such drugs:
 - (b) a person who is authorised to issue a standing order may include in a standing order authority to supply and administer controlled drugs of any specified class or description, and a person who is authorised under a standing order to supply and administer any controlled drugs may supply and administer those drugs in accordance with that standing order.
 
 (2B) In subsection (2A),—
@@ -564,26 +582,28 @@ provided that, where any person is convicted of an offence against subsection (1
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): amended, on 1 July 2014, by [section 42(1)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 8(1): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 8(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(1): amended, on 22 October 2003, by [section 3(1)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218101) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 8(1): amended, on 28 August 1990, by section 14(1)(a) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(1): amended, on 28 August 1990, by section 14(1)(b) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(2)(a): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)(aa): inserted, on 28 August 1990, by section 14(2) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(2)(aa): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 8(2)(aa): repealed, on 1 July 2014, by [section 42(2)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 8(2)(b): replaced, on 22 October 2003, by [section 3(2)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218101) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 8(2)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2)(ba): inserted, on 28 August 1990, by section 14(3) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(2)(ba): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2)(da): inserted, on 28 August 1990, by section 14(4) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(2)(da): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 8(2)(b)(iii): amended, on 1 July 2014, by [section 42(3)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)(ba): repealed, on 1 July 2014, by [section 42(4)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)(da): repealed, on 1 July 2014, by [section 42(5)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 8(2)(e): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 8(2)(f): replaced, on 1 July 1983, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
 - Section 8(2)(f): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 8(2)(g): replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
 - Section 8(2)(l): inserted, on 15 November 2000, by [section 8](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73874) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 8(2)(l)(i): amended, on 1 July 2014, by [section 42(6)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)(l)(ii): amended, on 1 July 2014, by [section 42(6)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 8(2A): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 8(2A)(a): amended, on 1 July 2014, by [section 42(7)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 8(2A)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2B): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 8(3)(a): amended, on 2 September 1996, by section 4 of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -1105,6 +1125,8 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 - (f) dentists:
 - (fa) midwives:
 - (fb) designated prescribers:
+- (fc) nurse practitioners:
+- (fd) optometrists:
 - (g) Police employees:
 - (h) persons who deal in controlled drugs in the course of business.
 
@@ -1123,6 +1145,8 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 - Section 20(3)(fa): inserted, on 28 August 1990, by section 15 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 20(3)(fa): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 20(3)(fb): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 20(3)(fc): inserted, on 1 July 2014, by [section 43](../2013/141-medicines-amendment-act-2013.md#DLM4640416) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 20(3)(fd): inserted, on 1 July 2014, by [section 43](../2013/141-medicines-amendment-act-2013.md#DLM4640416) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 20(3)(g): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1202,8 +1226,8 @@ that person is liable on conviction to imprisonment for a term not exceeding 3 m
 
 (1) Subject to subsection (2), the Minister may at any time, by notice in the *Gazette*,—
 
-- (a) prohibit any specified medical practitioner, dentist, midwife, designated prescriber, or veterinarian from prescribing controlled drugs:
-- (aa) prohibit any specified midwife from prescribing pethidine (as described in [Schedule 2](#DLM436586)):
+- (a) prohibit any specified medical practitioner, dentist, midwife, nurse practitioner, optometrist, designated prescriber, or veterinarian from prescribing controlled drugs:
+- (aa) *\[Repealed\]*
 - (b) prohibit any specified person from exercising all or any of the rights conferred by [section 8](#DLM436242), whether those rights are so conferred on persons generally or on a particular class of person to which that person belongs.
 
 (2) The Minister shall not exercise any power conferred on him by subsection (1)—
@@ -1213,6 +1237,8 @@ that person is liable on conviction to imprisonment for a term not exceeding 3 m
 - (c) in the case of a veterinarian, except on the recommendation of the Veterinary Council of New Zealand; or
 - (ca) in the case of a midwife, except on the recommendation of the Nursing Council of New Zealand; or
 - (d) in the case of a pharmacist, except on the recommendation of the Pharmacy Council; or
+- (da) in the case of a nurse practitioner, except on the recommendation of the Nursing Council; or
+- (db) in the case of an optometrist, except on the recommendation of the Optometrists and Dispensing Opticians Board; or
 - (e) in the case of any designated prescriber to whom paragraph (d) does not apply, except on the recommendation of the Council or Board, specified in regulations made under this Act, that has jurisdiction in respect of the class of registered health professional to which the designated prescriber belongs.
 
 (3) The Minister may at any time, by notice in the *Gazette*, revoke any notice given under subsection (1).
@@ -1223,37 +1249,38 @@ that person is liable on conviction to imprisonment for a term not exceeding 3 m
 
 (5A) Despite subsection (5), it is not necessary, unless the Council or Board so requires, for any other body to conduct an investigation or inquiry or to be represented at the inquiry conducted by the Council or Board.
 
-(6) Without prejudice to the liability of any person under any other provision of this Act, every medical practitioner, dentist, midwife, designated prescriber, or veterinarian who prescribes any controlled drug in contravention of a notice under subsection (1) commits an offence against this Act and is liable on conviction—
+(6) Without prejudice to the liability of any person under any other provision of this Act, every medical practitioner, dentist, midwife, nurse practitioner, optometrist, designated prescriber, or veterinarian who prescribes any controlled drug in contravention of a notice under subsection (1) commits an offence against this Act and is liable on conviction—
 
 - (a) to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,000 or to both where a Class A controlled drug or a Class B controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (b) to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200 or to both, in any other case.
 
-(7) Without prejudice to the liability of any midwife under any other provision of this Act, every midwife who prescribes pethidine (as so described) in contravention of a notice under subsection (1) commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,000, or to both.
+(7) *\[Repealed\]*
 
 SR 1966/82 rr 13(2), 21, 35
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1)(a): amended, on 1 July 2014, by [section 44(1)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 23(1)(a): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(1)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(1)(a): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 23(1)(aa): inserted, on 28 August 1990, by section 16(1) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 23(1)(aa): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 23(1)(aa): repealed, on 1 July 2014, by [section 44(2)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 23(2)(c): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(2)(ca): inserted, on 28 August 1990, by section 16(2) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 23(2)(ca): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(2)(d): amended, on 22 June 2005, by [section 15](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356254) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 23(2)(da): inserted, on 1 July 2014, by [section 44(3)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 23(2)(db): inserted, on 1 July 2014, by [section 44(3)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 23(2)(e): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(4): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(5): replaced, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(5A): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 23(6): amended, on 1 July 2014, by [section 44(4)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 23(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(6): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(6): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(6): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 23(7): inserted, on 28 August 1990, by section 16(3) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 23(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 23(7): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 23(7): repealed, on 1 July 2014, by [section 44(5)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
 
 </details>
 
@@ -1266,7 +1293,7 @@ SR 1966/82 rr 13(2), 21, 35
 - (a) in the course or for the purpose of the treatment of the person for dependency; and
 - (b) otherwise than in accordance with subsection (2).
 
-(1A) Every midwife or designated prescriber commits an offence against this Act who prescribes, administers, or supplies a controlled drug for or to a person who the midwife or prescriber has reason to believe is dependent on that or any other controlled drug, in the course of, or for the purpose of, the treatment of the person for dependency.
+(1A) Every midwife, nurse practitioner, optometrist, or designated prescriber commits an offence against this Act who prescribes, administers, or supplies a controlled drug for or to a person who the midwife or prescriber has reason to believe is dependent on that or any other controlled drug, in the course of, or for the purpose of, the treatment of the person for dependency.
 
 (2) In the course or for the purpose of the treatment for dependency of a person who the practitioner has reason to believe is dependent on that or any other controlled drug, a medical practitioner may prescribe, administer, or provide a controlled drug for or to the person if the medical practitioner—
 
@@ -1313,6 +1340,7 @@ SR 1966/82 rr 13(2), 21, 35
 <details><summary>Amendment history</summary>
 
 - Section 24: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 24(1A): amended, on 1 July 2014, by [section 45](../2013/141-medicines-amendment-act-2013.md#DLM4640418) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 24(1A): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 24(1A): amended, on 22 October 2003, by [section 4(1)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218102) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 24(7)(a): amended, on 22 October 2003, by [section 4(2)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218102) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
@@ -1573,16 +1601,16 @@ In any proceedings against any person in respect of any offence against this Act
 
 #### 33 Notification of conviction of medical practitioners, etc
 
-Where any person being a medical practitioner, pharmacist, dentist, midwife, designated prescriber, or veterinarian is convicted of any offence against this Act or against any regulations made under this Act, the court shall cause particulars of the conviction to be sent to the person charged with the duty of keeping the register on which the name of the convicted person appears as a medical practitioner, pharmacist, dentist, midwife, designated prescriber, or veterinarian, as the case may be.
+(1) If a person who is a veterinarian, medical practitioner, pharmacist, dentist, midwife, nurse practitioner, optometrist, or designated prescriber is convicted of any offence against this Act or regulations made under it, the court must send particulars of the conviction to—
 
-1965 No 45 s 19
+- (a) the Registrar of the Veterinary Council of New Zealand, if the person is a veterinarian; or
+- (b) the responsible authority for the health profession to which the person belongs, in any other case.
+
+(2) In this section, **responsible authority** has the meaning given to it in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-- Section 33: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 33: amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 33: amended, on 28 August 1990, by section 17 of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 33: replaced, on 1 July 2014, by [section 46](../2013/141-medicines-amendment-act-2013.md#DLM4096212) of the Medicines Amendment Act 2013 (2013 No 141).
 
 </details>
 
@@ -1741,7 +1769,7 @@ is sufficient evidence of that fact.
 - (e) prohibiting, limiting, restricting, and imposing conditions on, either generally or in relation to particular cases or classes of case or particular classes of person, the prescribing, production, manufacture, procuring, supply, use, or possession of controlled drugs pursuant to any provision of [section 8](#DLM436242):
 - (f) requiring persons who are engaged in the import, export, production, manufacture, procuring, supply, or administration of any controlled drug, or who utilise any controlled drug in the course of or in connection with their profession, trade, or calling, or any occupation whether paid or unpaid, or who otherwise undertake the supply or administration of any controlled drug, to keep records in such form and manner and to furnish information with respect to such matters as may be prescribed:
 - (fa) regulating the issue of standing orders that authorise the supply and administration of controlled drugs, imposing conditions, limitations, requirements, or restrictions in relation to the contents of standing orders of that kind and their use, and providing for any other matters that are necessary or desirable for the administration of standing orders of that kind:
-- (g) regulating the issue by medical practitioners, dentists, midwives, designated prescribers, and veterinarians of prescriptions for the supply of any controlled drug, and requiring persons issuing or dispensing prescriptions in respect of any such drug to furnish such information relating to those prescriptions as may be prescribed:
+- (g) regulating the issue by medical practitioners, dentists, midwives, nurse practitioners, optometrists, designated prescribers, and veterinarians of prescriptions for the supply of any controlled drug, and requiring persons issuing or dispensing prescriptions in respect of any such drug to furnish such information relating to those prescriptions as may be prescribed:
 - (ga) prescribing the circumstances in which, and the conditions under which, any person or class of persons may possess needles or syringes notwithstanding that those needles or syringes may be intended to be used for the purpose of the commission of offences against this Act:
 - (gb) regulating the sale, exchange, or supply of needles or syringes—
   - (i) by medical practitioners or pharmacists generally, or by those approved for the purpose by the Director-General of Health; or
@@ -1773,6 +1801,7 @@ is sufficient evidence of that fact.
 <details><summary>Amendment history</summary>
 
 - Section 37(1)(fa): inserted, on 22 October 2003, by [section 6](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218106) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 37(1)(g): amended, on 1 July 2014, by [section 47](../2013/141-medicines-amendment-act-2013.md#DLM4640419) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 37(1)(g): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 37(1)(g): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 37(1)(g): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
@@ -3160,7 +3189,7 @@ This Act may be cited as the [Misuse of Drugs Amendment Act 1978](../1978/65-mis
 
 **drug dealing offence** means,—
 
-- (a) in sections 30, 34, 38 to 41, 43, 46, and 47, any offence against section 12C(1)(a) of the principal Act:
+- (a) in sections 30, 34, 38 to 41, 43, and 47, any offence against section 12C(1)(a) of the principal Act:
 - (b) any offence against section 6 of the principal Act—
 
 in relation to a Class A controlled drug or a Class B controlled drug
@@ -3211,6 +3240,7 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 - Section 10(1) **dealing in cannabis on a substantial scale**: inserted, on 1 February 1998, by [section 3(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Section 10(1) **drug dealing offence**: replaced, on 12 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 10(1) **drug dealing offence** paragraph (a): amended, on 26 March 2015, by [section 4](../2015/25-misuse-of-drugs-amendment-act-1978-amendment-act-2015.md#DLM6403839) of the Misuse of Drugs Amendment Act 1978 Amendment Act 2015 (2015 No 25).
 - Section 10(1) **emergency permit**: amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **facility**: inserted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **intercept**: replaced, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -3974,13 +4004,15 @@ This is a reprint of the Misuse of Drugs Act 1975 that incorporates all the amen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Medicines Amendment Act 2013 (2013 No 141): [sections 41–47](../2013/141-medicines-amendment-act-2013.md#DLM4640409)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
