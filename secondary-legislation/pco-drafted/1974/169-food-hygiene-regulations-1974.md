@@ -10,9 +10,9 @@ gazetted: "1974-07-04"
 
 # Food Hygiene Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 July 2014
 
 Denis Blundell, Governor-General
 
@@ -22,7 +22,7 @@ At the Government House at Wellington this 1st day of July 1974
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1947,7 +1947,7 @@ may appeal against that decision or requirement to a District Court within 14 da
 
 (2) No appeal shall lie under subclause (1) against a refusal to register any premises, or to renew or revoke the registration of any premises, in accordance with the Health (Registration of Premises) Regulations 1966 (SR 1966/73).
 
-(3) An appeal under this regulation shall be made by way of originating application in accordance with the District Courts Rules 2009, and shall be filed in the office of the court nearest to the place of business or employment of the appellant.
+(3) An appeal under this regulation shall be made by way of originating application in accordance with the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566), and shall be filed in the office of the court nearest to the place of business or employment of the appellant.
 
 (4) On hearing an appeal brought under this regulation, the court may confirm, reverse, or modify the decision or requirement concerned, and the decision of the court on the appeal shall be final.
 
@@ -1957,7 +1957,7 @@ may appeal against that decision or requirement to a District Court within 14 da
 - Regulation 85(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Regulation 85(1)(a): amended, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Regulation 85(1)(b): amended, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
-- Regulation 85(3): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Regulation 85(3): amended, on 1 July 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/163-food-hygiene-amendment-regulations-2014.md) of the Food Hygiene Amendment Regulations 2014 (LI 2014/163).
 - Regulation 85(4): amended, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 
 </details>
@@ -2216,7 +2216,7 @@ This is a reprint of the Food Hygiene Regulations 1974 that incorporates all the
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -2224,11 +2224,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Food Hygiene Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/163-food-hygiene-amendment-regulations-2014.md) (LI 2014/163)
+
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27): [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md)
 
