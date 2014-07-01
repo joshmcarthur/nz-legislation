@@ -9,15 +9,15 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 July 2014
 
 **Assent:** 27 June 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1110,13 +1110,14 @@ The Parliamentary Service Commission is a public entity as defined in [section 4
 All assets and liabilities of the Parliamentary Corporation must be treated as the assets and liabilities of the Parliamentary Service for each of the following purposes:
 
 - (a) the audit of the Service:
-- (b) the information that is required to be provided by the Service under [section 14](../1989/44-public-finance-act-1989.md#DLM161614) or [section 15](../1989/44-public-finance-act-1989.md#DLM161617) of the Public Finance Act 1989:
+- (b) the information that is required to be provided by the Service under [sections 14 to 15A](../1989/44-public-finance-act-1989.md#DLM161614) and 15E of the Public Finance Act 1989:
 - (c) the reports and information required to be prepared under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808):
-- (d) any other matter done under, or in connection with, the Public Finance Act 1989.
+- (d) any other matter done under, or in connection with, the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 16(b): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 1 clause 16(b): amended, on 1 July 2014, by [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 clause 16(c): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -1446,7 +1447,7 @@ This is a reprint of the Parliamentary Service Act 2000 that incorporates all th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1455,6 +1456,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [sections 48–58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665)
 
 State Sector Amendment Act 2013 (2013 No 49): [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
