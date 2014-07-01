@@ -2,6 +2,7 @@
 title: "Medicines (Designated Prescriber: Optometrists) Amendment Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/183"
 number: "SR 2007/183"
+made: "2007-07-02"
 gazetted: "2007-07-05"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2007-07-05"
 
 # Medicines (Designated Prescriber: Optometrists) Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/183/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/183/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Medicines (Designated Prescriber: Optometrists) Amendment Regulations 2007: revoked, on 1 July 2014, pursuant to [section 51(b)](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096221) of the Medicines Amendment Act 2013 (2013 No 141).
+
+</details>
 
 <a id="DLM442217"></a>
 
@@ -96,6 +107,24 @@ These regulations, which amend the [Medicines (Designated Prescriber: Optometris
 
 These regulations substitute a new schedule of optometric medicines into the principal regulations. The new schedule is the same as the current schedule except for the addition of prescription medicines, cyclopentolate and tropicamide.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 July 2007.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Medicines (Designated Prescriber: Optometrists) Amendment Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Medicines Amendment Act 2013 (2013 No 141): [section 51(b)](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096221)
