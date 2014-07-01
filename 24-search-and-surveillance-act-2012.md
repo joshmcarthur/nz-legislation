@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 5 April 2012
 
@@ -2883,7 +2883,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 
 #### 170 Annual reporting of search and surveillance powers by Commissioner
 
-(1) The Commissioner must include in every annual report prepared by him or her for the purposes of [section 39](../1989/44-public-finance-act-1989.md#DLM162412) of the Public Finance Act 1989—
+(1) The Commissioner must include in every annual report prepared by him or her for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989—
 
 - (a) the number of occasions on which entry or search powers under [Part 2](#DLM2136632) or [3](#DLM2136693) of this Act were exercised without a warrant in the period covered by the report:
 - (b) the number of occasions on which warrantless surveillance powers under [Part 3](#DLM2136693) of this Act were exercised in the period covered by the report that involved the use of a surveillance device:
@@ -2908,11 +2908,17 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 - (b) a visual surveillance device:
 - (c) a tracking device.
 
+<details><summary>Amendment history</summary>
+
+- Section 170(1): amended, on 1 July 2014, by [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
 <a id="DLM2136885"></a>
 
 #### 171 Annual reporting of search and surveillance powers by agencies other than Police
 
-(1) The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in [column 2 of the Schedule](#DLM4356950) must include in every annual report prepared by the chief executive for the purposes of [section 39](../1989/44-public-finance-act-1989.md#DLM162412) of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
+(1) The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in [column 2 of the Schedule](#DLM4356950) must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
 
 - (a) the number of occasions on which entry or search powers were exercised without a warrant in the period covered by the report:
 - (b) the number of occasions on which warrantless surveillance powers were exercised in the period covered by the report that involved the use of a surveillance device:
@@ -2929,6 +2935,12 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 - (c) the exercise of any power of entry that does not also confer a power of search:
 - (d) a search undertaken by consent:
 - (e) any prescribed search or surveillance, or search or surveillance of a prescribed kind, in any prescribed area or an area of a prescribed kind.
+
+<details><summary>Amendment history</summary>
+
+- Section 171(1): amended, on 1 July 2014, by [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
 
 <a id="DLM2136887"></a>
 
@@ -6485,17 +6497,19 @@ In the period commencing on the date of commencement of [section 98(3)(a)](#DLM2
 
 #### 348 Transitional provision in relation to sections 198 to 200 of Summary Proceedings Act 1957
 
-(1) Despite their repeal by [section 337](#DLM2137151), [sections 198 to 200](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 remain in force for the purposes of any enactment that incorporates or refers to any of those provisions.
-
-(2) Subsection (1) does not limit the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
-
-(3) This section expires on the close of 30 June 2014.
-
 2014-07-01
 
 [Search and Surveillance Act 2012](#DLM2136500)
 
 Section 348 expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 348: expired, on 1 July 2014, by [section 348(3)](#DLM2137164).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM4356929"></a>
 
@@ -6852,6 +6866,8 @@ Psychoactive Substances Act 2013 (2013 No 53): [sections 108](../2013/53-psychoa
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 164](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166179)
 
+Public Finance Amendment Act 2013 (2013 No 50): [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665)
+
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Electronic Identity Verification Act 2012 (2012 No 123): [section 76](123-electronic-identity-verification-act-2012.md#DLM1777925)
@@ -6861,3 +6877,5 @@ Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](120-sale-and
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 177](72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670824)
 
 [Search and Surveillance Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686441) (SR 2012/229)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 348(3)](#DLM2137164)
