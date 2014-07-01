@@ -9,15 +9,15 @@ assent: "1971-11-19"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 July 2014
 
 **Assent:** 19 November 1971
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1135,215 +1135,109 @@ In this Act, unless the context otherwise requires,—
 
 #### 76 Interpretation
 
-In this Part, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**bank** means any person, firm, or corporation, carrying on the business of banking
+- Section 76: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
-**printer** means any person, firm, or corporation, engaged in printing
+</details>
 
-**quarter** means a period of 3 consecutive calendar months in any year ending with the last day of March, June, September, or December.
-
-1954 No 52 s 120
+*\[Repealed\]*
 
 <a id="DLM400676"></a>
 
 #### 77 Cheque duty payable
 
-(1) Unless otherwise provided by this Act, or by or pursuant to any enactment mentioned in [Schedule 1](#DLM401042), or by any local or private Act, cheque duty shall be paid to the Crown on every bill of exchange made or drawn after the commencement of this Act.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this section, the expression **stamp duty** when used in any Act mentioned in [Schedule 1](#DLM401042), or in any local or private Act in force before the commencement of this Act, shall, unless the context otherwise requires, include cheque duty.
+- Section 77: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
-1954 No 52 ss 2, 39, 121; 1967 No 3 s 5(1)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM400677"></a>
 
 #### 78 Rates of cheque duty
 
-(1) Cheque duty shall be computed at the rate of 5 cents per bill of exchange.
-
-(2) Cheque duty prepaid on bill of exchange forms under [section 81](#DLM400698), [section 82](#DLM400800), or [section 83](#DLM400802) shall be computed at the rate of 5 cents per form.
-
 <details><summary>Amendment history</summary>
 
-- Section 78: replaced, on 4 July 1980, by [section 2](../1980/3-stamp-and-cheque-duties-amendment-act-1980.md#DLM35686) of the Stamp and Cheque Duties Amendment Act 1980 (1980 No 3).
+- Section 78: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400679"></a>
 
 #### 79 No cheque duty payable on certain bills
 
-(1) No cheque duty shall be payable on any of the following bills of exchange—
-
-- (a) a bill of exchange drawn or made by any person acting on behalf of the Crown other than a person to whom [section 80](#DLM400688) applies:
-- (b) *\[Repealed\]*
-- (ba) a bill of exchange drawn or made under the National Provident Fund Act 1950:
-- (c) a bill of exchange drawn or made by or on behalf of the trustees of a war fund subject to the War Funds Act 1915:
-- (d) a bill of exchange drawn or made by or on behalf of the New Zealand Council of Organisations for Relief Service Overseas:
-- (e) *\[Repealed\]*
-- (f) a bill of exchange drawn or made by or on behalf of any Provincial Patriotic Council, or any Welfare Committee, for the purposes of the [Patriotic and Canteen Funds Act 1947](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246644):
-- (g) a bill of exchange drawn or made by or on behalf of a friendly society, or any branch of a friendly society, or any credit union, in each case registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), and in accordance with that Act or the rules of the society or branch or credit union:
-- (h) a bill of exchange drawn or made by or on behalf of an industrial and provident society registered under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405), and in accordance with that Act, or the rules of the society:
-- (i) *\[Repealed\]*
-- (j) any coupon issued by any Electric Power Board under the Electric Power Boards Act 1925, or by any Railway Board under the Local Railways Act 1914.
-
-(2) No cheque duty shall be payable on any overseas bill of exchange drawn or made in favour of any person mentioned in subsection (1), if, had the bill of exchange been drawn or made by that person, no cheque duty would have been payable on it by virtue of that subsection.
-
-(3) If in accordance with the custom of merchants or bankers any bill of exchange is drawn in a set, and one of the set is duly stamped, the other or others of the set, unless issued or in some manner negotiated apart from the one stamped, shall not be liable to cheque duty.
-
-1908 No 81 [s 9(c)(iv)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144474); 1909 No 12 s 98(1)(b); 1914 No 32 s 94; 1925 No 38 s 115; 1947 No 63 [s 45(1)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM247294); 1954 No 52 ss 38, 127, 131(a), (b), (c), (d); 1956 No 63 s 129; 1959 No 30 s 134
-
 <details><summary>Amendment history</summary>
 
-- Section 79(1)(b): repealed, on 19 December 1989, by section 5 of the Stamp and Cheque Duties Amendment Act 1989 (1989 No 154).
-- Section 79(1)(ba): inserted, on 9 December 1976, by section 3 of the Stamp and Cheque Duties Amendment Act 1976 (1976 No 120).
-- Section 79(1)(e): repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
-- Section 79(1)(f): amended, on 17 May 2005, by [section 23](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348935) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 79(1)(g): replaced, on 1 April 1983, by section 6(1) of the Stamp and Cheque Duties Amendment Act 1983 (1983 No 39).
-- Section 79(1)(i): repealed, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 79(2): replaced, on 21 September 1972, by section 7 of the Stamp and Cheque Duties Amendment Act 1972 (1972 No 6).
+- Section 79: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400688"></a>
 
 #### 80 Exemption from cheque duty by agreement
 
-(1) This section shall apply to—
-
-- (a) Public Trust when acting otherwise than on behalf of the Crown:
-- (b) Tower Corporation:
-- (c) State Insurance Limited:
-- (d) Housing New Zealand Corporation:
-- (e) the Accident Compensation Corporation.
-- (f) *\[Repealed\]*
-- (g) *\[Repealed\]*
-
-(2) The Commissioner may by written agreement with any person to whom this section applies exempt from cheque duty all bills of exchange drawn or made on behalf of that person.
-
-(3) In consideration of any agreement made by the Commissioner under this section, the other party to the agreement shall pay to the Crown by way of composition a sum equivalent to the cheque duty which would, were it not for the agreement and this section, be payable.
-
-(4) Every sum payable by way of composition under this section shall constitute a debt payable to the Crown by the party to the agreement other than the Commissioner, and shall be due on such dates as shall be specified in the agreement.
-
-(5) Any agreement under this section may be terminated by 1 month's notice in writing given by either party. After termination, cheque duty shall be payable on all bills of exchange which would, were it not for the termination of the agreement, be exempt.
-
-1954 No 52 ss 129, 130(2); 1965 No 47 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 80(1)(a): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 80(1)(b): amended, on 20 August 1990, pursuant to section 31(5) of the Tower Corporation Act 1990 (1990 No 2 (P)).
-- Section 80(1)(c): amended, on 22 June 1990, pursuant to [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
-- Section 80(1)(d): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 80(1)(e): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 80(1)(f): repealed, on 31 October 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
-- Section 80(1)(g): repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
+- Section 80: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400698"></a>
 
 #### 81 Cheque duty payable by licensed banks
 
-(1) The Commissioner may, on application by the General Manager for New Zealand of any bank, grant to the bank a licence to supply to its customers or to procure on its own behalf bill of exchange forms prepaid with cheque duty in accordance with this section.
-
-(2) The grant of a licence to a bank under this section shall be subject to such other conditions as may be required by the Commissioner who may at any time and from time to time, by notice in writing to the bank, amend those conditions.
-
-(3) Within 21 days after the expiry of each quarter, every bank that at any time during the quarter was a licensed bank shall forward to the Commissioner a statement in the form prescribed by the Commissioner containing particulars of all bill of exchange forms prepaid with cheque duty supplied to its customers or procured on its own behalf during that quarter. The statement shall contain particulars of all prepaid forms that have not been used and have been destroyed by the bank during that quarter, or that have been defaced or spoiled after issue but before being further acted on and that have been destroyed by the bank during that quarter.
-
-(4) Every statement sent to the Commissioner under subsection (3) shall be verified by the signature of the General Manager, the Accountant, or any other senior administrative officer of the head office of the bank in New Zealand, and shall be accompanied by the amount of cheque duty payable for the quarter to which the statement relates, less the amount of duty that has been paid for prepaid forms that have been destroyed by the bank during the quarter and particulars of which are contained in the statement.
-
-(5) The Commissioner may, by giving 3 months notice in writing forwarded by registered post to the General Manager for New Zealand of any bank licensed under this section, cancel the licence granted to that bank, and on the expiry of the 3 months which shall commence from the date on which the notice was posted, the licence held by that bank shall be cancelled and cease to have any force or effect.
-
-(6) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 81(6): repealed, on 26 July 1996, by [section 15](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393271) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+- Section 81: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400800"></a>
 
 #### 82 Cheque duty payable by licensed printers
 
-(1) The Commissioner may, on application by any printer, and on receiving such security as the Commissioner may from time to time require, grant to the printer a licence to print for the use of customers or on the printer's own behalf bill of exchange forms prepaid with cheque duty in accordance with this section.
-
-(2) The grant of a licence to a printer under this section shall be subject to such conditions as may be required by the Commissioner who may at any time and from time to time by notice in writing to the printer, amend those conditions.
-
-(3) Within 21 days after the last day of each month, every printer licensed under this section shall forward to the Commissioner a statement in the form prescribed by the Commissioner. The statement shall contain particulars of all forms prepaid with cheque duty printed for the use of customers or on the printer's own behalf during that month, and shall be accompanied by the amount of cheque duty (if any) payable for that month.
-
-(4) The Commissioner may by giving 7 days' notice in writing forwarded by registered post to any printer licensed under this section cancel the licence granted to that printer, and on the expiry of the 7 days which shall commence from the date on which the notice was posted, the licence shall be cancelled and cease to have any force or effect.
-
-(5) If a licence granted to any printer is cancelled, the printer shall, within 7 days after the cancellation, forward a statement to the Commissioner giving particulars of all forms prepaid with cheque duty which have been printed for the use of customers or on the printer's own behalf, and in respect of which no statement has been forwarded to the Commissioner in accordance with subsection (3), together with the amount of cheque duty payable for those prepaid forms.
-
-(6) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 82(6): repealed, on 26 July 1996, by [section 16](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393272) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+- Section 82: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400802"></a>
 
 #### 83 Cheque duty payable by other licensees
 
-(1) The Commissioner may, on application in the form prescribed by him for the purpose which shall be accompanied by the cheque duty payable, grant any person a licence, or may renew or extend any licence already granted, authorising the printing and use of bill of exchange forms prepaid with cheque duty.
-
-(2) On the grant of a licence, or the renewal or extension of a licence, the Commissioner shall issue to the printer nominated by the applicant an authority, in such form as shall be prescribed by the Commissioner, to print the prepaid forms to which the licence relates.
-
-(3) The grant of a licence to any person under this section, and the authority to the printer to print the prepaid forms, shall be subject to such conditions as may be required by the Commissioner.
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 83(4): repealed, on 26 July 1996, by [section 17](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393273) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+- Section 83: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400804"></a>
 
 #### 84 Cheque duty payable otherwise than under a licence
 
-(1) This section applies to all bills of exchange for which cheque duty has not been prepaid in accordance with [section 81](#DLM400698), or [section 82](#DLM400800), or [section 83](#DLM400802).
-
-(2) In this section,—
-
-**duly stamped** means stamped by—
-
-- (a) affixing a postage stamp or stamps on the face of the bill of exchange for the amount of the cheque duty payable on the bill; and
-- (b) effectively cancelling each postage stamp so as to render it incapable of being used again; and
-- (c) stating on the bill the true date of cancellation
-
-**postage stamp** has the same meaning as in [section 2(1)](../1998/2-postal-services-act-1998.md#DLM423264) of the Postal Services Act 1998.
-
-(3) A bill of exchange drawn or made in New Zealand shall be duly stamped by the drawer or maker of the bill before he delivers it out of his hands.
-
-(4) Subject to subsection (2) of [section 79](#DLM400679), a bill of exchange drawn or made out of New Zealand shall be duly stamped by the first holder of the bill in New Zealand before he presents it for acceptance or payment, or endorses, or transfers, or in any manner negotiates it.
-
-(5) A bill of exchange which comes into the hands of any person before it has been duly stamped shall be duly stamped by that person before he presents it for payment, or endorses, or transfers, or otherwise negotiates it, or accepts it, or pays it; but no person shall thereby be relieved from liability for any offence committed by him against any provision of this Act in respect of that bill:
-
-provided that a bill of exchange which is drawn or made in New Zealand and bears on its face a printed inscription indicating that the bill is exempt from cheque duty or that cheque duty has been paid shall be deemed to be duly stamped for the purposes of this subsection unless the person into whose hands the bill comes has reason to believe that the bill is not exempt from cheque duty, or that the cheque duty purporting to have been paid has not been paid.
-
-(6) If a bill of exchange, to which the appropriate postage stamp is affixed, is held in good faith by a holder without notice of the stamp having been affixed otherwise than in accordance with this section, the bill of exchange shall, so far as it relates to the holder, be deemed to be duly stamped.
-
-(7) No bill of exchange shall be noted or protested by any notary public or other person unless it appears to be duly stamped.
-
-(8) For the purposes of subsection (6), notice of an omission by any person to cancel a stamp in the due manner shall not be notice of a breach of this section if the holder cancels the stamp as soon as the bill comes into his hands.
-
-(9) *\[Repealed\]*
-
-1954 No 52 ss 122, 123, 124, 125, 126, 128
-
 <details><summary>Amendment history</summary>
 
-- Section 84(2): replaced, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
-- Section 84(6): amended, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
-- Section 84(9): repealed, on 26 July 1996, by [section 18](../1996/60-stamp-and-cheque-duties-amendment-act-1996.md#DLM393274) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+- Section 84: repealed, on 1 July 2014, by [section 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400813"></a>
 
@@ -1353,9 +1247,9 @@ provided that a bill of exchange which is drawn or made in New Zealand and bears
 
 - (a) that any bill of exchange forms for which cheque duty has been prepaid otherwise than under [section 81](#DLM400698) have not been used; or
 - (b) that any bill of exchange forms for which cheque duty has been prepaid under [section 83](#DLM400802) have not been printed; or
-- (c) that any bills of exchange for which cheque duty has been paid have been spoiled, defaced, lost, or destroyed after issue but before being further acted on,—
+- (c) that any bills of exchange for which cheque duty has been paid have been, before 1 July 2014, spoiled, defaced, lost, or destroyed after issue but before being further acted on,—
 
-he may, on application made in writing within 8 years after the date of payment of the duty, and accompanied by the bill of exchange forms, or the licence and the authority to print, or the bills of exchange, or such evidence as he thinks sufficient of their loss or destruction, refund the duty to the person entitled to it; but no refund shall be made if the duty amounts to less than $1.
+the Commissioner may, on application made in writing before 22 July 2014 and within 8 years after the date of payment of the duty, and accompanied by the bill of exchange forms, or the licence and the authority to print, or the bills of exchange, or such evidence as the Commissioner thinks sufficient of their loss or destruction before 1 July 2014, refund the duty to the person entitled to it; but no refund shall be made if the duty amounts to less than $1.
 
 (2) A refund under subsection (1) must be made in accordance with the requirements of [section 184A](../1994/166-tax-administration-act-1994.md#DLM358789) of the Tax Administration Act 1994.
 
@@ -1363,6 +1257,10 @@ he may, on application made in writing within 8 years after the date of payment 
 
 <details><summary>Amendment history</summary>
 
+- Section 85(1): amended, on 1 July 2014, by [section 3(6)(b)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
+- Section 85(1): amended, on 1 July 2014, by [section 3(6)(c)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
+- Section 85(1): amended, on 1 July 2014, by [section 3(6)(d)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
+- Section 85(1)(c): amended, on 1 July 2014, by [section 3(6)(a)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 85(2): inserted, on 7 October 1998 (applying to refunds of cheque duty arising on and after 1 April 2000), by [section 82(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433077) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
@@ -2468,13 +2366,15 @@ This is a reprint of the Stamp and Cheque Duties Act 1971 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Cheque Duty Repeal Act 2014 (2014 No 29): [section 3](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
@@ -2488,21 +2388,11 @@ Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
-Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65): [section 23](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348935)
-
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-Local Government Act 2002 (2002 No 84): [section 266](../2002/84-local-government-act-2002.md#DLM174092)
-
-Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): [sections 73–75](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86479)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): [sections 4–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md)
-
-Accident Insurance Act 1998 (1998 No 114): section 415(1)
 
 Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [sections 82(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433077), [83(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078)
 
@@ -2522,34 +2412,14 @@ Rehabilitation Act Repeal Act 1991 (1991 No 80): [section 2(1)](../1991/80-rehab
 
 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76)
 
-State Insurance Act 1990 (1990 No 36): [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md)
-
-Tower Corporation Act 1990 (1990 No 2 (P)): [section 31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551)
-
-Stamp and Cheque Duties Amendment Act 1989 (1989 No 154)
-
-Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81): section 21(1)
-
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
 Superannuation Schemes Act 1989 (1989 No 10): section 32(3)
 
 Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16)
 
-State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
-
-Stamp and Cheque Duties Amendment Act 1983 (1983 No 39)
-
 Stamp and Cheque Duties Amendment Act 1981 (1981 No 7)
 
 Inland Revenue Department Amendment Act 1980 (1980 No 32): section 8(2)
 
-Stamp and Cheque Duties Amendment Act 1980 (1980 No 3)
-
-Stamp and Cheque Duties Amendment Act 1976 (1976 No 120)
-
-Superannuation Schemes Act 1976 (1976 No 3): section 11(3)
-
 Inland Revenue Department Act 1974 (1974 No 133): section 50(2)
-
-Stamp and Cheque Duties Amendment Act 1972 (1972 No 6)
