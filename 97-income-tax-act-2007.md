@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 1 November 2007
 
@@ -191,15 +191,17 @@ ancillary tax , income tax liability , non-filing taxpayer , pay , provisional t
 
 **Double tax agreements: subpart [BH](#DLM1512384)**
 
-(2) Under subpart [BH](#DLM1512384) (Double tax agreements) a double tax agreement has effect in relation to—
-
-- (a) income tax; or
-- (b) any other tax imposed by this Act; or
-- (c) the exchange of information that relates to a tax, as defined in paragraphs (a)(i) to (v) of the definition of **tax** in [section 3](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
+(2) [Subpart BH](#DLM1512384) (Double tax agreements) provides for the effect of a double tax agreement.
 
 Commissioner , double tax agreement , income tax , tax , tax avoidance arrangement
 
 2004 No 35 s [BB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section BB 3(2): replaced, on 1 July 2014, by [section 5](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735814) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1512327"></a>
 
@@ -658,7 +660,7 @@ Commissioner , income tax , tax avoidance arrangement
 
 **Overriding effect**
 
-(4) Despite anything in this Act, except subsection (5), or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a double tax agreement has effect in relation to—
+(4) Despite anything in this Act, except subsection (5) or (5B), or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a double tax agreement has effect in relation to—
 
 - (a) income tax:
 - (b) any other tax imposed by this Act:
@@ -667,6 +669,10 @@ Commissioner , income tax , tax avoidance arrangement
 **Agreement for recovery of tax**
 
 (5) An agreement that provides for the recovery of unpaid tax is subject to [Part 10A](../1994/166-tax-administration-act-1994.md#DLM357923) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+
+**Foreign account information-sharing agreements**
+
+(5B) A foreign account information-sharing agreement is subject to [Part 11B](../1994/166-tax-administration-act-1994.md#DLM6191600) of the Tax Administration Act 1994.
 
 **Reference to profits**
 
@@ -682,6 +688,9 @@ associated , business , double tax agreement , income , income tax , Inland Reve
 
 <details><summary>Amendment history</summary>
 
+- Section BH 1(4): amended, on 1 July 2014, by [section 6(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section BH 1(5B) heading: inserted, on 1 July 2014, by [section 6(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section BH 1(5B): inserted, on 1 July 2014, by [section 6(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(7) heading: added, on 8 December 2009, by [section 5](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section BH 1(7): added, on 8 December 2009, by [section 5](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section BH 1 list of defined terms **associated**: inserted, on 8 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -8925,7 +8934,7 @@ amount , charitable purpose , community housing entity , exempt income , income 
 <details><summary>Amendment history</summary>
 
 - Section CW 42B: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 32(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735897) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 42B(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 32(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735897) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42B(2)(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 32(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735897) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -12352,6 +12361,7 @@ capital limitation , commercial fit-out , expenditure
 
 - (a) income tax:
 - (b) a tax imposed in a country or territory outside New Zealand that is substantially the same as income tax:
+- (bb) an amount withheld under section 1471 or 1472 of the Internal Revenue Code of 1986 (USA), as amended from time to time:
 - (c) ancillary tax, unless listed in subsection (2):
 - (d) a civil penalty under [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994:
 - (e) a tax, a penalty, or interest on unpaid tax that is—
@@ -12375,6 +12385,12 @@ capital limitation , commercial fit-out , expenditure
 ancillary tax , deduction , ESCT , FBT , general permission , income tax , New Zealand , NRWT , pay , PAYE , RWT , tax
 
 2004 No 35 s [DB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 1(1)(bb): inserted, on 1 July 2014, by [section 41](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736024) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
 
 <a id="DLM1513574"></a>
 
@@ -93796,6 +93812,8 @@ In this Act, unless the context requires otherwise,—
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
+**foreign account information-sharing agreement** means a double tax agreement that facilitates the exchange of information named *Agreement between the Government of the United States of America and the Government of New Zealand to Improve International Tax Compliance and to Implement FATCA*
+
 **foreign ASAP** means a financial arrangement that is an agreement for the sale and purchase of property or services and, at the time the ASAP is entered into 50% or more of the consideration in New Zealand dollars is in a foreign currency, measured using spot rates at that time
 
 **foreign attributed income** means a company’s income for the income year that is—
@@ -97434,6 +97452,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fixed-rate share** paragraph (i): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **flat-owning company**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(14)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section YA 1 **foreign account information-sharing agreement**: inserted, on 1 July 2014, by [section 144(15)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **foreign ASAP**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 144(16)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **foreign attributed income** paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(19)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign attributed loss offsets**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(20)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
