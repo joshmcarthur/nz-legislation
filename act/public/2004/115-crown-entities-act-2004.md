@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 21 December 2004
 
@@ -568,7 +568,7 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 - (c) in relation to the giving of directions to the entity under [subpart 1](#DLM330349) of Part 3:
 - (d) to review the operations and performance of the entity under [subpart 3](#DLM330398) of Part 3:
 - (e) to request information from the entity under [subpart 3](#DLM330398) of Part 3, whether for a review or otherwise:
-- (f) to participate in the process of setting and monitoring the entity's strategic direction and targets under [Part 4](#DLM330504):
+- (f) to participate in the process of setting the entity's strategic direction and performance expectations and monitoring the entity's performance under [Part 4](#DLM330504):
 - (g) in relation to other matters in this Act or another Act.
 
 (2) This section does not limit another Minister's relationship with the statutory entity under any other authority.
@@ -580,6 +580,7 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 18 July 2013, by [section 9(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 27(1)(f): replaced, on 1 July 2014, by [section 43](../2013/51-crown-entities-amendment-act-2013.md#DLM5326979) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 27(3): inserted, on 18 July 2013, by [section 9(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 27(4): inserted, on 18 July 2013, by [section 9(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
@@ -893,9 +894,16 @@ A member of a statutory entity is entitled, in accordance with the fees framewor
 
 <a id="DLM329978"></a>
 
-#### 49 Entity must act consistently with objectives, functions, statement of intent, and output agreement
+#### 49 Entity must act consistently with objectives, functions, statement of intent, and statement of performance expectations
 
-The board of a statutory entity must ensure that the entity acts in a manner consistent with its objectives, functions, current statement of intent, and output agreement (if any) under [Part 4](#DLM330504).
+The board of a statutory entity must ensure that the entity acts in a manner consistent with its objectives, functions, current statement of intent, and current statement of performance expectations under [Part 4](#DLM330504).
+
+<details><summary>Amendment history</summary>
+
+- Section 49 heading: amended, on 1 July 2014, by [section 44(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326980) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 49: amended, on 1 July 2014, by [section 44(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326980) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM329979"></a>
 
@@ -1432,7 +1440,7 @@ A shareholding Minister of a Crown entity company must present the constitution 
 - (a) to appoint and remove members by shareholder resolution in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
 - (b) to review the operations and performance of the company under [subpart 3](#DLM330398) of Part 3; and
 - (c) to request information from the entity under [subpart 3](#DLM330398) of Part 3, whether for a review or otherwise; and
-- (d) to participate in the process of setting and monitoring the company's strategic direction and targets under [Part 4](#DLM330504); and
+- (d) to participate in the process of setting the company's strategic direction and performance expectations and monitoring the company's performance under [Part 4](#DLM330504); and
 - (e) to do other things under this Act or another Act or the company's constitution.
 
 (2) The shareholding Ministers may give directions to the company only if expressly authorised to do so by this Act or another Act.
@@ -1445,6 +1453,7 @@ A shareholding Minister of a Crown entity company must present the constitution 
 
 <details><summary>Amendment history</summary>
 
+- Section 88(1)(d): replaced, on 1 July 2014, by [section 45](../2013/51-crown-entities-amendment-act-2013.md#DLM5326981) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 88(4): inserted, on 18 July 2013, by [section 16](../2013/51-crown-entities-amendment-act-2013.md#DLM5326946) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 88(5): inserted, on 18 July 2013, by [section 16](../2013/51-crown-entities-amendment-act-2013.md#DLM5326946) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
@@ -1512,9 +1521,16 @@ A member of a Crown entity company is not entitled to any compensation or other 
 
 <a id="DLM330334"></a>
 
-#### 92 Duty to act consistently with objectives, functions, statement of intent, and output agreement
+#### 92 Duty to act consistently with objectives, functions, statement of intent, and statement of performance expectations
 
-The board of a Crown entity company must ensure that the company acts in a manner consistent with its objectives, functions, current statement of intent, and current output agreement (if any).
+The board of a Crown entity company must ensure that the company acts in a manner consistent with its objectives, functions, current statement of intent, and current statement of performance expectations.
+
+<details><summary>Amendment history</summary>
+
+- Section 92 heading: amended, on 1 July 2014, by [section 46(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326982) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 92: amended, on 1 July 2014, by [section 46(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326982) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330335"></a>
 
@@ -2272,7 +2288,7 @@ The address for service in respect of a statutory entity is the address of the h
 **Crown entity group** means a group comprising—
 
 - (a) a Crown entity; and
-- (b) its Crown entity subsidiaries under paragraph (a) of the definition of Crown entity subsidiaries in column 2 of [section 7(1)(c)](#DLM329641); and
+- (b) its Crown entity subsidiaries, other than multi-parent subsidiaries; and
 - (c) any entity that is its subsidiary for the purpose of any financial reporting standard that applies to the Crown entity under generally accepted accounting practice
 
 **debt security** has the meaning set out in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
@@ -2293,16 +2309,29 @@ The address for service in respect of a statutory entity is the address of the h
 
 **generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
+**next Budget day** means the day on which the Minister of Finance will next deliver a Budget under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
+
 **outputs**—
 
 - (a) means the goods or services that are supplied by a Crown entity; but
 - (b) does not include goods and services that are produced for purchase or consumption solely within the Crown entity group
+
+**pre-Budget period** means—
+
+- (a) the period of 3 months ending when the Minister of Finance next delivers a Budget under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808); or
+- (b) if the Minister of Finance gives less than 3 months' notice of the next Budget day, the period commencing on the day on which the Minister of Finance gives that notice and ending when the Minister of Finance delivers the Budget
 
 **public security** has the meaning set out in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
 **registered bank** has the meaning set out in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
 
 **registered building society** means a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) that is registered on the register of building societies kept under that Act
+
+**reportable class of outputs**, in respect of a financial year, means a class of outputs—
+
+- (a) that the Crown entity proposes to supply in the financial year; and
+- (b) that is directly funded (in whole or in part) by the Crown in accordance with an appropriation for the purpose, or by grants distributed under any Act, or by levies, fees, or charges prescribed by or under any Act; and
+- (c) that is not exempted for that financial year under [section 149F](#DLM6176678)
 
 **security** has the meaning set out in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 except that it does not include the things referred to in subsection (1)(d) to (f) of that section
 
@@ -2312,7 +2341,11 @@ The address for service in respect of a statutory entity is the address of the h
 
 <details><summary>Amendment history</summary>
 
+- Section 136(1) **Crown entity group** paragraph (b): replaced, on 1 July 2014, by [section 47(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 136(1) **next Budget day**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) **pre-Budget period**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) **reportable class of outputs**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -2328,7 +2361,7 @@ The address for service in respect of a statutory entity is the address of the h
 
 (2) Subsection (1) is subject to [section 198](#DLM331108).
 
-### Planning: Statement of intent
+### Planning: statement of intent
 
 <a id="DLM330539"></a>
 
@@ -2336,26 +2369,71 @@ The address for service in respect of a statutory entity is the address of the h
 
 The purpose of a statement of intent is to promote the public accountability of a Crown entity by—
 
-- (a) enabling the Crown to participate in the process of setting the Crown entity's medium-term intentions and undertakings:
+- (a) enabling the Crown to participate in the process of setting the Crown entity's strategic intentions and medium-term undertakings:
 - (b) setting out for the House of Representatives those intentions and undertakings:
 - (c) providing a base against which the Crown entity's actual performance can later be assessed.
+
+<details><summary>Amendment history</summary>
+
+- Section 138(a): amended, on 1 July 2014, by [section 48](../2013/51-crown-entities-amendment-act-2013.md#DLM5326991) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330540"></a>
 
 #### 139 Obligation to prepare statement of intent
 
-(1) At or before the start of each financial year, a Crown entity must prepare a statement of intent for the Crown entity for that financial year and at least the 2 following financial years.
+(1) A Crown entity must provide to its responsible Minister a statement of intent for the Crown entity that complies with this section and [section 141](#DLM330542).
 
-(2) However, in the case of a Crown entity group,—
+(2) A statement of intent must relate to the forthcoming financial year and at least the following 3 financial years.
 
-- (a) the parent Crown entity must prepare a statement of intent for the Crown entity group as if—
-  - (i) [section 142(1)(a)](#DLM330543) required 2 forecast financial statements, 1 for the parent Crown entity and 1 for the Crown entity group; and
-  - (ii) [sections 138 to 142](#DLM330539) otherwise required consolidated information in respect of the Crown entity group (rather than a single Crown entity); and
-- (b) no other member of the Crown entity group needs to prepare a statement of intent.
+(3) The Crown entity must provide a statement of intent at least once in every 3-year period.
 
-(3) This section applies unless the Crown entity is exempted from its requirements by or under this or another Act.
+(4) This section applies unless the Crown entity is exempted from the requirements of this section by or under this or another Act.
 
-1989 No 44 [s 41C](../1989/44-public-finance-act-1989.md#DLM162434)
+<details><summary>Amendment history</summary>
+
+- Section 139: replaced, on 1 July 2014, by [section 49](../2013/51-crown-entities-amendment-act-2013.md#DLM5326992) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176626"></a>
+
+#### 139A Minister may require Crown entity to prepare new statement of intent at any time
+
+(1) A Crown entity's responsible Minister may, if the Minister considers it necessary or desirable, require the Crown entity to provide a new statement of intent at any time.
+
+(2) A statement of intent provided under this section must comply with [sections 139](#DLM330540) and [141](#DLM330542).
+
+(3) Despite [section 139(2)](#DLM330540), the Minister may require the new statement of intent to relate to the remainder of the current financial year in addition to the forthcoming financial year and at least the following 3 financial years.
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 1 July 2014, by [section 49](../2013/51-crown-entities-amendment-act-2013.md#DLM5326992) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176627"></a>
+
+#### 139B Minister may grant extension of time for, or waive, requirement to provide statement of intent
+
+(1) If a Crown entity is likely to have a significant change in the nature or scope of its functions, the responsible Minister may grant the Crown entity an extension, of up to 1 year, of the period specified in [section 139(3)](#DLM330540).
+
+(2) However, the responsible Minister must not grant an extension unless he or she is satisfied that the extension will enable the entity to improve the quality of the statement of intent that it provides.
+
+(3) If a Crown entity is likely to be disestablished or, in the case of a Crown entity company, removed from the register under the Companies Act 1993, the responsible Minister may grant the entity a waiver of the requirements in [section 139](#DLM330540).
+
+(4) If the responsible Minister grants an extension or a waiver under this section,—
+
+- (a) the responsible Minister must, as soon as practicable after granting the extension or waiver, notify the Crown entity of the extension or waiver and the Minister's reasons for granting it; and
+- (b) the Crown entity must, as soon as practicable after receiving notice under paragraph (a), publish notice of the extension or waiver, and the Minister's reasons for granting it, on an Internet site maintained by or on behalf of the Crown entity; and
+- (c) the Crown entity must include, in the next annual report that it provides to its responsible Minister for presentation to the House of Representatives under [section 150](#DLM330552), a statement of the exemption or waiver and the Minister's reasons for granting it.
+
+<details><summary>Amendment history</summary>
+
+- Section 139B: inserted, on 1 July 2014, by [section 49](../2013/51-crown-entities-amendment-act-2013.md#DLM5326992) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330541"></a>
 
@@ -2363,72 +2441,75 @@ The purpose of a statement of intent is to promote the public accountability of 
 
 (1) As soon as practicable after a Crown entity is established, the Crown entity must comply with [section 139](#DLM330540) as if it were the start of the financial year.
 
-(2) The process requirements of [section 148(4)](#DLM330549), rather than [section 146](#DLM330547), apply to the process for preparing that statement of intent.
+(2) *\[Repealed\]*
 
-(3) The responsible Minister may give directions to the Crown entity on any matters referred to in [section 141(1)(b) to (d), (g), and (h)](#DLM330542) at any time before the Crown entity's statement of intent is in force under [section 144](#DLM330545).
+(3) The responsible Minister may give directions to the Crown entity on any matters referred to in [section 141(1) and (2)(a), (b), (d), and (e)](#DLM330542) at any time before the Crown entity's statement of intent is in force under [section 144](#DLM330545).
 
 (4) The directions apply as if they were the Crown entity's statement of intent, until the Crown entity's statement of intent is in force.
 
 (5) [Sections 113](#DLM330361), [114](#DLM330363), and [115](#DLM330364) apply to the directions.
 
-(6) An entity that becomes a Crown entity within 4 months before the end of the Crown entity's financial year, and that has prepared, in accordance with subsection (1), a statement of intent for the next financial year and at least the 2 following financial years, need not prepare a new statement of intent at or before the start of the next financial year.
+(6) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 140(2): repealed, on 1 July 2014, by [section 50(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326996) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 140(3): amended, on 1 July 2014, by [section 50(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326996) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 140(6): repealed, on 1 July 2014, by [section 50(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326996) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330542"></a>
 
 #### 141 Content of statement of intent
 
-(1) Each statement of intent must contain the following information for the full period to which it relates:
+(1) A statement of intent must, for the period to which it relates, set out the strategic objectives that the entity intends to achieve or contribute to (**strategic intentions**).
 
-- (a) key background information about the Crown entity and its operating environment:
-- (b) the nature and scope of the entity's functions and intended operations:
-- (c) the specific impacts, outcomes, or objectives that the entity seeks to achieve or contribute to and, if the entity is directed to give effect to or have regard to government policy directions, how those objectives might relate to any outcomes or objectives referred to in the direction:
-- (d) how the entity intends to perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives:
-- (e) how the entity proposes to manage the organisational health and the capability of the entity:
-- (f) the main financial and non-financial measures and standards by which the future performance of the Crown entity may be judged:
-- (g) the matters on which the Crown entity will consult or notify its responsible Minister before making a decision, the matters on which it will report to its responsible Minister, and the frequency of reporting:
-- (h) any process to be followed for the purpose of [section 100](#DLM330345):
-- (i) other matters the entity is required to include in its statement of intent under this Act or another Act:
-- (j) any other matters that are reasonably necessary to achieve an understanding of the entity's intentions and direction.
+(2) A statement of intent must also, for the period to which it relates,—
 
-(2) The statement of intent must also contain the information required by [section 142](#DLM330543) for the first financial year of the period to which it relates.
+- (a) explain the nature and scope of the entity's functions and intended operations:
+- (b) explain how the entity intends to manage its functions and operations to meet its strategic intentions:
+- (c) explain how the entity proposes to manage its organisational health and capability:
+- (d) explain how the entity proposes to assess its performance:
+- (e) identify any process to be followed for the purpose of section 100:
+- (f) set out and explain any other matters—
+  - (i) that are reasonably necessary to achieve an understanding of the entity's strategic intentions and capability:
+  - (ii) that the entity is required to include in its statement of intent under this Act or another Act.
 
-(3) A statement of intent must be in writing, be dated, and be signed on behalf of the board by 2 members of the entity or, in the case of a corporation sole, by the sole member.
+(3) A statement of intent—
 
-(4) A Crown entity that is to be disestablished or significantly restructured may, with the agreement of the responsible Minister, provide a statement of intent that includes the information required under this section and [section 142](#DLM330543) for a period of less than 3 financial years.
+- (a) must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member; and
+- (b) is a final statement of intent when it has been signed in accordance with paragraph (a).
 
-1989 No 44 [s 41D](../1989/44-public-finance-act-1989.md#DLM162438)
+<details><summary>Amendment history</summary>
+
+- Section 141: replaced, on 1 July 2014, by [section 51](../2013/51-crown-entities-amendment-act-2013.md#DLM5326997) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330543"></a>
 
 #### 142 Extra information required in statement of intent for first financial year
 
-(1) Each statement of intent must contain the following information for the first financial year of the period to which it relates:
+<details><summary>Amendment history</summary>
 
-- (a) forecast financial statements for the entity that have been prepared in accordance with generally accepted accounting practice; and
-- (b) a statement of forecast service performance; and
-- (c) any other measures and standards necessary to assess the Crown entity's performance at the end of the financial year; and
-- (d) a statement of all significant assumptions underlying the forecast financial statements; and
-- (e) any additional information and explanations needed to fairly reflect the forecast financial operations and financial position of the entity.
+- Section 142: repealed, on 1 July 2014, by [section 52](../2013/51-crown-entities-amendment-act-2013.md#DLM5327100) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
-(2) The statement of forecast service performance must describe the classes of outputs the Crown entity proposes to supply (except to the extent that the entity is exempted under [section 143](#DLM330544)) and—
+</details>
 
-- (a) provide measures and forecast standards of output delivery performance against which the entity's actual delivery of classes of outputs will be reported and audited in the statement of service performance at the end of the financial year; and
-- (b) identify the expected revenue to be earned, and proposed expenses to be incurred, for each class of outputs; and
-- (c) comply with generally accepted accounting practice; and
-- (d) include a statement of any exemptions granted under [section 143](#DLM330544).
+*\[Repealed\]*
 
 <a id="DLM330544"></a>
 
 #### 143 Exemption for certain outputs
 
-(1) The Minister of Finance may exempt, from any statement of forecast service performance required under [section 142(1)(b)](#DLM330543) or any statement of service performance required under [section 153(1)](#DLM330555), any class of outputs that the Minister is satisfied are—
+<details><summary>Amendment history</summary>
 
-- (a) not directly funded (in whole or in part) by the Crown in accordance with an appropriation for the purpose, or by grants distributed under any Act, or by levies, fees, or charges prescribed by or under any Act; or
-- (b) to be adequately reported on, in that financial year, to the House of Representatives by a Minister, department, or another public entity.
+- Section 143: repealed, on 1 July 2014, by [section 52](../2013/51-crown-entities-amendment-act-2013.md#DLM5327100) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
-(2) The Minister of Finance may exempt a class of outputs under subsection (1) that includes outputs that do not comply with paragraph (a) or paragraph (b) of that subsection if the Minister is satisfied that those outputs have an insignificant value.
+</details>
 
-(3) A statement of forecast service performance does not need to contain information about exempted outputs.
+*\[Repealed\]*
 
 <a id="DLM330545"></a>
 
@@ -2439,8 +2520,14 @@ A statement of intent is in force—
 - (a) from the later of—
   - (i) the date on which the final statement of intent is provided to the responsible Minister; or
   - (ii) the first day of the period to which the statement of intent relates; and
-- (b) until a new statement of intent is in force in relation to that entity or group (despite the end of any financial year to which the statement relates); and
+- (b) until a new statement of intent is in force in relation to that entity (despite the end of any financial year to which the statement relates); and
 - (c) with any amendments that are made as described in [section 147](#DLM330548) or [section 148](#DLM330549).
+
+<details><summary>Amendment history</summary>
+
+- Section 144(b): amended, on 1 July 2014, by [section 53](../2013/51-crown-entities-amendment-act-2013.md#DLM5327101) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330546"></a>
 
@@ -2448,10 +2535,16 @@ A statement of intent is in force—
 
 Ministers may participate in determining the content of statements of intent as follows:
 
-- (a) a responsible Minister may agree with the Crown entity that information additional to that required by [sections 141](#DLM330542) and [142](#DLM330543) be included in the statement of intent:
+- (a) a responsible Minister may agree with the Crown entity that information additional to that required by [section 141](#DLM330542) be included in the statement of intent:
 - (b) a responsible Minister may, by written notice to 1 or more Crown entities, specify the particular form in which any information in the statement of intent must be disclosed:
 - (c) a responsible Minister may make comments on a draft statement of intent under [section 146](#DLM330547) or on an amendment to a statement of intent proposed by the Crown entity under [section 148](#DLM330549):
 - (d) a responsible Minister may direct amendments to certain information in a statement of intent under [section 147](#DLM330548).
+
+<details><summary>Amendment history</summary>
+
+- Section 145(a): amended, on 1 July 2014, by [section 54](../2013/51-crown-entities-amendment-act-2013.md#DLM5327102) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330547"></a>
 
@@ -2461,40 +2554,60 @@ Ministers may participate in determining the content of statements of intent as 
 
 (2) The process that must be followed in providing a statement of intent is as follows:
 
-- (a) the Crown entity must provide a draft statement of intent to its responsible Minister by whichever is the later of—
-  - (i) 30 days before the start of each financial year; or
-  - (ii) if the Crown entity's financial year ends on 30 June, the date that the first Appropriation Bill relating to a financial year is introduced into the House of Representatives in accordance with [section 12](../1989/44-public-finance-act-1989.md#DLM161601) of the Public Finance Act 1989; and
-- (b) the responsible Minister must provide to the entity any comments that he or she may have on the draft no later than—
-  - (i) 14 days before the start of the financial year, if subsection (2)(a)(i) applies; or
-  - (ii) 16 days after receiving the draft, if subsection (2)(a)(ii) applies; and
+- (a) the Crown entity must provide a draft statement of intent to its responsible Minister—
+  - (i) not later than 2 months before the start of the first financial year to which the statement of intent relates; or
+  - (ii) in the case of a newly established Crown entity, within the time frame specified by the responsible Minister; or
+  - (iii) if the responsible Minister has requested the statement of intent under [section 139A](#DLM6176626), within the time frame specified by the responsible Minister; and
+- (b) the responsible Minister must provide to the entity any comments that he or she may have on the draft not later than 15 working days after receiving it; and
 - (c) the entity must consider the comments (if any) on the draft and provide the final statement of intent to its responsible Minister—
-  - (i) on or before the start of the financial year, if subsection (2)(a)(i) applies; or
-  - (ii) 30 days after the draft was supplied to the responsible Minister, if subsection (2)(a)(ii) applies.
+  - (i) as soon as practicable after receiving the comments (if any) but before the start of the first financial year to which the statement of intent relates; or
+  - (ii) in the case of a newly established Crown entity,—
+    - (A) as soon as practicable, but not later than 25 working days, after receiving the comments; or
+    - (B) if the responsible Minister does not provide comments within the period specified in paragraph (b), not later than 25 working days after the end of that period; or
+  - (iii) if the responsible Minister has requested the statement of intent under [section 139A](#DLM6176626),—
+    - (A) as soon as practicable, but not later than 25 working days, after receiving the comments; or
+    - (B) if the responsible Minister does not provide comments within the period specified in paragraph (b), not later than 25 working days after the end of that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 146(2): replaced, on 1 July 2014, by [section 55](../2013/51-crown-entities-amendment-act-2013.md#DLM5327103) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330548"></a>
 
-#### 147 Amendments to statement of intent by responsible Minister
+#### 147 Amendments to final statement of intent by responsible Minister
 
-(1) A responsible Minister of a Crown entity may direct a Crown entity to amend any provision that is included in the entity's statement of intent under [section 141(1)(b), (c), (d), (f), (g), or (h)](#DLM330542) or [section 142(1)(b)](#DLM330543).
+(1) A responsible Minister of a Crown entity may direct a Crown entity to amend any provision that is included in the entity's final statement of intent under [section 141(1) or (2)(a), (b), (d), or (e)](#DLM330542).
 
-(2) If a responsible Minister intends to so direct, the process is as follows:
+(2) [Sections 113 to 115](#DLM330361) (other than [section 115(2)](#DLM330364)) apply to a direction under subsection (1).
 
-- (a) the Minister must give a direction to the Crown entity specifying the amendment that it is required to give effect to; and
-- (b) [sections 113](#DLM330361), [114](#DLM330363), and [115](#DLM330364) apply.
+(3) The amendment to the statement of intent, as specified by the Minister, is in force from the effective date of the direction.
 
-(3) The amendment to the statement of intent, as specified by the Minister, is in force from the effective date of the direction (which may not be earlier than the date on which the direction is presented to the House of Representatives under [section 115](#DLM330364)).
+(4) An amendment under this section—
 
-(4) The final amendment must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member.
+- (a) must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member; and
+- (b) is a final amendment when it has been signed in accordance with paragraph (a).
 
 (5) [Section 148](#DLM330549) does not apply to amendments made under this section.
 
 1989 No 44 [s 41G](../1989/44-public-finance-act-1989.md#DLM162449)
 
+<details><summary>Amendment history</summary>
+
+- Section 147 heading: amended, on 1 July 2014, by [section 56(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327104) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 147(1): replaced, on 1 July 2014, by [section 56(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327104) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 147(2): replaced, on 1 July 2014, by [section 56(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327104) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 147(3): amended, on 1 July 2014, pursuant to [section 56(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327104) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 147(4): replaced, on 1 July 2014, by [section 56(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327104) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 <a id="DLM330549"></a>
 
-#### 148 Amendments to statement of intent by Crown entity
+#### 148 Amendments to final statement of intent by Crown entity
 
-(1) A Crown entity may amend its statement of intent.
+(1) A Crown entity may amend its final statement of intent.
 
 (2) A Crown entity must amend its statement of intent if—
 
@@ -2506,32 +2619,367 @@ Ministers may participate in determining the content of statements of intent as 
 
 (3) The Crown entity must make the amendment required under subsection (2) as soon as practicable after the entity becomes aware of the facts that give rise to the obligation to amend under this section.
 
-(4) A Crown entity must amend its statement of intent in accordance with the following process:
+(4) The following process applies to an amendment under subsection (1) or (2):
 
 - (a) the Crown entity must provide a draft amendment to its responsible Minister; and
-- (b) the responsible Minister must provide to the entity any comments that he or she may have no later than 14 days after receiving the draft; and
-- (c) the entity must consider the comments (if any) and must provide the final amendment to its responsible Minister as soon as practicable; and
-- (d) the final amendment to the statement of intent is in force from the date on which the final amendment is provided to the responsible Minister.
+- (b) the responsible Minister must provide to the entity any comments that he or she may have no later than 15 working days after receiving the draft; and
+- (c) the entity must consider the comments (if any) and must provide the final amendment to its responsible Minister as soon as practicable.
+- (d) *\[Repealed\]*
+
+(5) An amendment under this section—
+
+- (a) must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member; and
+- (b) is a final amendment when it has been signed in accordance with paragraph (a).
+
+(6) A final amendment under this section is in force from the date on which it is provided to the responsible Minister.
+
+(7) A Crown entity may, instead of amending its final statement of intent, provide to its responsible Minister under [section 146](#DLM330547) a new statement of intent that complies with [sections 139](#DLM330540) and [141](#DLM330542).
 
 <details><summary>Amendment history</summary>
 
+- Section 148 heading: amended, on 1 July 2014, by [section 57(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(1): amended, on 1 July 2014, by [section 57(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 148(2)(b)(i): amended, on 18 July 2013, by [section 35](../2013/51-crown-entities-amendment-act-2013.md#DLM5326969) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(4): amended, on 1 July 2014, by [section 57(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(4)(b): amended, on 1 July 2014, by [section 57(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(4)(c): amended, on 1 July 2014, by [section 57(5)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(4)(d): repealed, on 1 July 2014, by [section 57(6)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(5): inserted, on 1 July 2014, by [section 57(7)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(6): inserted, on 1 July 2014, by [section 57(7)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 148(7): inserted, on 1 July 2014, by [section 57(7)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327105) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
 <a id="DLM330550"></a>
 
-#### 149 Obligation to present and publish statement of intent
+#### 149 Obligation to publish and present statement of intent
 
-(1) A responsible Minister for a Crown entity must present a copy of the final statement of intent, and any amendment to it, to the House of Representatives no later than 5 working days after the final statement of intent or amendment (as the case may be) is received by the Minister or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
+(1) A Crown entity must, as soon as practicable after providing a final statement of intent to its responsible Minister, publish the statement of intent on an Internet site maintained by or on behalf of the entity.
 
-(2) A responsible Minister who presents a final statement of intent that covers a limited period in accordance with [section 141(4)](#DLM330542) must also present with it an explanation of why it was not possible to produce a statement of intent for the period of 3 financial years.
+(2) Despite subsection (1), if a final statement of intent relates to a period commencing on or after the next Budget day, the responsible Minister may require the Crown entity not to publish the statement in the pre-Budget period.
 
-(3) A Crown entity must publish its statement of intent as soon as practicable after it has been presented to the House of Representatives, but in any case not later than 10 working days after the statement of intent is received by the Minister, in a manner consistent with any instructions given under [section 174](#DLM330581).
+(3) The responsible Minister (or another Minister, if subsection (5) applies) must present a copy of the final statement of intent to the House of Representatives—
 
-1989 No 44 [s 41F](../1989/44-public-finance-act-1989.md#DLM162446)
+- (a) in the same document as the entity's annual report for the financial year before the first full financial year to which the statement of intent relates (*see* section 150); or
+- (b) in any other document presented on or before the date on which the annual report described in paragraph (a) is presented.
 
-### Reporting: Annual report
+(4) An entity's statement of intent may be presented or published in a document that includes any other statement or information, whether or not that other statement or information relates to the entity, but only if each statement or set of information is separately identifiable within that document.
+
+(5) A Minister other than the responsible Minister may present an entity's statement of intent to the House of Representatives if—
+
+- (a) the statement is presented in a document that includes another statement or other information; and
+- (b) that other Minister is responsible for presenting that other statement or information.
+
+<details><summary>Amendment history</summary>
+
+- Section 149: replaced, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176672"></a>
+
+#### 149A Obligation to publish and present amendments to statement of intent
+
+(1) As soon as practicable after an amendment to a statement of intent is finalised under [section 147](#DLM330548) or [148](#DLM330549),—
+
+- (a) the Crown entity must publish the amendment on an Internet site maintained by or on behalf of the entity; and
+- (b) the responsible Minister must present a copy of the amendment to the House of Representatives.
+
+(2) Despite subsection (1),—
+
+- (a) if the amendment will come into force on or after the next Budget day, the responsible Minister—
+  - (i) may require the entity not to publish the amendment in the pre-Budget period; and
+  - (ii) need not present the amendment to the House of Representatives in that period; and
+- (b) the entity must not publish an amendment to a statement of intent before publishing the statement of intent under [section 149](#DLM330550); and
+- (c) the responsible Minister must not present a copy of an amendment to a statement of intent to the House of Representatives before presenting a copy of the statement of intent to the House of Representatives under [section 149](#DLM330550); and
+- (d) if Parliament is not in session, subsection (1)(b) does not apply, but the responsible Minister must present a copy of the amendment to the House of Representatives as soon as possible after the commencement of the next session of Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Section 149A: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+### Planning: statement of performance expectations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176674"></a>
+
+#### 149B Purpose of statement of performance expectations
+
+The purpose of a statement of performance expectations for a Crown entity is to—
+
+- (a) enable the responsible Minister to participate in the process of setting annual performance expectations; and
+- (b) enable the House of Representatives to be informed of those expectations; and
+- (c) provide a base against which actual performance can be assessed.
+
+<details><summary>Amendment history</summary>
+
+- Section 149B: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176675"></a>
+
+#### 149C Obligation to prepare statement of performance expectations
+
+(1) Before the start of each financial year, a Crown entity must prepare a statement of performance expectations for that financial year that complies with [section 149E](#DLM6176677).
+
+(2) However, if the Crown entity does not propose to supply any reportable classes of outputs in that financial year, the entity's statement of performance expectations—
+
+- (a) must comply with [section 149E(1)(b) to (d) and (3)](#DLM6176677); but
+- (b) need not comply with [section 149E(1)(a) or (2)](#DLM6176677).
+
+<details><summary>Amendment history</summary>
+
+- Section 149C: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176676"></a>
+
+#### 149D Statement of performance expectations for newly established Crown entities
+
+(1) As soon as practicable after a Crown entity is established, the Crown entity must comply with [section 149C](#DLM6176675) as if it were the start of the financial year.
+
+(2) However, if the Crown entity is established during the last 4 months of its financial year, the responsible Minister may—
+
+- (a) waive the requirement for the entity to comply with subsection (1); and
+- (b) require the entity's first statement of performance expectations to cover the period from the date on which the entity is established until the end of the entity's first full financial year.
+
+(3) The responsible Minister may, at any time before the entity's first statement of performance expectations becomes final (*see* [section 149E(3)(c)](#DLM6176677)), give directions to the Crown entity on any matters referred to in section 149E, other than the forecast financial statements referred to in section 149E(1)(d).
+
+(4) The directions apply as if they were the Crown entity's statement of performance expectations until the entity's first statement of performance expectations becomes final.
+
+(5) [Sections 113 to 115](#DLM330361) apply to the directions.
+
+<details><summary>Amendment history</summary>
+
+- Section 149D: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176677"></a>
+
+#### 149E Content of statement of performance expectations
+
+(1) Each statement of performance expectations must, in relation to a Crown entity and a financial year,—
+
+- (a) identify each reportable class of outputs for the financial year; and
+- (b) identify each exemption granted under [section 149F(1)(a)](#DLM6176678) for the financial year; and
+- (c) state whether the entity proposes to supply any class of outputs in the financial year that is not a reportable class of outputs; and
+- (d) contain forecast financial statements that comply with [section 149G](#DLM6176679).
+
+(2) For each reportable class of outputs, the statement of performance expectations must—
+
+- (a) include a concise explanation of what the class of outputs is intended to achieve; and
+- (b) identify the expected revenue and proposed expenses for the class of outputs; and
+- (c) include a concise explanation of how the performance of the class of outputs will be assessed.
+
+(3) A statement of performance expectations—
+
+- (a) must comply with generally accepted accounting practice; and
+- (b) must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member; and
+- (c) is a final statement of performance expectations when it has been signed in accordance with paragraph (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 149E: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176678"></a>
+
+#### 149F Exemption for certain outputs
+
+(1) The Minister of Finance may exempt, for 1 or more financial years or until further notice, 1 or more classes of outputs from—
+
+- (a) any statement of performance expectations required under [section 149C](#DLM6176675) or [149D](#DLM6176676); or
+- (b) any statement of performance required under [section 151(1)(b)](#DLM330553).
+
+(2) The Minister of Finance must not exempt a class of outputs from a statement of performance expectations or a statement of performance unless he or she is satisfied that—
+
+- (a) the class of outputs is not material to the statement; or
+- (b) the class of outputs will be adequately reported on to the House of Representatives by a Minister, a department, or another public entity; or
+- (c) for any other reason, the exemption does not unreasonably compromise accountability for the performance of the Crown entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 149F: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176679"></a>
+
+#### 149G Forecast financial statements
+
+(1) Each statement of performance expectations, in relation to a Crown entity and a financial year, must contain forecast financial statements for the financial year, prepared in accordance with generally accepted accounting practice.
+
+(2) The forecast financial statements must include—
+
+- (a) a statement of all significant assumptions underlying the forecast financial statements; and
+- (b) any additional information and explanations needed to fairly reflect the forecast financial operations and financial position of the entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 149G: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176680"></a>
+
+#### 149H Ministerial involvement in statements of performance expectations
+
+Ministers may participate in determining the contents of statements of performance expectations as follows:
+
+- (a) a responsible Minister may agree with a Crown entity that information additional to that required by [section 149E](#DLM6176677) be included in the statement of performance expectations:
+- (b) a responsible Minister may, by written notice to 1 or more Crown entities, specify the particular form in which any information in the statement of performance expectations must be disclosed:
+- (c) a responsible Minister may make comments on a draft statement of performance expectations under [section 149I](#DLM6176681) or on an amendment to a final statement of performance expectations proposed by a Crown entity under [section 149K](#DLM6176683):
+- (d) a responsible Minister may direct amendments to information in a final statement of performance expectations under [section 149J](#DLM6176682).
+
+<details><summary>Amendment history</summary>
+
+- Section 149H: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176681"></a>
+
+#### 149I Process for providing statement of performance expectations to responsible Minister
+
+(1) A Crown entity that is required to prepare a statement of performance expectations must provide it to its responsible Minister.
+
+(2) The process that must be followed in providing a statement of performance expectations is as follows:
+
+- (a) the Crown entity must provide a draft statement of performance expectations to its responsible Minister—
+  - (i) not later than 2 months before the start of the financial year to which the statement of performance expectations relates; or
+  - (ii) in the case of a newly established Crown entity to which [section 149D](#DLM6176676) applies, within the time frame specified by the responsible Minister; and
+- (b) the responsible Minister must provide to the entity any comments that he or she may have on the draft not later than 15 working days after receiving it; and
+- (c) the entity must consider the comments (if any) on the draft and provide the final statement of performance expectations to the responsible Minister—
+  - (i) as soon as practicable after receiving the comments (if any), but before the start of the financial year to which the statement of performance expectations relates; or
+  - (ii) if the Crown entity is a newly established entity to which [section 149D](#DLM6176676) applies,—
+    - (A) as soon as practicable, but not later than 25 working days, after receiving the comments; or
+    - (B) if the responsible Minister does not provide comments within the period specified in paragraph (b), not later than 25 working days after the end of that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 149I: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176682"></a>
+
+#### 149J Amendments to final statement of performance expectations by responsible Minister
+
+(1) A responsible Minister for a Crown entity may direct a Crown entity to amend any provision that is included in the entity's final statement of performance expectations.
+
+(2) However, subsection (1) does not apply in respect of the forecast financial statements included in an entity's statement of performance expectations.
+
+(3) [Sections 113 to 115](#DLM330361) (other than [section 115(2)](#DLM330364)) apply to a direction under subsection (1).
+
+(4) An amendment under this section—
+
+- (a) must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member; and
+- (b) is a final amendment when it has been signed in accordance with paragraph (a).
+
+(5) [Section 149K](#DLM6176683) does not apply to amendments made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 149J: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176683"></a>
+
+#### 149K Amendments to final statement of performance expectations by Crown entity
+
+(1) A Crown entity may amend its final statement of performance expectations at any time.
+
+(2) A Crown entity must amend its final statement of performance expectations if—
+
+- (a) the information contained in the final statement of performance expectations is false or misleading in a material particular; or
+- (b) the intentions and undertakings in the final statement of performance expectations are significantly altered or affected by—
+  - (i) a direction given to the Crown entity by a Minister; or
+  - (ii) a direction under [section 107](#DLM330355); or
+  - (iii) any change in the law; or
+  - (iv) any other change in the entity's operating environment.
+
+(3) The Crown entity must make an amendment required under subsection (2) as soon as practicable after the entity becomes aware of the facts that give rise to the obligation to amend under this section.
+
+(4) A Crown entity must amend its statement of performance expectations in accordance with the following process:
+
+- (a) the Crown entity must provide a draft amendment to its responsible Minister; and
+- (b) the responsible Minister must provide to the entity any comments that he or she may have not later than 15 working days after receiving the draft; and
+- (c) the entity must consider the comments (if any) and provide the final amendment to its responsible Minister as soon as practicable.
+
+(5) An amendment under this section—
+
+- (a) must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member; and
+- (b) is a final amendment when it has been signed in accordance with paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 149K: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176684"></a>
+
+#### 149L Obligation to publish and present statement of performance expectations
+
+(1) A Crown entity must, as soon as practicable after providing a final statement of performance expectations to its responsible Minister, publish the statement on an Internet site maintained by or on behalf of the entity.
+
+(2) However, if the final statement of performance expectations relates to a period commencing on or after the next Budget day, the responsible Minister may require the Crown entity not to publish the statement in the pre-Budget period.
+
+(3) The responsible Minister (or another entity's responsible Minister, if subsection (5) applies) must present a copy of the final statement of performance expectations to the House of Representatives—
+
+- (a) in the same document as the entity's annual report for the previous financial year (*see* [section 150](#DLM330552)); or
+- (b) in any other document presented on or before the date on which the annual report described in paragraph (a) is presented.
+
+(4) An entity's statement of performance expectations may be presented or published in a document that includes any other statement or information, whether or not that other statement or information relates to the entity, but only if each statement or set of information is separately identifiable within that document.
+
+(5) A Minister other than the responsible Minister may present an entity's statement of performance expectations to the House of Representatives if—
+
+- (a) the statement is presented in a document that includes another statement or other information; and
+- (b) that other Minister is responsible for presenting that other statement or information.
+
+<details><summary>Amendment history</summary>
+
+- Section 149L: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6176685"></a>
+
+#### 149M Obligation to publish and present amendments to statement of performance expectations
+
+(1) As soon as practicable after an amendment to a final statement of performance expectations is finalised under [section 149J](#DLM6176682) or [149K](#DLM6176683),—
+
+- (a) the Crown entity must publish the amendment on an Internet site maintained by or on behalf of the entity; and
+- (b) the responsible Minister must present a copy of the amendment to the House of Representatives.
+
+(2) Despite subsection (1),—
+
+- (a) if the amendment will come into force on or after the next Budget day, the responsible Minister—
+  - (i) may require the entity not to publish the amendment in the pre-Budget period; and
+  - (ii) need not present the amendment to the House of Representatives in that period; and
+- (b) the entity must not publish an amendment to a statement of performance expectations before publishing the statement of performance expectations under [section 149L](#DLM6176684); and
+- (c) the responsible Minister must not present a copy of an amendment to a statement of performance expectations to the House of Representatives before presenting a copy of the statement of performance expectations to the House of Representatives under [section 149L](#DLM6176684); and
+- (d) if Parliament is not in session, subsection (1)(b) does not apply, but the responsible Minister must present a copy of the amendment to the House of Representatives as soon as possible after the commencement of the next session of Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Section 149M: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+### Reporting: annual report
 
 <a id="DLM330552"></a>
 
@@ -2539,13 +2987,10 @@ Ministers may participate in determining the content of statements of intent as 
 
 (1) A Crown entity must—
 
-- (a) at the end of each financial year, prepare a report on the affairs of the Crown entity; and
+- (a) as soon as practicable after the end of each financial year, prepare a report on the affairs of the Crown entity; and
 - (b) provide the report to its responsible Minister no later than 15 working days after receiving the audit report provided under [section 156](#DLM330558).
 
-(2) However, in the case of a Crown entity group,—
-
-- (a) the parent Crown entity must prepare an annual report on the affairs of the Crown entity group; and
-- (b) no other member of the Crown entity group needs to prepare an annual report.
+(2) *\[Repealed\]*
 
 (3) A responsible Minister of a Crown entity (or another Minister, if subsection (6) applies) must present the entity's annual report to the House of Representatives within 5 working days after the responsible Minister receives the annual report or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
@@ -2562,9 +3007,23 @@ Ministers may participate in determining the content of statements of intent as 
 
 <details><summary>Amendment history</summary>
 
+- Section 150(1)(a): amended, on 1 July 2014, by [section 59(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327131) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 150(2): repealed, on 1 July 2014, by [section 59(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327131) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(3): replaced, on 18 July 2013, by [section 36(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(5): inserted, on 18 July 2013, by [section 36(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(6): inserted, on 18 July 2013, by [section 36(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6178602"></a>
+
+#### 150A Special annual reporting requirements
+
+[Section 150](#DLM330552) is subject to [subpart 1](../1989/44-public-finance-act-1989.md#DLM162708) of Part 5 of the Public Finance Act 1989, which sets out special reporting requirements for newly established entities and entities that are disestablished.
+
+<details><summary>Amendment history</summary>
+
+- Section 150A: inserted, on 1 July 2014, by [section 60](../2013/51-crown-entities-amendment-act-2013.md#DLM5327132) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -2575,8 +3034,8 @@ Ministers may participate in determining the content of statements of intent as 
 (1) An annual report must contain the following information and reports in respect of the financial year to which it relates:
 
 - (a) information on operations that complies with subsection (2); and
-- (b) a statement of service performance in accordance with [section 153](#DLM330555); and
-- (c) the annual financial statements for the entity and, if the entity is the parent of a Crown entity group, the consolidated financial statements for the group in accordance with [section 154](#DLM330556); and
+- (b) a statement of performance in accordance with [section 153](#DLM330555); and
+- (c) the annual financial statements for the entity in accordance with [section 154](#DLM330556); and
 - (d) a statement of responsibility in accordance with [section 155](#DLM330557); and
 - (e) the audit report in accordance with [section 156](#DLM330558); and
 - (f) any new direction given to the entity by a Minister in writing under any enactment during that financial year, as well as other such directions that remain current; and
@@ -2586,13 +3045,22 @@ Ministers may participate in determining the content of statements of intent as 
 - (j) information required by [section 68(6)](#DLM330302) (which relates to permission to act despite being interested in a matter); and
 - (k) any matters that relate to or affect the entity's operations that the entity is otherwise required, or has undertaken, or wishes to report on in its annual report.
 
-(2) The annual report must provide the information that is necessary to enable an informed assessment to be made of the entity's operations and performance for that financial year, including an assessment against the intentions, measures, and standards set out in the statement of intent prepared at the beginning of the financial year.
+(1A) However, subsection (1)(b) does not apply unless the Crown entity supplied 1 or more reportable classes of outputs in that financial year.
+
+(1B) An annual report may contain end-of-year performance information that the Crown entity is required to prepare under section 19A of the Public Finance Act 1989.
+
+(2) The annual report must provide the information that is necessary to enable an informed assessment to be made of the entity's operations and performance for that financial year, including an assessment of the entity's progress in relation to its strategic intentions as set out in the most recent statement of intent.
 
 (3) An annual report must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member.
 
 <details><summary>Amendment history</summary>
 
+- Section 151(1)(b): amended, on 1 July 2014, by [section 61(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327134) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 151(1)(c): replaced, on 1 July 2014, by [section 61(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327134) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 151(1)(f): replaced, on 18 July 2013, by [section 37](../2013/51-crown-entities-amendment-act-2013.md#DLM5326971) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 151(1A): inserted, on 1 July 2014, by [section 61(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327134) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 151(1B): inserted, on 1 July 2014, by [section 61(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327134) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 151(2): amended, on 1 July 2014, by [section 61(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327134) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -2600,40 +3068,55 @@ Ministers may participate in determining the content of statements of intent as 
 
 #### 152 Disclosure of payments in respect of members, committee members, and employees
 
-(1) The annual report must include, in respect of the Crown entity or, in the case of a Crown entity group, for each Crown entity in the group,—
+(1) The annual report must include, in respect of the Crown entity,—
 
-- (a) for each member, the total value of the remuneration (other than compensation or other benefits referred to in paragraph (d)) paid or payable to the member in his or her capacity as a member from the entity (or entities in the group, as the case may be) during that financial year; and
-- (b) for each committee member who is not a board member or an employee, the total value of the remuneration (other than compensation or other benefits referred to in paragraph (d)) paid or payable to the member in his or her capacity as a committee member from the entity (or entities in the group, as the case may be) during that financial year; and
+- (a) for each member, the total value of the remuneration (other than compensation or other benefits referred to in paragraph (d)) paid or payable to the member in his or her capacity as a member from the entity during that financial year; and
+- (b) for each committee member who is not a board member or an employee, the total value of the remuneration (other than compensation or other benefits referred to in paragraph (d)) paid or payable to the member in his or her capacity as a committee member from the entity during that financial year; and
 - (c) the number of employees to whom, during the financial year, remuneration (other than compensation or other benefits referred to in paragraph (d)) was paid or payable in their capacity as employees, the total value of which is or exceeds $100,000 per annum, and the number of those employees in brackets of $10,000; and
 - (d) the total value of any compensation or other benefits paid or payable to persons who ceased to be members, committee members, or employees during the financial year in relation to that cessation and the number of persons to whom all or part of that total was paid or payable; and
 - (e) details of any indemnity provided by the entity during the financial year to any member, office holder, or employee; and
 - (f) details of any insurance cover effected by the entity during the financial year in respect of the liability or costs of any member, office holder, or employee.
 
+(1A) Despite section 156A, the annual report of a Crown entity that has 1 or more subsidiaries must include the information specified in subsection (1) in respect of each subsidiary as well as in respect of the Crown entity.
+
 (2) In subsection (1), **member** and **office holder** and **employee** include a person who was a member or office holder or employee at any time after the commencement of this Act but who is no longer a member, office holder, or employee.
 
 1989 No 44 [s 41I](../1989/44-public-finance-act-1989.md#DLM162455); 1993 No 105 [s 211](../1993/105-companies-act-1993.md#DLM321118)
 
+<details><summary>Amendment history</summary>
+
+- Section 152(1): amended, on 1 July 2014, by [section 62(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327135) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 152(1)(a): amended, on 1 July 2014, by [section 62(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327135) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 152(1)(b): amended, on 1 July 2014, by [section 62(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327135) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 152(1A): inserted, on 1 July 2014, by [section 62(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327135) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 <a id="DLM330555"></a>
 
-#### 153 Form and content of statement of service performance
+#### 153 Form and content of statement of performance
 
-(1) A statement of service performance must—
+A statement of performance must, in relation to a Crown entity and a financial year,—
 
 - (a) be prepared in accordance with generally accepted accounting practice; and
-- (b) describe each class of outputs supplied by the entity during the financial year; and
-- (c) include, for each class of outputs,—
-  - (i) the standards of delivery performance achieved by the entity, as compared with the forecast standards included in the entity's statement of forecast service performance at the start of the financial year; and
-  - (ii) the actual revenue earned and output expenses incurred, as compared with the expected revenues and proposed output expenses included in the entity's statement of forecast service performance at the start of the financial year.
+- (b) describe each reportable class of outputs for the financial year; and
+- (c) include, for each reportable class of outputs identified in the entity's statement of performance expectations for the financial year,—
+  - (i) the standards of delivery performance achieved by the entity, as compared with the forecast standards included in the entity's statement of performance expectations for the financial year; and
+  - (ii) the actual revenue earned and output expenses incurred, as compared with the expected revenues and proposed output expenses included in the entity's statement of performance expectations for the financial year.
 
-(2) A Crown entity need not prepare a statement of service performance in respect of outputs for which it has an exemption under [section 143](#DLM330544).
+<details><summary>Amendment history</summary>
+
+- Section 153: replaced, on 1 July 2014, by [section 63](../2013/51-crown-entities-amendment-act-2013.md#DLM5327136) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330556"></a>
 
 #### 154 Annual financial statements
 
-(1) At the end of each financial year, a Crown entity must prepare financial statements in relation to the entity for that financial year.
+(1) As soon as practicable after the end of each financial year, a Crown entity must prepare financial statements in relation to the entity for that financial year.
 
-(2) In addition, a Crown entity that is a parent of a Crown entity group must prepare consolidated financial statements in relation to the group for that financial year.
+(2) *\[Repealed\]*
 
 (3) The financial statements must—
 
@@ -2641,40 +3124,192 @@ Ministers may participate in determining the content of statements of intent as 
 - (b) include any other information or explanations needed to fairly reflect the financial operations and financial position; and
 - (c) include the forecast financial statements prepared at the start of the financial year, for comparison with the actual financial statements.
 
+<details><summary>Amendment history</summary>
+
+- Section 154(1): replaced, on 1 July 2014, by [section 64](../2013/51-crown-entities-amendment-act-2013.md#DLM5327138) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 154(2): repealed, on 1 July 2014, by [section 64](../2013/51-crown-entities-amendment-act-2013.md#DLM5327138) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 <a id="DLM330557"></a>
 
 #### 155 Statement of responsibility
 
 The statement of responsibility must—
 
-- (a) contain a statement of the signatories' responsibility for the preparation of the financial statements and statement of service performance and for the judgments in them; and
+- (a) contain a statement of the signatories' responsibility for the preparation of the financial statements and statement of performance and for the judgments in them; and
 - (b) contain a statement of the signatories' responsibility for establishing and maintaining a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting; and
-- (c) contain a statement that, in the opinion of the signatories, the financial statements and statement of service performance for the financial year fairly reflect the financial position and operations of the Crown entity; and
+- (c) contain a statement that, in the opinion of the signatories, the financial statements and statement of performance for the financial year fairly reflect the financial position and operations of the Crown entity; and
+- (ca) contain a statement of the signatories' responsibility for any end-of-year performance information provided by the Crown entity under section 19A of the Public Finance Act 1989, whether or not that information is included in the Crown entity's annual report; and
 - (d) be dated and signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member.
+
+<details><summary>Amendment history</summary>
+
+- Section 155(a): amended, on 1 July 2014, by [section 65(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327139) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 155(c): amended, on 1 July 2014, by [section 65(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327139) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 155(ca): inserted, on 1 July 2014, by [section 65(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5327139) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330558"></a>
 
 #### 156 Audit report
 
-(1) A Crown entity must forward to the Auditor-General—
+(1) A Crown entity must forward to the Auditor-General,—
 
-- (a) its annual financial statements, statement of service performance, and any other information that the Auditor-General has agreed, or is required, to audit within 3 months after the end of each financial year; and
-- (b) its annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
+- (a) within 3 months after the end of each financial year,—
+  - (i) the Crown entity's annual financial statements and statement of performance (if applicable); and
+  - (ii) any end-of-year performance information that the Crown entity is required to provide under section 19A of the Public Finance Act 1989; and
+  - (iii) any other information that the Auditor-General has agreed, or is required, to audit; and
+- (b) the Crown entity's annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
 
 (2) The Auditor-General must—
 
-- (a) audit the statements referred to in subsection (1)(a); and
-- (b) provide an audit report on them to the Crown entity within 4 months after the end of each financial year.
+- (a) audit the statements and information referred to in subsection (1)(a); and
+- (b) provide an audit report to the Crown entity within 4 months after the end of each financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 156: replaced, on 1 July 2014, by [section 66](../2013/51-crown-entities-amendment-act-2013.md#DLM5327140) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+### Application of this subpart to Crown entity groups
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2014, by [section 67](../2013/51-crown-entities-amendment-act-2013.md#DLM5327142) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6178683"></a>
+
+#### 156A Application of this subpart to Crown entity groups
+
+(1) A Crown entity (**entity A**) that is a member of a Crown entity group need not comply with this subpart except as required by this section and [section 156B](#DLM6178691).
+
+(2) Entity A must prepare a statement or report under this subpart if, at the relevant time,—
+
+- (a) entity A has 1 or more subsidiaries; and
+- (b) entity A is not a subsidiary of another Crown entity.
+
+(3) If entity A is required by this section to prepare a statement or report, this subpart—
+
+- (a) must be read as if it required the statement or report to include consolidated information in respect of the Crown entity group comprising entity A and its subsidiaries, rather than information in respect of entity A only; and
+- (b) otherwise applies with any necessary modifications.
+
+(4) In this section,—
+
+**relevant time**, in relation to a statement or report, means—
+
+- (a) the end of the period to which the statement or report relates; or
+- (b) if the statement or report relates to a period that includes a future period, the time when the statement or report is provided to entity A's responsible Minister
+
+**statement or report** means any of the following:
+
+- (a) statement of intent (*see* [section 139](#DLM330540)):
+- (b) statement of performance expectations (*see* [section 149C](#DLM6176675)):
+- (c) forecast financial statements (*see* [section 149G](#DLM6176679)):
+- (d) annual report (*see* [section 150](#DLM330552)):
+- (e) statement of performance (*see* [section 153](#DLM330555)):
+- (f) annual financial statements (*see* [section 154](#DLM330556))
+
+**subsidiary** means a subsidiary within the meaning of paragraph (b) or (c) of the definition of Crown entity group in [section 136(1)](#DLM330506).
+
+<details><summary>Amendment history</summary>
+
+- Section 156A: inserted, on 1 July 2014, by [section 67](../2013/51-crown-entities-amendment-act-2013.md#DLM5327142) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6178691"></a>
+
+#### 156B Minister of Finance may require additional reporting
+
+(1) Despite [section 156A](#DLM6178683), the Minister of Finance may, by notice in writing, require entity A or any other member of a Crown entity group (a **specified entity**) to prepare 1 or more statements or reports under this subpart as if it were not a member of a Crown entity group.
+
+(2) A notice must specify—
+
+- (a) which statements and reports are required; and
+- (b) the financial years or other period (which may be until further notice) for which each statement or report is required.
+
+(3) Before issuing a notice, the Minister of Finance must—
+
+- (a) consider the operations and functions of the specified entity; and
+- (b) consult the responsible Minister for the parent Crown entity of the Crown entity group to which the specified entity belongs; and
+- (c) be satisfied that each statement or report is necessary or desirable to enhance public accountability of the specified entity.
+
+(4) If a specified entity is required under this section to prepare a statement or report, this subpart applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 156B: inserted, on 1 July 2014, by [section 67](../2013/51-crown-entities-amendment-act-2013.md#DLM5327142) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+### Multi-parent subsidiaries: exemptions from reporting requirements under this subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2014, by [section 68](../2013/51-crown-entities-amendment-act-2013.md#DLM5327154) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330559"></a>
 
-#### 157 Reporting by multi-parent subsidiaries
+#### 157 Multi-parent subsidiaries part-owned by school board of trustees or tertiary education institution
 
-(1) A multi-parent subsidiary must comply with the requirements of this subpart.
+(1) This section applies to a multi-parent subsidiary if any of its parent Crown entities is a school board of trustees or tertiary education institution.
 
-(2) However, the Minister of Finance may exempt a multi-parent subsidiary from the requirement to prepare a statement of intent or an annual report if the Minister is satisfied that it would be unduly onerous on the multi-parent subsidiary to comply with the requirement.
+(2) The Minister of Finance may, by notice in writing, exempt the multi-parent subsidiary from the requirement to prepare a statement or report (as defined in [section 156A(4)](#DLM6178683)) if the Minister is satisfied that—
 
-(3) The exemption may be granted subject to any conditions the Minister thinks fit (which may include the condition that the statement of intent or annual report of one of the parents must cover the multi-parent subsidiary).
+- (a) it would be unduly onerous for the multi-parent subsidiary to comply with the requirement; and
+- (b) the exemption is consistent with maintaining reasonable public accountability of the multi-parent subsidiary.
+
+(3) A notice must specify—
+
+- (a) which statements or reports are not required; and
+- (b) the financial years or other period (which may be until further notice) for which each statement or report is not required.
+
+(4) The exemption may be granted subject to any terms or conditions the Minister thinks fit (which may include a condition that a parent Crown entity must, in its equivalent statement or report, include certain information about the multi-parent subsidiary).
+
+(5) As soon as practicable after granting an exemption, the Minister must—
+
+- (a) notify the exemption, and its terms and conditions, in the *Gazette*; and
+- (b) present to the House of Representatives a statement of the exemption and its terms and conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 157: replaced, on 1 July 2014, by [section 68](../2013/51-crown-entities-amendment-act-2013.md#DLM5327154) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM6178906"></a>
+
+#### 157A Other multi-parent subsidiaries
+
+(1) This section applies to a multi-parent subsidiary other than a multi-parent subsidiary to which [section 157](#DLM330559) applies.
+
+(2) The multi-parent subsidiary need not comply with this subpart except as required under this section.
+
+(3) The Minister of Finance may, by notice in writing, require the multi-parent subsidiary to prepare 1 or more statements or reports (as defined in [section 156A(4)](#DLM6178683)).
+
+(4) A notice must specify—
+
+- (a) which statements or reports are required; and
+- (b) the financial years or other period (which may be until further notice) for which each statement or report is required.
+
+(5) Before issuing a notice, the Minister of Finance must—
+
+- (a) consider the operations and functions of the multi-parent subsidiary; and
+- (b) consult the responsible Minister for each parent Crown entity of the multi-parent subsidiary; and
+- (c) be satisfied that each statement or report is necessary or desirable to enhance public accountability of the multi-parent subsidiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 157A: inserted, on 1 July 2014, by [section 68](../2013/51-crown-entities-amendment-act-2013.md#DLM5327154) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330560"></a>
 
@@ -2775,7 +3410,7 @@ A Crown entity must not borrow from any person, or amend the terms of any borrow
 
 #### 163 Restrictions on giving of guarantees and indemnities
 
-(1) A Crown entity must not, with or without security, give a guarantee to, or indemnify, another person other than as provided in [section 160](#DLM330565).
+(1) A Crown entity must not, with or without security, give a guarantee to, or indemnify, another person, or amend the terms of any such guarantee or indemnity, other than as provided in [section 160](#DLM330565).
 
 (2) This section does not apply if the other person is—
 
@@ -2786,6 +3421,12 @@ A Crown entity must not borrow from any person, or amend the terms of any borrow
 - (b) a delegate or agent indemnified by the board under its natural person powers, or the common law, in relation to any claim or proceeding.
 
 (3) This section does not apply to any guarantee or indemnity that is implied at law or arising from any transactions that may be authorised under regulations made under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 163(1): amended, on 1 July 2014, by [section 69](../2013/51-crown-entities-amendment-act-2013.md#DLM5327158) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330569"></a>
 
@@ -2872,17 +3513,15 @@ A statutory entity is a public authority for the purpose of the Inland Revenue A
 
 <a id="DLM330577"></a>
 
-#### 170 Power to require output agreement
+#### 170 Responsible Minister may set standards, terms, and conditions in respect of certain classes of outputs
 
-(1) A Minister may require a Crown entity to have in place an output agreement for any or all outputs that the Crown entity intends to provide that do not qualify for an exemption under [section 143(1)(a)](#DLM330544).
+A responsible Minister may set standards, terms, and conditions in respect of any reportable class of outputs that a Crown entity proposes to supply.
 
-(2) The purpose of an output agreement is to assist a Minister and a Crown entity to clarify, align, and manage their respective expectations and responsibilities in relation to the funding and production of certain outputs, including the particular standards, terms, and conditions under which the Crown entity will deliver and be paid for the specified outputs.
+<details><summary>Amendment history</summary>
 
-(3) An output agreement may be for 1 year or any other term agreed between the parties, may be entered into at any time, and may be updated to reflect any changes agreed between the parties during its term.
+- Section 170: replaced, on 1 July 2014, by [section 70](../2013/51-crown-entities-amendment-act-2013.md#DLM5327159) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
-(4) An output agreement need not be legally enforceable as an agreement, but gives rise to legally enforceable board member duties under [sections 49](#DLM329978) and [92](#DLM330334).
-
-(5) An output agreement must be in writing, be dated, and be signed by, or on behalf of, the Minister and the Crown entity.
+</details>
 
 <a id="DLM330578"></a>
 
@@ -3397,8 +4036,8 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Children's Commissioner |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |
-| Electricity Authority |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |
+| Electricity Authority |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | External Reporting Board |  |  |  |  |  |
 | Financial Markets Authority |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |
@@ -3414,12 +4053,17 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+- Schedule 1 Part 3 Electricity Authority: amended, on 1 July 2014, by [section 71](../2013/51-crown-entities-amendment-act-2013.md#DLM5327161) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Schedule 1 Part 3 Electricity Commission: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 3 External Reporting Board: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Schedule 1 Part 3 : amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Schedule 1 Part 3: amended, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
-- Schedule 1 Part 3: amended, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
-- Schedule 1 Part 3: amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Schedule 1 Part 3: amended, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 1 Part 3 New Zealand Productivity Commission: inserted, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
+- Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 1 Part 3 Securities Commission: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -4190,9 +4834,9 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
-[Crown Entities (Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314100) (SR 2013/290)
+[Crown Entities Amendment Act 2013](../2013/51-crown-entities-amendment-act-2013.md#DLM5326902) (2013 No 51)
 
-Crown Entities Amendment Act 2013 (2013 No 51): [Part 1](../2013/51-crown-entities-amendment-act-2013.md#DLM5331000)
+[Crown Entities (Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314100) (SR 2013/290)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
