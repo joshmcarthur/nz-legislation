@@ -10,7 +10,9 @@ gazetted: "2012-05-17"
 
 # District Courts (General) Amendment Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/85/en/2012-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/85/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2014
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 14th day of May 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts (General) Amendment Rules 2012: revoked, on 1 July 2014, pursuant to [rule 22.1](../2014/179-district-courts-rules-2014.md#DLM6129833) of the District Court Rules 2014 (LI 2014/179).
+
+</details>
+
+Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)(of whom at least 1 was a District Court Judge), makes the following rules.
 
 **Rules**
 
@@ -297,7 +311,7 @@ The following heading and rules are inserted after [rule 2.38](https://github.co
 >
 > (2.42.6) The following diagram is a guide to the summary judgment procedure:
 >
-> ![Image](85-district-courts-general-amendment-rules-2012/newrule242g1v5.jpg)
+> ![Summary judgment procedure generally](85-district-courts-general-amendment-rules-2012/newrule242g1v5.jpg)
 >
 > #### 2.43 Procedural requirements relating to summary judgment applications
 >
@@ -438,7 +452,7 @@ The following heading and rules are inserted after [rule 2.38](https://github.co
 
 [r 7](#DLM3941209)
 
-![Image](85-district-courts-general-amendment-rules-2012/clause2.2diagramav5newdesign.jpg)
+![Notice of claim procedure](85-district-courts-general-amendment-rules-2012/clause2.2diagramav5newdesign.jpg)
 
 <a id="DLM3941240"></a>
 
@@ -446,7 +460,7 @@ The following heading and rules are inserted after [rule 2.38](https://github.co
 
 [r 12](#DLM3941214)
 
-![Image](85-district-courts-general-amendment-rules-2012/districtclause2.16diagram1v8.jpg)
+![Procedure for Response and Info Capsules](85-district-courts-general-amendment-rules-2012/districtclause2.16diagram1v8.jpg)
 
 <a id="DLM3941242"></a>
 
@@ -3330,7 +3344,7 @@ Signature:
 
 <a id="DLM3941254"></a>
 
-#### [Form 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+#### Form 4
 
 Further information for plaintiff: omit “30” in each place where it appears and substitute in each case “20”.
 
@@ -3352,7 +3366,7 @@ Heading to section 5: omit and substitute: “**Section 5: Verifying declaration
 
 <a id="DLM3941255"></a>
 
-#### [Form 4CC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+#### Form 4CC
 
 Further information for defendant: omit “30” in each place where it appears and substitute in each case “20”.
 
@@ -3372,7 +3386,7 @@ Notes for plaintiff: insert after “What if the defendant has sent you this for
 
 <a id="DLM3941256"></a>
 
-#### [Form 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+#### Form 5
 
 Further information for defendant: omit “30” in each place where it appears and substitute in each case “20”.
 
@@ -3392,7 +3406,7 @@ Heading to section 6: omit and substitute: “**Section 6: Verifying declaration
 
 <a id="DLM3941257"></a>
 
-#### [Form 5CC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+#### Form 5CC
 
 Further information for plaintiff: omit “30” in each place where it appears and substitute in each case “20”.
 
@@ -3410,7 +3424,7 @@ Notes for defendant: insert after “What happens if you do not respond within 9
 
 <a id="DLM3941258"></a>
 
-#### [Form 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+#### Form 6
 
 Further information for plaintiff: omit “or another religious book such as the Koran,”.
 
@@ -3428,7 +3442,7 @@ Paragraph 1C of section 1: revoke and substitute:
 
 <a id="DLM3941261"></a>
 
-#### [Form 6CC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+#### Form 6CC
 
 Further information for defendant: omit “or another religious book such as the Koran,”.
 
@@ -3446,7 +3460,7 @@ Paragraph 1C of section 1: revoke and substitute:
 
 <a id="DLM3941264"></a>
 
-#### [Form 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+#### Form 7
 
 Paragraph 3: omit “30” and substitute “20”.
 
@@ -3567,8 +3581,26 @@ A diagram is included in *new rule 2.42*.
 
 *[Rule 25](#DLM4448502)* replaces [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the principal rules with a new schedule of daily recovery rates set out in *[Schedule 5](#DLM4448513)* of these rules.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 May 2012.
 
-These rules are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the District Courts (General) Amendment Rules 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+District Court Rules 2014 (LI 2014/179): [rule 22.1](../2014/179-district-courts-rules-2014.md#DLM6129833)
