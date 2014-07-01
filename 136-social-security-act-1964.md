@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 4 December 1964
 
@@ -14199,13 +14199,13 @@ In determining the base rate in relation to a person in respect of any period th
 
 (1) This clause specifies the applicable asset thresholds that apply annually for the year 1 July 2012 to 30 June 2013 and for all later years beginning on 1 July.
 
-(2) Threshold A is $215,132 and applies to every resident assessed as requiring care—
+(2) Threshold A is $218,423 and applies to every resident assessed as requiring care—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a resident assessed as requiring care; or
 - (c) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her rather than Threshold B.
 
-(3) Threshold B is $117,811 and applies to every resident assessed as requiring care—
+(3) Threshold B is $119,614 and applies to every resident assessed as requiring care—
 
 - (a) whose spouse or partner is not a resident assessed as requiring care; and
 - (b) who has not elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her.
@@ -14213,8 +14213,8 @@ In determining the base rate in relation to a person in respect of any period th
 <details><summary>Amendment history</summary>
 
 - Schedule 27 Part 1 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
-- Schedule 27 Part 1 clause 1(2): amended, on 1 July 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
-- Schedule 27 Part 1 clause 1(3): amended, on 1 July 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
+- Schedule 27 Part 1 clause 1(2): amended, on 1 July 2014, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
+- Schedule 27 Part 1 clause 1(3): amended, on 1 July 2014, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
 
 </details>
 
@@ -14314,9 +14314,9 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under [section 155](#DLM366354)):
 
-- (a) $951, if the person is single; or
-- (b) $1,902, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,852 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $963, if the person is single; or
+- (b) $1,925, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $2,887 if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
@@ -14326,9 +14326,9 @@ but does not include the following:
 - Schedule 27 Part 3 clause 5 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 clause 5 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 clause 5 **income-from-assets exemption**: replaced, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2013, by [regulation 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2013, by [regulation 3(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2013, by [regulation 3(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2014, by [regulation 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2014, by [regulation 3(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2014, by [regulation 3(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
 - Schedule 27 Part 3 clause 5 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
@@ -16190,6 +16190,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) (LI 2014/154)
+
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [sections 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
@@ -16199,8 +16201,6 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 161](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166175)
-
-[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) (SR 2013/189)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
