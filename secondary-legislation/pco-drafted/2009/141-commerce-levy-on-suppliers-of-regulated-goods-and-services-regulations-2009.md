@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Commerce (Levy on Suppliers of Regulated Goods and Services) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/141/en/2011-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/141/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2011
+**Version as at:** 1 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 18th day of May 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 53ZE](../../../act/public/1986/5-commerce-act-1986.md#DLM87622) of the Commerce Act 1986, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce made after consultation in accordance with section 53ZE(4) of that Act, makes the following regulations.
 
@@ -68,18 +68,29 @@ In these regulations, unless the context otherwise requires,—
 
 **actual Commission costs**, for a financial year, means the amount—
 
-- (a) identified in the Commission's audited financial statements for that year as the costs to the Commission of the [Part 4](../../../act/public/1986/5-commerce-act-1986.md#DLM88433) functions; but
-- (b) that does not exceed the total amount appropriated for that year within Vote Commerce for the non-departmental output expense or expenses that relate to the [Part 4](../../../act/public/1986/5-commerce-act-1986.md#DLM88433) functions
+- (a) identified in the Commission’s audited financial statements for that year as the costs to the Commission of the Part 4 functions; but
+- (b) that does not exceed,—
+  - (i) in the case of an annual appropriation within Vote Commerce for a non-departmental output expense that relates to the Part 4 functions for the financial year, the total amount appropriated for that year (or the sum of those amounts, if there is more than 1 annual appropriation); or
+  - (ii) in the case of a multi-year appropriation within Vote Commerce for a non-departmental output expense that relates to the Part 4 functions applying to that year, the total amount appropriated for the period to which the multi-year appropriation relates that, at the start of the financial year, remains authorised to be incurred (or the sum of those amounts, if there is more than 1 multi-year appropriation); or
+  - (iii) in the case of both annual and multi-year appropriations, the sum of the amounts referred to in subparagraphs (i) and (ii)
 
 **costs of regulation**, for a sub-levy for an activity, means the amount of the estimated Commission costs allocated to that activity in the calculation (or recalculation) of that sub-levy under [regulation 7(1)(a)](#DLM2057236)
 
-**estimated Commission costs**, for a financial year, means the total amounts appropriated, or proposed to be appropriated in the Estimates, at the time of the calculation (or recalculation) under [regulation 7](#DLM2057236), for the financial year within Vote Commerce for the non-departmental output expense or expenses that relate to the [Part 4](../../../act/public/1986/5-commerce-act-1986.md#DLM88433) functions
+**estimated annual amount** means, in relation to a financial year, the total amount included or proposed to be included in the Estimates relating to a multi-year appropriation as estimated to be incurred for the financial year
+
+**estimated Commission costs**, for a financial year, means,—
+
+- (a) in the case of an annual appropriation, the total amount appropriated, or proposed to be appropriated in the Estimates, at the time of the calculation (or recalculation) under [regulation 7](#DLM2057236), for the financial year within Vote Commerce for a non-departmental output expense that relates to the [Part 4](../../../act/public/1986/5-commerce-act-1986.md#DLM88433) functions (or the sum of those amounts, if there is more than 1 annual appropriation); or
+- (b) in the case of a multi-year appropriation, the estimated annual amount, at the time of the calculation (or recalculation) under [regulation 7](#DLM2057236), for the financial year within Vote Commerce for a non-departmental output expense that relates to the [Part 4](../../../act/public/1986/5-commerce-act-1986.md#DLM88433) functions (or the sum of those amounts, if there is more than 1 multi-year appropriation); or
+- (c) in the case of both annual and multi-year appropriations, the sum of the amounts referred to in paragraphs (a) and (b)
 
 **Estimates** has the meaning set out in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989; and includes the Supplementary Estimates (within the meaning of that section)
 
 **financial year** means a year ending with 30 June
 
 **first financial year** means the year ending with 30 June 2009
+
+**multi-year appropriation** means an appropriation authorised to apply for more than 1 financial year (*see* [section 10](../../../act/public/1989/44-public-finance-act-1989.md#DLM161293) of the Public Finance Act 1989)
 
 **Part 4 functions** means the performance of the Commission's functions and duties, and exercise of the Commission's powers, under [Part 4](../../../act/public/1986/5-commerce-act-1986.md#DLM88433) of the Act
 
@@ -94,6 +105,35 @@ In these regulations, unless the context otherwise requires,—
   - (iii) if no value of fixed assets must be disclosed under any of the requirements referred to in subparagraphs (i) and (ii), the value of its fixed assets used to calculate the financial performance measures that have been disclosed, in connection with those goods or services, under any of those requirements
 
 **remaining quarters** has the meaning set out in [regulation 11(1)](#DLM2057239).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **actual Commission costs**: replaced, on 1 July 2014, by [regulation 4(1)](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112126) of the Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014 (LI 2014/172).
+- Regulation 4 **estimated annual amount**: inserted, on 1 July 2014, by [regulation 4(3)](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112126) of the Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014 (LI 2014/172).
+- Regulation 4 **estimated Commission costs**: replaced, on 1 July 2014, by [regulation 4(2)](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112126) of the Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014 (LI 2014/172).
+- Regulation 4 **multi-year appropriation**: inserted, on 1 July 2014, by [regulation 4(3)](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112126) of the Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014 (LI 2014/172).
+
+</details>
+
+### Transitional, savings, and related provisions from 30 June 2014
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2014, by [regulation 5](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112137) of the Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014 (LI 2014/172).
+
+</details>
+
+<a id="DLM6193622"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in the [Schedule](#DLM6193625) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 July 2014, by [regulation 5](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112137) of the Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014 (LI 2014/172).
+
+</details>
 
 <a id="DLM2057705"></a>
 
@@ -227,7 +267,7 @@ The Minister must notify each supplier of regulated goods or services, on or bef
 
 (3) The Minister must adjust the quarterly instalments for the remaining quarters, and the notifications under [regulation 9](#DLM2057246), to provide for the recalculated amount.
 
-(4) If a supplier becomes liable part-way through a year to pay a sub-levy under [regulation 11(2)(a)](#DLM2057239) for the remaining quarters, the Minister must collect that levy in the same number of instalments as the remaining quarters of that year (and [regulation 8(3)](#DLM2057257) and (4) apply accordingly).
+(4) If a supplier becomes liable part-way through a year to pay a sub-levy under [regulation 11(2)(a)](#DLM2057239) for the remaining quarters, the Minister must collect that levy in the same number of instalments as the remaining quarters of that year (and [regulation 8(3) and (4)](#DLM2057257) apply accordingly).
 
 <a id="DLM2057711"></a>
 
@@ -327,55 +367,56 @@ The Minister must notify each supplier of regulated goods or services, on or bef
 
 *\[Revoked\]*
 
-<br>Michael Webster,<br>for Clerk of the Executive Council.
+<a id="DLM6193625"></a>
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+## Schedule Transitional, savings, and related provisions
+
+[r 4A](#DLM2057282)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 1 July 2014, by [regulation 6](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112114) of the Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014 (LI 2014/172).
+
+</details>
+
+### Provisions relating to Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014
+
+<a id="DLM6193627"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#DLM6193629), **amendment regulations** means the [Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112119).
+
+<a id="DLM6193629"></a>
+
+#### 2 Transitional provisions
+
+(1) These regulations, as amended by [regulation 4](#DLM2057282) of the amendment regulations, apply to the financial year beginning on 1 July 2014 and to subsequent financial years.
+
+(2) These regulations, as in force immediately before 1 July 2014, continue to apply in respect of the financial years ending on or before 30 June 2014 as if the amendment regulations had not been made.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 May 2009.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Commerce (Levy on Suppliers of Regulated Goods and Services) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 13 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce (Levy on Suppliers of Regulated Goods and Services) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014](../2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM6112119) (LI 2014/172)
 
 [Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2010](../2010/458-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md#DLM3420313) (SR 2010/458)
