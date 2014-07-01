@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 1 July 2014
 
 Silvia Cartwright, Governor-General
 
@@ -133,13 +133,15 @@ SR 1992/109 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM3004201"></a>
 
-#### 5A Limited application of District Courts Rules 2009
+#### 5A Limited application of District Courts Rules 2014
 
-A rule in the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) does not apply to proceedings in a Family Court unless that rule is specifically applied by these rules.
+A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) does not apply to proceedings in a Family Court unless that rule is specifically applied by these rules.
 
 <details><summary>Amendment history</summary>
 
 - Rule 5A: inserted, on 27 May 2010, by [rule 4](../2010/97-family-courts-amendment-rules-2010.md#DLM2912045) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 5A heading: amended, on 1 July 2014, by [rule 4(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095307) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 5A: amended, on 1 July 2014, by [rule 4(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095307) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -193,7 +195,7 @@ A rule in the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-le
 
 #### 8 Interpretation
 
-In these rules, unless the context otherwise requires,—
+(1) In these rules, unless the context otherwise requires,—
 
 **address for service**, in relation to any party, means the address of a place in New Zealand at which any document may be left for, or sent to, that party in accordance with these rules or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
@@ -207,7 +209,7 @@ In these rules, unless the context otherwise requires,—
   - (i) means the court in which they were commenced; but
   - (ii) if they have been transferred, or the hearing of them has been transferred, to another Family Court, means that other court
 
-**DCRs** means rules of the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+**DCRs** means the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566)
 
 **family law Act** means an Act that provides for proceedings to be heard and determined by a court
 
@@ -282,28 +284,31 @@ In these rules, unless the context otherwise requires,—
 
 **social worker** has the same meaning as in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989
 
-**without notice**, in relation to an application under a family law Act or the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), includes an application that the Act provides, or that those rules provide, may be made *ex parte*
+**without notice**, in relation to an application under a family law Act or the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566), includes an application that the Act provides, or that those rules provide, may be made *ex parte*
 
-**working day**, in relation to a court, means a day on which the court office is not closed under [DCR 1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) or [1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (and [DCR 1.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) applies accordingly).
+**working day**, in relation to a court, means a day on which the court office is not closed under [DCR 2.1](../2014/179-district-courts-rules-2014.md#DLM4891426) or [2.3](../2014/179-district-courts-rules-2014.md#DLM4891428) (and [DCR 1.22](../2014/179-district-courts-rules-2014.md#DLM4889607) applies accordingly).
+
+(2) Wherever the term court office is used in these rules, the term court registry or a similar term may be used instead, whether in forms or other documents used for the purposes of these rules or in proceedings to which these rules apply, or as the case requires, for any other legal purpose.
 
 SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 8 **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 8 **DCRs**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 8 **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
-- Rule 8 **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 8 **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **lawyer**: replaced, on 1 March 2014, by [rule 4(2)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
-- Rule 8 **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **litigation guardian** paragraph (a): replaced, on 1 March 2014, by [rule 4(3)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
-- Rule 8 **Registrar's list** paragraph (a): amended, on 1 November 2009, by [rule 4(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 8 **Registrar's list date**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 8 **Registrar's list of section 37 applications**: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 8 **representative**: replaced, on 1 March 2014, by [rule 4(4)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
-- Rule 8 **without notice**: amended, on 1 November 2009, by [rule 4(3)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 8 **working day**: replaced, on 1 November 2009, by [rule 4(4)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 8(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 8(1) **DCRs**: replaced, on 1 July 2014, by [rule 5(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 8(1) **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8(1) **lawyer**: replaced, on 1 March 2014, by [rule 4(2)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8(1) **litigation guardian** paragraph (a): replaced, on 1 March 2014, by [rule 4(3)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **Registrar's list** paragraph (a): amended, on 1 November 2009, by [rule 4(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 8(1) **Registrar's list date**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 8(1) **Registrar's list of section 37 applications**: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 8(1) **representative**: replaced, on 1 March 2014, by [rule 4(4)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **without notice**: amended, on 1 July 2014, by [rule 5(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 8(1) **working day**: replaced, on 1 July 2014, by [rule 5(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 8(2): inserted, on 1 July 2014, by [rule 5(4)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -952,16 +957,19 @@ A notice of defence or notice of intention to appear must be filed and served by
 - (a) extend the time within which the respondent may file and serve a notice of defence; and
 - (b) give any directions that may appear necessary regarding any further steps in the proceedings.
 
-(8) To the extent that an application under this rule relates to service of process effected outside New Zealand under [HCR 6.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [HCR 6.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 130(2)(a) or (b)](#DLM145652)), it must be determined under [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by rule 130(2)(ba)).
+(8) To the extent that an application under this rule relates to service of process effected outside New Zealand under [DCR 6.23](../2014/179-district-courts-rules-2014.md#DLM4874327) or [DCR 6.24](../2014/179-district-courts-rules-2014.md#DLM4874329) (as applied by [rule 130(2)(a) or (b)](#DLM145652)), it must be determined under [DCR 6.25](../2014/179-district-courts-rules-2014.md#DLM4874330) (as applied by [rule 130(2)(c)](#DLM145652)).
 
-(9) But both this rule and [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 130(2)(ba)](#DLM145652)) are subject to [section 27(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010, which provides that a New Zealand court cannot stay a civil proceeding before it on forum grounds connected with Australia otherwise than in accordance with [subpart 2](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576342) of Part 2 of that Act.
+(9) But both this rule and [DCR 6.25](../2014/179-district-courts-rules-2014.md#DLM4874330) (as applied by [rule 130(2(c)](#DLM145652)) are subject to [section 27(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010, which provides that a New Zealand court cannot stay a civil proceeding before it on forum grounds connected with Australia otherwise than in accordance with [subpart 2](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576342) of Part 2 of that Act.
 
 SR 1992/109 [r 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 43(8): inserted, on 11 October 2013, by [rule 5](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499140) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 43(8): amended, on 1 July 2014, by [rule 6(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095316) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 43(8): amended, on 1 July 2014, by [rule 6(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095316) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 43(9): inserted, on 11 October 2013, by [rule 5](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499140) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 43(9): amended, on 1 July 2014, by [rule 6(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095316) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -1010,7 +1018,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A party to an application may get more information, or get an admission, from another party to the proceedings, or a person who is not a party to the proceedings, by—
 
-- (a) filing and serving on the other party interrogatories, under the provisions of the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) specified in [rule 137(2)](#DLM144101):
+- (a) filing and serving on the other party interrogatories, under the provisions of the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) specified in [rule 137(2)](#DLM144101):
 - (b) issuing to the other party, under [rule 138](#DLM145669), a notice to admit facts:
 - (c) issuing to the other party, under [rule 139](#DLM145670), a notice requiring the other party to file in court and serve on each person served with the proceedings further particulars:
 - (d) applying to the Judge (*see* [rules 140 to 152](#DLM145672)) for an order for discovery of documents that—
@@ -1033,7 +1041,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 47(1)(a): amended, on 1 November 2009, by [rule 7](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374323) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 47(1)(a): amended, on 1 July 2014, by [rule 7](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095317) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -1088,7 +1096,7 @@ The following rules apply in respect of affidavits:
 
 (4) Nothing in subclause (3) limits [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) of the Domestic Violence (General) Regulations 1996.
 
-1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <a id="DLM144729"></a>
 
@@ -1406,7 +1414,7 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 62A Approved forms for use in proceedings to which Part 5A applies
 
-(1) The chief executive of the Ministry of Justice may approve forms that are to be used by applicants and parties in proceedings to which [Part 5A](#DLM6024533) applies (which are proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), other than proceedings under [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of that Act).
+(1) The Secretary for Justice may approve forms that are to be used by applicants and parties in proceedings to which [Part 5A](#DLM6024533) applies (which are proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), other than proceedings under [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of that Act).
 
 (2) The following rules apply to a document that is an approved form:
 
@@ -1415,7 +1423,7 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (c) [rule 70](#DLM144758) (about legibility):
 - (d) [rule 71](#DLM144759) (about signatures).
 
-(3) Every form approved by the chief executive of the Ministry of Justice under this rule—
+(3) Every form approved by the Secretary for Justice under this rule—
 
 - (a) must be published on the Ministry of Justice website; and
 - (b) must be available to be downloaded, free of charge, from that Internet site; and
@@ -1425,6 +1433,8 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Rule 62A: inserted, on 31 March 2014, by [rule 16](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884225) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 62A(1): amended, on 1 July 2014, by [rule 8(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095318) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 62A(3): amended, on 1 July 2014, by [rule 8(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095318) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -1643,7 +1653,7 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 
 A Registrar may amend an application form before it is served if, before it is served, the Registrar receives from the applicant a written request to amend it.
 
-1996/148 [r 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+SR 1996/148 [r 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <a id="DLM144769"></a>
 
@@ -1765,13 +1775,15 @@ SR 1992/109 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM5678719"></a>
 
-#### 83A Authority of certain Australian solicitors in certain trans-Tasman proceedings: District Courts Rules 2009 apply
+#### 83A Authority of certain Australian solicitors in certain trans-Tasman proceedings: District Courts Rules 2014 apply
 
-[DCR 3.37.1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 5.36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to authority of certain Australian solicitors in certain trans-Tasman proceedings) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
+[DCR 5.39](../2014/179-district-courts-rules-2014.md#DLM6119682) (relating to authority of certain Australian solicitors in certain Trans-Tasman proceedings) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 83A: inserted, on 11 October 2013, by [rule 7](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499142) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 83A heading: amended, on 1 July 2014, by [rule 9(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095319) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 83A: amended, on 1 July 2014, by [rule 9(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095319) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -2235,7 +2247,7 @@ SR 1992/109 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) This rule applies to the following parties for whom a representative or manager has been appointed or is acting:
 
-- (a) a person who was a minor but who has turned 20 years of age:
+- (a) a person who was a minor but who has turned 18 years of age:
 - (b) a minor taking part in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) if the minor marries or enters into a civil union or turns 17 years of age:
 - (c) a person for whom a representative is appointed under [rule 90D](#DLM5972533) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 if the person ceases to be a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 12 of that Act applies:
 - (d) a person who has been an incapacitated person if the person is no longer incapacitated:
@@ -2254,6 +2266,7 @@ SR 1992/109 [rr 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 98(1)(a): amended, on 1 July 2014, by [rule 10](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095320) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 98(1)(b): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 98(1)(c): amended, on 1 March 2014, by [rule 12](../2014/3-family-courts-amendment-rules-2014.md#DLM5883492) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 98(1)(d): replaced, on 7 August 2008, by [rule 13](../2008/207-family-courts-amendment-rules-2008.md#DLM1425821) of the Family Courts Amendment Rules 2008 (SR 2008/207).
@@ -2533,23 +2546,21 @@ SR 1992/109 [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM145626"></a>
 
-#### 113 Personal service: District Courts Rules 2009 apply
+#### 113 Personal service: District Courts Rules 2014 apply
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
 
-- (a) [3.44.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on New Zealand corporations:
-- (b) [3.44.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service in New Zealand on foreign corporations:
-- (ba) [3.44.13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on Australian corporations, partnerships, and attorneys:
-- (bb) [3.44.13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service in Australia on foreign corporations:
-- (c) [3.44.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on unincorporated societies:
-- (d) [3.44.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on partnership or apparent partnership:
-- (e) [3.44.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on attorney or agent of absentee.
+- (a) [6.12](../2014/179-district-courts-rules-2014.md#DLM4874308)—personal service on New Zealand corporations:
+- (b) [6.13](../2014/179-district-courts-rules-2014.md#DLM4874309)—personal service in New Zealand on foreign corporations:
+- (c) [6.14](../2014/179-district-courts-rules-2014.md#DLM6124517)—personal service on Australian corporations, partnerships and attorneys:
+- (d) [6.15](../2014/179-district-courts-rules-2014.md#DLM6124519)—personal service in Australia on foreign corporations:
+- (e) [6.16](../2014/179-district-courts-rules-2014.md#DLM4874310)—personal service on unincorporated societies:
+- (f) [6.17](../2014/179-district-courts-rules-2014.md#DLM4874311)—personal service on partnership or apparent partnership:
+- (g) [6.18](../2014/179-district-courts-rules-2014.md#DLM4874312)—personal service on attorney or agent of absentee.
 
 <details><summary>Amendment history</summary>
 
-- Rule 113: replaced, on 1 November 2009, by [rule 9](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374325) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 113(ba): inserted, on 11 October 2013, by [rule 9](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499145) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 113(bb): inserted, on 11 October 2013, by [rule 9](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499145) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 113: replaced, on 1 July 2014, by [rule 11](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095321) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -2930,46 +2941,43 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM145652"></a>
 
-#### 130 Service on absentee: District Courts Rules 2009 apply
+#### 130 Service on absentee: District Courts Rules 2014 apply
 
 (1) The DCRs set out in subclause (2) apply, so far as applicable and with all necessary modifications, to proceedings in a court under any of the Acts specified in subclause (3).
 
 (2) The DCRs referred to in subclause (1) are—
 
-- (a) [3.44.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—when (service out of New Zealand) allowed without leave:
-- (b) [3.44.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—when (service out of New Zealand) allowed with leave:
-- (ba) [3.44.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—court's discretion whether to assume jurisdiction:
-- (c) [3.44.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice to defendant served outside New Zealand.
-- (d) [3.44.29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—subpart does not apply to service in Australia of documents for or in certain trans-Tasman proceedings.
+- (a) [6.23](../2014/179-district-courts-rules-2014.md#DLM4874327)—when (service out of New Zealand) allowed without leave:
+- (b) [6.24](../2014/179-district-courts-rules-2014.md#DLM4874329)—when (service out of New Zealand) allowed with leave:
+- (c) [6.25](../2014/179-district-courts-rules-2014.md#DLM4874330)—court's discretion whether to assume jurisdiction:
+- (d) [6.27](../2014/179-district-courts-rules-2014.md#DLM4874332)—notice to defendant served outside New Zealand:
+- (e) [6.32](../2014/179-district-courts-rules-2014.md#DLM6129579)—subpart does not apply to service in Australia of documents for or in certain Trans-Tasman proceedings.
 
-(2A) Without limiting subclause (1), the necessary modifications to [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) include that the references in it to [HCR 5.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) are to be read as references to [rule 43](#DLM144710) of these rules (*see*, in particular, rule 43(8) and (9)).
+(3) Without limiting subclause (1), the necessary modifications to [DCR 6.25](../2014/179-district-courts-rules-2014.md#DLM4874330) include that the references in it to [DCR 5.51](../2014/179-district-courts-rules-2014.md#DLM4874261) are to be read as references to [rule 43](#DLM144710) of these rules (*see*, in particular, rule 43(8) and (9)).
 
-(3) The Acts referred to in subclause (1) are—
+(4) The Acts referred to in subclause (1) are the—
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660):
 - (b) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (c) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
 - (d) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
-- (f) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+- (f) [Domestic Violence Act 1995](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
 - (g) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745):
 - (h) [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703):
 - (i) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027):
 - (j) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944):
 - (k) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
-(4) [DCR 3.44.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 6.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to service in convention countries) applies, so far as applicable and with all necessary modifications, to proceedings in a court under any of the following Acts:
+(5) [DCR 6.30](../2014/179-district-courts-rules-2014.md#DLM4874335) (relating to service in convention countries) applies, so far as applicable and with all necessary modifications, to proceedings in a court under any of the following Acts:
 
 - (a) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
 - (b) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722):
-- (c) those Acts listed in subclause (3)(a), (b), and (d) to (j).
+- (c) those Acts listed in subclause (4)(a), (b), and (d) to (j).
 
 <details><summary>Amendment history</summary>
 
-- Rule 130: replaced, on 1 November 2009, by [rule 10](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374327) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 130(2)(ba): inserted, on 11 October 2013, by [rule 12(1)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499150) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 130(2)(d): inserted, on 11 October 2013, by [rule 12(2)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499150) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 130(2A): inserted, on 11 October 2013, by [rule 12(3)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499150) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 130: replaced, on 1 July 2014, by [rule 12](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095323) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -2983,19 +2991,19 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM145657"></a>
 
-#### 131 Māori and other languages: District Court Rules 2009 apply
+#### 131 Māori and other languages: District Courts Rules 2014 apply
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
 
-- (a) [3.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—speaking in Māori:
-- (b) [3.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—translation of documents into te reo Māori:
-- (c) [3.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—failure to give notice:
-- (d) [3.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—translation may be ordered by court:
-- (e) [3.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—sign language.
+- (a) [1.15](../2014/179-district-courts-rules-2014.md#DLM4891460)—speaking in Māori:
+- (b) [1.16](../2014/179-district-courts-rules-2014.md#DLM4891461)—translation of documents into te reo Māori:
+- (c) [1.17](../2014/179-district-courts-rules-2014.md#DLM4891462)—failure to give notice:
+- (d) [1.18](../2014/179-district-courts-rules-2014.md#DLM4891463)—translation may be ordered by court:
+- (e) [1.20](../2014/179-district-courts-rules-2014.md#DLM4891466)—sign language.
 
 <details><summary>Amendment history</summary>
 
-- Rule 131: replaced, on 1 November 2009, by [rule 11](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374329) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 131: replaced, on 1 July 2014, by [rule 13](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095325) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -3070,22 +3078,22 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM145663"></a>
 
-#### 134 Change of parties: District Courts Rules 2009 apply
+#### 134 Change of parties: District Courts Rules 2014 apply
 
 (1) The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
 
-- (a) [3.35.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 4.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—proceeding not to come to end:
-- (b) [3.35.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 4.50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—procedure on death, bankruptcy, and devolution:
-- (c) [3.35.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 4.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—devolution when proceeding pending:
-- (d) [3.35.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 4.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—new parties order:
-- (e) [3.35.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 4.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—discharge or variation of new parties order:
-- (f) [3.35.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 4.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—change of name.
+- (a) [4.49](../2014/179-district-courts-rules-2014.md#DLM4874169)—proceeding not to come to end:
+- (b) [4.50](../2014/179-district-courts-rules-2014.md#DLM4874170)—procedure on death, bankruptcy, and devolution:
+- (c) [4.51](../2014/179-district-courts-rules-2014.md#DLM4874171)—devolution when proceeding pending:
+- (d) [4.52](../2014/179-district-courts-rules-2014.md#DLM4874172)—new parties order:
+- (e) [4.53](../2014/179-district-courts-rules-2014.md#DLM4874174)—discharge or variation of new parties order:
+- (f) [4.54](../2014/179-district-courts-rules-2014.md#DLM4874176)—change of name.
 
-(2) [DCR 3.35.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) applies subject to [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2) [DCR 4.49](../2014/179-district-courts-rules-2014.md#DLM4874169) applies subject to [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
 
 <details><summary>Amendment history</summary>
 
-- Rule 134: replaced, on 1 November 2009, by [rule 12](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374332) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 134: replaced, on 1 July 2014, by [rule 14](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095327) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -3113,7 +3121,7 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) that both or all of the proceedings be heard at the same time or one after the other; or
 - (c) that any of the proceedings be stayed until the determination of any other of them.
 
-1992/109 [r 384](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 384](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM145666"></a>
 
@@ -3135,26 +3143,26 @@ SR 1992/109 [r 385](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM145668"></a>
 
-#### 137 Interrogatories: District Courts Rules 2009 apply
+#### 137 Interrogatories: District Courts Rules 2014 apply
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
 
-- (a) [3.63.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interrogatories by notice:
-- (b) [3.63.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—duties of party served:
-- (c) [3.63.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—limitation of interrogatories by notice:
-- (d) [3.63.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—multiple parties:
-- (e) [3.63.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order to answer:
-- (f) [3.63.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—contents of statement:
-- (g) [3.63.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—objection to answer:
-- (h) [3.63.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—who may swear affidavit verifying statement in answer to interrogatories:
-- (i) [3.63.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—insufficient answer:
-- (j) [3.63.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—incorrect answer to be amended:
-- (k) [3.63.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—answers as evidence:
-- (l) [3.63.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 8.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—public interest.
+- (a) [8.12](../2014/179-district-courts-rules-2014.md#DLM4874469)—orders that may be made:
+- (b) [8.34](../2014/179-district-courts-rules-2014.md#DLM4874516)—interrogatories by notice:
+- (c) [8.35](../2014/179-district-courts-rules-2014.md#DLM4874518)—duties of party served:
+- (d) [8.36](../2014/179-district-courts-rules-2014.md#DLM4874520)—limitation of interrogatories by notice:
+- (e) [8.37](../2014/179-district-courts-rules-2014.md#DLM4874522)—multiple parties:
+- (f) [8.38](../2014/179-district-courts-rules-2014.md#DLM4874524)—order to answer:
+- (g) [8.39](../2014/179-district-courts-rules-2014.md#DLM4874526)—contents of statement:
+- (h) [8.40](../2014/179-district-courts-rules-2014.md#DLM4874528)—objection to answer:
+- (i) [8.41](../2014/179-district-courts-rules-2014.md#DLM4874530)—who may swear affidavit verifying statement in answer to interrogatories:
+- (j) [8.42](../2014/179-district-courts-rules-2014.md#DLM4874532)—insufficient answer:
+- (k) [8.43](../2014/179-district-courts-rules-2014.md#DLM4874534)—incorrect answer to be amended:
+- (l) [8.44](../2014/179-district-courts-rules-2014.md#DLM4874536)—answers as evidence.
 
 <details><summary>Amendment history</summary>
 
-- Rule 137: replaced, on 1 March 2014, by [rule 16](../2014/3-family-courts-amendment-rules-2014.md#DLM5883496) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 137: replaced, on 1 July 2014, by [rule 15](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095329) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -3724,43 +3732,39 @@ SR 1992/109 [r 506](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM146705"></a>
 
-#### 171 Evidence by deposition: District Courts Rules 2009 apply
+#### 171 Evidence by deposition: District Courts Rules 2014 apply
 
 (1) The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
 
-- (a) [3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—order for examination of witness:
-- (b) [3.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—examination of witnesses:
-- (c) [3.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—objection to question:
-- (d) [3.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—refusal to attend and be sworn:
-- (e) [3.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—costs:
-- (f) [3.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—failure to appear:
-- (g) [3.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—deposition as evidence.
+- (a) [9.17](../2014/179-district-courts-rules-2014.md#DLM4874571)—order for examination of witness or for letters of request:
+- (b) [9.20](../2014/179-district-courts-rules-2014.md#DLM4874575)—procedure for examination before examiner:
+- (c) [9.22](../2014/179-district-courts-rules-2014.md#DLM4874577)—objection to question:
+- (d) [9.24](../2014/179-district-courts-rules-2014.md#DLM4874579)—depositions as evidence.
 
-(2) In applying [DCRs 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [3.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) in accordance with subclause (1), the reference in [DCR 3.24.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) to a witness summons under [DCR 12.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) must be read as a reference to a witness summons under [rule 50](#DLM144727).
+(2) *\[Revoked\]*
 
-(3) The fact that an examination is pending under [DCRs 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [3.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), as applied to proceedings in a court, does not suspend or prevent the exercise by a Judge or Registrar of a power or jurisdiction that he or she would otherwise possess in respect of the application.
+(3) The fact that an examination is pending under [DCRs 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) or [9.20](../2014/179-district-courts-rules-2014.md#DLM4874575), as applied to proceedings in a court, does not suspend or prevent the exercise by a Judge or Registrar of a power or jurisdiction that he or she would otherwise possess in respect of the application.
 
 SR 1996/148 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 171 heading: amended, on 1 November 2009, by [rule 14(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 171(1): replaced, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 171(2): replaced, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 171(2): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
-- Rule 171(3): amended, on 1 November 2009, by [rule 14(3)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 171 heading: amended, on 1 July 2014, by [rule 16(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 171(1): replaced, on 1 July 2014, by [rule 16(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 171(2): revoked, on 1 July 2014, by [rule 16(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 171(3): amended, on 1 July 2014, by [rule 16(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
 <a id="DLM146706"></a>
 
-#### 172 Taking evidence outside New Zealand: District Courts Rules 2009 apply
+#### 172 Taking evidence outside New Zealand: District Courts Rules 2014 apply
 
 (1) The following DCRs apply, so far as applicable and with all necessary modifications:
 
-- (a) [3.70.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—authority to take affidavits in places outside New Zealand:
-- (b) [3.70.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—meaning of authenticated deposition:
-- (c) [3.70.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—admissibility of authenticated deposition.
+- (a) [9.76](../2014/179-district-courts-rules-2014.md#DLM4874660)—authority to take affidavits in places outside New Zealand:
+- (b) [9.77](../2014/179-district-courts-rules-2014.md#DLM4874661)—meaning of authenticated deposition:
+- (c) [9.78](../2014/179-district-courts-rules-2014.md#DLM4874663)—admissibility of authenticated deposition.
 
 (2) However, in proceedings under [section 145](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41459) of the Family Proceedings Act 1980 (which relates to applications for maintenance by applicants residing in Convention countries), subclause (1) is subject to [section 150](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41814) of that Act.
 
@@ -3768,9 +3772,8 @@ SR 1996/148 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Rule 172 heading: amended, on 1 November 2009, by [rule 15(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374337) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 172(1): replaced, on 1 November 2009, by [rule 15(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374337) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 172(1)(c): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 172 heading: amended, on 1 July 2014, by [rule 17(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095332) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 172(1): replaced, on 1 July 2014, by [rule 17(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095332) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -3796,13 +3799,15 @@ In [rules 173A to 173E](#DLM2524725), unless the context otherwise requires, ter
 
 <a id="DLM2524725"></a>
 
-#### 173A Leave to serve New Zealand subpoena on witness in Australia: District Courts Rules 2009 apply
+#### 173A Leave to serve New Zealand subpoena on witness in Australia: District Courts Rules 2014 apply
 
-[DCR 12.4.2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 9.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to leave to serve a New Zealand subpoena on a witness in Australia) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
+[DCR 9.51](../2014/179-district-courts-rules-2014.md#DLM6117353) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 173A: replaced, on 11 October 2013, by [rule 13](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499153) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 173A heading: amended, on 1 July 2014, by [rule 18(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095333) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 173A: amended, on 1 July 2014, by [rule 18(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095333) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -3838,15 +3843,15 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 #### 173CA Application to set aside New Zealand subpoena
 
-The following DCRs apply, so far as applicable and with all necessary modifications:
+The following DCRs apply, so far as applicable, and with all necessary modifications:
 
-- (a) [12.4.3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—application to set aside a New Zealand subpoena:
-- (b) [12.4.3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service of documents on applicant:
-- (c) [12.4.3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—hearing of application.
+- (a) [9.53](../2014/179-district-courts-rules-2014.md#DLM6119684)—application to set aside New Zealand subpoena:
+- (b) [9.54](../2014/179-district-courts-rules-2014.md#DLM6129586)—service of documents on applicant:
+- (c) [9.55](../2014/179-district-courts-rules-2014.md#DLM6121758)—hearing of application.
 
 <details><summary>Amendment history</summary>
 
-- Rule 173CA: inserted, on 11 October 2013, by [rule 14](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499153) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 173CA: replaced, on 1 July 2014, by [rule 19](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095334) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -3864,13 +3869,15 @@ A certificate under [section 161](../../../act/public/2006/69-evidence-act-2006.
 
 <a id="DLM2524729"></a>
 
-#### 173E Evidence and submissions by remote appearance medium from Australia: District Courts Rules 2009 apply
+#### 173E Evidence and submissions by remote appearance medium from Australia: District Courts Rules 2014 apply
 
-[DCR 12.4.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 9.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to evidence and submissions by remote appearance medium from Australia) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
+[DCR 9.57](../2014/179-district-courts-rules-2014.md#DLM4874633) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 173E: replaced, on 11 October 2013, by [rule 15](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499155) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 173E heading: amended, on 1 July 2014, by [rule 20(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095336) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 173E: amended, on 1 July 2014, by [rule 20(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095336) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -4596,23 +4603,23 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 
 (2) In exercising that discretion, the court may apply any or all of the following DCRs, so far as applicable and with all necessary modifications:
 
-- (a) [4.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—principles applying to determination of costs:
-- (b) [4.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—categorisation of proceedings:
-- (c) [4.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—appropriate daily recovery rates:
-- (d) [4.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—determination of reasonable time:
-- (e) [4.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—increased costs and indemnity costs:
-- (f) [4.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—refusal of, or reduction in, costs:
-- (g) [4.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—costs in interlocutory applications:
-- (h) [4.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—costs may be determined by different Judge:
-- (i) [4.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—written offers without prejudice except as to costs:
-- (j) [4.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—effect on costs:
-- (k) [4.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—disbursements.
+- (a) [14.2](../2014/179-district-courts-rules-2014.md#DLM4908702)—principles applying to determination of costs:
+- (b) [14.3](../2014/179-district-courts-rules-2014.md#DLM4908703)—categorisation of proceedings:
+- (c) [14.4](../2014/179-district-courts-rules-2014.md#DLM4908705)—appropriate daily recovery rates:
+- (d) [14.5](../2014/179-district-courts-rules-2014.md#DLM4908706)—determination of reasonable time:
+- (e) [14.6](../2014/179-district-courts-rules-2014.md#DLM4908707)—increased costs and indemnity costs:
+- (f) [14.7](../2014/179-district-courts-rules-2014.md#DLM4908711)—refusal of, or reduction in, costs:
+- (g) [14.8](../2014/179-district-courts-rules-2014.md#DLM4908713)—costs in interlocutory applications:
+- (h) [14.9](../2014/179-district-courts-rules-2014.md#DLM4908714)—costs may be determined by different Judge:
+- (i) [14.1](../2014/179-district-courts-rules-2014.md#DLM4908715)0—written offers without prejudice except as to costs:
+- (j) [14.11](../2014/179-district-courts-rules-2014.md#DLM4908716)—effect on costs:
+- (k) [14.12](../2014/179-district-courts-rules-2014.md#DLM4908719)—disbursements.
 
 (3) This rule is subject to the provisions of the family law Act under which the proceedings are brought.
 
 <details><summary>Amendment history</summary>
 
-- Rule 207: replaced, on 1 November 2009, by [rule 20](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374356) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 207: replaced, on 1 July 2014, by [rule 21](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095337) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -4630,18 +4637,16 @@ An order for the payment of costs may be enforced in the same manner as an order
 
 <a id="DLM2524755"></a>
 
-#### 207B Security for costs: District Courts Rules 2009 apply
+#### 207B Security for costs: District Courts Rules 2014 apply
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
 
-- (a) [4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—power to make order for security for costs:
-- (b) [4.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—how security to be given:
-- (c) [4.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—solicitor not to be surety:
-- (d) [4.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—surety becoming bankrupt or insolvent.
+- (a) [1.10](../2014/179-district-courts-rules-2014.md#DLM6129578)—security:
+- (b) [5.48](../2014/179-district-courts-rules-2014.md#DLM6115750)—power to make order for security for costs.
 
 <details><summary>Amendment history</summary>
 
-- Rule 207B: inserted, on 1 November 2009, by [rule 20](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374356) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 207B: replaced, on 1 July 2014, by [rule 22](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095339) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -4649,32 +4654,31 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 1 November 2009, by [rule 21](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374360) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Heading: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
 <a id="DLM146761"></a>
 
-#### 208 Funds in court
+#### 208 Investment of funds in court
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in a court:
 
-- (a) [3.32.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 3.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—application for order:
-- (b) [3.32.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 3.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—powers of court in relation to application:
-- (c) [3.32.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—disposal of securities and income:
-- (d) [3.32.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)—no liability on the Crown.
+- (a) [2.13](../2014/179-district-courts-rules-2014.md#DLM4889635)—application for order:
+- (b) [2.14](../2014/179-district-courts-rules-2014.md#DLM4889636)—powers of court in relation to application:
+- (c) [2.15](../2014/179-district-courts-rules-2014.md#DLM4889637)—disposal of securities and income.
 
 <details><summary>Amendment history</summary>
 
-- Rule 208: replaced, on 1 November 2009, by [rule 22](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374361) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 208: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
-### Inspection and testing
+### Inspection and testing of property
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 November 2009, by [rule 22](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374361) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Heading: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -4684,12 +4688,12 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in a court:
 
-- (a) [3.66.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order for inspection, etc:
-- (b) [3.66.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice of application.
+- (a) [9.25](../2014/179-district-courts-rules-2014.md#DLM4874591)—order for inspection, etc:
+- (b) [9.26](../2014/179-district-courts-rules-2014.md#DLM4874593)—notice of application.
 
 <details><summary>Amendment history</summary>
 
-- Rule 208A: inserted, on 1 November 2009, by [rule 22](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374361) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 208A: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -4697,7 +4701,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 November 2009, by [rule 22](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374361) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Heading: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -4707,14 +4711,14 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in a court:
 
-- (a) [3.54.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 7.55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—preservation of property:
-- (b) [3.54.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 7.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—sale of perishable property before hearing:
-- (c) [3.54.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 7.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order to transfer part of property to person with interest in property:
-- (d) [3.54.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 7.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—interim payment of income to person with interest in income.
+- (a) [7.47](../2014/179-district-courts-rules-2014.md#DLM4980754)—preservation of property:
+- (b) [7.48](../2014/179-district-courts-rules-2014.md#DLM4980755)—sale of perishable property before hearing:
+- (c) [7.49](../2014/179-district-courts-rules-2014.md#DLM4980756)—order to transfer part of property to person with interest in property:
+- (d) [7.50](../2014/179-district-courts-rules-2014.md#DLM4980757)—interim payment of income to person with interest in income.
 
 <details><summary>Amendment history</summary>
 
-- Rule 208B: inserted, on 1 November 2009, by [rule 22](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374361) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 208B: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -4807,13 +4811,13 @@ SR 1992/109 [r 493(2), (4)–(6)](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM146769"></a>
 
-#### 214 Contempt of court: District Courts Rules 2009 apply
+#### 214 Contempt of court: District Courts Rules 2014 apply
 
-[DCR 16.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [forms 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [106](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (which relate to contempt) apply, so far as applicable and with all necessary modifications, to a proceeding in a court.
+[DCR 21.6](../2014/179-district-courts-rules-2014.md#DLM6127812) and [forms 114](../2014/179-district-courts-rules-2014.md#DLM6125565) and [115](../2014/179-district-courts-rules-2014.md#DLM6125567) of the District Courts Rules 2014 (which relate to contempt) apply, so far as applicable and with all necessary modifications, to a proceeding in a court.
 
 <details><summary>Amendment history</summary>
 
-- Rule 214: replaced, on 1 November 2009, by [rule 23](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374367) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 214: replaced, on 1 July 2014, by [rule 24](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095348) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -5592,7 +5596,7 @@ SR 1992/58 [r 44](../1992/58-child-support-rules-1992.md#DLM153273)
 
 (3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in order of the times of the making of the requests noted under subclause (1).
 
-(4) A warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act must rank in order of priority with a warrant to seize property issued under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+(4) A warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act must rank in order of priority with a warrant to seize property issued under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
 
 SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 1992/58 [r 55](../1992/58-child-support-rules-1992.md#DLM153292)
 
@@ -5603,6 +5607,7 @@ SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 19
 - Rule 270(2): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 270(3): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 270(4): replaced, on 14 April 2014, by [rule 4(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 270(4): amended, on 1 July 2014, by [rule 25](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095350) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -6156,15 +6161,15 @@ SR 1989/295 [r 43(1), (4)](../1989/295-children-young-persons-and-their-families
 (3) Nothing in this rule affects—
 
 - (a) an order made under [rule 170](#DLM146704) (pre-hearing rulings on evidence):
-- (b) [rule 171](#DLM146705) (evidence by deposition: [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) apply):
-- (c) [rule 172](#DLM146706) (taking evidence outside New Zealand: [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) apply).
+- (b) [rule 171](#DLM146705) (evidence by deposition: [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply):
+- (c) [rule 172](#DLM146706) (taking evidence outside New Zealand: [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply).
 
 SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132495)
 
 <details><summary>Amendment history</summary>
 
-- Rule 299(3)(b): amended, on 1 November 2009, by [rule 27(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374374) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 299(3)(c): amended, on 1 November 2009, by [rule 27(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374374) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 299(3)(b): amended, on 1 July 2014, by [rule 26(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095351) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 299(3)(c): amended, on 1 July 2014, by [rule 26(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095351) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -6281,13 +6286,13 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 305 Forms
 
-(1) The forms in [Schedule 5](#DLM151500) must be used in proceedings under the Act.
+The forms in [Schedule 5](#DLM151500) must be used in proceedings under the Act.
 
-(2) [Forms FP 36](#DLM2512636) and [FP 36B](#DLM2512638) of Schedule 6 must be used with such modifications as may be necessary if an interim order is made under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (interim orders in respect of child of applicant's family).
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Rule 305(2): inserted, on 17 November 2011, by [rule 9](../2011/349-family-courts-amendment-rules-2011.md#DLM4046836) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 305(2): revoked, on 1 July 2014, by [rule 27](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095352) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -6625,25 +6630,25 @@ SR 1996/148 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM148237"></a>
 
-#### 324 Enforcement of occupation orders and tenancy orders: District Courts Rules 2009 apply
+#### 324 Enforcement of occupation orders and tenancy orders: District Courts Rules 2014 apply
 
-[DCR 15.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which relates to warrants for the recovery of land) applies, so far as applicable and with all necessary modifications, to the enforcement of occupation orders and tenancy orders made under the Act.
+[DCR 19.65](../2014/179-district-courts-rules-2014.md#DLM6125987) (which relates to warrants to recover land) applies, so far as applicable and with all necessary modifications, to the enforcement of occupation orders and tenancy orders made under the Act.
 
 <details><summary>Amendment history</summary>
 
-- Rule 324: replaced, on 14 April 2014, by [rule 5](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646209) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 324: replaced, on 1 July 2014, by [rule 28](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095353) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
 <a id="DLM148238"></a>
 
-#### 325 Enforcement of ancillary furniture orders and furniture orders: District Courts Rules 2009 apply
+#### 325 Enforcement of ancillary furniture orders and furniture orders: District Courts Rules 2014 apply
 
-[DCR 15.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which relates to warrants for the recovery of chattels) applies, so far as applicable and with all necessary modifications, to the enforcement of ancillary furniture orders and furniture orders made under the Act.
+[DCR 19.61](../2014/179-district-courts-rules-2014.md#DLM6124095) (which relates to warrant for recovery of chattels) applies, so far as applicable and with all necessary modifications, to the enforcement of ancillary furniture orders and furniture orders made under the Act.
 
 <details><summary>Amendment history</summary>
 
-- Rule 325: replaced, on 14 April 2014, by [rule 6](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646211) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 325: replaced, on 1 July 2014, by [rule 29](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095355) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -7617,7 +7622,7 @@ SR 1981/261 [r 82](../1981/261-family-proceedings-rules-1981.md#DLM76537)
 
 (3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in the order of the times of the making of the requests noted under subclause (1).
 
-(4) A warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 must rank in order of priority with a warrant to seize property issued under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+(4) A warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 must rank in order of priority with a warrant to seize property issued under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
 
 SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 1992/58 [r 55](../1992/58-child-support-rules-1992.md#DLM153292)
 
@@ -7628,6 +7633,7 @@ SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 19
 - Rule 374(2): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 374(3): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 374(4): replaced, on 14 April 2014, by [rule 7(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374(4): amended, on 1 July 2014, by [rule 30](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095357) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -9296,13 +9302,13 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 (4) The Judge may authorise the service of any document issued or received under subclause (3).
 
-(5) Subclauses (1) and (3) override [DCRs 1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (*see* the definition of working day in [rule 8](#DLM144114) of these rules).
+(5) Subclauses (1) and (3) override [DCRs 2.1](../2014/179-district-courts-rules-2014.md#DLM4891426) and [2.3](../2014/179-district-courts-rules-2014.md#DLM4891428) (*see* the definition of working day in [rule 8](#DLM144114) of these rules).
 
 SR 1992/109 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 419(5): amended, on 1 November 2009, by [rule 33](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374382) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 419(5): amended, on 1 July 2014, by [rule 31](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095358) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -9472,7 +9478,7 @@ In [rules 427 to 430](#DLM150144),—
   - (vi) the Children's Commissioner, or a person authorised by the Children's Commissioner to act on behalf of that Commissioner:
 - (d) a person who has been permitted access to a document or court file on an application made under [rule 429](#DLM150147).
 
-(3) Despite subclause (1), a person referred to in subclause (2) may not have access to a document or court file if—
+(3) Despite subclause (1), a person referred to in subclause (2)(a) to (c) may not have access to a document or court file if—
 
 - (a) to allow the person access to the document or court file would contravene any order or direction of the court; or
 - (b) the Registrar considers that there is some special reason why the person should not have access to the document or court file.
@@ -9480,6 +9486,7 @@ In [rules 427 to 430](#DLM150144),—
 <details><summary>Amendment history</summary>
 
 - Rule 427: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 427(3): amended, on 1 July 2014, by [rule 32](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095359) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -9487,11 +9494,16 @@ In [rules 427 to 430](#DLM150144),—
 
 #### 428 Access to documents and court files during second access period
 
-A person seeking access to a document or court file during the second access period must make an application to the court under [rule 429](#DLM150147).
+During the second access period—
+
+- (a) a party to a proceeding—
+  - (i) is entitled to have access to an order made in the proceeding by a Judge or Registrar; and
+  - (ii) may apply to the court under [rule 429](#DLM150147) for permission to access any other document or the court file; and
+- (b) any other person may apply to the court under [rule 429](#DLM150147) for permission to access a document or the court file.
 
 <details><summary>Amendment history</summary>
 
-- Rule 428: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 428: replaced, on 1 July 2014, by [rule 33](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095360) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -9501,8 +9513,8 @@ A person seeking access to a document or court file during the second access per
 
 (1) Any person may apply to the court for permission to access a document or court file—
 
-- (a) under [rule 427(1)(d)](#DLM150144), during the first access period; or
-- (b) under [rule 428](#DLM150146), during the second access period.
+- (a) during the first access period; or
+- (b) during the second access period.
 
 (2) An application under this rule is made by letter to a Judge and must—
 
@@ -9520,6 +9532,7 @@ A person seeking access to a document or court file during the second access per
 <details><summary>Amendment history</summary>
 
 - Rule 429: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 429(1): replaced, on 1 July 2014, by [rule 34](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095362) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -14883,6 +14896,71 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 - Schedule 5 form DV 14: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 5 form DV 14: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Schedule 5 form DV 14: amended, on 1 July 2005, by [rule 33(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+
+</details>
+
+<a id="DLM6197443"></a>
+
+### DV 14A Interim parenting order
+
+[r 305](#DLM148218)
+
+[Section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+
+###### (General heading—Form G 2)
+
+The court orders that—
+
+- (a) the following person has/people have\* the role of providing day-to-day care of the child(ren) listed below, during the times stated: \[*for each child specify the full name of the person having the role of providing day-to-day care of the child and, if more than 1 person has that role, specify the full name of each person and when each person has that role*\]:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (b) the following person has/people have\* contact with the child(ren) listed below, during the times and in the ways stated: \[*for each child specify the full name of the person having contact with the child, when that person has contact, and how that contact is to occur (for example, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider). If more than 1 person has contact with the child, specify this information for each person*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+###### Effect of interim parenting order
+
+While exercising the role of providing day-to-day care for a child, you have exclusive responsibility for the child's day-to-day living arrangements, subject to—
+
+- any court order:
+- any conditions stated below.
+
+###### \*Conditions
+
+The court imposes the following conditions: \[*specify any conditions to which the interim parenting order is subject that have been imposed by the court*\].
+
+|  |
+| --- |
+| \*Omit this paragraph if it does not apply. |
+
+###### Duration of interim parenting order
+
+Unless the court orders otherwise, this order continues in effect until the earliest of the following:
+
+- \[*state specific date that is 1 year after the date the order was made*\]:
+- until it is replaced by another order:
+- until the child attains the age of 16 years.
+
+###### Application to be made under Care of Children Act 2004
+
+If under this order you have either the role of providing day-to-day care for a child, or contact with a child, you must as soon as possible make an application under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) for a parenting order.
+
+However, you do not need to make an application if some other person has already made an application under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) in respect of the child and that application has not been determined.
+
+###### Consequences of non-compliance
+
+You must comply with the conditions of this parenting order. If you do not, another party may apply to the court to enforce the order. The Family Court may choose from a variety of tools to remedy the non-compliance. For example, you may be required to pay a bond to ensure you do not contravene the parenting order again, or to meet the reasonable costs incurred by the other party because of your contravention. The court may admonish you, or vary the order, for example, by reducing the amount of time you have with the child. The court takes non-compliance very seriously.
+
+It is also an offence, without reasonable excuse and with the intention of preventing compliance with a parenting order, to contravene a parenting order. The penalty for this offence is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 14A: inserted, on 1 July 2014, by [rule 35](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095363) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -21878,7 +21956,7 @@ This order may include terms of an agreement between parents or guardians of a c
 
 [r 416E](#DLM6024561)
 
-[Sections 40(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476), [48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610), [55](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317621), and [70](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317653), Care of Children Act 2004; [Section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Sections 40(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317476), [48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610), [55](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317621), and [70](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317653), Care of Children Act 2004
 
 ###### (General heading—Form G 2)
 
@@ -22013,6 +22091,7 @@ This order may include terms of an agreement between parents or guardians of a c
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 6: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 10 form COC 6: amended, on 1 July 2014, by [rule 36](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095364) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
@@ -22141,6 +22220,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Courts Amendment Rules (No 4) 2014](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095300) (LI 2014/180)
 
 [Family Courts Amendment Rules (No 3) 2014](../2014/87-family-courts-amendment-rules-no-3-2014.md#DLM6003312) (LI 2014/87)
 
