@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 27 May 1989
 
@@ -122,7 +122,7 @@ An Act to reform the law relating to children and young persons who are in need 
 
 **family resource centre** means any premises that provide temporary accommodation for a child or young person and any person who has the care of that child or young person, where that accommodation is provided as part of a programme designed to provide assistance to that person
 
-**guardianship** has the meaning given to it by [section 15](../2004/90-care-of-children-act-2004.md#DLM317411) of the Care of Children Act 2004; and **guardian** has a corresponding meaning
+**guardianship** has the meaning given to it by [section 15](../2004/90-care-of-children-act-2004.md#DLM317411) of the Care of Children Act 2004; and **guardian** has a corresponding meaning, and includes, without limitation, a person who is a guardian by virtue of this Act
 
 **iwi social service** means any incorporated body approved by the chief executive as an iwi social service pursuant to [section 396(1)](#DLM154552)
 
@@ -211,6 +211,7 @@ but nothing in this subsection shall—
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **family group conference** paragraph (b): amended, on 8 January 1995, by [section 2(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(1) **guardianship**: amended, on 1 July 2014, by [section 6(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 2(1) **guardianship**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 2(1) **indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **Iwi Authority**: repealed, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -318,9 +319,16 @@ Subject to [section 6](#DLM149441), any court which, or person who, exercises an
 
   to the exercise or proposed exercise, in relation to that child or young person, of any power conferred by or under this Act:
 
-- (f) the principle that decisions affecting a child or young person should, wherever practicable, be made and implemented within a time-frame appropriate to the child's or young person's sense of time.
+- (f) the principle that decisions affecting a child or young person should, wherever practicable, be made and implemented within a time-frame appropriate to the child's or young person's sense of time:
+- (g) the principle that decisions affecting a child or young person should be made by adopting a holistic approach that takes into consideration, without limitation, the child's or young person's age, identity, cultural connections, education, and health.
 
 1974 No 72 ss 4A–4C; 1983 No 129 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 5(g): inserted, on 1 July 2014, by [section 5](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110520) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM149441"></a>
 
@@ -467,9 +475,11 @@ Every medical practitioner who carries out a medical examination of any child or
 
 #### 13 Principles
 
-Subject to [sections 5](#DLM149440) and [6](#DLM149441), any court which, or person who, exercises any powers conferred by or under this Part or [Part 3](#DLM151052) or [Part 3A](#DLM151673) or [sections 341 to 350](#DLM154066) shall be guided by the following principles:
+(1) Every court or person exercising powers conferred by or under this Part, [Part 3](#DLM151052) or [3A](#DLM151673), or [sections 341 to 350](#DLM154066), must adopt, as the first and paramount consideration, the welfare and interests of the relevant child or young person (as required by [section 6](#DLM149441)).
 
-- (a) the principle that children and young persons must be protected from harm, their rights upheld, and their welfare promoted:
+(2) In determining the welfare and interests of a child or young person, the court or person must be guided by the principle that children and young people must be protected from harm and have their rights upheld, and also the principles in [section 5](#DLM149440) as well as the following principles:
+
+- (a) *\[Repealed\]*
 - (b) the principle that the primary role in caring for and protecting a child or young person lies with the child's or young person's family, whanau, hapu, iwi, and family group, and that accordingly—
   - (i) a child's or young person's family, whanau, hapu, iwi, and family group should be supported, assisted, and protected as much as possible; and
   - (ii) intervention into family life should be the minimum necessary to ensure a child's or young person's safety and protection:
@@ -492,7 +502,9 @@ Subject to [sections 5](#DLM149440) and [6](#DLM149441), any court which, or per
 
 <details><summary>Amendment history</summary>
 
-- Section 13: amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 13(1): inserted, on 1 July 2014, by [section 6(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110521) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 13(2): amended, on 1 July 2014, by [section 6(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110521) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 13(2)(a): repealed, on 1 July 2014, by [section 6(3)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110521) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -2976,7 +2988,9 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 - (a) with the agreement of an iwi social service or a cultural social service, place the child or young person in the care of that social service; or
 - (b) with the agreement of a director of a child and family support service, place the child or young person in the care of the director.
 
-(3) No agreement may be made under subsection (2) providing for the placement of any child or young person in the care of any person for any period that exceeds 2 years, but any such agreement may from time to time be extended for such period (not exceeding 2 years in each instance) as a family group conference may approve.
+(3) No agreement may be made under subsection (2) providing for the placement of any child or young person in the care of any person for any period that exceeds 1 year, but any such agreement may from time to time be extended for such period (not exceeding 1 year in each instance) as a family group conference may approve.
+
+(3A) On and after the date on which [section 28](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110562) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 comes into force, the time periods referred to in subsection (3) apply only to an agreement, or an extension to an agreement, that is entered into or agreed to on or after that date.
 
 (4) No agreement may be made under subsection (2) providing for the placement of any child or young person in the care of any person (in this subsection referred to as the proposed caregiver) unless a person or organisation authorised pursuant to subsection (5) (not being a person employed by the proposed caregiver) certifies,—
 
@@ -2993,6 +3007,8 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 - Section 141(1): amended, on 8 January 1995, by [section 25(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 141(2)(a): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 141(3): amended, on 1 July 2014, by [section 28(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110562) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 141(3A): inserted, on 1 July 2014, by [section 28(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110562) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 141(4): replaced, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 141(5): inserted, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 141(6): inserted, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -3058,15 +3074,28 @@ unless that child or young person consents in writing to the making of the agree
 (1) No agreement may be made under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) unless, before the agreement is made,—
 
 - (a) a family group conference is held to consider whether such an agreement should be made; and
-- (b) that family group conference approves the making of the agreement; and
-- (c) a care and protection co-ordinator issues a certificate to the effect that the requirements of paragraph (a) and paragraph (b) have been complied with.
+- (b) in the case of a proposed agreement under [section 141](#DLM151029) or [142](#DLM151035), the family group conference has thoroughly explored what services and supports, such as those provided or funded by the Ministry of Health, are available to, or in respect of, the child or young person in his or her home environment; and
+- (c) the family group conference approves the making of the agreement; and
+- (d) a care and protection co-ordinator issues a certificate to the effect,—
+  - (i) in all cases, that the requirements of paragraphs (a) and (c) have been complied with; and
+  - (ii) in the case of a proposed agreement under [section 141](#DLM151029) or [142](#DLM151035), that the family group conference has thoroughly explored the matters referred to in paragraph (b); and
+  - (iii) in all cases, that the co-ordinator is satisfied that, having regard to the objects, considerations, and principles in [sections 4](#DLM149438), [5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), the agreement is an appropriate care option for the child or young person.
 
-(2) A care and protection co-ordinator may convene or reconvene a family group conference for the purpose of considering—
+(2) A care and protection co-ordinator must convene or reconvene a family group conference for the purpose of considering—
 
 - (a) whether an agreement should be entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) in relation to any child or young person:
 - (b) whether an agreement entered into under [section 141](#DLM151029) or [section 142](#DLM151035) should be extended or terminated.
 
 (3) The provisions of [sections 20 to 36](#DLM149478) shall apply with all necessary modifications with respect to the convening or reconvening of a family group conference for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 145(1)(b): replaced, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 145(1)(c): replaced, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 145(1)(d): inserted, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 145(2): amended, on 1 July 2014, by [section 29(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM151044"></a>
 
@@ -10000,8 +10029,8 @@ The chief executive may, from time to time, make grants or provide financial ass
 
 (1) Every person (being the chief executive or an iwi social service or a cultural social service or the director of a child and family support service) shall have such authority and powers as may be necessary to exercise control over the earnings and other income of any young person (being a young person to whom this section applies) who is in the care or custody, or under the guardianship, of that person, and may for that purpose—
 
-- (a) open an account in the name of that young person in any bank:
-- (b) pay or arrange for the payment or crediting of the whole or any part of the earnings or other income of that young person into that account.
+- (a) open an account in the name of that young person in any bank, or opt into a KiwiSaver scheme in the name of the young person (but only if the young person is under the person’s guardianship, and only in accordance with [section 35(3) or (5)](../2006/40-kiwisaver-act-2006.md#DLM378874) of the KiwiSaver Act 2006):
+- (b) pay or arrange for the payment or crediting of the whole or any part of the earnings or other income of that young person into that account or into any KiwiSaver scheme (whenever it was opted into) of which the young person is a member.
 
 (2) Any account opened under subsection (1) shall be operated either—
 
@@ -10010,16 +10039,21 @@ The chief executive may, from time to time, make grants or provide financial ass
 
 (3) All money standing to the credit of a young person in any such account shall be paid to the young person when the young person is discharged from the care, custody, or guardianship of the chief executive or, as the case requires, of the iwi social service or the cultural social service or the director of a child and family support service, and may be paid at any time before the young person is so discharged if the chief executive or, as the case requires, that social service or that director thinks fit.
 
+(4) Subsections (2) and (3) do not apply to, or to money standing to the young person's credit in, a KiwiSaver scheme of which the young person is a member, and do not limit or affect [section 35(6)](../2006/40-kiwisaver-act-2006.md#DLM378874) of the KiwiSaver Act 2006 (which authorises specified guardians under this Act to make decisions or take steps in respect of a KiwiSaver scheme membership of a person younger than 16 years).
+
 1974 No 72 s 50
 
 <details><summary>Amendment history</summary>
 
 - Section 390(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 390(1): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 390(1)(a): amended, on 1 July 2014, by [section 6(3)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 390(1)(b): amended, on 1 July 2014, by [section 6(4)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 390(2)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 390(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 390(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 390(3): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 390(4): inserted, on 1 July 2014, by [section 6(5)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 
 </details>
 
@@ -11877,6 +11911,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42): [section 6](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706)
+
+[Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110500) (2014 No 41)
 
 [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) (2013 No 110)
 
