@@ -10,13 +10,19 @@ gazetted: "2013-09-26"
 
 # Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/401/en/2014-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/401-local-government-elected-members-2013-14-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/401/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2014
+**Version as at:** 1 July 2014
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013: expired, on 1 July 2014, by [clause 3](#DLM5639457).
+
+</details>
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -2533,3 +2539,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/129-local-government-elected-members-2013-14-certain-local-authorities.md) (LI 2014/129)
 
 [Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 Amendment Determination 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/8-local-government-elected-members-2013-14-certain-local-authorities.md) (LI 2014/8)
+
+Local Government Elected Members (2013/14) (Certain Local Authorities) Determination 2013 (SR 2013/401): [clause 3](#DLM5639457)
