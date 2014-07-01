@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 15 June 1992
 
@@ -292,13 +292,14 @@ In relation to the transfer, pursuant to this Act, of any land, or any interest 
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to a Crown entity subsidiary of a Crown Research Institute except to the extent that this Act expressly provides otherwise.
 
-(4) [Sections 97](../2004/115-crown-entities-act-2004.md#DLM330342), [100](../2004/115-crown-entities-act-2004.md#DLM330345), and [138 to 157](../2004/115-crown-entities-act-2004.md#DLM330539) of the Crown Entities Act 2004 do not apply to a Crown entity subsidiary of a Crown Research Institute.
+(4) [Sections 97](../2004/115-crown-entities-act-2004.md#DLM330342), [100](../2004/115-crown-entities-act-2004.md#DLM330345), and [138 to 157A](../2004/115-crown-entities-act-2004.md#DLM330539) of the Crown Entities Act 2004 do not apply to a Crown entity subsidiary of a Crown Research Institute.
 
 (5) The [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) applies to a Crown entity subsidiary of a Crown Research Institute as provided in [section 102](../2004/115-crown-entities-act-2004.md#DLM330347) of the Crown Entities Act 2004, or as otherwise modified by this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(4): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -1240,7 +1241,7 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
-Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
+Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
