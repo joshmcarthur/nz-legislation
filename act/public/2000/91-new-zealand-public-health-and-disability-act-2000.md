@@ -9,15 +9,15 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 1 July 2014
 
 **Assent:** 14 December 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -351,7 +351,7 @@ This Act binds the Crown.
 - (b) negotiate and enter into an agreement that amends a Crown funding agreement; and
 - (c) monitor performance under a Crown funding agreement.
 
-(2A) A Crown funding agreement is an output agreement for the purposes of [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004 in respect of any outputs covered by the agreement and [section 170(2) to (5)](../2004/115-crown-entities-act-2004.md#DLM330577) of the Crown Entities Act 2004 applies to a Crown funding agreement, with any necessary modifications.
+(2A) *\[Repealed\]*
 
 (3) Except to the extent that the Minister determines by written notice to the Ministry of Health, the Ministry of Health may exercise the Minister's powers under subsection (2) on the Minister's behalf.
 
@@ -359,12 +359,12 @@ This Act binds the Crown.
 
 (5) As soon as practicable after giving a notice under subsection (3), the Minister must publish a copy of the notice in the *Gazette*.
 
-(6) To avoid doubt, a Minister may not require a publicly-owned health and disability organisation to have in place a separate output agreement under [section 170(1)](../2004/115-crown-entities-act-2004.md#DLM330577) of the Crown Entities Act 2004, in respect of any outputs covered by a Crown funding agreement.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 10(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 10(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(2A): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(6): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -597,12 +597,13 @@ to consider matters specified by the Minister and to report to the Minister or a
 - (h) [sections 116](../2004/115-crown-entities-act-2004.md#DLM330366) and [117](../2004/115-crown-entities-act-2004.md#DLM330367) (employment of employees and chief executives):
 - (i) [sections 120 to 126](../2004/115-crown-entities-act-2004.md#DLM330372) (immunities, indemnities, and insurance):
 - (j) [section 161](../2004/115-crown-entities-act-2004.md#DLM330566) (in relation to shares and interests covered by [section 28](../2004/115-crown-entities-act-2004.md#DLM329954)):
-- (k) [section 170(1)](../2004/115-crown-entities-act-2004.md#DLM330577) (in relation to any outputs covered by a Crown funding agreement):
+- (k) *\[Repealed\]*
 - (l) [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM331131) (board procedure for statutory entities).
 
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(3)(k): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -6226,7 +6227,7 @@ This is a reprint of the New Zealand Public Health and Disability Act 2000 that 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -6236,7 +6237,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
-Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
+Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 [New Zealand Public Health and Disability Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) (2013 No 22)
 
