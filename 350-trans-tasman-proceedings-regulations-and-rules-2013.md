@@ -10,7 +10,9 @@ gazetted: "2013-09-05"
 
 # Trans-Tasman Proceedings Regulations and Rules 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/350/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/350/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2014
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 2nd day of September 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations and rules are administered by the Ministry of Justice.
 
 His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations pursuant to [sections 8](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576327), [15(3)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335), [56(3)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389), [58(4)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576391), and [62(4)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576398) of the Trans-Tasman Proceedings Act 2010, and makes the following rules pursuant to [section 9](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576328) of that Act and, insofar as they regulate the practice and procedure of—
 
@@ -374,20 +382,11 @@ The \[*name of appearance or response document*\] must contain an address in New
 | --- |
 | \*If the procedural rules of the New Zealand commencement court or tribunal would allow a longer period than 30 working days for filing an appearance or response document in the case of service within New Zealand, substitute that longer period. |
 
-###### Claim made in District Court\*
+<details><summary>Amendment history</summary>
 
-If you are also served with [form 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (notice of claim) of the District Courts Rules 2009 (NZ) then, because the attached document(s) is/are† served on you under the Trans-Tasman Proceedings Act 2010 (NZ), that form applies to you with the following modifications:
+- Schedule form 1: amended, on 1 July 2014, by [rule 4](../2014/182-trans-tasman-proceedings-regulations-and-rules-amendment-rules-2014.md#DLM5976415) of the Trans-Tasman Proceedings Regulations and Rules Amendment Rules 2014 (LI 2014/182).
 
-- the further information for defendant under the heading “What happens if you are an overseas resident” does not apply to you (it applies only to other kinds of defendants served outside New Zealand); and
-- section 2C (relating to the defendant's address for service) of that form applies to you as if your address for service is allowed to be the address of a place in New Zealand or Australia.
-
-|  |
-| --- |
-| \*Omit this section if the claim is not one made in a District Court. |
-
-|  |
-| --- |
-| †Select one. |
+</details>
 
 <a id="DLM5500339"></a>
 
@@ -695,34 +694,24 @@ If you fail to comply with the judgment,—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5500346"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations and rules, but is intended to indicate their general effect.*
-
-These regulations and rules, which are made under, or for the purposes of, the [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) (NZ) (the **Act**), come into force (as most of the Act's provisions do) on 11 October 2013. The purpose of the Act is to—
-
-- streamline the process for resolving civil proceedings with a trans-Tasman element in order to reduce costs and improve efficiency; and
-- minimise existing impediments to enforcing certain Australian judgments and regulatory sanctions; and
-- implement in New Zealand law the Agreement between the Government of New Zealand and the Government of Australia on Trans-Tasman Court Proceedings and Regulatory Enforcement done at Christchurch on 24 July 2008 (the **Trans-Tasman Agreement**).
-
-Provisions to implement the Trans-Tasman Agreement in Australian law are in the Trans-Tasman Proceedings Act 2010 (Aust).
-
-These regulations and rules (which operate in parallel with the general procedural rules of New Zealand courts and tribunals)—
-
-- prescribe information for the defendant that must be contained in or must accompany an initiating document served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Act, and require that information to be given by way of a notice in a prescribed form:
-- prescribe other forms and requirements for specified provisions of the Act, and permit or require the use of (but not strict compliance, only substantial compliance, with) the prescribed forms:
-- prescribe the manner of determining the rate of exchange on the conversion day for the purposes of [section 58](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576391) of the Act (which relates to a sum of money that is payable under a registrable Australian judgment and that is expressed in a currency other than New Zealand currency):
-- regulate the practice and procedure of the High Court, a District Court, and a Family Court in respect of—
-  - an application by a defendant in a civil proceeding commenced in that court for an order staying the proceeding on the grounds that an Australian court is the more appropriate court for the proceeding; and
-  - an application by an entitled person to the Registrar to register in that court an Australian judgment; and
-  - an application by a liable person for the setting aside of the registration of a registered Australian judgment; and
-  - an application by a liable person for an order preventing the commencement of, or staying, a proceeding in that court for the enforcement of a registered Australian judgment so that the liable person can challenge it in an Australian court or tribunal; and
-  - enforcement of a registered Australian judgment.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 September 2013.
 
-These regulations and rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Trans-Tasman Proceedings Regulations and Rules 2013 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Trans-Tasman Proceedings Regulations and Rules Amendment Rules 2014](../2014/182-trans-tasman-proceedings-regulations-and-rules-amendment-rules-2014.md#DLM5976408) (LI 2014/182)
