@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2014
+**Version as at:** 1 July 2014
 
 Anand Satyanand, Governor-General
 
@@ -142,7 +142,7 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) the incoming terminals of another building, enclosure, or other structure; or
 - (b) an appliance, in any case where the appliance is supplied with electricity other than from a terminal in a building, enclosure, or other structure
 
-**electrical medical device** means a medical device (as defined in [section 2(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), other than an implant, that is supplied with electricity
+**electrical medical device** means a medical device (as defined in section 3A of the Medicines Act 1981), other than an implant, that is supplied with electricity
 
 **electrical safety certificate** means a certificate, issued under [regulation 74A](#DLM5341136), regarding the electrical safety of an installation or part installation that is connected to a power supply
 
@@ -354,6 +354,7 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 4(1) **declaration of conformity**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **EESS**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **EESS law**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **electrical medical device**: amended, on 1 July 2014, by [section 48](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096216) of the Medicines Amendment Act 2013 (2013 No 141).
 - Regulation 4(1) **electrical safety certificate**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **ERZ0**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **ERZ1**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
@@ -3810,7 +3811,7 @@ SR 1997/60 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 94 Requirements for system of operation of holders of employer licences
 
-(1) For the purposes of [section 115(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM283117) of the Act, the requirements for the system of operation that must be maintained by the holder of an employer licence are that the holder—
+(1) For the purposes of [section 115(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM2859642) of the Act, the requirements for the system of operation that must be maintained by the holder of an employer licence are that the holder—
 
 - (a) identifies the prescribed electrical work (**identified prescribed electrical work**) that will be undertaken under the licence; and
 - (b) identifies the skills and training required in order to carry out each kind of identified prescribed electrical work; and
@@ -3833,7 +3834,7 @@ SR 1997/60 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 95 Certification of system of operation
 
-(1) For the purposes of [section 116(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM283118) of the Act, an approved person may certify a system of operation if the approved person is satisfied that—
+(1) For the purposes of [section 116(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM2859643) of the Act, an approved person may certify a system of operation if the approved person is satisfied that—
 
 - (a) the system of operation is sufficient to ensure that the employer's employees who do, or assist in doing, prescribed electrical work—
   - (i) are competent to carry out the range of work for which they are employed; and
@@ -3847,10 +3848,10 @@ SR 1997/60 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 96 Approved persons
 
-(1) For the purposes of [section 116(3)](../../../act/public/1992/122-electricity-act-1992.md#DLM283118) of the Act, the class of persons designated as approved persons is the class of persons whose names appear on a list, maintained by the Board, of persons who—
+(1) For the purposes of [section 116(3)](../../../act/public/1992/122-electricity-act-1992.md#DLM2859643) of the Act, the class of persons designated as approved persons is the class of persons whose names appear on a list, maintained by the Board, of persons who—
 
 - (a) are accredited auditors; and
-- (b) satisfy the Board that they are capable of certifying whether a system of operation complies with [section 115(1)(a) and (b)](../../../act/public/1992/122-electricity-act-1992.md#DLM283117) of the Act.
+- (b) satisfy the Board that they are capable of certifying whether a system of operation complies with [section 115(1)(a) and (b)](../../../act/public/1992/122-electricity-act-1992.md#DLM2859642) of the Act.
 
 (2) The Board may remove from the list the name of any person who the Board is satisfied does not meet the requirements of subclause (1) and must give written notice to the person concerned.
 
@@ -6462,6 +6463,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Electricity (Safety) Amendment Regulations 2013](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806000) (SR 2013/494)
+
+Medicines Amendment Act 2013 (2013 No 141): [section 48](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096216)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
