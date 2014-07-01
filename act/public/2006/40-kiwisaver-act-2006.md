@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 6 September 2006
 
@@ -39,8 +39,8 @@ This Act is the KiwiSaver Act 2006.
 
 <details><summary>Amendment history</summary>
 
-- Section 2: KiwiSaver Act 2006 (except sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004) brought into force, on 1 December 2006, by the KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-- Section 2: sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004 brought into force, on 1 July 2007, by the KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 2: KiwiSaver Act 2006 (except sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004) brought into force, on 1 December 2006, by the [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 2: sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004 brought into force, on 1 July 2007, by the [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
 
 </details>
 
@@ -96,6 +96,11 @@ This Act is the KiwiSaver Act 2006.
 
 - (a) the contribution made by the Crown under [section 226](#DLM379476):
 - (b) the amount of tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 that is treated as a Crown contribution for a member under [section MK 5](../2007/97-income-tax-act-2007.md#DLM1518613) of that Act
+
+**CYPFA guardian**, of a person, means any other person—
+
+- (a) appointed by an order under [section 110(1)(a) to (d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
+- (b) whose sole guardianship of the person arises under [section 119](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150465) of that Act (about the death of a guardian appointed under [section 110(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act who, on his or her death, was the person's sole guardian)
 
 **deduction rate** means the rate at which deductions must be made under [section 66](#DLM379040) or [66A](#DLM1233453), as the case may be
 
@@ -170,7 +175,7 @@ This Act is the KiwiSaver Act 2006.
 
 **gross salary or wages** means salary or wages before the deduction of tax (as tax is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994)
 
-**guardian** has the same meaning as in the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232)
+**guardian** has the same meaning as in the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), but excludes a CYPFA guardian
 
 **holding account** means the Inland Revenue KiwiSaver Holding Account established by the Commissioner under [section 72](#DLM379049)
 
@@ -247,7 +252,7 @@ This Act is the KiwiSaver Act 2006.
 
 **non-deduction notice** means a notice described in [section 112B](#DLM4869313)
 
-**opt in** means to opt in to the overall KiwiSaver scheme as provided in [sections 33 to 39](../2001/84-new-zealand-superannuation-act-2001.md#DLM114276)
+**opt in** means to opt in to the overall KiwiSaver scheme as provided in [sections 33 to 39](#DLM378872)
 
 **opt out** means to opt out of the overall KiwiSaver scheme as provided in [sections 16 to 21](#DLM378847)
 
@@ -286,7 +291,7 @@ This Act is the KiwiSaver Act 2006.
 **salary or wages**, in relation to any person, means salary or wages as defined in [section RD 5(1)(a) to (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
 - (a) it excludes—
-  - (i) salary or wages described in [section RD 5(4), (6)(b) to (bd), (6)(c), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1519955) of the Income Tax Act 2007; and
+  - (i) salary or wages described in [section RD 5(4), (6)(b) to (bd), (6)(c), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of the Income Tax Act 2007; and
   - (ia) a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
   - (ib) *\[Repealed\]*
   - (ii) payments that are income under [section CF (1)(b) to (e), (g), or (h)](../2007/97-income-tax-act-2007.md#DLM1512819) of that Act; and
@@ -335,6 +340,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **Crown contribution**: substituted, on 1 July 2007, by [section 58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4(1) **CYPFA guardian**: inserted, on 1 July 2014, by [section 4(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110701) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 4(1) **deduction rate**: substituted, on 1 April 2008, by [section 27(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **default KiwiSaver provider**: amended, on 1 May 2011, by [section 4(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **defined benefit scheme member**: inserted, on 1 April 2008, by [section 27(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -342,13 +348,14 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **employer** paragraph (b): amended, on 1 April 2008, by [section 27(5)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2008, by [section 27(5)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer contribution**: inserted, on 1 April 2008, by [section 27(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **employer monthly schedule**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **employer monthly schedule**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **employer’s superannuation contribution**: inserted, on 1 April 2008, by [section 27(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **employment**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) **ESCT rules**: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **employment**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **ESCT rules**: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) **guardian**: inserted, on 7 September 2010, by [section 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 4(1) **guardian**: amended, on 1 July 2014, by [section 4(1)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110701) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 4(1) **independent trustee**: amended, on 1 May 2011, by [section 4(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **independent trustee** paragraph (a)(i): amended, on 19 December 2007, by [section 27(8)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **independent trustee** paragraph (a)(ii): substituted, on 19 December 2007, by [section 27(8)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -364,13 +371,13 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **nominated person**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **nominee**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **non-deduction notice**: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 228](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **PAYE period**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 715(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **private domestic worker**: substituted, on 1 April 2008, by [section 27(12)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **remittance certificate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **remittance certificate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **restricted KiwiSaver scheme** or **restricted scheme**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 5 January 2010), on 17 July 2013, by [section 147(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by [section 210(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -379,8 +386,8 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **salary or wages** paragraph (a)(v)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 147(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) **tax file number**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **tax file number**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **trust deed**: substituted, on 1 May 2011, by [section 4(4)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **trustees**: substituted, on 1 May 2011, by [section 4(5)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **umbrella trust**: amended, on 1 May 2011, by [section 4(6)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
@@ -438,9 +445,9 @@ This Act is the KiwiSaver Act 2006.
 - Section 6(1)(a)(iii): added, on 21 May 2007, by [section 59](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408515) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 6(1)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 6(2)(a): amended, on 1 May 2011, by [section 6](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638150) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 6(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(2)(b): amended, on 1 April 2008, by [section 29(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107214) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 6(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(2)(c): added, on 1 April 2008, by [section 29(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107214) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -555,10 +562,10 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 12(1)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 12(1)(b): amended, on 1 April 2008, by [section 33(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107219) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 12(1)(c): added, on 1 April 2008, by [section 33(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107219) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 12(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 12(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 12(2)(b): substituted, on 1 April 2008, by [section 33(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107219) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -594,9 +601,9 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(a): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(1)(a): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 14(1)(a)(iib): inserted, on 1 April 2011, by [section 172](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425836) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 14(1)(b): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(1)(b): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 14(1)(c): amended, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 14(1)(d): added, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 14(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 717](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178972) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -661,7 +668,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 
 <details><summary>Amendment history</summary>
 
-- Section 17(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 17(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 17(6): substituted, on 1 April 2008, by [section 34(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107220) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -764,7 +771,7 @@ An opt-out notice given in respect of one employment terminates the application 
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 23(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -868,7 +875,7 @@ The scheme complies with the rule as to the 4% minimum contribution as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 26(1)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(1)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1033,7 +1040,7 @@ A person may opt in at any time provided—
 
 - Section 34 heading: substituted, on 7 September 2010, by [section 181(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546436) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 34(1): amended, on 7 September 2010, by [section 181(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546436) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 34(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 34(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 34(5): substituted, on 1 April 2008, by [section 38(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107226) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -1050,7 +1057,7 @@ A person may opt in at any time provided—
 - (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
-(3) A person who is 16 or 17 years old with a guardian may opt in if the person and 1 of their guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
+(3) A person who is 16 or 17 years old with a guardian or a CYPFA guardian may opt in if the person and 1 of their guardians or CYPFA guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
 
 - (a) contracting directly with the provider; and
 - (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
@@ -1061,12 +1068,24 @@ A person may opt in at any time provided—
 - (a) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md):
 - (b) opting in under [section 34(1)(a)](#DLM378873).
 
+(5) A person who is less than 16 years with a CYPFA guardian may opt in if the CYPFA guardian (independently from the person, and from all other, if any, CYPFA guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
+
+- (a) contracting directly with the provider; and
+- (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
+- (c) opting in under [section 34(1)(a)](#DLM378873).
+
+(6) If a person who is less than 16 years with a CYPFA guardian is a member of a KiwiSaver scheme (whether opted into before or while the CYPFA guardian's guardianship has effect), the CYPFA guardian has for the purposes of this Act authority (instead of all guardians, if any, of the person, and independently from the person, and from all other, if any, CYPFA guardians of the person) to make decisions (for example, voluntary transfer decisions), or to take other steps, in respect of the person's membership of the scheme.
+
 <details><summary>Amendment history</summary>
 
 - Section 35(1): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(3): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(3): amended, on 1 July 2014, by [section 5(1)(a)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(3): amended, on 1 July 2014, by [section 5(1)(b)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 35(4): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(5): inserted, on 1 July 2014, by [section 5(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(6): inserted, on 1 July 2014, by [section 5(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 35 compare note: repealed, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -1741,7 +1760,7 @@ This Part applies to a PAYE intermediary (within the meaning of [section YA 1](.
 
 <details><summary>Amendment history</summary>
 
-- Section 63: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 63: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1811,7 +1830,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 <details><summary>Amendment history</summary>
 
 - Section 65(1)(a): amended, on 1 April 2009, by [section 44](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764995) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 65(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 65(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 65(4): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -1867,11 +1886,11 @@ The employer must make deductions of contributions from each payment of the empl
 
 <details><summary>Amendment history</summary>
 
-- Section 67(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(3)(a): amended, on 7 September 2010, by [section 185](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 67(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1906,7 +1925,7 @@ The employer must make deductions of contributions from each payment of the empl
 
 <details><summary>Amendment history</summary>
 
-- Section 69(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 69(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1967,7 +1986,7 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 <details><summary>Amendment history</summary>
 
-- Section 73(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 73(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 73(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 51](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107249) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -2046,7 +2065,7 @@ To the extent that an amount referred to in [section 73(1)(a)](#DLM379051) is no
 <details><summary>Amendment history</summary>
 
 - Section 78: amended, on 2 November 2012, by [section 232](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986036) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 78: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 78: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2182,7 +2201,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 86(1) **lowest tax rate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 86(1) **lowest tax rate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 86(1) **lowest tax rate**: amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later tax years), by [section 186(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186462) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 86(2): added, on 19 December 2007, by [section 58](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107256) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -2254,7 +2273,7 @@ Interest overpaid by the Commissioner under [sections 84 to 90](#DLM379063) may 
 
 <details><summary>Amendment history</summary>
 
-- Section 91: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 91: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2337,7 +2356,7 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 <details><summary>Amendment history</summary>
 
-- Section 96(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 96(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2373,8 +2392,8 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 <details><summary>Amendment history</summary>
 
-- Section 98(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 98(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 98(3)(d): amended, on 1 April 2008, by [section 61](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107261) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 98(3)(e): added, on 1 April 2008, by [section 61](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107261) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -5746,8 +5765,8 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 - Section 215(2)(a): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 92(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 215(3): amended, on 19 December 2007, by [section 92(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 215(4): amended, on 1 April 2009, by [section 92(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 215(4)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 215(4)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 215(4)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 215(4)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -5967,7 +5986,7 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 
 <details><summary>Amendment history</summary>
 
-- Section 227(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 227(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7106,6 +7125,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[KiwiSaver (Vulnerable Children) Amendment Act 2014](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110593) (2014 No 42)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [section 140](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198439)
 
