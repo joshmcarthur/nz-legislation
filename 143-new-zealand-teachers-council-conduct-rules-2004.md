@@ -10,13 +10,13 @@ gazetted: "2004-06-03"
 
 # New Zealand Teachers Council (Conduct) Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 July 2014
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the New Zealand Teachers Council.
 
@@ -508,8 +508,17 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 - (a) an order for discovery or inspection of documents:
 - (b) an order for the filing of briefs of evidence:
 - (c) a timetabling order:
-- (d) an order that evidence be given by video link or be taken at a time in advance of the hearing:
-- (e) an order by consent of the parties.
+- (d) an order relating to the way in which a witness may give evidence, whether under [rule 34](#DLM445891) or otherwise;
+- (e) an order that a hearing or part of a hearing be held in private;
+- (f) an order by consent of the parties.
+
+<details><summary>Amendment history</summary>
+
+- Rule 26(d): replaced, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
+- Rule 26(e): replaced, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
+- Rule 26(f): inserted, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
+
+</details>
 
 <a id="DLM445884"></a>
 
@@ -559,120 +568,143 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 
 <a id="DLM445888"></a>
 
-#### 31 Hearings of Disciplinary Tribunal to be in private
+#### 31 Hearings of Tribunal to be in public
 
-(1) Every hearing of the Disciplinary Tribunal must be held in private, unless an order is made under [rule 33(1)(a)](#DLM445890) that the hearing be in public.
+(1) Except as provided in this rule, every hearing of the Disciplinary Tribunal must be in public.
 
-(2) On application by any person, or on its own motion, the Disciplinary Tribunal may allow any person to attend a private hearing if the Disciplinary Tribunal is satisfied that it is desirable that the person attend the hearing, having regard to the interests of any person and to the public interest.
+(2) If the Disciplinary Tribunal is of the opinion that it is proper to do so, having regard to the interests of any person (including the privacy of any initiator) and to the public interest, the Disciplinary Tribunal may (on the application of any person or on its own initiative) hold a hearing or part of a hearing in private.
 
-(3) The Disciplinary Tribunal must deliberate in private as to its decision on a matter and as to any question arising in the course of a hearing.
+(3) If a hearing or part of a hearing is held in private, only the following people may be present:
+
+- (a) members of the Disciplinary Tribunal;
+- (b) such administrative officers as the chairperson considers necessary;
+- (c) the parties and their representatives;
+- (d) the initiator (if any);
+- (e) the witness presenting his or her evidence, and his or her support person; and
+- (f) any other person expressly authorised by the Disciplinary Tribunal to be present.
+
+(4) This rule does not prevent the Disciplinary Tribunal from deliberating, as to its decision or to any questions arising in the course of a hearing, in private.
+
+<details><summary>Amendment history</summary>
+
+- Rule 31: replaced, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
+
+</details>
 
 <a id="DLM445889"></a>
 
-#### 32 Publication of proceedings
+#### 32 Restrictions on publication
 
-(1) Except as provided in subclause (2) or as ordered under [rule 33(1)(b), (c), or (d)](#DLM445890),—
+(1) If the Disciplinary Tribunal is of the opinion that it is proper to do so, having regard to the interests of any person (including the privacy of any initiator) and to the public interest, the Disciplinary Tribunal may (on the application of any person or on its own initiative) make one or more of the following orders:
 
-- (a) no person may publish any report or account of a hearing; and
-- (b) no person may publish any part of any document, record, or other information produced at a hearing; and
-- (c) no person may publish the name, or any particulars of the affairs, of any party or witness at a hearing.
+- (a) an order prohibiting the publication of any report or account of any part of any proceedings before it, whether held in public or private;
+- (b) an order prohibiting the publication of the whole or any part of any books, papers, documents, or other information produced at any hearing;
+- (c) an order prohibiting the publication of the name of any person, any particulars of any person, or any particulars that may lead to the identification of any person.
 
-(2) Subclause (1) does not apply to the Teachers Council.
+(2) Unless the Disciplinary Tribunal makes an order under sub-rule (3), no person may in any report or account of a hearing of the Disciplinary Tribunal, publish the name of, or any particulars likely to lead to the identification of, the following:
 
-(3) If the Teachers Council publishes any information referred to in subclause (1), it must do so in a manner that preserves the anonymity of the parties and any witnesses, unless the Disciplinary Tribunal expressly orders otherwise.
+- (a) a child or young person (as defined in the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)); or
+- (b) a person on whom or in respect of whom, sexual acts are alleged to have been performed; or
+- (c) a person who is alleged to have been compelled or induced to perform sexual acts.
+
+(3) The Disciplinary Tribunal may make an order for publication of the name of a person referred to in sub-rule (2) if that person is 16 years or older.
+
+(4) The Disciplinary Tribunal must make an order under sub-rule 3 if:
+
+- (a) the person referred to in sub-rule (2):
+  - (i) is 16 years or older (whether or not the person was 16 years or older when the events which are the subject of the proceedings are alleged to have occurred); and
+  - (ii) applies to the Tribunal for the order; and
+- (b) the Disciplinary Tribunal is satisfied that the person understands the nature and effect of the application.
+
+(5) If satisfied that it is in the interests of a person referred to in sub-rule (2)(b), the Disciplinary Tribunal may make an order under sub-rule (1)(a) prohibiting publication of any report or account of any part of the evidence.
+
+(6) An order made under sub-rule (1) of this rule continues in force until a time specified in the order or, if no time is specified, until revoked under [rule 33](#DLM445890).
+
+<details><summary>Amendment history</summary>
+
+- Rule 32: replaced, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
+
+</details>
 
 <a id="DLM445890"></a>
 
-#### 33 Orders varying rules 31 and 32
+#### 33 Application for revocation of an order under rule 32
 
-(1) Any person may apply to the Disciplinary Tribunal for any 1 or more of the following orders:
+(1) Any person may apply to the Disciplinary Tribunal for revocation of an order made under [rule 32(1)](#DLM445889).
 
-- (a) an order that the whole or any part of a hearing be held in public:
-- (b) an order allowing the publication of any report or account of any part of a hearing by the Disciplinary Tribunal:
-- (c) an order allowing the publication of the whole or any part of any documents, records, or other information produced at a hearing:
-- (d) an order allowing the publication of the name, or any particulars of the affairs, of any party or witness at the hearing.
+(2) The Disciplinary Tribunal may grant the application if the Disciplinary Tribunal is of the opinion that it is proper to do so, having regard to the interests of any person (including the privacy of any initiator) and to the public interest.
 
-(2) The Disciplinary Tribunal may make any of the orders referred to in subclause (1) if it is satisfied that it is desirable to do so, having regard to the interests of any person and to the public interest.
+<details><summary>Amendment history</summary>
 
-(3) Every application to the Disciplinary Tribunal for an order under this rule must be heard in private, but the following persons are entitled to appear and be heard at the hearing on the application:
+- Rule 33: replaced, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
 
-- (a) the applicant for the order:
-- (b) the parties to the hearing:
-- (c) the initiator:
-- (d) the teacher's current employer.
-
-(4) An order made under this section continues in force until such time as may be specified in the order or, if no time is specified, until revoked by the Disciplinary Tribunal.
+</details>
 
 <a id="DLM445891"></a>
 
-#### 34 Application for revocation of order made under rule 33
+#### 34 Special protection for certain witnesses
 
-(1) Any person may at any time apply to the Disciplinary Tribunal for the revocation of an order made under [rule 33](#DLM445890).
+(1) This rule applies to a witness giving evidence at a hearing before the Disciplinary Tribunal who is:
 
-(2) [Rule 33(3) and (4)](#DLM445890) applies to every hearing of an application to revoke an order made under rule 33.
+- (a) a child or young person (as defined in the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087));
+- (b) a person on whom or in respect of whom sexual acts are alleged to have been performed; or
+- (c) a person who is alleged to have been compelled or induced to perform sexual acts; or
+- (d) a person whose evidence, in the Disciplinary Tribunal’s opinion, relates to some other matter that may require the witness to give intimate or distressing evidence.
 
-(3) The Disciplinary Tribunal may grant or refuse an application made under this rule as it thinks fit.
+(2) Before a witness to which this rule applies begins to give evidence, the witness must be:
+
+- (a) advised that they have the right to give evidence in private; and
+- (b) asked whether they would like to give evidence in private.
+
+(3) If a witness is giving evidence in private, only the people described in rule 31(3) may be present when the witness is giving evidence.
+
+(4) If a person to whom this rule applies wishes to give evidence by way of video link, closed circuit television, or to be screened while giving evidence, the Disciplinary Tribunal may, in its discretion, arrange for the witness to give evidence accordingly.
+
+(5) Nothing in this rule prevents the Disciplinary Tribunal from permitting a witness, including those to whom this rule does not apply, to give evidence by way of video link or other alternative means as the Disciplinary Tribunal thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 34: replaced, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
+
+</details>
 
 <a id="DLM445892"></a>
 
 #### 35 Special protections available if hearing held in public
 
-(1) This section applies when a hearing is to be held in public, and a person who is giving oral evidence at the hearing is—
-
-- (a) a child or young person; or
-- (b) a person whose evidence, from the point of view of the person, is of a distressing or intimate nature.
-
-(2) Before beginning to give oral evidence, every person to whom this section applies must be advised of the special protections available under this rule.
-
-(3) If a person to whom this section applies asks for the following protection, the Disciplinary Tribunal must ensure that the only people who may be present while the person is giving evidence are the following:
-
-- (a) the members of the Disciplinary Tribunal:
-- (b) such administrative officers as the chairperson considers necessary:
-- (c) the parties and their representatives:
-- (d) the person giving evidence, and his or her support person:
-- (e) the teacher's support person, if any:
-- (f) any other person expressly authorised by the Disciplinary Tribunal to be present.
-
-(4) If a person to whom this section applies wishes to give evidence by way of video link, or to be screened while giving evidence from view of the teacher concerned, the Disciplinary Tribunal may, at its discretion, arrange for the video link or screen as requested.
-
-|  |
-| --- |
-| **Section 139AW of the Education Act 1989: Powers of Disciplinary Tribunal**<br>- (1) Following a hearing of a charge of serious misconduct, or a hearing into the conduct of a teacher, the Disciplinary Tribunal may do any 1 or more of the following:<br>- (a) any of the things that the Complaints Assessment Committee could have done under section 139AT(2):<br>- (b) censure the teacher:<br>- (c) impose conditions on the teacher's practising certificate or authority for a specified period:<br>- (d) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:<br>- (e) annotate the register or the list of authorised persons in a specified manner:<br>- (f) impose a fine on the teacher not exceeding $3,000:<br>- (g) order that the teacher's registration or authority be cancelled (*see* section 129(1)):<br>- (h) require any party to the hearing to pay costs to any other party:<br>- (i) require any party to pay a sum to the Teachers Council in respect of the costs of conducting the hearing.<br>- (2) Despite subsection (1), following a hearing that arises out of a report under section 139AP of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in paragraphs (d), (f), (h), or (i) of subsection (1).<br>- (3) A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)(i), are recoverable as debts due to the Teachers Council. |
-
 <details><summary>Amendment history</summary>
 
-- Box text: amended, on 1 November 2007, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Rule 35: revoked, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM445894"></a>
 
-#### 36 Orders of Disciplinary Tribunal
+#### 36 Orders of the Disciplinary Tribunal
 
-(1) Every order of the Disciplinary Tribunal must be in writing.
+(1) Sub-rules (2), (3) and (4) of this rule are subject to sub-rule (5).
 
-(2) Every order, other than a procedural or administrative order made by the chairperson of the Disciplinary Tribunal under [rule 26](#DLM445883), must—
+(2) Every order of the Disciplinary Tribunal must be in writing.
+
+(3) Every order, other than a procedural or administrative order made by the chairperson of the Disciplinary Tribunal under [rule 26](#DLM445883), must:
 
 - (a) be signed by the chairperson; and
 - (b) include reasons for the decision; and
 - (c) be notified to the following persons:
   - (i) the parties and their representatives; and
-  - (ii) the teacher's current employer; and
+  - (ii) the teacher’s current employer; and
   - (iii) the initiator; and
-- (d) be published on the Teachers Council website, but without details that might identify the parties or any witness (unless the Disciplinary Tribunal has ordered otherwise under [rule 33](#DLM445890)).
+- (d) be published on the Teachers Council website, subject to any order made under [rule 32](#DLM445889).
 
-(3) Every order takes effect on the date on which the order is received by the teacher concerned, unless a later date is specified in the order, in which case it takes effect on that later date.
+(4) Every order takes effect on the date on which the order is received by the teacher concerned, unless a later date is specified in the order, in which case it takes effect on that later date.
 
-### Procedural matters
-
-|  |
-| --- |
-| **Section 139AX of the Education Act 1989: Evidence at hearings**<br>- (1) The Disciplinary Tribunal may—<br>- (a) receive evidence on oath (and for that purpose an officer or employee of the Teachers Council may administer an oath); and<br>- (b) permit a person appearing as a witness before it to give evidence by written statement, and verify that statement by oath.<br>- (2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of section 109 of the Crimes Act 1961 (which relates to punishment for perjury).<br>**Section 139AY of the Education Act 1989: Powers of Disciplinary Tribunal in relation to witnesses**<br>- (1) The Disciplinary Tribunal may require a person to do either or both of the following:<br>- (a) attend and give evidence at a hearing of the Disciplinary Tribunal:<br>- (b) produce any documents, records, or other information in his or her custody or control that relate to the subject matter of the hearing, whether specified by the Disciplinary Tribunal or not.<br>- (2) A requirement under subsection (1) must be in writing signed by the chairperson of the Disciplinary Tribunal.<br>- (3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Teachers Council), witnesses' fees, allowances, and travelling expenses, according to the scales for the time being prescribed by regulations made under the Criminal Procedure Act 2011, and those regulations apply accordingly.<br>**Section 139AZ of the Education Act 1989: Offences**<br>- (1) A person commits an offence, and is liable on conviction to a fine not exceeding $500 who, without lawful justification, fails or refuses—<br>- (a) to attend and give evidence when required by the Disciplinary Tribunal; or<br>- (b) to answer truly and fully any question put to him or her by a member of the Disciplinary Tribunal; or<br>- (c) to produce any document, record, or other information as required by the Disciplinary Tribunal.<br>- (2) A person commits an offence, and is liable on conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under rules made under section 139AJ that—<br>- (a) provide for a hearing to be held in private; or<br>- (b) provide for evidence at a hearing to be given in private; or<br>- (c) impose restrictions on the publication of any information relating to a particular hearing.<br>**Section 139AZA of the Education Act 1989: Privileges and immunities**<br>- (1) Every person who does any of the following has the same privileges as witnesses have in a court:<br>- (a) provides documents, things, or information to a disciplinary body:<br>- (b) produces documents or things to a disciplinary body:<br>- (c) gives evidence to, or answers questions by, a disciplinary body.<br>- (2) Every counsel appearing before a disciplinary body has the same privileges and immunities as counsel in a court.<br>- (3) If a person is represented at a hearing before the Disciplinary Tribunal by a person other than a barrister or solicitor,—<br>- (a) any communications between the person and the representative in relation to the hearing are as privileged as they would have been if the representative had been a barrister or solicitor; and<br>- (b) the representative is a counsel for the purposes of subsection (2). |
+(5) Nothing in sub-rules (2), (3) and (4) of this rule shall prevent the Disciplinary Tribunal from making oral interlocutory orders immediately before, during or immediately after a hearing, for the purposes of ensuring compliance with these rules by any person.
 
 <details><summary>Amendment history</summary>
 
-- Box text: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Box text: amended, on 1 November 2007, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Rule 36: replaced, on 1 July 2014, by notification in the *Gazette* 2014, p 977.
 
 </details>
 
@@ -854,58 +886,29 @@ Dated at Wellington this 26th day of May 2004.
 
 Joanna Beresford,<br>Chairperson of the New Zealand Teachers Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 June 2004.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Teachers Council (Conduct) Rules 2004. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Teachers Council (Conduct) Rules 2004 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+New Zealand Teachers Council (Conduct) Amendment Rules 2014 (*Gazette* 2014, p 977)
 
 [New Zealand Teachers Council (Conduct) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/170-new-zealand-teachers-council-conduct-amendment-rules-2012.md) (SR 2012/170)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [New Zealand Teachers Council (Conduct) Amendment Rules 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) (SR 2007/305)
 
