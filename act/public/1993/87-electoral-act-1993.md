@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 17 August 1993
 
@@ -2333,10 +2333,10 @@ The Electoral Commission shall refuse an application for the registration of a p
 
 (1) The Electoral Commission shall refuse an application for the registration of a political party if—
 
-- (a) the application does not comply with [section 63](#DLM308572); or
+- (a) the application does not comply with [section 63](#DLM6011514); or
 - (b) if it is satisfied that the party does not have 500 current financial members who are eligible to enrol as electors.
 
-(2) Unless [section 65](#DLM308585) or subsection (1) applies, the Electoral Commission shall, subject to [section 64](#DLM308582), register the political party that is the subject of the application.
+(2) Unless [section 65](#DLM6011530) or subsection (1) applies, the Electoral Commission shall, subject to [section 64](#DLM6011526), register the political party that is the subject of the application.
 
 (3) *\[Repealed\]*
 
@@ -2454,9 +2454,9 @@ Members of the public shall be entitled to inspect the Register of Political Par
 
 #### 70 Cancellation of registration
 
-(1) The Electoral Commission shall cancel the registration of a political party at the request of one of the persons specified in [section 63(1)](#DLM308572) if satisfied that the request for cancellation is made by the applicant on behalf of the party.
+(1) The Electoral Commission shall cancel the registration of a political party at the request of one of the persons specified in [section 63(1)](#DLM6011514) if satisfied that the request for cancellation is made by the applicant on behalf of the party.
 
-(1A) The provisions of [section 64](#DLM308582), with any necessary modifications, apply to every request under subsection (1).
+(1A) The provisions of [section 64](#DLM6011526), with any necessary modifications, apply to every request under subsection (1).
 
 (2) The Electoral Commission shall cancel the registration of any political party on being satisfied that the number of current financial members of the party who are eligible to enrol as electors has fallen below 500.
 
@@ -2527,7 +2527,7 @@ The secretary of any political party registered under this Act must ensure that 
 - (b) a copy of the rules governing the selection of persons to represent that party as candidates for election as members of Parliament:
 - (c) a copy of any changes to the rules referred to in paragraph (a) or paragraph (b).
 
-(2) The copies required by subsection (1)(a) and (b) must be supplied within 1 month after notice of the registration of the party is notified in the *Gazette* in accordance with [section 67(1)(c)](#DLM308591).
+(2) The copies required by subsection (1)(a) and (b) must be supplied within 1 month after notice of the registration of the party is notified in the *Gazette* in accordance with [section 67(1)(c)](#DLM6011536).
 
 (3) The copies required by subsection (1)(c) must be supplied within 1 month after the date on which the changes to the rules are adopted by the party.
 
@@ -5105,7 +5105,7 @@ the Electoral Commission shall delete the name of that person from the list and 
 
 #### 128B Electoral Commission must record and notify change in component parties
 
-If the component parties of a political party listed in the copy of any declaration received by the Electoral Commission under [section 127(3A)](#DLM309429) differ from those recorded in the Register of Political Parties established by [section 62(2)](#DLM308571), the Electoral Commission—
+If the component parties of a political party listed in the copy of any declaration received by the Electoral Commission under [section 127(3A)](#DLM309429) differ from those recorded in the Register of Political Parties established by [section 62(2)](#DLM6011512), the Electoral Commission—
 
 - (a) must amend the Register so that the component parties recorded in the Register are the same as those recorded in the declaration made to the Electoral Commission; and
 - (b) must, immediately after amending the Register under paragraph (a), publish in the *Gazette* a notice of the amendment made under that paragraph.
@@ -7309,7 +7309,7 @@ the Returning Officer shall allow the vote of that voter and shall disallow the 
 - (c) the total number of informal party votes:
 - (d) the total number of informal electorate votes.
 
-(2) As soon as practicable after receiving from a Returning Officer the information specified in subsection (1), the Electoral Commission must declare the results of the official count for the district concerned by publishing in the *Gazette* a notice in [form 14](#DLM311008).
+(2) As soon as practicable after receiving from a Returning Officer the information specified in subsection (1), the Electoral Commission must declare the results of the official count for the district concerned by publishing in the *Gazette* a notice in [form 14](#DLM1562706).
 
 (3) The Electoral Commission may declare the results for any number of districts on the same day, if the Electoral Commission considers it appropriate to do so.
 
@@ -8164,18 +8164,18 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,300 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
 (3) Every person who wilfully promotes an election advertisement without being entitled to do so under subsection (1) is guilty of an illegal practice.
 
-2007 No 111 [s 63(3), (4)](#DLM308572)
+2007 No 111 [s 63(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2013, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
+- Section 204B(1)(d): amended, on 1 July 2014, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
 
 </details>
 
@@ -8422,7 +8422,7 @@ The Electoral Commission must refuse an application by a promoter to be register
   - (i) indecent or offensive; or
   - (ii) likely to cause confusion or mislead electors.
 
-1993 No 87 [s 65(a), (c)](#DLM308585); 2007 No 111 [s 17(1)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+1993 No 87 s 65(a), (c); 2007 No 111 [s 17(1)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
@@ -8705,8 +8705,8 @@ Every person is guilty of—
 
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-- (a) $25,700 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $51,300 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (a) $26,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $52,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -8715,8 +8715,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
-- Section 205C(1)(b): amended, on 1 July 2013, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
+- Section 205C(1)(a): amended, on 1 July 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
+- Section 205C(1)(b): amended, on 1 July 2014, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
 
 </details>
 
@@ -9135,10 +9135,10 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,091,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $25,700 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) $1,108,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $26,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $25,700 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $26,100 for each electoral district contested by a candidate for the party.
 
 (3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
@@ -9147,9 +9147,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2013, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
-- Section 206C(1)(b): amended, on 1 July 2013, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
-- Section 206C(2): amended, on 1 July 2013, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
+- Section 206C(1)(a): amended, on 1 July 2014, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
+- Section 206C(1)(b): amended, on 1 July 2014, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
+- Section 206C(2): amended, on 1 July 2014, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
 
 </details>
 
@@ -9344,7 +9344,7 @@ Every payment made in respect of any election expenses of a party, other than a 
 
 (1) A party must appoint an auditor.
 
-(2) On the registration of a party under [section 67](#DLM308591), the person named in the party's application under [section 63(2)(c)(v)](#DLM308572) as the person who is to be appointed as the party's auditor is to be taken to have been appointed under subsection (1).
+(2) On the registration of a party under [section 67](#DLM6011514), the person named in the party's application under [section 63(2)(c)(v)](#DLM6011514) as the person who is to be appointed as the party's auditor is to be taken to have been appointed under subsection (1).
 
 (3) A party must without delay appoint another auditor if the auditor appointed by the party under subsection (1) or taken to have been appointed under subsection (2)—
 
@@ -9611,14 +9611,14 @@ Every person is guilty of—
 
 #### 206V Maximum amount of registered promoter's total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $308,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $313,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
 
 (2) The amount in subsection (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2013, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
+- Section 206V(1): amended, on 1 July 2014, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) of the Electoral (Expenditure Limit) Order 2014 (LI 2014/152).
 
 </details>
 
@@ -13040,10 +13040,6 @@ The address for service of the political party is  \_\_\_\_
 | --- | --- | --- | --- |
 | **Order of**<br>**preference** | **Name** | **Address** | **Telephone**<br>**number** |
 | 1<br>2<br>3<br>4<br>5, etc: |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -13331,7 +13327,7 @@ Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  19 \_\_\_\_ .
 
 ### 16 Return of election expenses and election donations
 
-[s 210](#DLM310304)
+[s 210](#DLM1868345)
 
 <details><summary>Amendment history</summary>
 
@@ -13343,7 +13339,7 @@ Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  19 \_\_\_\_ .
 
 ### 17 Return of electorate donations
 
-[s 214H(1)(b)](#DLM310380)
+[s 214H(1)(b)](#DLM6013353)
 
 <details><summary>Amendment history</summary>
 
@@ -13843,25 +13839,6 @@ This Act amends the Electoral Act 1993.
 
 ### Subpart 1 Provisions coming into force on day after assent
 
-### Transitional provision approving electronic medium for online re-enrolment and updating
-
-#### 38 Deemed approval of electronic medium called igovt logon service
-
-(1) In this section,—
-
-**igovt logon service** means the government logon service developed by the Department of Internal Affairs and on the commencement of this section called the igovt logon service
-
-**online re-enrolment and updating provisions** means sections 82(4A), 83A(3), and 90(2A) of the principal Act (as inserted by sections 8, 9, and 11 of this Act).
-
-(2) The igovt logon service must, if and insofar as the deemed approval by this section has not been amended, revoked, or replaced, be taken to be an electronic medium approved for the purposes of all of the online re-enrolment and updating provisions.
-
-(3) The Chief Registrar, or on or after 1 July 2012 the Electoral Commission, may in accordance with the online re-enrolment and updating provisions do either or both of the following:
-
-- (a) amend, revoke, or revoke and replace some or all of the deemed approval by this section, and for the purposes of all of those provisions, of the igovt logon service:
-- (b) approve for the purposes of all or any of those provisions 1 or more additional electronic media.
-
-(4) This section does not limit or affect the generality of the online re-enrolment and updating provisions.
-
 ### Transitional provisions relating to abolition of Chief Registrar of Electors
 
 #### 39 Office of Chief Registrar of Electors abolished
@@ -13931,9 +13908,15 @@ Proceedings relating to an existing right, interest, title, immunity, or duty, c
 
 (2) Regulations under this section must not be inconsistent with this Act.
 
-(3) Regulations under this section are regulations for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+(3) Regulations under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 2004 No 115 s 199
+
+<details><summary>Amendment history</summary>
+
+- Section 48(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 **Electoral Amendment Act 2014**
 
@@ -13999,6 +13982,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Electoral (Expenditure Limit) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/152-electoral-expenditure-limit-order-2014.md) (LI 2014/152)
+
 [Electoral Amendment Act 2014](../2014/8-electoral-amendment-act-2014.md#DLM5559701) (2014 No 8)
 
 [Electoral Amendment Act 2013](../2013/115-electoral-amendment-act-2013.md#DLM5621800) (2013 No 115)
@@ -14006,8 +13991,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
-
-Electoral (Expenditure Limit) Order 2013 (SR 2013/136): [clauses 3–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
