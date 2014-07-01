@@ -10,7 +10,19 @@ gazetted: "2013-09-12"
 
 # Local Government Elected Members (2013/14) (Auckland Council and Local Boards) Determination 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/389-local-government-elected-members-2013-14-auckland-council-and-local-boards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/389-local-government-elected-members-2013-14-auckland-council-and-local-boards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/389-local-government-elected-members-2013-14-auckland-council-and-local-boards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/389/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/389-local-government-elected-members-2013-14-auckland-council-and-local-boards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/389-local-government-elected-members-2013-14-auckland-council-and-local-boards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/389-local-government-elected-members-2013-14-auckland-council-and-local-boards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/389/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members (2013/14) (Auckland Council and Local Boards) Determination 2013: revoked, on 1 July 2014, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md) of the Local Government Elected Members (2014/15) (Auckland Council and Local Boards) Determination 2014 (LI 2014/143).
+
+</details>
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -585,3 +597,21 @@ The communications allowance is prorated from that which would apply for a 12-mo
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 September 2013.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2013/14) (Auckland Council and Local Boards) Determination 2013 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Local Government Elected Members (2014/15) (Auckland Council and Local Boards) Determination 2014 (LI 2014/143): [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/143-local-government-elected-members-2014-15-auckland-council-and-local-boards.md)
