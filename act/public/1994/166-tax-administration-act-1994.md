@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2014
+**Version as at:** 1 July 2014
 
 **Assent:** 20 December 1994
 
@@ -195,7 +195,10 @@ as the context requires
 
 **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under [section 89M(8)](#DLM353308) or [section 89M(11)](#DLM353308)
 
-**competent authority** is defined in [section 173B](#DLM357927)
+**competent authority**—
+
+- (a) has the meaning provided in a double tax agreement or in a tax recovery agreement; and
+- (b) includes the Commissioner
 
 **competent objection**, for the purposes of [Part 8](#DLM355624) and in relation to a person, being a taxpayer, and to any assessment, means an objection made by the person, to the assessment, in accordance with [section 126](#DLM355655); but does not include any non-qualifying objection
 
@@ -330,6 +333,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
+**foreign account information-sharing agreement** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **fringe benefit**, in [section 22](#DLM350462), has the meaning given by [section CX 2](../2007/97-income-tax-act-2007.md#DLM1513332) of the Income Tax Act 2007
 
 **full and complete inspection**—
@@ -399,7 +404,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **late payment penalty** means—
 
 - (a) a civil penalty imposed under [section 139B](#DLM356138) for not paying a tax calculated or assessed as payable under a tax law on time; and
-- (b) for [sections 157](#DLM356984), [183A](#DLM358729),  and [183D](#DLM358762) includes:
+- (b) for [sections 157](#DLM356984), [183A](#DLM358729), and [183D](#DLM358762) includes:
   - (i) additional tax imposed on unpaid tax under [section 139](#DLM356112):
   - (ii) additional tax imposed on any tax remaining unpaid under [section 41](../1985/141-goods-and-services-tax-act-1985.md#DLM84517) of the Goods and Services Tax Act 1985 for supplies made in taxable periods:
   - (iii) interest on gift duty imposed under [section 84](../1968/35-estate-and-gift-duties-act-1968.md#DLM387380) of the Estate and Gift Duties Act 1968 for gifts made:
@@ -724,12 +729,11 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **tax recovery agreement** is defined in [section 173B](#DLM357927)
 
-**tax return** means a form or document that a taxpayer is required by a tax law—
+**tax return**—
 
-- (a) to complete; and
-- (b) to provide to the Commissioner,—
-
-whether in electronic or written form and whether provided in respect of a period or not; and also includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner
+- (a) means a form or document that a taxpayer is required to complete and return to the Commissioner, whether in electronic or written form and whether provided in relation to a period or not; and
+- (b) includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner; but
+- (c) does not include the prescribed form or electronic format under section 185K
 
 **tax shortfall**, for a return period, means the difference between the tax effect of—
 
@@ -827,7 +831,7 @@ under the tax law
 - Section 3(1) **Commissioner's official opinion**: inserted, on 7 September 2010, by [section 126(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **Commissioner's statement of position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(7)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **company**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) **competent authority**: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **competent authority**: replaced, on 1 July 2014, by [section 151(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **competent objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(9)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **consideration**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **consideration**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -893,6 +897,7 @@ under the tax law
 - Section 3(1) **first payment period**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **floating charge**: repealed, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 3(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 3(1) **foreign account information-sharing agreement**: inserted, on 1 July 2014, by [section 151(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **foreign tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income years), by [section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **fringe benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **fringe benefit**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1101,6 +1106,7 @@ under the tax law
 - Section 3(1) **tax position** paragraph (o): added, on 3 April 2006, by [section 210(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **tax position** paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax recovery agreement**: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **tax return**: replaced, on 1 July 2014, by [section 151(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **tax shortfall**: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 68(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **tax to pay**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **taxation law**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -2875,7 +2881,7 @@ shall keep sufficient records to enable the ascertainment readily by the Commiss
 - (h) the deductions of that person in the carrying on of that business, or the carrying on of that other activity, or the making or holding or disposing of that investment; and
 - (i) every fringe benefit, and the taxable value of every fringe benefit, provided by the person to any person in relation to whom the person is an employer, and every fringe benefit provided by the person to any person who in relation to another person is an employee, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the fringe benefit, the occasion of the providing of it, and the amount (if any) paid or payable by the employee for the receipt or enjoyment of it; and
 - (j) *\[Repealed\]*
-- (k) every credit and debit to the person’s memorandum accounts (other than  an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
+- (k) every credit and debit to the person’s memorandum accounts (other than an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
 - (kb) *\[Repealed\]*
 - (kc) the amount of the person's tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of the Income Tax Act 2007; and
 - (kd) the person's compliance with [section LH 15(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
@@ -2884,6 +2890,7 @@ shall keep sufficient records to enable the ascertainment readily by the Commiss
 - (ke) the transfer under [section 24Q](#DLM2687906) of an amount of an employee's payroll donation to the recipient of the donation; and
 - (l) every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under [section MK 1(2)](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007; and
 - (lb) every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
+- (lc) the person’s compliance with [Part 11B](#DLM6191600); and
 - (m) the financial position of the foreign trust,—
 
 and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate.
@@ -3002,6 +3009,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(l): amended, on 1 April 2008, by [section 17](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107180) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 22(2)(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(lc): inserted, on 1 July 2014, by [section 152](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736238) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 22(2)(m): added (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2BA): inserted, on 2 November 2012, by [section 171(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -3255,7 +3263,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (3) The Commissioner must calculate, for the PAYE income payments and period referred to in the certificate, and set out in the certificate, the amount of tax for the payments or the rate of tax applying to them, having regard to the amount of tax for the payments that would be required under [sections RD 9 to RD 11](../2007/97-income-tax-act-2007.md#DLM1519959) of the Income Tax Act 2007.
 
-(4) When an employee provides a special tax code certificate to their employer, the provisions of the certificate override anything in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and this Act other than the employee’s duties under [sections RA 8, RA 10](../2007/97-income-tax-act-2007.md#DLM1519741), and [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007.
+(4) When an employee provides a special tax code certificate to their employer, the provisions of the certificate override anything in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and this Act other than the employee’s duties under [sections RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), and [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007.
 
 (5) An employee’s entitlement under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 is not taken into account in setting a tax code for a special tax code certificate.
 
@@ -5176,7 +5184,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 39(2): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 39(5): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -5309,9 +5317,9 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (2) The total amount refunded, including a refund made on an application under subsection (7), must be no more than the annual amount of the tax credits.
 
-(3) The sum of the  charitable or other public benefit gifts under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act made by a person must be no more than their taxable income in the tax year in which the gift is made.
+(3) The sum of the charitable or other public benefit gifts under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act made by a person must be no more than their taxable income in the tax year in which the gift is made.
 
-(4) If subsection (3) applies, the Commissioner must reduce the total amount of  charitable or other public benefit gifts so that the total is no more than the person’s taxable income in the tax year in which the gift is made.
+(4) If subsection (3) applies, the Commissioner must reduce the total amount of charitable or other public benefit gifts so that the total is no more than the person’s taxable income in the tax year in which the gift is made.
 
 (5) An application under subsection (1) must be made in the manner required by the Commissioner, be signed by the person, and be accompanied by any information the Commissioner requires, including—
 
@@ -5332,7 +5340,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (9) Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of subsections (2) and (3) are met.
 
-(10) When the Commissioner has considered an application, the Commissioner must notify the person of the amount of the tax credit under  [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act and of the amount of refund allowed.
+(10) When the Commissioner has considered an application, the Commissioner must notify the person of the amount of the tax credit under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act and of the amount of refund allowed.
 
 (11) A tax credit may not be refunded to an absentee, a company, a public authority, a Maori authority, an unincorporated body, or a trustee liable for income tax under [sections HC 16](../2007/97-income-tax-act-2007.md#DLM1517294), [HC 32](../2007/97-income-tax-act-2007.md#DLM1517354), or [HZ 2](../2007/97-income-tax-act-2007.md#DLM1517681) of that Act.
 
@@ -5525,7 +5533,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 43A(2)(c): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(d): added, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(2)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the  Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)(d)(iib): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 26(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 43A(2)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -8540,7 +8548,7 @@ Despite [section 81](#DLM352409), the Commissioner may supply personal informati
 
 (5) Where the result of any comparison carried out under subsection (4) indicates that any person—
 
-- (a) who is receiving, or has received, a benefit is or was, while receiving that benefit, also receiving any other  income; or
+- (a) who is receiving, or has received, a benefit is or was, while receiving that benefit, also receiving any other income; or
 - (b) who is receiving, or has received, earnings related compensation is or was, while receiving that compensation, receiving income from employment (including self-employment),—
 
 the Commissioner may take action under subsection (6).
@@ -8551,9 +8559,9 @@ the Commissioner may take action under subsection (6).
   - (i) the date or dates on which that employment commenced:
   - (ii) where applicable, the date or dates on which that employment ceased:
   - (iii) the name and business address of each employer so employing that person:
-- (b) where the person is, or was, receiving any other  income during any period in which he or she is receiving, or has received, any benefit or any earnings related compensation, in circumstances where that other  income may be taken into account in determining the person's entitlement to or eligibility for that benefit or compensation, or in determining the amount of that benefit or compensation, the amount of that other  income so received during that period.
+- (b) where the person is, or was, receiving any other income during any period in which he or she is receiving, or has received, any benefit or any earnings related compensation, in circumstances where that other income may be taken into account in determining the person's entitlement to or eligibility for that benefit or compensation, or in determining the amount of that benefit or compensation, the amount of that other income so received during that period.
 
-(7) Where the result of any comparison carried out under subsection (4) indicates that any person who is an applicant for any benefit or for earnings related compensation is receiving any  income from any source, and that  income may be taken into account in determining the person's entitlement to or eligibility for that benefit or compensation, or in determining the amount of that benefit or compensation, the Commissioner may, for the purpose of this section, supply details of that  income to any authorised officer of the responsible department or, as the case may be, the Corporation.
+(7) Where the result of any comparison carried out under subsection (4) indicates that any person who is an applicant for any benefit or for earnings related compensation is receiving any income from any source, and that income may be taken into account in determining the person's entitlement to or eligibility for that benefit or compensation, or in determining the amount of that benefit or compensation, the Commissioner may, for the purpose of this section, supply details of that income to any authorised officer of the responsible department or, as the case may be, the Corporation.
 
 (7B) If the Commissioner supplies under subsection (6) or (7) information about a person to the responsible department, the Commissioner may also supply to that department the following additional information that is held by the department and that relates to the person:
 
@@ -12576,7 +12584,7 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 
 - (a) the term **tax already assessed**, in [section 113](#DLM354948), included qualifying company election tax and any late payment penalty already assessed under this section; and
 - (b) the term **taxpayer**, in [sections 111](#DLM354936) and [113](#DLM354948), included a company which is chargeable with qualifying company election tax; and
-- (c) the term **amount assessed** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term  **income** in section 108(2).
+- (c) the term **amount assessed** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term **income** in section 108(2).
 
 (3) An assessment made under subsection (1) is subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act applies accordingly.
 
@@ -12804,7 +12812,7 @@ by the partnership or the other group of persons, as the case may be.
 
 (2) [Sections 108 to 111](#DLM354691), [113](#DLM354948), and [114](#DLM354955) shall apply, so far as may be, with respect to every assessment made under subsection (1) of this section, as if—
 
-- (a) the term **amount assessed** in [section 108(1)](#DLM354691) included an amount assessed under subsection (1) of this section and the term  **income** in [section 108(2)](#DLM354691) included an amount of resident passive income; and
+- (a) the term **amount assessed** in [section 108(1)](#DLM354691) included an amount assessed under subsection (1) of this section and the term **income** in [section 108(2)](#DLM354691) included an amount of resident passive income; and
 - (b) the term **taxpayer** in [sections 111](#DLM354936) and [113](#DLM354948) included a person who is assessed or is liable to be assessed under subsection (1) of this section; and
 - (c) the term **tax already assessed** in [section 113](#DLM354948) included an amount already assessed under subsection (1) of this section.
 
@@ -13111,7 +13119,7 @@ the Commissioner may not amend the assessment so as to increase the amount asses
 (2) If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
 - (a) is fraudulent or wilfully misleading; or
-- (b) does not mention  income which is of a particular nature or was derived from a particular source, and in respect of which a tax return is required to be provided,—
+- (b) does not mention income which is of a particular nature or was derived from a particular source, and in respect of which a tax return is required to be provided,—
 
 the Commissioner may amend the assessment at any time so as to increase its amount.
 
@@ -15143,7 +15151,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
   - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426), [139](#DLM356112) (insofar as it applies to unpaid tax for periods before 1 April 1997) and [184](#DLM358785) of the Tax Administration Act 1994; or
-  - (iv) any of [sections 21 to 23](#DLM350437), [34B](#DLM1189134), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii)](#DLM353314) and (3), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [138I(2B)](#DLM355965),  [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
+  - (iv) any of [sections 21 to 23](#DLM350437), [34B](#DLM1189134), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii)](#DLM353314) and (3), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [138I(2B)](#DLM355965), [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
   - (ivb) any of [Parts 1 to 3](../2006/40-kiwisaver-act-2006.md#DLM378377) of the KiwiSaver Act 2006; or
   - (v) any of [Parts 4](../1985/141-goods-and-services-tax-act-1985.md#DLM84330), [6](../1985/141-goods-and-services-tax-act-1985.md#DLM84516), [7](../1985/141-goods-and-services-tax-act-1985.md#DLM84559) and [11](../1985/141-goods-and-services-tax-act-1985.md#DLM85280) (other than [section 76](../1985/141-goods-and-services-tax-act-1985.md#DLM85289)) of the Goods and Services Tax Act 1985—
 
@@ -15209,7 +15217,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 
 (2) A hearing authority may, on application by a party to a challenge to a disputable decision, allow the applicant to raise in the challenge new propositions of law, and new issues, if satisfied that—
 
-- (a) the applicant could not, at the time of delivery of the applicant's statement of position, have, with due diligence,  discerned those propositions of law or issues; and
+- (a) the applicant could not, at the time of delivery of the applicant's statement of position, have, with due diligence, discerned those propositions of law or issues; and
 - (b) having regard to the provisions of [section 89A](#DLM353137) and the conduct of the parties, the hearing authority considers that the raising of those propositions of law or issues is necessary to avoid manifest injustice to the Commissioner or the disputant.
 
 (3) For the purposes of subsection (1), a **statement of position** includes any additional information that the Commissioner and the disputant agree (under [section 89M(13)](#DLM353308)) to add to the statement of position.
@@ -16075,7 +16083,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 #### 141AA Shortfall penalty if non-resident contractor relieved from all liability to pay tax on contract payment
 
-(1) If a person makes a schedular payment that is a contract payment to a person who is a non-resident contractor  and the non-resident contractor is not liable to pay income tax on the contract payment, whether because of a double tax agreement or otherwise, the person who makes the contract payment to the non-resident contractor is liable to pay a shortfall penalty of $250 for each return period—
+(1) If a person makes a schedular payment that is a contract payment to a person who is a non-resident contractor and the non-resident contractor is not liable to pay income tax on the contract payment, whether because of a double tax agreement or otherwise, the person who makes the contract payment to the non-resident contractor is liable to pay a shortfall penalty of $250 for each return period—
 
 - (a) for which the person is required to deliver to the Commissioner an employer monthly schedule; and
 - (b) in which the person fails to withhold an amount of tax that is required from a contract payment to the non-resident contractor.
@@ -16996,6 +17004,7 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 (1) A person commits an offence against this Act if the person—
 
 - (a) does not keep the documents required to be kept by a tax law; or
+- (ab) fails to register with a foreign government agency as required by [Part 11B](#DLM6191600); or
 - (b) does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
 - (ba) does not provide a tax invoice as required by [section 24](../1985/141-goods-and-services-tax-act-1985.md#DLM83975) of the Goods and Services Tax Act 1985; or
 - (c) does not apply for registration as required under [section 51](../1985/141-goods-and-services-tax-act-1985.md#DLM84824) of the Goods and Services Tax Act 1985.
@@ -17015,6 +17024,8 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 - (a) the person did not have the information in the person's knowledge, possession or control; and
 - (b) no non-resident, who under [section 17(1C)](#DLM350197) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
 
+(2B) No person may be convicted of an offence against subsection (1)(ab) if the relevant failure to register occurred through no fault of the person.
+
 (3) A person who is convicted of an offence against subsection (1) is liable—
 
 - (a) the first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $4,000:
@@ -17027,11 +17038,13 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 
 - Section 143: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143(1)(a): amended, on 29 August 2011, by [section 182(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389030) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 143(1)(ab): inserted, on 1 July 2014, by [section 174(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(1)(ba): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 75(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70840) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 143(1B): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 143(1B): amended, on 29 August 2011, by [section 182(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389030) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1C): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 143(2): substituted, on 25 November 2003, by [section 133](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232914) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143(2B): inserted, on 1 July 2014, by [section 174(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(4): added, on 7 October 1998 (applying on and after 1 April 1999), by [section 36(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431988) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
@@ -17043,6 +17056,7 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 (1) A person commits an offence against this Act if the person—
 
 - (a) knowingly does not keep the documents required to be kept by a tax law; or
+- (ab) knowingly fails to register with a foreign government agency as required by [Part 11B](#DLM6191600); or
 - (b) knowingly does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
 - (c) knowingly provides altered, false, incomplete, or misleading information (including tax returns and tax forms) to the Commissioner or any other person in respect of a tax law or a matter or thing relating to a tax law; or
 - (d) knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed made under a tax law for any purpose other than in payment to the Commissioner; or
@@ -17097,6 +17111,7 @@ is liable on each occasion the person is convicted of that type of offence to—
 
 - Section 143A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143A(1)(a): amended, on 29 August 2011, by [section 183](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389031) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 143A(1)(ab): inserted, on 1 July 2014, by [section 175](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736263) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143A(2): substituted, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143A(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 687(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401684) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 143A(5)(a): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -17292,16 +17307,13 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 - (c) *\[Repealed\]*
 - (d) being a bank licensed under [section 81](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400698) of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of any licence granted under that section; or
 - (e) being a printer licensed under [section 82](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400800) of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of a licence granted under that section; or
-- (f) fails to comply with a provision of [section 84](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400804) of the Stamp and Cheque Duties Act 1971; or
-- (g) being licensed under [section 83](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400802) of the Stamp and Cheque Duties Act 1971, or being a printer authorised under that section, fails to comply with a provision of that section, or of a licence or authority granted under that section.
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
 - (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
 
-(2) A person commits an offence against this Act if the person—
-
-- (a) *\[Repealed\]*
-- (b) without first being licensed or authorised under [Part 6](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400668) of the Stamp and Cheque Duties Act 1971 to do so, prints on a bill of exchange or bill of exchange form an inscription indicating that the cheque duty for the bill or form has been paid.
+(2) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
@@ -17309,7 +17321,7 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 
 (5) A person who is convicted of an offence against subsection (1) is liable to a fine not exceeding $12,000.
 
-(6) A person who is convicted of an offence against subsection (2) is liable to a fine not exceeding $20,000.
+(6) *\[Repealed\]*
 
 (7) *\[Repealed\]*
 
@@ -17319,12 +17331,15 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 - Section 144(1)(a): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)(b): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)(c): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 144(1)(f): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
+- Section 144(1)(g): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 144(1)(h): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)(i): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)(j): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(2)(a): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 144(2): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 144(3): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(4): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 144(6): repealed, on 1 July 2014, by [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 144(7): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -18394,8 +18409,6 @@ This Part applies to tax recovery agreements negotiated between the government o
 
 In this Part—
 
-**competent authority** has the meaning provided in a double tax agreement or in a tax recovery agreement and includes the Commissioner
-
 **contested act of assistance** means an act of or on behalf of a competent authority that a person affected by the act considers is inconsistent with a tax recovery agreement or this Part
 
 **tax recovery agreement** means—
@@ -18408,6 +18421,7 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Section 173B: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 112(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29311) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173B **competent authority**: repealed, on 1 July 2014, by [section 176](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736264) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 173B **contested tax**: repealed, on 8 December 2009, by [section 142](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226663) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -19897,6 +19911,161 @@ An account called the Listed PAYE Intermediary Bank Account is established by th
 - Section 185D(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 701](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401694) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 185D(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185D(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
+
+<a id="DLM6191600"></a>
+
+## Part 11B Foreign account information-sharing agreements
+
+<details><summary>Amendment history</summary>
+
+- Part 11B: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191601"></a>
+
+#### 185E Purpose
+
+The purpose of this Part is to give effect to and implement foreign account information-sharing agreements.
+
+<details><summary>Amendment history</summary>
+
+- Section 185E: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191602"></a>
+
+#### 185F Permitted choices in relation to foreign account information-sharing agreements
+
+(1) This section applies for a person, as described in a foreign account information-sharing agreement (the **agreement**), if—
+
+- (a) the agreement describes or contemplates a choice or a course of action or inaction (a **permitted choice**) in relation to them:
+- (b) a choice made by the New Zealand government under the agreement allows, as described or contemplated in the agreement, the person a permitted choice.
+
+(2) The person is authorised to make, do, or not do, as described or contemplated by the agreement, the permitted choice, and to do or not do anything necessarily incidental to giving effect to the permitted choice.
+
+(3) The obligations in this Part are modified to the extent necessary to give effect to anything authorised by subsection (2) (*for example:* a permitted choice, authorised by subsection (2), as to using 1 of 2 due diligence procedures contemplated by the agreement means that the chosen procedure would be part of the required due diligence procedures for the purposes of [section 185H](#DLM6191604)).
+
+(4) The Commissioner must publish an appropriate notice of a choice made or revoked by the New Zealand government under the agreement in a publication chosen by the Commissioner.
+
+(5) A person's permitted choice and a choice made by the New Zealand government under the agreement are treated as part of the agreement for the purposes of this Part and [section BH 1](../2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007.
+
+(6) Subsections (2) to (5) do not apply to a choice or course of action or inaction listed in subsection (7) (an **excluded choice**).
+
+(7) For the purposes of subsection (6), the following are excluded choices:
+
+- (a) an election to report on accounts under Annex 1.II.A of the foreign account information-sharing agreement:
+- (b) an election to report on accounts under Annex 1.III.A of the foreign account information-sharing agreement:
+- (c) an election to report on accounts under Annex 1.IV.A of the foreign account information-sharing agreement:
+- (d) an election to report on accounts under Annex 1.V.A of the foreign account information-sharing agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 185F: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191603"></a>
+
+#### 185G Obligations related to foreign account information-sharing agreements: registration
+
+A person, as described in a foreign account information-sharing agreement (the **agreement**), is required to comply with the relevant registration requirements described or contemplated in the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 185G: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191604"></a>
+
+#### 185H Obligations related to foreign account information-sharing agreements: due diligence
+
+A person, as described in a foreign account information-sharing agreement (the **agreement**), is required to apply the relevant due diligence procedures described or contemplated in the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 185H: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191605"></a>
+
+#### 185I Obligations related to foreign account information-sharing agreements: information for NZ competent authority
+
+(1) A person, as described in a foreign account information-sharing agreement (the **agreement**), must obtain and provide information to the New Zealand competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and including obtaining and providing—
+
+- (a) the information that the New Zealand competent authority is obliged to obtain and exchange with a foreign competent authority:
+- (b) other information that the person is authorised to obtain and provide to the New Zealand competent authority.
+
+(2) Information described in subsection (1) must be obtained and provided in accordance with—
+
+- (a) the agreement; and
+- (b) regulations made by Order in Council by the Governor-General for the purposes of this Part under [section 224](#DLM359307).
+
+<details><summary>Amendment history</summary>
+
+- Section 185I: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191606"></a>
+
+#### 185J Obligations related to foreign account information-sharing agreements: information for third parties
+
+(1) A person, as described in a foreign account information-sharing agreement (the **agreement**), must obtain and provide information to a foreign competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and it is validly requested from the person by the foreign competent authority.
+
+(2) A person, as described in the agreement, must obtain and provide information to a third party if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and the person is authorised to obtain and provide it to the third party (*for example:* an agreement may contemplate a choice to provide certain information to a third party. If the person chooses to provide that information, [section 185F](#DLM6191602) applies to authorise that choice. The person would then have to provide that information to the third party in accordance with their choice and the agreement).
+
+(3) Information described in subsections (1) and (2) must be obtained and provided in accordance with—
+
+- (a) the agreement; and
+- (b) regulations made by Order in Council by the Governor-General for the purposes of this Part under [section 224](#DLM359307).
+
+<details><summary>Amendment history</summary>
+
+- Section 185J: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191607"></a>
+
+#### 185K Information provided in form prescribed by Commissioner
+
+The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to the New Zealand competent authority in the prescribed form or electronic format.
+
+<details><summary>Amendment history</summary>
+
+- Section 185K: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191608"></a>
+
+#### 185L Foreign account information-sharing agreements: anti-avoidance
+
+If a person enters into an arrangement, and a main purpose of the person in entering into the arrangement is to avoid an obligation under this Part, then the arrangement is treated as having no effect for the purposes of applying this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 185L: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="DLM6191609"></a>
+
+#### 185M Timeframes not specified
+
+(1) If an instrument described in [section 185I(2)(a) and (b)](#DLM6191605) does not specify, or is discretionary as to, the period to which the information in section 185I(1)(a) and (b) must relate, then the information must relate to a tax year.
+
+(2) If an instrument described in [section 185I(2)(a) and (b)](#DLM6191605) does not specify, or is discretionary as to, a time when the information in section 185I(1)(a) and (b) must be provided, then the information must be provided within 3 months of the end of the period that the information relates to.
+
+<details><summary>Amendment history</summary>
+
+- Section 185M: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
 
@@ -21621,6 +21790,28 @@ This Part amends the Tax Administration Act 1994.
 
 (6) Subsection (3) applies for the 2008–09 and later income years.
 
+**Cheque Duty Repeal Act 2014**
+
+2014-05-19
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Cheque Duty Repeal Act 2014](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110404).
+
+#### 2 Commencement
+
+(1) Sections 3 and 4 come into force on 1 July 2014.
+
+(2) Section 5 comes into force on 22 July 2014.
+
+#### 4 Tax Administration Act 1994 amended consequential to cheque duty repeal
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) For the purposes of section 144(1)(d) and (e) of the Tax Administration Act 1994, a bank or printer that has its licence cancelled under section 3(2) of this Act is treated as licensed under section 81, or section 82 (as the case may be) of the Stamp and Cheque Duties Act 1971 despite section 3 of this Act.
+
 **Reprints notes**
 
 ### 1 General
@@ -21637,7 +21828,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [section 151–183](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227)
+Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 151–183](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227)
+
+Cheque Duty Repeal Act 2014 (2014 No 29): [section 4(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110416)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 133–139](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430)
 
