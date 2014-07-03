@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 3 July 2014
 
 **Assent:** 31 March 1987
 
@@ -6463,12 +6463,15 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 [Waitutu Block Settlement Act 1997](../1997/84-waitutu-block-settlement-act-1997.md#DLM413913)
 
+[West Coast Wind-blown Timber (Conservation Lands) Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/48-west-coast-wind-blown-timber-conservation-lands-act-2014.md)
+
 [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622)
 
 [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 3 July 2014, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/48-west-coast-wind-blown-timber-conservation-lands-act-2014.md) of the West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48).
 - Schedule 1: amended, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 1: amended, on 7 July 2010, by [section 7](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040709) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 - Schedule 1: amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
@@ -7142,6 +7145,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48): [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/48-west-coast-wind-blown-timber-conservation-lands-act-2014.md)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
