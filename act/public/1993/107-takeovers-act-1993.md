@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 3 July 2014
 
 **Assent:** 28 September 1993
 
@@ -43,7 +43,7 @@ Title
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): substituted, on 1 June 2001, by [section 3](../2001/30-takeovers-amendment-act-2001.md#DLM91713) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 1(3): replaced, on 1 June 2001, by [section 3](../2001/30-takeovers-amendment-act-2001.md#DLM91713) of the Takeovers Amendment Act 2001 (2001 No 30).
 
 </details>
 
@@ -59,7 +59,14 @@ Title
 
 **court** means, in relation to any matter, the court before which the matter is to be determined
 
-**director** means, in relation to a company or other body corporate, any person occupying the position of a director of the company or body by whatever name called
+**director**,—
+
+- (a) in relation to a company, means a person occupying the position of a director of the company, by whatever name called; and
+- (b) in relation to a partnership (other than a special partnership or a limited partnership), means a partner; and
+- (c) in relation to a special partnership or a limited partnership, means a general partner; and
+- (d) in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate that is comparable with that of a director of a company; and
+- (e) in relation to any other person, means that person; and
+- (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the performance or exercise of duties or powers as, or comparable to those of, a director
 
 **document** means any record of information; and includes—
 
@@ -117,13 +124,14 @@ and includes a security that is convertible, at the option of the security holde
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **code company**: replaced, on 31 August 2012, by [section 4](../2012/68-takeovers-amendment-act-2012.md#DLM4444807) of the Takeovers Amendment Act 2012 (2012 No 68).
-- Section 2(1) **company**: substituted, on 25 October 2006, by [section 4(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 2(1) **court**: substituted, on 1 December 2002, by [section 4(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 2(1) **document**: substituted, on 1 December 2002, by [section 4(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) **company**: replaced, on 25 October 2006, by [section 4(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(1) **court**: replaced, on 1 December 2002, by [section 4(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) **director**: replaced, on 3 July 2014, by [section 31(2)](../2014/46-companies-amendment-act-2014.md#DLM4095000) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 2(1) **document**: replaced, on 1 December 2002, by [section 4(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **overseas regulator**: inserted, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 2(1) **Panel**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **Panel**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **public issuer**: repealed, on 25 October 2006, by [section 4(4)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) **quoted**: inserted, on 25 October 2006, by [section 4(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) **quoted**: amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
@@ -137,9 +145,9 @@ and includes a security that is convertible, at the option of the security holde
 - Section 2(1) **security** paragraph (c): amended, on 7 July 2010, by [section 4(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) **specified company**: repealed, on 7 July 2010, by [section 4(3)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) **stock exchange**: repealed, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 2(1) **takeovers code**: added, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 2(1) **voting right**: added, on 25 October 2006, by [section 4(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 2(2): substituted, on 25 October 2006, by [section 4(5)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(1) **takeovers code**: inserted, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) **voting right**: inserted, on 25 October 2006, by [section 4(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(2): replaced, on 25 October 2006, by [section 4(5)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -185,14 +193,14 @@ The object of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 4(a): amended, on 1 December 2002, by [section 5(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Sections 4(b): substituted, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Sections 4(b): replaced, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 4(b): amended, on 7 July 2010, by [section 5](../2010/88-takeovers-amendment-act-2010.md#DLM3044610) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Sections 4(c): substituted, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Sections 4(c): replaced, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 4(ca): inserted, on 25 October 2006, by [section 5](../2006/48-takeovers-amendment-act-2006.md#DLM384534) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 4(ca): amended, on 7 July 2010, by [section 5](../2010/88-takeovers-amendment-act-2010.md#DLM3044610) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Sections 4(d): substituted, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Sections 4(d): replaced, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 4(d): amended, on 7 July 2010, by [section 5](../2010/88-takeovers-amendment-act-2010.md#DLM3044610) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Sections 4(e): substituted, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Sections 4(e): replaced, on 1 December 2002, by [section 5(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162676) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -214,9 +222,9 @@ The object of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 5(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Sections 5(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Sections 5(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Sections 5(3): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Sections 5(4): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -240,11 +248,11 @@ The object of this Act is to—
 
 - Section 6(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1): amended, on 1 December 2002, by [section 6(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162677) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 6(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(3): amended, on 1 December 2002, by [section 6(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162677) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 6(4): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(4): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -281,10 +289,10 @@ The object of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 7A: substituted, on 1 December 2002, by [section 8](../2002/45-takeovers-amendment-act-2002.md#DLM162679) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 7A: replaced, on 1 December 2002, by [section 8](../2002/45-takeovers-amendment-act-2002.md#DLM162679) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7A(2)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 7A(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 7A(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7A(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7A(6): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -305,7 +313,7 @@ The object of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 1 June 2001, by [section 5(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91719) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 7B(1): substituted, on 1 December 2002, by [section 9(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162681) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 7B(1): replaced, on 1 December 2002, by [section 9(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162681) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7B(1A): inserted, on 1 December 2002, by [section 9(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162681) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7B(2): amended, on 1 December 2002, by [section 9(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162681) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7B(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -351,6 +359,7 @@ The object of this Act is to—
 - (d) to investigate any act or omission or practice for the purpose of exercising its powers and functions under [Parts 3](#DLM325882) and [4](#DLM326752):
 - (e) to make determinations and orders and make applications to the court in accordance with [Part 3](#DLM325882):
 - (ea) to co-operate with any overseas regulator and, for that purpose (but without limiting this function), to communicate, or make arrangements for communicating, to that overseas regulator information obtained by the Panel in the performance of its functions and powers (whether or not confidential) that the Panel considers may assist that overseas regulator in the performance of its functions:
+- (eb) to consider applications for an order under [section 236(1)](105-companies-act-1993.md#DLM321187) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in [section 236A](105-companies-act-1993.md#DLM6183122) of the Companies Act 1993), and to indicate whether or not it has an objection to such an order:
 - (f) to promote public understanding of the law and practice relating to takeovers:
 - (g) to perform such other functions as are conferred on it by this Act.
 
@@ -363,15 +372,16 @@ The object of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1)(a): substituted, on 1 December 2002, by [section 11(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162683) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 8(1)(a): replaced, on 1 December 2002, by [section 11(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162683) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 8(1)(a): amended, on 7 July 2010, by [section 6(1)](../2010/88-takeovers-amendment-act-2010.md#DLM3044611) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 8(1)(b): repealed, on 1 December 2002, by [section 11(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162683) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 8(1)(c): amended, on 7 July 2010, by [section 6(1)](../2010/88-takeovers-amendment-act-2010.md#DLM3044611) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 8(1)(c): amended, on 1 December 2002, by [section 11(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162683) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 8(1)(d): amended, on 7 July 2010, by [section 6(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044611) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 8(1)(ea): inserted, on 1 December 2002, by [section 11(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162683) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 8(1)(eb): inserted, on 3 July 2014, by [section 31(3)](../2014/46-companies-amendment-act-2014.md#DLM4095000) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 8(2): amended, on 7 July 2010, by [section 6(3)](../2010/88-takeovers-amendment-act-2010.md#DLM3044611) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 8(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(3): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -439,8 +449,8 @@ The object of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 11 heading: substituted, on 1 December 2002, by [section 13(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162685) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 11 heading: replaced, on 1 December 2002, by [section 13(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162685) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(3A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(3B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(3C): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -488,7 +498,7 @@ The object of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 14: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 14(1): amended, on 25 October 2006, by [section 6](../2006/48-takeovers-amendment-act-2006.md#DLM384535) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
@@ -522,7 +532,7 @@ The object of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 15A: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 15A: replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -543,7 +553,7 @@ The object of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 15B: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 15B: replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -611,7 +621,7 @@ The provisions set out in the [Schedule](#DLM326773) apply in respect of the Pan
 
 <details><summary>Amendment history</summary>
 
-- Section 19: substituted, on 1 December 2002, by [section 16](../2002/45-takeovers-amendment-act-2002.md#DLM162688) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 19: replaced, on 1 December 2002, by [section 16](../2002/45-takeovers-amendment-act-2002.md#DLM162688) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 19(1): amended, on 7 July 2010, by [section 8](../2010/88-takeovers-amendment-act-2010.md#DLM3044613) of the Takeovers Amendment Act 2010 (2010 No 88).
 
 </details>
@@ -639,7 +649,7 @@ The provisions set out in the [Schedule](#DLM326773) apply in respect of the Pan
 
 - Section 20(1): amended, on 1 December 2002, by [section 17(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 20(1)(b): amended, on 7 July 2010, by [section 9](../2010/88-takeovers-amendment-act-2010.md#DLM3044614) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 20(2): substituted, on 1 December 2002, by [section 17(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 20(2): replaced, on 1 December 2002, by [section 17(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 20(3): repealed, on 1 December 2002, by [section 17(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 20(4): repealed, on 1 December 2002, by [section 17(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162691) of the Takeovers Amendment Act 2002 (2002 No 45).
 
@@ -706,6 +716,18 @@ Nothing in the takeovers code shall require any person to comply with the code�
 
 </details>
 
+<a id="DLM6198607"></a>
+
+#### 23A Takeovers code does not apply where court order under section 236 of Companies Act 1993
+
+The takeovers code does not apply where the court has made an order under [section 236(1)](105-companies-act-1993.md#DLM321187) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in [section 236A](105-companies-act-1993.md#DLM6183122) of the Companies Act 1993).
+
+<details><summary>Amendment history</summary>
+
+- Section 23A: inserted, on 3 July 2014, by [section 31(4)](../2014/46-companies-amendment-act-2014.md#DLM4095000) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
 <a id="DLM325866"></a>
 
 #### 24 Co-ordination with Australia
@@ -714,7 +736,7 @@ In formulating recommendations concerning a takeovers code, the Minister must ha
 
 <details><summary>Amendment history</summary>
 
-- Section 24: substituted, on 1 December 2002, by [section 21](../2002/45-takeovers-amendment-act-2002.md#DLM162695) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 24: replaced, on 1 December 2002, by [section 21](../2002/45-takeovers-amendment-act-2002.md#DLM162695) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -726,7 +748,7 @@ The Minister must, in formulating recommendations concerning a takeovers code, c
 
 <details><summary>Amendment history</summary>
 
-- Section 25: substituted, on 1 December 2002, by [section 21](../2002/45-takeovers-amendment-act-2002.md#DLM162695) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 25: replaced, on 1 December 2002, by [section 21](../2002/45-takeovers-amendment-act-2002.md#DLM162695) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -809,7 +831,7 @@ The Minister must, in formulating recommendations concerning a takeovers code, c
 <details><summary>Amendment history</summary>
 
 - Part 3: inserted, as Part 2A, on 1 June 2001, by [section 9](../2001/30-takeovers-amendment-act-2001.md#DLM91729) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Part 3 Part number and heading: substituted, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Part 3 Part number and heading: replaced, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -827,7 +849,7 @@ The Minister must, in formulating recommendations concerning a takeovers code, c
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Heading: replaced, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -846,7 +868,7 @@ The Minister must, in formulating recommendations concerning a takeovers code, c
 
 <details><summary>Amendment history</summary>
 
-- Section 31A: substituted, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31A: replaced, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -864,8 +886,8 @@ The Minister must, in formulating recommendations concerning a takeovers code, c
 
 <details><summary>Amendment history</summary>
 
-- Section 31B: substituted, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 31B(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 31B: replaced, on 1 December 2002, by [section 22](../2002/45-takeovers-amendment-act-2002.md#DLM162698) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31B(4): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -920,8 +942,8 @@ The Panel may only carry out an inspection under [section 31A](#DLM325890), or r
 
 <details><summary>Amendment history</summary>
 
-- Section 31C: substituted, on 1 December 2002, by [section 23](../2002/45-takeovers-amendment-act-2002.md#DLM163005) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 31C(1)(a): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 31C: replaced, on 1 December 2002, by [section 23](../2002/45-takeovers-amendment-act-2002.md#DLM163005) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31C(1)(a): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 31C(1)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 31C(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 31C(4): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -959,7 +981,7 @@ A person must not communicate to any other person any information acquired in th
 <details><summary>Amendment history</summary>
 
 - Section 31E: inserted, on 1 June 2001, by [section 9](../2001/30-takeovers-amendment-act-2001.md#DLM91729) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 31E(b): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 31E(b): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 31E(d): amended, on 1 December 2002, by [section 25(2)](../2002/45-takeovers-amendment-act-2002.md#DLM163008) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
@@ -1011,7 +1033,7 @@ Without limiting any other statutory protection from liability, no person is lia
 
 <details><summary>Amendment history</summary>
 
-- Section 31F: substituted, on 1 December 2002, by [section 28](../2002/45-takeovers-amendment-act-2002.md#DLM163013) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31F: replaced, on 1 December 2002, by [section 28](../2002/45-takeovers-amendment-act-2002.md#DLM163013) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 31F(2): amended\], on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1130,7 +1152,7 @@ To the extent that an appeal in respect of an act or decision of the Panel or Re
 
 <details><summary>Amendment history</summary>
 
-- Section 31L: substituted, on 25 October 2006, by [section 9](../2006/48-takeovers-amendment-act-2006.md#DLM384539) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31L: replaced, on 25 October 2006, by [section 9](../2006/48-takeovers-amendment-act-2006.md#DLM384539) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1145,7 +1167,7 @@ The Panel may receive in evidence, whether admissible in a court of law or not, 
 
 <details><summary>Amendment history</summary>
 
-- Section 31M: substituted, on 25 October 2006, by [section 9](../2006/48-takeovers-amendment-act-2006.md#DLM384539) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31M: replaced, on 25 October 2006, by [section 9](../2006/48-takeovers-amendment-act-2006.md#DLM384539) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1196,9 +1218,9 @@ The Panel may receive in evidence, whether admissible in a court of law or not, 
 <details><summary>Amendment history</summary>
 
 - Section 31N: inserted, on 1 December 2002, by [section 33](../2002/45-takeovers-amendment-act-2002.md#DLM163019) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 31N(1): substituted, on 25 October 2006, by [section 10(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384543) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31N(1): replaced, on 25 October 2006, by [section 10(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384543) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 31N(2)(c): amended, on 25 October 2006, by [section 10(2)](../2006/48-takeovers-amendment-act-2006.md#DLM384543) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 31N(3): substituted, on 25 October 2006, by [section 10(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384543) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31N(3): replaced, on 25 October 2006, by [section 10(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384543) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1419,7 +1441,7 @@ The Panel may decide whether to hold any meeting or any part of a meeting in pub
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 December 2002, by [section 34](../2002/45-takeovers-amendment-act-2002.md#DLM163037) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Heading: replaced, on 1 December 2002, by [section 34](../2002/45-takeovers-amendment-act-2002.md#DLM163037) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
 
@@ -1463,14 +1485,14 @@ The Panel may decide whether to hold any meeting or any part of a meeting in pub
 - Section 32(3A): inserted, on 25 October 2006, by [section 11(2)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 32(4)(a): amended, on 25 October 2006, by [section 11(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 32(4)(b): amended, on 25 October 2006, by [section 11(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(c): added, on 25 October 2006, by [section 11(4)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(d): added, on 25 October 2006, by [section 11(4)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)(c): inserted, on 25 October 2006, by [section 11(4)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)(d): inserted, on 25 October 2006, by [section 11(4)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 32(4A): inserted, on 25 October 2006, by [section 11(5)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(5): added, on 1 December 2002, by [section 35](../2002/45-takeovers-amendment-act-2002.md#DLM163039) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 32(5): inserted, on 1 December 2002, by [section 35](../2002/45-takeovers-amendment-act-2002.md#DLM163039) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 32(5): amended, on 25 October 2006, by [section 11(6)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(6): added, on 1 December 2002, by [section 35](../2002/45-takeovers-amendment-act-2002.md#DLM163039) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 32(6): inserted, on 1 December 2002, by [section 35](../2002/45-takeovers-amendment-act-2002.md#DLM163039) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 32(6): amended, on 25 October 2006, by [section 11(7)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(7): added, on 1 December 2002, by [section 35](../2002/45-takeovers-amendment-act-2002.md#DLM163039) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 32(7): inserted, on 1 December 2002, by [section 35](../2002/45-takeovers-amendment-act-2002.md#DLM163039) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 32(7): amended, on 25 October 2006, by [section 11(7)](../2006/48-takeovers-amendment-act-2006.md#DLM384544) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
@@ -1497,7 +1519,7 @@ For the purposes of [section 32](#DLM326180), a temporary restraining order is a
 - Section 33(a): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(b): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(c): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 33(d): substituted, on 25 October 2006, by [section 12(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384545) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33(d): replaced, on 25 October 2006, by [section 12(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384545) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 33(e): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(f): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(g): amended, on 7 July 2010, by [section 13](../2010/88-takeovers-amendment-act-2010.md#DLM3044618) of the Takeovers Amendment Act 2010 (2010 No 88).
@@ -1579,7 +1601,7 @@ No person is excused from answering any question or providing any information or
 
 <details><summary>Amendment history</summary>
 
-- Section 33C: substituted, on 25 October 2006, by [section 14](../2006/48-takeovers-amendment-act-2006.md#DLM384548) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33C: replaced, on 25 October 2006, by [section 14](../2006/48-takeovers-amendment-act-2006.md#DLM384548) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1625,7 +1647,7 @@ No person is excused from answering any question or providing any information or
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 25 October 2006, by [section 16](../2006/48-takeovers-amendment-act-2006.md#DLM384551) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Heading: replaced, on 25 October 2006, by [section 16](../2006/48-takeovers-amendment-act-2006.md#DLM384551) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1646,7 +1668,7 @@ No person is excused from answering any question or providing any information or
 
 <details><summary>Amendment history</summary>
 
-- Section 33E: substituted, on 25 October 2006, by [section 16](../2006/48-takeovers-amendment-act-2006.md#DLM384551) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33E: replaced, on 25 October 2006, by [section 16](../2006/48-takeovers-amendment-act-2006.md#DLM384551) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1973,7 +1995,7 @@ If the court orders that a person pay a pecuniary penalty, and the proceedings w
 - Section 35(3)(c): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3)(d): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3)(e): amended, on 7 July 2010, by [section 16(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044621) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 35(4): substituted, on 25 October 2006, by [section 17(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384574) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 35(4): replaced, on 25 October 2006, by [section 17(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384574) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -2057,7 +2079,7 @@ If the court orders that a person pay a pecuniary penalty, and the proceedings w
 
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 25 October 2006, by [section 21](../2006/48-takeovers-amendment-act-2006.md#DLM384578) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 41: replaced, on 25 October 2006, by [section 21](../2006/48-takeovers-amendment-act-2006.md#DLM384578) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -2101,7 +2123,7 @@ The court may make a civil remedy order requiring forfeiture of securities and d
 
 <details><summary>Amendment history</summary>
 
-- Section 43: substituted, on 25 October 2006, by [section 23](../2006/48-takeovers-amendment-act-2006.md#DLM384581) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 43: replaced, on 25 October 2006, by [section 23](../2006/48-takeovers-amendment-act-2006.md#DLM384581) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -2187,7 +2209,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 <details><summary>Amendment history</summary>
 
-- Section 44: substituted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44: replaced, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 44(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 44(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -2672,7 +2694,7 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 <details><summary>Amendment history</summary>
 
-- Part 4 heading: substituted, on 25 October 2006, by [section 25](../2006/48-takeovers-amendment-act-2006.md#DLM384828) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Part 4 heading: replaced, on 25 October 2006, by [section 25](../2006/48-takeovers-amendment-act-2006.md#DLM384828) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -2747,7 +2769,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Section 46(a): repealed, on 1 June 2001, by [section 11(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 46(c): substituted, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 46(c): replaced, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 46(ca): inserted, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 46(cb): inserted, on 1 June 2001, by [section 11(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91746) of the Takeovers Amendment Act 2001 (2001 No 30).
 
@@ -2787,7 +2809,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Section 49: substituted, on 1 July 2001, by [section 12(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 49: replaced, on 1 July 2001, by [section 12(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
 
 </details>
 
@@ -2864,7 +2886,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Schedule clause 4(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule clause 4(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule clause 4(2A): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule clause 4(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule clause 4(4): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3035,6 +3057,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies Amendment Act 2014 (2014 No 46): [section 31](../2014/46-companies-amendment-act-2014.md#DLM4095000)
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
@@ -3057,7 +3081,7 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 
 [Takeovers Amendment Act 2006](../2006/48-takeovers-amendment-act-2006.md#DLM384516) (2006 No 48)
 
-Crown Entities Act 2004 (2004 No 115): section 200
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
 Takeovers Amendment Act 2002 (2002 No 45)
 
