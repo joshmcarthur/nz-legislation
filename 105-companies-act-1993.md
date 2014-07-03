@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 3 July 2014
 
 **Assent:** 28 September 1993
 
@@ -71,6 +71,8 @@ An Act to reform the law relating to companies, and, in particular,—
 **charge** includes a right or interest in relation to property owned by a company, by virtue of which a creditor of the company is entitled to claim payment in priority to creditors entitled to be paid under [section 313](#DLM322809); but does not include a charge under a charging order issued by a court in favour of a judgment creditor
 
 **class** has the meaning set out in [section 116](#DLM320603)
+
+**code company** has the meaning set out in [section 2(1)](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993
 
 **company** means—
 
@@ -233,6 +235,7 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **balance date**: replaced, on 1 April 2014, by [section 24(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **code company**: inserted, on 3 July 2014, by [section 27](../2014/46-companies-amendment-act-2014.md#DLM4094988) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **exempt company**: repealed, on 1 April 2014, by [section 24(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -3052,6 +3055,25 @@ A director of a company, when exercising powers or performing duties as a direct
 - (b) makes proper inquiry where the need for inquiry is indicated by the circumstances; and
 - (c) has no knowledge that such reliance is unwarranted.
 
+<a id="DLM6183100"></a>
+
+#### 138A Offence for serious breach of director's duty to act in good faith and in best interests of company
+
+(1) A director of a company commits an offence if the director exercises powers or performs duties as a director of the company—
+
+- (a) in bad faith towards the company and believing that the conduct is not in the best interests of the company; and
+- (b) knowing that the conduct will cause serious loss to the company.
+
+(2) However, a director does not commit an offence under subsection (1) if the power or duty in question is exercised or performed under any of [section 131(2) to (4)](#DLM320657) or is a power exercised under [section 132](#DLM320659).
+
+(3) A person who commits an offence under this section is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 138A: inserted, on 3 July 2014, by [section 4](../2014/46-companies-amendment-act-2014.md#DLM4094921) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
 ### Transactions involving self-interest
 
 <a id="DLM320671"></a>
@@ -5464,7 +5486,16 @@ that is different from the address of the registered office, the address for ser
 
 #### 219 Amalgamations
 
-Two or more companies may amalgamate, and continue as 1 company, which may be one of the amalgamating companies, or may be a new company.
+(1) Except as provided in subsection (2), 2 or more companies may amalgamate, and continue as 1 company, which may be one of the amalgamating companies, or may be a new company.
+
+(2) A code company may not amalgamate under [sections 220](#DLM321144) and [221](#DLM321145).
+
+<details><summary>Amendment history</summary>
+
+- Section 219(1): amended, on 3 July 2014, by [section 28(1)](../2014/46-companies-amendment-act-2014.md#DLM4094991) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 219(2): inserted, on 3 July 2014, by [section 28(2)](../2014/46-companies-amendment-act-2014.md#DLM4094991) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM321144"></a>
 
@@ -5862,6 +5893,52 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 236(2A): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+<a id="DLM6183122"></a>
+
+#### 236A Arrangement or amalgamation involving code company
+
+(1) If a proposed arrangement or amalgamation affects the voting rights of a code company, the applicant for an order under [section 236(1)](#DLM321187) must, at the same time as filing the application, notify the Takeovers Panel of the application.
+
+(2) The court may not make an order under [section 236(1)](#DLM321187) that affects the voting rights of a code company unless—
+
+- (a) the code company's shareholders approve the arrangement or amalgamation in accordance with subsection (4); and
+- (b) either of the following applies:
+  - (i) the court is satisfied that the shareholders of the code company will not be adversely affected by the use of [section 236(1)](#DLM321187) rather than the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) to effect the change involving the code company; or
+  - (ii) the applicant has filed a statement from the Takeovers Panel indicating that the Takeovers Panel has no objection to an order being made under [section 236(1)](#DLM321187).
+
+(3) The court need not approve a proposed arrangement or amalgamation merely because the Takeovers Panel has no objection to an order being made under [section 236(1)](#DLM321187).
+
+(4) For the purposes of subsection (2)(a), the code company's shareholders may only approve the arrangement or amalgamation in the following way:
+
+- (a) by a resolution approved by a majority of 75% of the votes of the shareholders in each interest class entitled to vote and voting on the question; and
+- (b) by a resolution approved by a simple majority of the votes of those shareholders entitled to vote.
+
+(5) For the purposes of this section and [section 236B](#DLM6183129),—
+
+**affects the voting rights**, in respect of an arrangement or amalgamation, means an arrangement or amalgamation that involves a change in the relative percentage of voting rights held or controlled by 1 or more shareholders
+
+**interest class** may be determined in accordance with the principles set out in [Schedule 10](#DLM6183140)
+
+**voting right** has the meaning set out in [section 2(1)](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 236A: inserted, on 3 July 2014, by [section 30](../2014/46-companies-amendment-act-2014.md#DLM4094993) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+<a id="DLM6183129"></a>
+
+#### 236B Takeovers code does not apply where court order under section 236
+
+The [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) does not apply where the court has made an order under [section 236(1)](#DLM321187) that affects the voting rights of a code company.
+
+<details><summary>Amendment history</summary>
+
+- Section 236B: inserted, on 3 July 2014, by [section 30](../2014/46-companies-amendment-act-2014.md#DLM4094993) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -12274,7 +12351,7 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 #### 342 Liquidation of overseas company
 
-(1) An application may be made to the court for the liquidation of  an overseas company in accordance with [Part 16](#DLM321666), subject to the modifications and exclusions set out in [Schedule 9](#DLM323594).
+(1) An application may be made to the court for the liquidation of an overseas company in accordance with [Part 16](#DLM321666), subject to the modifications and exclusions set out in [Schedule 9](#DLM323594).
 
 (2) An application may be made under subsection (1) whether or not the overseas company—
 
@@ -13012,7 +13089,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (c) [section 377](#DLM323244) (which relates to false statements):
 - (d) [section 378](#DLM323245) (which relates to the fraudulent use or destruction of property):
 - (e) [section 379](#DLM323246) (which relates to falsifying records):
-- (f) [section 380](#DLM323247) (which relates to carrying on business fraudulently):
+- (f) [section 380](#DLM323247) (which relates to carrying on business fraudulently or dishonestly incurring debt):
 - (g) [section 382(4)](#DLM323249) (which relates to persons prohibited from managing companies):
 - (h) [section 383(5)](#DLM323252) (which relates to acting as a director of a company while prohibited by the court):
 - (i) [section 385(9)](#DLM323259) (which relates to acting as a director of a company or taking part in the management of a company while prohibited by the Registrar or the FMA):
@@ -13030,6 +13107,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 373(3)(a): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(b): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(c): inserted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(4)(f): amended, on 3 July 2014, by [section 5](../2014/46-companies-amendment-act-2014.md#DLM6144101) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(4)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 373(4)(j): inserted, on 1 November 2007, by [section 39(2)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 
@@ -13184,12 +13262,18 @@ knowing it to be false or misleading, commits an offence, and is liable on convi
 
 Every director, employee, or shareholder of a company who—
 
-- (a) fraudulently takes or applies property of the company for his or her own use or benefit, or for a use or purpose other than the use or purpose of the company; or
+- (a) fraudulently takes or applies property of the company for his or her own use or benefit, or for a use or purpose other than the use or purpose of the company, or for the use or benefit of a person other than the company; or
 - (b) fraudulently conceals or destroys property of the company—
 
 commits an offence, and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
 1955 No 63 s 461A; 1980 No 43 s 47
+
+<details><summary>Amendment history</summary>
+
+- Section 378(a): amended, on 3 July 2014, by [section 6](../2014/46-companies-amendment-act-2014.md#DLM6144102) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
 
 <a id="DLM323246"></a>
 
@@ -13213,7 +13297,7 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 
 <a id="DLM323247"></a>
 
-#### 380 Carrying on business fraudulently
+#### 380 Carrying on business fraudulently or dishonestly incurring debt
 
 (1) Every person who is knowingly a party to a company carrying on business with intent to defraud creditors of the company or any other person or for a fraudulent purpose commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231).
 
@@ -13229,11 +13313,27 @@ commits an offence and is liable on conviction to the penalties set out in [sect
 
 (3) Every director of a company commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231), who, with intent to defraud a creditor or creditors of the company, does any thing that causes material loss to any creditor.
 
+(4) Every director of a company commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231) if—
+
+- (a) the company incurs a debt (the **debt**); and
+- (b) the company—
+  - (i) is insolvent at the time that it incurs the debt; or
+  - (ii) becomes insolvent by incurring the debt; or
+  - (iii) is insolvent at the time that it incurs debts that include the debt; or
+  - (iv) becomes insolvent by incurring debts that include the debt; and
+- (c) the director knows, at the time when the company incurs the debt, that the company is insolvent or will become insolvent as a result of incurring the debt or other debts that include the debt; and
+- (d) the director’s failure to prevent the company incurring the debt is dishonest.
+
+(5) In subsection (4), **insolvent** means that the company is unable to pay its debts.
+
 1955 No 63 s 461D; 1980 No 43 s 47
 
 <details><summary>Amendment history</summary>
 
+- Section 380 heading: amended, on 3 July 2014, by [section 7(1)](../2014/46-companies-amendment-act-2014.md#DLM6144103) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 380(3): inserted, on 1 November 2007, by [section 33](../2006/56-companies-amendment-act-2006.md#DLM389264) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 380(4): inserted, on 3 July 2014, by [section 7(2)](../2014/46-companies-amendment-act-2014.md#DLM6144103) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 380(5): inserted, on 3 July 2014, by [section 7(2)](../2014/46-companies-amendment-act-2014.md#DLM6144103) of the Companies Amendment Act 2014 (2014 No 46).
 
 </details>
 
@@ -14797,6 +14897,25 @@ Nothing in this Act excludes the right of a creditor of an overseas company in r
 
 </details>
 
+<a id="DLM6183140"></a>
+
+## Schedule 10 Interest class: principles
+
+[s 236A](#DLM6183122)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: inserted, on 3 July 2014, by [section 35](../2014/46-companies-amendment-act-2014.md#DLM4095005) of the Companies Amendment Act 2014 (2014 No 46).
+
+</details>
+
+For the purposes of [section 236A](#DLM6183122), an **interest class** may be determined in accordance with the following principles:
+
+- (a) shareholders whose rights are so dissimilar that they cannot sensibly consult together about a common interest are in different interest classes:
+- (b) shareholders whose rights are sufficiently similar that they can consult together about a common interest are in the same interest class:
+- (c) the issue is similarity and dissimilarity of shareholders' legal rights against the company (not similarity or dissimilarity of any interest not derived from legal rights against the company):
+- (d) if the rights of different shareholders will be different under a proposed arrangement or amalgamation, then those shareholders are in different interest classes.
+
 **Companies Amendment Act 2006**
 
 7 November 2006
@@ -14921,6 +15040,56 @@ Sections 24 to 43 amend the Companies Act 1993 (the **principal Act**).
 
 (4) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
 
+**Companies Amendment Act 2014**
+
+2014-07-02
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Companies Amendment Act 2014](../2014/46-companies-amendment-act-2014.md#DLM4094903).
+
+#### 2 Commencement
+
+(1) Except as provided in subsection (2), Parts 2 and 4 come into force 365 days after the date on which this Act receives the Royal assent unless they are earlier brought into force on a date appointed by the Governor-General by Order in Council.
+
+(2) Sections 58 and 59 and Schedule 2 come into force on a date appointed by the Governor-General by Order in Council.
+
+(3) For the purpose of subsection (2),—
+
+- (a) 1 or more orders may be made bringing different provisions into force on different dates and for different purposes; and
+- (b) **provision** includes any item, or any part of an item, in Schedule 2.
+
+(4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Companies Act 1993.
+
+## Part 3 Arrangements and amalgamations of code companies
+
+### Transitional provision relating to amendments to Part 13 of principal Act
+
+#### 29 Transitional provision relating to amendments to Part 13 of principal Act
+
+(1) An amalgamation proposal involving 1 or more code companies that has been approved by the boards of all amalgamating companies in accordance with section 221(1) of the principal Act before the commencement of section 28 of this Act is to be continued as if section 28 of this Act had not been enacted, except if the amalgamation takes effect on or after the 180th day after the commencement of section 28 of this Act.
+
+(2) Section 28 of this Act applies to both—
+
+- (a) an amalgamation described in subsection (1) that takes effect on or after the 180th day after the commencement of section 28; and
+- (b) any other amalgamation proposal that has not been approved by the boards of all companies in accordance with section 221(1) of the principal Act before the commencement of section 28.
+
+(3) In this section, **takes effect**, in respect of an amalgamation, means the date when the amalgamation takes effect in accordance with sections 224 and 225 of the principal Act.
+
+### Transitional provision relating to amendments to Part 15 of principal Act
+
+#### 34 Transitional provision relating to amendments to Part 15 of principal Act
+
+(1) An application for an order under section 236(1) of the principal Act that has been made before the commencement of section 30 of this Act is to be continued and determined as if section 30 of this Act had not been enacted.
+
+(2) Section 236A of the principal Act, as inserted by section 30 of this Act, applies to any application for an order under section 236(1) of the principal Act that is made after the commencement of section 30 of this Act.
+
 **Reprints notes**
 
 ### 1 General
@@ -14936,6 +15105,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Companies Amendment Act 2014](../2014/46-companies-amendment-act-2014.md#DLM4094903) (2014 No 46)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
 
