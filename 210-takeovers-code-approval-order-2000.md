@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Takeovers Code Approval Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2013
+**Version as at:** 3 July 2014
 
 Michael Hardie Boys, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 16th day of October 2000
 
 Present:<br> His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This order is administered by the Ministry of Economic Development.
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 28(3)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325874) of the Takeovers Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister makes the following order.
 
@@ -97,9 +97,9 @@ This code comes into force on 1 July 2001.
 - (a) in relation to a company, means a person occupying the position of a director of the company, by whatever name called; and
 - (b) in relation to a partnership (other than a special partnership or limited partnership), means a partner; and
 - (c) in relation to a special partnership or limited partnership, means a general partner; and
-- (d) in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person who occupies a position in the body corporate or unincorporate that is comparable with that of a director of a company; and
+- (d) in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate that is comparable with that of a director of a company; and
 - (e) in relation to any other person, means that person; and
-- (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the exercise of duties or powers as, or comparable to those of, a director
+- (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the performance or exercise of duties or powers as, or comparable to those of, a director
 
 **dominant owner** has the meaning set out in [rule 50](#DLM10549)
 
@@ -210,16 +210,16 @@ This code comes into force on 1 July 2001.
 - Schedule rule 3(1) **custodian**: inserted, on 1 June 2013, by [regulation 4(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **director** paragraph (b): amended, on 1 June 2013, by [regulation 4(2)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **director** paragraph (c): amended, on 1 June 2013, by [regulation 4(2)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 3(1) **director** paragraph (d): replaced, on 1 June 2013, by [regulation 4(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 3(1) **director** paragraph (f): amended, on 1 June 2013, by [regulation 4(2)(b)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **director** paragraph (d): replaced, on 3 July 2014, by [section 32(3)](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM4928828) of the Companies Amendment Act 2014 (2014 No 46).
+- Schedule rule 3(1) **director** paragraph (f): replaced, on 3 July 2014, by [section 32(4)](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM4928828) of the Companies Amendment Act 2014 (2014 No 46).
 - Schedule rule 3(1) **engaging in conduct**: inserted, on 25 October 2006, by [section 27(2)](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384832) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Schedule rule 3(1) **entitled voter**: inserted, on 1 June 2013, by [regulation 4(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **equity security** paragraph (a): replaced, on 1 June 2013, by [regulation 4(5)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **listed**: inserted, on 1 July 2007, by [regulation 4(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 3(1) **offer period**: substituted, on 1 July 2007, by [regulation 4(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 3(1) **offer period**: replaced, on 1 July 2007, by [regulation 4(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 3(1) **offeree**: replaced, on 1 June 2013, by [regulation 4(6)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **offeror**: replaced, on 1 June 2013, by [regulation 4(7)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 3(1) **record date**: substituted, on 1 July 2007, by [regulation 4(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 3(1) **record date**: replaced, on 1 July 2007, by [regulation 4(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 3(1) **registered exchange**: inserted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule rule 3(1) **registered exchange's securities market**: amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Schedule rule 3(1) **specified holder**: inserted, on 1 June 2013, by [regulation 4(8)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -334,7 +334,7 @@ A person may become the holder or controller of an increased percentage of the v
 - Schedule rule 7(c): amended, on 1 July 2007, by [regulation 5(3)(b)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 7(d): amended, on 1 June 2013, by [regulation 6](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148436) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 7(d): amended, on 1 July 2007, by [regulation 5(4)(a)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 7(e)(ii): substituted, on 1 July 2007, by [regulation 5(5)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 7(e)(ii): replaced, on 1 July 2007, by [regulation 5(5)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -428,8 +428,8 @@ A person may become the holder or controller of an increased percentage of the v
 <details><summary>Amendment history</summary>
 
 - Schedule rule 10(1): amended, on 1 July 2007, by [regulation 6(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 10(1)(a): substituted, on 1 July 2007, by [regulation 6(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 10(1)(b): substituted, on 1 July 2007, by [regulation 6(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 10(1)(a): replaced, on 1 July 2007, by [regulation 6(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 10(1)(b): replaced, on 1 July 2007, by [regulation 6(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 10(1)(b)(ii): replaced, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 10(1)(b)(iii): replaced, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 10(1)(b)(iv): replaced, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -621,7 +621,7 @@ The notice of meeting sent by the code company containing the proposed resolutio
 
 - Schedule rule 15: amended, on 1 June 2013, by [regulation 10(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148460) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 15(a): replaced, on 1 June 2013, by [regulation 10(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148460) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 15(b)(iv): added, on 1 July 2007, by [regulation 7](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436621) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 15(b)(iv): inserted, on 1 July 2007, by [regulation 7](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436621) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -652,7 +652,7 @@ The notice of meeting sent by the code company containing the proposed resolutio
 - Schedule rule 16(a): amended, on 1 June 2013, by [regulation 11(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 16(a): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 16(b): replaced, on 1 June 2013, by [regulation 11(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 16(b)(iv): added, on 1 July 2007, by [regulation 8](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436622) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 16(b)(iv): inserted, on 1 July 2007, by [regulation 8](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436622) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 16(e): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 16(f): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 16(g): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -862,11 +862,11 @@ The directors of a target company must obtain a report from an independent advis
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 22(1): substituted, on 1 July 2007, by [regulation 10(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 22(1): replaced, on 1 July 2007, by [regulation 10(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 22(2): amended, on 1 July 2007, by [regulation 10(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 22(3): amended, on 1 July 2007, by [regulation 10(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 22(4): added, on 1 July 2007, by [regulation 10(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 22(5): added, on 1 July 2007, by [regulation 10(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 22(4): inserted, on 1 July 2007, by [regulation 10(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 22(5): inserted, on 1 July 2007, by [regulation 10(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436626) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -983,7 +983,7 @@ The directors of a target company must obtain a report from an independent advis
 <details><summary>Amendment history</summary>
 
 - Schedule rule 25(1A): inserted, on 1 June 2013, by [regulation 15(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 25(3): substituted, on 1 July 2007, by [regulation 13(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 25(3): replaced, on 1 July 2007, by [regulation 13(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 25(3A): inserted, on 1 July 2007, by [regulation 13(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 25(3A): amended, on 1 June 2013, by [regulation 15(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 25(4): amended, on 1 July 2007, by [regulation 13(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
@@ -1005,7 +1005,7 @@ The directors of a target company must obtain a report from an independent advis
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 26(2)(c): substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule rule 26(2)(c): replaced, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule rule 26(2)(c): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
@@ -1028,9 +1028,9 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 27(c): substituted, on 1 July 2007, by [regulation 14](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436633) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 27(d): substituted, on 1 July 2007, by [regulation 14](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436633) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 27(e): added, on 1 July 2007, by [regulation 14](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436633) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 27(c): replaced, on 1 July 2007, by [regulation 14](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436633) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 27(d): replaced, on 1 July 2007, by [regulation 14](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436633) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 27(e): inserted, on 1 July 2007, by [regulation 14](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436633) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1057,9 +1057,9 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 28(1): substituted, on 24 November 2009, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Schedule rule 28(3): added, on 1 July 2007, by [regulation 15](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436634) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 28(4): added, on 1 July 2007, by [regulation 15](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436634) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 28(1): replaced, on 24 November 2009, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Schedule rule 28(3): inserted, on 1 July 2007, by [regulation 15](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436634) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 28(4): inserted, on 1 July 2007, by [regulation 15](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436634) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1080,7 +1080,7 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 29(3): substituted, on 1 July 2007, by [regulation 16](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436635) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 29(3): replaced, on 1 July 2007, by [regulation 16](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436635) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1103,12 +1103,12 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 30(1)(b): substituted, on 1 July 2007, by [regulation 17(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 30(1)(c): added, on 1 July 2007, by [regulation 17(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 30(1)(d): added, on 1 July 2007, by [regulation 17(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 30(2): added, on 1 July 2007, by [regulation 17(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 30(3): added, on 1 July 2007, by [regulation 17(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 30(4): added, on 1 July 2007, by [regulation 17(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 30(1)(b): replaced, on 1 July 2007, by [regulation 17(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 30(1)(c): inserted, on 1 July 2007, by [regulation 17(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 30(1)(d): inserted, on 1 July 2007, by [regulation 17(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 30(2): inserted, on 1 July 2007, by [regulation 17(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 30(3): inserted, on 1 July 2007, by [regulation 17(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 30(4): inserted, on 1 July 2007, by [regulation 17(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436636) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1128,7 +1128,7 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 31: substituted, on 1 July 2007, by [regulation 18](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436637) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 31: replaced, on 1 July 2007, by [regulation 18](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436637) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1142,7 +1142,7 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 32: substituted, on 1 July 2007, by [regulation 18](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436637) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 32: replaced, on 1 July 2007, by [regulation 18](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436637) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1216,7 +1216,7 @@ During the offer period, neither the offeror nor any person acting jointly or in
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 36: substituted, on 1 July 2007, by [regulation 19](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436640) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 36: replaced, on 1 July 2007, by [regulation 19](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436640) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1291,9 +1291,9 @@ The notice of meeting containing the proposed resolution for the approval of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 41(2): substituted, on 1 July 2007, by [regulation 20](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436642) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 41(3): added, on 1 July 2007, by [regulation 20](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436642) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 41(4): added, on 1 July 2007, by [regulation 20](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436642) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 41(2): replaced, on 1 July 2007, by [regulation 20](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436642) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 41(3): inserted, on 1 July 2007, by [regulation 20](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436642) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 41(4): inserted, on 1 July 2007, by [regulation 20](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436642) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1333,7 +1333,7 @@ The notice of meeting containing the proposed resolution for the approval of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 42: substituted, on 1 July 2007, by [regulation 22](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436646) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 42: replaced, on 1 July 2007, by [regulation 22](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436646) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1383,7 +1383,7 @@ Not later than 2 days after the record date, the target company must send to the
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 43: substituted, on 1 July 2007, by [regulation 23](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436652) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 43: replaced, on 1 July 2007, by [regulation 23](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436652) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 43 heading: replaced, on 1 June 2013, by [regulation 17(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148474) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 43(1): replaced, on 1 June 2013, by [regulation 17(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148474) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
@@ -1459,15 +1459,15 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 44(1)(b): substituted, on 1 July 2007, by [regulation 24(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(1)(b): replaced, on 1 July 2007, by [regulation 24(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(1)(b)(iii): replaced, on 1 June 2013, by [regulation 20(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 44(1)(d)(ii): substituted, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 44(1)(d)(iii): substituted, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 44(1)(d)(iv): added, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(1)(d)(ii): replaced, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(1)(d)(iii): replaced, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(1)(d)(iv): inserted, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(1)(d)(iv): amended, on 1 June 2013, by [regulation 20(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 44(1)(e): inserted, on 1 June 2013, by [regulation 20(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 44(2): amended, on 1 July 2007, by [regulation 24(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 44(3): added, on 1 July 2007, by [regulation 24(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(3): inserted, on 1 July 2007, by [regulation 24(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(3): amended, on 1 June 2013, by [regulation 20(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 44(3)(a): replaced, on 1 June 2013, by [regulation 20(5)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
@@ -1521,7 +1521,7 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 46(1)(a)(ii)(A): amended, on 1 June 2013, by [regulation 22(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148479) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 46(1)(a)(ii)(C): substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule rule 46(1)(a)(ii)(C): replaced, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule rule 46(1)(a)(ii)(C): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Schedule rule 46(2): inserted, on 1 June 2013, by [regulation 22(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148479) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
@@ -1541,7 +1541,7 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 47: substituted, on 1 July 2007, by [regulation 25](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436657) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 47: replaced, on 1 July 2007, by [regulation 25](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436657) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 47(4): amended, on 1 June 2013, by [regulation 23](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148480) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
@@ -1663,7 +1663,7 @@ If a person becomes a dominant owner in a code company, that person must immedia
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 51: substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule rule 51: replaced, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule rule 51: amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
@@ -1701,7 +1701,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 54: substituted, on 1 July 2007, by [regulation 27](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436661) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 54: replaced, on 1 July 2007, by [regulation 27](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436661) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1729,10 +1729,10 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 55(1)(c): substituted, on 1 July 2007, by [regulation 28(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436664) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 55(1)(c): replaced, on 1 July 2007, by [regulation 28(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436664) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 55(1)(ca): inserted, on 1 July 2007, by [regulation 28(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436664) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 55(1)(f): amended, on 1 July 2007, by [regulation 28(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436664) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 55(2): added, on 1 July 2007, by [regulation 28(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436664) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 55(2): inserted, on 1 July 2007, by [regulation 28(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436664) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1755,7 +1755,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 56(3): substituted, on 1 July 2007, by [regulation 29](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436665) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 56(3): replaced, on 1 July 2007, by [regulation 29](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436665) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1814,11 +1814,11 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 57(1): substituted, on 1 July 2007, by [regulation 31(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 57(1): replaced, on 1 July 2007, by [regulation 31(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 57(1A): inserted, on 1 July 2007, by [regulation 31(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 57(2): amended, on 1 July 2007, by [regulation 31(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 57(5): substituted, on 1 July 2007, by [regulation 31(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 57(6): added, on 1 July 2007, by [regulation 31(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 57(5): replaced, on 1 July 2007, by [regulation 31(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 57(6): inserted, on 1 July 2007, by [regulation 31(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1860,7 +1860,7 @@ The outstanding security holders have the right to sell their outstanding securi
 <details><summary>Amendment history</summary>
 
 - Schedule rule 60 heading: amended, on 1 June 2013, by [regulation 26](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148485) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 60(1): substituted, on 1 July 2007, by [regulation 32](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436670) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 60(1): replaced, on 1 July 2007, by [regulation 32](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436670) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -1891,7 +1891,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 - Schedule rule 61 heading: amended, on 1 June 2013, by [regulation 27(1)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 61 heading: amended, on 1 June 2013, by [regulation 27(1)(b)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 61(1)(a): substituted, on 1 July 2007, by [regulation 33](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436671) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 61(1)(a): replaced, on 1 July 2007, by [regulation 33](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436671) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 61(1)(a): amended, on 1 June 2013, by [regulation 27(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 61(1)(b): amended, on 1 June 2013, by [regulation 27(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 61(2): replaced, on 1 June 2013, by [regulation 27(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -1947,7 +1947,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 8: added, on 29 February 2008, by [section 29](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384838) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Schedule Part 8: inserted, on 29 February 2008, by [section 29](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384838) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -1967,7 +1967,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 64: added, on 29 February 2008, by [section 29](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384838) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Schedule rule 64: inserted, on 29 February 2008, by [section 29](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384838) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
 
@@ -2035,7 +2035,7 @@ The takeovers code that is in force immediately before the commencement of these
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 1 heading: substituted, on 1 July 2007, by [regulation 34](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436672) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 heading: replaced, on 1 July 2007, by [regulation 34](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436672) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2077,7 +2077,7 @@ A statement in the following form, to be set out in a prominent position at the 
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 1 clause 4: substituted, on 1 July 2007, by [regulation 35](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436673) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 clause 4: replaced, on 1 July 2007, by [regulation 35](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436673) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2126,8 +2126,8 @@ All the terms and conditions of the offer.
 <details><summary>Amendment history</summary>
 
 - Schedule Schedule 1 clause 6(1): amended, on 1 July 2007, by [regulation 36(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436675) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule Schedule 1 clause 6(1)(e): substituted, on 1 July 2007, by [regulation 36(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436675) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule Schedule 1 clause 6(2): substituted, on 1 July 2007, by [regulation 36(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436675) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 clause 6(1)(e): replaced, on 1 July 2007, by [regulation 36(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436675) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 clause 6(2): replaced, on 1 July 2007, by [regulation 36(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436675) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2150,7 +2150,7 @@ All the terms and conditions of the offer.
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 1 clause 7: substituted, on 1 July 2007, by [regulation 37](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436676) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 clause 7: replaced, on 1 July 2007, by [regulation 37](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436676) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2264,7 +2264,7 @@ Particulars of any agreement or arrangement (whether legally enforceable or not)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 1 clause 17: substituted, on 1 July 2007, by [regulation 39](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436679) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 clause 17: replaced, on 1 July 2007, by [regulation 39](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436679) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2309,7 +2309,7 @@ To the best of our knowledge and belief, after making proper enquiry, the inform
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 2 heading: substituted, on 1 July 2007, by [regulation 42](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436683) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 2 heading: replaced, on 1 July 2007, by [regulation 42](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436683) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2382,7 +2382,7 @@ The names of the directors of the target company.
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 2 clause 6: substituted, on 1 July 2007, by [regulation 44](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436685) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 2 clause 6: replaced, on 1 July 2007, by [regulation 44](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436685) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule Schedule 2 clause 6(3): inserted, on 1 June 2013, by [regulation 32](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148496) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
@@ -2446,7 +2446,7 @@ Particulars of any agreement or arrangement (whether legally enforceable or not)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 2 clause 13: substituted, on 1 July 2007, by [regulation 45](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436687) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 2 clause 13: replaced, on 1 July 2007, by [regulation 45](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436687) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2659,7 +2659,7 @@ To the best of our knowledge and belief, after making proper enquiry, the inform
 
 <details><summary>Amendment history</summary>
 
-- Schedule Schedule 3: added, on 1 July 2007, by [regulation 47](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436692) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 3: inserted, on 1 July 2007, by [regulation 47](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436692) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
@@ -2761,7 +2761,7 @@ The particulars of voting securities for the purposes of [rule 16(b)(ii)](#DLM10
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 October 2000.
 
@@ -2826,19 +2826,13 @@ Pursuant to section 19(1) of the Takeovers Act 1993, His Excellency the Governor
 
 **Regulations**
 
-<a id="DLM2742504"></a>
-
 #### 1 Title
 
 These regulations are the [Takeovers Code Approval Amendment Regulations 2007](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436602).
 
-<a id="DLM2742505"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 1 July 2007.
-
-<a id="DLM2742506"></a>
 
 #### 48 Transitional provision
 
@@ -2852,50 +2846,23 @@ Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 24 May 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Takeovers Code Approval Order 2000. The reprint incorporates all the amendments to the order as at 1 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code Approval Order 2000 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Companies Amendment Act 2014 (2014 No 46): [section 32](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM4928828)
 
 [Takeovers Code Approved Amendment Regulations 2013](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148400) (SR 2013/120)
 
