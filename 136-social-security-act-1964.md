@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2014-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 7 July 2014
 
 **Assent:** 4 December 1964
 
@@ -900,11 +900,19 @@ and used for paying or reimbursing those costs
 
 #### 3C Transitional and savings provisions relating to amendments to this Act
 
-[Schedule 32](#DLM5502377) contains transitional and savings provisions that affect this Act’s other provisions as from time to time amended, repealed, or repealed and replaced.
+(1) The transitional and savings provisions set out in [Schedule 32](#DLM5502377), which relate to amendments to this Act that come into force on or after 1 July 2001, have effect for the purposes of this Act.
+
+(2) The transitional and savings provisions relating to, or to the provisions of, the amendment Acts specified in the first column of the following table are set out in the Parts of [Schedule 32](#DLM5502377) specified in the second column of that table:
+
+| **Amendment Act or provisions of it** | **Schedule 32 Part** |
+| --- | --- |
+| Social Security Amendment Act 2001 | [Part 1](#DLM6204894) |
+| Social Security (Benefit Categories and Work Focus) Amendment Act 2013 | [Part 2](#DLM6204896) |
+| Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 | [Part 3](#DLM6204898) |
 
 <details><summary>Amendment history</summary>
 
-- Section 3C: inserted, on 15 July 2013, by [section 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3C: replaced, on 7 July 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -1032,12 +1040,18 @@ and used for paying or reimbursing those costs
 
 <a id="DLM360761"></a>
 
-#### 10A Review of decisions
+#### 10A Review of decisions of chief executive made under delegation by other decision makers
 
-(1) This section applies to—
+(1) This section applies to a person and a decision both of which are specified in any 1 of the rows of the following table, but only if the decision is made by a decision maker in the exercise of any power, function, or discretion conferred on the decision maker by delegation:
 
-- (a) an applicant or beneficiary affected by a decision made by any person in the exercise of any power, function, or discretion conferred on the person by delegation, against which the applicant or beneficiary has a right of appeal under [section 12J](#DLM360964); or
-- (b) an applicant, beneficiary, or other person in respect of whom a person makes any decision in the exercise of a power under [section 19D(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 conferred on the decision-making person by delegation, against which the applicant or beneficiary or other person has a right of appeal under [section 12J](#DLM360964).
+| **Row** | **Person** | **Decision** |
+| --- | --- | --- |
+| 1 | An applicant or beneficiary affected by the decision (with “beneficiary” and “affected” having, in this row, the same meanings as in [section 12J(1)](#DLM360964) read in the light of section 12J(4) and (5)) | A decision of the chief executive made under any enactment referred to in any of the paragraphs of [section 12J(1)](#DLM360964) (but not being a decision referred to in section 12J(2) or (3)) |
+| 2 | An applicant or beneficiary or other person | A decision of the chief executive made—<br>- (a) in relation to the applicant or beneficiary or other person; and<br>- (b) using a power under [section 19D(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in [section 12J(7)](#DLM360964)) |
+| 3 | A beneficiary's spouse or partner | A decision of the chief executive made—<br>- (a) in relation to the beneficiary's spouse or partner; and<br>- (b) under [section 86(3)](#DLM364809) (referred to in [section 12J(8)](#DLM360964), and including the component decisions specified in section 12J(9)) |
+| 4 | The personal representative of a deceased beneficiary | A decision of the chief executive made—<br>- (a) in relation to the estate of the deceased beneficiary; and<br>- (b) under [section 86(4)](#DLM364809) (referred to in [section 12J(10)](#DLM360964)) |
+| 5 | The personal representative of a beneficiary's deceased spouse or partner | A decision of the chief executive made—<br>- (a) in relation to the estate of the beneficiary's deceased spouse or partner; and<br>- (b) under [section 86(5)](#DLM364809) (referred to in [section 12J(11)](#DLM360964), and including the decision specified in section 12J(12)) |
+| 6 | A beneficiary's spouse or partner | A decision of the chief executive made—<br>- (a) in relation to the beneficiary's spouse or partner; and<br>- (b) under [section 86AA](#DLM6203400) (referred to in [section 12J(13)](#DLM360964), and including the decision specified in section 12J(14)) |
 
 (1A) A person to whom this section applies may apply in writing for a review of the decision to the appropriate benefits review committee established under this section.
 
@@ -1046,7 +1060,7 @@ and used for paying or reimbursing those costs
 - (a) within 3 months after receiving notification of the decision; or
 - (b) if the committee considers there is good reason for the delay, within such further period as the committee may allow on application made either before or after the expiration of that period of 3 months.
 
-(1C) For the purposes of subsection (1), a person in respect of whom a decision or determination is made under [Part 4](#DLM366044) or under regulations made under [section 155](#DLM366354) is to be treated as a beneficiary.
+(1C) *\[Repealed\]*
 
 (2) The Minister shall establish at least 1 benefits review committee for every office of the department where decisions or recommendations in relation to the matters to which this Act applies are made or were made.
 
@@ -1080,14 +1094,12 @@ and used for paying or reimbursing those costs
 <details><summary>Amendment history</summary>
 
 - Section 10A: inserted, on 23 June 1987, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 10A(1): replaced, on 23 November 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 10A(1)(a): amended, on 26 September 2002, by [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 10A(1)(b): amended, on 5 December 2013, by [section 15(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 10A(1)(b): amended, on 26 September 2002, by [section 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 10A heading: amended, on 7 July 2014, by [section 4(1)](../../../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md#DLM5918207) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 10A(1): replaced, on 7 July 2014, by [section 4(2)](../../../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md#DLM5918207) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 10A(1A): inserted, on 23 November 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(1A): amended, on 7 July 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 10A(1B): inserted, on 23 November 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 10A(1C): inserted, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 10A(1C): repealed, on 7 July 2014, by [section 4(3)](../../../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md#DLM5918207) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 10A(2): replaced, on 1 August 1991, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 10A(2): amended, on 1 April 1992, pursuant to [section 4(e)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 10A(2): amended, on 1 April 1992, pursuant to [section 4(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
@@ -1777,71 +1789,82 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 
 #### 12J Rights of appeal
 
+**Decisions or determinations under specified social assistance enactments**
+
 (1) Any applicant or beneficiary affected may appeal to the Appeal Authority against any decision or determination of the chief executive under—
 
 - (a) any of the provisions of [Parts 1A to 1P](#DLM5468363), [Part 2](#DLM364892), [Part 4](#DLM366044), or [Part 5](#DLM4686044); or
-- (b) [section 124(1)(d)](#DLM365476); or
+- (b) a welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476); or
 - (c) [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
-- (ca) [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (d) the [Family Benefits (Home Ownership) Act 1964](32-family-benefits-home-ownership-act-1964.md#DLM351688); or
-- (e) any regulations in force under [section 132A](#DLM366001) or [section 155](#DLM366354)—
+- (d) [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (e) the [Family Benefits (Home Ownership) Act 1964](32-family-benefits-home-ownership-act-1964.md#DLM351688); or
+- (f) any regulations in force under [section 132A](#DLM366001) or [155](#DLM366354) of this Act.
 
-that has been confirmed or varied by a benefits review committee under [section 10A](#DLM360761), or that was made by the chief executive other than pursuant to a delegation.
+(2) No appeal lies under subsection (1)(a) against a decision under [section 88I(2) or (7)](#DLM5478537) against which an appeal lies under [section 10B(1)(h) or (i)](#DLM5487423) to the medical board.
 
-(1AA) No appeal lies under subsection (1)(a) against a decision under [section 88I(2) or (7)](#DLM5478537) against which an appeal lies under [section 10B(1)(h) or (i)](#DLM5487423) to the medical board.
+(3) No appeal lies under subsection (1)(a) against a decision under [section 116C(2)(a)](#DLM5478874) against which an appeal lies under [section 10B(1)(k)](#DLM5487423) to the medical board.
 
-(1AB) No appeal lies under subsection (1)(a) against a decision under [section 116C(2)(a)](#DLM5478874) against which an appeal lies under [section 10B(1)(g)](#DLM5487423) to the medical board.
+(4) Subsection (1) applies to a person in respect of whom a decision or determination is made under [Part 4](#DLM366044) or under regulations made under [section 155](#DLM366354) as if the person were a beneficiary.
 
-(1A) An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision—
+(5) For the purposes of subsection (1), an applicant or beneficiary is not affected by a decision or determination that relates only to all or any of the temporary deferral, rate, or method or methods, of debt recovery from another person.
 
-- (a) that was made in relation to that person by the chief executive under the power conferred by [section 19D(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990; and
-- (b) that has been confirmed or varied by a benefits review committee under [section 10A](#DLM360761) or that was made by the chief executive other than pursuant to a delegation.
+(6) A decision referred to in subsection (1), and that is a decision by the chief executive that [section 83AA](#DLM6201452) applies to a beneficiary in respect of a benefit apportioned under [section 83(1) or (2)](#DLM364464), includes, without limitation, any component decisions that 1 or both of the following apply to some or all of the proportion of the benefit paid to the beneficiary's spouse or partner:
 
-(1B) Subsection (1) applies to a person in respect of whom a decision or determination is made under [Part 4](#DLM366044) or under regulations made under [section 155](#DLM366354) as if the person were a beneficiary.
+- (a) it is an amount in excess of the amount to which the spouse or partner is by law entitled or to which the spouse or partner has no entitlement; and
+- (b) it is an amount obtained by fraud by the spouse or partner.
 
-(2) The Appeal Authority shall not have the authority to hear and determine any appeal on medical grounds or on grounds relating to incapacity, or capacity for work against any decision or determination of the chief executive in respect of—
+**Decisions under mutual assistance provisions in reciprocity agreements**
+
+(7) An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision that was made in relation to that person by the chief executive under the power conferred by [section 19D(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+
+**Decisions under section 86(3) to recover excess amount from spouse or partner**
+
+(8) A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under [section 86(3)](#DLM364809) to recover from that spouse or partner (under [sections 85A](#DLM364804) and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+
+(9) A decision referred to in subsection (8), and made by the chief executive under [section 86(3)](#DLM364809), includes, without limitation, the following component decisions:
+
+- (a) the decision that, in the chief executive's opinion, the beneficiary's spouse or partner has made a false statement to or otherwise misled any officer engaged in the administration of this Act, in relation to any matter:
+- (b) the decision that, as a result of the beneficiary's spouse or partner making a false statement to or otherwise misleading any officer engaged in the administration of this Act, the benefit or an instalment of benefit was paid in excess of the amount to which the beneficiary was by law entitled.
+
+**Decisions under section 86(4) to recover excess amount from deceased beneficiary's estate**
+
+(10) The personal representative of a deceased beneficiary may appeal to the Appeal Authority against a decision that was made by the chief executive under [section 86(4)](#DLM364809) to recover from the beneficiary's estate (under [sections 85A](#DLM364804) and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+
+**Decisions under section 86(5) to recover excess amount from deceased spouse's or partner's estate**
+
+(11) The personal representative of a beneficiary's deceased spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under [section 86(5)](#DLM364809) to recover from that spouse's or partner's estate (under [sections 85A](#DLM364804) and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+
+(12) Subsection (11) gives the personal representative of a beneficiary's deceased spouse or partner, without limitation, a right to appeal against the decision that the beneficiary was paid an amount in excess of the amount to which he or she was by law entitled.
+
+**Decisions under section 86AA to recover excess amount from spouse or partner**
+
+(13) A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under [section 86AA](#DLM6203400) to recover from that spouse or partner (under [sections 85A](#DLM364804) and [86(1)](#DLM364809)) an unapportioned amount in excess of the amount to which the beneficiary was by law entitled or to which the beneficiary has no entitlement.
+
+(14) Subsection (13) gives the beneficiary's spouse or partner, without limitation, a right to appeal against the decision that the beneficiary obtained by fraud an amount in excess of the amount to which the beneficiary was by law entitled or to which the beneficiary has no entitlement.
+
+**Debt recovery decisions include related decisions on deferral, rate, and methods**
+
+(15) A reference in this section to a decision to recover an amount from a person or estate includes, without limitation, all related decisions on all or any of the temporary deferral, rate, or method or methods, of debt recovery from the person or estate.
+
+**General restriction on appeals under this section**
+
+(16) A decision cannot be appealed against under any other provision of this section unless the decision—
+
+- (a) has been confirmed or varied by a benefits review committee under [section 10A](#DLM360761); or
+- (b) was made by the chief executive other than pursuant to a delegation.
+
+**Authority is not authorised to hear and determine certain appeals on medical or capacity grounds**
+
+(17) The Appeal Authority does not have the authority to hear and determine any appeal on medical grounds, grounds relating to incapacity, or grounds relating to capacity for work, against any decision or determination of the chief executive in respect of—
 
 - (a) a supported living payment on the ground of sickness, injury, disability, or total blindness; or
 - (b) a child disability allowance under [section 39A](#DLM361659); or
-- (c) *\[Repealed\]*
-- (d) a veteran's pension under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
-- (e) jobseeker support on the ground of sickness, injury, or disability.
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
+- (c) a veteran's pension under [section 70](#DLM363550) of the War Pensions Act 1954; or
+- (d) jobseeker support on the ground of sickness, injury, or disability.
 
 <details><summary>Amendment history</summary>
 
-- Section 12J: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12J heading: amended, on 20 August 2012, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 12J(1): replaced, on 17 September 1997, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 12J(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12J(1)(a): amended, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 12J(1)(a): amended, on 20 August 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 12J(1)(a): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 12J(1)(c): amended, on 5 December 2013, by [section 15(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 12J(1)(c): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 12J(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
-- Section 12J(1)(ca): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 12J(1)(e): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 12J(1AA): inserted, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 12J(1AB): inserted, on 15 July 2013, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 12J(1A): replaced, on 23 November 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 12J(1A)(a): amended, on 5 December 2013, by [section 15(4)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 12J(1B): inserted, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 12J(2): replaced, on 1 July 1993, by section 4(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 12J(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12J(2): amended, on 1 October 1998, by [section 19(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 12J(2): amended, on 17 September 1997, by [section 6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 12J(2)(a): amended, on 15 July 2013, by [section 96(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 12J(2)(b): amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 12J(2)(c): repealed, on 17 November 2000, by [section 7(2)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 12J(2)(d): inserted, on 17 September 1997, by [section 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 12J(2)(d): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 12J(2)(e): replaced, on 15 July 2013, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 12J(3): repealed, on 8 March 2001, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 12J(4): repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 12J: replaced, on 7 July 2014, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -1863,7 +1886,7 @@ that has been confirmed or varied by a benefits review committee under [section 
 
 (1C) The parties to an appeal are—
 
-- (a) the applicant or beneficiary affected by the decision or determination; and
+- (a) the person to whom [section 12J](#DLM360964) gives the right to appeal against the decision or determination; and
 - (b) the chief executive.
 
 (2) The notice of appeal shall state with particularity the grounds of appeal and the relief sought.
@@ -1901,6 +1924,7 @@ that has been confirmed or varied by a benefits review committee under [section 
 - Section 12K(1B): inserted, on 17 September 1997, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12K(1B): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(1C): inserted, on 17 September 1997, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1C)(a): replaced, on 7 July 2014, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 12K(1C)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -2602,6 +2626,338 @@ A person who has been granted and receives sole parent support under [section 20
 <details><summary>Amendment history</summary>
 
 - Section 27H: repealed, on 15 July 2013, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+*\[Repealed\]*
+
+### Contribution towards cost of domestic purposes benefits for solo parents
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 1992, pursuant to section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+<a id="DLM361340"></a>
+
+#### 27I Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Section 27I: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361363"></a>
+
+#### 27J Maintenance order or agreement suspended while benefit is paid
+
+<details><summary>Amendment history</summary>
+
+- Section 27J: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361373"></a>
+
+#### 27K Liable parent to contribute towards cost of benefit and child supplement
+
+<details><summary>Amendment history</summary>
+
+- Section 27K: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361383"></a>
+
+#### 27L Director-General to give liable parent notice of grant of benefit
+
+<details><summary>Amendment history</summary>
+
+- Section 27L: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361388"></a>
+
+#### 27M Liable parent to notify Director General of total income, etc
+
+<details><summary>Amendment history</summary>
+
+- Section 27M: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361399"></a>
+
+#### 27N Director-General to assess contribution and notify liable parent
+
+<details><summary>Amendment history</summary>
+
+- Section 27N: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361506"></a>
+
+#### 27O Notice of objection
+
+<details><summary>Amendment history</summary>
+
+- Section 27O: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361512"></a>
+
+#### 27P Grounds on which objection may be made
+
+<details><summary>Amendment history</summary>
+
+- Section 27P: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361523"></a>
+
+#### 27Q Procedure to be followed where objection received
+
+<details><summary>Amendment history</summary>
+
+- Section 27Q: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361527"></a>
+
+#### 27R Hearing of objection by court
+
+<details><summary>Amendment history</summary>
+
+- Section 27R: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361532"></a>
+
+#### 27S Findings of court
+
+<details><summary>Amendment history</summary>
+
+- Section 27S: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361540"></a>
+
+#### 27T Appeal from decisions of courts
+
+<details><summary>Amendment history</summary>
+
+- Section 27T: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361544"></a>
+
+#### 27U Proceedings not open to public
+
+<details><summary>Amendment history</summary>
+
+- Section 27U: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361547"></a>
+
+#### 27V Restriction of publication of reports
+
+<details><summary>Amendment history</summary>
+
+- Section 27V: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361550"></a>
+
+#### 27W Costs
+
+<details><summary>Amendment history</summary>
+
+- Section 27W: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361553"></a>
+
+#### 27X Recovery of unpaid contributions
+
+<details><summary>Amendment history</summary>
+
+- Section 27X: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361558"></a>
+
+#### 27Y Deduction notices
+
+<details><summary>Amendment history</summary>
+
+- Section 27Y: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361562"></a>
+
+#### 27Z Effect of deduction notices
+
+<details><summary>Amendment history</summary>
+
+- Section 27Z: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361569"></a>
+
+#### 27ZA Liability of employer
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZA: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361573"></a>
+
+#### 27ZB Protected earnings
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZB: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361577"></a>
+
+#### 27ZC Variation or discharge of deduction notice
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZC: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361581"></a>
+
+#### 27ZD Transaction fee
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZD: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361584"></a>
+
+#### 27ZE Wrongful treatment of employee
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZE: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361587"></a>
+
+#### 27ZF Extent to which deduction notices bind the Crown
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZF: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361590"></a>
+
+#### 27ZG Relief in cases of serious hardship
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZG: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361595"></a>
+
+#### 27ZH Review of contributions
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZH: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM361599"></a>
+
+#### 27ZI Service of notices, etc, by Director-General
+
+<details><summary>Amendment history</summary>
+
+- Section 27ZI: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -3997,7 +4353,7 @@ The chief executive may refrain (for any period he or she thinks fit) from apply
   - (i) a court, person, or body authorised by law to determine the matter determines the misconduct to be proved; and
   - (ii) the chief executive, in his or her discretion, so directs.
 
-(7) Any amount that the chief executive directs to be repayable under subsection (6)(b) may be recovered from the person under [section 86(1)](#DLM364809).
+(7) Any amount that the chief executive directs to be repayable under subsection (6)(b) is a debt due to the Crown under [section 85A(b)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 <details><summary>Amendment history</summary>
 
@@ -4018,7 +4374,7 @@ The chief executive may refrain (for any period he or she thinks fit) from apply
 - Section 60H(6)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b)(ii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 60H(7): amended, on 26 September 2002, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 60H(7): amended, on 7 July 2014, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 60H(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -5613,7 +5969,7 @@ Where any applicant for a benefit dies before the completion of the investigatio
 
 #### 63 Conjugal status for benefit purposes
 
-For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under [section 61DB](#DLM362709) or of any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476), or of assessing the financial means of any person under [section 69FA](#DLM363393) or [Part 4](#DLM366044) the chief executive may in the chief executive's discretion—
+For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under [section 61DB](#DLM362709) or of any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476), or of assessing the financial means of any person under [section 69FA](#DLM363393) or [Part 4](#DLM366044) (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to [section 151](#DLM366344), the chief executive may in the chief executive's discretion—
 
 - (a) regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
 - (b) regard as married any 2 people who, not being legally married or in a civil union, have entered into a relationship in the nature of marriage—
@@ -5623,6 +5979,7 @@ and may determine a date on which they shall be regarded as having commenced to 
 <details><summary>Amendment history</summary>
 
 - Section 63: replaced, on 11 October 1978, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 63: amended, on 7 July 2014, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 63: amended, on 1 July 2005, by[section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 63: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 63: amended, on 17 September 1997, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
@@ -5810,7 +6167,7 @@ Notwithstanding anything to the contrary in this Act, where any person has let h
 - (a) a benefit is, or may be, entitled or eligible to receive, or receive the benefit of, an income-related insurance payment; or
 - (b) a benefit of a kind referred to in any of [sections 61EA](#DLM362856), [61G](#DLM362924), [69C](#DLM363196), and [124(1)(d)](#DLM365476), is, or may be, entitled or eligible to receive, or receive the benefit of, a debt insurance payment or a health or disability insurance payment,—
 
-the chief executive may grant a benefit or a rate of benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive in the event that the payment is made to the applicant or to some other person on behalf of or for the benefit of the applicant or a member of his or her family; and, in any such case, the amount of the benefit or the part thereof shall constitute a charge on the amount payable to the applicant or person and may be recovered as a debt due to the Crown from the applicant or person or the person liable to make the payment.
+the chief executive may grant a benefit or a rate of benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive in the event that the payment is made to the applicant or to some other person on behalf of or for the benefit of the applicant or a member of his or her family; and, in any such case, the amount of the benefit or the part thereof shall constitute a charge on the amount payable to the applicant or person and is a debt due to the Crown under [section 85A(b) and (e)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the applicant or person or the person liable to make the payment.
 
 (6) Where a person has been granted—
 
@@ -5839,6 +6196,7 @@ being a payment made to the person or to some other person on behalf of or for t
 - Section 68A(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(3): amended, on 17 September 1997, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 68A(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(5): amended, on 7 July 2014, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 68A(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(6)(b): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -6622,7 +6980,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 (1) Notwithstanding anything to the contrary in this Act or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), where any person who has recovered or is entitled to recover compensation or damages from any other person in respect of any disability caused by accident or disease or in respect of wrongful or unjustifiable dismissal claims any benefit, the following provisions shall apply:
 
 - (a) where any compensation or damages have been recovered, the chief executive may refuse to grant a benefit or may grant a reduced benefit for the period of disability or loss of expectation of employment in respect of which the compensation or damages have been paid or are deemed by the chief executive to have been paid; and
-- (b) where any applicant for a benefit has a claim against any person to recover any compensation or damages, the chief executive may grant a benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive out of any compensation or damages that may thereafter be recovered, and in any such case the amount of the benefit or that part thereof, as the case may be, shall constitute a charge on the compensation or damages and may be recovered as a debt due to the Crown from the beneficiary or from any person liable for the payment of the compensation or damages.
+- (b) where any applicant for a benefit has a claim against any person to recover any compensation or damages, the chief executive may grant a benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive out of any compensation or damages that may thereafter be recovered, and in any such case the amount of the benefit or that part thereof, as the case may be, shall constitute a charge on the compensation or damages and is a debt due to the Crown under [section 85A(b) and (e)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the beneficiary or from any person liable for the payment of the compensation or damages.
 
 (2) For the purposes of this section the expression **compensation or damages** includes any *ex gratia* payment made in settlement of or on account of a claim for compensation or damages; but does not include any impairment lump sum received under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001.
 
@@ -6639,6 +6997,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 - Section 71(1): amended, on 1 March 1991, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 71(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 71(1)(a): amended, on 30 June 1993, by [section 16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 71(1)(b): amended, on 7 July 2014, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 71(1)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 71(2): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 71(2): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
@@ -7541,16 +7900,18 @@ but does not include—
 
 (3) Subsection (4) applies if the person subsequently receives the whole or any part of the redundancy payment or retirement payment within 52 weeks after the date the person's employment ceased.
 
-(4) The chief executive may recover from the person, under [section 86(1)](#DLM364809), any payment of the benefit—
+(4) This subsection applies to any payment of the benefit—
 
 - (a) which the person has received; and
 - (b) to which the person would not be entitled but for subsection (2).
 
+(5) A payment to which subsection (4) applies is a debt due to the Crown under [section 85A(b)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the person.
+
 <details><summary>Amendment history</summary>
 
 - Section 80BB: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80BB(4): amended, on 26 September 2002, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 80BB(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80BB(4): amended, on 7 July 2014, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 80BB(5): inserted, on 7 July 2014, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -7564,16 +7925,18 @@ but does not include—
 - (b) the person becomes entitled to receive a redundancy payment because his or her usual seasonal employment is made unavailable by the employer after the benefit commences; and
 - (c) the person receives the whole or any part of the redundancy payment within 52 weeks after the date the person's seasonal employment ceased.
 
-(2) The chief executive may, under [section 86(1)](#DLM364809), recover from a person referred to in subsection (1) any payment of the benefit—
+(2) This subsection applies to any payment of the benefit—
 
 - (a) which the person has received; and
 - (b) which is a payment to which the person would not have been entitled if the redundancy payment received had been taken into account in calculating the stand down period under [section 80BA](#DLM364384).
 
+(3) A payment to which subsection (2) applies is a debt due to the Crown under [section 85A(b)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the person.
+
 <details><summary>Amendment history</summary>
 
 - Section 80BC: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80BC(2): amended, on 26 September 2002, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 80BC(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80BC(2): amended, on 7 July 2014, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 80BC(3): inserted, on 7 July 2014, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -7845,7 +8208,7 @@ provided that for good cause the chief executive may, in the chief executive's d
 
 (5) If any instalment of any benefit, or any part of any instalment, is not collected within such time as the chief executive may specify, the authority to collect such instalment, or part, shall lapse and the amount of benefit so unpaid shall be forfeited unless the chief executive is satisfied in any particular case that there was good cause for not collecting that instalment or that part of the instalment.
 
-(6) If the chief executive is satisfied that an advance payment of a benefit would best meet the immediate needs of a beneficiary, the chief executive may, in the chief executive's discretion, on application by the beneficiary, make payment in advance of any number of instalments of the benefit, or part of it, not yet due, and the amount so paid in advance may be recovered under [section 86(1)](#DLM364809).
+(6) If the chief executive is satisfied that an advance payment of a benefit would best meet the immediate needs of a beneficiary, the chief executive may, in the chief executive's discretion, on application by the beneficiary, make payment in advance of any number of instalments of the benefit, or part of it, not yet due, and the amount so paid in advance is a debt due to the Crown under [section 85A(c)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the beneficiary.
 
 (6A) Despite subsection (3), if the immediate needs of the beneficiary relate to the supply of any goods or services to the beneficiary or a member of the beneficiary's family, the chief executive may pay the whole or any part of an advance payment of a benefit under subsection (6) to the supplier of the goods or services.
 
@@ -7922,7 +8285,7 @@ and every instalment of the benefit may be paid by the chief executive into such
 - Section 82(4): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 82(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(6): inserted, on 24 August 1979, by section 11 of the Social Security Amendment Act 1979 (1979 No 14).
-- Section 82(6): amended, on 26 September 2002, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 82(6): amended, on 7 July 2014, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 82(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(6): amended, on 17 September 1997, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 82(6): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
@@ -7999,6 +8362,51 @@ and every instalment of the benefit may be paid by the chief executive into such
 
 </details>
 
+<a id="DLM6201452"></a>
+
+#### 83AA Apportionment of benefit between spouses or partners: one is liable for proportion other obtained by fraud if that one knew, or ought to have known, about other's fraud
+
+(1) This section applies to the following situation:
+
+- (a) a benefit is apportioned under [section 83(1) or (2)](#DLM364464) between spouses or partners so that—
+  - (i) one proportion of the benefit (**proportion A**) is paid to one spouse or partner (**A**); and
+  - (ii) another proportion of the benefit (**proportion B**) is paid to the other spouse or partner (**B**); and
+  - (iii) the person entitled to the benefit, for the purposes of [section 83(1) and (2)](#DLM364464), is either A or B; and
+- (b) some or all of proportion A is—
+  - (i) an amount in excess of the amount to which A is by law entitled or to which A has no entitlement; and
+  - (ii) an amount obtained by fraud by A; and
+  - (iii) a debt referred to in [section 85A](#DLM364804) due to the Crown, and subject to recovery under [section 86(1)](#DLM364809), from A; and
+- (c) some or all of proportion B either is, or is not,—
+  - (i) an amount in excess of the amount to which B is by law entitled or to which B has no entitlement; and
+  - (ii) an amount obtained by fraud by B; and
+  - (iii) a debt referred to in [section 85A](#DLM364804) due to the Crown, and subject to recovery under [section 86(1)](#DLM364809), from B; and
+- (d) B either knew, or ought to have known (even if B did not know), of the fraud by A.
+
+(2) In the situation to which this section applies, B is jointly and severally liable for A's debt referred to in subsection (1)(b), and that amount is a debt referred to in [section 85A](#DLM364804) due to the Crown, and subject to recovery under [section 86(1)](#DLM364809), from B.
+
+(3) This section does not limit or affect any civil or criminal liability under any other law—
+
+- (a) of A for, or in respect of, the debt referred to in subsection (1)(b); or
+- (b) of B for, or in respect of, the debt referred to in subsection (1)(c).
+
+(4) An amount is obtained by fraud by a person (whether A or B) for the purposes of this section if the person—
+
+- (a) obtained that amount by fraud (and, for the purposes of this paragraph, **fraud** means that the person—
+  - (i) made any statement knowing it to be false in any material particular; or
+  - (ii) knowingly said or did anything or omitted to do or say anything for the purpose of misleading any officer concerned in the administration of this Act); or
+- (b) is convicted of a specified offence (as defined in [section 127A(5)](#DLM6203418)) in respect of obtaining that amount.
+
+(5) Subsection (4) does not limit—
+
+- (a) the generality of the references in subsection (1) to fraud; or
+- (b) the operation of [section 49](../2006/69-evidence-act-2006.md#DLM393644) (conviction as evidence in criminal proceedings) of the Evidence Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 83AA: inserted, on 7 July 2014, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+</details>
+
 <a id="DLM364481"></a>
 
 #### 83A Tax on benefits
@@ -8018,7 +8426,7 @@ and every instalment of the benefit may be paid by the chief executive into such
   - (iii) the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), be considered to be income of the person; or
   - (iv) the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), be considered to be income of the person.
 
-(5) If, as a result of the review, suspension, cancellation, or termination of an income-tested benefit, the chief executive determines that an amount for tax on the benefit has been paid in accordance with this section to the Commissioner in excess of the amount that is properly payable under this section, the chief executive may not recover the excess amount as a debt due to the Crown within the meaning of [section 85A](#DLM364804), but may recover that amount by—
+(5) If, as a result of the review, suspension, cancellation, or termination of an income-tested benefit, the chief executive determines that an amount for tax on the benefit has been paid in accordance with this section to the Commissioner in excess of the amount that is properly payable under this section, the chief executive may not recover the excess amount under [sections 85A](#DLM364804) and [86](#DLM364809), but may recover that amount by—
 
 - (a) making an adjustment to any amount subsequently payable to the Commissioner under subsection (2) in respect of the source deduction payments for that or any other benefit payable to that beneficiary; or
 - (b) making such other arrangements for its refund as are agreed with the Commissioner.
@@ -8042,6 +8450,7 @@ and every instalment of the benefit may be paid by the chief executive into such
 - Section 83A: inserted, on 15 April 2005, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 83A(4)(b)(iii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(4)(b)(iv): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(5): amended, on 7 July 2014, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 83A(6) **income-tested benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(6) **source deduction payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(6) **specified provision** paragraph (d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -8108,7 +8517,7 @@ The payment of a benefit under this Act shall not operate—
 
 <a id="DLM364804"></a>
 
-#### 85A Payments that are debts due to the Crown
+#### 85A Payments that are debts due to the Crown: general
 
 The following payments or other sums are debts due to the Crown:
 
@@ -8126,9 +8535,51 @@ The following payments or other sums are debts due to the Crown:
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 26 September 2002, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 85A heading: amended, on 7 July 2014, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 85A(f): amended, on 5 December 2013, by [section 15(5)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 85A(f): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 85A(f): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+
+</details>
+
+<a id="DLM6201469"></a>
+
+#### 85B Payments that are debts due to the Crown: examples
+
+(1) Debts referred to in [section 85A(a)](#DLM364804) (penalty) and (e) (debt due to the Crown) include a penalty under [section 86(2)](#DLM364809) (recovery of penalty from beneficiary who obtains by fraud amount in excess of entitlement).
+
+(2) Debts referred to in [section 85A(b)](#DLM364804) (conditional or provisional benefit that person is liable to repay) include the following:
+
+- (a) an amount directed to be repayable under [section 60H(6)(b)](#DLM362182) (voluntary unemployment or loss of employment through misconduct, etc):
+- (b) an amount the person granted a benefit is liable to repay under [section 61CC(2)(a)](#DLM362580) (granting of emergency benefits during epidemic in New Zealand), and to which [section 85A(b)](#DLM364857) applies in accordance with section 61CC(2)(b):
+- (c) an amount recoverable under [section 80BB(5)](#DLM364394) (delayed redundancy and retirement payments):
+- (d) an amount recoverable under [section 80BC(3)](#DLM364398) (seasonal workers made redundant after benefit commences):
+- (e) an amount the person participating in approved activities is liable to repay under [section 123B](#DLM365457) (effect of participation in certain activities on non-entitlement period).
+
+(3) Debts referred to in [section 85A(b)](#DLM364804) (conditional or provisional benefit that person is liable to repay) and (e) (debt due to the Crown) include the following:
+
+- (a) an amount recoverable under [section 68A(5)](#DLM363168) (special provisions applying to insurance payments):
+- (b) an amount recoverable under [section 71(1)(b)](#DLM363707) (special provisions where compensation or damages recoverable by applicant).
+
+(4) Debts referred to in [section 85A(e)](#DLM364496) (debt due to the Crown) include the following:
+
+- (a) an excess amount recoverable under [section 86(3)](#DLM364809) (recovery from spouse or partner who makes false statement to or otherwise misleads department of excess amount beneficiary obtained):
+- (b) an excess amount recoverable under [section 86(4)](#DLM364809) (recovery from estate of deceased beneficiary of excess amount beneficiary obtained):
+- (c) an excess amount recoverable under [section 86(5)](#DLM364809) (recovery from estate of beneficiary's deceased spouse or partner of excess amount beneficiary obtained):
+- (d) an excess amount recoverable under [section 86AA(5)](#DLM6203400) (recovery from spouse or partner of unapportioned excess amount beneficiary obtained by fraud).
+
+(5) Debts referred to in [section 85A(f)](#DLM364804) (overpayments under this Act) include the following:
+
+- (a) an amount recoverable under [section 86](#DLM364809) or [86AA](#DLM6203400) read (in the case of either section) together with section 124(2) and (2A):
+- (b) amounts recoverable under [section 86E(2)](#DLM364872) (deductions held in trust):
+- (c) an amount recoverable under [section 86I(3)](#DLM364884) (penalty for late deductions):
+- (d) an amount that regulations made under [section 132AC(1)(i)](#DLM366008) provide is a debt due to the Crown under [section 85A(f)](#DLM364804).
+
+(6) This section does not limit the generality of [section 85A](#DLM364804).
+
+<details><summary>Amendment history</summary>
+
+- Section 85B: inserted, on 7 July 2014, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -8136,15 +8587,39 @@ The following payments or other sums are debts due to the Crown:
 
 #### 86 Recovery of payments made in excess of authorised rates
 
-(1) The chief executive, in order to recover a debt referred to in [section 85A](#DLM364804), may—
+**Chief executive's duty to recover debt in section 85A**
 
-- (a) bring proceedings in the name of the chief executive; or
-- (b) deduct all or part of that debt from any amount payable to that person by the department as a benefit or a student allowance; or
-- (c) in the case of a debt referred to in [section 85A(d)](#DLM364804), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under [section 124(1)(d)](#DLM365476).
+(1) The chief executive is under a duty imposed by this subsection to take all reasonably practicable steps to recover a debt referred to in [section 85A](#DLM364804).
 
-(1A) Subsection (1) is subject to subsections (9A) and (9B), and to any regulations made under [section 132G](#DLM366032).
+(1A) Subsection (1) is subject to the following:
+
+- (a) subsections (9A) and (9B) (debts caused wholly or partly by errors to which debtors did not intentionally contribute):
+- (b) any regulations (providing for remittance or suspension of debt) made under [section 132G](#DLM366032):
+- (c) the debt falling within any 1 or more classes, descriptions, or kinds of debts specified in a written determination made by the chief executive for the purposes of this paragraph as debts that it is uneconomic to recover:
+- (d) the debt falling within any 1 or more classes, descriptions, or kinds of debts specified in a written authorisation given jointly by the Minister and by the Minister of Finance for public finance purposes generally as debts that are to be written off.
 
 (1B) Nothing in [section 94B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 or any rule of law relating to payment by or under mistake prevents recovery of a debt under subsection (1).
+
+(1BA) In performing the duty imposed by subsection (1), the chief executive—
+
+- (a) must determine from time to time the rate of recovery and method or methods of recovery to be used and, in doing so, must have regard to all relevant considerations, including, without limitation, any identified in directions under subsection (1BC); and
+- (b) may from time to time, if satisfied of the existence in the particular case of circumstances of a kind identified by directions under subsection (1BC), defer temporarily recovery of the debt.
+
+(1BB) The method or methods of recovery that the chief executive may determine is or are to be used are as follows:
+
+- (a) bring proceedings in the name of the chief executive:
+- (b) deduct all or part of that debt from any amount payable to that person by the department as a benefit or a student allowance:
+- (c) for a debt referred to in [section 85A(d)](#DLM364804) (recoverable special assistance money under an approved welfare programme), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under [section 124(1)(d)](#DLM365476).
+
+(1BC) The Minister must give to the chief executive, and ensure that there are in force (as from time to time amended or replaced) at all times on and after the commencement of the [Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md), directions for the purposes of subsection (1BA)(a) and (b), which, without limitation, may—
+
+- (a) identify for subsection (1BA)(a) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in [section 85A](#DLM364804):
+- (b) identify for subsection (1BA)(b) different kinds of circumstances for different kinds of debts referred to in [section 85A](#DLM364804).
+
+(1BD) Directions under subsection (1BC)—
+
+- (a) must as soon as practicable after they are given be published by the Minister in the *Gazette*, and are not legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); but
+- (b) are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under section 41 of that Act.
 
 (1C) *\[Repealed\]*
 
@@ -8153,6 +8628,8 @@ The following payments or other sums are debts due to the Crown:
 (1E) *\[Repealed\]*
 
 (1F) *\[Repealed\]*
+
+**Recovery of penalty from beneficiary who obtains by fraud amount in excess of entitlement**
 
 (2) Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess. Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her. Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under [section 124(1)(d)](#DLM365476) or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and may be recovered as a debt due to the Crown at the suit of the chief executive.
 
@@ -8169,11 +8646,24 @@ The following payments or other sums are debts due to the Crown:
 
 (2C) In subsection (2), a person shall be considered to have obtained a payment or credit or advance by fraud if that person has made any statement knowing it to be false in any material particular, or has knowingly said or done anything or omitted to do or say anything for the purpose of misleading any officer concerned in the administration of this Act, for the purpose of obtaining a payment or credit or advance under this Act, as a result of which that person received that payment or credit or advance.
 
-(3) If, in the opinion of the chief executive, the spouse or partner of any beneficiary makes any false statement to or otherwise misleads any officer engaged in the administration of this Act, in relation to his or her income or other personal circumstances, as a result of which the benefit or an instalment of benefit is paid in excess of the amount to which the beneficiary is by law entitled, the amount so paid in excess may be recovered from that spouse or partner as a debt due to the Crown at the suit of the chief executive, or the excess payment may be recovered by way of deduction from any instalments of any benefit or student allowance thereafter becoming payable to that spouse or partner.
+**Recovery from spouse or partner who makes false statement to or otherwise misleads department of excess amount beneficiary obtained**
 
-(4) If on the death of any beneficiary he is found to have been disqualified for any reason, including the receipt of any income or the possession of any property, from obtaining the benefit granted to him or from obtaining a benefit of the amount granted to him, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he was by law entitled shall constitute a debt owing to the Crown by the estate of the beneficiary, and may be recovered accordingly at the suit of the chief executive.
+(3) If, in the opinion of the chief executive, the spouse or partner of any beneficiary makes any false statement to or otherwise misleads any officer engaged in the administration of this Act, in relation to any matter, as a result of which the benefit or an instalment of benefit is paid in excess of the amount to which the beneficiary is by law entitled, the amount so paid in excess may be recovered from that spouse or partner as a debt due to the Crown at the suit of the chief executive, or the excess payment may be recovered by way of deduction from any instalments of any benefit or student allowance thereafter becoming payable to that spouse or partner.
 
-(5) If on the death of the spouse or partner of any beneficiary it is found that for any reason, including the receipt of any income or the possession of any property by the deceased during her or his lifetime, the beneficiary has been granted a benefit to which he or she was not by law entitled or has been granted a benefit of an amount to which he or she was not by law entitled, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he or she was by law entitled shall constitute a debt owing to the Crown by the estate of the spouse or partner, and may be recovered accordingly at the suit of the chief executive.
+(3A) Subsection (3) enables recovery from the spouse or partner on the basis that he or she is jointly and severally liable, and therefore does not limit or affect—
+
+- (a) recovery under [section 85A(e) or (f)](#DLM364804) and subsection (1) of this section from the beneficiary of the excess amount recoverable under subsection (3) from the beneficiary's spouse or partner; or
+- (b) any other civil or criminal liability of the beneficiary, under any other laws, in respect of that excess amount.
+
+**Recovery from estate of deceased beneficiary of excess amount beneficiary obtained**
+
+(4) If on the death of any beneficiary he is found to have been disqualified for any reason, including the receipt of any income or the possession of any property, from obtaining the benefit granted to him or from obtaining a benefit of the amount granted to him, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he was by law entitled shall constitute a debt due to the Crown by the estate of the beneficiary, and may be recovered accordingly at the suit of the chief executive.
+
+**Recovery from estate of beneficiary's deceased spouse or partner of excess amount beneficiary obtained**
+
+(5) If on the death of the spouse or partner of any beneficiary it is found that for any reason, including the receipt of any income or the possession of any property by the deceased during her or his lifetime, the beneficiary has been granted a benefit to which he or she was not by law entitled or has been granted a benefit of an amount to which he or she was not by law entitled, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he or she was by law entitled shall constitute a debt due to the Crown by the estate of the spouse or partner, and may be recovered accordingly at the suit of the chief executive.
+
+**Making, notice, and review of assessment of amount under subsection (4) or (5)**
 
 (6) For the purpose of determining for the purposes of subsection (4) or subsection (5) the total amount paid to a beneficiary by way of benefit in excess of the amount (if any) to which he or she was by law entitled, any property that was in the possession of the beneficiary or of the spouse or partner of the beneficiary at his or her death shall, unless in proceedings for the recovery of that excess (but subject to any decision by a District Court in any application under subsection (7)) the contrary is proved, be deemed to have been in his or her possession on such date as the chief executive determines, being not earlier than the date on which the benefit was first granted.
 
@@ -8187,6 +8677,8 @@ The following payments or other sums are debts due to the Crown:
 - (d) in determining the application, the court shall accept any date determined by the chief executive for the purposes of subsection (6) as the date on which any property was in the possession of the deceased, unless the court is satisfied from the evidence produced that some other date should be fixed.
 
 (9) In determining any such application, the court may either confirm or cancel the assessment or increase or reduce the amount thereof or make such order as it considers just and equitable in the circumstances.
+
+**Debts caused wholly or partly by errors to which debtors did not intentionally contribute**
 
 (9A) The chief executive may not recover any sum comprising that part of a debt that was caused wholly or partly by an error to which the debtor did not intentionally contribute if—
 
@@ -8203,19 +8695,32 @@ The following payments or other sums are debts due to the Crown:
   - (iii) any other erroneous act or omission of an officer of the department; but
 - (b) does not include the simple act of making a payment to which the recipient is not entitled if that act is not caused, wholly or partly, by any erroneous act or omission of an officer of the department.
 
+**Approved welfare programmes: special assistance payments**
+
+(9C) This section and [section 86AA](#DLM6203400) apply, in accordance with [section 124(2A)](#DLM365476), to a payment to which section 124(2) applies—
+
+- (a) as if it were made by way of benefit under [Parts 1A to 1P](#DLM5468363); and
+- (b) as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under [section 124(2A)(b)](#DLM365476).
+
 (10) *\[Repealed\]*
 
 1938 No 7 ss 71, 75(1)(b), (2)
 
 <details><summary>Amendment history</summary>
 
-- Section 86(1): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(1A): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1) heading: inserted, on 7 July 2014, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(1): replaced, on 7 July 2014, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(1A): replaced, on 7 July 2014, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1B): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1BA): inserted, on 7 July 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(1BB): inserted, on 7 July 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(1BC): inserted, on 7 July 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(1BD): inserted, on 7 July 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1C): repealed, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1D): repealed, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1E): repealed, on 30 April 2007, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1F): repealed, on 30 April 2007, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(2) heading: inserted, on 7 July 2014, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(2): replaced, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2): amended, on 5 December 2013, by [section 15(6)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 86(2): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -8230,15 +8735,23 @@ The following payments or other sums are debts due to the Crown:
 - Section 86(2B): inserted, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2B): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2C): inserted, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(3) heading: inserted, on 7 July 2014, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(3): amended, on 7 July 2014, by [section 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 86(3): amended, on 23 June 1987, by [section 2(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 86(3A): inserted, on 7 July 2014, by [section 10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(4) heading: inserted, on 7 July 2014, by [section 10(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(4): amended, on 7 July 2014, by [section 10(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(4): amended, on 23 June 1987, by [section 2(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 86(5) heading: inserted, on 7 July 2014, by [section 10(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(5): amended, on 7 July 2014, by [section 10(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(5): amended, on 23 June 1987, by [section 2(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 86(6) heading: inserted, on 7 July 2014, by [section 10(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(6): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -8246,9 +8759,56 @@ The following payments or other sums are debts due to the Crown:
 - Section 86(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 86(8)(d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86(9A) heading: inserted, on 7 July 2014, by [section 10(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(9A): replaced, on 26 September 2002, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(9B): inserted, on 26 September 2002, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(9C) heading: inserted, on 7 July 2014, by [section 10(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(9C): inserted, on 7 July 2014, by [section 10(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(10): repealed, on 1 April 1991, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+
+</details>
+
+<a id="DLM6203400"></a>
+
+#### 86AA Recovery from spouse or partner of unapportioned excess amount beneficiary obtained by fraud
+
+(1) **Beneficiary**, in this section, means a person—
+
+- (a) who has obtained any payment, or received any credit or advance, referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled or to which he or she has no entitlement; and
+- (b) who, in the chief executive's opinion, obtained that payment or credit or advance in excess by fraud.
+
+(2) An amount is obtained by fraud by a person for the purposes of subsection (1) if the person—
+
+- (a) obtained that amount by fraud (and, for the purposes of this paragraph, **fraud** means that the person—
+  - (i) made any statement knowing it to be false in any material particular; or
+  - (ii) knowingly said or did anything or omitted to do or say anything for the purpose of misleading any officer concerned in the administration of this Act); or
+- (b) is convicted of a specified offence (as defined in [section 127A(5)](#DLM6203418)) in respect of obtaining that amount.
+
+(3) Subsection (1) does not limit—
+
+- (a) the generality of the references in subsection (1) to fraud; or
+- (b) the operation of [section 49](../2006/69-evidence-act-2006.md#DLM393644) (conviction as evidence in criminal proceedings) of the Evidence Act 2006.
+
+(4) Subsection (5) does not apply to the beneficiary's spouse or partner unless none of the amount in excess has been apportioned to him or her under [section 83(1) or (2)](#DLM364464) and, in the chief executive's opinion, the spouse or partner—
+
+- (a) knowingly benefited directly or indirectly from the beneficiary's fraud; or
+- (b) ought to have known (even if the spouse or partner did not know) that the spouse or partner was benefiting directly or indirectly from the beneficiary's fraud.
+
+(5) The amount in excess that the beneficiary obtained by the beneficiary's fraud is a debt due to the Crown under [section 85A(e) or (f)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809), from the spouse or partner.
+
+(6) Subsection (5) enables recovery from the spouse or partner on the basis that he or she is jointly and severally liable, and therefore does not limit or affect—
+
+- (a) recovery under [sections 85A(e) or (f)](#DLM364804) and [86(1)](#DLM364809) from the beneficiary of the excess amount recoverable under subsection (5) from the beneficiary's spouse or partner; or
+- (b) any other civil or criminal liability of the beneficiary, under any other laws, in respect of that excess amount.
+
+(7) [Section 86(2)](#DLM364809) and this section apply, in accordance with [section 124(2A)](#DLM365476), to a payment to which section 124(2) applies—
+
+- (a) as if it were made by way of benefit under [Parts 1A to 1P](#DLM5468363); and
+- (b) as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under [section 124(2A)(b)](#DLM365476).
+
+<details><summary>Amendment history</summary>
+
+- Section 86AA: inserted, on 7 July 2014, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -8256,7 +8816,7 @@ The following payments or other sums are debts due to the Crown:
 
 #### 86A Deduction notices for debt
 
-(1) Where any amount of money may be recovered from any person as a debt due to the Crown under this Act (including, subject to [section 86(2B)](#DLM364809), any penalty under [section 86(2)](#DLM364809)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
+(1) If an amount of money that is a debt due to the Crown referred to in [section 85A](#DLM364804) and that is subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A) (including, subject to [section 86(2B)](#DLM364809), any penalty under [section 86(2)](#DLM364809)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
 
 - (a) on his or her or its own account; or
 - (b) as an agent; or
@@ -8274,7 +8834,7 @@ to the person from whom that money may be recovered as a debt due to the Crown (
 - (a) any amount that may be recovered as a debt due to the Crown under [section 27X](#DLM361553) (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991):
 - (b) any amount of maintenance debt (within the meaning of section [61CA](#DLM362565)).
 
-(2) The chief executive shall not issue a deduction notice under subsection (1) unless the chief executive has taken all reasonable steps to recover the debt, but nothing in this subsection shall require the chief executive to take proceedings in any court to recover the debt before issuing a deduction notice.
+(2) The chief executive shall not issue a deduction notice under subsection (1) unless the chief executive has taken some other reasonably practicable steps to recover the debt, but nothing in this subsection shall require the chief executive to take proceedings in any court to recover the debt before issuing a deduction notice.
 
 (3) The chief executive shall specify in the deduction notice—
 
@@ -8293,13 +8853,14 @@ to the person from whom that money may be recovered as a debt due to the Crown (
 <details><summary>Amendment history</summary>
 
 - Section 86A: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86A(1): amended, on 7 July 2014, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86A(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86A(1): amended, on 17 September 1997, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): inserted, on 17 September 1997, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 - Section 86A(1B): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 86A(1B): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 86A(1C): inserted, on 17 September 1997, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 86A(2): amended, on 7 July 2014, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86A(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86A(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -8323,11 +8884,12 @@ Where a debtor is employed within a department (within the meaning of the [State
 
 #### 86C Discharge of debt
 
-Where a person to whom a deduction notice has been issued deducts, pursuant to the notice, any money payable to a debtor, the debtor is, to the extent of the amount deducted, discharged from his or her debt due to the Crown under [section 86](#DLM364809).
+Where a person to whom a deduction notice has been issued deducts, pursuant to the notice, any money payable to a debtor, the debtor is, to the extent of the amount deducted, discharged from his or her debt due to the Crown under [section 86(1)](#DLM364809).
 
 <details><summary>Amendment history</summary>
 
 - Section 86C: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86C: amended, on 7 July 2014, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -8362,14 +8924,21 @@ is deemed to be money that is on deposit with a bank to the credit of the debtor
 
 #### 86E Deductions held in trust
 
-Any person who makes a deduction pursuant to a deduction notice shall be deemed to be acting—
+(1) Any person who makes a deduction pursuant to a deduction notice shall be deemed to be acting—
 
 - (a) on the authority of the debtor and any other person concerned; and neither the debtor nor that person shall have any claim against the person making the deduction, or the Crown, in respect of that deduction; and
-- (b) on behalf of the Crown; and, without prejudice to any other remedies against the debtor or any other person, any amounts deducted shall be held in trust for the Crown and shall be recoverable under [section 86](#DLM364809) as if it were money payable under a benefit to which the person who made the deduction was not entitled.
+- (b) on behalf of the Crown.
+
+(2) Any amounts deducted must be held in trust for the Crown, and are debts due to the Crown under [section 85A(f)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the person who makes the deductions, as if the amounts were money payable under a benefit to which the person who made the deduction was not entitled.
+
+(3) Any holding and recovery in accordance with subsection (2) is without prejudice to any other remedies against the debtor or any other person.
 
 <details><summary>Amendment history</summary>
 
 - Section 86E: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86E(1)(b): amended, on 7 July 2014, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86E(2): inserted, on 7 July 2014, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86E(3): inserted, on 7 July 2014, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -8443,12 +9012,13 @@ that person shall be liable to pay to the department a penalty calculated as fol
 
 (2) Where any penalty is payable by any person under subsection (1), the chief executive, in his or her discretion, may remit the whole or part of that penalty where he or she is satisfied that the failure to make the deduction or make the payment was due to circumstances reasonably beyond the person's control, or that in all circumstances, the imposition of that penalty would be inequitable; and, where the debtor has already paid any penalty under this section, the chief executive may refund any excess.
 
-(3) An amount payable to the department under subsection (1) may be recovered under [section 86](#DLM364809) as if it were money payable under a benefit to which the person was not entitled.
+(3) An amount payable to the department under subsection (1) is a debt due to the Crown under [section 85A(f)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the person as if it were money payable under a benefit to which the person was not entitled.
 
 <details><summary>Amendment history</summary>
 
 - Section 86I: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86I(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86I(3): amended, on 7 July 2014, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -10264,7 +10834,7 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 
 (6) If the person is still entitled to the benefit at the end of the period of satisfactory participation or non-entitlement (as the case may be), payment of the benefit is no longer subject to the condition in subsection (4).
 
-(7) Any amount the person is liable to repay under this section may be recovered by the chief executive under [section 86(1)](#DLM364809).
+(7) Any amount the person is liable to repay under this section is a debt due to the Crown under [section 85A(b)](#DLM364804), and subject to recovery under [section 86(1)](#DLM364809) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 <details><summary>Amendment history</summary>
 
@@ -10278,7 +10848,7 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 - Section 123B(5)(a): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 123B(5)(b): amended, on 15 July 2013, by [section 98(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123B(5)(b): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 123B(7): amended, on 26 September 2002, by[section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 123B(7): amended, on 7 July 2014, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -10500,7 +11070,7 @@ The chief executive may do either or both of the following things:
   - (ii) the spouse or partner of the person made a false statement to or otherwise misled an officer engaged in the administration of this Act, in relation to his or her income or other personal circumstances; and
 - (b) as a result, it exceeded the amount (if any) that, in the chief executive's opinion, would otherwise have been paid.
 
-(2A) [Sections 81](#DLM364431) and [86](#DLM364809), as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
+(2A) [Sections 81](#DLM364431), [86](#DLM364809), and [86AA](#DLM6203400), as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
 
 - (a) as if it were made by way of benefit under [Parts 1A to 1P](#DLM1001030); and
 - (b) as if the person to whom it was made were a beneficiary entitled to a benefit of the amount (if any) that, in the chief executive's opinion, would have been payable if (as the case may be)—
@@ -10540,6 +11110,7 @@ The chief executive may do either or both of the following things:
 - Section 124(2): replaced, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2)(a)(ii): amended, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(2A): inserted, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
+- Section 124(2A): amended, on 7 July 2014, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 124(2A)(a): amended, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(3): repealed, on 1 November 1976, by section 34(3) of the Social Security Amendment Act 1976 (1976 No 40).
 - Section 124(4): repealed, on 5 November 1976, by [section 28(3)(a)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437145) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).
@@ -11005,7 +11576,7 @@ to anything done, before 31 December 2001, which—
 
 <a id="DLM365851"></a>
 
-#### 127 Offences
+#### 127 Offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits
 
 Every person who makes any statement knowing it to be false in any material particular, or who wilfully does or says anything or omits to do or say anything for the purpose of misleading or attempting to mislead any officer concerned in the administration of this Act or any other person whomsoever, for the purpose of receiving or continuing to receive (for himself or for any other person), or which results in himself or any other person receiving or continuing to receive—
 
@@ -11021,6 +11592,7 @@ commits an offence and shall be liable on conviction to imprisonment for a term 
 <details><summary>Amendment history</summary>
 
 - Section 127: replaced, on 20 October 1972, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 127 heading: amended, on 7 July 2014, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 127: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 127: amended, on 30 June 1993, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127: amended, on 23 December 1977, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
@@ -11034,6 +11606,55 @@ commits an offence and shall be liable on conviction to imprisonment for a term 
 - Section 127(d): inserted, on 30 June 1993, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127(e): replaced, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 127(f): inserted, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+</details>
+
+<a id="DLM6203418"></a>
+
+#### 127A Offences: spouse or partner benefiting from excess amount knowing, or being reckless about whether, it is obtained by beneficiary's fraud
+
+(1) A person (the **spouse or partner**) commits an offence who—
+
+- (a) is a spouse or partner of a person (the **beneficiary**) who obtains an excess amount by fraud; and
+- (b) benefits directly or indirectly from the amount or a part of it knowing that, or being reckless about whether, the amount or part is an amount or part—
+  - (i) in excess of the amount to which the beneficiary is by law entitled or to which the beneficiary has no entitlement; and
+  - (ii) obtained by the beneficiary by fraud.
+
+(2) Subsection (1)(b) applies to the amount or part even if the spouse or partner—
+
+- (a) does not benefit from it knowingly; and
+- (b) does not know at all or exactly its value; and
+- (c) does not know, or (as the case requires) is not reckless about, the precise way in which it was obtained by the beneficiary by fraud.
+
+(3) The beneficiary obtains an excess amount for the purposes of subsection (1) if the beneficiary obtains any payment, or receives any credit or advance, referred to in [section 85A](#DLM364804) in excess of the amount to which the beneficiary is by law entitled or to which the beneficiary has no entitlement.
+
+(4) The excess amount is obtained by the beneficiary by fraud for the purposes of subsection (1) if—
+
+- (a) the beneficiary obtained that amount by fraud (as defined in [sections 83AA(4)(a)](#DLM6201452) and [86AA(2)(a)](#DLM6203400)); or
+- (b) the beneficiary is convicted of a specified offence in respect of obtaining that amount.
+
+(5) **Specified offence**, in subsection (4)(b), means an offence against [section 127](#DLM365851) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits) of this Act, or an offence against all or any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
+
+- (a) [section 228](../1961/43-crimes-act-1961.md#DLM330230) (dishonestly taking or using document):
+- (b) [sections 240](../1961/43-crimes-act-1961.md#DLM330275) and [241](../1961/43-crimes-act-1961.md#DLM330283) (obtaining by deception or causing loss by deception):
+- (c) [section 256(1) and (2)](../1961/43-crimes-act-1961.md#DLM330444) (forgery):
+- (d) [section 257](../1961/43-crimes-act-1961.md#DLM330446) (using forged documents):
+- (e) [section 258](../1961/43-crimes-act-1961.md#DLM330458) (altering, concealing, destroying, or reproducing documents with intent to deceive):
+- (f) section 259 (using altered or reproduced document with intent to deceive).
+
+(6) Subsections (4) and (5) do not limit—
+
+- (a) the generality of the references in subsection (1) to fraud; or
+- (b) the operation of [section 49](../2006/69-evidence-act-2006.md#DLM393644) (conviction as evidence in criminal proceedings) of the Evidence Act 2006.
+
+(7) A person who commits an offence under subsection (1) is liable on conviction to a penalty that is either or both:
+
+- (a) imprisonment for a term not exceeding 12 months:
+- (b) a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 127A: inserted, on 7 July 2014, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -11482,7 +12103,7 @@ Without limiting the general power to make regulations conferred by [section 132
 
 (1) The Governor-General may, from time to time, by Order in Council, make regulations requiring or permitting—
 
-- (a) the recovery of amounts recoverable under [section 86(1) to (1B) and (3) to (5)](#DLM364809) to be suspended; or
+- (a) the recovery of amounts recoverable under [sections 86(1) to (1B) and (3) to (5)](#DLM364809) and [86AA](#DLM6203400) to be suspended; or
 - (b) those amounts to be remitted.
 
 (2) Regulations under subsection (1) may require or permit the suspension of recovery of amounts, or the remission of amounts,—
@@ -11503,6 +12124,7 @@ Without limiting the general power to make regulations conferred by [section 132
 <details><summary>Amendment history</summary>
 
 - Section 132G: inserted, on 26 September 2002, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 132G(1)(a): amended, on 7 July 2014, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -12220,17 +12842,14 @@ In this Part, **date of means assessment** means,—
 
 #### 151 Conjugal status for purpose of means assessment
 
-(1) The chief executive's discretion under [section 63](#DLM363101) to regard certain people as married, or as single, and to determine the date on which they may be so regarded, applies for the purposes of this Part to a resident assessed as requiring care as if the resident were an applicant for a benefit.
-
-(2) The chief executive may not determine that, for the purposes of this Part, a person is single by reason only that the person or his or her spouse or partner—
+The chief executive cannot under [section 63](#DLM363101) determine that, for the purposes of this Part, a person is single by reason only that the person or his or her spouse or partner—
 
 - (a) is a resident assessed as requiring care; or
 - (b) has become unable to affirm his or her marriage or civil union.
 
 <details><summary>Amendment history</summary>
 
-- Section 151: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 151(1): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 151: replaced, on 7 July 2014, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 </details>
 
@@ -14629,7 +15248,15 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 </details>
 
-### Social Security Amendment Act 2001
+<a id="DLM6204894"></a>
+
+## Part 1 Social Security Amendment Act 2001
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 Part 1 heading: inserted, on 7 July 2014, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+</details>
 
 <a id="DLM5502379"></a>
 
@@ -14654,7 +15281,15 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 (4) In this clause, **former section** means a section of this Act as it was before 1 July 2001.
 
-### Social Security (Benefit Categories and Work Focus) Amendment Act 2013
+<a id="DLM6204896"></a>
+
+## Part 2 Social Security (Benefit Categories and Work Focus) Amendment Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 Part 2 heading: inserted, on 7 July 2014, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+</details>
 
 <a id="DLM5502382"></a>
 
@@ -15173,6 +15808,77 @@ Nothing in [section 74AA(1)(c)](#DLM363796) (as replaced on 15 July 2013) applie
 - (c) provide for any other matter necessary for either or both of the purposes in subclause (1)(a) and (b).
 
 (4) No regulations made under this clause may be made, or continue in force, after the close of 14 July 2016.
+
+<a id="DLM6204898"></a>
+
+## Part 3 Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 Part 3: inserted, on 7 July 2014, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+</details>
+
+<a id="DLM6204812"></a>
+
+#### 18 Certain review and appeal amendments apply to decisions made before commencement
+
+(1) The following provisions apply to decisions made before the commencement of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014:
+
+- (a) rows 1 and 2 of the table in [section 10A(1)](#DLM360761) (as inserted by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014):
+- (b) [section 12J(1) to (7) and (15) to (17)](#DLM360964) (as inserted by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of that Act).
+
+(2) Subclause (1) does not limit or affect the application of [sections 10A(1)](#DLM360761) and [12J](#DLM360964) of the principal Act (as so inserted) to decisions made after that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 18: inserted, on 7 July 2014, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+</details>
+
+<a id="DLM6204813"></a>
+
+#### 19 Amendments generally apply in respect of excess amounts obtained or received before or after commencement
+
+(1) Every enactment that is amended or inserted by the [Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md), and that is not specified in subclause (3), applies to, or in respect of, an amount that a person has obtained or received—
+
+- (a) in excess of the amount to which the person is by law entitled or to which the person has no entitlement; and
+- (b) before or after the commencement of that Act.
+
+(2) Every enactment specified in subclause (3) applies only to, or in respect of, an amount that a person has obtained or received—
+
+- (a) in excess of the amount to which the person is by law entitled or to which the person has no entitlement; and
+- (b) after that commencement.
+
+(3) The following enactments apply only to, or in respect of, an amount of the kind specified in subclause (2):
+
+- (a) [section 83AA](#DLM6201452) as inserted by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of that Act:
+- (b) [section 86(3) and (3A)](#DLM364809) as amended or inserted by section 10(5) and (6) of that Act:
+- (c) [section 86AA](#DLM6203400) as inserted by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of that Act:
+- (d) [section 127A](#DLM6203418) as inserted by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 19: inserted, on 7 July 2014, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+</details>
+
+<a id="DLM6204814"></a>
+
+#### 20 Amendment, review, or replacement of existing debt-recovery decisions or determinations
+
+(1) This clause applies to a decision or determination that is in force immediately before the commencement of the [Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) and that relates to either or both of the rate and method of recovery of an amount that a person has obtained or received—
+
+- (a) in excess of the amount to which the person is by law entitled or to which the person has no entitlement; and
+- (b) before that commencement.
+
+(2) The decision or determination is not required by [section 86(1BA)](#DLM364809) (as inserted by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014) to be amended, reviewed, or replaced until the chief executive determines as soon as is reasonably practicable after that commencement to amend, review, or replace it under that section (as so inserted).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 20: inserted, on 7 July 2014, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+</details>
 
 **Social Security Amendment Act 1972**
 
@@ -16191,6 +16897,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) (LI 2014/154)
+
+[Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) (2014 No 21)
 
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md), [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
 
