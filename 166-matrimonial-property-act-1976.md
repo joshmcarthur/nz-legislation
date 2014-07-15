@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2014-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 15 July 2014
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -3070,15 +3070,17 @@ Where application is made to the court for any order under any provision of this
 - (a) must be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) must be paid by 1 or more of the parties to the proceedings as ordered by the court.
 
-(3) However, if the court thinks it proper, the court may order that the fees and expenses be paid out of public money appropriated by Parliament for the purpose.
+(3) *\[Repealed\]*
 
-(4) If the Crown pays the amount payable under subsection (2)(b), the amount is a debt due to the Crown by the party or parties ordered to pay it and, if that party or those parties do not pay that amount, the Crown may recover it by order of the court in the same manner as a judgment of that court.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 1 February 2002, by [section 41](../2001/5-property-relationships-amendment-act-2001.md#DLM87259) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 37A(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 37A(2)(a): replaced, on 31 March 2014, by [section 5](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617409) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
+- Section 37A(3): repealed, on 15 July 2014, by [section 4](../2013/48-property-relationships-amendment-act-2013.md#DLM5301308) of the Property (Relationships) Amendment Act 2013 (2013 No 48).
+- Section 37A(4): repealed, on 15 July 2014, by [section 4](../2013/48-property-relationships-amendment-act-2013.md#DLM5301308) of the Property (Relationships) Amendment Act 2013 (2013 No 48).
 
 </details>
 
@@ -5040,6 +5042,37 @@ The death of a spouse or de facto partner does not affect the validity or effect
 
 </details>
 
+**Property (Relationships) Amendment Act 2013**
+
+2013-07-15
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Property (Relationships) Amendment Act 2013](../2013/48-property-relationships-amendment-act-2013.md#DLM5301304).
+
+#### 2 Commencement
+
+(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
+
+(2) If any provision of this Act has not earlier been brought into force under subsection (1), it comes into force on the day that is 1 year after the date on which this Act receives the Royal assent.
+
+#### 3 Principal Act
+
+This Act amends the Property (Relationships) Act 1976 (the **principal Act**).
+
+#### 5 Transitional provisions relating to reimbursement of costs of court-appointed counsel
+
+(1) Section 37A(3) and (4) of the principal Act, as in force before the commencement of section 4 of this Act, continue to apply to proceedings commenced before the commencement of section 4.
+
+(2) This subsection applies to—
+
+- (a) any order made under section 37A(3) of the principal Act as in force before the commencement of section 4, but only if, before that commencement, no steps had been taken to enforce that order; and
+- (b) any order made, after that commencement, under section 37A(3) of the principal Act as continued by subsection (1).
+
+(3) Despite subsection (1), in relation to any orders to which subsection (2) applies, section 37A(4) of the principal Act, as continued by subsection (1), must be read as if for the words “by order of the court in the same manner as a judgment of that court” there were substituted the words “in the same manner as a judgment of the court”.
+
 **Reprints notes**
 
 ### 1 General
@@ -5057,6 +5090,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Property (Relationships) Amendment Act (No 2) 2013](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617403) (2013 No 82)
+
+[Property (Relationships) Amendment Act 2013](../2013/48-property-relationships-amendment-act-2013.md#DLM5301304) (2013 No 48)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
