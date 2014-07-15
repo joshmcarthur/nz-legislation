@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Social Security (Exemptions under Section 105) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2014-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 15 July 2014
 
 **Former title:** Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998
 
@@ -24,9 +24,9 @@ At Wellington this 14th day of September 1998
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Social Development.
 
@@ -105,7 +105,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) A person to whom [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her obligations under section 60Q, on a ground specified in subclause (2).
 
-(1A) A person receiving a supported living payment under section 40B or 40D of the Act to whom [section 60Q(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies by virtue of section 40F or 40H of the Act may apply for an exemption from his or her obligations under section 60Q(3) of the Act on any ground listed in subclause (2).
+(1A) A person receiving a supported living payment under [section 40B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [40D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to whom [section 60Q(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies by virtue of [section 40F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [40H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act may apply for an exemption from his or her obligations under section 60Q(3) of the Act on any ground listed in subclause (2).
 
 (2) A person described in subclause (1) or (1A) may be granted an exemption from some or all of his or her obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the grounds that—
 
@@ -125,7 +125,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
   - (iii) conditions of release on bail under any enactment; or
   - (iv) any other sentence or order imposed by a court.
 
-(3) Nothing in this regulation limits or affects clause 12 of Schedule 32 of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work preparation obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)).
+(3) Nothing in this regulation limits or affects clause 12 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work preparation obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)).
 
 <details><summary>Amendment history</summary>
 
@@ -173,7 +173,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) the person is living in temporary accommodation (for example, a refuge) while seeking a more permanent accommodation:
 - (b) the exemption is required to allow the person to help any children who are in the person's care to adjust to the new family situation.
 
-(4) Nothing in this regulation limits or affects clause 12 of Schedule 32 of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work test obligations).
+(4) Nothing in this regulation limits or affects clause 12 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work test obligations).
 
 <details><summary>Amendment history</summary>
 
@@ -209,7 +209,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 - (a) it would be unreasonable to expect the person to undertake employment because—
   - (i) the person is the principal caregiver of a dependent child or foster child with special needs whose welfare would be unduly harmed if the person attended employment or training, and for whom satisfactory alternative care arrangements are not available, or are unable to be made, by the caregiver; or
-  - (ii) the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of the Act; or
+  - (ii) the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under [section 40B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; or
   - (iii) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
 - (b) the person is caring on a full-time basis for a person with a sickness, injury, or disability of a kind that requires that person to be cared for full-time; or
 - (caa) the person is engaged in full-time study of a kind approved by the chief executive; or
@@ -223,7 +223,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
   - (i) at least 27 weeks pregnant; or
   - (ii) less than 27 weeks pregnant, if the chief executive is satisfied that the person is suffering from complications arising from the pregnancy; or
 - (f) *\[Revoked\]*
-- (g) the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act.
+- (g) the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in [section 88B(1)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
 (3) In determining whether to grant an exemption from some or all of a person's work test obligations on the ground that subclause (2)(c)(ii) applies to the person, the chief executive may consider, among other things, whether—
 
@@ -281,10 +281,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) there are particular needs or reasons that prevent the child from attending school (for example, the child has special needs or has been excluded or expelled from school):
 - (b) there are other mitigating circumstances involved (for example, home schooling is a reasonable option because the nearest school is a significant distance away).
 
-(4) The replacement or revocation of subclause (2)(d) and (e) on or, as the case may be, immediately after, the beginning of 15 July 2013 (by [regulation 8(4) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013) does not limit or affect a deemed work test obligations deferral under section 88I, and either of the following clauses of Schedule 32, of the Act:
-
-- (a) clause 2(15) (transfer from DPBs for solo parents and widows' benefits to sole parent support or jobseeker support on 15 July 2013):
-- (b) clause 10(11) (transfer from DPBs for women alone to jobseeker support on 15 July 2013).
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -296,7 +293,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 6(2)(b): revoked, on 15 October 2012, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 - Regulation 6(2)(d): replaced, on 15 July 2013, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 6(2)(e): revoked, on 15 July 2013, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
-- Regulation 6(4): inserted, on 15 July 2013, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 6(4): revoked, on 15 July 2014, by [regulation 8(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
 
@@ -308,11 +305,11 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (2) A person described in subclause (1) may be granted an exemption from some or all of his or her work test obligations on the grounds that—
 
-- (aaa) it would be unreasonable to expect the person to undertake employment because the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of the Act; or
+- (aaa) it would be unreasonable to expect the person to undertake employment because the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under [section 40B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; or
 - (aab) the person is—
   - (i) at least 27 weeks pregnant; or
   - (ii) less than 27 weeks pregnant, if the chief executive is satisfied that the person is suffering from complications arising from the pregnancy; or
-- (aac) the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act; or
+- (aac) the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in [section 88B(1)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; or
 - (a) the person is engaged in full-time study at a level higher than NCEA level 3 on the National Qualifications Framework developed by the New Zealand Qualifications Authority under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
 - (b) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
 - (ba) the person is engaged in full-time study of a kind approved by the chief executive; or
@@ -356,8 +353,8 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 (2) A person referred to in subclause (1) may be granted an exemption from some or all of his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the ground that—
 
 - (a) the person has recently changed his or her living circumstances because of family violence and needs time to adjust to the change; or
-- (b) the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of the Act; or
-- (c) the person would meet the criteria (except for his or her age) for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act; or
+- (b) the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under [section 40B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; or
+- (c) the person would meet the criteria (except for his or her age) for jobseeker support on the sickness, injury, or disability ground in section [88B(1)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; or
 - (d) the person is caring full-time for his or her spouse or partner (who has a sickness, injury, or disability of a kind that requires that person to be cared for full-time); or
 - (e) the person is serving a sentence of home detention under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); or
 - (f) the person’s capacity to meet his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is limited because the person is subject to—
@@ -427,54 +424,25 @@ The following regulations are revoked:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 September 1998.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998. It incorporates all the amendments to the regulations as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 [Social Security (Exemptions under Section 105) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) (SR 2013/250)
 
