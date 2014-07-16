@@ -10,7 +10,21 @@ gazetted: "2009-07-16"
 
 # Takeovers Code (Just Water International Limited) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/199-takeovers-code-just-water-international-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/199-takeovers-code-just-water-international-limited-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/199-takeovers-code-just-water-international-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/199/en/2009-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/199-takeovers-code-just-water-international-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/199-takeovers-code-just-water-international-limited-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/199-takeovers-code-just-water-international-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/199/en/2014-07-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 July 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Takeovers Panel.
+
+<details><summary>Amendment history</summary>
+
+- Takeovers Code (Just Water International Limited) Exemption Notice 2009: expired, on 16 July 2014, by [clause 3](#DLM2219906).
+
+</details>
 
 Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Takeovers Act 1993, the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
@@ -52,7 +66,7 @@ This notice expires on 16 July 2014.
 
 **AUT Trust Board** means the board of the Falkenstein AUT Charitable Trust incorporated under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795) on 9 June 2009
 
-**Code** means the Takeovers Code under the [Act](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508)
+**Code** means the Takeovers Code under the Act
 
 **former MELT trustees** means Ian Donald Malcolm, Pamela Joy Malcolm, and Barbara Kay Astill
 
@@ -84,7 +98,7 @@ This notice expires on 16 July 2014.
 
 (2) In this notice, a reference to a person increasing voting control is a reference to the person becoming the holder or controller of an increased percentage of the voting rights in Just Water.
 
-(3) Any term or expression that is defined in the [Act](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508) or the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10100) and used, but not defined, in this notice has the same meaning as in the Act or the Code.
+(3) Any term or expression that is defined in the Act or the Code and used, but not defined, in this notice has the same meaning as in the Act or the Code.
 
 <a id="DLM2219944"></a>
 
@@ -349,38 +363,54 @@ The Takeovers Panel (the **Panel**) has granted exemptions for—
 - the board of the Falkenstein University of Auckland Business School Charitable Trust (the **University of Auckland Trust Board**) from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in its voting control as a result of the incorporation under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795) of the trustees of the University of Auckland Trust on 7 November 2005:
 - the board of the Falkenstein Unitec Business School Charitable Trust (the **Unitec Trust Board**) from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in its voting control as a result of the incorporation under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795) of the trustess of the Unitec Trust on 16 November 2005.
 
-The Panel considers that it is appropriate and consistent with the objectives of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10702) to grant the exemptions to Anthony Edwin Falkenstein, Desmond George Graydon, and the AUT Trust Board because, in each case,—
+The Panel considers that it is appropriate and consistent with the objectives of the Code to grant the exemptions to Anthony Edwin Falkenstein, Desmond George Graydon, and the AUT Trust Board because, in each case,—
 
 - the increase in the holding or controlling of voting rights as a result of the proposed transactions relate to the establishment of a charitable trust, and the Code is not intended to inhibit financial support given to the promotion of charitable purposes:
 - the transaction will involve a very small percentage of the voting rights in Just Water and will have no real effect on the other shareholders:
 - the AUT Trust Board is required to be registered as a charitable entity in accordance with the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367).
 
-The Panel considers that it is appropriate and consistent with the objectives of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10702) to grant the exemption to Ian Donald Malcolm because—
+The Panel considers that it is appropriate and consistent with the objectives of the Code to grant the exemption to Ian Donald Malcolm because—
 
 - the shareholders of Just Water have the opportunity to retrospectively approve or decline to approve Ian Donald Malcolm's increase in voting control resulting from the allotments:
 - under the terms of an undertaking that is required to be given by Ian Donald Malcolm under [section 31T](../../../act/public/1993/107-takeovers-act-1993.md#DLM326166) of the Takeovers Act 1993 as a condition of the exemption, he must dispose of the voting securities if the shareholders decline to approve his increase in voting control resulting from the allotments.
 
-The Panel considers that it is appropriate and consistent with the objectives of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10702) to grant the exemption to the former MELT trustees because—
+The Panel considers that it is appropriate and consistent with the objectives of the Code to grant the exemption to the former MELT trustees because—
 
 - the shareholders of Just Water have the opportunity to retrospectively approve or decline to approve the former MELT trustees' increase in voting control resulting from the allotment:
 - the former MELT trustees must procure MELT Investments Limited (the current trustee of the MELT Trust) to dispose of the relevant voting securities should the shareholders decline to approve the increase in voting control resulting from the allotment.
 
-The Panel considers that it is appropriate and consistent with the objectives of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10702) to grant the exemption to Melt Investments Limited because—
+The Panel considers that it is appropriate and consistent with the objectives of the Code to grant the exemption to Melt Investments Limited because—
 
 - although the acquisition of the voting securities from the former MELT trustees may have breached the Code, it did not result in a change in the effective control of voting rights:
 - the transaction was a private matter in relation to the reorganisation of the MELT Trust, which is a family trust:
 - the shareholders of Just Water are not disadvantaged by not having the opportunity to vote on the transaction because the transaction had no real effect on those shareholders:
-- the apparent breach of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10702) was inadvertent.
+- the apparent breach of the Code was inadvertent.
 
-The Panel considers that it is appropriate and consistent with the objectives of the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10702) to grant the exemptions to Christopher Roy Saunders, Barry Harrison Spicer, Andrew Peter Codling, the Onehunga Trust Board, the University of Auckland Trust Board, and the Unitec Trust Board because, in each case,—
+The Panel considers that it is appropriate and consistent with the objectives of the Code to grant the exemptions to Christopher Roy Saunders, Barry Harrison Spicer, Andrew Peter Codling, the Onehunga Trust Board, the University of Auckland Trust Board, and the Unitec Trust Board because, in each case,—
 
-- the increase in the holding or controlling of voting rights related to the establishment of a charitable trust and the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10702) is not intended to inhibit the financial support given to the promotion of charitable purposes:
+- the increase in the holding or controlling of voting rights related to the establishment of a charitable trust and the Code is not intended to inhibit the financial support given to the promotion of charitable purposes:
 - the transaction involved a very small percentage of voting rights in Just Water and had no real effect on the other shareholders:
 - the trustee of the trust is registered as a charitable entity in accordance with the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367):
 - any breach of the Code that may have occurred as a result of the transaction appears to have been inadvertent.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 July 2009.
 
-This notice is administered by the Takeovers Panel.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Takeovers Code (Just Water International Limited) Exemption Notice 2009 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Takeovers Code (Just Water International Limited) Exemption Notice 2009 (SR 2009/199): [clause 3](#DLM2219906)
